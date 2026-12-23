@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:47+09:00",
+ "updated": "2026-12-23T22:49+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -2896,18 +2896,18 @@
    "size": "60.6B parameters",
    "score": 305.0,
    "fit": {
-    "params_b": 60.63,
-    "active_b": 60.63,
+    "params_b": 33.14,
+    "active_b": 33.14,
     "param_source": "file size",
     "weights_gb": {
-     "fp16": 112.93,
-     "q8": 59.99,
-     "q4": 31.76
+     "fp16": 61.73,
+     "q8": 32.79,
+     "q4": 17.36
     },
     "kv_per_token_bytes": 0,
     "kv_window_bytes": 0,
     "max_context": 0,
-    "native_gb": 112.9,
+    "native_gb": 61.7,
     "exact": false,
     "notes": [
      "No language-model config found, so only the weights are counted.",
@@ -2918,7 +2918,7 @@
     "work_gb": 4.0
    },
    "pc": "tight",
-   "pcnote": "About 36.8 GB at 4-bit, 21.3 GB over your VRAM. Runs with layers in RAM; slow since 60.6B of 60.6B are active.",
+   "pcnote": "About 22.4 GB at 4-bit, 6.9 GB over your VRAM. Runs with layers in RAM; slow since 33.1B of 33.1B are active.",
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/bc493a6d20ce5b.webp",
@@ -2939,7 +2939,8 @@
     "downloads": 387899,
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
-    "fit_checked": "2026-12-23"
+    "fit_checked": "2026-12-23",
+    "fit_v": 2
    }
   },
   {
@@ -4441,18 +4442,18 @@
    "license": "apple-amlr",
    "score": 877.0,
    "fit": {
-    "params_b": 16.76,
-    "active_b": 16.76,
+    "params_b": 2.03,
+    "active_b": 2.03,
     "param_source": "file size",
     "weights_gb": {
-     "fp16": 31.21,
-     "q8": 16.58,
-     "q4": 8.78
+     "fp16": 3.78,
+     "q8": 2.01,
+     "q4": 1.06
     },
     "kv_per_token_bytes": 0,
     "kv_window_bytes": 0,
     "max_context": 0,
-    "native_gb": 31.2,
+    "native_gb": 3.8,
     "exact": false,
     "notes": [
      "No language-model config found, so only the weights are counted.",
@@ -4463,7 +4464,7 @@
     "work_gb": 2.0
    },
    "pc": "yes",
-   "pcnote": "Fits at 4-bit: about 11.8 GB with 32K context.",
+   "pcnote": "Fits at 16-bit: about 6.8 GB with 32K context.",
    "seen": "2026-12-16",
    "by": "claude",
    "extra": {
@@ -4476,7 +4477,8 @@
     ],
     "downloads": 68196,
     "image_checked": "2026-12-23",
-    "fit_checked": "2026-12-23"
+    "fit_checked": "2026-12-23",
+    "fit_v": 2
    }
   },
   {
@@ -5362,18 +5364,18 @@
    "hot": true,
    "top": true,
    "fit": {
-    "params_b": 13.24,
-    "active_b": 13.24,
+    "params_b": 6.81,
+    "active_b": 6.81,
     "param_source": "file size",
     "weights_gb": {
-     "fp16": 24.67,
-     "q8": 13.1,
-     "q4": 6.94
+     "fp16": 12.68,
+     "q8": 6.74,
+     "q4": 3.57
     },
     "kv_per_token_bytes": 0,
     "kv_window_bytes": 0,
     "max_context": 0,
-    "native_gb": 24.7,
+    "native_gb": 12.7,
     "exact": false,
     "notes": [
      "No language-model config found, so only the weights are counted.",
@@ -5384,7 +5386,7 @@
     "work_gb": 1.0
    },
    "pc": "yes",
-   "pcnote": "Fits at 8-bit: about 15.1 GB with 32K context.",
+   "pcnote": "Fits at 16-bit: about 14.7 GB with 32K context.",
    "seen": "2026-12-23",
    "art": "art/efcab5d99d5c5b.webp",
    "extra": {
@@ -5424,7 +5426,8 @@
     "downloads": 13505,
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
-    "fit_checked": "2026-12-23"
+    "fit_checked": "2026-12-23",
+    "fit_v": 2
    }
   },
   {
@@ -5524,7 +5527,8 @@
     ],
     "downloads": 819,
     "image_checked": "2026-12-23",
-    "fit_checked": "2026-12-23"
+    "fit_checked": "2026-12-23",
+    "fit_v": 2
    }
   },
   {
