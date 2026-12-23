@@ -772,9 +772,10 @@
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "org": "OpenAI",
    "src": "OpenAI",
-   "area": "other",
+   "area": "frontier",
    "what": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "seen": "2026-12-23"
+   "seen": "2026-12-23",
+   "pc": "cloud"
   },
   {
    "id": "paper:2612.33656",

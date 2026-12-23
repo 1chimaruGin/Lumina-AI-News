@@ -41,7 +41,7 @@ KEYWORDS = [
         r"\b(text[- ]to[- ](image|video|speech|music|audio|3d)|image generation|video generation|diffusion|tts|gaussian splat)\b",
     ),
     ("agents", r"\b(agent|agentic|coding assistant|computer[- ]use|tool use|mcp)\b"),
-    ("frontier", r"\b(gpt-\d|claude|gemini|grok|frontier model)\b"),
+    ("frontier", r"\b(gpt[-\u2010\u2011]\d|claude|gemini|grok|frontier model)\b"),
 ]
 
 
