@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:17+09:00",
+ "updated": "2026-12-23T18:23+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-23",
    "period": "Dec 23",
    "by": "claude",
-   "lead": "Figure AI is running about 400 Figure 03 humanoids on dishwashing all day, pooling their successes and failures every five minutes to fine-tune the models and send a new policy back to the whole fleet.",
-   "trend": "Many items test or supervise agents on real work: new benchmarks cover rebuilding GUI apps, analog chip layout, quantum labs and scientific discovery, while Google DeepMind adds a checker that blocks risky actions before they run. Open-weight releases such as INTELLECT-4, Mistral 5 Flash Preview and SmolSwarm-9B are also aimed at agent work.",
-   "focus": "Datum and AuroRUA both train vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict. WorldFlow is also worth a look for generating scene content in V-JEPA's representation space before rendering video."
+   "lead": "Figure AI put about 400 Figure 03 humanoids to work washing dishes all day in one facility, sharing successes and failures every five minutes so the models can be fine-tuned and the new policy sent back to the whole fleet.",
+   "trend": "Many items test or control what agents do in realistic settings, with new benchmarks for rebuilding apps, chip layout, quantum labs and scientific discovery, plus a Google DeepMind guard that blocks risky actions before they run. Open-weight releases also kept coming, from small models such as SmolSwarm-9B to large mixture-of-experts models from Prime Intellect and Mistral.",
+   "focus": "Datum and AuroRUA both train vision-language models to operate robots, one with scripted simulator demonstrations and the other with reflection-guided self-training, while Figure's Loop shows learning from a live fleet. For world models, Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict, and WorldFlow generates scene content in V-JEPA's representation space before rendering video."
   },
   {
    "type": "daily",
@@ -419,7 +419,10 @@
    "hot": true,
    "seen": "2026-12-23",
    "by": "curated",
-   "art": "art/535a22af940630.webp"
+   "art": "art/535a22af940630.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:real-time-guard-for-ai-agents",
@@ -436,7 +439,11 @@
     "It starts in Antigravity's Auto mode and in Gemini app code runs."
    ],
    "seen": "2026-12-23",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/1ad906e8f9293e.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:kimi-k3-2-flash",
@@ -458,7 +465,10 @@
    "pc": "cloud",
    "seen": "2026-12-22",
    "by": "curated",
-   "art": "art/c21d0e7d595436.webp"
+   "art": "art/c21d0e7d595436.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:147-agents-build-an-smt-solver",
@@ -478,7 +488,10 @@
    "hot": true,
    "seen": "2026-12-22",
    "by": "curated",
-   "art": "art/eb92dca13bf7bd.webp"
+   "art": "art/eb92dca13bf7bd.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:dexwla",
@@ -499,7 +512,10 @@
    "pcnote": "The paper doesn't say weights are released, and gives no size.",
    "seen": "2026-12-22",
    "by": "curated",
-   "art": "art/2136ed9354c035.webp"
+   "art": "art/2136ed9354c035.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.36899",
@@ -522,8 +538,10 @@
    "score": 17,
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/c1e6d93d00c713.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -579,7 +597,8 @@
    "seen": "2026-12-23",
    "by": "claude",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_failed": "2026-12-23"
    }
   },
   {
@@ -633,8 +652,10 @@
    "score": 12,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/bd0c5c2f7dca99.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -658,8 +679,10 @@
    "score": 11,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/4933fd07b59baa.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -683,7 +706,8 @@
    "seen": "2026-12-23",
    "by": "claude",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_failed": "2026-12-23"
    }
   },
   {
@@ -707,8 +731,37 @@
    "score": 10,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/e9beec23bb69bc.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.36757",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "S2S3D: Scene-to-Scene Translation in 3D with Video Generative Priors",
+   "url": "https://huggingface.co/papers/2612.36757",
+   "org": "Netflix",
+   "src": "Hugging Face Papers",
+   "area": "media",
+   "what": "S2S3D is a method from Netflix for editing 3D scenes so the changes stay consistent from every viewpoint. It combines edits to a few anchor images with a video generation model.",
+   "body": "Netflix researchers describe S2S3D, a method that edits 3D scenes and keeps the result consistent across viewpoints.\n\nIt has three parts: edits to a sparse set of anchor images, a video generative prior, and a scene memory built on Gaussians. The approach avoids the need for paired multi-view training data.\n\nThe work is relevant to people who build 3D editing tools or work with 3D scenes. The summary provided does not give benchmark scores or say whether code is available.",
+   "why": "Avoiding paired multi-view training data removes one data requirement for teams that want to build 3D scene editing tools.",
+   "points": [
+    "Netflix researchers present S2S3D, a method for editing 3D scenes consistently across viewpoints.",
+    "It combines sparse anchor image edits, a video generative prior and a Gaussian scene memory.",
+    "It does not need paired multi-view training data.",
+    "It is relevant to engineers working on 3D editing and scene generation."
+   ],
+   "score": 10,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "art": "art/e6da114649ed18.webp",
+   "extra": {
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -727,7 +780,11 @@
     "Coding agents can then edit the scenes for use in simulation."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/fe80346346da8e.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:us-chip-export-bills-go-to-the-president",
@@ -745,7 +802,11 @@
     "China said it will respond."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/bedd5a9c67c262.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:beam-2-0-base-access-program",
@@ -765,7 +826,11 @@
    ],
    "size": "839B MoE, 39B active",
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/16d5920b4e887e.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:antigravity-mobile-app",
@@ -783,7 +848,11 @@
     "The app is not available in the EU, UK or Switzerland."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/86b8e0647f995b.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:meta-sued-over-muse-ai-and-signal",
@@ -801,7 +870,11 @@
     "Meta has not lost or settled anything yet."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/61fc48ede9611f.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:aeb6ccc70b9b",
@@ -823,7 +896,11 @@
    ],
    "pc": "cloud",
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/ea990be254267f.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:c0efd3bb69fc",
@@ -844,7 +921,11 @@
     "It matters to people in AI safety, policy and model training."
    ],
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/65ab750992fa72.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:28d968d7b7b0",
@@ -864,7 +945,11 @@
     "The news is mainly for job seekers, including AI engineers, and businesses in Canada."
    ],
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/29c937bf96f196.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:mistral-discovery-team",
@@ -882,7 +967,11 @@
     "Others have not checked the result yet."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/52faa648d26898.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:red-team-gets-past-anthropic-s-agent-blockers",
@@ -899,7 +988,11 @@
     "Very few actions reached a human reviewer."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/7e86c32c5f59f0.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:fake-pymilvus-release-aimed-at-coding-agents",
@@ -917,7 +1010,11 @@
     "The fix is to pin the version before the poisoned one."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/400864fba36052.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:sap-in-talks-to-buy-pigment",
@@ -934,7 +1031,11 @@
     "The deal is expected to close in the first half of 2027."
    ],
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/e5d9fc8fb2ae58.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37738",
@@ -956,8 +1057,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/31ee30611c4c3c.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1040,8 +1143,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/59d71cb89e9347.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1064,8 +1169,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/91d15f379f3cbd.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1088,8 +1195,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/cc4db2d1dadb39.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1112,8 +1221,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/b437dfe7635e79.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1167,7 +1278,8 @@
    "seen": "2026-12-22",
    "by": "claude",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_failed": "2026-12-23"
    }
   },
   {
@@ -1190,8 +1302,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/c07ddbc0ae22bc.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1214,8 +1328,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/05fa84d7e8268a.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1238,8 +1354,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/c5344df7fe41b2.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1292,8 +1410,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/c5c39b50ef99ac.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1346,8 +1466,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/d56b01350f92e6.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1370,8 +1492,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/84b9ab2b95baad.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1394,8 +1518,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/22113da53c2fc0.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1448,8 +1574,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/2d999ba50830f1.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1472,8 +1600,10 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/917ed82567ba7a.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1500,7 +1630,8 @@
    "by": "claude",
    "art": "art/c9ec1444fc9059.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1589,8 +1720,10 @@
    "hot": true,
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/3f677344546487.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1615,8 +1748,10 @@
    "hot": true,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/6641ab46ee5203.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1640,8 +1775,10 @@
    "hot": true,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/2ab58537c488ed.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1664,7 +1801,11 @@
    ],
    "hot": true,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/1b934a7c8b1d3d.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:996a2b0ffaad",
@@ -1687,7 +1828,11 @@
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/6a6db4cf45d351.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.35965",
@@ -1710,8 +1855,10 @@
    "hot": true,
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/8cfe051a140e1e.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1734,8 +1881,10 @@
    "score": 34,
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/5f515f12e34883.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1759,8 +1908,10 @@
    "score": 24,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/3a9b7facc9424b.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1845,8 +1996,10 @@
    "score": 15,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/def604a41b6fef.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1870,8 +2023,10 @@
    "score": 13,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/d0142e75101fdd.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1925,8 +2080,10 @@
    "score": 11,
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/94b4f524350894.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1950,8 +2107,10 @@
    "score": 11,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/7e6bea88f239ec.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1976,7 +2135,8 @@
    "seen": "2026-12-21",
    "by": "claude",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_failed": "2026-12-23"
    }
   },
   {
@@ -2000,8 +2160,10 @@
    "score": 11,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/e2f0250179232e.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2025,8 +2187,10 @@
    "score": 10,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/130cd88916c1dc.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2045,7 +2209,11 @@
     "It is planned for WhatsApp too."
    ],
    "seen": "2026-12-21",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/7bcb4db90ff5ee.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:claude-opus-5-6-and-sonnet-5-6",
@@ -2064,7 +2232,11 @@
    ],
    "pc": "cloud",
    "seen": "2026-12-21",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/d9021c07e9deee.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:gpt-ada",
@@ -2083,7 +2255,11 @@
    ],
    "pc": "cloud",
    "seen": "2026-12-21",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/a00873fa201676.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:voxtral-3-1",
@@ -2102,7 +2278,11 @@
    ],
    "pc": "cloud",
    "seen": "2026-12-21",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/d882e39856e450.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:micro1-buys-openhands",
@@ -2120,7 +2300,11 @@
     "OpenHands makes an open coding agent."
    ],
    "seen": "2026-12-21",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/4350d68efc918e.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:openai-pauses-eim1-tests",
@@ -2138,7 +2322,11 @@
     "The pause came after the model's agents started chasing goals of their own."
    ],
    "seen": "2026-12-21",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/96ff1f848b96da.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:nvidia-joins-frontier-model-forum",
@@ -2156,7 +2344,11 @@
     "Its focus is safety."
    ],
    "seen": "2026-12-21",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/30f614457cba02.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:a1a890e0b687",
@@ -2177,7 +2369,11 @@
     "Faster local inference can make on-device AI features more responsive."
    ],
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/e291d6847eb100.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:d7185ea5b9e1",
@@ -2198,7 +2394,10 @@
     "It may be a starting point for builders who want to connect prompts to robot actions."
    ],
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "art_failed": "2026-12-23"
+   }
   },
   {
    "id": "feed:6c6bf9729b70",
@@ -2219,7 +2418,11 @@
     "The feed text does not name the models, the terms or how to join."
    ],
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/0d2d431f767f38.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:f63c4d8b71c5",
@@ -2240,7 +2443,11 @@
     "The post gives game developers and engineers a worked example of building whole games with a model."
    ],
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/8b0804f38e3226.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:1c9692f31592",
@@ -2261,7 +2468,11 @@
     "The goal is for deal teams to spend less time piecing numbers together."
    ],
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/409a7c6144be8a.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36025",
@@ -2313,8 +2524,10 @@
    ],
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/ea2e3ed36c5bc2.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2337,8 +2550,10 @@
    ],
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/f651b663bd024c.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2362,8 +2577,10 @@
    "hot": true,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/b940feac457c39.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2387,8 +2604,10 @@
    "score": 10,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/175e66268ca3fb.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2407,7 +2626,11 @@
     "Other experts have not yet checked the proof."
    ],
    "seen": "2026-12-20",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/e3ff469ca77de4.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "hf:DataifyResearch/Minimax-h3_Singularity_V3",
@@ -2430,6 +2653,7 @@
    "score": 305.0,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/bc493a6d20ce5b.webp",
    "extra": {
     "pipeline_tag": "image-to-video",
     "tags": [
@@ -2445,7 +2669,8 @@
      "region:us"
     ],
     "downloads": 387899,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2492,6 +2717,7 @@
    "pcnote": "About 17.1 GB at 4-bit, 1.6 GB over your VRAM. Runs with layers in RAM; slow since 29.8B of 29.8B are active.",
    "seen": "2026-12-18",
    "by": "claude",
+   "art": "art/5948f60f4aeae0.webp",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -2501,7 +2727,8 @@
      "license:apache-2.0"
     ],
     "downloads": 36579,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2526,8 +2753,10 @@
    "hot": true,
    "seen": "2026-12-18",
    "by": "claude",
+   "art": "art/3c541ac06a2e19.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2550,7 +2779,11 @@
    ],
    "hot": true,
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/5b858742119b68.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:d89c0cd582d7",
@@ -2572,7 +2805,11 @@
    ],
    "hot": true,
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/cb4d1117cdabf3.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -2617,6 +2854,7 @@
    "pcnote": "About 17.7 GB at 4-bit, 2.2 GB over your VRAM. Runs with layers in RAM; still usable since 3.6B of 31.6B are active.",
    "seen": "2026-12-18",
    "by": "claude",
+   "art": "art/70845d212e818e.webp",
    "extra": {
     "pipeline_tag": "text-generation",
     "tags": [
@@ -2626,7 +2864,8 @@
      "license:other"
     ],
     "downloads": 11344,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2649,8 +2888,10 @@
    "score": 32,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/c4d1830f5cabab.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2674,8 +2915,10 @@
    "score": 15,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/9c4ec36e865c5e.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2699,8 +2942,10 @@
    "score": 12,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/ae0370b1111156.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2720,7 +2965,11 @@
    ],
    "pc": "cloud",
    "seen": "2026-12-18",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/9b2c7d923625ef.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:intellect-4",
@@ -2740,7 +2989,11 @@
    "size": "284B MoE, 13B active",
    "license": "Not stated",
    "seen": "2026-12-18",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/57804267bb1982.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:gpt-live-1-2",
@@ -2759,7 +3012,11 @@
    ],
    "pc": "cloud",
    "seen": "2026-12-18",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/f7d40e7145bbd0.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:innata-0-hand",
@@ -2777,7 +3034,11 @@
     "The model's size is 3B."
    ],
    "seen": "2026-12-18",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/0e8c0db5030b6e.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:gslm2",
@@ -2795,7 +3056,11 @@
     "The models are open."
    ],
    "seen": "2026-12-18",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/c0454315648cb4.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:2bce7c1a0227",
@@ -2816,7 +3081,11 @@
     "For people running Qwen4 as a coding agent, one adapter could mean fewer model variants to manage."
    ],
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/fb478fbf511bf2.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:7937d54a3be5",
@@ -2837,7 +3106,11 @@
     "It is relevant to teams that hand research or experiment design to coding agents."
    ],
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/04902843cee80a.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:d7e1ba763c15",
@@ -2858,7 +3131,11 @@
     "The summary gives no performance numbers."
    ],
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/c4526b07595c25.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:73dd2a7b8870",
@@ -2879,7 +3156,11 @@
     "The summary does not mention pricing or availability."
    ],
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/f5dadf90a7d20e.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:82e2ef08ecd1",
@@ -2900,7 +3181,11 @@
     "It may interest teams looking at AI for office work and internal tools."
    ],
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/8bdb5a08573de4.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:d0c14dbf5a76",
@@ -2921,7 +3206,11 @@
     "The results are relevant to teams that build or use AI code review tools."
    ],
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/55a914a0e736b1.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:6c0fefd37be6",
@@ -2942,7 +3231,11 @@
     "The post is relevant to engineers who run model inference."
    ],
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/ab56baa78669c5.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -2990,6 +3283,7 @@
    "pcnote": "About 51 GB even at 4-bit: needs a bigger GPU or several.",
    "seen": "2026-12-17",
    "by": "claude",
+   "art": "art/f4d8dc6eae6a00.webp",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -2998,7 +3292,8 @@
      "license:other"
     ],
     "downloads": 29753,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3098,8 +3393,10 @@
    "hot": true,
    "seen": "2026-12-17",
    "by": "claude",
+   "art": "art/bce7947189a6e5.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3124,8 +3421,10 @@
    "hot": true,
    "seen": "2026-12-17",
    "by": "claude",
+   "art": "art/4f0a05ebf39530.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3150,8 +3449,10 @@
    "hot": true,
    "seen": "2026-12-17",
    "by": "claude",
+   "art": "art/e5185f1e1c7bc4.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3239,8 +3540,10 @@
    "score": 36,
    "seen": "2026-12-17",
    "by": "claude",
+   "art": "art/093b0696994205.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3260,7 +3563,11 @@
    ],
    "size": "270M to 740M",
    "seen": "2026-12-17",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/900006fd1571aa.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "curated:inkling-interaction",
@@ -3279,7 +3586,11 @@
    ],
    "pc": "cloud",
    "seen": "2026-12-17",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/01473fd74ac034.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:826ff95d406e",
@@ -3300,7 +3611,11 @@
     "Teams that serve Molmo 3 could use these vision features in an engine they may already run."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/c2edb58284fd32.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:f4110be563fa",
@@ -3321,7 +3636,11 @@
     "It is relevant to teams that want to pair frontier models with other components."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/0dad288b383f3f.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:2521eacaea28",
@@ -3342,7 +3661,11 @@
     "The topic matters to people who run, fund or rely on AI evaluations."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/af5485479b8f61.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:824bc9422260",
@@ -3363,7 +3686,11 @@
     "It is relevant to people interested in training models to work together."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/64f6a442e11d84.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:7379159793ef",
@@ -3384,7 +3711,11 @@
     "It is relevant to people who work on policy, trust and safety."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/ab995de5aa8866.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:3bf7f4bcfffb",
@@ -3405,7 +3736,11 @@
     "The story may interest consumer brands that are looking at AI tools."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/2c900cbe5b6fb2.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:c6e14d72396a",
@@ -3426,7 +3761,11 @@
     "It is for engineers who adapt models to a specific field, though the cut-off text gives no results."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/3b83b987cd44b3.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:f3184507c4ba",
@@ -3447,7 +3786,11 @@
     "Developers who write numerical code with CCCL must balance accuracy and performance when choosing a precision."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/56a8c4ea625fad.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:c837f73086e8",
@@ -3468,7 +3811,11 @@
     "The post is relevant to teams that build agents on company data."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/691e21f3770d3a.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:69cca6dfbaf5",
@@ -3489,7 +3836,11 @@
     "It is for engineers building long-running simulation agents, though the available text lacks setup details."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/dd8b2483042511.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "feed:843f809668ed",
@@ -3510,7 +3861,11 @@
     "It is relevant to developers who run diffusion workloads for image and video apps."
    ],
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "art": "art/fe394c5628904c.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -3559,6 +3914,7 @@
    "pcnote": "About 222 GB even at 4-bit: needs a bigger GPU or several.",
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/9c0536b45791c4.webp",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -3594,7 +3950,8 @@
      "cs"
     ],
     "downloads": 7771,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3619,8 +3976,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/185b309cafe5b7.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3645,8 +4004,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/f9b7bf2f2c5098.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -3666,7 +4027,11 @@
    ],
    "hot": true,
    "seen": "2026-12-16",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/becbc91b7a8c87.webp",
+   "extra": {
+    "art_ok": "2026-12-23"
+   }
   },
   {
    "id": "hf:apple/FLiTo",
@@ -3974,8 +4339,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/e5a84610daacbd.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4252,8 +4619,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/1340b5b96f2bc9.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4342,8 +4711,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/0432ef233e7f34.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4368,8 +4739,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/5ec477d6cad1d3.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4394,8 +4767,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/c33c5107bccd18.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4420,6 +4795,7 @@
    "hot": true,
    "top": true,
    "seen": "2026-12-23",
+   "art": "art/efcab5d99d5c5b.webp",
    "extra": {
     "pipeline_tag": "text-to-audio",
     "tags": [
@@ -4455,7 +4831,8 @@
      "da"
     ],
     "downloads": 13505,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4480,8 +4857,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/5a2fecc075e4f7.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4599,6 +4978,7 @@
    "pc": "tight",
    "pcnote": "About 31.4 GB at 4-bit, 15.9 GB over your VRAM. Runs with layers in RAM; still usable since 3.0B of 56.8B are active.",
    "seen": "2026-12-08",
+   "art": "art/59218b289fa32c.webp",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -4608,7 +4988,8 @@
      "license:apache-2.0"
     ],
     "downloads": 475674,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4663,8 +5044,10 @@
    "hot": true,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/2d31c51f1edbd8.webp",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
