@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:23+09:00",
+ "updated": "2026-12-23T22:47+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-23",
    "period": "Dec 23",
    "by": "claude",
-   "lead": "Figure AI put about 400 Figure 03 humanoids to work washing dishes all day in one facility, sharing successes and failures every five minutes so the models can be fine-tuned and the new policy sent back to the whole fleet.",
-   "trend": "Many items test or control what agents do in realistic settings, with new benchmarks for rebuilding apps, chip layout, quantum labs and scientific discovery, plus a Google DeepMind guard that blocks risky actions before they run. Open-weight releases also kept coming, from small models such as SmolSwarm-9B to large mixture-of-experts models from Prime Intellect and Mistral.",
-   "focus": "Datum and AuroRUA both train vision-language models to operate robots, one with scripted simulator demonstrations and the other with reflection-guided self-training, while Figure's Loop shows learning from a live fleet. For world models, Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict, and WorldFlow generates scene content in V-JEPA's representation space before rendering video."
+   "lead": "Figure AI's The Loop mattered most: about 400 Figure 03 humanoids wash dishes all day, share successes and failures every five minutes, and get back a policy fine-tuned on that data.",
+   "trend": "Agents are being tested on harder, more realistic work, with new benchmarks for rebuilding GUI apps, analog chip layout, quantum lab workflows and discovering scientific laws. Open-weight releases also target agent work, including INTELLECT-4, Mistral 5 Flash Preview and SmolSwarm-9B.",
+   "focus": "Datum and AuroRUA both train vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict. For world models, WorldFlow is worth a look because it generates scene content in V-JEPA's representation space before rendering video."
   },
   {
    "type": "daily",
@@ -421,7 +421,8 @@
    "by": "curated",
    "art": "art/535a22af940630.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -442,7 +443,8 @@
    "by": "curated",
    "art": "art/1ad906e8f9293e.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -461,13 +463,18 @@
     "The model is live in the Kimi apps now.",
     "Moonshot says the API and open weights will come in the next few weeks."
    ],
+   "types": [
+    "llm",
+    "vlm"
+   ],
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/c21d0e7d595436.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -490,7 +497,8 @@
    "by": "curated",
    "art": "art/eb92dca13bf7bd.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -507,6 +515,9 @@
     "It was pre-trained on about 32k hours of first-person human video.",
     "The paper reports 65% zero-shot success on 10 real tasks at 25 Hz."
    ],
+   "types": [
+    "vla"
+   ],
    "hot": true,
    "pc": "cloud",
    "pcnote": "The paper doesn't say weights are released, and gives no size.",
@@ -514,7 +525,8 @@
    "by": "curated",
    "art": "art/2136ed9354c035.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -541,7 +553,8 @@
    "art": "art/c1e6d93d00c713.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -562,6 +575,9 @@
     "Guidance comes from pretrained vision encoders and optical flow.",
     "The model needs one inference step and aims for detailed, temporally coherent output."
    ],
+   "types": [
+    "video"
+   ],
    "score": 17,
    "seen": "2026-12-23",
    "by": "claude",
@@ -572,7 +588,8 @@
     "source": "https://arxiv.org/abs/2612.37737"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -593,12 +610,16 @@
     "The authors report higher average accuracy across seven multimodal backbones and nine benchmarks.",
     "Teams could serve hardware with different memory limits without training a separate checkpoint for each."
    ],
+   "types": [
+    "vlm"
+   ],
    "score": 14,
    "seen": "2026-12-23",
    "by": "claude",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23"
+    "art_failed": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -629,7 +650,8 @@
     "source": "https://arxiv.org/abs/2612.36271"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -649,13 +671,17 @@
     "The models were still overconfident, and the summary gives no specific numbers.",
     "Better confidence estimates can help builders decide when to trust a model's answer."
    ],
+   "types": [
+    "llm"
+   ],
    "score": 12,
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/bd0c5c2f7dca99.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -682,7 +708,8 @@
    "art": "art/4933fd07b59baa.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -702,12 +729,18 @@
     "A learned decoder or a solver that needs no extra training turns the maps into robot actions.",
     "Tested on RoboTwin2.0, it is for people building world models and training across different robots."
    ],
+   "types": [
+    "vla",
+    "world",
+    "video"
+   ],
    "score": 11,
    "seen": "2026-12-23",
    "by": "claude",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23"
+    "art_failed": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -734,7 +767,8 @@
    "art": "art/e9beec23bb69bc.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -755,13 +789,17 @@
     "It does not need paired multi-view training data.",
     "It is relevant to engineers working on 3D editing and scene generation."
    ],
+   "types": [
+    "3d"
+   ],
    "score": 10,
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/e6da114649ed18.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -779,11 +817,16 @@
     "It rebuilds those worlds as accurate 3D scenes.",
     "Coding agents can then edit the scenes for use in simulation."
    ],
+   "types": [
+    "world",
+    "3d"
+   ],
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/fe80346346da8e.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -805,7 +848,8 @@
    "by": "curated",
    "art": "art/bedd5a9c67c262.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -824,12 +868,16 @@
     "Weights go only to approved groups for now.",
     "The tuned Beam 2.0 is planned for early 2027."
    ],
+   "types": [
+    "llm"
+   ],
    "size": "839B MoE, 39B active",
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/16d5920b4e887e.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -851,7 +899,8 @@
    "by": "curated",
    "art": "art/86b8e0647f995b.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -873,7 +922,8 @@
    "by": "curated",
    "art": "art/61fc48ede9611f.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -899,7 +949,8 @@
    "by": "claude",
    "art": "art/ea990be254267f.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -924,7 +975,8 @@
    "by": "claude",
    "art": "art/65ab750992fa72.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -948,7 +1000,8 @@
    "by": "claude",
    "art": "art/29c937bf96f196.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -970,7 +1023,8 @@
    "by": "curated",
    "art": "art/52faa648d26898.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -991,7 +1045,8 @@
    "by": "curated",
    "art": "art/7e86c32c5f59f0.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1013,7 +1068,8 @@
    "by": "curated",
    "art": "art/400864fba36052.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1034,7 +1090,8 @@
    "by": "curated",
    "art": "art/e5d9fc8fb2ae58.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1055,12 +1112,16 @@
     "The method was tested on four vision-language-action and world-action backbones.",
     "It lets robot policy designers put action order and motion directly into attention."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/31ee30611c4c3c.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1081,6 +1142,9 @@
     "On a suitcase task, KIT and OmniRetarget policies both delivered the load in 98.1% of trials.",
     "KIT reproduced the demonstrated grasp in 92.5% versus 17.2%, showing task success can hide poor grasps."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "image": {
@@ -1090,7 +1154,8 @@
     "source": "https://arxiv.org/abs/2612.37691"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1111,6 +1176,9 @@
     "The authors report 96.45% task success on LIBERO with π0.5 and 91.06% on RoboTwin 2.0 with Fast-WAM.",
     "It is for people deploying robot policies that need quick reactions."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "image": {
@@ -1120,7 +1188,8 @@
     "source": "https://arxiv.org/abs/2612.37657"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1141,12 +1210,16 @@
     "The stopping level comes from typical prediction error, scaled by a coefficient calibrated on other image-encoder families.",
     "It is for people planning with world models and needs no success labels from the target task."
    ],
+   "types": [
+    "world"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/59d71cb89e9347.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1172,7 +1245,8 @@
    "art": "art/91d15f379f3cbd.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1193,12 +1267,16 @@
     "The authors report the highest average success on four simulated tasks and a DROID benchmark in Isaac Lab.",
     "It is aimed at robot planning researchers working on distant goals."
    ],
+   "types": [
+    "world"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/cc4db2d1dadb39.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1219,12 +1297,16 @@
     "The authors report the highest mean success rate in both simulation and real-world tests.",
     "Builders of two-arm systems could get better task views from cameras already on the arms."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/b437dfe7635e79.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1245,6 +1327,9 @@
     "The authors also introduce Ladder, a benchmark that grades visual changes at three severity levels.",
     "It is for teams deploying robots in changing scenes without new data or gradient updates."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "image": {
@@ -1254,7 +1339,8 @@
     "source": "https://arxiv.org/abs/2612.37227"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1275,11 +1361,15 @@
     "The method remembers stalled states to discourage going back to them.",
     "It adds no learned parameters and suits people planning with frozen or online-adapted world models."
    ],
+   "types": [
+    "world"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23"
+    "art_failed": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1300,12 +1390,16 @@
     "It also uses autoregressive noise for more efficient exploration, plus adaptive compliance control.",
     "It is for teams training real robots on tasks with a lot of physical contact."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/c07ddbc0ae22bc.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1326,12 +1420,16 @@
     "The authors say it works with any pretrained flow-based robot policy.",
     "It is for engineers who need robots to react faster to new input."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/05fa84d7e8268a.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1352,12 +1450,17 @@
     "In each of five LIBERO scenes, it placed a bowl on the plate or stove as told.",
     "On a real TR2 dual-arm platform, policies redirected a block and regrasped a slipped pen."
    ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/c5344df7fe41b2.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1378,6 +1481,10 @@
     "Using both data sources together improved results further.",
     "It is for teams that want to pretrain robot policies on mixed data sources."
    ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "image": {
@@ -1387,7 +1494,8 @@
     "source": "https://arxiv.org/abs/2612.36783"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1408,12 +1516,18 @@
     "A learned decoder or an optimization-based solver turns the maps into robot commands.",
     "The shared format could make it easier to train one model on data from different robots."
    ],
+   "types": [
+    "vla",
+    "world",
+    "video"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/c5c39b50ef99ac.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1434,6 +1548,9 @@
     "The authors adapt OpenVLA to 10 held-out LIBERO tasks and compare against seven baselines.",
     "It is for people adapting robot policies to specific tasks without changing the rest of their setup."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "image": {
@@ -1443,7 +1560,8 @@
     "source": "https://arxiv.org/abs/2612.36454"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1464,12 +1582,16 @@
     "The authors report it finds local progress gains more accurately than the estimators they compared.",
     "It could give robot learning teams step-by-step reward signals without a separate reward model."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/d56b01350f92e6.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1495,7 +1617,8 @@
    "art": "art/84b9ab2b95baad.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1516,12 +1639,16 @@
     "The main vision-language-action model stays frozen and needs no retraining.",
     "It is for people who now set this number by hand or with simple rules."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/22113da53c2fc0.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1542,6 +1669,9 @@
     "A real Unitree G1 followed instructions to carry a frying pan, push a basket and kick a ball.",
     "It is for humanoid robot teams, since robots in everyday spaces often cannot see what they need."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "image": {
@@ -1551,7 +1681,8 @@
     "source": "https://arxiv.org/abs/2612.36166"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1577,7 +1708,8 @@
    "art": "art/2d999ba50830f1.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1598,12 +1730,16 @@
     "A token pruning step is included to reduce the added computation.",
     "It is for people improving generalist robot policies without fine-tuning or training a second model."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/917ed82567ba7a.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1631,7 +1767,8 @@
    "art": "art/c9ec1444fc9059.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1652,6 +1789,9 @@
     "Supervised fine-tuning and reinforcement learning aim to improve how they combine evidence and revise guidelines.",
     "It is relevant to people building research agents, especially for medical evidence work."
    ],
+   "types": [
+    "llm"
+   ],
    "score": 49,
    "hot": true,
    "seen": "2026-12-21",
@@ -1663,7 +1803,8 @@
     "source": "https://arxiv.org/abs/2612.34550"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1695,7 +1836,8 @@
     "source": "https://arxiv.org/abs/2612.34577"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1723,7 +1865,8 @@
    "art": "art/3f677344546487.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1744,6 +1887,9 @@
     "The authors report it beats DeepSeek-V4-Flash-0731, which shares its base model, on 13 of 14 agentic benchmarks.",
     "Teams that run or train agents get both the weights and the core training stack."
    ],
+   "types": [
+    "llm"
+   ],
    "score": 31,
    "hot": true,
    "seen": "2026-12-23",
@@ -1751,7 +1897,8 @@
    "art": "art/6641ab46ee5203.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1778,7 +1925,8 @@
    "art": "art/2ab58537c488ed.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1799,12 +1947,16 @@
     "OpenAI says the problems are decades old and calls the results progress, not full solutions.",
     "The work gives physicists and other researchers concrete examples of using a model on open problems."
    ],
+   "types": [
+    "llm"
+   ],
    "hot": true,
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/1b934a7c8b1d3d.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1825,13 +1977,17 @@
     "The feed text gives no benchmark results.",
     "It is meant for security researchers and security teams."
    ],
+   "types": [
+    "llm"
+   ],
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/6a6db4cf45d351.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1858,7 +2014,8 @@
    "art": "art/8cfe051a140e1e.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1884,7 +2041,8 @@
    "art": "art/5f515f12e34883.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1911,7 +2069,8 @@
    "art": "art/3a9b7facc9424b.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1932,6 +2091,9 @@
     "With fixed cameras, it makes an 81-frame two-view video 24x faster than its teacher model.",
     "It helps multi-view video builders by avoiding 3D reconstruction at inference."
    ],
+   "types": [
+    "video"
+   ],
    "score": 17,
    "seen": "2026-12-23",
    "by": "claude",
@@ -1942,7 +2104,8 @@
     "source": "https://arxiv.org/abs/2612.35477"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1972,7 +2135,8 @@
     "source": "https://arxiv.org/abs/2612.34082"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -1993,13 +2157,18 @@
     "It used about 1/880 of PEAR's estimated training compute and needed no human demonstrations.",
     "It also transferred to a real robot, which may help teams training on limited compute."
    ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
    "score": 15,
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/def604a41b6fef.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2026,7 +2195,8 @@
    "art": "art/d0142e75101fdd.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2047,6 +2217,9 @@
     "Modeling only the edited part cuts proxy cost by over 20x versus full-scene reconstruction.",
     "It is for builders of video tools that need complex motion or structural edits."
    ],
+   "types": [
+    "video"
+   ],
    "score": 13,
    "seen": "2026-12-23",
    "by": "claude",
@@ -2057,7 +2230,8 @@
     "source": "https://arxiv.org/abs/2612.10888"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2083,7 +2257,8 @@
    "art": "art/94b4f524350894.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2110,7 +2285,8 @@
    "art": "art/7e6bea88f239ec.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2136,7 +2312,8 @@
    "by": "claude",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23"
+    "art_failed": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2157,13 +2334,17 @@
     "The aim is to keep learned scene meaning and motion while adding fine visual detail separately.",
     "It gives people building video generation models another design to consider."
    ],
+   "types": [
+    "video"
+   ],
    "score": 11,
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/e2f0250179232e.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2184,13 +2365,17 @@
     "It combines cross-loop residual updates, stochastic loop training and parallel speculative decoding.",
     "It could make looped models more practical, since extra loops normally add compute."
    ],
+   "types": [
+    "llm"
+   ],
    "score": 10,
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/130cd88916c1dc.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2212,7 +2397,8 @@
    "by": "curated",
    "art": "art/7bcb4db90ff5ee.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2230,12 +2416,17 @@
     "They are made for long coding and agent work, and have stronger vision.",
     "The price is the same as for 5.5."
    ],
+   "types": [
+    "llm",
+    "vlm"
+   ],
    "pc": "cloud",
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/d9021c07e9deee.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2253,12 +2444,16 @@
     "Access is open only to partners.",
     "The partner group is small."
    ],
+   "types": [
+    "llm"
+   ],
    "pc": "cloud",
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/a00873fa201676.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2276,12 +2471,16 @@
     "The models cover speech-to-text and text-to-speech.",
     "They are available as a hosted preview."
    ],
+   "types": [
+    "speech"
+   ],
    "pc": "cloud",
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/d882e39856e450.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2303,7 +2502,8 @@
    "by": "curated",
    "art": "art/4350d68efc918e.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2321,11 +2521,15 @@
     "EIM1 is an internal model.",
     "The pause came after the model's agents started chasing goals of their own."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/96ff1f848b96da.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2347,7 +2551,8 @@
    "by": "curated",
    "art": "art/30f614457cba02.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2368,11 +2573,15 @@
     "Only the title was available, so test conditions, model sizes and devices are not listed.",
     "Faster local inference can make on-device AI features more responsive."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/e291d6847eb100.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2396,7 +2605,8 @@
    "seen": "2026-12-23",
    "by": "claude",
    "extra": {
-    "art_failed": "2026-12-23"
+    "art_failed": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2421,7 +2631,8 @@
    "by": "claude",
    "art": "art/0d2d431f767f38.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2442,11 +2653,15 @@
     "The second, Bite Size Town, was built from scratch.",
     "The post gives game developers and engineers a worked example of building whole games with a model."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/8b0804f38e3226.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2467,11 +2682,15 @@
     "The feed text does not say what the comparison is against or how it was measured.",
     "The goal is for deal teams to spend less time piecing numbers together."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/409a7c6144be8a.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2492,6 +2711,9 @@
     "The authors compared it with four baselines on two driving systems, one end-to-end and one modular.",
     "It could help driving safety teams find unsafe behavior with fewer costly simulation runs."
    ],
+   "types": [
+    "world"
+   ],
    "seen": "2026-12-21",
    "by": "claude",
    "image": {
@@ -2501,7 +2723,8 @@
     "source": "https://arxiv.org/abs/2612.36025"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2522,12 +2745,16 @@
     "It is designed to work even when each agent sees only part of the environment.",
     "It is for builders of decentralized robot or agent systems; the abstract gives no performance numbers."
    ],
+   "types": [
+    "world"
+   ],
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/ea2e3ed36c5bc2.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2548,12 +2775,16 @@
     "Protecting OpenVLA-OFT's action-output projection raised four-bit success from 8/50 to 49/50, but three-bit stayed at 0/50.",
     "Engineers compressing robot models should check and protect key layers before deployment."
    ],
+   "types": [
+    "vla"
+   ],
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/f651b663bd024c.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2573,6 +2804,9 @@
     "They report code retrieval embedding models that outperform larger baselines.",
     "If benchmark labels miss correct answers, teams may pick the wrong model for code search."
    ],
+   "types": [
+    "embedding"
+   ],
    "score": 78,
    "hot": true,
    "seen": "2026-12-23",
@@ -2580,7 +2814,8 @@
    "art": "art/b940feac457c39.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2607,7 +2842,8 @@
    "art": "art/175e66268ca3fb.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2625,11 +2861,15 @@
     "The problem is the Birch and Swinnerton-Dyer conjecture, and the claim covers only one case.",
     "Other experts have not yet checked the proof."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-20",
    "by": "curated",
    "art": "art/e3ff469ca77de4.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2650,7 +2890,35 @@
     "Reference images were blurred in training so the model learns to produce sharp detail from weak textures.",
     "It is for people who make video from images, and the card includes comparison videos and prompts."
    ],
+   "types": [
+    "video"
+   ],
+   "size": "60.6B parameters",
    "score": 305.0,
+   "fit": {
+    "params_b": 60.63,
+    "active_b": 60.63,
+    "param_source": "file size",
+    "weights_gb": {
+     "fp16": 112.93,
+     "q8": 59.99,
+     "q4": 31.76
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 112.9,
+    "exact": false,
+    "notes": [
+     "No language-model config found, so only the weights are counted.",
+     "Parameter count taken from the file size.",
+     "Size taken from the weight files, assuming 16-bit weights.",
+     "Rough estimate: video models also need working memory for the output, so about 4.0 GB is added. Real use depends on resolution, length and settings."
+    ],
+    "work_gb": 4.0
+   },
+   "pc": "tight",
+   "pcnote": "About 36.8 GB at 4-bit, 21.3 GB over your VRAM. Runs with layers in RAM; slow since 60.6B of 60.6B are active.",
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/bc493a6d20ce5b.webp",
@@ -2670,7 +2938,8 @@
     ],
     "downloads": 387899,
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "fit_checked": "2026-12-23"
    }
   },
   {
@@ -2690,6 +2959,9 @@
     "It accepts text, images and video, and supports a context of more than 1M tokens.",
     "Meta says it improves on coding and multi-step agent tasks, with shorter reasoning traces.",
     "Two quantized schemes and speculative decoding speed it up for developers running models on supported consumer hardware."
+   ],
+   "types": [
+    "vlm"
    ],
    "size": "29.8B dense",
    "license": "apache-2.0",
@@ -2711,7 +2983,8 @@
     "exact": true,
     "notes": [
      "39 layers use a 2,048-token sliding window."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "tight",
    "pcnote": "About 17.1 GB at 4-bit, 1.6 GB over your VRAM. Runs with layers in RAM; slow since 29.8B of 29.8B are active.",
@@ -2749,6 +3022,9 @@
     "The authors report better pose and geometry accuracy on SpatialBench Dense, but the summary gives no scores.",
     "It is for people working on 3D reconstruction from continuous video."
    ],
+   "types": [
+    "3d"
+   ],
    "score": 85,
    "hot": true,
    "seen": "2026-12-18",
@@ -2756,7 +3032,8 @@
    "art": "art/3c541ac06a2e19.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2777,12 +3054,16 @@
     "Developers can use it to build apps that see, listen and respond at once.",
     "The summary does not give latency, pricing or benchmark numbers."
    ],
+   "types": [
+    "omni"
+   ],
    "hot": true,
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/5b858742119b68.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2808,7 +3089,8 @@
    "by": "claude",
    "art": "art/cb4d1117cdabf3.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2829,6 +3111,9 @@
     "NVIDIA built nearly 1M training environments and tasks, covering areas such as software engineering and cybersecurity.",
     "Developers can use it with mini-swe-agent, Claude Code, OpenCode and OpenHands."
    ],
+   "types": [
+    "llm"
+   ],
    "size": "31.6B MoE, 3.6B active",
    "license": "openmdw-1.1",
    "score": 857.0,
@@ -2848,7 +3133,8 @@
     "exact": true,
     "notes": [
      "23 of 52 layers use linear attention or Mamba with a fixed-size state."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "tight",
    "pcnote": "About 17.7 GB at 4-bit, 2.2 GB over your VRAM. Runs with layers in RAM; still usable since 3.6B of 31.6B are active.",
@@ -2891,7 +3177,8 @@
    "art": "art/c4d1830f5cabab.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2918,7 +3205,8 @@
    "art": "art/9c4ec36e865c5e.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2939,13 +3227,17 @@
     "The agent generalizes from simulation to unseen real-world objects and tasks, the authors say.",
     "High success rates and faster execution are reported, without exact figures in the summary."
    ],
+   "types": [
+    "vlm"
+   ],
    "score": 12,
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/ae0370b1111156.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2963,12 +3255,16 @@
     "The price is the same as Gemini Hydrogen's.",
     "It uses fewer tokens than the model it replaces."
    ],
+   "types": [
+    "llm"
+   ],
    "pc": "cloud",
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/9b2c7d923625ef.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -2986,13 +3282,17 @@
     "It is a 284B mixture-of-experts model with 13B active parameters.",
     "The model is meant for long agent tasks."
    ],
+   "types": [
+    "llm"
+   ],
    "size": "284B MoE, 13B active",
    "license": "Not stated",
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/57804267bb1982.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3010,12 +3310,16 @@
     "Video input works while the user is talking.",
     "The update matters to people who use the live voice model."
    ],
+   "types": [
+    "omni"
+   ],
    "pc": "cloud",
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/f7d40e7145bbd0.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3033,11 +3337,15 @@
     "It also works out the camera's position from the video.",
     "The model's size is 3B."
    ],
+   "types": [
+    "3d"
+   ],
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/0e8c0db5030b6e.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3055,11 +3363,15 @@
     "Sizes range from 90M to 6.5B.",
     "The models are open."
    ],
+   "types": [
+    "speech"
+   ],
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/c0454315648cb4.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3080,11 +3392,15 @@
     "Only the title was available, so there are no results or training details.",
     "For people running Qwen4 as a coding agent, one adapter could mean fewer model variants to manage."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/fb478fbf511bf2.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3109,7 +3425,8 @@
    "by": "claude",
    "art": "art/04902843cee80a.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3134,7 +3451,8 @@
    "by": "claude",
    "art": "art/c4526b07595c25.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3159,7 +3477,8 @@
    "by": "claude",
    "art": "art/f5dadf90a7d20e.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3184,7 +3503,8 @@
    "by": "claude",
    "art": "art/8bdb5a08573de4.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3205,11 +3525,15 @@
     "GPT-6 raises the share of bug findings that users act on by 20%.",
     "The results are relevant to teams that build or use AI code review tools."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/55a914a0e736b1.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3234,7 +3558,8 @@
    "by": "claude",
    "art": "art/ab56baa78669c5.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3254,6 +3579,9 @@
     "The mixture-of-experts model has 95.2B total and 6.7B active parameters and runs on one H100 or H200.",
     "It takes text and images, has a 1M-token context window, and supports roughly 50 languages.",
     "It is meant for high-volume uses such as chat, code generation, summarization, translation and long documents."
+   ],
+   "types": [
+    "vlm"
    ],
    "size": "95B MoE, 7B active",
    "license": "mistral-5-ecosystem-open-weight-license",
@@ -3277,7 +3605,8 @@
      "Latent-space experts: parameter estimate from config is rough.",
      "32 Mamba-style blocks with a fixed-size state.",
      "Parameter count taken from the name."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "no",
    "pcnote": "About 51 GB even at 4-bit: needs a bigger GPU or several.",
@@ -3314,6 +3643,9 @@
     "API use costs $0.10 per million input tokens and $0.30 per million output tokens.",
     "Researchers can check its forecasts against real events without waiting years for answers."
    ],
+   "types": [
+    "llm"
+   ],
    "size": "20.4B dense",
    "license": "apache-2.0",
    "score": 437.0,
@@ -3334,7 +3666,8 @@
     "exact": true,
     "notes": [
      "40 layers use a 1,024-token sliding window."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "yes",
    "pcnote": "Fits at 4-bit: about 13.1 GB with 32K context.",
@@ -3396,7 +3729,8 @@
    "art": "art/bce7947189a6e5.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3424,7 +3758,8 @@
    "art": "art/4f0a05ebf39530.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3452,7 +3787,8 @@
    "art": "art/e5185f1e1c7bc4.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3484,7 +3820,8 @@
     "source": "https://arxiv.org/abs/2612.29238"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3516,7 +3853,8 @@
     "source": "https://arxiv.org/abs/2612.28863"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3537,13 +3875,17 @@
     "They report better tool calling, long-horizon memory and coding, but the summary gives no exact scores.",
     "It offers teams training models for agent work a source of long training data."
    ],
+   "types": [
+    "llm"
+   ],
    "score": 36,
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/093b0696994205.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3561,12 +3903,16 @@
     "The models range in size from 270M to 740M.",
     "They are made for medical text and images."
    ],
+   "types": [
+    "embedding"
+   ],
    "size": "270M to 740M",
    "seen": "2026-12-17",
    "by": "curated",
    "art": "art/900006fd1571aa.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3584,12 +3930,16 @@
     "It keeps watching and listening while it speaks.",
     "Access is by waitlist only."
    ],
+   "types": [
+    "omni"
+   ],
    "pc": "cloud",
    "seen": "2026-12-17",
    "by": "curated",
    "art": "art/01473fd74ac034.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3610,11 +3960,15 @@
     "Only the title was available, so there are no speed figures or setup steps.",
     "Teams that serve Molmo 3 could use these vision features in an engine they may already run."
    ],
+   "types": [
+    "vlm"
+   ],
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/c2edb58284fd32.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3639,7 +3993,8 @@
    "by": "claude",
    "art": "art/0dad288b383f3f.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3664,7 +4019,8 @@
    "by": "claude",
    "art": "art/af5485479b8f61.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3689,7 +4045,8 @@
    "by": "claude",
    "art": "art/64f6a442e11d84.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3714,7 +4071,8 @@
    "by": "claude",
    "art": "art/ab995de5aa8866.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3739,7 +4097,8 @@
    "by": "claude",
    "art": "art/2c900cbe5b6fb2.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3760,11 +4119,15 @@
     "One example is financial news, such as a story that describes an earnings surprise.",
     "It is for engineers who adapt models to a specific field, though the cut-off text gives no results."
    ],
+   "types": [
+    "llm"
+   ],
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/3b83b987cd44b3.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3789,7 +4152,8 @@
    "by": "claude",
    "art": "art/56a8c4ea625fad.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3814,7 +4178,8 @@
    "by": "claude",
    "art": "art/691e21f3770d3a.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3839,7 +4204,8 @@
    "by": "claude",
    "art": "art/dd8b2483042511.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3864,7 +4230,8 @@
    "by": "claude",
    "art": "art/fe394c5628904c.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -3884,6 +4251,9 @@
     "The mixture-of-experts model has 422.1B total and 24.1B active parameters.",
     "It takes text and images, has a 1M-token context window, and offers low, high or max reasoning effort.",
     "It is for enterprises, developers and governments, with uses such as coding copilots and agent workflows."
+   ],
+   "types": [
+    "vlm"
    ],
    "size": "422B MoE, 24B active",
    "license": "mistral-5-ecosystem-open-weight-license",
@@ -3908,7 +4278,8 @@
      "40 Mamba-style blocks with a fixed-size state.",
      "Sparse attention with its own KV layout: the KV figure is an upper bound.",
      "Parameter count taken from the name."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "no",
    "pcnote": "About 222 GB even at 4-bit: needs a bigger GPU or several.",
@@ -3972,6 +4343,9 @@
     "The authors report about 60% lower serving compute cost than the full-precision baseline, with quality maintained.",
     "For people building video tools, longer native clips could reduce the need to stitch short videos together."
    ],
+   "types": [
+    "video"
+   ],
    "score": 60,
    "hot": true,
    "seen": "2026-12-16",
@@ -3979,7 +4353,8 @@
    "art": "art/185b309cafe5b7.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4000,6 +4375,9 @@
     "The student works within a fixed memory size, but the summary gives no benchmark figures.",
     "It is for people building models that watch continuous video and must recall earlier events."
    ],
+   "types": [
+    "vlm"
+   ],
    "score": 44,
    "hot": true,
    "seen": "2026-12-16",
@@ -4007,7 +4385,8 @@
    "art": "art/f9b7bf2f2c5098.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4025,12 +4404,16 @@
     "The method adds no extra speed cost.",
     "It is listed as a top trending paper."
    ],
+   "types": [
+    "embedding"
+   ],
    "hot": true,
    "seen": "2026-12-16",
    "by": "curated",
    "art": "art/becbc91b7a8c87.webp",
    "extra": {
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4051,8 +4434,36 @@
     "Image to 3D Gaussians averages 0.2 s on a B200 and 3.2 s on an M5 Max MacBook.",
     "It is for people working on 3D generation, with a demo and training recipes available."
    ],
+   "types": [
+    "3d"
+   ],
+   "size": "16.8B parameters",
    "license": "apple-amlr",
    "score": 877.0,
+   "fit": {
+    "params_b": 16.76,
+    "active_b": 16.76,
+    "param_source": "file size",
+    "weights_gb": {
+     "fp16": 31.21,
+     "q8": 16.58,
+     "q4": 8.78
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 31.2,
+    "exact": false,
+    "notes": [
+     "No language-model config found, so only the weights are counted.",
+     "Parameter count taken from the file size.",
+     "Size taken from the weight files, assuming 16-bit weights.",
+     "Rough estimate: 3D models also need working memory for the output, so about 2.0 GB is added. Real use depends on resolution, length and settings."
+    ],
+    "work_gb": 2.0
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 4-bit: about 11.8 GB with 32K context.",
    "seen": "2026-12-16",
    "by": "claude",
    "extra": {
@@ -4064,7 +4475,8 @@
      "license:apple-amlr"
     ],
     "downloads": 68196,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "fit_checked": "2026-12-23"
    }
   },
   {
@@ -4085,6 +4497,9 @@
     "Pause lengths are inexact: only 23 of 145 measured takes landed within 0.1 seconds of the request.",
     "Developers can use its two English voices for free, including in commercial Mac apps."
    ],
+   "types": [
+    "speech"
+   ],
    "size": "1.1B dense",
    "license": "apache-2.0",
    "score": 466.0,
@@ -4104,10 +4519,11 @@
     "exact": true,
     "notes": [
      "No language-model config found, so only the weights are counted."
-    ]
+    ],
+    "work_gb": 0.5
    },
    "pc": "yes",
-   "pcnote": "Fits at 16-bit: about 3.0 GB with 32K context.",
+   "pcnote": "Fits at 16-bit: about 3.5 GB with 32K context.",
    "seen": "2026-12-23",
    "by": "claude",
    "image": {
@@ -4152,11 +4568,16 @@
     "Agents review and repair training data over several rounds to train a lightweight adapter for each world.",
     "The work is for people building code-driven world models."
    ],
+   "types": [
+    "world",
+    "video"
+   ],
    "score": 39,
    "seen": "2026-12-16",
    "by": "claude",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4174,9 +4595,15 @@
     "The models handle both voice and video.",
     "They are built to work in real time."
    ],
+   "types": [
+    "omni"
+   ],
    "pc": "cloud",
    "seen": "2026-12-16",
-   "by": "curated"
+   "by": "curated",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "curated:muse-image-2-and-muse-video-2",
@@ -4193,9 +4620,16 @@
     "Video clips can run up to 30 seconds and include sound.",
     "Access is through the API only."
    ],
+   "types": [
+    "image",
+    "video"
+   ],
    "pc": "cloud",
    "seen": "2026-12-16",
-   "by": "curated"
+   "by": "curated",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "curated:tesla-driverless-permit-and-cybercab-pause",
@@ -4213,7 +4647,10 @@
     "Cybercab rides there are paused as a result."
    ],
    "seen": "2026-12-16",
-   "by": "curated"
+   "by": "curated",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "curated:gpt-6-2-cyber-and-gemini-titanium",
@@ -4230,9 +4667,15 @@
     "Both are made for security work.",
     "Only approved groups can use them."
    ],
+   "types": [
+    "llm"
+   ],
    "pc": "cloud",
    "seen": "2026-12-16",
-   "by": "curated"
+   "by": "curated",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "feed:19e31c1d63ba",
@@ -4252,7 +4695,10 @@
     "The intended readers are also unknown, but people who follow Hugging Face may want to check it."
    ],
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "feed:ca51a32a9e00",
@@ -4273,7 +4719,10 @@
     "The post is for engineers who build market data systems."
    ],
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "feed:88c9c7adfbe4",
@@ -4294,7 +4743,10 @@
     "It is for teams that manage coding agents and their add-ons."
    ],
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "feed:63bd0b72cb04",
@@ -4315,7 +4767,10 @@
     "It gives developers starting points for using open models with cameras and robots."
    ],
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "types_checked": true
+   }
   },
   {
    "id": "paper:2612.25628",
@@ -4342,7 +4797,8 @@
    "art": "art/e5a84610daacbd.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4363,6 +4819,9 @@
     "The authors report better tokenizer training and autoregressive image generation, but the summary gives no figures.",
     "It is for people who train image tokenizers or autoregressive image models."
    ],
+   "types": [
+    "image"
+   ],
    "score": 46,
    "hot": true,
    "seen": "2026-12-16",
@@ -4374,7 +4833,8 @@
     "source": "https://arxiv.org/abs/2612.21769"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4406,7 +4866,8 @@
     "source": "https://arxiv.org/abs/2612.11004"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4424,6 +4885,9 @@
     "SmolSwarm-9B is an open model from HuggingFaceSwarms, made with the SmolSwarm recipe.",
     "It is a dense model with 9.4B parameters.",
     "It is trained to work as a teammate in multi-agent swarms."
+   ],
+   "types": [
+    "llm"
    ],
    "size": "9.4B dense",
    "license": "apache-2.0",
@@ -4444,7 +4908,8 @@
     "exact": true,
     "notes": [
      "24 of 32 layers use linear attention or Mamba with a fixed-size state."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "yes",
    "pcnote": "Fits at 8-bit: about 11.3 GB with 32K context.",
@@ -4499,11 +4964,15 @@
     "Its 35B model scored 97.8 on RULER 128K, 95.8 on MRCR v2 256K and 84.2 on IFBench.",
     "It is for teams running repeated post-training, where fixed benchmarks can invite overfitting."
    ],
+   "types": [
+    "llm"
+   ],
    "score": 38,
    "seen": "2026-12-16",
    "by": "claude",
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4533,7 +5002,8 @@
     "source": "https://arxiv.org/abs/2612.23625"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4553,6 +5023,9 @@
     "The mixture-of-experts model has 763B total parameters, with 34.4B active.",
     "DeepSeek says it matches open models several times its size but trails leading proprietary models.",
     "Fewer tool-call round trips can help coding and long-running agents finish sooner."
+   ],
+   "types": [
+    "vlm"
    ],
    "size": "763B MoE, 34.4B active",
    "license": "mit",
@@ -4574,7 +5047,8 @@
     "exact": false,
     "notes": [
      "Compressed or shared KV cache: the KV figure is an upper bound."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "no",
    "pcnote": "About 403 GB even at 4-bit: needs a bigger GPU or several.",
@@ -4615,6 +5089,9 @@
     "The authors report better results on geometric and semantic tasks, but the summary gives no scores.",
     "Teams using panoramic cameras could improve results with no change in inference cost."
    ],
+   "types": [
+    "embedding"
+   ],
    "score": 286,
    "hot": true,
    "seen": "2026-12-16",
@@ -4622,7 +5099,8 @@
    "art": "art/1340b5b96f2bc9.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4654,7 +5132,8 @@
     "source": "https://arxiv.org/abs/2612.21936"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4675,6 +5154,9 @@
     "A study of more than 80 models found the front-end matters most, though unseen generator families remain hard.",
     "It is for teams building audio fraud checks."
    ],
+   "types": [
+    "speech"
+   ],
    "score": 144,
    "hot": true,
    "seen": "2026-12-16",
@@ -4686,7 +5168,8 @@
     "source": "https://arxiv.org/abs/2612.23279"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4707,6 +5190,10 @@
     "The authors say the worlds persist and keep changing, but the summary gives no benchmark numbers.",
     "The Tencent ARC Lab work is for people who study world models and interactive video."
    ],
+   "types": [
+    "world",
+    "video"
+   ],
    "score": 76,
    "hot": true,
    "seen": "2026-12-16",
@@ -4714,7 +5201,8 @@
    "art": "art/0432ef233e7f34.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4735,6 +5223,9 @@
     "Across groups of tests from 22 benchmarks, it averages 80.18, 59.71 and 61.56.",
     "It is for people working on general and scientific image-and-text tasks."
    ],
+   "types": [
+    "vlm"
+   ],
    "score": 40,
    "hot": true,
    "seen": "2026-12-16",
@@ -4742,7 +5233,75 @@
    "art": "art/5ec477d6cad1d3.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
+   }
+  },
+  {
+   "id": "hf:Maincode/Matilda-Quokka-1-40B",
+   "kind": "model",
+   "date": "2026-12-14",
+   "title": "Matilda Quokka 1 40B",
+   "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+   "org": "Maincode",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "An open-weights 40B reasoning model from Maincode that reads images and text. It was built by joining pretrained layers from two Qwen 27B models instead of pretraining from scratch.",
+   "body": "Maincode released Matilda Quokka 1, a dense open-weights reasoning model with 96 layers and 39.1B parameters, plus a 0.46B image tower. It joins the front layers of one Qwen 27B model to the rear layers of another through a new Relay layer, then trains the result as one model.\n\nThe base model took about 8,800 GPU-hours on AMD Instinct MI355X. Maincode estimates that is 240 to 580 times less than pretraining the same design from scratch.\n\nIn Maincode's own tests, it averaged 88.1 over 24 benchmarks, the highest of thirteen open-weights models. It scored 73.8% on SWE-bench Verified, 71.2% on Terminal-Bench 2.1 and 62.9% on SWE-bench Pro. It is aimed at maths, code and agent work.",
+   "why": "It suggests teams can build a larger model from existing open weights with far less compute than pretraining, though the scores are the maker's own.",
+   "points": [
+    "Maincode joined layers from two Qwen 27B models with a new Relay layer, then trained them as one.",
+    "The base model took about 8,800 GPU-hours on AMD Instinct MI355X.",
+    "Maincode reports 73.8% on SWE-bench Verified and 71.2% on Terminal-Bench 2.1 in its own tests.",
+    "It suits engineers who want open weights for maths, coding and agent tasks."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "40B dense",
+   "license": "apache-2.0",
+   "score": 480.0,
+   "fit": {
+    "params_b": 39.98,
+    "active_b": 39.98,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 74.48,
+     "q8": 39.57,
+     "q4": 20.95
+    },
+    "kv_per_token_bytes": 98304,
+    "kv_window_bytes": 0,
+    "max_context": 262144,
+    "native_gb": 74.5,
+    "exact": true,
+    "notes": [
+     "72 of 96 layers use linear attention or Mamba with a fixed-size state."
+    ],
+    "work_gb": 0.0
+   },
+   "pc": "tight",
+   "pcnote": "About 24.9 GB at 4-bit, 9.4 GB over your VRAM. Runs with layers in RAM; slow since 40.0B of 40.0B are active.",
+   "seen": "2026-12-23",
+   "by": "claude",
+   "extra": {
+    "pipeline_tag": "image-text-to-text",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "quokka",
+     "image-text-to-text",
+     "retrofit-transformer",
+     "reasoning",
+     "multimodal",
+     "vision",
+     "custom_code",
+     "conversational",
+     "license:apache-2.0",
+     "region:us"
+    ],
+    "downloads": 4701,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -4763,6 +5322,9 @@
     "The authors suggest large-scale pretraining on visual reasoning tasks is needed instead.",
     "It warns people training video models that gains on familiar tasks may not extend to new ones."
    ],
+   "types": [
+    "video"
+   ],
    "score": 61,
    "hot": true,
    "seen": "2026-12-16",
@@ -4770,7 +5332,8 @@
    "art": "art/c33c5107bccd18.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4790,10 +5353,38 @@
     "ACE-Music says it scored highest for song quality and prompt adherence among open-weight models it compared.",
     "It streams whole songs on a user's own machine faster than they play."
    ],
+   "types": [
+    "audio"
+   ],
+   "size": "13.2B parameters",
    "license": "ace-music-v1-flash-community-license",
    "score": 1385.0,
    "hot": true,
    "top": true,
+   "fit": {
+    "params_b": 13.24,
+    "active_b": 13.24,
+    "param_source": "file size",
+    "weights_gb": {
+     "fp16": 24.67,
+     "q8": 13.1,
+     "q4": 6.94
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 24.7,
+    "exact": false,
+    "notes": [
+     "No language-model config found, so only the weights are counted.",
+     "Parameter count taken from the file size.",
+     "Size taken from the weight files, assuming 16-bit weights.",
+     "Rough estimate: audio models also need working memory for the output, so about 1.0 GB is added. Real use depends on resolution, length and settings."
+    ],
+    "work_gb": 1.0
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 8-bit: about 15.1 GB with 32K context.",
    "seen": "2026-12-23",
    "art": "art/efcab5d99d5c5b.webp",
    "extra": {
@@ -4832,7 +5423,8 @@
     ],
     "downloads": 13505,
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "fit_checked": "2026-12-23"
    }
   },
   {
@@ -4860,7 +5452,8 @@
    "art": "art/5a2fecc075e4f7.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4881,8 +5474,36 @@
     "Users can generate the asset from the first video frame or bring a GLB or PLY file.",
     "It is for 3D animation work and needs an NVIDIA GPU and PyTorch."
    ],
+   "types": [
+    "3d"
+   ],
+   "size": "7.3B parameters",
    "license": "fair-noncommercial-research-license",
    "score": 206.0,
+   "fit": {
+    "params_b": 7.28,
+    "active_b": 7.28,
+    "param_source": "file size",
+    "weights_gb": {
+     "fp16": 13.56,
+     "q8": 7.2,
+     "q4": 3.81
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 13.6,
+    "exact": false,
+    "notes": [
+     "No language-model config found, so only the weights are counted.",
+     "Parameter count taken from the file size.",
+     "Size taken from the weight files, assuming 16-bit weights.",
+     "Rough estimate: 3D models also need working memory for the output, so about 2.0 GB is added. Real use depends on resolution, length and settings."
+    ],
+    "work_gb": 2.0
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 8-bit: about 10.2 GB with 32K context.",
    "seen": "2026-12-23",
    "by": "claude",
    "extra": {
@@ -4902,7 +5523,8 @@
      "region:us"
     ],
     "downloads": 819,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "fit_checked": "2026-12-23"
    }
   },
   {
@@ -4922,6 +5544,9 @@
     "Grounded answer accuracy rose 7.6 points on NExT-GQA and 7.2 on ReXTime over the base model.",
     "It is relevant to people building video models whose answers need to be checked."
    ],
+   "types": [
+    "vlm"
+   ],
    "score": 10,
    "seen": "2026-12-23",
    "image": {
@@ -4931,7 +5556,8 @@
     "source": "https://arxiv.org/abs/2612.16076"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -4951,6 +5577,9 @@
     "The mixture-of-experts model is listed at 56.8B in size, with 3B active.",
     "Three of every four layers use linear attention, supporting a native context of about 1M tokens.",
     "Its small KV cache cuts the memory cost of long context, which matters most on consumer GPUs."
+   ],
+   "types": [
+    "vlm"
    ],
    "size": "56.8B MoE, 3B active",
    "license": "apache-2.0",
@@ -4973,7 +5602,8 @@
     "notes": [
      "30 of 40 layers use linear attention or Mamba with a fixed-size state.",
      "Has n-gram embedding tables: the parameter count includes large lookup tables."
-    ]
+    ],
+    "work_gb": 0.0
    },
    "pc": "tight",
    "pcnote": "About 31.4 GB at 4-bit, 15.9 GB over your VRAM. Runs with layers in RAM; still usable since 3.0B of 56.8B are active.",
@@ -5009,6 +5639,9 @@
     "The summary gives no figures for the gains.",
     "Vision-language model builders should check input resolution before adding image-based reasoning steps."
    ],
+   "types": [
+    "vlm"
+   ],
    "score": 154,
    "hot": true,
    "seen": "2026-12-16",
@@ -5020,7 +5653,8 @@
     "source": "https://arxiv.org/abs/2612.12272"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -5040,6 +5674,9 @@
     "Putting the predicted focus first can reduce dialogue turns and improve task completion; no figures are given.",
     "The work is relevant to people designing chat assistants."
    ],
+   "types": [
+    "llm"
+   ],
    "score": 110,
    "hot": true,
    "seen": "2026-12-16",
@@ -5047,7 +5684,8 @@
    "art": "art/2d31c51f1edbd8.webp",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23"
+    "art_ok": "2026-12-23",
+    "types_checked": true
    }
   },
   {
@@ -5079,7 +5717,8 @@
     "source": "https://arxiv.org/abs/2612.10994"
    },
    "extra": {
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "types_checked": true
    }
   }
  ]
