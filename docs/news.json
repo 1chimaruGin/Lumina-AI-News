@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T14:15+09:00",
+ "updated": "2026-12-23T15:27+09:00",
  "generator": {
   "name": "lumina-ai-news",
-  "summarizer": "rules"
+  "summarizer": "claude"
  },
  "hardware": {
   "gpu": "rtx-5070-ti",
@@ -340,9 +340,9 @@
    "type": "daily",
    "date": "2026-12-23",
    "period": "Dec 23",
-   "lead": "28 new items. The most talked about: ACE-Music-V1-Flash, Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality, NemoChonk-Flash-422B-A24B-Preview.",
-   "trend": "Busiest areas: research (7), other news (6), image, video and voice (4). Runs on your GPU: Relic-Y2K-20B-Chat, caramel-2, SmolSwarm-9B.",
-   "focus": "Worth a look: Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges, RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories, Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents."
+   "lead": "OpenAI introduced GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering with early access through Daybreak Red, on a day when it also posted updates on safety cases, finance tools and physics research.",
+   "trend": "Several new benchmarks test agents on longer, practical work: rebuilding GUI applications, running quantum lab workflows and discovering altered scientific laws in simulated 3D labs. Another thread is efficiency, with work on looped language models, KV cache reuse and faster drafting on laptops and phones, alongside open model releases from Mistral, Prime Intellect and others.",
+   "focus": "Datum is the most relevant item: it fine-tunes robot-use agents without human demonstrations or a stronger teacher model. Also worth a look are SyncStream for synchronised two-view video streaming, Video-CER for training video models to point to supporting segments using only question-answer labels, and a survey of spatial intelligence."
   }
  ],
  "items": [
@@ -383,6 +383,21 @@
    "area": "research",
    "what": "Increasing recurrent computation in looped large language models improves confidence calibration and discrimination more cost-effectively than extending explicit reasoning, although overconfidence remains.",
    "score": 12,
+   "seen": "2026-12-23"
+  },
+  {
+   "id": "paper:2612.37602",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "url": "https://huggingface.co/papers/2612.37602",
+   "org": "Yale NLP Lab",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A benchmark that tests whether AI agents can discover new scientific laws by running their own experiments in simulated 3D labs where some real-world laws have been changed.",
+   "body": "AlienLab has 116 ray-traced 3D laboratories based on university-level experiments in physics, chemistry, biology and earth science. Each has three instances, for 348 in total. Every instance replaces one to three real laws with made-up ones the agent has not seen.\n\nAgents operate the instruments and read results from images. A law counts as grounded only if the agent's hypothesis predicts held-out tests and its own experiments support it. To complete an instance, the agent must ground every changed law and claim no false changes.\n\nThe authors tested 20 models. GPT-6.3-Astra completes 80.2% of instances. They report a significant gap between it and the best open-weight model, DeepSeek-V4.1-Flash-1214.",
+   "why": "It checks whether an agent's own experiments support its claims, which helps separate real discovery from recall of known facts.",
+   "score": 11,
    "seen": "2026-12-23"
   },
   {
@@ -774,8 +789,8 @@
    "src": "OpenAI",
    "area": "frontier",
    "what": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "seen": "2026-12-23",
-   "pc": "cloud"
+   "pc": "cloud",
+   "seen": "2026-12-23"
   },
   {
    "id": "paper:2612.33656",
@@ -788,6 +803,21 @@
    "what": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
    "score": 78,
    "hot": true,
+   "seen": "2026-12-23"
+  },
+  {
+   "id": "paper:2612.33075",
+   "kind": "paper",
+   "date": "2026-12-20",
+   "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+   "url": "https://huggingface.co/papers/2612.33075",
+   "org": "LongCat",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on RSI-Kernel, a system that uses two-loop policy learning guided by evidence to improve AI accelerator kernels and the optimizers that come after it.",
+   "body": "RSI-Kernel uses a two-loop, evidence-guided policy learning method. It aims to improve two things: the kernels that run on AI accelerators, and the successor optimizers that do the improving.\n\nThe paper reports gains on quantized matrix multiplication, fused operators and attention kernels. The source text gives no figures for these gains.\n\nIt is relevant to engineers who work on accelerator kernels and to researchers studying self-improving systems.",
+   "why": "It looks at self-improvement through a concrete engineering task, tuning the low-level code that AI models run on.",
+   "score": 10,
    "seen": "2026-12-23"
   },
   {
@@ -1477,6 +1507,7 @@
    "license": "ace-music-v1-flash-community-license",
    "score": 1385.0,
    "hot": true,
+   "top": true,
    "seen": "2026-12-23",
    "extra": {
     "pipeline_tag": "text-to-audio",
@@ -1547,6 +1578,20 @@
     ],
     "downloads": 819
    }
+  },
+  {
+   "id": "paper:2612.16076",
+   "kind": "paper",
+   "date": "2026-12-10",
+   "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+   "url": "https://huggingface.co/papers/2612.16076",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A reinforcement learning framework that trains video question answering models to point to the video segments supporting their answers, using only question-answer labels.",
+   "body": "Video question answering models often give correct answers without showing where in the video the support is. Training them to do so usually needs time annotations, which are expensive, noisy and hard to scale.\n\nVideo-CER trains with GRPO. The model cites time segments with its answer, and a frozen scorer gives two rewards. One favors segments that support the answer on their own. The other favors segments whose removal weakens support for the answer.\n\nOver the base model, grounded answer accuracy rises by 7.6 points on NExT-GQA and 7.2 points on ReXTime. The work is relevant to people building video models whose answers need to be checked.",
+   "why": "Teams could train video models to cite their evidence without paying for time-stamped labels.",
+   "score": 10,
+   "seen": "2026-12-23"
   },
   {
    "id": "hf:Qwen/Qwen4-35B-A3B",
