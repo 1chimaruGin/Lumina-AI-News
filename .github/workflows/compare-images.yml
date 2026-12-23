@@ -1,0 +1,28 @@
+name: Compare image models
+# One-off quality test of the xAI Grok image models on a few stories. Does not change the site.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Story ids, separated by spaces"
+        required: true
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/compare_image_models.py $IDS
+        env:
+          IDS: ${{ inputs.ids }}
+          GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compare
+          path: compare/
+          retention-days: 7
