@@ -25,6 +25,7 @@ class HeuristicSummarizer:
                 parts = [x for x in sentences(it.text)[:6] if x not in it.what]
                 it.body = " ".join(parts[:4])
             it.hot = it.hot or is_hot(it)
+            it.by = it.by or "rules"
 
     def digest(self, items: list[Item], kind: str, period: str, focus: str) -> dict:
         if not items:

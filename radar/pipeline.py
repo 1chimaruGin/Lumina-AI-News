@@ -17,14 +17,16 @@ log = logging.getLogger(__name__)
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 
 
-def collect(cfg: Config, fetcher: Fetcher, now: datetime) -> list[Item]:
+def collect(cfg: Config, fetcher: Fetcher, now: datetime, backfill_days: int = 0) -> list[Item]:
+    """Gather fresh items. ``backfill_days`` widens every source's look-back window to that many days."""
     items: list[Item] = []
+    window = max(3, backfill_days)
     m = cfg.hf_models
     if m.get("enabled", True):
         items += hf_models.collect(
             fetcher,
             limit=int(m.get("limit", 40)),
-            new_days=int(m.get("new_days", 14)),
+            new_days=max(int(m.get("new_days", 14)), backfill_days),
             min_likes=int(m.get("min_likes", 50)),
             include_derivatives=bool(m.get("include_derivatives", False)),
             settings=cfg.fit_settings,
@@ -32,12 +34,17 @@ def collect(cfg: Config, fetcher: Fetcher, now: datetime) -> list[Item]:
         )
     p = cfg.hf_papers
     if p.get("enabled", True):
-        items += hf_papers.collect(fetcher, min_upvotes=int(p.get("min_upvotes", 10)))
+        days = None
+        if backfill_days:
+            days = [(now - timedelta(days=n)).date().isoformat() for n in range(backfill_days, 0, -1)]
+        items += hf_papers.collect(fetcher, min_upvotes=int(p.get("min_upvotes", 10)), days=days)
     a = cfg.arxiv
     if a.get("enabled") and a.get("query"):
-        items += arxiv.collect(fetcher, query=a["query"], max_results=int(a.get("max_results", 25)), now=now)
+        items += arxiv.collect(
+            fetcher, query=a["query"], max_results=int(a.get("max_results", 25)), new_days=window, now=now
+        )
     if cfg.feeds_enabled and cfg.feeds:
-        items += feeds.collect(fetcher, cfg.feeds, now=now)
+        items += feeds.collect(fetcher, cfg.feeds, new_days=window, now=now)
     return items
 
 
@@ -48,50 +55,90 @@ def _period(start: date, end: date) -> str:
 
 
 def update_digests(
-    digests: list[dict], items: list[Item], today: date, cfg: Config, summarizer: Summarizer, changed: bool
+    digests: list[dict],
+    items: list[Item],
+    today: date,
+    cfg: Config,
+    summarizer: Summarizer,
+    changed: bool,
+    backfill_days: int = 0,
 ) -> list[dict]:
-    def have(kind: str) -> bool:
-        return any(d.get("type") == kind and d.get("date") == today.isoformat() for d in digests)
-
     out = list(digests)
-    if changed or not have("daily"):
+
+    def have(kind: str) -> bool:
+        return any(d.get("type") == kind and d.get("date") == today.isoformat() for d in out)
+
+    by = getattr(summarizer, "name", "rules")
+    for n in range(
+        backfill_days, -1 if backfill_days else 0, -1
+    ):  # rewrite this week's briefings from the backfilled items
+        day = today - timedelta(days=n)
+        day_items = [i for i in items if (i.seen or i.date) == day.isoformat()]
+        if not day_items:
+            continue
+        period = f"{day:%b} {day.day}"
+        d = summarizer.digest(day_items, "daily", period, cfg.focus)
+        out = [x for x in out if not (x.get("type") == "daily" and x.get("date") == day.isoformat())]
+        out.append({"type": "daily", "date": day.isoformat(), "period": period, "by": by, **d})
+    if backfill_days:  # and this week's briefing, so the front page has one written from the full week
+        start = today - timedelta(days=7)
+        week_items = [i for i in items if (i.seen or i.date) > start.isoformat()]
+        period = _period(start, today)
+        d = summarizer.digest(week_items, "weekly", period, cfg.focus)
+        out = [x for x in out if not (x.get("type") == "weekly" and x.get("date") > start.isoformat())]
+        out.append({"type": "weekly", "date": today.isoformat(), "period": period, "by": by, **d})
+    if (changed and not backfill_days) or not have("daily"):
         day_items = [i for i in items if (i.seen or i.date) == today.isoformat()]
         d = summarizer.digest(day_items, "daily", f"{today:%b} {today.day}", cfg.focus)
         out = [x for x in out if not (x.get("type") == "daily" and x.get("date") == today.isoformat())]
-        out.append({"type": "daily", "date": today.isoformat(), "period": f"{today:%b} {today.day}", **d})
-    if WEEKDAYS[today.weekday()] == cfg.weekly_day.lower() and (changed or not have("weekly")):
+        out.append({"type": "daily", "date": today.isoformat(), "period": f"{today:%b} {today.day}", "by": by, **d})
+    if WEEKDAYS[today.weekday()] == cfg.weekly_day.lower() and ((changed and not backfill_days) or not have("weekly")):
         start = today - timedelta(days=7)
         week_items = [i for i in items if (i.seen or i.date) > start.isoformat()]
         period = _period(start, today)
         d = summarizer.digest(week_items, "weekly", period, cfg.focus)
         out = [x for x in out if not (x.get("type") == "weekly" and x.get("date") == today.isoformat())]
-        out.append({"type": "weekly", "date": today.isoformat(), "period": period, **d})
+        out.append({"type": "weekly", "date": today.isoformat(), "period": period, "by": by, **d})
     daily = sorted((x for x in out if x.get("type") == "daily"), key=lambda x: x["date"], reverse=True)[:14]
     weekly = sorted((x for x in out if x.get("type") == "weekly"), key=lambda x: x["date"], reverse=True)[:8]
     return weekly + daily
 
 
 def run(
-    cfg: Config, fetcher: Fetcher, summarizer: Summarizer, now: datetime | None = None, dry_run: bool = False
+    cfg: Config,
+    fetcher: Fetcher,
+    summarizer: Summarizer,
+    now: datetime | None = None,
+    dry_run: bool = False,
+    backfill_days: int = 0,
 ) -> dict:
+    """``backfill_days``: look back that far, date new finds by their own release day, and rewrite
+    rule-written summaries with the LLM where the source still has the text."""
     now = now or datetime.now(UTC)
     today = now.astimezone(ZoneInfo(cfg.timezone)).date()
     doc = store.load(cfg.output)
     existing = [Item.from_json(d) for d in doc["items"]]
 
-    fresh = collect(cfg, fetcher, now)
+    fresh = collect(cfg, fetcher, now, backfill_days)
     items, added = store.merge(existing, fresh)
     log.info("Collected %d, new %d", len(fresh), len(added))
+    earliest = (today - timedelta(days=backfill_days)).isoformat()
     for it in added:
-        it.seen = today.isoformat()
-    if added:
-        summarizer.summarize(added, cfg.focus)
+        it.seen = min(today.isoformat(), max(it.date, earliest)) if backfill_days else today.isoformat()
+    redo: list[Item] = []
+    if backfill_days and getattr(summarizer, "name", "") == "claude":
+        redo = store.refresh_rule_written(items, fresh)
+        log.info("Rewriting %d rule-written summaries", len(redo))
+    if added or redo:
+        summarizer.summarize(added + redo, cfg.focus)
     settings = cfg.fit_settings
     for it in items:
         store.apply_fit(it, cfg.gpu, settings)
     items = store.prune(items, today, cfg.keep_days, cfg.max_items)
     store.pick_top(items, today)
-    digests = update_digests(doc.get("digests", []), items, today, cfg, summarizer, changed=bool(added))
+    digests = update_digests(
+        doc.get("digests", []), items, today, cfg, summarizer, changed=bool(added), backfill_days=backfill_days
+    )
     out = store.build(
         items,
         digests,

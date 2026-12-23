@@ -13,9 +13,22 @@ log = logging.getLogger(__name__)
 URL = "https://huggingface.co/api/daily_papers?limit={limit}"
 
 
-def collect(fetcher: Fetcher, *, limit: int = 50, min_upvotes: int = 10) -> list[Item]:
+def collect(
+    fetcher: Fetcher, *, limit: int = 50, min_upvotes: int = 10, days: list[str] | None = None, per_day: int = 6
+) -> list[Item]:
+    """Today's list, or with ``days`` (YYYY-MM-DD) the top ``per_day`` papers of each of those days."""
+    if not days:
+        return _collect_url(fetcher, URL.format(limit=limit), min_upvotes)
+    out: list[Item] = []
+    for day in days:
+        got = _collect_url(fetcher, URL.format(limit=limit) + f"&date={day}", min_upvotes)
+        out += sorted(got, key=lambda i: i.score, reverse=True)[:per_day]
+    return out
+
+
+def _collect_url(fetcher: Fetcher, url: str, min_upvotes: int) -> list[Item]:
     try:
-        rows = fetcher.json(URL.format(limit=limit))
+        rows = fetcher.json(url)
     except (HttpError, ValueError) as e:
         log.warning("Daily papers failed: %s", e)
         return []

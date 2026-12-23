@@ -60,6 +60,22 @@ def merge(existing: list[Item], new: list[Item]) -> tuple[list[Item], list[Item]
     return existing + added, added
 
 
+def refresh_rule_written(items: list[Item], fresh: list[Item]) -> list[Item]:
+    """Items whose summary came from the rules and whose source text was fetched again this run.
+
+    Their text is put back (it is never stored) and the rule-written fields are cleared, so the LLM
+    writes them from scratch. Curated and LLM-written items are left alone.
+    """
+    texts = {f.id: f.text for f in fresh if f.text}
+    out = []
+    for it in items:
+        if it.by in ("claude", "curated") or it.id.startswith("curated:") or it.id not in texts:
+            continue
+        it.text, it.what, it.body, it.why, it.by = texts[it.id], "", "", "", ""
+        out.append(it)
+    return out
+
+
 def prune(items: list[Item], today: date, keep_days: int, max_items: int) -> list[Item]:
     cutoff = (today - timedelta(days=keep_days)).isoformat()
     kept = [i for i in items if i.date >= cutoff]

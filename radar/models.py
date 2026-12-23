@@ -40,6 +40,7 @@ class Item:
     pc: str = ""  # verdict for the configured GPU: yes | tight | no | cloud
     pcnote: str = ""
     seen: str = ""  # YYYY-MM-DD the radar first collected it (digests use this)
+    by: str = ""  # who wrote the summary: claude | rules | curated
     extra: dict[str, Any] = field(default_factory=dict)
 
     def to_json(self) -> dict[str, Any]:

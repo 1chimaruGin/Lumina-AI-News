@@ -120,6 +120,8 @@ class AnthropicSummarizer:
             return None
 
     def summarize(self, items: list[Item], focus: str) -> None:
+        for it in items:
+            it.by = ""  # the fallback below marks "rules"; Claude overwrites it when it answers
         self.fallback.summarize(items, focus)  # sensible defaults first
         system = SYSTEM.format(areas=", ".join(AREAS))
         for start in range(0, len(items), BATCH):
@@ -150,6 +152,7 @@ class AnthropicSummarizer:
                 it.body = (row.get("body") or it.body)[:1500]
                 it.why = (row.get("why") or it.why)[:300]
                 it.hot = bool(row.get("hot")) or it.hot
+                it.by = "claude"
 
     def digest(self, items: list[Item], kind: str, period: str, focus: str) -> dict:
         if not items:

@@ -100,3 +100,58 @@ def test_legacy_items_keep_their_static_tags(tmp_path, fixtures_dir, now):
     run(cfg, FixtureFetcher(fixtures_dir), HeuristicSummarizer(), now=now)
     doc = json.loads((tmp_path / "news.json").read_text())
     assert next(i for i in doc["items"] if i["id"] == "legacy:1")["pc"] == "cloud"
+
+
+class FakeClaude(HeuristicSummarizer):
+    name = "claude"
+
+    def __init__(self):
+        super().__init__()
+        self.seen = []
+
+    def summarize(self, items, focus):
+        self.seen += [i.id for i in items]
+        for it in items:
+            it.what, it.by = f"Claude wrote this for {it.title}.", "claude"
+        super().summarize(items, focus)
+
+    def digest(self, items, kind, period, focus):
+        return {"lead": f"Claude {kind} for {period}", "trend": "", "focus": ""}
+
+
+def test_backfill_rewrites_rule_summaries_and_past_briefings(tmp_path, fixtures_dir, now):
+    cfg = make_cfg(tmp_path)
+    run(cfg, FixtureFetcher(fixtures_dir), HeuristicSummarizer(), now=now)
+    doc = json.loads((tmp_path / "news.json").read_text())
+    assert all(i.get("by") == "rules" for i in doc["items"])
+    doc["items"].append(
+        {
+            "id": "curated:x",
+            "kind": "post",
+            "date": doc["items"][0]["date"],
+            "title": "X",
+            "what": "Hand-written.",
+            "area": "other",
+            "by": "curated",
+        }
+    )
+    (tmp_path / "news.json").write_text(json.dumps(doc))
+
+    s = FakeClaude()
+    run(cfg, FixtureFetcher(fixtures_dir), s, now=now + timedelta(hours=1), backfill_days=7)
+    doc = json.loads((tmp_path / "news.json").read_text())
+    by = {i["id"]: i for i in doc["items"]}
+    papers = [i for i in doc["items"] if i["kind"] == "paper"]
+    assert papers and all(p["by"] == "claude" and p["what"].startswith("Claude wrote") for p in papers)
+    assert by["curated:x"]["what"] == "Hand-written." and "curated:x" not in s.seen
+    weekly = [d for d in doc["digests"] if d["type"] == "weekly"]
+    assert len(weekly) == 1 and weekly[0]["lead"].startswith("Claude weekly") and weekly[0]["by"] == "claude"
+    assert all(d["lead"].startswith("Claude daily") for d in doc["digests"] if d["type"] == "daily")
+
+
+def test_backfill_needs_claude_to_rewrite(tmp_path, fixtures_dir, now):
+    cfg = make_cfg(tmp_path)
+    run(cfg, FixtureFetcher(fixtures_dir), HeuristicSummarizer(), now=now)
+    s = CountingSummarizer()
+    run(cfg, FixtureFetcher(fixtures_dir), s, now=now + timedelta(hours=1), backfill_days=7)
+    assert s.seen == []  # without an LLM there is nothing better to write

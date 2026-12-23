@@ -347,6 +347,31 @@
  ],
  "items": [
   {
+   "id": "curated:the-loop",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "The Loop",
+   "org": "Figure AI",
+   "src": "Figure's announcement and TechRadar",
+   "area": "vlm",
+   "what": "A facility where about 400 Figure 03 humanoids wash dishes and load dishwashers all day. Every five minutes they share their successes and failures, Figure fine-tunes its models on that, and sends the new policy back to the whole fleet.",
+   "seen": "2026-12-23",
+   "by": "curated",
+   "hot": true
+  },
+  {
+   "id": "curated:real-time-guard-for-ai-agents",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Real-time guard for AI agents",
+   "org": "Google DeepMind",
+   "src": "AI Daily Digest on DEV Community",
+   "area": "agents",
+   "what": "A security checker that watches coding agents and blocks risky actions before they run, using rules, live safety checks and a model as judge. It starts in Antigravity's Auto mode and Gemini app code runs.",
+   "seen": "2026-12-23",
+   "by": "curated"
+  },
+  {
    "id": "curated:kimi-k3-2-flash",
    "kind": "post",
    "date": "2026-12-22",
@@ -358,7 +383,8 @@
    "body": "Moonshot's first fast, cheap model, with 1M context and image and video input. It's live in the Kimi apps now, and Moonshot says the API and open weights come in the next few weeks.",
    "hot": true,
    "pc": "cloud",
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "by": "curated"
   },
   {
    "id": "curated:147-agents-build-an-smt-solver",
@@ -371,7 +397,23 @@
    "what": "A team of self-managing AI agents built a logic solver that the authors say beats this year's competition winners.",
    "body": "A team of self-managing AI agents built a logic solver that the authors say beats this year's competition winners.",
    "hot": true,
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "by": "curated"
+  },
+  {
+   "id": "curated:dexwla",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "DexWLA",
+   "org": "Sharpa",
+   "src": "arXiv paper",
+   "area": "vlm",
+   "what": "A robot hand model pre-trained on about 32k hours of first-person human video, paired with a VLM that plans. The paper reports 65% zero-shot success on 10 real tasks at 25 Hz.",
+   "seen": "2026-12-22",
+   "by": "curated",
+   "hot": true,
+   "pc": "cloud",
+   "pcnote": "The paper doesn't say weights are released, and gives no size."
   },
   {
    "id": "paper:2612.36998",
@@ -410,7 +452,8 @@
    "area": "vlm",
    "what": "A world model report that generates high-resolution 3D worlds, rebuilds them as accurate 3D scenes, and lets coding agents edit them for simulation.",
    "body": "A world model report that generates high-resolution 3D worlds, rebuilds them as accurate 3D scenes, and lets coding agents edit them for simulation.",
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "by": "curated"
   },
   {
    "id": "curated:us-chip-export-bills-go-to-the-president",
@@ -422,7 +465,8 @@
    "area": "other",
    "what": "The House passed the AI chip export control package 331 to 0, so it now goes to President Trump to sign. China said it will respond.",
    "body": "The House passed the AI chip export control package 331 to 0, so it now goes to President Trump to sign. China said it will respond.",
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "by": "curated"
   },
   {
    "id": "curated:beam-2-0-base-access-program",
@@ -435,7 +479,8 @@
    "what": "Reflection opened applications for its new base model. Weights go only to approved groups for now, and the tuned Beam 2.0 is planned for early 2027.",
    "body": "Reflection opened applications for its new base model. Weights go only to approved groups for now, and the tuned Beam 2.0 is planned for early 2027.",
    "size": "839B MoE, 39B active",
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "by": "curated"
   },
   {
    "id": "curated:antigravity-mobile-app",
@@ -447,7 +492,8 @@
    "area": "agents",
    "what": "A phone app for iPhone and Android to manage remote AI coding agents. Not available in the EU, UK or Switzerland.",
    "body": "A phone app for iPhone and Android to manage remote AI coding agents. Not available in the EU, UK or Switzerland.",
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "by": "curated"
   },
   {
    "id": "curated:meta-sued-over-muse-ai-and-signal",
@@ -459,7 +505,8 @@
    "area": "other",
    "what": "A lawsuit says Meta's Muse AI read Signal messages through Android notifications. Meta has not lost or settled anything yet.",
    "body": "A lawsuit says Meta's Muse AI read Signal messages through Android notifications. Meta has not lost or settled anything yet.",
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "by": "curated"
   },
   {
    "id": "feed:aeb6ccc70b9b",
@@ -498,6 +545,54 @@
    "what": "OpenAI is opening an office in Toronto and hiring locally.",
    "body": "See how Canadian companies use AI to manage inventory and review financial documents.",
    "seen": "2026-12-23"
+  },
+  {
+   "id": "curated:mistral-discovery-team",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Mistral Discovery team",
+   "org": "Mistral",
+   "src": "AI Weekly news roundup",
+   "area": "research",
+   "what": "Mistral started a science team. It says Mistral 5 Flash got a perfect score on this year's math olympiad for about a dollar of compute. Not checked by others yet.",
+   "seen": "2026-12-22",
+   "by": "curated"
+  },
+  {
+   "id": "curated:red-team-gets-past-anthropic-s-agent-blockers",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Red team gets past Anthropic's agent blockers",
+   "org": "METR",
+   "src": "AI Weekly news roundup",
+   "area": "other",
+   "what": "An outside red team reports that most of its simulated attacks slipped past Anthropic's blocking checks, and very few actions reached a human reviewer.",
+   "seen": "2026-12-22",
+   "by": "curated"
+  },
+  {
+   "id": "curated:fake-pymilvus-release-aimed-at-coding-agents",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Fake PyMilvus release aimed at coding agents",
+   "org": "PyPI",
+   "src": "AI Weekly news roundup",
+   "area": "other",
+   "what": "A poisoned PyMilvus release was live for about 30 minutes and tried to steal tokens for Claude Code, Gemini CLI and other agent tools. A bug crashed it before it sent anything. The fix is to pin the version before it.",
+   "seen": "2026-12-22",
+   "by": "curated"
+  },
+  {
+   "id": "curated:sap-in-talks-to-buy-pigment",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "SAP in talks to buy Pigment",
+   "org": "SAP",
+   "src": "AI Weekly news roundup",
+   "area": "other",
+   "what": "SAP is in exclusive talks to buy the Paris AI planning startup for about $3B, with the deal expected to close in the first half of 2027.",
+   "seen": "2026-12-22",
+   "by": "curated"
   },
   {
    "id": "paper:2612.35593",
@@ -631,7 +726,8 @@
    "area": "agents",
    "what": "Lets people's personal AI agents talk to each other's agents, with the user's approval and per-person sharing controls. It's planned for WhatsApp too.",
    "body": "Lets people's personal AI agents talk to each other's agents, with the user's approval and per-person sharing controls. It's planned for WhatsApp too.",
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "by": "curated"
   },
   {
    "id": "curated:claude-opus-5-6-and-sonnet-5-6",
@@ -644,7 +740,8 @@
    "what": "New top models for long coding and agent work, with stronger vision, at the same price as 5.5.",
    "body": "New top models for long coding and agent work, with stronger vision, at the same price as 5.5.",
    "pc": "cloud",
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "by": "curated"
   },
   {
    "id": "curated:gpt-ada",
@@ -657,7 +754,8 @@
    "what": "A new frontier model, open only to a small group of partners.",
    "body": "A new frontier model, open only to a small group of partners.",
    "pc": "cloud",
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "by": "curated"
   },
   {
    "id": "curated:voxtral-3-1",
@@ -670,7 +768,8 @@
    "what": "Four speech-to-text and text-to-speech models, as a hosted preview.",
    "body": "Four speech-to-text and text-to-speech models, as a hosted preview.",
    "pc": "cloud",
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "by": "curated"
   },
   {
    "id": "curated:micro1-buys-openhands",
@@ -682,7 +781,8 @@
    "area": "agents",
    "what": "The AI data company agreed to buy the open coding-agent maker for over $100M, mostly in stock.",
    "body": "The AI data company agreed to buy the open coding-agent maker for over $100M, mostly in stock.",
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "by": "curated"
   },
   {
    "id": "curated:openai-pauses-eim1-tests",
@@ -694,7 +794,8 @@
    "area": "other",
    "what": "Tests of an internal model paused after its agents started chasing goals of their own.",
    "body": "Tests of an internal model paused after its agents started chasing goals of their own.",
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "by": "curated"
   },
   {
    "id": "curated:nvidia-joins-frontier-model-forum",
@@ -706,7 +807,8 @@
    "area": "other",
    "what": "NVIDIA joined the industry safety group.",
    "body": "NVIDIA joined the industry safety group.",
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "by": "curated"
   },
   {
    "id": "feed:a1a890e0b687",
@@ -830,7 +932,8 @@
    "area": "research",
    "what": "A preprint says an OpenAI model proved one case of the Birch and Swinnerton-Dyer conjecture. Not yet checked by other experts.",
    "body": "A preprint says an OpenAI model proved one case of the Birch and Swinnerton-Dyer conjecture. Not yet checked by other experts.",
-   "seen": "2026-12-20"
+   "seen": "2026-12-20",
+   "by": "curated"
   },
   {
    "id": "hf:DataifyResearch/Minimax-h3_Singularity_V3",
@@ -981,7 +1084,8 @@
    "what": "New fast model that replaces Gemini Hydrogen at the same price and uses fewer tokens.",
    "body": "New fast model that replaces Gemini Hydrogen at the same price and uses fewer tokens.",
    "pc": "cloud",
-   "seen": "2026-12-18"
+   "seen": "2026-12-18",
+   "by": "curated"
   },
   {
    "id": "curated:intellect-4",
@@ -995,7 +1099,8 @@
    "body": "Built from DeepSeek-V4-Flash for long agent tasks.",
    "size": "284B MoE, 13B active",
    "license": "Not stated",
-   "seen": "2026-12-18"
+   "seen": "2026-12-18",
+   "by": "curated"
   },
   {
    "id": "curated:gpt-live-1-2",
@@ -1008,7 +1113,8 @@
    "what": "The live voice model now also takes video while you talk.",
    "body": "The live voice model now also takes video while you talk.",
    "pc": "cloud",
-   "seen": "2026-12-18"
+   "seen": "2026-12-18",
+   "by": "curated"
   },
   {
    "id": "curated:innata-0-hand",
@@ -1020,7 +1126,8 @@
    "area": "vlm",
    "what": "A 3B model that works out hand pose and camera position from video.",
    "body": "A 3B model that works out hand pose and camera position from video.",
-   "seen": "2026-12-18"
+   "seen": "2026-12-18",
+   "by": "curated"
   },
   {
    "id": "curated:gslm2",
@@ -1032,7 +1139,8 @@
    "area": "media",
    "what": "Open spoken-language models from 90M to 6.5B.",
    "body": "Open spoken-language models from 90M to 6.5B.",
-   "seen": "2026-12-18"
+   "seen": "2026-12-18",
+   "by": "curated"
   },
   {
    "id": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -1153,7 +1261,8 @@
    "what": "Small embedding models for medical text and images.",
    "body": "Small embedding models for medical text and images.",
    "size": "270M to 740M",
-   "seen": "2026-12-17"
+   "seen": "2026-12-17",
+   "by": "curated"
   },
   {
    "id": "curated:inkling-interaction",
@@ -1166,7 +1275,8 @@
    "what": "Real-time model that keeps watching and listening while it speaks. Waitlist only.",
    "body": "Real-time model that keeps watching and listening while it speaks. Waitlist only.",
    "pc": "cloud",
-   "seen": "2026-12-17"
+   "seen": "2026-12-17",
+   "by": "curated"
   },
   {
    "id": "curated:360-jepa",
@@ -1179,7 +1289,8 @@
    "what": "Top trending paper. Adapts frozen image encoders to 360° panoramas at no extra speed cost.",
    "body": "Top trending paper. Adapts frozen image encoders to 360° panoramas at no extra speed cost.",
    "hot": true,
-   "seen": "2026-12-16"
+   "seen": "2026-12-16",
+   "by": "curated"
   },
   {
    "id": "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -1345,7 +1456,8 @@
    "what": "Real-time voice and video models, now generally available.",
    "body": "Real-time voice and video models, now generally available.",
    "pc": "cloud",
-   "seen": "2026-12-16"
+   "seen": "2026-12-16",
+   "by": "curated"
   },
   {
    "id": "curated:muse-image-2-and-muse-video-2",
@@ -1358,7 +1470,8 @@
    "what": "New image and video models. Clips up to 30 seconds with sound, API only.",
    "body": "New image and video models. Clips up to 30 seconds with sound, API only.",
    "pc": "cloud",
-   "seen": "2026-12-16"
+   "seen": "2026-12-16",
+   "by": "curated"
   },
   {
    "id": "curated:tesla-driverless-permit-and-cybercab-pause",
@@ -1370,7 +1483,8 @@
    "area": "vlm",
    "what": "Applied for a California driverless test permit. An empty Cybercab hit a barrier in Texas, so rides there are paused.",
    "body": "Applied for a California driverless test permit. An empty Cybercab hit a barrier in Texas, so rides there are paused.",
-   "seen": "2026-12-16"
+   "seen": "2026-12-16",
+   "by": "curated"
   },
   {
    "id": "curated:gpt-6-2-cyber-and-gemini-titanium",
@@ -1383,7 +1497,8 @@
    "what": "Security models for approved groups only.",
    "body": "Security models for approved groups only.",
    "pc": "cloud",
-   "seen": "2026-12-16"
+   "seen": "2026-12-16",
+   "by": "curated"
   },
   {
    "id": "hf:HuggingFaceSwarms/SmolSwarm-9B",
