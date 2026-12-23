@@ -32,6 +32,7 @@ class Config:
     feeds_enabled: bool = True
     images: bool = True  # real images, only where the licence allows reuse
     images_per_run: int = 80
+    grok_usd_per_run: float = 0.6  # spending cap per run for Grok Imagine art (needs GROK_API_KEY)
     art_per_run: int = 0  # generated card art per run (FLUX Schnell on Cloudflare); 0 = off
     points_per_run: int = 200  # stories given bullet points per run (one Claude call per 25)
 
@@ -62,6 +63,7 @@ def load(path: str | Path = "config.toml") -> Config:
         "images",
         "images_per_run",
         "art_per_run",
+        "grok_usd_per_run",
     ):
         if key in site:
             setattr(c, key, site[key])

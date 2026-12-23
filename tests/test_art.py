@@ -82,3 +82,46 @@ def test_budget_stops_before_the_free_limit(tmp_path):
     its = [Item(id=f"feed:{n}", kind="post", date="2026-12-22", title=str(n), what="Chips.") for n in range(10)]
     st = art.generate(its, tmp_path, per_run=10, caller=lambda p, s: JPEG, neuron_budget=3 * art.NEURONS_PER_IMAGE)
     assert st["calls"] == 3 and st["made"] == 3
+
+
+def test_grok_first_then_flux_when_its_cap_runs_out(tmp_path, monkeypatch):
+    calls = []
+    monkeypatch.setenv("GROK_API_KEY", "k")
+    monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "a")
+    monkeypatch.setenv("CLOUDFLARE_API_TOKEN", "t")
+    monkeypatch.setattr(art, "_call_grok", lambda tok, p: calls.append("grok") or (JPEG, 0.04))
+    monkeypatch.setattr(art, "_call", lambda a, t, p, s: calls.append("flux") or JPEG)
+    its = [Item(id=f"feed:{n}", kind="post", date="2026-12-22", title=str(n), what="Chips.") for n in range(4)]
+    st = art.generate(its, tmp_path, per_run=4, grok_usd=0.08)
+    assert calls == ["grok", "grok", "flux", "flux"] and st["grok_usd"] == 0.08
+    assert [i.art_by for i in its].count("grok") == 2 and [i.art_by for i in its].count("flux") == 2
+
+
+def test_grok_out_of_credit_falls_back_to_flux(tmp_path, monkeypatch):
+    monkeypatch.setenv("GROK_API_KEY", "k")
+    monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "a")
+    monkeypatch.setenv("CLOUDFLARE_API_TOKEN", "t")
+
+    def broke(tok, p):
+        raise art.LimitReached("402 no credit")
+
+    monkeypatch.setattr(art, "_call_grok", broke)
+    monkeypatch.setattr(art, "_call", lambda a, t, p, s: JPEG)
+    its = items()
+    st = art.generate(its, tmp_path, per_run=5, grok_usd=5)
+    assert st["made"] == 2 and its[0].art_by == "flux"
+
+
+def test_redo_remakes_flux_art_with_grok_and_removes_the_old_file(tmp_path, monkeypatch):
+    monkeypatch.setenv("GROK_API_KEY", "k")
+    monkeypatch.delenv("CLOUDFLARE_API_TOKEN", raising=False)
+    monkeypatch.setattr(art, "_call_grok", lambda tok, p: (JPEG, 0.04))
+    (tmp_path / "art").mkdir()
+    (tmp_path / "art" / "old.webp").write_bytes(JPEG)
+    its = items()
+    its[3].extra["art_ok"] = "yes"
+    st = art.generate(its, tmp_path, per_run=10, grok_usd=1, redo=True)
+    assert its[3].art_by == "grok" and its[3].art != "art/old.webp" and not (tmp_path / "art" / "old.webp").exists()
+    assert st["grok_images"] == 3
+    st2 = art.generate(its, tmp_path, per_run=10, grok_usd=1, redo=True)
+    assert st2["calls"] == 0  # already made by Grok

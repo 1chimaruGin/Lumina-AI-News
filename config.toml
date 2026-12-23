@@ -10,6 +10,7 @@ timezone = "Asia/Tokyo"
 output = "docs/news.json"
 keep_days = 30
 max_items = 250
+grok_usd_per_run = 0.6 # Grok Imagine Image 2.0 spending cap per run ($0.04 an image); 0 = FLUX only
 art_per_run = 20       # generated card art per run (FLUX Schnell on Cloudflare's free tier); 0 = off
 images = true          # real images only where the licence allows reuse (open-licence arXiv figures,
                        # model card images in permissively licensed repos); colour art otherwise

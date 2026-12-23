@@ -118,6 +118,72 @@ def _media_type(data: bytes) -> str:
     return "image/jpeg"
 
 
+GROK_URL = "https://api.grok.com/v1/images/generations"
+GROK_MODEL = "grok-imagine-image-2.0"
+GROK_USD = 0.04  # per image at 1K, low quality
+LABEL = {"grok": "Grok Imagine Image 2.0", "flux": "FLUX.1 schnell"}
+
+
+def _call_grok(token: str, prompt: str, timeout: float = 180) -> tuple[bytes, float]:
+    """One 16:9 image at 1K, low quality. Returns (image bytes, cost in USD)."""
+    body = {
+        "model": GROK_MODEL,
+        "prompt": prompt,
+        "n": 1,
+        "aspect_ratio": "16:9",
+        "resolution": "1k",
+        "quality": "low",
+        "response_format": "b64_json",
+    }
+    req = urllib.request.Request(
+        GROK_URL,
+        data=json.dumps(body).encode(),
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            out = json.loads(r.read(30_000_000))
+    except urllib.error.HTTPError as e:
+        detail = e.read(2000).decode("utf-8", "replace")
+        if e.code in (402, 403, 429) or "credit" in detail.lower() or "balance" in detail.lower():
+            raise LimitReached(f"{e.code} {detail[:200]}") from None
+        raise RuntimeError(f"HTTP {e.code}: {detail[:200]}") from None
+    rows = out.get("data") or []
+    if not rows or not rows[0].get("b64_json"):
+        raise RuntimeError(f"no image in response: {str(out)[:200]}")
+    ticks = ((out.get("usage") or {}).get("cost_in_usd_ticks")) or 0
+    return base64.b64decode(rows[0]["b64_json"]), (ticks / 1e10 if ticks else GROK_USD)
+
+
+def _providers(caller, grok_usd: float, neuron_budget: float) -> list[dict]:
+    """Image makers in order of preference. Grok first while its spending cap lasts, then free FLUX."""
+    if caller:
+        return [
+            {
+                "name": "test",
+                "call": lambda p, s: (caller(p, s), NEURONS_PER_IMAGE),
+                "cost": NEURONS_PER_IMAGE,
+                "budget": neuron_budget,
+            }
+        ]
+    out = []
+    grok = os.environ.get("GROK_API_KEY", "").strip()
+    if grok and grok_usd > 0:
+        out.append({"name": "grok", "call": lambda p, s: _call_grok(grok, p), "cost": GROK_USD, "budget": grok_usd})
+    account = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
+    token = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
+    if account and token:
+        flux = {
+            "name": "flux",
+            "call": lambda p, s: (_call(account, token, p, s), NEURONS_PER_IMAGE),
+            "cost": NEURONS_PER_IMAGE,
+            "budget": neuron_budget,
+        }
+        out.append(flux)
+    return out
+
+
 def generate(
     items: list[Item],
     docs_dir: str | Path,
@@ -126,14 +192,18 @@ def generate(
     checker=None,
     today: str = "",
     neuron_budget: float = 8500,
+    grok_usd: float = 0.0,
+    redo: bool = False,
 ) -> dict:
     """Make art for up to ``per_run`` stories that have neither a real image nor art yet.
 
-    ``checker(image_bytes, media_type, item) -> (ok, reason)`` reviews each image (Claude vision).
-    A failed image is made again once; if that fails too, the story keeps its colour art and is
-    not tried again. Art made before the checker existed is checked once as well. Stops at
-    ``neuron_budget`` so a run never goes past Cloudflare's free daily allowance."""
+    Grok Imagine Image 2.0 is used while ``grok_usd`` (this run's spending cap) lasts, then free
+    FLUX on Cloudflare. ``checker(image_bytes, media_type, item) -> (ok, reason)`` reviews each image
+    (Claude vision): a failed image is made once more, and if that fails too the story keeps its
+    colour art. ``redo`` also remakes FLUX art with Grok. Art made before the checker existed is
+    checked once."""
     stats = {"made": 0, "passed_first": 0, "passed_retry": 0, "failed": 0, "rechecked": 0, "removed": 0, "calls": 0}
+    stats.update({"grok_images": 0, "grok_usd": 0.0, "flux_images": 0})
     docs = Path(docs_dir)
     if checker:  # check art from before the checker existed
         for it in items:
@@ -150,58 +220,86 @@ def generate(
                     stats["removed"] += 1
     if per_run <= 0:
         return stats
-    account = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
-    token = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
-    if not caller and not (account and token):
-        log.info("Card art: no Cloudflare keys, keeping colour art")
+    providers = _providers(caller, grok_usd, neuron_budget)
+    if not providers:
+        log.info("Card art: no image keys, keeping colour art")
         return stats
-    call = caller or (lambda p, s: _call(account, token, p, s))
-    todo = sorted(
-        (i for i in items if not i.image and not i.art and "art_failed" not in i.extra),
-        key=lambda i: (i.hot, i.date, i.score),
-        reverse=True,
-    )[:per_run]
-    stop = False
+    spent = {p["name"]: 0.0 for p in providers}
+    has_grok = any(p["name"] == "grok" for p in providers)
+
+    def wanted(i: Item) -> bool:
+        if i.image:
+            return False
+        if not i.art:
+            return "art_failed" not in i.extra or (has_grok and i.extra.get("art_failed_by") != "grok")
+        return redo and has_grok and i.art_by != "grok"
+
+    todo = sorted((i for i in items if wanted(i)), key=lambda i: (not i.art, i.hot, i.date, i.score), reverse=True)
+    todo = todo[:per_run]
+
+    def pick():
+        while providers:
+            p = providers[0]
+            if spent[p["name"]] + p["cost"] <= p["budget"]:
+                return p
+            log.info("Card art: %s spending cap reached for this run", p["name"])
+            providers.pop(0)
+        return None
+
     for it in todo:
         good = None
+        tried_by = ""
         for attempt in (1, 2):
-            if (stats["calls"] + 1) * NEURONS_PER_IMAGE > neuron_budget:
-                stop = True
+            prov = pick()
+            if not prov:
                 break
             seed = int(hashlib.sha1(f"{it.id}:{attempt}".encode()).hexdigest()[:8], 16) % 1_000_000
             try:
                 stats["calls"] += 1
-                data, ext = _shrink(call(prompt_for(it), seed))
+                raw, cost = prov["call"](prompt_for(it), seed)
+                spent[prov["name"]] += cost
+                if prov["name"] == "grok":
+                    stats["grok_usd"] += cost
+                data, ext = _shrink(raw)
             except LimitReached as e:
-                log.warning("Card art: daily limit reached, stopping (%s)", e)
-                stop = True
-                break
+                log.warning("Card art: %s limit reached (%s); trying the next maker", prov["name"], e)
+                providers.remove(prov)
+                continue
             except Exception as e:
                 log.warning("Card art for %s failed: %s", it.id, e)
                 continue
+            tried_by = prov["name"]
             if checker:
                 ok, why = checker(data, _media_type(data), it)
                 if not ok:
-                    log.info("Card art for %s, try %d, failed the check: %s", it.id, attempt, why)
+                    log.info("Card art for %s, try %d (%s), failed the check: %s", it.id, attempt, tried_by, why)
                     continue
                 stats["passed_first" if attempt == 1 else "passed_retry"] += 1
-            good = (data, ext)
+            good = (data, ext, tried_by)
             break
         if good:
-            data, ext = good
+            data, ext, by = good
+            old = it.art
             rel = art_path(it)
             if ext != "webp":
                 rel = rel[: -len("webp")] + ext
             (docs / rel).parent.mkdir(parents=True, exist_ok=True)
             (docs / rel).write_bytes(data)
-            it.art = rel
+            if old and old != rel and (docs / old).is_file():
+                (docs / old).unlink()
+            it.art, it.art_by = rel, by
+            it.extra.pop("art_failed", None)
+            it.extra.pop("art_failed_by", None)
             if checker:
                 it.extra["art_ok"] = today or "yes"
             stats["made"] += 1
-        elif not stop:
+            stats[f"{by}_images"] = stats.get(f"{by}_images", 0) + 1
+        elif tried_by and not it.art:
             it.extra["art_failed"] = today or "yes"
+            it.extra["art_failed_by"] = tried_by
             stats["failed"] += 1
-        if stop:
+        if not providers:
             break
-    log.info("Card art: %s (about %.0f neurons)", stats, stats["calls"] * NEURONS_PER_IMAGE)
+    stats["grok_usd"] = round(stats["grok_usd"], 2)
+    log.info("Card art: %s", stats)
     return stats

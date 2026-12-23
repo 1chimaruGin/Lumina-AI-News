@@ -124,6 +124,8 @@ def run(
     dry_run: bool = False,
     backfill_days: int = 0,
     art_limit: int | None = None,
+    art_redo: bool = False,
+    grok_usd: float | None = None,
 ) -> dict:
     """``backfill_days``: look back that far, date new finds by their own release day, and rewrite
     rule-written summaries with the LLM where the source still has the text."""
@@ -185,6 +187,8 @@ def run(
             checker=getattr(summarizer, "check_art", None),
             today=today.isoformat(),
             neuron_budget=min(8500.0, max(n, 1) * 2 * art.NEURONS_PER_IMAGE),
+            grok_usd=cfg.grok_usd_per_run if grok_usd is None else grok_usd,
+            redo=art_redo,
         )
     settings = cfg.fit_settings
     for it in items:

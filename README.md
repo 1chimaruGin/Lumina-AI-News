@@ -30,7 +30,9 @@ a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple S
   repo licence is permissive (Apache 2.0, MIT, BSD, CC BY, CC0). Each image is credited with its
   licence. Everything else, including all news and blog images, gets generated colour art instead.
 - **Generated card art where no real image is allowed.** Stories without a licensed image get an
-  abstract cover from FLUX.1 schnell (Apache 2.0) on Cloudflare Workers AI's free tier. Claude looks
+  abstract cover from Grok Imagine Image 2.0 (with `GROK_API_KEY`, capped at `grok_usd_per_run` a
+  run), or from FLUX.1 schnell (Apache 2.0) on Cloudflare Workers AI's free tier when there is no
+  Grok key, the cap is reached or the Grok credit runs out. Claude looks
   at every image before it goes live (fits the story, no garbled text or logos, not broken); a failed
   image is made again once, then the story keeps its colour art. Each run stays under the free
   daily allowance and every image is labelled as AI-made. Set `CLOUDFLARE_API_TOKEN` and
@@ -82,7 +84,7 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 80 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 84 tests; fixtures are real configs copied from the Hub. |
 
 ## The GPU-fit estimate
 

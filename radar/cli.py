@@ -33,7 +33,15 @@ def cmd_run(args: argparse.Namespace) -> int:
     else:
         fetcher, now = UrlFetcher(), None
     result = run(
-        cfg, fetcher, summarizer, now=now, dry_run=args.dry_run, backfill_days=args.backfill, art_limit=args.art
+        cfg,
+        fetcher,
+        summarizer,
+        now=now,
+        dry_run=args.dry_run,
+        backfill_days=args.backfill,
+        art_limit=args.art,
+        art_redo=args.art_redo,
+        grok_usd=args.grok_usd,
     )
     print(
         f"Collected {result['collected']}, added {result['added']}, kept {result['total']} "
@@ -99,6 +107,8 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--output", help="override the output path")
     r.add_argument("--no-llm", action="store_true", help="use rule-based summaries (no API cost)")
     r.add_argument("--dry-run", action="store_true")
+    r.add_argument("--art-redo", action="store_true", help="also remake FLUX art with Grok")
+    r.add_argument("--grok-usd", type=float, default=None, metavar="USD", help="Grok spending cap for this run")
     r.add_argument("--art", type=int, default=None, metavar="N", help="make generated card art for up to N stories")
     r.add_argument("--backfill", type=int, default=0, metavar="DAYS", help="look back DAYS days and fill the gap")
     r.add_argument("--fixtures", help="read saved files from this folder instead of the network (demo/tests)")
