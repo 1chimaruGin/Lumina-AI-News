@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:16+09:00",
+ "updated": "2026-12-23T18:17+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-23",
    "period": "Dec 23",
    "by": "claude",
-   "lead": "Figure AI's The Loop mattered most: about 400 Figure 03 humanoids wash dishes all day, share successes and failures every five minutes, and get back a policy fine-tuned on that data.",
-   "trend": "Much of the day was about agents doing long or real work, with new open-weight models (INTELLECT-4, Mistral 5 Flash Preview, SmolSwarm-9B), harder benchmarks (AlienLab, ProgramBench Pro, RealQ-Bench) and a Google DeepMind guard that blocks risky actions before they run. Looped language models also came up twice, once for better self-assessment and once for raising accuracy while speeding up decoding.",
-   "focus": "For VLA work, see The Loop for fleet learning, Mira-Action for pixel-aligned action maps that let video diffusion models take in or predict robot actions, and Datum for fine-tuning open-weight VLMs on scripted simulator demos. On the video and world model side, WorldFlow generates scene content in V-JEPA's representation space before rendering, and SyncStream streams two synchronized views of one moving scene."
+   "lead": "Figure AI is running about 400 Figure 03 humanoids on dishwashing all day, pooling their successes and failures every five minutes to fine-tune the models and send a new policy back to the whole fleet.",
+   "trend": "Many items test or supervise agents on real work: new benchmarks cover rebuilding GUI apps, analog chip layout, quantum labs and scientific discovery, while Google DeepMind adds a checker that blocks risky actions before they run. Open-weight releases such as INTELLECT-4, Mistral 5 Flash Preview and SmolSwarm-9B are also aimed at agent work.",
+   "focus": "Datum and AuroRUA both train vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict. WorldFlow is also worth a look for generating scene content in V-JEPA's representation space before rendering video."
   },
   {
    "type": "daily",
@@ -418,7 +418,8 @@
    ],
    "hot": true,
    "seen": "2026-12-23",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/535a22af940630.webp"
   },
   {
    "id": "curated:real-time-guard-for-ai-agents",
@@ -456,7 +457,8 @@
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/c21d0e7d595436.webp"
   },
   {
    "id": "curated:147-agents-build-an-smt-solver",
@@ -475,7 +477,8 @@
    ],
    "hot": true,
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/eb92dca13bf7bd.webp"
   },
   {
    "id": "curated:dexwla",
@@ -495,7 +498,8 @@
    "pc": "cloud",
    "pcnote": "The paper doesn't say weights are released, and gives no size.",
    "seen": "2026-12-22",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/2136ed9354c035.webp"
   },
   {
    "id": "paper:2612.36899",
@@ -523,6 +527,37 @@
    }
   },
   {
+   "id": "paper:2612.37737",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "VOVR: Effective Vision-Only Video Restoration",
+   "url": "https://huggingface.co/papers/2612.37737",
+   "org": "The Hong Kong Polytechnic University",
+   "src": "Hugging Face Papers",
+   "area": "media",
+   "what": "A video restoration model that relies only on visual signals for guidance. It uses a diffusion transformer and restores video in one inference step.",
+   "body": "VOVR is a vision-only video restoration model from The Hong Kong Polytechnic University.\n\nIt pairs a bidirectional video autoencoder with a diffusion transformer. The transformer is guided by visual conditions taken from pretrained vision encoders and optical flow. The authors say the results are rich in detail and stay consistent over time, using one-step inference.\n\nThe work is for people building video restoration tools. The summary does not give quality scores or running speed.",
+   "why": "One-step inference avoids the repeated sampling steps that diffusion models often need, which matters for video tools.",
+   "points": [
+    "VOVR restores video using only visual guidance.",
+    "It combines a bidirectional video autoencoder with a diffusion transformer.",
+    "Guidance comes from pretrained vision encoders and optical flow.",
+    "The model needs one inference step and aims for detailed, temporally coherent output."
+   ],
+   "score": 17,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.37737v1/intro_fig_a.png",
+    "credit": "Figure from the paper by The Hong Kong Polytechnic University, arXiv 2612.37737",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.37737"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
    "id": "paper:2612.37744",
    "kind": "paper",
    "date": "2026-12-22",
@@ -543,6 +578,37 @@
    "score": 14,
    "seen": "2026-12-23",
    "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.36271",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+   "url": "https://huggingface.co/papers/2612.36271",
+   "org": "Sungkyunkwan University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A training method for feature upsamplers, which turn low-resolution vision features into high-resolution ones. It supervises the upsampling kernels directly instead of using a reconstruction loss.",
+   "body": "Researchers at Sungkyunkwan University present RwR, a way to train feature upsamplers without a reconstruction loss.\n\nThe method compares high-resolution and low-resolution features to derive oracle kernels, which act as training targets. The model's predicted upsampling kernels are then supervised directly against them. The authors say this gives universal upsamplers that transfer and that put semantic coherence ahead of low-level shortcuts.\n\nThe work is relevant to people who need high-resolution features from vision models. The summary gives no benchmark scores.",
+   "why": "An upsampler that transfers could give vision builders sharper features without training a new one for each setup.",
+   "points": [
+    "RwR trains feature upsamplers without using a reconstruction loss.",
+    "Oracle kernels come from the affinity between high-resolution and low-resolution features.",
+    "The authors report transferable upsamplers that favor semantic coherence over low-level shortcuts.",
+    "It is aimed at people working with features from vision models."
+   ],
+   "score": 13,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.36271v1/figure2.png",
+    "credit": "Figure from the paper by Sungkyunkwan University, arXiv 2612.36271",
+    "license": "CC BY-SA 4.0",
+    "source": "https://arxiv.org/abs/2612.36271"
+   },
    "extra": {
     "image_checked": "2026-12-23"
    }
@@ -1432,6 +1498,7 @@
    "hot": true,
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/c9ec1444fc9059.webp",
    "extra": {
     "image_checked": "2026-12-23"
    }
@@ -1672,6 +1739,31 @@
    }
   },
   {
+   "id": "paper:2612.35410",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+   "url": "https://huggingface.co/papers/2612.35410",
+   "org": "Tsinghua University",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "A benchmark that tests analog chip layouts made by LLM agents beyond basic verification. It checks how the layouts hold up under physical stress tests.",
+   "body": "BeyondDRC is a benchmark from Tsinghua University for analog circuit layouts generated by LLM agents, which it stress-tests against human experts.\n\nIt goes further than basic verification. The authors found that most layouts that pass the basic checks still degrade under physical stress tests. Concise guidelines reduced these losses more effectively than visual feedback or in-loop diagnostics.\n\nThe work is for people building or judging AI agents for chip design. The summary does not give exact scores.",
+   "why": "It shows that passing basic checks does not prove an agent's work is sound, and that short guidelines can help more than extra feedback.",
+   "points": [
+    "BeyondDRC tests LLM-generated analog circuit layouts beyond basic verification.",
+    "Most layouts that pass basic checks still degrade under physical stress tests.",
+    "Concise guidelines cut losses more than visual feedback or in-loop diagnostics.",
+    "It is useful for teams building or evaluating chip design agents."
+   ],
+   "score": 24,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
    "id": "paper:2612.35477",
    "kind": "paper",
    "date": "2026-12-21",
@@ -1778,6 +1870,37 @@
    "score": 13,
    "seen": "2026-12-23",
    "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.10888",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+   "url": "https://huggingface.co/papers/2612.10888",
+   "org": "KlingAI Research",
+   "src": "Hugging Face Papers",
+   "area": "media",
+   "what": "A video editing system that plans an edit in 3D code before creating the final pixels. A coding agent makes a rough proxy video, which then guides a pretrained video generator.",
+   "body": "ProxyEditor, from KlingAI Research, targets video edits that involve multi-step motion, physical interactions or 3D structural changes. The authors say even frontier closed systems struggle with such tasks.\n\nIt separates planning from rendering. A multimodal coding agent sets timing, motion paths, contacts and target shapes in 3D code. The resulting proxy video guides a pretrained generator adapted for structural rendering.\n\nThe system models only the part of the scene being changed. Its plan-compile-verify-patch pipeline cuts proxy cost by over 20x compared with full-scene reconstruction. The work is for people building video editing tools.",
+   "why": "It shows how a coding agent can handle the planning in complex video edits while a video generator handles the final look.",
+   "points": [
+    "ProxyEditor separates edit planning from pixel rendering.",
+    "A multimodal coding agent writes 3D code for timing, motion, contacts and shapes.",
+    "Modeling only the edited part cuts proxy cost by over 20x versus full-scene reconstruction.",
+    "It is for builders of video tools that need complex motion or structural edits."
+   ],
+   "score": 13,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.10888v2/fig1_teaser_graphic.png",
+    "credit": "Figure from the paper by KlingAI Research, arXiv 2612.10888",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.10888"
+   },
    "extra": {
     "image_checked": "2026-12-23"
    }
@@ -2549,6 +2672,31 @@
     "It is for teams building robots for storefronts and other public spaces."
    ],
    "score": 15,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.31345",
+   "kind": "paper",
+   "date": "2026-12-18",
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "url": "https://huggingface.co/papers/2612.31345",
+   "org": "MMLab@NTU",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A method for training vision-language models to act as open-source agents that operate robots. It combines a complementary toolset with self-training guided by reflection.",
+   "body": "AuroRUA, from MMLab@NTU, trains vision-language models to work as robot-use agents.\n\nThe agent is given a set of complementary tools and improves through self-training guided by reflection. The authors say it generalizes from simulation to real-world objects and tasks it has not seen before. They also report high success rates and faster execution, though the summary gives no exact figures.\n\nThe work is for robotics researchers and engineers who want open-source agents that control robots.",
+   "why": "It suggests that robot agents trained this way can carry skills from simulation to new real-world tasks.",
+   "points": [
+    "AuroRUA turns vision-language models into open-source robot-use agents.",
+    "Training combines a complementary toolset with reflection-guided self-training.",
+    "The agent generalizes from simulation to unseen real-world objects and tasks, the authors say.",
+    "High success rates and faster execution are reported, without exact figures in the summary."
+   ],
+   "score": 12,
    "seen": "2026-12-23",
    "by": "claude",
    "extra": {
