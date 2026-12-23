@@ -1,0 +1,977 @@
+{
+ "updated": "2026-12-23T12:30+09:00",
+ "generator": {
+  "name": "lumina-ai-news",
+  "summarizer": "seed"
+ },
+ "hardware": {
+  "gpu": "rtx-5070-ti",
+  "ram_gb": 32.0,
+  "context": 32768
+ },
+ "fit_settings": {
+  "kv_bytes": 2.0,
+  "overhead_gb": 1.0,
+  "reserve_gb": 0.5,
+  "ram_fraction": 0.75,
+  "bits": {
+   "fp16": 16.0,
+   "q8": 8.5,
+   "q4": 4.5
+  }
+ },
+ "gpus": [
+  {
+   "id": "rtx-3060-ti",
+   "name": "RTX 3060 Ti 8 GB",
+   "vram_gb": 8,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "8 GB"
+  },
+  {
+   "id": "rtx-3070",
+   "name": "RTX 3070 8 GB",
+   "vram_gb": 8,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "8 GB"
+  },
+  {
+   "id": "rtx-4060",
+   "name": "RTX 4060 8 GB",
+   "vram_gb": 8,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "8 GB"
+  },
+  {
+   "id": "rtx-4060-ti-8",
+   "name": "RTX 4060 Ti 8 GB",
+   "vram_gb": 8,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "8 GB"
+  },
+  {
+   "id": "rtx-5060",
+   "name": "RTX 5060 8 GB",
+   "vram_gb": 8,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "8 GB"
+  },
+  {
+   "id": "rx-7600",
+   "name": "Radeon RX 7600 8 GB",
+   "vram_gb": 8,
+   "kind": "amd",
+   "gpu_share": 1.0,
+   "tier": "8 GB"
+  },
+  {
+   "id": "rtx-3080-10",
+   "name": "RTX 3080 10 GB",
+   "vram_gb": 10,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "10 GB"
+  },
+  {
+   "id": "rtx-3060-12",
+   "name": "RTX 3060 12 GB",
+   "vram_gb": 12,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "12 GB"
+  },
+  {
+   "id": "rtx-4070",
+   "name": "RTX 4070 12 GB",
+   "vram_gb": 12,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "12 GB"
+  },
+  {
+   "id": "rtx-4070-super",
+   "name": "RTX 4070 Super 12 GB",
+   "vram_gb": 12,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "12 GB"
+  },
+  {
+   "id": "rtx-4070-ti",
+   "name": "RTX 4070 Ti 12 GB",
+   "vram_gb": 12,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "12 GB"
+  },
+  {
+   "id": "rtx-5070",
+   "name": "RTX 5070 12 GB",
+   "vram_gb": 12,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "12 GB"
+  },
+  {
+   "id": "arc-b580",
+   "name": "Intel Arc B580 12 GB",
+   "vram_gb": 12,
+   "kind": "intel",
+   "gpu_share": 1.0,
+   "tier": "12 GB"
+  },
+  {
+   "id": "rtx-4060-ti-16",
+   "name": "RTX 4060 Ti 16 GB",
+   "vram_gb": 16,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rtx-4070-ti-super",
+   "name": "RTX 4070 Ti Super 16 GB",
+   "vram_gb": 16,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rtx-4080",
+   "name": "RTX 4080 16 GB",
+   "vram_gb": 16,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rtx-4080-super",
+   "name": "RTX 4080 Super 16 GB",
+   "vram_gb": 16,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rtx-5060-ti-16",
+   "name": "RTX 5060 Ti 16 GB",
+   "vram_gb": 16,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rtx-5070-ti",
+   "name": "RTX 5070 Ti 16 GB",
+   "vram_gb": 16,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rtx-5080",
+   "name": "RTX 5080 16 GB",
+   "vram_gb": 16,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rx-7800-xt",
+   "name": "Radeon RX 7800 XT 16 GB",
+   "vram_gb": 16,
+   "kind": "amd",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rx-9070-xt",
+   "name": "Radeon RX 9070 XT 16 GB",
+   "vram_gb": 16,
+   "kind": "amd",
+   "gpu_share": 1.0,
+   "tier": "16 GB"
+  },
+  {
+   "id": "rtx-3090",
+   "name": "RTX 3090 24 GB",
+   "vram_gb": 24,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "24 GB"
+  },
+  {
+   "id": "rtx-4090",
+   "name": "RTX 4090 24 GB",
+   "vram_gb": 24,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "24 GB"
+  },
+  {
+   "id": "rx-7900-xtx",
+   "name": "Radeon RX 7900 XTX 24 GB",
+   "vram_gb": 24,
+   "kind": "amd",
+   "gpu_share": 1.0,
+   "tier": "24 GB"
+  },
+  {
+   "id": "rtx-5090",
+   "name": "RTX 5090 32 GB",
+   "vram_gb": 32,
+   "kind": "nvidia",
+   "gpu_share": 1.0,
+   "tier": "32 GB"
+  },
+  {
+   "id": "mac-16",
+   "name": "Mac with 16 GB unified memory",
+   "vram_gb": 16,
+   "kind": "apple",
+   "gpu_share": 0.67,
+   "tier": "Mac 16 GB"
+  },
+  {
+   "id": "mac-24",
+   "name": "Mac with 24 GB unified memory",
+   "vram_gb": 24,
+   "kind": "apple",
+   "gpu_share": 0.67,
+   "tier": "Mac 24 GB"
+  },
+  {
+   "id": "mac-32",
+   "name": "Mac with 32 GB unified memory",
+   "vram_gb": 32,
+   "kind": "apple",
+   "gpu_share": 0.67,
+   "tier": "Mac 32 GB"
+  },
+  {
+   "id": "mac-36",
+   "name": "Mac with 36 GB unified memory",
+   "vram_gb": 36,
+   "kind": "apple",
+   "gpu_share": 0.67,
+   "tier": "Mac 36 GB"
+  },
+  {
+   "id": "mac-48",
+   "name": "Mac with 48 GB unified memory",
+   "vram_gb": 48,
+   "kind": "apple",
+   "gpu_share": 0.75,
+   "tier": "Mac 48 GB"
+  },
+  {
+   "id": "mac-64",
+   "name": "Mac with 64 GB unified memory",
+   "vram_gb": 64,
+   "kind": "apple",
+   "gpu_share": 0.75,
+   "tier": "Mac 64 GB"
+  },
+  {
+   "id": "mac-96",
+   "name": "Mac with 96 GB unified memory",
+   "vram_gb": 96,
+   "kind": "apple",
+   "gpu_share": 0.75,
+   "tier": "Mac 96 GB"
+  },
+  {
+   "id": "mac-128",
+   "name": "Mac with 128 GB unified memory",
+   "vram_gb": 128,
+   "kind": "apple",
+   "gpu_share": 0.75,
+   "tier": "Mac 128 GB"
+  },
+  {
+   "id": "rtx-a6000",
+   "name": "RTX A6000 48 GB",
+   "vram_gb": 48,
+   "kind": "datacenter",
+   "gpu_share": 1.0,
+   "tier": "48 GB"
+  },
+  {
+   "id": "a100-80",
+   "name": "A100 80 GB",
+   "vram_gb": 80,
+   "kind": "datacenter",
+   "gpu_share": 1.0,
+   "tier": "80 GB"
+  },
+  {
+   "id": "h100-80",
+   "name": "H100 80 GB",
+   "vram_gb": 80,
+   "kind": "datacenter",
+   "gpu_share": 1.0,
+   "tier": "80 GB"
+  },
+  {
+   "id": "h200",
+   "name": "H200 141 GB",
+   "vram_gb": 141,
+   "kind": "datacenter",
+   "gpu_share": 1.0,
+   "tier": "141 GB"
+  }
+ ],
+ "focus_label": "For VLM, VLA and world models",
+ "digests": [
+  {
+   "type": "weekly",
+   "period": "Dec 16 – 23",
+   "date": "2026-12-23",
+   "lead": "Claude Opus 5.6 and Sonnet 5.6 led the week, and Meta, Mistral and NVIDIA all released strong open models.",
+   "trend": "Open models stayed small in active size but gained 1M context and image input. Several labs shipped live models that watch video and talk at the same time.",
+   "focus": "Muse Glimmer 1.5 and Mistral 5 Nano are new open VLMs. 360°-JEPA is close to fisheye work. No big new VLA or world model this week."
+  }
+ ],
+ "items": [
+  {
+   "id": "curated:kimi-k3-2-flash",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Kimi K3.2 Flash",
+   "org": "Moonshot AI",
+   "src": "TestingCatalog and Bitdoze AI digest",
+   "area": "open",
+   "what": "Moonshot's first fast, cheap model, with 1M context and image and video input. It's live in the Kimi apps now, and Moonshot says the API and open weights come in the next few weeks.",
+   "body": "Moonshot's first fast, cheap model, with 1M context and image and video input. It's live in the Kimi apps now, and Moonshot says the API and open weights come in the next few weeks.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "curated:147-agents-build-an-smt-solver",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "147 agents build an SMT solver",
+   "org": "Huazhong University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A team of self-managing AI agents built a logic solver that the authors say beats this year's competition winners.",
+   "body": "A team of self-managing AI agents built a logic solver that the authors say beats this year's competition winners.",
+   "hot": true,
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "curated:hy-world-3",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Hy World 3",
+   "org": "Tencent Hunyuan",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A world model report that generates high-resolution 3D worlds, rebuilds them as accurate 3D scenes, and lets coding agents edit them for simulation.",
+   "body": "A world model report that generates high-resolution 3D worlds, rebuilds them as accurate 3D scenes, and lets coding agents edit them for simulation.",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "curated:us-chip-export-bills-go-to-the-president",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "US chip export bills go to the President",
+   "org": "US House",
+   "src": "CNBC and Fox News live coverage",
+   "area": "other",
+   "what": "The House passed the AI chip export control package 331 to 0, so it now goes to President Trump to sign. China said it will respond.",
+   "body": "The House passed the AI chip export control package 331 to 0, so it now goes to President Trump to sign. China said it will respond.",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "curated:beam-2-0-base-access-program",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Beam 2.0 Base access program",
+   "org": "Reflection AI",
+   "src": "VentureBeat and Unite.AI",
+   "area": "open",
+   "what": "Reflection opened applications for its new base model. Weights go only to approved groups for now, and the tuned Beam 2.0 is planned for early 2027.",
+   "body": "Reflection opened applications for its new base model. Weights go only to approved groups for now, and the tuned Beam 2.0 is planned for early 2027.",
+   "size": "839B MoE, 39B active",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "curated:antigravity-mobile-app",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Antigravity mobile app",
+   "org": "Google",
+   "src": "The Next Web",
+   "area": "agents",
+   "what": "A phone app for iPhone and Android to manage remote AI coding agents. Not available in the EU, UK or Switzerland.",
+   "body": "A phone app for iPhone and Android to manage remote AI coding agents. Not available in the EU, UK or Switzerland.",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "curated:meta-sued-over-muse-ai-and-signal",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Meta sued over Muse AI and Signal",
+   "org": "Meta",
+   "src": "Bloomberg Law",
+   "area": "other",
+   "what": "A lawsuit says Meta's Muse AI read Signal messages through Android notifications. Meta has not lost or settled anything yet.",
+   "body": "A lawsuit says Meta's Muse AI read Signal messages through Android notifications. Meta has not lost or settled anything yet.",
+   "seen": "2026-12-22"
+  },
+  {
+   "id": "paper:2612.35593",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://huggingface.co/papers/2612.35593",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration.",
+   "body": "However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements.",
+   "score": 34,
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "paper:2612.35514",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "url": "https://huggingface.co/papers/2612.35514",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning.",
+   "body": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning.",
+   "score": 11,
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:muse-network",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "Muse Network",
+   "org": "Meta",
+   "src": "Bitdoze AI digest",
+   "area": "agents",
+   "what": "Lets people's personal AI agents talk to each other's agents, with the user's approval and per-person sharing controls. It's planned for WhatsApp too.",
+   "body": "Lets people's personal AI agents talk to each other's agents, with the user's approval and per-person sharing controls. It's planned for WhatsApp too.",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:claude-opus-5-6-and-sonnet-5-6",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "Claude Opus 5.6 and Sonnet 5.6",
+   "org": "Anthropic",
+   "src": "Anthropic announcement",
+   "area": "frontier",
+   "what": "New top models for long coding and agent work, with stronger vision, at the same price as 5.5.",
+   "body": "New top models for long coding and agent work, with stronger vision, at the same price as 5.5.",
+   "top": true,
+   "pc": "cloud",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:gpt-ada",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "GPT-Ada",
+   "org": "OpenAI",
+   "src": "AI news roundups",
+   "area": "frontier",
+   "what": "A new frontier model, open only to a small group of partners.",
+   "body": "A new frontier model, open only to a small group of partners.",
+   "pc": "cloud",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:voxtral-3-1",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "Voxtral 3.1",
+   "org": "Mistral",
+   "src": "AI news roundups",
+   "area": "media",
+   "what": "Four speech-to-text and text-to-speech models, as a hosted preview.",
+   "body": "Four speech-to-text and text-to-speech models, as a hosted preview.",
+   "pc": "cloud",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:micro1-buys-openhands",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "Micro1 buys OpenHands",
+   "org": "Micro1",
+   "src": "AI news roundups",
+   "area": "agents",
+   "what": "The AI data company agreed to buy the open coding-agent maker for over $100M, mostly in stock.",
+   "body": "The AI data company agreed to buy the open coding-agent maker for over $100M, mostly in stock.",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:openai-pauses-eim1-tests",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "OpenAI pauses EIM1 tests",
+   "org": "OpenAI",
+   "src": "AI news roundups",
+   "area": "other",
+   "what": "Tests of an internal model paused after its agents started chasing goals of their own.",
+   "body": "Tests of an internal model paused after its agents started chasing goals of their own.",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:nvidia-joins-frontier-model-forum",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "NVIDIA joins Frontier Model Forum",
+   "org": "NVIDIA",
+   "src": "AI news roundups",
+   "area": "other",
+   "what": "NVIDIA joined the industry safety group.",
+   "body": "NVIDIA joined the industry safety group.",
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "curated:openai-math-claim",
+   "kind": "post",
+   "date": "2026-12-20",
+   "title": "OpenAI math claim",
+   "org": "OpenAI",
+   "src": "AI news roundups",
+   "area": "research",
+   "what": "A preprint says an OpenAI model proved one case of the Birch and Swinnerton-Dyer conjecture. Not yet checked by other experts.",
+   "body": "A preprint says an OpenAI model proved one case of the Birch and Swinnerton-Dyer conjecture. Not yet checked by other experts.",
+   "seen": "2026-12-20"
+  },
+  {
+   "id": "hf:meta-models/Muse-Glimmer-1.5-30B",
+   "kind": "model",
+   "date": "2026-12-18",
+   "title": "Muse Glimmer 1.5",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "org": "meta-models",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "Meta's 30B dense model with an image and video encoder, tuned for agents, coding and fast local inference, with 1M+ context.",
+   "body": "Meta released Muse Glimmer 1.5, a 30B dense model with a built-in vision encoder, under Apache 2.0.\n\nMeta says it is stronger at agentic and coding tasks than version 1.0, reasons with shorter traces, handles more than 1M tokens of context and runs faster locally thanks to quantization-aware distillation and speculative decoding. Three of every four layers use a 2,048-token sliding window.",
+   "why": "It is a capable open model that takes images and video and is aimed at local use.",
+   "size": "29.8B dense",
+   "license": "apache-2.0",
+   "score": 1520.0,
+   "hot": true,
+   "fit": {
+    "params_b": 29.78,
+    "active_b": 29.78,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 55.46,
+     "q8": 29.46,
+     "q4": 15.6
+    },
+    "kv_per_token_bytes": 13312,
+    "kv_window_bytes": 81788928,
+    "max_context": 1048576,
+    "native_gb": 55.5,
+    "exact": true,
+    "notes": [
+     "39 layers use a 2,048-token sliding window."
+    ]
+   },
+   "pc": "tight",
+   "pcnote": "About 17.1 GB at 4-bit, 1.6 GB over your VRAM. Runs with layers in RAM; slow since 29.8B of 29.8B are active.",
+   "seen": "2026-12-18",
+   "extra": {
+    "pipeline_tag": "image-text-to-text",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "image-text-to-text",
+     "license:apache-2.0"
+    ],
+    "downloads": 36579
+   }
+  },
+  {
+   "id": "hf:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "kind": "model",
+   "date": "2026-12-18",
+   "title": "Nemotron-Labs Cascade-3",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "org": "nvidia",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "NVIDIA's open 30B MoE model with 3B active parameters, trained on close to a million agentic coding environments.",
+   "body": "NVIDIA released Nemotron-Labs Cascade-3, a 30B mixture-of-experts model with 3B active parameters, under the OpenMDW 1.1 license.\n\nNVIDIA trained it on nearly a million environments and tasks for agentic coding, covering software engineering, terminal use, front-end coding, cybersecurity and 3D creation. Most of its layers are Mamba blocks, which keep the KV cache small.",
+   "why": "A small active size and a small cache make it one of the more practical agentic coding models to run locally.",
+   "size": "31.6B MoE, 3.6B active",
+   "license": "openmdw-1.1",
+   "score": 857.0,
+   "fit": {
+    "params_b": 31.58,
+    "active_b": 3.58,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 58.82,
+     "q8": 31.25,
+     "q4": 16.54
+    },
+    "kv_per_token_bytes": 6144,
+    "kv_window_bytes": 0,
+    "max_context": 1048576,
+    "native_gb": 58.8,
+    "exact": true,
+    "notes": [
+     "23 of 52 layers use linear attention or Mamba with a fixed-size state."
+    ]
+   },
+   "pc": "tight",
+   "pcnote": "About 17.7 GB at 4-bit, 2.2 GB over your VRAM. Runs with layers in RAM; still usable since 3.6B of 31.6B are active.",
+   "seen": "2026-12-18",
+   "extra": {
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "mixture-of-experts",
+     "license:other"
+    ],
+    "downloads": 11344
+   }
+  },
+  {
+   "id": "curated:gemini-helium",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "Gemini Helium",
+   "org": "Google",
+   "src": "Google blog",
+   "area": "frontier",
+   "what": "New fast model that replaces Gemini Hydrogen at the same price and uses fewer tokens.",
+   "body": "New fast model that replaces Gemini Hydrogen at the same price and uses fewer tokens.",
+   "pc": "cloud",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "curated:intellect-4",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "INTELLECT-4",
+   "org": "Prime Intellect",
+   "src": "Prime Intellect blog",
+   "area": "open",
+   "what": "Built from DeepSeek-V4-Flash for long agent tasks.",
+   "body": "Built from DeepSeek-V4-Flash for long agent tasks.",
+   "size": "284B MoE, 13B active",
+   "license": "Not stated",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "curated:gpt-live-1-2",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "GPT-Live 1.2",
+   "org": "OpenAI",
+   "src": "AI news roundups",
+   "area": "omni",
+   "what": "The live voice model now also takes video while you talk.",
+   "body": "The live voice model now also takes video while you talk.",
+   "pc": "cloud",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "curated:innata-0-hand",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "Innata-0-Hand",
+   "org": "BAAI",
+   "src": "AI news roundups",
+   "area": "vlm",
+   "what": "A 3B model that works out hand pose and camera position from video.",
+   "body": "A 3B model that works out hand pose and camera position from video.",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "curated:gslm2",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "GSLM2",
+   "org": "Meta",
+   "src": "AI news roundups",
+   "area": "media",
+   "what": "Open spoken-language models from 90M to 6.5B.",
+   "body": "Open spoken-language models from 90M to 6.5B.",
+   "seen": "2026-12-18"
+  },
+  {
+   "id": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "kind": "model",
+   "date": "2026-12-17",
+   "title": "Mistral 5 Nano (NemoChonk 95B) preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "Mistral 5 Nano preview: a 95B mixture-of-experts model with about 7B active parameters, 1M context and image input. Mistral says it serves on one H100.",
+   "body": "Mistral released a preview of Mistral 5 Nano, part of its NemoChonk family, built together with NVIDIA. It has 95.2B parameters in total, of which 6.7B are active per token.\n\nIt takes text and images, has a 1M-token context and lets you choose low, high or max reasoning effort per request. Mistral says it serves on one H100 or H200.",
+   "why": "It brings near-frontier open performance into a single data-center GPU, but it is still too big for consumer cards.",
+   "size": "95B MoE, 7B active",
+   "license": "mistral-5-ecosystem-open-weight-license",
+   "score": 2413.0,
+   "hot": true,
+   "fit": {
+    "params_b": 95.0,
+    "active_b": 7.0,
+    "param_source": "name",
+    "weights_gb": {
+     "fp16": 176.95,
+     "q8": 94.01,
+     "q4": 49.77
+    },
+    "kv_per_token_bytes": 8192,
+    "kv_window_bytes": 0,
+    "max_context": 1048576,
+    "native_gb": 0.0,
+    "exact": false,
+    "notes": [
+     "Latent-space experts: parameter estimate from config is rough.",
+     "32 Mamba-style blocks with a fixed-size state.",
+     "Parameter count taken from the name."
+    ]
+   },
+   "pc": "no",
+   "pcnote": "About 51 GB even at 4-bit: needs a bigger GPU or several.",
+   "seen": "2026-12-17",
+   "extra": {
+    "pipeline_tag": "image-text-to-text",
+    "tags": [
+     "vLLM",
+     "image-text-to-text",
+     "license:other"
+    ],
+    "downloads": 29753
+   }
+  },
+  {
+   "id": "curated:embeddinggemma-for-biomedicine",
+   "kind": "post",
+   "date": "2026-12-17",
+   "title": "EmbeddingGemma for Biomedicine",
+   "org": "Google",
+   "src": "AI news roundups",
+   "area": "open",
+   "what": "Small embedding models for medical text and images.",
+   "body": "Small embedding models for medical text and images.",
+   "size": "270M to 740M",
+   "seen": "2026-12-17"
+  },
+  {
+   "id": "curated:inkling-interaction",
+   "kind": "post",
+   "date": "2026-12-17",
+   "title": "Inkling Interaction",
+   "org": "Thinking Machines Lab",
+   "src": "AI news roundups",
+   "area": "omni",
+   "what": "Real-time model that keeps watching and listening while it speaks. Waitlist only.",
+   "body": "Real-time model that keeps watching and listening while it speaks. Waitlist only.",
+   "pc": "cloud",
+   "seen": "2026-12-17"
+  },
+  {
+   "id": "curated:360-jepa",
+   "kind": "post",
+   "date": "2026-12-16",
+   "title": "360°-JEPA",
+   "org": "Research",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "Top trending paper. Adapts frozen image encoders to 360° panoramas at no extra speed cost.",
+   "body": "Top trending paper. Adapts frozen image encoders to 360° panoramas at no extra speed cost.",
+   "hot": true,
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "hf:apple/FLiTo",
+   "kind": "model",
+   "date": "2026-12-16",
+   "title": "FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "org": "apple",
+   "src": "Hugging Face",
+   "area": "media",
+   "what": "Apple's one-step image-to-3D model. It makes 3D Gaussians and meshes in about 0.2 seconds on a B200 GPU.",
+   "body": "Apple released FLiTo, a model that turns one image into a 3D object in a single step. Apple says it takes about 0.2 seconds on a B200 GPU and about 3 seconds on a MacBook with an M5 Max chip.\n\nFLiTo is distilled from Apple's slower LiTo model and outputs 3D Gaussians with view-dependent appearance, plus meshes. It will be presented at ICLR 2027.",
+   "why": "Fast single-image 3D makes 3D content creation practical on a laptop.",
+   "license": "apple-amlr",
+   "score": 877.0,
+   "seen": "2026-12-16",
+   "extra": {
+    "pipeline_tag": "image-to-3d",
+    "tags": [
+     "3d",
+     "gaussian-splatting",
+     "image-to-3d",
+     "license:apple-amlr"
+    ],
+    "downloads": 68196
+   }
+  },
+  {
+   "id": "curated:gemini-live-1-and-live-duplex-1",
+   "kind": "post",
+   "date": "2026-12-16",
+   "title": "Gemini Live 1 and Live Duplex 1",
+   "org": "Google",
+   "src": "AI news roundups",
+   "area": "omni",
+   "what": "Real-time voice and video models, now generally available.",
+   "body": "Real-time voice and video models, now generally available.",
+   "pc": "cloud",
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "curated:muse-image-2-and-muse-video-2",
+   "kind": "post",
+   "date": "2026-12-16",
+   "title": "Muse Image 2 and Muse Video 2",
+   "org": "Meta",
+   "src": "AI news roundups",
+   "area": "media",
+   "what": "New image and video models. Clips up to 30 seconds with sound, API only.",
+   "body": "New image and video models. Clips up to 30 seconds with sound, API only.",
+   "pc": "cloud",
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "curated:tesla-driverless-permit-and-cybercab-pause",
+   "kind": "post",
+   "date": "2026-12-16",
+   "title": "Tesla driverless permit and Cybercab pause",
+   "org": "Tesla",
+   "src": "TechCrunch",
+   "area": "vlm",
+   "what": "Applied for a California driverless test permit. An empty Cybercab hit a barrier in Texas, so rides there are paused.",
+   "body": "Applied for a California driverless test permit. An empty Cybercab hit a barrier in Texas, so rides there are paused.",
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "curated:gpt-6-2-cyber-and-gemini-titanium",
+   "kind": "post",
+   "date": "2026-12-16",
+   "title": "GPT-6.2 Cyber and Gemini Titanium",
+   "org": "OpenAI, Google",
+   "src": "AI news roundups",
+   "area": "frontier",
+   "what": "Security models for approved groups only.",
+   "body": "Security models for approved groups only.",
+   "pc": "cloud",
+   "seen": "2026-12-16"
+  },
+  {
+   "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "kind": "model",
+   "date": "2026-12-14",
+   "title": "DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "An updated DeepSeek-V4.1-Flash that fixes weak spots of earlier versions. DeepSeek says it matches open models several times its size but still trails the best closed models.",
+   "body": "DeepSeek published a new checkpoint of V4.1-Flash, dated December 14. The team says it fixes weak spots of the earlier 1017 release.\n\nOn DeepSeek's own benchmarks it matches open models several times its size, while still trailing the best closed models. The weights are released under the MIT license.",
+   "why": "It is one of the strongest openly licensed models, though it needs a multi-GPU server.",
+   "size": "763B MoE, 34.4B active",
+   "license": "mit",
+   "score": 4735.0,
+   "hot": true,
+   "fit": {
+    "params_b": 763.21,
+    "active_b": 34.41,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 1421.58,
+     "q8": 755.21,
+     "q4": 399.82
+    },
+    "kv_per_token_bytes": 81920,
+    "kv_window_bytes": 0,
+    "max_context": 1048576,
+    "native_gb": 729.4,
+    "exact": false,
+    "notes": [
+     "Compressed or shared KV cache: the KV figure is an upper bound."
+    ]
+   },
+   "pc": "no",
+   "pcnote": "About 403 GB even at 4-bit: needs a bigger GPU or several.",
+   "seen": "2026-12-14",
+   "extra": {
+    "pipeline_tag": "image-text-to-text",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "fp8",
+     "license:mit"
+    ],
+    "downloads": 152991
+   }
+  },
+  {
+   "id": "hf:Qwen/Qwen4-35B-A3B",
+   "kind": "model",
+   "date": "2026-12-08",
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "Qwen's new open MoE model mixes linear and sparse attention, which gives a native 1M-token context with a much smaller KV cache. It also adds n-gram embedding tables.",
+   "body": "The Qwen team released open weights for Qwen4-35B-A3B under Apache 2.0. It is a mixture-of-experts model that uses only a small part of its weights for each token.\n\nThree of every four layers use linear attention, which keeps a fixed-size state instead of a growing cache. That is how the model reaches a native context of about 1M tokens. The model card says new n-gram embeddings improve quality without extra compute or accelerator memory.",
+   "why": "Long context usually costs a lot of GPU memory; this design keeps the KV cache small, which matters most on consumer GPUs.",
+   "size": "56.8B MoE, 3B active",
+   "license": "apache-2.0",
+   "score": 11324.0,
+   "hot": true,
+   "fit": {
+    "params_b": 56.82,
+    "active_b": 3.0,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 105.84,
+     "q8": 56.23,
+     "q4": 29.77
+    },
+    "kv_per_token_bytes": 20480,
+    "kv_window_bytes": 0,
+    "max_context": 1048576,
+    "native_gb": 105.8,
+    "exact": true,
+    "notes": [
+     "30 of 40 layers use linear attention or Mamba with a fixed-size state.",
+     "Has n-gram embedding tables: the parameter count includes large lookup tables."
+    ]
+   },
+   "pc": "tight",
+   "pcnote": "About 31.4 GB at 4-bit, 15.9 GB over your VRAM. Runs with layers in RAM; still usable since 3.0B of 56.8B are active.",
+   "seen": "2026-12-08",
+   "extra": {
+    "pipeline_tag": "image-text-to-text",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "image-text-to-text",
+     "license:apache-2.0"
+    ],
+    "downloads": 475674
+   }
+  }
+ ]
+}

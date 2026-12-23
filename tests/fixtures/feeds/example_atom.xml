@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Example Research</title>
+<entry><title>A world model for warehouse robots</title><link rel="alternate" href="https://example.org/posts/world-model"/><published>2026-12-22T12:00:00Z</published><summary>We train a world model that predicts robot arm motion from video.</summary></entry>
+</feed>

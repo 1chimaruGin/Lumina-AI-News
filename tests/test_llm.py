@@ -1,0 +1,72 @@
+import json
+from types import SimpleNamespace
+
+import pytest
+
+from radar.models import Item
+
+anthropic = pytest.importorskip("anthropic")
+from radar.llm.anthropic_llm import AnthropicSummarizer  # noqa: E402
+
+
+class FakeMessages:
+    def __init__(self, payloads, stop_reason="end_turn"):
+        self.payloads, self.stop_reason, self.calls = list(payloads), stop_reason, []
+
+    def create(self, **kw):
+        self.calls.append(kw)
+        text = json.dumps(self.payloads.pop(0))
+        return SimpleNamespace(stop_reason=self.stop_reason, content=[SimpleNamespace(type="text", text=text)])
+
+
+def client_with(messages):
+    return SimpleNamespace(beta=SimpleNamespace(messages=messages))
+
+
+def items():
+    return [
+        Item(
+            id="hf:a/b",
+            kind="model",
+            date="2026-12-22",
+            title="b-Instruct",
+            text="B is a model.",
+            extra={"pipeline_tag": "text-generation"},
+        )
+    ]
+
+
+def test_summarize_applies_structured_output():
+    msgs = FakeMessages(
+        [{"items": [{"id": "hf:a/b", "area": "agents", "title": "B", "what": "An agent model.", "hot": True}]}]
+    )
+    s = AnthropicSummarizer(client=client_with(msgs))
+    it = items()
+    s.summarize(it, "VLMs")
+    assert (it[0].area, it[0].title, it[0].what, it[0].hot) == ("agents", "B", "An agent model.", True)
+    call = msgs.calls[0]
+    assert call["model"] == "claude-opus-5-6" and call["fallbacks"] == "default"
+    assert call["output_config"]["format"]["type"] == "json_schema"
+    assert "thinking" not in call and "temperature" not in call
+
+
+def test_bad_stop_reason_falls_back_to_rules():
+    msgs = FakeMessages([{"items": []}], stop_reason="refusal")
+    s = AnthropicSummarizer(client=client_with(msgs))
+    it = items()
+    s.summarize(it, "VLMs")
+    assert it[0].area == "open" and it[0].what == "B is a model."
+
+
+def test_digest_uses_schema_output():
+    msgs = FakeMessages([{"lead": "L", "trend": "T", "focus": "F"}])
+    s = AnthropicSummarizer(client=client_with(msgs))
+    assert s.digest(items(), "daily", "Dec 23", "VLMs") == {"lead": "L", "trend": "T", "focus": "F"}
+
+
+def test_make_summarizer_without_key_uses_rules(monkeypatch):
+    from radar.llm import make_summarizer
+
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
+    assert make_summarizer("anthropic").name == "rules"

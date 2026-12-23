@@ -1,0 +1,20 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install ".[llm,dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q
+      - name: Offline demo run
+        run: python -m radar run --fixtures tests/fixtures --now 2026-12-23T03:30:00+00:00 --no-llm --output /tmp/news.json

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "author": "mistralai",
+  "createdAt": "2026-12-17T10:00:00.000Z",
+  "likes": 2413,
+  "downloads": 29753,
+  "pipeline_tag": "image-text-to-text",
+  "tags": [
+   "vLLM",
+   "image-text-to-text",
+   "license:other"
+  ],
+  "cardData": {
+   "license": "other",
+   "license_name": "mistral-5-ecosystem-open-weight-license"
+  },
+  "trendingScore": 2210
+ },
+ {
+  "id": "meta-models/Muse-Glimmer-1.5-30B",
+  "author": "meta-models",
+  "createdAt": "2026-12-18T09:00:00.000Z",
+  "likes": 1520,
+  "downloads": 36579,
+  "pipeline_tag": "image-text-to-text",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "image-text-to-text",
+   "license:apache-2.0"
+  ],
+  "cardData": {
+   "license": "apache-2.0"
+  },
+  "safetensors": {
+   "parameters": {
+    "BF16": 29776600000
+   },
+   "total": 29776600000
+  },
+  "trendingScore": 1610
+ },
+ {
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "author": "deepseek-ai",
+  "createdAt": "2026-12-14T15:00:00.000Z",
+  "likes": 4735,
+  "downloads": 152991,
+  "pipeline_tag": "image-text-to-text",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "fp8",
+   "license:mit"
+  ],
+  "cardData": {
+   "license": "mit"
+  },
+  "safetensors": {
+   "parameters": {
+    "BF16": 20000000000,
+    "F8_E4M3": 743205300000
+   },
+   "total": 763205300000
+  },
+  "trendingScore": 1400
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "author": "Qwen",
+  "createdAt": "2026-12-08T06:25:25.000Z",
+  "likes": 11324,
+  "downloads": 475674,
+  "pipeline_tag": "image-text-to-text",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "image-text-to-text",
+   "license:apache-2.0"
+  ],
+  "cardData": {
+   "license": "apache-2.0"
+  },
+  "safetensors": {
+   "parameters": {
+    "BF16": 56823300000
+   },
+   "total": 56823300000
+  },
+  "trendingScore": 1350
+ },
+ {
+  "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "author": "nvidia",
+  "createdAt": "2026-12-18T12:00:00.000Z",
+  "likes": 857,
+  "downloads": 11344,
+  "pipeline_tag": "text-generation",
+  "tags": [
+   "transformers",
+   "safetensors",
+   "mixture-of-experts",
+   "license:other"
+  ],
+  "cardData": {
+   "license": "other",
+   "license_name": "openmdw-1.1"
+  },
+  "safetensors": {
+   "parameters": {
+    "BF16": 31577900000
+   },
+   "total": 31577900000
+  },
+  "trendingScore": 1200
+ },
+ {
+  "id": "apple/FLiTo",
+  "author": "apple",
+  "createdAt": "2026-12-16T18:00:00.000Z",
+  "likes": 877,
+  "downloads": 68196,
+  "pipeline_tag": "image-to-3d",
+  "tags": [
+   "3d",
+   "gaussian-splatting",
+   "image-to-3d",
+   "license:apple-amlr"
+  ],
+  "cardData": {
+   "license": "apple-amlr"
+  },
+  "trendingScore": 900
+ },
+ {
+  "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+  "author": "unsloth",
+  "createdAt": "2026-12-19T00:00:00.000Z",
+  "likes": 746,
+  "downloads": 2018639,
+  "pipeline_tag": "image-text-to-text",
+  "tags": [
+   "gguf",
+   "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B"
+  ],
+  "gguf": {
+   "total": 29776600000
+  },
+  "trendingScore": 800
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "author": "Lightricks",
+  "createdAt": "2026-11-20T10:00:00.000Z",
+  "likes": 16857,
+  "downloads": 3546168,
+  "pipeline_tag": "image-to-video",
+  "tags": [
+   "image-to-video"
+  ],
+  "trendingScore": 700
+ }
+]

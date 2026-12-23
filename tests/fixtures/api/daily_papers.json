@@ -1,0 +1,29 @@
+[
+ {
+  "paper": {
+   "id": "2612.35593",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements.",
+   "upvotes": 34,
+   "publishedAt": "2026-12-21T00:00:00.000Z"
+  }
+ },
+ {
+  "paper": {
+   "id": "2612.35514",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning.",
+   "upvotes": 11,
+   "publishedAt": "2026-12-21T00:00:00.000Z"
+  }
+ },
+ {
+  "paper": {
+   "id": "2612.35476",
+   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+   "ai_summary": "Frontier models can act as interactive weight-space programmers to bypass RL-hardened LLM safety, while deterministic weight-locking defenses and mechanistic audits can block such attacks and autonomous self-edits.",
+   "upvotes": 5,
+   "publishedAt": "2026-12-21T00:00:00.000Z"
+  }
+ }
+]

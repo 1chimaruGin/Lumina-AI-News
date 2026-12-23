@@ -1,0 +1,46 @@
+# Lumina AI News settings. Every key is optional.
+
+[hardware]
+gpu = "rtx-5070-ti"   # default GPU for the stored verdict; the page lets visitors pick any GPU (`python -m radar gpus`)
+ram_gb = 32           # system RAM, used for the "tight" (offload) verdict
+context = 32768       # context length used for the KV-cache estimate
+
+[site]
+timezone = "Asia/Tokyo"
+output = "docs/news.json"
+keep_days = 30
+max_items = 250
+weekly_day = "saturday"
+focus = "VLM, VLA and world models"
+focus_label = "For VLM, VLA and world models"
+focus_areas = ["vlm"]
+
+[llm]
+provider = "anthropic"     # "anthropic" or "none" (rule-based, free)
+model = "claude-opus-5-6"  # any Claude model id
+effort = "low"             # low keeps cost and latency down for short summaries
+
+[sources.huggingface_models]
+enabled = true
+limit = 40          # trending models to look at per run
+new_days = 14       # only models created in the last N days
+min_likes = 50
+include_derivatives = false   # skip GGUF/AWQ/fine-tune copies of the same model
+
+[sources.huggingface_papers]
+enabled = true
+min_upvotes = 10
+
+[sources.arxiv]
+enabled = true
+query = 'cat:cs.RO AND (abs:"vision-language-action" OR abs:"world model")'
+max_results = 25
+
+[sources.feeds]
+enabled = true
+list = [
+  { name = "Hugging Face blog", url = "https://huggingface.co/blog/feed.xml" },
+  { name = "OpenAI", url = "https://openai.com/news/rss.xml" },
+  { name = "Google DeepMind", url = "https://deepmind.google/blog/rss.xml" },
+  { name = "NVIDIA Technical Blog", url = "https://developer.nvidia.com/blog/feed" },
+]

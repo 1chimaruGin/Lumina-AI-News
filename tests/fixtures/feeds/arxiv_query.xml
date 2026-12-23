@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<entry><id>http://arxiv.org/abs/2612.00001v1</id><published>2026-12-22T18:00:00Z</published><title>An Example Vision-Language-Action Model</title><summary>We present an example VLA model for testing the parser.</summary><author><name>A. Author</name></author><author><name>B. Author</name></author></entry>
+</feed>
