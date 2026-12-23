@@ -20,8 +20,8 @@ def items():
 def test_art_only_where_no_real_image_and_within_limit(tmp_path):
     prompts = []
     its = items()
-    n = art.generate(its, tmp_path, per_run=1, caller=lambda p, s: prompts.append(p) or JPEG)
-    assert n == 1 and its[0].art and (tmp_path / its[0].art).is_file()
+    st = art.generate(its, tmp_path, per_run=1, caller=lambda p, s: prompts.append(p) or JPEG)
+    assert st["made"] == 1 and its[0].art and (tmp_path / its[0].art).is_file()
     assert not its[1].art and not its[2].art and its[3].art == "art/old.webp"
     assert "No text" in prompts[0] and "7B" not in prompts[0]
 
@@ -31,19 +31,19 @@ def test_limit_stops_and_errors_keep_colour_art(tmp_path):
         raise art.LimitReached("429")
 
     its = items()
-    assert art.generate(its, tmp_path, per_run=5, caller=limited) == 0
+    assert art.generate(its, tmp_path, per_run=5, caller=limited)["made"] == 0
     assert not any(i.art for i in its[:3])
 
     def broken(p, s):
         raise RuntimeError("boom")
 
-    assert art.generate(its, tmp_path, per_run=5, caller=broken) == 0
+    assert art.generate(its, tmp_path, per_run=5, caller=broken)["made"] == 0
 
 
 def test_off_without_keys_or_limit(tmp_path, monkeypatch):
     monkeypatch.delenv("CLOUDFLARE_API_TOKEN", raising=False)
-    assert art.generate(items(), tmp_path, per_run=5) == 0
-    assert art.generate(items(), tmp_path, per_run=0, caller=lambda p, s: JPEG) == 0
+    assert art.generate(items(), tmp_path, per_run=5)["made"] == 0
+    assert art.generate(items(), tmp_path, per_run=0, caller=lambda p, s: JPEG)["made"] == 0
 
 
 def test_concept_drops_names_and_numbers():
@@ -51,3 +51,34 @@ def test_concept_drops_names_and_numbers():
         id="x", kind="model", date="", title="", what="A 30B-parameter model from Meta (Muse) for GPT-style chat."
     )
     assert art.concept(it) == "A model from Meta for chat"
+
+
+def test_failed_check_retries_once_then_keeps_colour_art(tmp_path):
+    verdicts = iter([(False, "text"), (True, "fine"), (False, "blank"), (False, "logo")])
+    checks = []
+
+    def checker(data, mt, it):
+        checks.append(it.id)
+        return next(verdicts)
+
+    its = items()
+    st = art.generate(its, tmp_path, per_run=5, caller=lambda p, s: JPEG, checker=checker, today="2026-12-23")
+    assert st["made"] == 1 and st["passed_retry"] == 1 and st["failed"] == 1 and st["calls"] == 4
+    assert its[0].art and its[0].extra["art_ok"] == "2026-12-23"
+    assert not its[2].art and its[2].extra["art_failed"] == "2026-12-23"
+    st2 = art.generate(its, tmp_path, per_run=5, caller=lambda p, s: JPEG, checker=lambda *a: (True, "fine"))
+    assert st2["calls"] == 0  # a story that failed twice is not tried again
+
+
+def test_old_art_is_checked_and_bad_art_removed(tmp_path):
+    (tmp_path / "art").mkdir()
+    (tmp_path / "art" / "old.webp").write_bytes(JPEG)
+    its = items()
+    st = art.generate(its, tmp_path, per_run=0, checker=lambda *a: (False, "garbled text"))
+    assert st["removed"] == 1 and its[3].art == "" and not (tmp_path / "art" / "old.webp").exists()
+
+
+def test_budget_stops_before_the_free_limit(tmp_path):
+    its = [Item(id=f"feed:{n}", kind="post", date="2026-12-22", title=str(n), what="Chips.") for n in range(10)]
+    st = art.generate(its, tmp_path, per_run=10, caller=lambda p, s: JPEG, neuron_budget=3 * art.NEURONS_PER_IMAGE)
+    assert st["calls"] == 3 and st["made"] == 3

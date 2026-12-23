@@ -77,3 +77,33 @@ def test_clean_points_trims_bullets_and_duplicates():
 
     assert clean_points(["- One  thing.", "• One thing.", "Two", "", "3", "4", "5"]) == ["One thing.", "Two", "3", "4"]
     assert clean_points("not a list") == []
+
+
+def test_check_art_sends_image_and_fails_closed():
+    from radar.llm.anthropic_llm import AnthropicSummarizer
+    from radar.models import Item
+
+    class Resp:
+        def __init__(self, text):
+            self.stop_reason = "end_turn"
+            self.content = [type("B", (), {"type": "text", "text": text})()]
+
+    class Msgs:
+        def __init__(self, outs):
+            self.outs, self.calls = list(outs), []
+
+        def create(self, **kw):
+            self.calls.append(kw)
+            out = self.outs.pop(0)
+            if isinstance(out, Exception):
+                raise out
+            return Resp(out)
+
+    msgs = Msgs(['{"ok": true, "reason": "fine"}', "not json"])
+    client = type("C", (), {"beta": type("B", (), {"messages": msgs})()})()
+    s = AnthropicSummarizer(client=client)
+    it = Item(id="x", kind="post", date="2026-12-23", title="T", what="A robot story.")
+    assert s.check_art(b"img", "image/webp", it) == (True, "fine")
+    block = msgs.calls[0]["messages"][0]["content"][0]
+    assert block["type"] == "image" and block["source"]["media_type"] == "image/webp"
+    assert s.check_art(b"img", "image/webp", it)[0] is False  # bad output never passes

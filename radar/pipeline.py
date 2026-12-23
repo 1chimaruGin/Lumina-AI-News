@@ -161,7 +161,15 @@ def run(
         images.add_images(fetcher, items, today.isoformat(), limit=cfg.images_per_run)
     docs = Path(cfg.output).parent
     if not dry_run:
-        art.generate(items, docs, cfg.art_per_run if art_limit is None else art_limit)
+        n = cfg.art_per_run if art_limit is None else art_limit
+        art.generate(
+            items,
+            docs,
+            n,
+            checker=getattr(summarizer, "check_art", None),
+            today=today.isoformat(),
+            neuron_budget=min(8500.0, max(n, 1) * 2 * art.NEURONS_PER_IMAGE),
+        )
     settings = cfg.fit_settings
     for it in items:
         store.apply_fit(it, cfg.gpu, settings)

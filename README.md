@@ -29,6 +29,12 @@ a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple S
   it under CC BY, CC BY-SA or CC0; a model gets a picture only from its own repo, and only when the
   repo licence is permissive (Apache 2.0, MIT, BSD, CC BY, CC0). Each image is credited with its
   licence. Everything else, including all news and blog images, gets generated colour art instead.
+- **Generated card art where no real image is allowed.** Stories without a licensed image get an
+  abstract cover from FLUX.1 schnell (Apache 2.0) on Cloudflare Workers AI's free tier. Claude looks
+  at every image before it goes live (fits the story, no garbled text or logos, not broken); a failed
+  image is made again once, then the story keeps its colour art. Each run stays under the free
+  daily allowance and every image is labelled as AI-made. Set `CLOUDFLARE_API_TOKEN` and
+  `CLOUDFLARE_ACCOUNT_ID` as repo secrets to turn it on.
 - **Covers the GPUs people actually own.** 26 consumer cards (RTX 30, 40 and 50 series, Radeon,
   Intel Arc) grouped into 8, 10, 12, 16, 24 and 32 GB classes, plus Macs with 16 to 128 GB of
   unified memory, plus a few data-center cards for reference. Macs get the share of memory macOS
@@ -68,7 +74,7 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 62 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 73 tests; fixtures are real configs copied from the Hub. |
 
 ## The GPU-fit estimate
 

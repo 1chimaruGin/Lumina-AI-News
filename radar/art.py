@@ -88,7 +88,7 @@ class LimitReached(RuntimeError):
     pass
 
 
-def _call(account: str, token: str, prompt: str, seed: int, timeout: float = 90) -> bytes:
+def _call(account: str, token: str, prompt: str, seed: int, timeout: float = 90) -> bytes:  # noqa: ARG001
     body = json.dumps({"prompt": prompt, "steps": 4}).encode()  # this model takes no seed
     req = urllib.request.Request(
         URL.format(account=account),
@@ -110,39 +110,98 @@ def _call(account: str, token: str, prompt: str, seed: int, timeout: float = 90)
     return base64.b64decode(img)
 
 
-def generate(items: list[Item], docs_dir: str | Path, per_run: int, caller=None) -> int:
-    """Make art for up to ``per_run`` stories that have neither a real image nor art yet."""
+def _media_type(data: bytes) -> str:
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "image/webp"
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return "image/png"
+    return "image/jpeg"
+
+
+def generate(
+    items: list[Item],
+    docs_dir: str | Path,
+    per_run: int,
+    caller=None,
+    checker=None,
+    today: str = "",
+    neuron_budget: float = 8500,
+) -> dict:
+    """Make art for up to ``per_run`` stories that have neither a real image nor art yet.
+
+    ``checker(image_bytes, media_type, item) -> (ok, reason)`` reviews each image (Claude vision).
+    A failed image is made again once; if that fails too, the story keeps its colour art and is
+    not tried again. Art made before the checker existed is checked once as well. Stops at
+    ``neuron_budget`` so a run never goes past Cloudflare's free daily allowance."""
+    stats = {"made": 0, "passed_first": 0, "passed_retry": 0, "failed": 0, "rechecked": 0, "removed": 0, "calls": 0}
+    docs = Path(docs_dir)
+    if checker:  # check art from before the checker existed
+        for it in items:
+            if it.art and "art_ok" not in it.extra and (docs / it.art).is_file():
+                data = (docs / it.art).read_bytes()
+                ok, why = checker(data, _media_type(data), it)
+                stats["rechecked"] += 1
+                if ok:
+                    it.extra["art_ok"] = today or "yes"
+                else:
+                    log.info("Card art for %s failed its check (%s); making it again", it.id, why)
+                    (docs / it.art).unlink()
+                    it.art = ""
+                    stats["removed"] += 1
     if per_run <= 0:
-        return 0
+        return stats
     account = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
     token = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
     if not caller and not (account and token):
         log.info("Card art: no Cloudflare keys, keeping colour art")
-        return 0
+        return stats
     call = caller or (lambda p, s: _call(account, token, p, s))
-    docs = Path(docs_dir)
     todo = sorted(
-        (i for i in items if not i.image and not i.art),
+        (i for i in items if not i.image and not i.art and "art_failed" not in i.extra),
         key=lambda i: (i.hot, i.date, i.score),
         reverse=True,
     )[:per_run]
-    made = 0
+    stop = False
     for it in todo:
-        seed = int(hashlib.sha1(it.id.encode()).hexdigest()[:8], 16) % 1_000_000
-        try:
-            data, ext = _shrink(call(prompt_for(it), seed))
-        except LimitReached as e:
-            log.warning("Card art: daily limit reached, stopping (%s)", e)
+        good = None
+        for attempt in (1, 2):
+            if (stats["calls"] + 1) * NEURONS_PER_IMAGE > neuron_budget:
+                stop = True
+                break
+            seed = int(hashlib.sha1(f"{it.id}:{attempt}".encode()).hexdigest()[:8], 16) % 1_000_000
+            try:
+                stats["calls"] += 1
+                data, ext = _shrink(call(prompt_for(it), seed))
+            except LimitReached as e:
+                log.warning("Card art: daily limit reached, stopping (%s)", e)
+                stop = True
+                break
+            except Exception as e:
+                log.warning("Card art for %s failed: %s", it.id, e)
+                continue
+            if checker:
+                ok, why = checker(data, _media_type(data), it)
+                if not ok:
+                    log.info("Card art for %s, try %d, failed the check: %s", it.id, attempt, why)
+                    continue
+                stats["passed_first" if attempt == 1 else "passed_retry"] += 1
+            good = (data, ext)
             break
-        except Exception as e:
-            log.warning("Card art for %s failed: %s", it.id, e)
-            continue
-        rel = art_path(it)
-        if ext != "webp":
-            rel = rel[: -len("webp")] + ext
-        (docs / rel).parent.mkdir(parents=True, exist_ok=True)
-        (docs / rel).write_bytes(data)
-        it.art = rel
-        made += 1
-    log.info("Card art: made %d (about %.0f neurons)", made, made * NEURONS_PER_IMAGE)
-    return made
+        if good:
+            data, ext = good
+            rel = art_path(it)
+            if ext != "webp":
+                rel = rel[: -len("webp")] + ext
+            (docs / rel).parent.mkdir(parents=True, exist_ok=True)
+            (docs / rel).write_bytes(data)
+            it.art = rel
+            if checker:
+                it.extra["art_ok"] = today or "yes"
+            stats["made"] += 1
+        elif not stop:
+            it.extra["art_failed"] = today or "yes"
+            stats["failed"] += 1
+        if stop:
+            break
+    log.info("Card art: %s (about %.0f neurons)", stats, stats["calls"] * NEURONS_PER_IMAGE)
+    return stats
