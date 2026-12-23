@@ -2698,7 +2698,7 @@
    "org": "HuggingFaceSwarms",
    "src": "Hugging Face",
    "area": "open",
-   "what": ". An open 9B model trained to work as a teammate in multi-agent swarms, from the SmolSwarm recipe.",
+   "what": "An open 9B model trained to work as a teammate in multi-agent swarms, from the SmolSwarm recipe.",
    "body": "1. Model Summary. 2. How to use.",
    "size": "9.4B dense",
    "license": "apache-2.0",
