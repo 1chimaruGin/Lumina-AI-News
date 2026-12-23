@@ -29,7 +29,7 @@ log = logging.getLogger(__name__)
 
 MODEL = "@cf/black-forest-labs/flux-1-schnell"
 URL = "https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/" + MODEL
-NEURONS_PER_IMAGE = 57.6
+NEURONS_PER_IMAGE = 70  # measured: a full day of 10,000 ran out after about 147 images
 OUT_W, OUT_H = 960, 540
 
 STYLE = {
@@ -37,7 +37,7 @@ STYLE = {
     "open": "an open glass box releasing streams of light particles, emerald and teal tones",
     "omni": "sound waves and light ribbons flowing around a glowing sphere, cyan and blue",
     "vlm": "a sleek robot arm and camera eye in a calm lab, warm amber light, shallow depth of field",
-    "media": "flowing paint, film frames and colour gradients swirling together, magenta and orange",
+    "media": "flowing paint, soft light ripples and colour gradients swirling together, magenta and orange",
     "agents": "many small glowing nodes linked by bright paths like a city at night, indigo and gold",
     "research": "elegant geometric diagrams and glowing curves on dark paper, blue and white",
     "other": "a modern data centre corridor with soft blue light and reflections",
