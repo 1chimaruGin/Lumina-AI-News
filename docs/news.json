@@ -1472,12 +1472,11 @@
    "org": "ACE-Music",
    "src": "Hugging Face",
    "area": "media",
-   "what": "ACE Music V1 Flash .",
+   "what": "A text-to-music model for generating songs, trending on Hugging Face.",
    "body": "Loop Is All You Need for SOTA Music Generation . ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB. It is built on Qwen3.5 2B modified into a looped transformer , and it streams whole songs on your own machine faster than they play.",
    "license": "ace-music-v1-flash-community-license",
    "score": 1385.0,
    "hot": true,
-   "top": true,
    "seen": "2026-12-23",
    "extra": {
     "pipeline_tag": "text-to-audio",

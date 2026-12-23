@@ -35,6 +35,7 @@ nav.sections a[aria-current=page]{color:var(--ink);border-bottom-color:var(--bra
 .hw label{display:flex;gap:6px;align-items:center}
 .hw select{font:600 13px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;min-height:34px;padding:2px 6px;max-width:220px}
 main{padding:24px 0 48px}
+#view:focus{outline:none}
 /* typography */
 .kicker{font:800 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px}
 .kicker i{width:9px;height:9px;border-radius:50%;display:inline-block}
@@ -46,7 +47,7 @@ h2.sec{font:800 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;bo
 h2.sec a{font-weight:700;letter-spacing:0;text-transform:none;color:var(--brand);font-size:14px}
 /* front page */
 .front{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px}
-.lead{display:block;background:var(--paper);border:1px solid var(--rule);border-top:6px solid var(--a,var(--brand));border-radius:6px;padding:clamp(18px,3vw,32px)}
+.lead{display:block;align-self:start;background:var(--paper);border:1px solid var(--rule);border-top:6px solid var(--a,var(--brand));border-radius:6px;padding:clamp(18px,3vw,32px)}
 .lead .hed{font-size:clamp(30px,4.4vw,50px);line-height:1.05}
 .lead .dek{font-size:clamp(17px,2vw,20px);margin-top:10px}
 .lead:hover .hed,.story:hover .hed,.row:hover .hed{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
@@ -124,7 +125,7 @@ footer{border-top:1px solid var(--rule);color:var(--mute);font-size:13px;padding
 <nav class="sections" aria-label="Sections"><div class="wrap" id="nav"></div></nav>
 <main><div class="wrap" id="view" tabindex="-1"></div></main>
 <footer><div class="wrap">
-Lumina AI News collects new models from Hugging Face, community-picked papers, arXiv and lab blogs on a schedule, and <span id="gen">an LLM</span> writes the summaries.
+Lumina AI News collects new models from Hugging Face, community-picked papers, arXiv and lab blogs on a schedule. Summaries: <span id="gen">written by an LLM</span>.
 GPU checks are estimates: model weights at 16, 8.5 or 4.5 bits per weight, plus the KV cache for the chosen context, plus about 1 GB for the runtime.
 <b>Runs</b> = fits fully in GPU memory. <b>Tight</b> = needs some layers in system RAM, so slower. <b>No</b> = too big even at 4-bit. Macs can give the GPU about two thirds to three quarters of their memory.
 </div></footer>
@@ -193,7 +194,8 @@ const byDate=(a,b)=>b.date.localeCompare(a.date)||(b.score||0)-(a.score||0);
 
 function front(){
   const items=[...D.items];if(!items.length)return `<p class="empty">No stories yet.</p>`;
-  const lead=items.find(i=>i.top)||[...items].sort(byScore)[0];
+  const good=i=>(i.what||"").length>=60;
+  const lead=items.find(i=>i.top&&good(i))||[...items].filter(good).sort(byScore)[0]||[...items].sort(byScore)[0];
   const rest=items.filter(i=>i!==lead);
   const top=[...rest].sort(byScore).slice(0,5);
   const latest=[...rest].filter(i=>!top.includes(i)).sort(byDate).slice(0,6);
@@ -296,7 +298,7 @@ fetch("news.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
   $("s-ctx").addEventListener("change",e=>{setHW("ctx",Number(e.target.value));route()});
   $("s-ram").addEventListener("change",e=>{setHW("ram",Number(e.target.value));route()});
   const sm=j.generator&&j.generator.summarizer;
-  if(sm==="rules")$("gen").textContent="simple rules (no LLM key set)";else if(sm==="seed")$("gen").textContent="a hand-checked first edition";else if(sm==="claude")$("gen").textContent="Claude";
+  if(sm==="rules")$("gen").textContent="picked from the source by simple rules (no LLM key set yet)";else if(sm==="seed")$("gen").textContent="hand-checked first edition";else if(sm==="claude")$("gen").textContent="written by Claude";
   $("today").textContent=new Date().toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
   $("upd").textContent=j.updated?"Updated "+new Date(j.updated).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" · "+D.items.length+" stories":"";
   route();

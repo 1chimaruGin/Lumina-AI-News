@@ -35,7 +35,7 @@ def card_summary(md: str, limit: int = 1500) -> str:
     """Pull the readable part of a model card: drop frontmatter, badges, tables and code."""
     body = strip_frontmatter(md)
     body = re.sub(r"```.*?```", " ", body, flags=re.S)
-    skip = ("|", "<img", "<a", "<p", "<div", "[![", ">", "#", "<!--", "</")
+    skip = ("|", "<", "[![", ">", "#")
     lines = []
     for ln in body.splitlines():
         t = ln.strip()

@@ -70,7 +70,7 @@ def prune(items: list[Item], today: date, keep_days: int, max_items: int) -> lis
 def pick_top(items: list[Item], today: date) -> None:
     """Exactly one headline card: the most popular hot item of the last three days."""
     recent = (today - timedelta(days=3)).isoformat()
-    candidates = [i for i in items if (i.seen or i.date) >= recent and i.hot and i.score > 0]
+    candidates = [i for i in items if (i.seen or i.date) >= recent and i.hot and i.score > 0 and len(i.what) >= 60]
     if not candidates:
         return  # keep whatever headline is already set
     best = max(candidates, key=lambda i: i.score)
