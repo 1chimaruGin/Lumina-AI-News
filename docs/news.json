@@ -2893,7 +2893,7 @@
    "types": [
     "video"
    ],
-   "size": "60.6B parameters",
+   "size": "about 33.1B parameters",
    "score": 305.0,
    "fit": {
     "params_b": 33.14,
@@ -4438,7 +4438,7 @@
    "types": [
     "3d"
    ],
-   "size": "16.8B parameters",
+   "size": "about 2B parameters",
    "license": "apple-amlr",
    "score": 877.0,
    "fit": {
@@ -5358,7 +5358,7 @@
    "types": [
     "audio"
    ],
-   "size": "13.2B parameters",
+   "size": "about 6.8B parameters",
    "license": "ace-music-v1-flash-community-license",
    "score": 1385.0,
    "hot": true,
@@ -5480,7 +5480,7 @@
    "types": [
     "3d"
    ],
-   "size": "7.3B parameters",
+   "size": "about 7.3B parameters",
    "license": "fair-noncommercial-research-license",
    "score": 206.0,
    "fit": {

@@ -136,7 +136,7 @@ def fill_fit(fetcher: Fetcher, item: Item, settings: Settings) -> bool:
         return False
     fp.notes.append("Size taken from the weight files, assuming 16-bit weights.")
     item.fit = fp.to_json()
-    item.size = item.size or size_label(fp.params_b, fp.active_b, llm=False)
+    item.size = "about " + size_label(fp.params_b, fp.active_b, llm=False)
     return True
 
 
