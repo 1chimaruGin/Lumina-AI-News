@@ -32,6 +32,7 @@ class Config:
     feeds_enabled: bool = True
     images: bool = True  # real images, only where the licence allows reuse
     images_per_run: int = 80
+    points_per_run: int = 200  # stories given bullet points per run (one Claude call per 25)
 
     @property
     def fit_settings(self) -> Settings:

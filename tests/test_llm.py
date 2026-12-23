@@ -70,3 +70,10 @@ def test_make_summarizer_without_key_uses_rules(monkeypatch):
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
     assert make_summarizer("anthropic").name == "rules"
+
+
+def test_clean_points_trims_bullets_and_duplicates():
+    from radar.llm.anthropic_llm import clean_points
+
+    assert clean_points(["- One  thing.", "• One thing.", "Two", "", "3", "4", "5"]) == ["One thing.", "Two", "3", "4"]
+    assert clean_points("not a list") == []

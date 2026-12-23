@@ -155,3 +155,33 @@ def test_backfill_needs_claude_to_rewrite(tmp_path, fixtures_dir, now):
     s = CountingSummarizer()
     run(cfg, FixtureFetcher(fixtures_dir), s, now=now + timedelta(hours=1), backfill_days=7)
     assert s.seen == []  # without an LLM there is nothing better to write
+
+
+class FakePoints(FakeClaude):
+    def __init__(self):
+        super().__init__()
+        self.condensed = []
+
+    def condense(self, items):
+        self.condensed += [i.id for i in items]
+        for it in items:
+            it.points = [f"{it.title} came out.", "It is small."]
+        return len(items)
+
+
+def test_stories_without_points_get_them_once(tmp_path, fixtures_dir, now):
+    cfg = make_cfg(tmp_path)
+    s = FakePoints()
+    run(cfg, FixtureFetcher(fixtures_dir), s, now=now)
+    doc = json.loads((tmp_path / "news.json").read_text())
+    assert s.condensed and all(i.get("points") for i in doc["items"] if i.get("what"))
+    s2 = FakePoints()
+    run(cfg, FixtureFetcher(fixtures_dir), s2, now=now)
+    assert s2.condensed == []  # already done, no second call
+
+
+def test_rules_summarizer_writes_no_points(tmp_path, fixtures_dir, now):
+    cfg = make_cfg(tmp_path)
+    run(cfg, FixtureFetcher(fixtures_dir), HeuristicSummarizer(), now=now)
+    doc = json.loads((tmp_path / "news.json").read_text())
+    assert not any(i.get("points") for i in doc["items"])

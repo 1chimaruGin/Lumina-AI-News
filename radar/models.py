@@ -31,6 +31,7 @@ class Item:
     what: str = ""  # one or two sentences: the card summary
     body: str = ""  # a few short paragraphs for the story page, separated by blank lines
     why: str = ""  # one sentence: why it matters
+    points: list[str] = field(default_factory=list)  # 3-4 short bullets for the story page
     size: str = ""
     license: str = ""
     score: float = 0.0  # popularity signal from the source (likes, upvotes)

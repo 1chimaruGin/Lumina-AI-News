@@ -250,6 +250,11 @@ main{padding:28px 0 64px;min-height:70vh}
 .art .body{font:400 19px/1.75 var(--serif);color:var(--ink2);font-optical-sizing:auto}
 .art .body p{margin:0 0 1.1em}
 .art .body p:first-child::first-letter{float:left;font:800 3.4em/.82 var(--serif);margin:.06em .1em 0 0;color:var(--a)}
+.brief{border-radius:var(--r);padding:20px 22px 8px;background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--a);margin:0 0 22px;box-shadow:var(--sh1,0 1px 2px rgba(0,0,0,.05))}
+.brief b{display:block;font:800 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--a);margin-bottom:10px}
+.brief ul{margin:0;padding:0;list-style:none}
+.brief li{position:relative;padding:0 0 12px 26px;font:500 17px/1.55 var(--sans);color:var(--ink)}
+.brief li::before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--a)}
 .why{border-radius:var(--r);padding:18px 20px;background:color-mix(in srgb,var(--a) 10%,var(--card));border:1px solid color-mix(in srgb,var(--a) 30%,var(--rule));margin:0 0 26px}
 .why b{display:flex;align-items:center;gap:8px;font:800 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--a);margin-bottom:6px}
 .why p{margin:0;font-size:17px;color:var(--ink)}
@@ -592,8 +597,9 @@ function article(id){
 <div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
 ${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:""}
 <div class="art"><div>
+${i.points&&i.points.length?`<div class="brief"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
 ${i.why?`<div class="why"><b>${icon("frontier",14)}Why it matters</b><p>${esc(i.why)}</p></div>`:""}
-${body.length?`<div class="body">${body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:""}
+${body.length&&!(i.points&&i.points.length)?`<div class="body">${body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:""}
 ${fitSection(i)}
 </div>
 <aside class="facts"><h3>Key facts</h3><dl>${specs.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>${url?`<a class="btn" href="${esc(url)}" rel="noopener" target="_blank">Read the source <span aria-hidden="true">→</span></a>`:""}</aside>

@@ -140,6 +140,10 @@ def run(
         log.info("Rewriting %d rule-written summaries", len(redo))
     if added or redo:
         summarizer.summarize(added + redo, cfg.focus)
+    if hasattr(summarizer, "condense"):
+        todo = [i for i in items if not i.points and (i.what or i.body)]
+        if todo:
+            log.info("Bullet points: %d written", summarizer.condense(todo[: cfg.points_per_run]))
     if cfg.images:
         images.add_images(fetcher, items, today.isoformat(), limit=cfg.images_per_run)
     settings = cfg.fit_settings
