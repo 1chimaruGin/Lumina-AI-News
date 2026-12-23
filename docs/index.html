@@ -592,7 +592,7 @@ ${related.length?`<div class="sec"><div><h2>More in ${esc(AREAS[i.area]||"this s
 }
 
 /* ---------- wiring ---------- */
-function countUp(root){if(reduced)return;root.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n,t0=performance.now();const tick=t=>{const p=Math.min(1,(t-t0)/700);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})}
+function countUp(root){if(reduced)return;root.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n;let t0=null;const tick=t=>{if(!el.isConnected)return;if(t0===null)t0=t;const p=Math.max(0,Math.min(1,(t-t0)/700));el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);else el.textContent=n};el.textContent="0";requestAnimationFrame(tick)})}
 function bindLatest(){
   const box=$("latest-body");if(!box)return;
   box.onclick=e=>{const b=e.target.closest("button");if(!b)return;
