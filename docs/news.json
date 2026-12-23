@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:28+09:00",
+ "updated": "2026-12-24T08:05+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -339,6 +339,15 @@
   },
   {
    "type": "daily",
+   "date": "2026-12-24",
+   "period": "Dec 24",
+   "by": "claude",
+   "lead": "A study of frontier LLMs on operational decision scenarios found that adding context about the specific decision improved recommendations more than chain-of-thought prompting did.",
+   "trend": "Several items look at what surrounds the base model rather than the model itself: the context it is given, the harness that runs a robot, and how groups of agents share work. Most are studies, surveys or benchmarks rather than new models.",
+   "focus": "RUA-Arena tests robot-use agent harnesses across different base models, robots and indoor scenes, which is useful for looking at the software around the model. The mobile manipulation survey compares how wheeled, legged and hybrid robots split planning, acting and controlling."
+  },
+  {
+   "type": "daily",
    "date": "2026-12-23",
    "period": "Dec 23",
    "by": "claude",
@@ -447,6 +456,32 @@
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
+   }
+  },
+  {
+   "id": "feed:47c8b3394061",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "org": "OpenAI",
+   "src": "OpenAI",
+   "area": "media",
+   "what": "An OpenAI post that previews how artists can use AI to create and refine animations that stay fully editable.",
+   "body": "OpenAI published a post that gives a deeper preview of AI use in animation. It covers how artists can create animations and then refine them.\n\nThe post describes the animations as fully editable. The item text does not name a model or give a price or release date. It is aimed at artists who work with animation.",
+   "why": "Editable output would let artists and tool builders change AI-made animations rather than start again.",
+   "points": [
+    "OpenAI shared a deeper preview of AI use in animation.",
+    "Artists can create and refine animations that are described as fully editable.",
+    "The item text does not name a model, price or release date."
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "art": "art/9bb21645d86c45.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -596,6 +631,35 @@
    "extra": {
     "image_checked": "2026-12-23",
     "types_checked": true
+   }
+  },
+  {
+   "id": "paper:2612.37522",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+   "url": "https://huggingface.co/papers/2612.37522",
+   "org": "Wuhan Univeristy",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A survey of how mobile robots coordinate body and arm motion. It compares wheeled, legged and hybrid robots by how they split planning, acting and controlling.",
+   "body": "This survey looks at whole-body coordination in robots that both move and handle objects. Body motion affects what the hands can reach, and contact with objects limits how the body can move. Opening a door is one example: a good spot for reaching the handle may leave little room to pull.\n\nThe authors say earlier surveys mostly studied robot type, planning method or learning approach separately. They instead separate the functions of Planning, Acting and Controlling (PAC) from the modules that perform them.\n\nThe split affects what a policy must learn. Depending on the controller, a policy may predict base and arm motions together or only output hand targets. The survey is relevant to people designing mobile robot systems.",
+   "why": "It gives robot builders a way to decide which parts of coordination belong in the planner, the learned policy or the controller.",
+   "points": [
+    "The survey covers wheeled, legged and hybrid robots that move and handle objects.",
+    "It separates planning, acting and controlling functions from the modules that carry them out.",
+    "What the controller handles determines whether a policy predicts full motion or only hand targets.",
+    "It is relevant to engineers and researchers designing mobile manipulation systems."
+   ],
+   "score": 16,
+   "seen": "2026-12-24",
+   "by": "claude",
+   "art": "art/9724ead86af934.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24",
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -814,6 +878,63 @@
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
     "types_checked": true
+   }
+  },
+  {
+   "id": "paper:2612.36623",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+   "url": "https://huggingface.co/papers/2612.36623",
+   "org": "Prague University of Economics and Business",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A study of frontier LLMs on operational decision scenarios. Adding context about the specific decision improved recommendations more than chain-of-thought prompting did.",
+   "body": "The authors ran an experiment with frontier LLMs on operational decision scenarios. They compared adding decision-specific situational context with common prompting techniques.\n\nAdding context improved recommendation quality more than chain-of-thought prompting. Role framing and self-refinement did not help. The findings are relevant to teams that use LLMs to support operational decisions.",
+   "why": "It suggests that teams building decision tools may gain more from supplying relevant context than from tuning prompt style.",
+   "points": [
+    "The experiment tested frontier LLMs on operational decision scenarios.",
+    "Decision-specific context improved recommendation quality more than chain-of-thought prompting.",
+    "Role framing and self-refinement did not help.",
+    "The results are relevant to teams building LLM decision support tools."
+   ],
+   "score": 10,
+   "seen": "2026-12-24",
+   "by": "claude",
+   "art": "art/788af43b122b7f.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24",
+    "art_ok": "2026-12-24"
+   }
+  },
+  {
+   "id": "paper:2612.37516",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.37516",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A benchmark for robot-use agent harnesses, the software around the base model. It tests them across different base models, robots and indoor scenes.",
+   "body": "RUA-Arena is a benchmark that focuses on the harness of a robot-use agent rather than only the model. It evaluates harnesses across base models, robots and indoor scenes.\n\nThe authors studied recursive self-improvement in this embodied setting. They report that it transfers strongly on capable models but stalls on weaker ones. The benchmark is relevant to people who build or test agents that control robots.",
+   "why": "It indicates that self-improving robot agent harnesses depend on the strength of the base model, which matters when choosing one.",
+   "points": [
+    "RUA-Arena evaluates the harnesses used by robot-use agents.",
+    "Tests span different base models, robots and indoor scenes.",
+    "Self-improvement transfers strongly on capable models but stalls on weaker ones.",
+    "It is relevant to people building or testing agents that control robots."
+   ],
+   "score": 10,
+   "seen": "2026-12-24",
+   "by": "claude",
+   "art": "art/b50de2590039aa.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24",
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -3321,6 +3442,35 @@
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
     "types_checked": true
+   }
+  },
+  {
+   "id": "paper:2612.31265",
+   "kind": "paper",
+   "date": "2026-12-18",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "url": "https://huggingface.co/papers/2612.31265",
+   "org": "Salesforce AI Research",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "A study of how groups of up to eight coding agents communicate, share work and combine results, and when they do better than a single agent.",
+   "body": "The authors tested swarms of up to eight coding agents using two frontier models, two open-weight models, five benchmarks and two harnesses. They found that more parallel activity does not always lead to more progress.\n\nAgents checked peers' work at the same time in fewer than 9% of tasks. They produced competing file versions in up to 77%, yet built on the winning version in at most 21% of cases.\n\nOn NL2RepoBench, eight workers improved Qwen3.8-27B by 32% and GLM-5.3-Flash by 19%. Communication guidance from stronger models raised a weaker swarm's reward by about 27 percentage points. Swarm organization often mattered more than richer communication. The work is relevant to developers of multi-agent coding systems.",
+   "why": "It shows that adding more coding agents is not enough, and that how they are organized can matter more than how much they communicate.",
+   "points": [
+    "The study tested up to eight coding agents across four models, five benchmarks and two harnesses.",
+    "Eight workers improved Qwen3.8-27B by 32% on NL2RepoBench, versus 19% for GLM-5.3-Flash.",
+    "Agents verified peers' work concurrently in fewer than 9% of tasks.",
+    "Guidance from stronger models raised a weaker swarm's reward by about 27 percentage points."
+   ],
+   "score": 14,
+   "seen": "2026-12-24",
+   "by": "claude",
+   "art": "art/6739a6cf624691.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24",
+    "art_ok": "2026-12-24"
    }
   },
   {
