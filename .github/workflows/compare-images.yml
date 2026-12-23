@@ -1,13 +1,18 @@
 name: Compare image models
-# One-off quality test of the xAI Grok image models on a few stories. Does not change the site.
+# One-off quality test of the xAI Grok image models on a few stories. Does not change the site:
+# the images go to a workflow artifact and to the "compare" branch, never to main.
 on:
   workflow_dispatch:
     inputs:
       ids:
         description: "Story ids, separated by spaces"
         required: true
+      from_run:
+        description: "Reuse the images of this earlier run instead of making new ones (no cost)"
+        default: ""
 permissions:
-  contents: read
+  contents: write
+  actions: read
 jobs:
   compare:
     runs-on: ubuntu-latest
@@ -17,12 +22,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/compare_image_models.py $IDS
+      - if: inputs.from_run == ''
+        run: python scripts/compare_image_models.py $IDS
         env:
           IDS: ${{ inputs.ids }}
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
-      - uses: actions/upload-artifact@v4
+      - if: inputs.from_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: compare
+          path: compare/
+          run-id: ${{ inputs.from_run }}
+          github-token: ${{ github.token }}
+      - if: inputs.from_run == ''
+        uses: actions/upload-artifact@v4
         with:
           name: compare
           path: compare/
           retention-days: 7
+      - name: Put the images on the compare branch
+        run: |
+          mkdir -p /tmp/out && cp -r compare/. /tmp/out/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan compare
+          git rm -rq --cached .
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/out/. .
+          git add -A
+          git commit -qm "Image model comparison"
+          git push -f origin compare
