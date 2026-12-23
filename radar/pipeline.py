@@ -157,9 +157,14 @@ def run(
         if it.kind == "model" and it.id.startswith("hf:"):
             if not it.types:
                 it.types = modeltypes.from_hf(it.extra.get("pipeline_tag", ""), it.extra.get("tags", []))
-            if not it.fit and "fit_checked" not in it.extra and not dry_run:
+            by_files = bool(it.fit) and it.fit.get("param_source") == "file size"
+            stale = by_files and it.extra.get("fit_v") != 2  # sizes before variants were de-duplicated
+            if (not it.fit and "fit_checked" not in it.extra or stale) and not dry_run:
+                if stale:
+                    it.fit = None
                 hf_models.fill_fit(fetcher, it, cfg.fit_settings)
                 it.extra["fit_checked"] = today.isoformat()
+                it.extra["fit_v"] = 2
     if hasattr(summarizer, "classify_types"):
         todo = [i for i in items if not i.types and "types_checked" not in i.extra and i.kind != "model"]
         if todo:

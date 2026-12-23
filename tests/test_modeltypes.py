@@ -31,6 +31,32 @@ def test_weight_bytes_takes_one_copy_of_the_weights():
     assert weight_bytes(files) == 4.3e9
 
 
+def test_weight_bytes_skips_quantized_copies_and_alternative_checkpoints():
+    single = [
+        {"path": "Model_bf16.safetensors", "lfs": {"size": 66e9}},
+        {"path": "Model_int8.safetensors", "lfs": {"size": 34e9}},
+        {"path": "Model_pruned_int8.safetensors", "lfs": {"size": 21e9}},
+    ]
+    assert weight_bytes(single) == 66e9
+    parts = [
+        {"path": "dit/weights.safetensors", "lfs": {"size": 5.9e9}},
+        {"path": "lm/model.safetensors", "lfs": {"size": 3.9e9}},
+        {"path": "lm-int4/model.safetensors", "lfs": {"size": 1.9e9}},
+        {"path": "lm-mlx-8bit/model.safetensors", "lfs": {"size": 2.1e9}},
+        {"path": "lm-fp8/model.safetensors", "lfs": {"size": 2.5e9}},
+    ]
+    assert round(weight_bytes(parts) / 1e9, 1) == 9.8
+    ckpts = [
+        {"path": "a_1step.ckpt", "lfs": {"size": 4.0e9}},
+        {"path": "a_4step.ckpt", "lfs": {"size": 3.6e9}},
+        {"path": "a_teacher.ckpt", "lfs": {"size": 7.0e9}},
+        {"path": "a_stage1.ckpt", "lfs": {"size": 8.6e9}},
+    ]
+    assert weight_bytes(ckpts) == 4.0e9
+    shards = [{"path": f"model-0000{k}-of-00003.safetensors", "lfs": {"size": 5e9}} for k in (1, 2, 3)]
+    assert weight_bytes(shards) == 15e9
+
+
 def test_video_model_gets_working_memory_and_a_rough_note():
     fp = analyze("acme/video-gen", None, {"total": 5e9})
     item = Item(id="hf:acme/video-gen", kind="model", date="", title="V", types=["video"], fit=fp.to_json())
