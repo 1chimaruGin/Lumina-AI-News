@@ -12,7 +12,11 @@ page with a lead story, top stories and sections, and a full story page for ever
 **"Will it run?"** table covering consumer GPUs from 8 GB to 32 GB and Apple Silicon Macs from
 16 GB to 128 GB.
 
-<!-- Live demo and screenshot go here once the repository is public and Pages is on. -->
+**Live site: https://1chimarugin.github.io/Lumina-AI-News/**
+
+![Front page](docs/assets/front-page.png)
+
+![Runs locally: fit by GPU memory for every open model](docs/assets/runs-locally.png)
 
 ## What makes it different
 
@@ -59,7 +63,7 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 52 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 54 tests; fixtures are real configs copied from the Hub. |
 
 ## The GPU-fit estimate
 
