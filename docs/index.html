@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='.55' stop-color='%23a855f7'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 16v32h22' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='44' cy='20' r='5' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f6f6f3,#0b0d12);--bg2:light-dark(#efeee9,#0f1218);--card:light-dark(#ffffff,#141820);--card2:light-dark(#f3f3ef,#1a1f29);
@@ -153,6 +153,7 @@ main{padding:28px 0 64px;min-height:70vh}
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow2)}
 .card .cover{aspect-ratio:16/8}
+@media(max-width:600px){.card .cover{aspect-ratio:16/6}}
 .card .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card .hed{font-size:20px;line-height:1.22}
 .card .dek{font-size:15px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -238,7 +239,7 @@ main{padding:28px 0 64px;min-height:70vh}
 .byline{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:18px 0 22px;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:14px;color:var(--mute)}
 .byline .who{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700}
 .byline .who span.av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 14px var(--sans);color:#fff;background:var(--a)}
-.hero-art{border-radius:24px;aspect-ratio:21/8;margin-bottom:28px;box-shadow:var(--shadow2)}
+.hero-art{border-radius:24px;aspect-ratio:16/5;max-height:300px;width:100%;margin-bottom:28px;box-shadow:var(--shadow2)}
 .art{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:start}
 .art .body{font:400 19px/1.75 var(--serif);color:var(--ink2);font-optical-sizing:auto}
 .art .body p{margin:0 0 1.1em}
@@ -253,7 +254,7 @@ main{padding:28px 0 64px;min-height:70vh}
 .facts dd{margin:0;font-weight:700;font-size:14.5px;overflow-wrap:anywhere}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:12px;background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff;font:700 15px var(--sans);margin-top:18px;box-shadow:0 8px 20px -8px var(--g2)}
 .btn:hover{filter:brightness(1.08)}
-@media(max-width:960px){.art{grid-template-columns:1fr;gap:24px}.facts{position:static}.hero-art{aspect-ratio:16/8}}
+@media(max-width:960px){.art{grid-template-columns:1fr;gap:24px}.facts{position:static}.hero-art{aspect-ratio:16/7}}
 
 /* fit section */
 .fit{margin-top:36px}

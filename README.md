@@ -7,10 +7,11 @@ Every few hours a GitHub Action collects new models from Hugging Face, community
 arXiv and lab blogs. Claude sorts each story into a section and writes a headline summary, a short
 story and a "why it matters" line. For every open-weight model, a GPU-fit estimator reads the
 model's `config.json` and works out how much memory it needs at 16-bit, 8-bit and 4-bit, plus the
-KV cache for the chosen context length. The result is a static news site on GitHub Pages: a front
-page with a lead story, top stories and sections, and a full story page for every item with a
-**"Will it run?"** table covering consumer GPUs from 8 GB to 32 GB and Apple Silicon Macs from
-16 GB to 128 GB.
+KV cache for the chosen context length. The result is a static news site on GitHub Pages: a lead
+story, a hot-news ticker, a week-at-a-glance map, filterable story cards with generated cover art,
+model cards with memory bars, weekly and daily briefings, and a full story page for every item with
+a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple Silicon Macs from
+16 GB to 128 GB. Pick your own GPU or Mac under **My machine** and every verdict follows it.
 
 **Live site: https://1chimarugin.github.io/Lumina-AI-News/**
 
@@ -63,7 +64,7 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 54 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 56 tests; fixtures are real configs copied from the Hub. |
 
 ## The GPU-fit estimate
 
@@ -147,6 +148,11 @@ Set `provider = "none"` to never call an API.
 
 Only items not seen before are summarized, in batches of 25, so each run costs one or two
 requests.
+
+To fill a gap, for example on a new install, run with `--backfill 7` (or start the **Collect news**
+workflow by hand with `backfill_days` set). It looks back that many days, dates each find by its
+release day, rewrites rule-written summaries with Claude where the source still has the text, and
+writes a briefing for each of those days.
 
 ## Deploy your own
 
