@@ -147,6 +147,13 @@ main{padding:28px 0 64px;min-height:70vh}
 .metro .st:focus-visible circle.o{stroke:var(--brand)}
 .metro .num{font:800 11px var(--sans);fill:#fff;pointer-events:none}
 
+/* model type tags */
+.krow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ttags{display:inline-flex;flex-wrap:wrap;gap:5px}
+.ttag{display:inline-flex;align-items:center;height:20px;padding:0 8px;border-radius:6px;font:700 11px/1 var(--sans);letter-spacing:.02em;color:var(--ink2);background:color-mix(in srgb,var(--a,var(--brand)) 14%,transparent);border:1px solid color-mix(in srgb,var(--a,var(--brand)) 35%,transparent)}
+.mcard .ttags{margin:5px 0 2px}
+.art-head .ttag{height:24px;font-size:12.5px;padding:0 10px}
+.lead .ttag{color:#fff;background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.3)}
 /* filters + grid */
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin-bottom:14px}
 .chips::-webkit-scrollbar{display:none}
@@ -385,7 +392,7 @@ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let D={items:[],digests:[],gpus:[]};
 const FS={overhead_gb:1,reserve_gb:.5,ram_fraction:.75};
 const HW={gpu:"",context:32768,ram_gb:32};
-const F={area:"all",day:null,limit:9,exclude:null};
+const F={area:"all",day:null,limit:9,exclude:null,type:null,typeKey:null};
 
 // Mirrors radar.gpufit.judge (tests/test_page.py checks they agree).
 function judge(fit,gpu){
@@ -393,14 +400,15 @@ function judge(fit,gpu){
   const kv=(fit.kv_per_token_bytes*ctx+fit.kv_window_bytes)/GIB;
   const unified=gpu.kind==="apple";
   const usable=gpu.vram_gb*(gpu.gpu_share||1)-FS.reserve_gb;
-  for(const p of ["fp16","q8","q4"]){const need=fit.weights_gb[p]+kv+FS.overhead_gb;if(need<=usable)return{v:"yes",best:p,need,usable,ctx}}
-  const need=fit.weights_gb.q4+kv+FS.overhead_gb;
+  const work=fit.work_gb||0;
+  for(const p of ["fp16","q8","q4"]){const need=fit.weights_gb[p]+kv+FS.overhead_gb+work;if(need<=usable)return{v:"yes",best:p,need,usable,ctx}}
+  const need=fit.weights_gb.q4+kv+FS.overhead_gb+work;
   if(!unified&&need<=usable+HW.ram_gb*FS.ram_fraction)return{v:"tight",best:null,need,usable,ctx};
   return{v:"no",best:null,need,usable,ctx};
 }
 function maxCtx(fit,gpu){
   const usable=gpu.vram_gb*(gpu.gpu_share||1)-FS.reserve_gb;
-  const free=(usable-FS.overhead_gb-fit.weights_gb.q4)*GIB-fit.kv_window_bytes;
+  const free=(usable-FS.overhead_gb-(fit.work_gb||0)-fit.weights_gb.q4)*GIB-fit.kv_window_bytes;
   if(free<=0)return 0;if(fit.kv_per_token_bytes<=0)return fit.max_context||0;
   const c=Math.floor(free/fit.kv_per_token_bytes);return fit.max_context?Math.min(c,fit.max_context):c;
 }
@@ -446,6 +454,11 @@ const orgName=i=>ORG[i.org]||i.org||(i.kind==="paper"?(i.src==="arXiv"?"arXiv pa
 const link=i=>`#/s/${encodeURIComponent(i.id)}`;
 const aVar=i=>`--a:var(--${HEX[i.area]?i.area:"other"})`;
 const kick=i=>`<span class="kicker">${icon(i.area,13)}${esc(AREAS[i.area]||"News")}</span>`;
+const TYPES={llm:"LLM",vlm:"VLM",vla:"VLA",omni:"Omni",world:"World model","3d":"3D",image:"Image gen",video:"Video gen",speech:"Speech",audio:"Audio & music",embedding:"Embedding"};
+const types=i=>(Array.isArray(i.types)?i.types:[]).filter(t=>TYPES[t]);
+const WORK_NAME={image:"image",video:"video","3d":"3D",world:"world model",audio:"audio"};
+const typeNames=i=>types(i).filter(t=>WORK_NAME[t]).map(t=>WORK_NAME[t]).join(" and ")||"the";
+const typeTags=i=>{const t=types(i);return t.length?`<span class="ttags">${t.map(x=>`<span class="ttag">${esc(TYPES[x])}</span>`).join("")}</span>`:""};
 const meta=i=>{const o=orgName(i);return `<div class="meta">${o?`<span>${esc(o)}</span>`:""}<span>${esc(short(i.date))}</span>${i.hot?' <span class="pill hot">Hot</span>':""}</div>`};
 const bodyParas=i=>(i.body||"").split(/\n\s*\n/).map(s=>s.trim()).filter(p=>p&&p!==(i.what||"").trim());
 function runsInfo(i){
@@ -464,24 +477,24 @@ const byScore=(a,b)=>(b.top?1:0)-(a.top?1:0)||(b.hot?1:0)-(a.hot?1:0)||b.date.lo
 const byDate=(a,b)=>b.date.localeCompare(a.date)||(b.hot?1:0)-(a.hot?1:0)||(b.score||0)-(a.score||0);
 const good=i=>(i.what||"").length>=60;
 
-const card=i=>`<a class="card" href="${link(i)}" style="${aVar(i)}">${cover(i)}<div class="in">${kick(i)}<h3 class="hed">${esc(i.title)}</h3>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}<div class="foot">${runsLine(i)}${meta(i)}</div></div></a>`;
+const card=i=>`<a class="card" href="${link(i)}" style="${aVar(i)}">${cover(i)}<div class="in"><div class="krow">${kick(i)}${typeTags(i)}</div><h3 class="hed">${esc(i.title)}</h3>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}<div class="foot">${runsLine(i)}${meta(i)}</div></div></a>`;
 const mini=i=>`<a class="mini" href="${link(i)}" style="${aVar(i)}">${cover(i,"",false)}<div>${kick(i)}<h3 class="hed">${esc(i.title)}</h3>${meta(i)}</div></a>`;
 
 /* ---------- model fit card with memory bars ---------- */
 function memBars(fit){
   const kv=kvGb(fit),mine=myGpu();
-  const rows=["q4","q8","fp16"].map(p=>[p,fit.weights_gb[p]+kv+FS.overhead_gb]);
+  const rows=["q4","q8","fp16"].map(p=>[p,fit.weights_gb[p]+kv+FS.overhead_gb+(fit.work_gb||0)]);
   const capU=mine?mine.vram_gb*(mine.gpu_share||1)-FS.reserve_gb:null;
   const scale=Math.max(...rows.map(r=>r[1]),capU||0)*1.04;
   const pct=x=>Math.min(100,x/scale*100).toFixed(1);
   return `<div class="mem">${rows.map(([p,v])=>`<div class="mem-row"><span>${PREC[p]}</span><div class="mem-bar"><span style="width:${pct(v)}%;opacity:${capU&&v>capU?.35:.9}"></span>${capU?`<i class="cap" style="left:${pct(capU)}%"></i>`:""}</div><em>${v<100?v.toFixed(1):Math.round(v)} GB</em></div>`).join("")}
-<div class="mem-key"><span>Memory needed at ${fmtCtx(HW.context)} context</span>${capU?`<span>Line: your ${capU.toFixed(1)} GB usable</span>`:""}</div></div>`;
+<div class="mem-key"><span>${fit.work_gb?"Rough estimate, with working memory":`Memory needed at ${fmtCtx(HW.context)} context`}</span>${capU?`<span>Line: your ${capU.toFixed(1)} GB usable</span>`:""}</div></div>`;
 }
 function tierChips(fit){
   const mine=myGpu();
   return `<div class="tiers" aria-label="Fit by memory size">${consumer().map(g=>{const j=judge(fit,g);return `<span class="tier v-${j.v}${mine&&mine.tier===g.tier?" mine":""}" title="${esc(g.kind==="apple"?`Mac with ${g.vram_gb} GB`:g.tier+" GPU")}: ${VLABEL[j.v]}${j.best?" at "+PREC[j.best]:""}">${esc(tierLabel(g))}</span>`}).join("")}</div>`;
 }
-const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i,"",false)}</div><div><h3 class="hed">${esc(i.title)}</h3><div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?' <span class="pill hot">Hot</span>':""}</div></div></div>${runsLine(i)}${memBars(i.fit)}${tierChips(i.fit)}</a>`;
+const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i,"",false)}</div><div><h3 class="hed">${esc(i.title)}</h3>${typeTags(i)}<div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?' <span class="pill hot">Hot</span>':""}</div></div></div>${runsLine(i)}${memBars(i.fit)}${tierChips(i.fit)}</a>`;
 const fitLegend=`<div class="legend"><span><i style="--c:var(--yes)"></i>Runs in GPU memory</span><span><i style="--c:var(--tight)"></i>Tight: some layers in RAM</span><span><i style="--c:var(--no)"></i>Too big</span><span>GPU sizes in GB; Macs by unified memory</span></div>`;
 
 /* ---------- metro map of the week ---------- */
@@ -559,14 +572,21 @@ ${brief?`<div class="sec"><div><h2>${brief.type==="weekly"?"The week in AI":"Tod
 }
 function section(key){
   let list,title,blurb,area;
-  if(key==="local"){list=D.items.filter(i=>i.fit);title="Runs locally";area="open";blurb="Every open model on the radar, with a memory estimate and a fit check for GPUs from 8 to 32 GB and Macs from 16 to 128 GB.";}
+  if(key==="local"){list=D.items.filter(i=>i.fit);title="Runs locally";area="open";blurb="Every open model on the radar, of every type, with a memory estimate and a fit check for GPUs from 8 to 32 GB and Macs from 16 to 128 GB.";}
   else if(key==="all"){list=D.items;title="All stories";area="frontier";blurb="Everything on the radar, newest first.";}
-  else{const areas=SECTION_AREAS[key]||[key];list=D.items.filter(i=>areas.includes(i.area));title=key==="models"?"Models":AREAS[key]||"Section";area=HEX[areas[0]]?areas[0]:"other";blurb=key==="models"?"Frontier, open and live models.":BLURB[key]||"";}
+  else if(key==="models"){list=D.items.filter(i=>types(i).length||SECTION_AREAS.models.includes(i.area));title="Models";area="frontier";blurb="Every model on the radar, tagged by type: language, vision, robot, omni, world, 3D, image, video and audio.";}
+  else{const areas=[key];list=D.items.filter(i=>areas.includes(i.area));title=AREAS[key]||"Section";area=HEX[key]?key:"other";blurb=BLURB[key]||"";}
   list=[...list].sort(byDate);
+  if(F.typeKey!==key){F.type=null;F.typeKey=key}
   const head=`<section class="band">${cover({id:"section:"+key,area},"",false)}<span class="kicker" style="color:#fff">${icon(area,13)}Section</span><h1>${esc(title)}</h1><p>${esc(blurb)} ${list.length} ${list.length===1?"story":"stories"}.</p></section>`;
   if(!list.length)return head+`<p class="empty">No stories in this section yet.</p>`;
-  if(key==="local")return head+`<div class="models">${list.map(mcard).join("")}</div>${fitLegend}`;
-  return head+`<div class="grid">${list.map(card).join("")}</div>`;
+  const counts={};list.forEach(i=>types(i).forEach(t=>counts[t]=(counts[t]||0)+1));
+  const present=Object.keys(TYPES).filter(t=>counts[t]);
+  if(F.type&&!counts[F.type])F.type=null;
+  const shown=F.type?list.filter(i=>types(i).includes(F.type)):list;
+  const chips=present.length?`<div class="chips" role="group" aria-label="Filter by model type"><button class="chip" type="button" data-type="" aria-pressed="${!F.type}">All types <small>${list.length}</small></button>${present.map(t=>`<button class="chip" type="button" data-type="${t}" aria-pressed="${F.type===t}">${esc(TYPES[t])} <small>${counts[t]}</small></button>`).join("")}</div>`:"";
+  if(key==="local")return head+chips+`<div class="models">${shown.map(mcard).join("")}</div>${fitLegend}`;
+  return head+chips+`<div class="grid">${shown.map(card).join("")}</div>`;
 }
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
@@ -579,7 +599,7 @@ function fitSection(i){
   const groups=[["PC graphics cards",g=>!["apple","datacenter"].includes(g.kind)],["Apple Silicon Macs",g=>g.kind==="apple"],["Data center",g=>g.kind==="datacenter"]];
   const seg=(k,opts,cur,label)=>`<div class="seg" role="group" aria-label="${label}">${opts.map(([v,l])=>`<button type="button" data-ctl="${k}" data-v="${v}" aria-pressed="${v===cur}">${l}</button>`).join("")}</div>`;
   return `<section class="fit"><h2>Will it run?</h2>
-<p>The weights take about <b>${f.weights_gb.q4.toFixed(1)} GB</b> at 4-bit, <b>${f.weights_gb.q8.toFixed(1)} GB</b> at 8-bit and <b>${f.weights_gb.fp16.toFixed(1)} GB</b> at 16-bit. At ${fmtCtx(HW.context)} context the KV cache adds about <b>${kvGb(f).toFixed(1)} GB</b>.</p>
+<p>The weights take about <b>${f.weights_gb.q4.toFixed(1)} GB</b> at 4-bit, <b>${f.weights_gb.q8.toFixed(1)} GB</b> at 8-bit and <b>${f.weights_gb.fp16.toFixed(1)} GB</b> at 16-bit. ${f.kv_per_token_bytes?`At ${fmtCtx(HW.context)} context the KV cache adds about <b>${kvGb(f).toFixed(1)} GB</b>.`:""}${f.work_gb?` Making ${esc(typeNames(i))} output takes roughly <b>${f.work_gb.toFixed(1)} GB</b> more working memory, so treat this as a rough guide.`:""}</p>
 <div class="ctrls"><span class="lab">Context ${seg("ctx",CTXS,HW.context,"Context length")}</span><span class="lab">System RAM ${seg("ram",RAMS.map(v=>[v,v+" GB"]),HW.ram_gb,"System RAM")}</span></div>
 <div class="need" style="${aVar(i)}"><h3>Total memory needed</h3>${memBars(f)}</div>
 ${groups.map(([label,fn])=>{const ts=tiers().filter(fn);if(!ts.length)return "";return `<div class="tgroup"><h4>${label}</h4><div class="tgrid">${ts.map(t=>{const j=judge(f,t),mc=maxCtx(f,t);const names=t.kind==="apple"?"Unified memory":D.gpus.filter(g=>g.tier===t.tier).map(g=>g.name.replace(/ \d+ GB$/,"")).join(", ");
@@ -598,7 +618,7 @@ function article(id){
   const r=runsInfo(i),sec=SECTION_AREAS.models.includes(i.area)?"models":HEX[i.area]?i.area:"all";
   return `<div style="${aVar(i)}">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Front page</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${esc(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
-<header class="art-head">${kick(i)}<h1 class="hed">${esc(i.title)}</h1>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}</header>
+<header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${esc(i.title)}</h1>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}</header>
 <div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
 ${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">Illustration made by AI (FLUX.1 schnell) to go with this story. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
@@ -635,6 +655,7 @@ function route(){
   document.title=t?`${t.title} · Lumina AI News`:cur==="story"?"Story not found · Lumina AI News":cur?`${(NAV.find(x=>x[0]===cur)||[0,"All stories"])[1]} · Lumina AI News`:"Lumina AI News";
   bindLatest();countUp(v);
   v.querySelectorAll(".metro .st").forEach(g=>{g.addEventListener("click",()=>pickStop(g));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pickStop(g)}})});
+  v.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>{F.type=b.dataset.type||null;const y=scrollY;route();scrollTo(0,y)}));
   v.querySelectorAll("[data-ctl]").forEach(b=>b.addEventListener("click",()=>{setHW(b.dataset.ctl,Number(b.dataset.v));const y=scrollY;route();scrollTo(0,y)}));
   const nv=$("nav"),ac=nv.querySelector("[aria-current]");
   if(ac){const a=ac.getBoundingClientRect(),n=nv.getBoundingClientRect();if(a.left<n.left||a.right>n.right-24)nv.scrollLeft+=a.left-n.left-(n.width-a.width)/2;else if(!cur)nv.scrollLeft=0}

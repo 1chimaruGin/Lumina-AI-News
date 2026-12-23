@@ -44,3 +44,25 @@ console.log(JSON.stringify(out));
 """
         got = json.loads(subprocess.run(["node", "-e", script], capture_output=True, text=True, check=True).stdout)
         assert got == expected, (model, ctx, ram)
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="node not installed")
+@pytest.mark.parametrize("total,work", [(5e9, 4.0), (12e9, 1.5), (2e9, 2.0)])
+def test_js_judge_matches_python_with_working_memory(total, work):
+    js_fn = re.search(r"function judge\(fit,gpu\)\{.*?\n\}", PAGE.read_text(), re.S).group(0)
+    fp = analyze("acme/gen-model", None, {"total": total})
+    fp.work_gb = work
+    s = Settings()
+    expected = {g.id: judge(fp, g, s).verdict for g in CATALOG}
+    script = f"""
+const GIB=1024**3;
+const D={{gpus:{json.dumps([{"id": g.id, "vram_gb": g.vram_gb, "kind": g.kind, "gpu_share": g.gpu_share} for g in CATALOG])}}};
+const FS={{overhead_gb:{s.overhead_gb},reserve_gb:{s.reserve_gb},ram_fraction:{s.ram_fraction}}};
+const HW={{ram_gb:{s.ram_gb},context:{s.context}}};
+{js_fn}
+const fit={json.dumps(fp.to_json())};const out={{}};
+for(const g of D.gpus){{out[g.id]=judge(fit,g).v}}
+console.log(JSON.stringify(out));
+"""
+    got = json.loads(subprocess.run(["node", "-e", script], capture_output=True, text=True, check=True).stdout)
+    assert got == expected

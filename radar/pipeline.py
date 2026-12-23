@@ -7,7 +7,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import art, images, store
+from . import art, images, modeltypes, store
 from .config import Config
 from .http import Fetcher
 from .llm import Summarizer
@@ -153,6 +153,17 @@ def run(
         log.info("Rewriting %d rule-written summaries", len(redo))
     if added or redo:
         summarizer.summarize(added + redo, cfg.focus)
+    for it in items:  # Hugging Face models: type and size from their own metadata
+        if it.kind == "model" and it.id.startswith("hf:"):
+            if not it.types:
+                it.types = modeltypes.from_hf(it.extra.get("pipeline_tag", ""), it.extra.get("tags", []))
+            if not it.fit and "fit_checked" not in it.extra and not dry_run:
+                hf_models.fill_fit(fetcher, it, cfg.fit_settings)
+                it.extra["fit_checked"] = today.isoformat()
+    if hasattr(summarizer, "classify_types"):
+        todo = [i for i in items if not i.types and "types_checked" not in i.extra and i.kind != "model"]
+        if todo:
+            log.info("Model types: %d stories tagged", summarizer.classify_types(todo[:200]))
     if hasattr(summarizer, "condense"):
         todo = [i for i in items if not i.points and (i.what or i.body)]
         if todo:

@@ -9,6 +9,7 @@ from dataclasses import asdict
 from datetime import date, timedelta
 from pathlib import Path
 
+from . import modeltypes
 from .gpufit import CATALOG, Footprint, Settings, get_gpu, judge
 from .gpufit.estimate import BITS
 from .models import Item
@@ -40,9 +41,22 @@ def footprint_from_json(d: dict) -> Footprint:
     return Footprint(**{k: v for k, v in d.items() if k in known})
 
 
+def _set_work(item: Item) -> None:
+    """Add working memory for image, video, 3D and other non-text models, and say it is rough."""
+    wg = modeltypes.work_gb(item.types)
+    item.fit["work_gb"] = wg
+    notes = [n for n in item.fit.get("notes", []) if not n.startswith("Rough estimate:")]
+    note = modeltypes.rough_note(item.types)
+    if note:
+        notes.append(note)
+        item.fit["exact"] = False
+    item.fit["notes"] = notes
+
+
 def apply_fit(item: Item, gpu_id: str, settings: Settings) -> None:
     """Set ``pc`` and ``pcnote`` on an item for the configured GPU."""
     if item.fit:
+        _set_work(item)
         fit = judge(footprint_from_json(item.fit), get_gpu(gpu_id), settings)
         item.pc, item.pcnote = fit.verdict, fit.note
     elif item.area == "frontier" and not item.pc:

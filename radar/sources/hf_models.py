@@ -6,6 +6,7 @@ import logging
 from datetime import UTC, datetime, timedelta
 from urllib.parse import quote
 
+from .. import modeltypes
 from ..gpufit import Settings, analyze
 from ..http import Fetcher, HttpError
 from ..models import Item
@@ -77,6 +78,51 @@ def fetch_card(fetcher: Fetcher, model_id: str) -> str:
         return ""
 
 
+WEIGHT_EXT = (".safetensors", ".bin", ".pt", ".pth", ".ckpt")
+SKIP_FILE = ("optimizer", "training_args", "scheduler", "rng_state")
+
+
+def weight_bytes(files: list[dict]) -> float:
+    """Total size of one copy of the weights in a repo tree, for models with no LLM config
+    (image, video, 3D, speech ...). Uses safetensors when present, skips optimizer states, and
+    takes only the half-precision copy when a folder holds both."""
+    rows = [
+        (f.get("path", ""), float((f.get("lfs") or {}).get("size") or f.get("size") or 0))
+        for f in files
+        if isinstance(f, dict) and f.get("type", "file") == "file"
+    ]
+    rows = [(p, n) for p, n in rows if p.lower().endswith(WEIGHT_EXT) and not any(s in p.lower() for s in SKIP_FILE)]
+    if any(p.lower().endswith(".safetensors") for p, _ in rows):
+        rows = [(p, n) for p, n in rows if p.lower().endswith(".safetensors")]
+    by_dir: dict[str, list[tuple[str, float]]] = {}
+    for p, n in rows:
+        by_dir.setdefault(p.rsplit("/", 1)[0] if "/" in p else "", []).append((p, n))
+    total = 0.0
+    for group in by_dir.values():
+        half = [r for r in group if ".fp16." in r[0].lower() or ".bf16." in r[0].lower()]
+        total += sum(n for _, n in (half or group))
+    return total
+
+
+def fill_fit(fetcher: Fetcher, item: Item, settings: Settings) -> bool:
+    """Rough fit for a model whose listing gave no parameter count, from its weight file sizes."""
+    model_id = item.id[3:]
+    try:
+        files = fetcher.json(f"{HF}/api/models/{quote(model_id)}/tree/main?recursive=true")
+    except (HttpError, ValueError):
+        return False
+    size = weight_bytes(files if isinstance(files, list) else [])
+    if size < 50e6:
+        return False
+    fp = analyze(model_id, None, None, None, weight_file_bytes=size, settings=settings)
+    if not fp:
+        return False
+    fp.notes.append("Size taken from the weight files, assuming 16-bit weights.")
+    item.fit = fp.to_json()
+    item.size = item.size or size_label(fp.params_b, fp.active_b, llm=False)
+    return True
+
+
 def to_item(fetcher: Fetcher, m: dict, settings: Settings) -> Item:
     model_id = m["id"]
     created = parse_date(m.get("createdAt", "")) or datetime.now(UTC)
@@ -99,9 +145,12 @@ def to_item(fetcher: Fetcher, m: dict, settings: Settings) -> Item:
             "downloads": m.get("downloads") or 0,
         },
     )
+    item.types = modeltypes.from_hf(m.get("pipeline_tag") or "", m.get("tags") or [], cfg)
     if fp:
         item.fit = fp.to_json()
         item.size = size_label(fp.params_b, fp.active_b, llm=bool(cfg))
+    else:
+        fill_fit(fetcher, item, settings)
     return item
 
 

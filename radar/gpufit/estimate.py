@@ -58,6 +58,7 @@ class Footprint:
     native_gb: float = 0.0
     exact: bool = True
     notes: list[str] = field(default_factory=list)
+    work_gb: float = 0.0  # working memory for image/video/3D output, on top of weights and KV
 
     def kv_gb(self, context: int) -> float:
         return (self.kv_per_token_bytes * context + self.kv_window_bytes) / GIB
@@ -133,11 +134,11 @@ def judge(fp: Footprint | None, gpu: GPU, settings: Settings | None = None) -> F
     kv = fp.kv_gb(ctx)
     usable = gpu.vram_gb * gpu.gpu_share - s.reserve_gb
     for prec in ("fp16", "q8", "q4"):
-        need = fp.weights_gb[prec] + kv + s.overhead_gb
+        need = fp.weights_gb[prec] + kv + s.overhead_gb + fp.work_gb
         if need <= usable:
             note = f"Fits at {PRECISION_LABEL[prec]}: about {need:.1f} GB with {ctx // 1024}K context."
             return Fit("yes", prec, round(need, 2), gpu.vram_gb, _max_context(fp, usable, s), note)
-    need = fp.weights_gb["q4"] + kv + s.overhead_gb
+    need = fp.weights_gb["q4"] + kv + s.overhead_gb + fp.work_gb
     spill = need - usable
     if not gpu.unified and need <= usable + s.ram_gb * s.ram_fraction:
         speed = "still usable" if fp.active_b < fp.params_b * 0.3 else "slow"
@@ -154,7 +155,7 @@ def judge(fp: Footprint | None, gpu: GPU, settings: Settings | None = None) -> F
 
 
 def _max_context(fp: Footprint, usable: float, s: Settings) -> int:
-    free = (usable - s.overhead_gb - fp.weights_gb["q4"]) * GIB - fp.kv_window_bytes
+    free = (usable - s.overhead_gb - fp.work_gb - fp.weights_gb["q4"]) * GIB - fp.kv_window_bytes
     if free <= 0:
         return 0
     if fp.kv_per_token_bytes <= 0:

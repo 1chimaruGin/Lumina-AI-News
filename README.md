@@ -35,6 +35,14 @@ a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple S
   image is made again once, then the story keeps its colour art. Each run stays under the free
   daily allowance and every image is labelled as AI-made. Set `CLOUDFLARE_API_TOKEN` and
   `CLOUDFLARE_ACCOUNT_ID` as repo secrets to turn it on.
+- **Every model is tagged by type.** LLM, VLM, VLA, Omni, World model, 3D, Image gen, Video gen,
+  Speech, Audio & music and Embedding, and a model can have several. Hugging Face models are tagged
+  from their own pipeline tag, repo tags and config; other model stories are tagged by Claude from
+  the source text. The tags show on every card and work as filters on the Models and Runs locally
+  pages.
+- **Fit checks for every open model, not only LLMs.** Image, video, 3D, speech and robot models get
+  a memory estimate too, from their weight files when there is no config, plus working memory for
+  the picture, frames or views they make. Those cards say the estimate is rough.
 - **Covers the GPUs people actually own.** 26 consumer cards (RTX 30, 40 and 50 series, Radeon,
   Intel Arc) grouped into 8, 10, 12, 16, 24 and 32 GB classes, plus Macs with 16 to 128 GB of
   unified memory, plus a few data-center cards for reference. Macs get the share of memory macOS
@@ -74,7 +82,7 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 73 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 80 tests; fixtures are real configs copied from the Hub. |
 
 ## The GPU-fit estimate
 
