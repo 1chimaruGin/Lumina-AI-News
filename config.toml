@@ -41,6 +41,5 @@ enabled = true
 list = [
   { name = "Hugging Face blog", url = "https://huggingface.co/blog/feed.xml" },
   { name = "OpenAI", url = "https://openai.com/news/rss.xml" },
-  { name = "Google DeepMind", url = "https://deepmind.google/blog/rss.xml" },
   { name = "NVIDIA Technical Blog", url = "https://developer.nvidia.com/blog/feed" },
 ]

@@ -45,9 +45,16 @@ def _license(m: dict) -> str:
 
 
 def is_derivative(m: dict) -> bool:
+    """Quantized copies, adapters, merges, and fine-tunes of another org's model."""
     tags = m.get("tags") or []
     if any(t.startswith(DERIVED) for t in tags):
         return True
+    org = (m.get("id") or "").split("/")[0].lower()
+    for t in tags:
+        if t.startswith("base_model:finetune:"):
+            base_org = t.split(":", 2)[2].split("/")[0].lower()
+            if base_org and base_org != org:
+                return True
     name = m.get("id", "").lower()
     return name.endswith(("-gguf", "-awq", "-gptq", "-mlx", "-exl2", "-fp8", "-4bit", "-8bit"))
 

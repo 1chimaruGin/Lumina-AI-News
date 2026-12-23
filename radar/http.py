@@ -27,7 +27,7 @@ class Fetcher(Protocol):
 class UrlFetcher:
     """Real network fetcher. Adds ``HF_TOKEN`` for huggingface.co when it is set."""
 
-    def __init__(self, timeout: float = 20.0, max_bytes: int = 5_000_000):
+    def __init__(self, timeout: float = 45.0, max_bytes: int = 5_000_000):
         self.timeout = timeout
         self.max_bytes = max_bytes
         self.hf_token = os.environ.get("HF_TOKEN", "")

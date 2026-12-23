@@ -63,6 +63,11 @@ def area_for(item: Item) -> str:
             return "vlm"
         return "research"
     for area, pattern in KEYWORDS:
+        if area == "frontier":
+            # a blog post only counts as a model launch when it announces one
+            if re.match(r"(introducing|announcing|meet)\b", item.title.lower()) and re.search(pattern, text):
+                return area
+            continue
         if re.search(pattern, text):
             return area
     return "other"

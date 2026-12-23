@@ -57,3 +57,23 @@ def test_arxiv_parse(fixtures_dir, now):
     f = FixtureFetcher(fixtures_dir, {url: "feeds/arxiv_query.xml"})
     items = arxiv.collect(f, query="x", max_results=5, now=now)
     assert len(items) == 1 and items[0].id == "arxiv:2612.00001" and items[0].org == "A. Author et al."
+
+
+def test_community_finetunes_are_skipped():
+    official = {"id": "Qwen/Qwen3-8B", "tags": ["base_model:finetune:Qwen/Qwen3-8B-Base"]}
+    community = {
+        "id": "someone/DeepSeek-V4.1-Flash-Uncensored",
+        "tags": ["base_model:finetune:deepseek-ai/DeepSeek-V4.1-Flash"],
+    }
+    assert not hf_models.is_derivative(official)
+    assert hf_models.is_derivative(community)
+
+
+def test_customer_story_is_not_a_frontier_launch():
+    from radar.classify import area_for
+    from radar.models import Item
+
+    story = Item(id="feed:1", kind="post", date="2026-12-23", title="Hebbia gets answers faster with GPT-6.3")
+    launch = Item(id="feed:2", kind="post", date="2026-12-23", title="Introducing GPT-7")
+    assert area_for(story) != "frontier"
+    assert area_for(launch) == "frontier"

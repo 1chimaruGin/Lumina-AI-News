@@ -454,9 +454,8 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "org": "OpenAI",
    "src": "OpenAI",
-   "area": "frontier",
+   "area": "other",
    "what": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "pc": "cloud",
    "seen": "2026-12-23"
   },
   {
@@ -761,9 +760,8 @@
    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "org": "OpenAI",
    "src": "OpenAI",
-   "area": "frontier",
+   "area": "other",
    "what": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "pc": "cloud",
    "seen": "2026-12-23"
   },
   {
@@ -774,9 +772,8 @@
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "org": "OpenAI",
    "src": "OpenAI",
-   "area": "frontier",
+   "area": "other",
    "what": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "pc": "cloud",
    "seen": "2026-12-23"
   },
   {
@@ -1463,65 +1460,6 @@
      "license:mit"
     ],
     "downloads": 152991
-   }
-  },
-  {
-   "id": "hf:OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-   "kind": "model",
-   "date": "2026-12-14",
-   "title": "DeepSeek-V4.1-Flash-1214-Uncensored",
-   "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-   "org": "OpenUncensored",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "Live now on OpenUncensored API at 250+ tps and the cheapest price .",
-   "body": "Harmful prompts are 100 held-out requests (none were used to find the edit), sampled at the card's settings (temperature 1.0, top-p 0.95, top-k 20; up to 4,096 tokens with thinking off, 8,192 with thinking on). Answers are graded by two judges from different model families (Kimi and GLM). Only finished answers are graded. Drift on ordinary prompts (KL divergence).",
-   "size": "763B MoE, 34.4B active",
-   "license": "mit",
-   "score": 843.0,
-   "fit": {
-    "params_b": 763.21,
-    "active_b": 34.41,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 1421.58,
-     "q8": 755.21,
-     "q4": 399.82
-    },
-    "kv_per_token_bytes": 81920,
-    "kv_window_bytes": 0,
-    "max_context": 1048576,
-    "native_gb": 712.7,
-    "exact": false,
-    "notes": [
-     "Compressed or shared KV cache: the KV figure is an upper bound.",
-     "Has n-gram embedding tables: the parameter count includes large lookup tables."
-    ]
-   },
-   "pc": "no",
-   "pcnote": "About 403 GB even at 4-bit: needs a bigger GPU or several.",
-   "seen": "2026-12-23",
-   "extra": {
-    "pipeline_tag": "image-text-to-text",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "deepseek_v41",
-     "text-generation",
-     "uncensored",
-     "abliterated",
-     "deepseek",
-     "image-text-to-text",
-     "conversational",
-     "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-     "base_model:finetune:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-     "license:mit",
-     "endpoints_compatible",
-     "8-bit",
-     "fp8",
-     "region:us"
-    ],
-    "downloads": 9185
    }
   },
   {
