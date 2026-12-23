@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:45+09:00",
+ "updated": "2026-12-23T16:14+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-23",
    "period": "Dec 23",
    "by": "claude",
-   "lead": "Figure AI put about 400 Figure 03 humanoids to work washing dishes all day in one facility, sharing successes and failures every five minutes so the models can be fine-tuned and sent back to the whole fleet.",
-   "trend": "Much of the day was about agents: open-weight models from Prime Intellect and Mistral aimed at agent work, a Google DeepMind guard that blocks risky actions before they run, and new benchmarks that test agents on rebuilding apps, finding made-up scientific laws and running quantum lab workflows. Two papers also looked at looped language models, one on better self-assessment and one on raising accuracy while speeding up decoding.",
-   "focus": "Besides Figure's fleet learning loop, look at Datum, which fine-tunes open-weight vision-language models to control robots with text commands using scripted simulator demonstrations, and Video-CER, which trains video models to point to supporting segments using only question-answer labels. SyncStream, which streams two synchronized views of one moving scene, and the spatial intelligence handbook are also relevant to world models."
+   "lead": "Figure AI's The Loop mattered most: about 400 Figure 03 humanoids wash dishes all day, share successes and failures every five minutes, and get back a policy fine-tuned on that data.",
+   "trend": "Much of the day was about agents doing long or real work, with new open-weight models (INTELLECT-4, Mistral 5 Flash Preview, SmolSwarm-9B), harder benchmarks (AlienLab, ProgramBench Pro, RealQ-Bench) and a Google DeepMind guard that blocks risky actions before they run. Looped language models also came up twice, once for better self-assessment and once for raising accuracy while speeding up decoding.",
+   "focus": "For VLA work, see The Loop for fleet learning, Mira-Action for pixel-aligned action maps that let video diffusion models take in or predict robot actions, and Datum for fine-tuning open-weight VLMs on scripted simulator demos. On the video and world model side, WorldFlow generates scene content in V-JEPA's representation space before rendering, and SyncStream streams two synchronized views of one moving scene."
   },
   {
    "type": "daily",
@@ -485,6 +485,25 @@
    "why": "Choosing a model per turn is one way to lower cloud use in an agent, with task performance as the thing to check.",
    "score": 17,
    "seen": "2026-12-22",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.37744",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Nested-MoE",
+   "url": "https://huggingface.co/papers/2612.37744",
+   "org": "Fudan University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A two-stage method that turns one pretrained mixture-of-experts model into a nested family of smaller models, each fitting a different memory budget.",
+   "body": "Mixture-of-experts models use few experts per token but keep all of them in memory, so one checkpoint cannot fit every device. Nested-MoE adapts a single pretrained model into nested sub-models that keep each expert whole.\n\nThe first stage decides which experts to remove at each memory level. The second trains pairs of sub-models on the same offline teacher responses, and limits updates to shared experts when the smaller model already passes verification.\n\nThe authors tested seven multimodal backbones from the Qwen, GLM and DeepSeek families on nine benchmarks, and report higher average accuracy. The work is for teams serving these models on hardware with different memory limits.",
+   "why": "Teams could serve several memory tiers from one model family instead of training and storing a separate checkpoint for each.",
+   "score": 14,
+   "seen": "2026-12-23",
    "by": "claude"
   },
   {
@@ -500,7 +519,10 @@
    "why": "Better confidence estimates can help builders decide when to trust a model's answer, though overconfidence remains.",
    "score": 12,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.37602",
@@ -515,6 +537,40 @@
    "body": "AlienLab has 116 ray-traced 3D laboratories based on university-level experiments in physics, chemistry, biology and earth science. With three instances each, there are 348 in total. Each instance replaces one to three real laws with new ones the agent has not seen.\n\nAgents operate instruments and read outcomes from images. A law counts only if the agent's hypothesis predicts held-out tests and its own experiments support it.\n\nAcross 20 models, the authors report a large gap between the best proprietary and open-weight models. GPT-6.3-Astra completes 80.2% of instances. The benchmark is for people evaluating agents on scientific work.",
    "why": "Because the laws are changed, agents must learn from experiments and cannot rely only on remembered facts.",
    "score": 11,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.36781",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Mira-Action",
+   "url": "https://huggingface.co/papers/2612.36781",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A way to show robot motion as pixel-aligned maps, so video diffusion models can use robot actions as input or predict them as output.",
+   "body": "Robot commands are low-dimensional and specific to each robot, so they do not line up well with what video models see. Mira-Action expresses motion as a sequence of maps in which each robot pixel stores the position of its surface point in a fixed reference pose.\n\nThe maps can condition a world model or serve as a prediction target. They also allow actions to be recovered from RGB video. A learned decoder or an optimization-based solver turns predicted maps into robot actions, and the solver needs no extra training.\n\nThe authors ran experiments on RoboTwin2.0. The work is for people building robot world models and training across different robots.",
+   "why": "A shared visual format for actions could let builders train one world model on data from different robots, with a separate action decoder for each.",
+   "score": 11,
+   "seen": "2026-12-23",
+   "by": "claude"
+  },
+  {
+   "id": "paper:2612.36522",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Benchmarking Multi-Teacher On-Policy Distillation",
+   "url": "https://huggingface.co/papers/2612.36522",
+   "org": "Zhejiang University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A benchmark of 10 methods for combining several specialist teacher models into one student language model through on-policy distillation.",
+   "body": "Multi-teacher on-policy distillation is used in industry to merge domain specialists into one student, but earlier studies used different teachers, data and protocols. This paper compares 10 methods across six domains and three model sizes.\n\nThe study covers 14 benchmarks and 450 checkpoint evaluations, using 12,915.4 recorded TPU-hours. Basic methods with standard objectives already come close to the combined teacher reference, leaving little room to improve final accuracy.\n\nMethods with similar final scores still differ a lot in convergence speed, training stability and compute cost. The results are for teams doing post-training on language models.",
+   "why": "It suggests teams can start with a basic distillation method and compare options on speed, stability and cost, not only final accuracy.",
+   "score": 10,
    "seen": "2026-12-23",
    "by": "claude"
   },
@@ -691,7 +747,10 @@
    "body": "Robot policies that generate chunks of actions usually use rotary position encoding, which relates two action tokens by their distance in steps. The authors say this ignores the motion the actions cause.\n\nAT-RoPE advances the encoding at each step by a rotation that depends on the action. These rotations are composed in execution order. For models with rotary attention, a second pathway also conditions query-key matching on the actions being compared.\n\nThe method was tested on four vision-language-action and world-action backbones. It is for people designing robot policy models.",
    "why": "It gives robot model builders a way to put action order and motion directly into attention.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37691",
@@ -706,7 +765,16 @@
    "body": "Generated videos can replace costly human recordings, but errors in 3D reconstruction and retargeting can move the hands away from the right contacts. KIT uses the same contact information in reconstruction, retargeting and policy learning.\n\nIt was tested on three multi-object tasks, each learned from one generated video. Retargeted hands met the proximity and penetration criteria in over 99% of evaluated hand-frames.\n\nOn a suitcase task, policies trained on KIT and OmniRetarget references both delivered the load in 98.1% of trials. However, 92.5% and 17.2%, respectively, also reproduced the demonstrated grasp. It is for humanoid robotics teams.",
    "why": "It shows that task success alone can hide poor grasps, and that generated video can serve as a demonstration.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.37691v1/grip_closeups_embedded.png",
+    "credit": "Figure from the paper by Hojune Kim et al., arXiv 2612.37691",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.37691"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37657",
@@ -721,7 +789,16 @@
    "body": "PipeKV targets policies with a conditioning backbone and a separate action expert linked by KV caches. The action expert starts with past caches, then takes in current ones as they become ready. Observation encoding and action generation therefore overlap.\n\nMixing old and new caches differs from normal training, so the authors build paired observations over time and train with mixed caches.\n\nThey report 96.45% task success on LIBERO with π0.5 and 91.06% on RoboTwin 2.0 with Fast-WAM. It is for people deploying robot policies that need quick reactions.",
    "why": "Overlapping perception and action generation can help large robot models react sooner.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.37657v1/method.png",
+    "credit": "Figure from the paper by Di Wu et al., arXiv 2612.37657",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.37657"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37619",
@@ -736,7 +813,10 @@
    "body": "World-model planners refine action sequences over a fixed number of rounds. The authors show that extra rounds can keep lowering the predicted cost while the executed plan gets worse. Lasting prediction errors favor plans whose cost is underestimated.\n\nRAP stops once a round's predicted gain falls below an estimated cost resolution. It gets this level by scaling the typical prediction error of executed plans with a coefficient calibrated on other image-encoder families.\n\nIt needs no success labels from the target task. The method is for people using world models for robot planning.",
    "why": "It shows that more planning can hurt when the model is wrong, and gives a rule for when to stop.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37610",
@@ -751,7 +831,10 @@
    "body": "Talk2Switch has two parts: LIBERO-Goal-Switch for changing tasks without a reset, and Audio-Switch for spoken interaction. One metric checks whether the revised goal and its constraints are met. Another checks whether the robot manages tasks or answers spoken requests correctly.\n\nSHINE uses separate agents for wording, planning, verification and recovery. They share a time-indexed scene memory and guide a vision-language-action model that carries out the actions.\n\nThe authors also build a pipeline that uses failure feedback to refine demonstration collection. The work is for people building robots that take spoken instructions.",
    "why": "People change their minds during a task, and this gives builders a way to test whether robots can keep up.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37544",
@@ -766,7 +849,10 @@
    "body": "World models can plan a few steps ahead but struggle with distant goals. Here, a diffusion planner trained on observations without actions suggests several paths. A frozen world model then finds actions through standard model predictive control.\n\nTwo signals link them. Disagreement between paths shows which parts to follow closely. The world model shows how much of the gap the actions can close, which sets how far ahead to aim.\n\nThe authors report the highest average success on four simulated tasks and a DROID manipulation benchmark in Isaac Lab. It is for robot planning researchers.",
    "why": "It extends an existing world model to longer tasks by adding a planner that can learn from data without action labels.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37531",
@@ -781,7 +867,10 @@
    "body": "On common two-arm robots, the area that matters is often tiny in the head camera or hidden from the wrist cameras. PER handles this by giving the free arm an observing role, so its camera follows the working gripper.\n\nA Perception Expert predicts each arm's role and a five-dimensional relative viewpoint for each step of an action chunk. An Action Expert then uses those predictions to generate paths for both arms.\n\nThe authors report the highest mean success rate in both simulation and real-world tests. The work is aimed at people building two-arm manipulation systems.",
    "why": "It shows a way to get better views of a task from cameras already on the robot's arms.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37227",
@@ -796,7 +885,16 @@
    "body": "Vision-language-action models lose much of their success rate when lighting or camera poses change. Fixing this usually needs new data or gradient updates.\n\nCOMET trains a hypernetwork across many visual domains. It reads semantic and geometric features and outputs LoRA weights for the current conditions, while the base model stays frozen. It works with models that have a differentiable action objective.\n\nThe authors also introduce Ladder, a benchmark built on LIBERO and RoboTwin that grades several types of visual change at three severity levels. It is for teams deploying robot policies in changing scenes.",
    "why": "Adapting without new data or gradient updates could make it quicker to move a robot policy to a new visual setting.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.37227v1/1_teaser.png",
+    "credit": "Figure from the paper by Haoyu Zhang et al., arXiv 2612.37227",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.37227"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37206",
@@ -811,7 +909,10 @@
    "body": "Planners based on latent world models only measure predicted distance to the goal. They do not record what was already tried, so they can repeat failed actions in a loop the authors call a stall.\n\nExecution-Conditioned Planning (ECP) detects stalls by comparing recent latent movement with the remaining goal distance. It remembers stalled states to discourage going back, and temporarily gives more weight to unfinished goals for the robot's own body position.\n\nECP adds no learned parameters and works through the existing action optimizer. It applies to both frozen and online-adapted world models, and is for people who plan with them.",
    "why": "It targets a common planning failure without adding learned parameters to the world model.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37085",
@@ -826,7 +927,10 @@
    "body": "Some recent methods improve pretrained vision-language-action models by steering the noise that actions are generated from. The authors say this is hard in contact-heavy tasks: vision misses contact details, exploration is inefficient, and action chunks arrive too slowly to react.\n\nForceSteer adds recent force and torque history to the visual and body-position inputs used to set the starting noise. It also uses autoregressive noise generation to explore more efficiently, and adaptive compliance control.\n\nThe work is for teams training robots on real hardware for contact-rich tasks.",
    "why": "It gives builders a way to add touch feedback to pretrained robot policies that rely mainly on vision.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.37079",
@@ -841,7 +945,10 @@
    "body": "Flow-based robot policies need several denoising steps per action, which slows their reaction to new input. OneFlow spreads those steps across replanning rounds instead of cutting computation.\n\nIt keeps a rolling set of action chunks at different noise levels. Each forward pass advances all of them in parallel and finishes the last one for execution. Other steps shift the chunks as time moves on and update them with the latest observation.\n\nThe authors say it works with any pretrained flow-based robot policy. It is for engineers who need faster closed-loop control.",
    "why": "Slow denoising limits how fast robots can react, and this approach targets that delay in policies that are already trained.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36972",
@@ -856,7 +963,10 @@
    "body": "JEPA models can predict visual features well yet miss physical details a robot needs. JEPA Dots 2 builds on JEPA Dots, which separates physical dynamics from task intentions.\n\nThe predictor uses only past observations and motor commands. The policy also uses the instruction to guide two queries across camera views: one for the object and one for its destination.\n\nIn each of five LIBERO scenes, it placed a bowl on the plate or the stove as told. On the TR2 dual-arm platform, one policy redirected a block when the target moved, and another regrasped a pen after it slipped.",
    "why": "It offers a design for linking language instructions to robot actions while keeping the dynamics predictor separate from the task.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36783",
@@ -871,7 +981,16 @@
    "body": "Many predictive world models spend capacity on how things look. World Representation Policy (WRP) instead learns future dynamics in semantic, spatiotemporal and geometric feature spaces, which the authors argue matter more for control.\n\nPretraining only on 10,000 hours of first-person video gave downstream policy performance comparable to pretraining on 1,000 hours of real robot data. Using both sources together improved results further.\n\nThe work is for teams that want to pretrain robot policies on mixed data sources.",
    "why": "It suggests first-person video can stand in for some robot data in pretraining, at about ten hours of video per robot hour in this test.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.36783v1/paradigms.png",
+    "credit": "Figure from the paper by Nan Sun et al., arXiv 2612.36783",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.36783"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36781",
@@ -886,7 +1005,10 @@
    "body": "Video diffusion models know a lot about motion, but robot commands are low-dimensional, differ by robot and do not line up with pixels. Mira-Action turns motion into sequences of maps where each robot pixel stores its surface point's coordinates in a fixed reference pose.\n\nThe maps can guide a world model or be predicted as actions. They are turned into robot commands by a learned decoder or by an optimization-based solver that needs no extra training.\n\nThe format also supports recovering actions from RGB video and training across different robots, with action decoding specific to each robot.",
    "why": "A shared visual format for actions could make it easier to train one model on data from different robots.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36454",
@@ -901,7 +1023,16 @@
    "body": "When a pretrained robot policy is adapted with past experience, samples are often chosen by visual similarity. Frames from different stages, such as approaching and leaving an object, can look alike and get mixed up.\n\nPhase-aware replay adds a temporal key made from a short window of past visual embeddings. Samples are ranked by a weighted sum of visual and temporal similarity. The policy, objective, replay capacity and inference steps do not change.\n\nThe authors adapt OpenVLA to 10 held-out LIBERO tasks under appearance and layout shifts, and compare against seven baselines. It is for people adapting robot policies to specific tasks.",
    "why": "It tests a small change to sample retrieval that leaves the rest of the adaptation setup alone.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.36454v1/figures/fig1.jpeg",
+    "credit": "Figure from the paper by Mateo Andrés Valcárcel Ríos et al., arXiv 2612.36454",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.36454"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36440",
@@ -916,7 +1047,10 @@
    "body": "Progress estimators often follow the broad course of a task but struggle to tell apart similar-looking states, such as holding an object and letting it slip.\n\nPIVOT combines the task stage inferred from a frozen vision-language-action model with how strongly the current run agrees with a reference run. One successful demonstration supplies the calibration, and no separate reward model is trained.\n\nOn LIBERO and real-robot Open X-Embodiment demonstrations, the authors report that it tracks execution order closely and finds local progress gains more accurately than the estimators they compared. It is for people designing rewards for robot learning.",
    "why": "It could provide step-by-step reward signals for robot training without building a separate reward model.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36361",
@@ -931,7 +1065,10 @@
    "body": "Raiden handles camera calibration, perception and teleoperation for data collection. For testing, it covers policy serving, controlled starting conditions, scoring and statistical comparisons. Raiden-Sim runs the same pipeline on a digital twin, so no robot hardware is needed.\n\nThe release includes tuned twins and a benchmark of nine two-arm tasks, each with 200 teleoperated demonstrations.\n\nThe team tested two vision-language-action models, two world-action models and an agentic vision-language system. This took 3,150 real rollouts, each repeated in simulation from the same start. It is for robot learning teams using YAM arms.",
    "why": "Teams can collect demonstrations and test robot policies in simulation using the same pipeline as the real robot.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36206",
@@ -946,7 +1083,10 @@
    "body": "Robot policies often propose a sequence of actions at once. Running only a few allows quick corrections, while running many gives coordinated motion with fewer inference calls.\n\nPlanSpan uses reinforcement learning to choose how many actions to run from each sequence proposed by a frozen vision-language-action model. Its lightweight policy looks at the proposed actions, visual features and the robot's body position. It trains with a single reward at the end of the task.\n\nThe work is for people who run chunk-based robot policies and now set this number by hand or with simple rules.",
    "why": "It replaces a hand-tuned setting with a learned choice, without retraining the main robot model.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36166",
@@ -961,7 +1101,16 @@
    "body": "Earlier robot policies tend to handle either visual search or spatial memory. MemSeek combines both in one whole-body vision-language-action model.\n\nIt picks its current target from an object memory tied to a map. A vision path learns to search from the current image, and a gated memory path learns to return to a target that is out of view. Training used 60 hours of teleoperated demonstrations with body, hand and neck actions.\n\nOn a real Unitree G1, it followed language instructions to carry a frying pan, push a laundry basket and kick a ball. It is for teams working on humanoid robots.",
    "why": "Robots in everyday spaces often cannot see what they need, so search and memory have to work together.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.36166v1/fig_method.png",
+    "credit": "Figure from the paper by Daesol Cho et al., arXiv 2612.36166",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.36166"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36163",
@@ -976,7 +1125,10 @@
    "body": "HomeBody combines frontier vision-language models, scene context the robot gathers itself, and reusable robot skills. It needs no task-specific training or human intervention.\n\nThe robot explores and reconstructs its surroundings, then picks skills for each goal and changes its plan based on feedback. On a Unitree G1, tasks ranged from fetching medicine to continuously tidying a kitchen.\n\nThe authors report that combining spatial and semantic context improves task completion, and that the method generalizes better to varied multi-step tasks than a vision-language-action baseline. They also found a trade-off between performance and inference cost across models.",
    "why": "Developers get an open base for building humanoid robots on existing vision-language models without training for each task.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.36153",
@@ -991,7 +1143,10 @@
    "body": "Test-time scaling improves robot policies by weighing several candidate actions, but existing methods often need a separately trained verifier or work only with autoregressive action decoders.\n\nLikelihood-Based Visual Prompting (LVP) draws each candidate's path and gripper poses on the 2D image. It then asks the same model a multiple-choice question, with grades from \"Poor\" to \"Excellent\", and uses the token likelihoods to compute a score for ranking.\n\nAn attention-guided token pruning step is included to reduce the added computation. The method is for people who want to improve generalist robot policies without fine-tuning.",
    "why": "It offers a way to choose better robot actions at run time without training a second model.",
    "seen": "2026-12-22",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.34628",
@@ -1008,7 +1163,10 @@
    "score": 191,
    "hot": true,
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.34550",
@@ -1025,7 +1183,16 @@
    "score": 49,
    "hot": true,
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.34550v1/figure1-results-overview.png",
+    "credit": "Figure from the paper by AQ, arXiv 2612.34550",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.34550"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.34577",
@@ -1042,7 +1209,16 @@
    "score": 43,
    "hot": true,
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.34577v1/figures/cover.jpg",
+    "credit": "Figure from the paper by LLLab, arXiv 2612.34577",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.34577"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.35234",
@@ -1059,7 +1235,10 @@
    "score": 41,
    "hot": true,
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.35428",
@@ -1076,7 +1255,10 @@
    "score": 31,
    "hot": true,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.33947",
@@ -1092,7 +1274,10 @@
    "score": 17,
    "hot": true,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "feed:161319e6b534",
@@ -1141,7 +1326,10 @@
    "why": "A challenge win for agent-written code suggests robot builders have an option besides training larger policies.",
    "hot": true,
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.35593",
@@ -1156,7 +1344,10 @@
    "why": "It shows a way to build a real-time desktop agent without training a new model.",
    "score": 34,
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.35477",
@@ -1172,7 +1363,16 @@
    "why": "It suggests that matched camera views can be streamed without a 3D reconstruction step at inference.",
    "score": 17,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.35477v1/inference.png",
+    "credit": "Figure from the paper by KAIST AI, arXiv 2612.35477",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.35477"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.34082",
@@ -1187,7 +1387,16 @@
    "why": "It shows that an agent strong at circuit design can still be weak at reading experimental data.",
    "score": 15,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.34082v1/figures/quantum_lab_bench.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.34082",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.34082"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.35146",
@@ -1202,6 +1411,25 @@
    "body": "The authors first tried online reinforcement learning on Qwen3.5-4B in LIBERO. It succeeded in only 4 of 1,952 attempts, too few for one policy update.\n\nDatum instead uses simulator state to generate scripted demonstrations for reasoning and actions. It needs no human demonstrations or stronger teacher model. With fine-tuning alone, Datum-4B reached 74.3% success on LIBERO, against 74.4% for PEAR-27B, using about 1/880 of PEAR's estimated training compute.\n\nIt also transferred to a real robot without extra training there, while largely keeping its general abilities. It is for people training robot agents on limited compute.",
    "why": "It suggests that small open models can learn robot control with far less compute when simulator data is available.",
    "score": 15,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.33998",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+   "url": "https://huggingface.co/papers/2612.33998",
+   "org": "DeepCybo",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A paper on embodied agent harnesses, the runtime systems that connect foundation model predictions to reliable robot actions.",
+   "body": "This paper looks at the software layer between a foundation model and a robot. The authors describe these harnesses as essential for turning model predictions into reliable action.\n\nThey argue that harnesses need closed-loop design across three gaps: grounding, continuity and experience. They also say evaluation should separate what the model contributes from what the harness contributes.\n\nThe available summary is short and gives no test results. The paper is relevant to engineers who build or evaluate robot agents.",
+   "why": "Separating model and harness contributions can help builders see which part of a robot system needs work.",
+   "score": 13,
    "seen": "2026-12-23",
    "by": "claude"
   },
@@ -1218,7 +1446,10 @@
    "why": "It shows a coding agent improving robot motion by editing code and reusing lessons, with no model retraining.",
    "score": 11,
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.35527",
@@ -1234,7 +1465,10 @@
    "why": "A simple fixed schedule may cut data-loading cost when serving many long-context requests together.",
    "score": 11,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.35385",
@@ -1250,6 +1484,25 @@
    "why": "It suggests that relying on a single item ID scheme may leave out information useful for recommendations.",
    "score": 11,
    "seen": "2026-12-21",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.35523",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "WorldFlow",
+   "url": "https://huggingface.co/papers/2612.35523",
+   "org": "KlingAI Research",
+   "src": "Hugging Face Papers",
+   "area": "media",
+   "what": "A text-to-video method that first generates scene content in V-JEPA's representation space, then renders it into video with a second model.",
+   "body": "WorldFlow, from KlingAI Research, splits text-to-video generation into two steps. A text-conditioned flow model first generates latent world states in native V-JEPA space. A second flow model then renders those states into video in VAE space.\n\nThe aim is to keep the scene meaning and motion learned by pretrained video models, while fine visual detail is added in a space built for reconstruction.\n\nVideo representations have more dimensions, which makes them harder to generate. The authors study the geometry of this space and how to set up the prediction target for diffusion transformers. The paper is for people who build video generation models.",
+   "why": "It shows that pretrained video representations can be a workable target for large-scale text-to-video models, giving builders another design to consider.",
+   "score": 11,
+   "seen": "2026-12-23",
    "by": "claude"
   },
   {
@@ -1266,7 +1519,10 @@
    "why": "Extra loops normally add compute, so a recipe that also speeds up decoding could make looped models more practical.",
    "score": 10,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "curated:muse-network",
@@ -1450,7 +1706,16 @@
    "body": "Testing self-driving systems needs scenes where nearby vehicles interact with the car and expose unsafe decisions. Search-based methods need costly simulation runs, and learning-based ones often use fixed templates or overlook interactions.\n\nDiffScenario pairs a conditional diffusion model with a latent world model. The world model predicts how the tested car will respond, then rates risk and interaction. Those ratings are used to fine-tune the diffusion model. Smoothness guidence keeps paths usable by simulator controllers.\n\nThe authors compare it with four baselines on two driving systems, one end-to-end and one modular. It is for driving safety and test teams.",
    "why": "It uses a learned model to judge interactions, which could help teams find unsafe driving behavior with fewer costly simulation runs.",
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.36025v1/background.png",
+    "credit": "Figure from the paper by Huiwen Yang et al., arXiv 2612.36025",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.36025"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.35942",
@@ -1465,7 +1730,10 @@
    "body": "Agents working toward a shared goal often rely on frequent messages or accurate knowledge of the whole system. Communication can be expensive or carry risk.\n\nThe authors design a world model that makes predictions and measures its own uncertainty. Agents use it to communicate effectively and reach objectives with limited messages, even when each sees only part of the environment. They call this a Quiet Multi-Agent System (QMAS).\n\nThe work is for people building decentralized multi-agent or multi-robot systems. The abstract gives no performance numbers.",
    "why": "It explores how agents can coordinate when sending messages is costly or risky.",
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "arxiv:2612.35884",
@@ -1480,7 +1748,10 @@
    "body": "The authors tested three robot policies on LIBERO-Spatial with simulated weight-only quantization.\n\nIn Cosmos Policy, per-channel four-bit rounding of the timestep embedder alone cut success from 97/100 to 0/100. Keeping only its first projection at reference precision recovered 48/50, against 49/50 for the reference. Grouped four-bit rounding of all 454 tensors also reached 49/50.\n\nIn OpenVLA-OFT, protecting the action-output projection raised four-bit success from 8/50 to 49/50, but three-bit stayed at 0/50. In Octo-Small, restoring the output projection recovered 23/50, against 35/50 at reference precision. The results are for engineers compressing robot models.",
    "why": "It shows that one small layer can break a quantized robot policy, so checking and protecting key layers matters before deployment.",
    "seen": "2026-12-21",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.33656",
@@ -1496,7 +1767,10 @@
    "score": 78,
    "hot": true,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.33075",
@@ -1512,7 +1786,10 @@
    "why": "It gives a concrete engineering case for studying whether an AI system can improve its own improvement process.",
    "score": 10,
    "seen": "2026-12-23",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "curated:openai-math-claim",
@@ -1556,7 +1833,8 @@
      "zh",
      "region:us"
     ],
-    "downloads": 387899
+    "downloads": 387899,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -1605,7 +1883,8 @@
      "image-text-to-text",
      "license:apache-2.0"
     ],
-    "downloads": 36579
+    "downloads": 36579,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -1623,7 +1902,10 @@
    "score": 85,
    "hot": true,
    "seen": "2026-12-18",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "feed:3aeade938fba",
@@ -1702,7 +1984,8 @@
      "mixture-of-experts",
      "license:other"
     ],
-    "downloads": 11344
+    "downloads": 11344,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -1717,6 +2000,25 @@
    "body": "The handbook connects work from computer vision, language processing, 3D and 4D modeling, robotics and cognitive reasoning. It is organized into five parts.\n\nThe first part explains why the topic matters and gives a working definition. The second covers representations across 2D, 3D, 4D, language and audio, and how to align them. The third goes from perception through reasoning to generation of scenes, video and worlds. The fourth turns to applications.\n\nIt is an overview for people who want a map of the field.",
    "why": "It gathers ideas from several fields in one place for builders working on robots, 3D or world models.",
    "score": 32,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
+  },
+  {
+   "id": "paper:2612.30173",
+   "kind": "paper",
+   "date": "2026-12-18",
+   "title": "AstraBrain-Agent",
+   "url": "https://huggingface.co/papers/2612.30173",
+   "org": "galbot",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A real-time architecture for robots that hold ongoing roles around people, such as welcoming customers or guiding visitors, while handling live speech and interruptions.",
+   "body": "Many agentic robot systems handle one task with a fixed goal and can pause while they plan. AstraBrain-Agent is designed for robots that must keep working in shared spaces as people come, go and change their requests.\n\nIt runs two systems at different rates. System 1 handles live speech and safety stops, while System 2 manages the robot's role asynchronously. Faults are isolated, and five explicit invariants govern the runtime.\n\nThe runtime also uses bounded event-based memory, checks that stop outdated decisions from taking effect, and skills with enforced guardrails. It is for teams building robots for storefronts and other public spaces.",
+   "why": "It offers a design for agents that must keep responding to people while slower planning runs in the background.",
+   "score": 15,
    "seen": "2026-12-23",
    "by": "claude"
   },
@@ -1941,7 +2243,8 @@
      "image-text-to-text",
      "license:other"
     ],
-    "downloads": 29753
+    "downloads": 29753,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -1982,6 +2285,12 @@
    "pcnote": "Fits at 4-bit: about 13.1 GB with 32K context.",
    "seen": "2026-12-23",
    "by": "claude",
+   "image": {
+    "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/resolve/main/relic.png",
+    "credit": "Image from the GeneralReasoning/Relic-Y2K-20B-Chat model card",
+    "license": "Apache 2.0",
+    "source": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+   },
    "extra": {
     "pipeline_tag": "text-generation",
     "tags": [
@@ -2003,7 +2312,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 2840
+    "downloads": 2840,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -2021,7 +2331,10 @@
    "score": 90,
    "hot": true,
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.29160",
@@ -2038,7 +2351,10 @@
    "score": 72,
    "hot": true,
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.29132",
@@ -2055,7 +2371,10 @@
    "score": 62,
    "hot": true,
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.29238",
@@ -2072,7 +2391,16 @@
    "score": 61,
    "hot": true,
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.29238v1/teaser.png",
+    "credit": "Figure from the paper by OpenEnvision, arXiv 2612.29238",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.29238"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.28863",
@@ -2089,7 +2417,16 @@
    "score": 47,
    "hot": true,
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.28863v2/teaser_overview.png",
+    "credit": "Figure from the paper by TraceLite AI, arXiv 2612.28863",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.28863"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.29491",
@@ -2105,7 +2442,10 @@
    "why": "It points to web text as a source of long agent training data.",
    "score": 36,
    "seen": "2026-12-17",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "curated:embeddinggemma-for-biomedicine",
@@ -2375,7 +2715,8 @@
      "hr",
      "cs"
     ],
-    "downloads": 7771
+    "downloads": 7771,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -2393,7 +2734,10 @@
    "score": 60,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.26075",
@@ -2410,7 +2754,10 @@
    "score": 44,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "curated:360-jepa",
@@ -2450,7 +2797,8 @@
      "image-to-3d",
      "license:apple-amlr"
     ],
-    "downloads": 68196
+    "downloads": 68196,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -2490,6 +2838,12 @@
    "pcnote": "Fits at 16-bit: about 3.0 GB with 32K context.",
    "seen": "2026-12-23",
    "by": "claude",
+   "image": {
+    "url": "https://huggingface.co/naklecha/caramel-2/resolve/main/cover.png",
+    "credit": "Image from the naklecha/caramel-2 model card",
+    "license": "Apache 2.0",
+    "source": "https://huggingface.co/naklecha/caramel-2"
+   },
    "extra": {
     "pipeline_tag": "text-to-speech",
     "tags": [
@@ -2504,7 +2858,8 @@
      "license:apache-2.0",
      "region:us"
     ],
-    "downloads": 6879
+    "downloads": 6879,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -2521,7 +2876,10 @@
    "why": "It shows how coding agents can curate training data to fit a video renderer to each world they create.",
    "score": 39,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "curated:gemini-live-1-and-live-duplex-1",
@@ -2653,7 +3011,10 @@
    "score": 54,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.21769",
@@ -2670,7 +3031,16 @@
    "score": 46,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.21769v2/concept.png",
+    "credit": "Figure from the paper by NAVER, arXiv 2612.21769",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.21769"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.11004",
@@ -2687,7 +3057,16 @@
    "score": 41,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.11004v3/fig1.png",
+    "credit": "Figure from the paper by Xiaomi Research, arXiv 2612.11004",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.11004"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "hf:HuggingFaceSwarms/SmolSwarm-9B",
@@ -2724,6 +3103,12 @@
    "pc": "yes",
    "pcnote": "Fits at 8-bit: about 11.3 GB with 32K context.",
    "seen": "2026-12-23",
+   "image": {
+    "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B/resolve/main/figures/smolswarm-banner.png",
+    "credit": "Image from the HuggingFaceSwarms/SmolSwarm-9B model card",
+    "license": "Apache 2.0",
+    "source": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B"
+   },
    "extra": {
     "pipeline_tag": "text-generation",
     "tags": [
@@ -2746,7 +3131,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 1977
+    "downloads": 1977,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -2763,7 +3149,10 @@
    "why": "Fixed benchmarks saturate and invite overfitting, and this offers an open way to keep evaluation separate from training.",
    "score": 38,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.23625",
@@ -2778,7 +3167,16 @@
    "why": "It gives teams an evidence-based way to choose which scientific problems to work on with AI.",
    "score": 24,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.23625v1/S3.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.23625",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.23625"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -2818,6 +3216,12 @@
    "pcnote": "About 403 GB even at 4-bit: needs a bigger GPU or several.",
    "seen": "2026-12-14",
    "by": "claude",
+   "image": {
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/resolve/main/assets/dsv41_pareto.png",
+    "credit": "Image from the deepseek-ai/DeepSeek-V4.1-Flash-1214 model card",
+    "license": "MIT",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   },
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -2826,7 +3230,8 @@
      "fp8",
      "license:mit"
     ],
-    "downloads": 152991
+    "downloads": 152991,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -2844,7 +3249,10 @@
    "score": 286,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.21936",
@@ -2861,7 +3269,16 @@
    "score": 263,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.21936v1/introduction_safety.png",
+    "credit": "Figure from the paper by Beijing Academy of Artificial Intelligence, arXiv 2612.21936",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.21936"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.23279",
@@ -2878,7 +3295,16 @@
    "score": 144,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.23279v1/aug_spectrograms.png",
+    "credit": "Figure from the paper by BitmanagerAI Speech Lab, arXiv 2612.23279",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.23279"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.22951",
@@ -2895,7 +3321,10 @@
    "score": 76,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.21257",
@@ -2912,7 +3341,10 @@
    "score": 40,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "paper:2612.19990",
@@ -2929,7 +3361,10 @@
    "score": 61,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "hf:ACE-Music/ACE-Music-V1-Flash",
@@ -2981,7 +3416,8 @@
      "tr",
      "da"
     ],
-    "downloads": 13505
+    "downloads": 13505,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -2999,7 +3435,10 @@
    "score": 166,
    "hot": true,
    "seen": "2026-12-16",
-   "by": "claude"
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "hf:facebook/ActionMeshV2",
@@ -3033,7 +3472,8 @@
      "license:other",
      "region:us"
     ],
-    "downloads": 819
+    "downloads": 819,
+    "image_checked": "2026-12-23"
    }
   },
   {
@@ -3048,7 +3488,16 @@
    "body": "Video question answering models often give correct answers without showing where in the video the support is. Training them to do so usually needs time annotations, which are expensive, noisy and hard to scale.\n\nVideo-CER trains with GRPO. The model cites time segments with its answer, and a frozen scorer gives two rewards. One favors segments that support the answer on their own. The other favors segments whose removal weakens support for the answer.\n\nOver the base model, grounded answer accuracy rises by 7.6 points on NExT-GQA and 7.2 points on ReXTime. The work is relevant to people building video models whose answers need to be checked.",
    "why": "Teams could train video models to cite their evidence without paying for time-stamped labels.",
    "score": 10,
-   "seen": "2026-12-23"
+   "seen": "2026-12-23",
+   "image": {
+    "url": "https://arxiv.org/html/2612.16076v1/teaser.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.16076",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.16076"
+   },
+   "extra": {
+    "image_checked": "2026-12-23"
+   }
   },
   {
    "id": "hf:Qwen/Qwen4-35B-A3B",
