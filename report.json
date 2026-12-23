@@ -1,0 +1,40 @@
+{
+ "ids": [
+  "curated:openai-pauses-eim1-tests",
+  "paper:2612.36781"
+ ],
+ "results": [
+  {
+   "story": "OpenAI pauses EIM1 tests",
+   "model": "grok-imagine-image",
+   "usage": {
+    "cost_in_usd_ticks": 200000000
+   },
+   "mime": "image/jpeg"
+  },
+  {
+   "story": "OpenAI pauses EIM1 tests",
+   "model": "grok-imagine-image-2.0",
+   "usage": {
+    "cost_in_usd_ticks": 400000000
+   },
+   "mime": "image/jpeg"
+  },
+  {
+   "story": "Mira-Action",
+   "model": "grok-imagine-image",
+   "usage": {
+    "cost_in_usd_ticks": 200000000
+   },
+   "mime": "image/jpeg"
+  },
+  {
+   "story": "Mira-Action",
+   "model": "grok-imagine-image-2.0",
+   "usage": {
+    "cost_in_usd_ticks": 400000000
+   },
+   "mime": "image/jpeg"
+  }
+ ]
+}
