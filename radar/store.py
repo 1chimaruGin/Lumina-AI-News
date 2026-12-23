@@ -69,9 +69,12 @@ def refresh_rule_written(items: list[Item], fresh: list[Item]) -> list[Item]:
     texts = {f.id: f.text for f in fresh if f.text}
     out = []
     for it in items:
-        if it.by in ("claude", "curated") or it.id.startswith("curated:") or it.id not in texts:
+        if it.by in ("claude", "curated") or it.id.startswith("curated:"):
             continue
-        it.text, it.what, it.body, it.why, it.by = texts[it.id], "", "", "", ""
+        text = texts.get(it.id) or ("" if it.what else it.title)  # a post with no summary gets one from its title
+        if not text:
+            continue
+        it.text, it.what, it.body, it.why, it.by = text, "", "", "", ""
         out.append(it)
     return out
 

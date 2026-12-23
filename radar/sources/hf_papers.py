@@ -57,3 +57,13 @@ def _collect_url(fetcher: Fetcher, url: str, min_upvotes: int) -> list[Item]:
         )
     log.info("Daily papers: %d", len(items))
     return items
+
+
+def fetch_text(fetcher: Fetcher, paper_id: str) -> str:
+    """The abstract (or the Hub's short summary) of one paper, for rewriting an old summary."""
+    try:
+        p = fetcher.json(f"https://huggingface.co/api/papers/{paper_id}")
+    except (HttpError, ValueError) as e:
+        log.warning("Paper %s failed: %s", paper_id, e)
+        return ""
+    return clean((p or {}).get("ai_summary") or (p or {}).get("summary") or "", 1500)

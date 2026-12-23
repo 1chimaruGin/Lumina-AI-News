@@ -36,7 +36,7 @@ def collect(cfg: Config, fetcher: Fetcher, now: datetime, backfill_days: int = 0
     if p.get("enabled", True):
         days = None
         if backfill_days:
-            days = [(now - timedelta(days=n)).date().isoformat() for n in range(backfill_days, 0, -1)]
+            days = [(now - timedelta(days=n)).date().isoformat() for n in range(backfill_days, -1, -1)]
         items += hf_papers.collect(fetcher, min_upvotes=int(p.get("min_upvotes", 10)), days=days)
     a = cfg.arxiv
     if a.get("enabled") and a.get("query"):
@@ -127,7 +127,16 @@ def run(
         it.seen = min(today.isoformat(), max(it.date, earliest)) if backfill_days else today.isoformat()
     redo: list[Item] = []
     if backfill_days and getattr(summarizer, "name", "") == "claude":
-        redo = store.refresh_rule_written(items, fresh)
+        extra = [
+            Item(id=i.id, kind=i.kind, date=i.date, title=i.title, text=hf_papers.fetch_text(fetcher, i.id[6:]))
+            for i in items
+            if i.kind == "paper"
+            and i.id.startswith("paper:")
+            and i.by not in ("claude", "curated")
+            and not any(f.id == i.id for f in fresh)
+            and i.date >= earliest
+        ]
+        redo = store.refresh_rule_written(items, fresh + extra)
         log.info("Rewriting %d rule-written summaries", len(redo))
     if added or redo:
         summarizer.summarize(added + redo, cfg.focus)
