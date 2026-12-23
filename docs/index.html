@@ -92,6 +92,12 @@ main{padding:28px 0 64px;min-height:70vh}
 /* cover art */
 .cover{position:relative;overflow:hidden;background:var(--a);isolation:isolate}
 .cover svg{position:absolute;inset:0;width:100%;height:100%;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cover .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:5%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cover .credit{position:absolute;right:8px;bottom:8px;z-index:3;max-width:calc(100% - 16px);background:rgba(8,10,16,.72);color:#fff;font:600 11px/1.3 var(--sans);padding:3px 8px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lead .cover .credit{top:14px;right:14px;bottom:auto}
+.card:hover .cover .pic{transform:scale(1.03)}
+.figcap{margin:-18px 0 26px;color:var(--mute);font-size:13px}
+.figcap a{color:var(--brand);font-weight:700}
 
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:18px}
@@ -410,7 +416,10 @@ agents:'<rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.
 research:'<path d="M9 3h6M10 3v6L4 19a1.5 1.5 0 0 0 1.3 2h13.4A1.5 1.5 0 0 0 20 19l-6-10V3"/>',
 other:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>'};
 const icon=(a,size=18)=>`<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[a]||ICON.other}</svg>`;
-function cover(i,cls=""){
+const IMG_OK=/^https:\/\/(arxiv\.org|huggingface\.co)\/[^\s"'<>]+$/;
+const hasPic=i=>!!(i.image&&IMG_OK.test(i.image.url||"")&&i.image.license);
+const picSrc=i=>/arxiv\.org/.test(i.image.url)?"arXiv":"Hugging Face";
+function cover(i,cls="",pic=true){
   const a=HEX[i.area]?i.area:"other",c1=HEX[a],c2=PAIR[a],h=hash(i.id),r=rng(h),gid="g"+h.toString(36)+cls.length,style=h%5;
   const n=v=>v.toFixed(0);let art="";
   if(style===0){for(let k=0;k<7;k++){const y=30+k*26+r()*10;art+=`<path d="M-10 ${n(y)} C 100 ${n(y-40*r())}, 220 ${n(y+50*r())}, 420 ${n(y-20*r())}" stroke="#fff" stroke-opacity="${(.08+r()*.18).toFixed(2)}" stroke-width="${(1+r()*3).toFixed(1)}" fill="none"/>`}}
@@ -418,7 +427,8 @@ function cover(i,cls=""){
   else if(style===2){for(let k=0;k<6;k++)art+=`<circle cx="${n(r()*400)}" cy="${n(r()*225)}" r="${n(30+r()*120)}" fill="none" stroke="#fff" stroke-opacity="${(.08+r()*.2).toFixed(2)}" stroke-width="${(1+r()*2).toFixed(1)}"/>`}
   else if(style===3){let x=0;while(x<420){const w=8+r()*36,hh=40+r()*170;art+=`<rect x="${n(x)}" y="${n(225-hh)}" width="${n(w-4)}" height="${n(hh)}" rx="3" fill="#fff" fill-opacity="${(.06+r()*.16).toFixed(2)}"/>`;x+=w}}
   else{const pts=[];for(let k=0;k<14;k++)pts.push([r()*400,r()*225]);pts.forEach((p,k)=>{const q=pts[(k+1+Math.floor(r()*3))%pts.length];art+=`<line x1="${n(p[0])}" y1="${n(p[1])}" x2="${n(q[0])}" y2="${n(q[1])}" stroke="#fff" stroke-opacity=".18"/><circle cx="${n(p[0])}" cy="${n(p[1])}" r="${(2+r()*3).toFixed(1)}" fill="#fff" fill-opacity=".55"/>`})}
-  return `<div class="cover ${cls}" style="--a:${c1}" aria-hidden="true"><svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient><radialGradient id="${gid}r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="400" height="225" fill="url(#${gid})"/><circle cx="${n(r()*240+80)}" cy="${n(r()*120+30)}" r="150" fill="url(#${gid}r)"/>${art}<g transform="translate(300 118) scale(4.2)" stroke="#fff" stroke-opacity=".28" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">${ICON[a]}</g></svg></div>`;
+  const p=pic&&hasPic(i)?`<img class="pic" src="${esc(i.image.url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.nextElementSibling&&this.nextElementSibling.remove();this.remove()"><span class="credit">Image: ${esc(picSrc(i))} · ${esc(i.image.license)}</span>`:"";
+  return `<div class="cover ${cls}" style="--a:${c1}"><svg aria-hidden="true" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient><radialGradient id="${gid}r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="400" height="225" fill="url(#${gid})"/><circle cx="${n(r()*240+80)}" cy="${n(r()*120+30)}" r="150" fill="url(#${gid}r)"/>${art}<g transform="translate(300 118) scale(4.2)" stroke="#fff" stroke-opacity=".28" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">${ICON[a]}</g></svg>${p}</div>`;
 }
 
 /* ---------- small helpers for stories ---------- */
@@ -445,7 +455,7 @@ const byDate=(a,b)=>b.date.localeCompare(a.date)||(b.hot?1:0)-(a.hot?1:0)||(b.sc
 const good=i=>(i.what||"").length>=60;
 
 const card=i=>`<a class="card" href="${link(i)}" style="${aVar(i)}">${cover(i)}<div class="in">${kick(i)}<h3 class="hed">${esc(i.title)}</h3>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}<div class="foot">${runsLine(i)}${meta(i)}</div></div></a>`;
-const mini=i=>`<a class="mini" href="${link(i)}" style="${aVar(i)}">${cover(i)}<div>${kick(i)}<h3 class="hed">${esc(i.title)}</h3>${meta(i)}</div></a>`;
+const mini=i=>`<a class="mini" href="${link(i)}" style="${aVar(i)}">${cover(i,"",false)}<div>${kick(i)}<h3 class="hed">${esc(i.title)}</h3>${meta(i)}</div></a>`;
 
 /* ---------- model fit card with memory bars ---------- */
 function memBars(fit){
@@ -461,7 +471,7 @@ function tierChips(fit){
   const mine=myGpu();
   return `<div class="tiers" aria-label="Fit by memory size">${consumer().map(g=>{const j=judge(fit,g);return `<span class="tier v-${j.v}${mine&&mine.tier===g.tier?" mine":""}" title="${esc(g.kind==="apple"?`Mac with ${g.vram_gb} GB`:g.tier+" GPU")}: ${VLABEL[j.v]}${j.best?" at "+PREC[j.best]:""}">${esc(tierLabel(g))}</span>`}).join("")}</div>`;
 }
-const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i)}</div><div><h3 class="hed">${esc(i.title)}</h3><div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?' <span class="pill hot">Hot</span>':""}</div></div></div>${runsLine(i)}${memBars(i.fit)}${tierChips(i.fit)}</a>`;
+const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i,"",false)}</div><div><h3 class="hed">${esc(i.title)}</h3><div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?' <span class="pill hot">Hot</span>':""}</div></div></div>${runsLine(i)}${memBars(i.fit)}${tierChips(i.fit)}</a>`;
 const fitLegend=`<div class="legend"><span><i style="--c:var(--yes)"></i>Runs in GPU memory</span><span><i style="--c:var(--tight)"></i>Tight: some layers in RAM</span><span><i style="--c:var(--no)"></i>Too big</span><span>GPU sizes in GB; Macs by unified memory</span></div>`;
 
 /* ---------- metro map of the week ---------- */
@@ -543,14 +553,14 @@ function section(key){
   else if(key==="all"){list=D.items;title="All stories";area="frontier";blurb="Everything on the radar, newest first.";}
   else{const areas=SECTION_AREAS[key]||[key];list=D.items.filter(i=>areas.includes(i.area));title=key==="models"?"Models":AREAS[key]||"Section";area=HEX[areas[0]]?areas[0]:"other";blurb=key==="models"?"Frontier, open and live models.":BLURB[key]||"";}
   list=[...list].sort(byDate);
-  const head=`<section class="band">${cover({id:"section:"+key,area})}<span class="kicker" style="color:#fff">${icon(area,13)}Section</span><h1>${esc(title)}</h1><p>${esc(blurb)} ${list.length} ${list.length===1?"story":"stories"}.</p></section>`;
+  const head=`<section class="band">${cover({id:"section:"+key,area},"",false)}<span class="kicker" style="color:#fff">${icon(area,13)}Section</span><h1>${esc(title)}</h1><p>${esc(blurb)} ${list.length} ${list.length===1?"story":"stories"}.</p></section>`;
   if(!list.length)return head+`<p class="empty">No stories in this section yet.</p>`;
   if(key==="local")return head+`<div class="models">${list.map(mcard).join("")}</div>${fitLegend}`;
   return head+`<div class="grid">${list.map(card).join("")}</div>`;
 }
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
-  const head=`<section class="band">${cover({id:"section:briefings",area:"media"})}<span class="kicker" style="color:#fff">${icon("media",13)}Briefings</span><h1>Briefings</h1><p>A short read on what mattered, every day and every week.</p></section>`;
+  const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}Briefings</span><h1>Briefings</h1><p>A short read on what mattered, every day and every week.</p></section>`;
   return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?"Week of "+esc(d.period||d.date):esc(longDate(d.date))}</span><p class="hed">${esc(d.lead)}</p>${d.trend?`<p><b>Trend.</b> ${esc(d.trend)}</p>`:""}${(d.focus||d.vlm)?`<p><b>${esc(D.focus_label||"Focus")}.</b> ${esc(d.focus||d.vlm)}</p>`:""}</article>`).join("")}</div>`:`<p class="empty">The first briefing will appear here.</p>`);
 }
 function fitSection(i){
@@ -580,7 +590,7 @@ function article(id){
 <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Front page</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${esc(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
 <header class="art-head">${kick(i)}<h1 class="hed">${esc(i.title)}</h1>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}</header>
 <div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
-${cover(i,"hero-art")}
+${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:""}
 <div class="art"><div>
 ${i.why?`<div class="why"><b>${icon("frontier",14)}Why it matters</b><p>${esc(i.why)}</p></div>`:""}
 ${body.length?`<div class="body">${body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:""}

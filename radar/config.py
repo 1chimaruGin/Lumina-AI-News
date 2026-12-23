@@ -30,6 +30,8 @@ class Config:
     arxiv: dict = field(default_factory=lambda: {"enabled": False, "query": "", "max_results": 25})
     feeds: list[dict] = field(default_factory=list)
     feeds_enabled: bool = True
+    images: bool = True  # real images, only where the licence allows reuse
+    images_per_run: int = 80
 
     @property
     def fit_settings(self) -> Settings:
@@ -47,7 +49,17 @@ def load(path: str | Path = "config.toml") -> Config:
     c.ram_gb = float(hw.get("ram_gb", c.ram_gb))
     c.context = int(hw.get("context", c.context))
     site = raw.get("site", {})
-    for key in ("timezone", "output", "keep_days", "max_items", "weekly_day", "focus", "focus_label"):
+    for key in (
+        "timezone",
+        "output",
+        "keep_days",
+        "max_items",
+        "weekly_day",
+        "focus",
+        "focus_label",
+        "images",
+        "images_per_run",
+    ):
         if key in site:
             setattr(c, key, site[key])
     if "focus_areas" in site:

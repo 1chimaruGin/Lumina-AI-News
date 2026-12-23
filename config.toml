@@ -10,6 +10,8 @@ timezone = "Asia/Tokyo"
 output = "docs/news.json"
 keep_days = 30
 max_items = 250
+images = true          # real images only where the licence allows reuse (open-licence arXiv figures,
+                       # model card images in permissively licensed repos); colour art otherwise
 weekly_day = "saturday"
 focus = "VLM, VLA and world models"
 focus_label = "For VLM, VLA and world models"

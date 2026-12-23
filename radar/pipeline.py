@@ -6,7 +6,7 @@ import logging
 from datetime import UTC, date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import store
+from . import images, store
 from .config import Config
 from .http import Fetcher
 from .llm import Summarizer
@@ -140,6 +140,8 @@ def run(
         log.info("Rewriting %d rule-written summaries", len(redo))
     if added or redo:
         summarizer.summarize(added + redo, cfg.focus)
+    if cfg.images:
+        images.add_images(fetcher, items, today.isoformat(), limit=cfg.images_per_run)
     settings = cfg.fit_settings
     for it in items:
         store.apply_fit(it, cfg.gpu, settings)

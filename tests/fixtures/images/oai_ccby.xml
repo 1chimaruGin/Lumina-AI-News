@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"><GetRecord><record><metadata>
+<arXivRaw xmlns="http://arxiv.org/OAI/arXivRaw/"><id>2612.35514</id>
+<version version="v1"><date>Mon, 21 Dec 2026 10:00:00 GMT</date></version>
+<version version="v2"><date>Tue, 22 Dec 2026 10:00:00 GMT</date></version>
+<title>Do as SIMON Says</title>
+<license>http://creativecommons.org/licenses/by/4.0/</license>
+</arXivRaw></metadata></record></GetRecord></OAI-PMH>
