@@ -32,7 +32,9 @@ def cmd_run(args: argparse.Namespace) -> int:
         fetcher, now = FixtureFetcher(args.fixtures), datetime.fromisoformat(args.now) if args.now else None
     else:
         fetcher, now = UrlFetcher(), None
-    result = run(cfg, fetcher, summarizer, now=now, dry_run=args.dry_run, backfill_days=args.backfill)
+    result = run(
+        cfg, fetcher, summarizer, now=now, dry_run=args.dry_run, backfill_days=args.backfill, art_limit=args.art
+    )
     print(
         f"Collected {result['collected']}, added {result['added']}, kept {result['total']} "
         f"(summaries by {summarizer.name}){' [dry run]' if args.dry_run else ''}"
@@ -97,6 +99,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--output", help="override the output path")
     r.add_argument("--no-llm", action="store_true", help="use rule-based summaries (no API cost)")
     r.add_argument("--dry-run", action="store_true")
+    r.add_argument("--art", type=int, default=None, metavar="N", help="make generated card art for up to N stories")
     r.add_argument("--backfill", type=int, default=0, metavar="DAYS", help="look back DAYS days and fill the gap")
     r.add_argument("--fixtures", help="read saved files from this folder instead of the network (demo/tests)")
     r.add_argument("--now", help="pretend it is this ISO time (with --fixtures)")

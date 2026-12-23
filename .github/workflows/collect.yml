@@ -7,6 +7,9 @@ on:
       backfill_days:
         description: "Look back this many days and fill the gap (0 = normal run)"
         default: "0"
+      art_limit:
+        description: "Generated card art for up to this many stories (empty = config.toml setting)"
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -21,19 +24,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install ".[llm]"
+      - run: pip install ".[llm]" pillow
       # Without the ANTHROPIC_API_KEY secret this still runs, with free rule-based summaries.
-      - run: python -m radar -v run --backfill "${BACKFILL_DAYS:-0}"
+      - run: python -m radar -v run --backfill "${BACKFILL_DAYS:-0}" ${ART_LIMIT:+--art "$ART_LIMIT"}
         env:
+          ART_LIMIT: ${{ inputs.art_limit }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           BACKFILL_DAYS: ${{ inputs.backfill_days }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
       - name: Commit news.json if it changed
         run: |
-          if git diff --quiet -- docs/news.json; then echo "No changes"; exit 0; fi
+          if git diff --quiet -- docs/news.json && [ -z "$(git status --porcelain docs/art)" ]; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/news.json
+          git add -A docs/news.json docs/art
           git commit -m "news: update $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -X theirs origin main  # code may have been pushed while this ran
           git push

@@ -93,7 +93,10 @@ main{padding:28px 0 64px;min-height:70vh}
 .cover{position:relative;overflow:hidden;background:var(--a);isolation:isolate}
 .cover svg{position:absolute;inset:0;width:100%;height:100%;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .cover .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:5%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cover .gen{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .cover .gen{transform:scale(1.04)}
 .cover .credit{position:absolute;right:8px;bottom:8px;z-index:3;max-width:calc(100% - 16px);background:rgba(8,10,16,.72);color:#fff;font:600 11px/1.3 var(--sans);padding:3px 8px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .cover .credit,.badge .cover .credit{display:none}
 .lead .cover .credit{top:14px;right:14px;bottom:auto}
 .card:hover .cover .pic{transform:scale(1.03)}
 .figcap{margin:-18px 0 26px;color:var(--mute);font-size:13px}
@@ -423,6 +426,8 @@ other:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12
 const icon=(a,size=18)=>`<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[a]||ICON.other}</svg>`;
 const IMG_OK=/^https:\/\/(arxiv\.org|huggingface\.co)\/[^\s"'<>]+$/;
 const hasPic=i=>!!(i.image&&IMG_OK.test(i.image.url||"")&&i.image.license);
+const ART_OK=/^art\/[a-f0-9]{6,40}\.(webp|jpg)$/;
+const hasArt=i=>!hasPic(i)&&!!(i.art&&ART_OK.test(i.art));
 const picSrc=i=>/arxiv\.org/.test(i.image.url)?"arXiv":"Hugging Face";
 function cover(i,cls="",pic=true){
   const a=HEX[i.area]?i.area:"other",c1=HEX[a],c2=PAIR[a],h=hash(i.id),r=rng(h),gid="g"+h.toString(36)+cls.length,style=h%5;
@@ -432,7 +437,7 @@ function cover(i,cls="",pic=true){
   else if(style===2){for(let k=0;k<6;k++)art+=`<circle cx="${n(r()*400)}" cy="${n(r()*225)}" r="${n(30+r()*120)}" fill="none" stroke="#fff" stroke-opacity="${(.08+r()*.2).toFixed(2)}" stroke-width="${(1+r()*2).toFixed(1)}"/>`}
   else if(style===3){let x=0;while(x<420){const w=8+r()*36,hh=40+r()*170;art+=`<rect x="${n(x)}" y="${n(225-hh)}" width="${n(w-4)}" height="${n(hh)}" rx="3" fill="#fff" fill-opacity="${(.06+r()*.16).toFixed(2)}"/>`;x+=w}}
   else{const pts=[];for(let k=0;k<14;k++)pts.push([r()*400,r()*225]);pts.forEach((p,k)=>{const q=pts[(k+1+Math.floor(r()*3))%pts.length];art+=`<line x1="${n(p[0])}" y1="${n(p[1])}" x2="${n(q[0])}" y2="${n(q[1])}" stroke="#fff" stroke-opacity=".18"/><circle cx="${n(p[0])}" cy="${n(p[1])}" r="${(2+r()*3).toFixed(1)}" fill="#fff" fill-opacity=".55"/>`})}
-  const p=pic&&hasPic(i)?`<img class="pic" src="${esc(i.image.url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.nextElementSibling&&this.nextElementSibling.remove();this.remove()"><span class="credit">Image: ${esc(picSrc(i))} · ${esc(i.image.license)}</span>`:"";
+  const p=hasArt(i)?`<img class="gen" src="${esc(i.art)}" alt="" loading="lazy" decoding="async" onerror="this.nextElementSibling&&this.nextElementSibling.remove();this.remove()"><span class="credit">AI illustration</span>`:pic&&hasPic(i)?`<img class="pic" src="${esc(i.image.url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.nextElementSibling&&this.nextElementSibling.remove();this.remove()"><span class="credit">Image: ${esc(picSrc(i))} · ${esc(i.image.license)}</span>`:"";
   return `<div class="cover ${cls}" style="--a:${c1}"><svg aria-hidden="true" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient><radialGradient id="${gid}r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="400" height="225" fill="url(#${gid})"/><circle cx="${n(r()*240+80)}" cy="${n(r()*120+30)}" r="150" fill="url(#${gid}r)"/>${art}<g transform="translate(300 118) scale(4.2)" stroke="#fff" stroke-opacity=".28" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">${ICON[a]}</g></svg>${p}</div>`;
 }
 
@@ -595,7 +600,7 @@ function article(id){
 <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Front page</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${esc(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
 <header class="art-head">${kick(i)}<h1 class="hed">${esc(i.title)}</h1>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}</header>
 <div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
-${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:""}
+${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">Illustration made by AI (FLUX.1 schnell) to go with this story. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
 ${i.points&&i.points.length?`<div class="inshort"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
 ${i.why?`<div class="why"><b>${icon("frontier",14)}Why it matters</b><p>${esc(i.why)}</p></div>`:""}

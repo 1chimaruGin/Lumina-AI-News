@@ -4,9 +4,10 @@ from __future__ import annotations
 
 import logging
 from datetime import UTC, date, datetime, timedelta
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import images, store
+from . import art, images, store
 from .config import Config
 from .http import Fetcher
 from .llm import Summarizer
@@ -104,6 +105,17 @@ def update_digests(
     return weekly + daily
 
 
+def _drop_unused_art(docs: Path, items: list[Item]) -> None:
+    """Delete card art for stories that fell off the site, so the repo doesn't grow forever."""
+    keep = {i.art for i in items if i.art}
+    folder = docs / "art"
+    if not folder.is_dir():
+        return
+    for f in folder.iterdir():
+        if f.is_file() and f"art/{f.name}" not in keep:
+            f.unlink()
+
+
 def run(
     cfg: Config,
     fetcher: Fetcher,
@@ -111,6 +123,7 @@ def run(
     now: datetime | None = None,
     dry_run: bool = False,
     backfill_days: int = 0,
+    art_limit: int | None = None,
 ) -> dict:
     """``backfill_days``: look back that far, date new finds by their own release day, and rewrite
     rule-written summaries with the LLM where the source still has the text."""
@@ -146,11 +159,16 @@ def run(
             log.info("Bullet points: %d written", summarizer.condense(todo[: cfg.points_per_run]))
     if cfg.images:
         images.add_images(fetcher, items, today.isoformat(), limit=cfg.images_per_run)
+    docs = Path(cfg.output).parent
+    if not dry_run:
+        art.generate(items, docs, cfg.art_per_run if art_limit is None else art_limit)
     settings = cfg.fit_settings
     for it in items:
         store.apply_fit(it, cfg.gpu, settings)
     items = store.prune(items, today, cfg.keep_days, cfg.max_items)
     store.pick_top(items, today)
+    if not dry_run:
+        _drop_unused_art(docs, items)
     digests = update_digests(
         doc.get("digests", []), items, today, cfg, summarizer, changed=bool(added), backfill_days=backfill_days
     )
