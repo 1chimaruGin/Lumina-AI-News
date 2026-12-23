@@ -89,7 +89,7 @@ class LimitReached(RuntimeError):
 
 
 def _call(account: str, token: str, prompt: str, seed: int, timeout: float = 90) -> bytes:
-    body = json.dumps({"prompt": prompt, "steps": 4, "seed": seed}).encode()
+    body = json.dumps({"prompt": prompt, "steps": 4}).encode()  # this model takes no seed
     req = urllib.request.Request(
         URL.format(account=account),
         data=body,
