@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:56+09:00",
+ "updated": "2026-12-23T23:28+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-23",
    "period": "Dec 23",
    "by": "claude",
-   "lead": "Figure AI's The Loop mattered most: about 400 Figure 03 humanoids wash dishes all day, share successes and failures every five minutes, and get back a policy fine-tuned on that data.",
-   "trend": "Agents are being tested on harder, more realistic work, with new benchmarks for rebuilding GUI apps, analog chip layout, quantum lab workflows and discovering scientific laws. Open-weight releases also target agent work, including INTELLECT-4, Mistral 5 Flash Preview and SmolSwarm-9B.",
-   "focus": "Datum and AuroRUA both train vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict. For world models, WorldFlow is worth a look because it generates scene content in V-JEPA's representation space before rendering video."
+   "lead": "Figure AI showed about 400 Figure 03 humanoids washing dishes all day in one facility, sharing successes and failures every five minutes so its models can be fine-tuned and sent back to the whole fleet.",
+   "trend": "Agents were the most common thread, with new benchmarks that test them on real expert work such as rebuilding GUI apps, analog chip layout, quantum labs and scientific discovery, plus a Google DeepMind guard that blocks risky actions before they run. Open-weight releases also leaned toward agent work, including INTELLECT-4, Mistral 5 Flash Preview and SmolSwarm-9B.",
+   "focus": "Datum and AuroRUA both train open vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while The Loop shows policy updates from a live fleet. For world models, Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict, and WorldFlow generates scene content in V-JEPA's representation space before rendering video."
   },
   {
    "type": "daily",
@@ -420,6 +420,7 @@
    "seen": "2026-12-23",
    "by": "curated",
    "art": "art/535a22af940630.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -442,6 +443,7 @@
    "seen": "2026-12-23",
    "by": "curated",
    "art": "art/1ad906e8f9293e.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -472,6 +474,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/c21d0e7d595436.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -496,6 +499,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/eb92dca13bf7bd.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -524,6 +528,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/2136ed9354c035.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -551,6 +556,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/c1e6d93d00c713.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -616,10 +622,12 @@
    "score": 14,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/ec6f61cd40a278.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23",
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -678,6 +686,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/bd0c5c2f7dca99.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -706,6 +715,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/4933fd07b59baa.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -737,10 +747,12 @@
    "score": 11,
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/2a933072c54da9.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23",
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -765,6 +777,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/e9beec23bb69bc.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -796,6 +809,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/e6da114649ed18.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -824,6 +838,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/fe80346346da8e.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -847,6 +862,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/bedd5a9c67c262.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -875,6 +891,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/16d5920b4e887e.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -898,6 +915,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/86b8e0647f995b.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -921,6 +939,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/61fc48ede9611f.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -948,6 +967,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/ea990be254267f.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -974,6 +994,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/65ab750992fa72.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -999,6 +1020,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/29c937bf96f196.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -1022,6 +1044,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/52faa648d26898.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -1044,6 +1067,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/7e86c32c5f59f0.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -1067,6 +1091,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/400864fba36052.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -1089,6 +1114,7 @@
    "seen": "2026-12-22",
    "by": "curated",
    "art": "art/e5d9fc8fb2ae58.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -1118,6 +1144,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/31ee30611c4c3c.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1216,6 +1243,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/59d71cb89e9347.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1243,6 +1271,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/91d15f379f3cbd.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1273,6 +1302,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/cc4db2d1dadb39.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1303,6 +1333,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/b437dfe7635e79.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1366,10 +1397,12 @@
    ],
    "seen": "2026-12-22",
    "by": "claude",
+   "art": "art/ef3596ffa076a0.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23",
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -1396,6 +1429,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/c07ddbc0ae22bc.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1426,6 +1460,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/05fa84d7e8268a.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1457,6 +1492,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/c5344df7fe41b2.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1524,6 +1560,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/c5c39b50ef99ac.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1588,6 +1625,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/d56b01350f92e6.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1615,6 +1653,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/84b9ab2b95baad.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1645,6 +1684,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/22113da53c2fc0.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1706,6 +1746,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/2d999ba50830f1.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1736,6 +1777,7 @@
    "seen": "2026-12-22",
    "by": "claude",
    "art": "art/917ed82567ba7a.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1765,6 +1807,7 @@
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/c9ec1444fc9059.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1863,6 +1906,7 @@
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/3f677344546487.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1895,6 +1939,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/6641ab46ee5203.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1923,6 +1968,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/2ab58537c488ed.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -1954,6 +2000,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/1b934a7c8b1d3d.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -1985,6 +2032,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/6a6db4cf45d351.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2012,6 +2060,7 @@
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/8cfe051a140e1e.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2039,6 +2088,7 @@
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/5f515f12e34883.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2067,6 +2117,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/3a9b7facc9424b.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2165,6 +2216,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/def604a41b6fef.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2193,6 +2245,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/d0142e75101fdd.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2255,6 +2308,7 @@
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/94b4f524350894.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2283,6 +2337,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/7e6bea88f239ec.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2310,10 +2365,12 @@
    "score": 11,
    "seen": "2026-12-21",
    "by": "claude",
+   "art": "art/0165d905f3a1e4.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
-    "art_failed": "2026-12-23",
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2341,10 +2398,40 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/e2f0250179232e.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
     "types_checked": true
+   }
+  },
+  {
+   "id": "paper:2612.35151",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "Contrastive Self-Distillation from User Feedback",
+   "url": "https://huggingface.co/papers/2612.35151",
+   "org": "THUIR",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A training method that improves language models using real follow-up messages from users. It compares them with reference messages, and needs no reward model or preference labels.",
+   "body": "This paper from THUIR describes a contrastive self-distillation method for improving language models. The training signal comes from the follow-up messages that real users send.\n\nThe method also uses reference messages. Comparing against them cancels score shifts that do not depend on what the user's message says. It does this without a reward model or preference labels.\n\nThe work is aimed at people who train or tune language models and have real user conversations to learn from. The summary provided gives no benchmark scores or model sizes.",
+   "why": "Teams with chat logs could use them to improve a model without collecting preference labels or training a reward model.",
+   "points": [
+    "The method trains language models on follow-up messages from real users.",
+    "Reference messages are used to cancel score shifts that do not depend on the message.",
+    "It needs no reward models or preference labels.",
+    "It is for people who tune language models and have real user conversations."
+   ],
+   "score": 11,
+   "seen": "2026-12-23",
+   "by": "claude",
+   "art": "art/1ffff3263dc410.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -2372,6 +2459,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/130cd88916c1dc.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2396,6 +2484,7 @@
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/7bcb4db90ff5ee.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2424,6 +2513,7 @@
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/d9021c07e9deee.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2451,6 +2541,7 @@
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/a00873fa201676.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2478,6 +2569,7 @@
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/d882e39856e450.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2501,6 +2593,7 @@
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/4350d68efc918e.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2527,6 +2620,7 @@
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/96ff1f848b96da.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2550,6 +2644,7 @@
    "seen": "2026-12-21",
    "by": "curated",
    "art": "art/30f614457cba02.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2579,6 +2674,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/e291d6847eb100.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2606,7 +2702,8 @@
    "by": "claude",
    "extra": {
     "art_failed": "2026-12-23",
-    "types_checked": true
+    "types_checked": true,
+    "art_failed_by": "grok"
    }
   },
   {
@@ -2630,6 +2727,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/0d2d431f767f38.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2659,6 +2757,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/8b0804f38e3226.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2688,6 +2787,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/409a7c6144be8a.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2751,6 +2851,7 @@
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/ea2e3ed36c5bc2.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2781,6 +2882,7 @@
    "seen": "2026-12-21",
    "by": "claude",
    "art": "art/f651b663bd024c.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2812,6 +2914,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/b940feac457c39.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2840,6 +2943,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/175e66268ca3fb.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -2867,6 +2971,7 @@
    "seen": "2026-12-20",
    "by": "curated",
    "art": "art/e3ff469ca77de4.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -2922,6 +3027,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/bc493a6d20ce5b.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-to-video",
     "tags": [
@@ -2992,6 +3098,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/5948f60f4aeae0.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -3031,6 +3138,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/3c541ac06a2e19.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3062,6 +3170,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/5b858742119b68.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3089,6 +3198,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/cb4d1117cdabf3.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3142,6 +3252,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/70845d212e818e.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "text-generation",
     "tags": [
@@ -3176,6 +3287,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/c4d1830f5cabab.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3204,6 +3316,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/9c4ec36e865c5e.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3235,6 +3348,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/ae0370b1111156.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3263,6 +3377,7 @@
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/9b2c7d923625ef.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3291,6 +3406,7 @@
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/57804267bb1982.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3318,6 +3434,7 @@
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/f7d40e7145bbd0.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3344,6 +3461,7 @@
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/0e8c0db5030b6e.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3370,6 +3488,7 @@
    "seen": "2026-12-18",
    "by": "curated",
    "art": "art/c0454315648cb4.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3399,6 +3518,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/fb478fbf511bf2.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3425,6 +3545,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/04902843cee80a.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3451,6 +3572,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/c4526b07595c25.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3477,6 +3599,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/f5dadf90a7d20e.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3503,6 +3626,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/8bdb5a08573de4.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3532,6 +3656,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/55a914a0e736b1.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3558,6 +3683,7 @@
    "seen": "2026-12-18",
    "by": "claude",
    "art": "art/ab56baa78669c5.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3614,6 +3740,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/f4d8dc6eae6a00.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -3728,6 +3855,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/bce7947189a6e5.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3757,6 +3885,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/4f0a05ebf39530.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3786,6 +3915,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/e5185f1e1c7bc4.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3883,6 +4013,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/093b0696994205.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -3911,6 +4042,7 @@
    "seen": "2026-12-17",
    "by": "curated",
    "art": "art/900006fd1571aa.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3938,6 +4070,7 @@
    "seen": "2026-12-17",
    "by": "curated",
    "art": "art/01473fd74ac034.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3967,6 +4100,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/c2edb58284fd32.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -3993,6 +4127,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/0dad288b383f3f.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4019,6 +4154,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/af5485479b8f61.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4045,6 +4181,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/64f6a442e11d84.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4071,6 +4208,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/ab995de5aa8866.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4097,6 +4235,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/2c900cbe5b6fb2.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4126,6 +4265,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/3b83b987cd44b3.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4152,6 +4292,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/56a8c4ea625fad.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4178,6 +4319,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/691e21f3770d3a.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4204,6 +4346,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/dd8b2483042511.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4230,6 +4373,7 @@
    "seen": "2026-12-17",
    "by": "claude",
    "art": "art/fe394c5628904c.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4287,6 +4431,7 @@
    "seen": "2026-12-23",
    "by": "claude",
    "art": "art/9c0536b45791c4.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -4352,6 +4497,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/185b309cafe5b7.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -4384,6 +4530,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/f9b7bf2f2c5098.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -4412,6 +4559,7 @@
    "seen": "2026-12-16",
    "by": "curated",
    "art": "art/becbc91b7a8c87.webp",
+   "art_by": "grok",
    "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true
@@ -4467,6 +4615,8 @@
    "pcnote": "Fits at 16-bit: about 6.8 GB with 32K context.",
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/a8fb1720d03e65.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-to-3d",
     "tags": [
@@ -4478,7 +4628,8 @@
     "downloads": 68196,
     "image_checked": "2026-12-23",
     "fit_checked": "2026-12-23",
-    "fit_v": 2
+    "fit_v": 2,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4577,9 +4728,12 @@
    "score": 39,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/89435cfed0ddc2.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4603,8 +4757,11 @@
    "pc": "cloud",
    "seen": "2026-12-16",
    "by": "curated",
+   "art": "art/67fcbdf24b876d.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4629,8 +4786,11 @@
    "pc": "cloud",
    "seen": "2026-12-16",
    "by": "curated",
+   "art": "art/c728afa92152a8.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4650,8 +4810,11 @@
    ],
    "seen": "2026-12-16",
    "by": "curated",
+   "art": "art/cd2dd301d89a8e.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4675,8 +4838,11 @@
    "pc": "cloud",
    "seen": "2026-12-16",
    "by": "curated",
+   "art": "art/4563406f0647bb.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4698,8 +4864,11 @@
    ],
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/fe51a43cb56909.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4722,8 +4891,11 @@
    ],
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/d1205603b92d6d.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4746,8 +4918,11 @@
    ],
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/699486f7869f64.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4770,8 +4945,11 @@
    ],
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/aa4e6716fd9451.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -4797,6 +4975,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/e5a84610daacbd.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -4972,9 +5151,12 @@
    "score": 38,
    "seen": "2026-12-16",
    "by": "claude",
+   "art": "art/65b037528d6373.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -5099,6 +5281,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/1340b5b96f2bc9.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -5201,6 +5384,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/0432ef233e7f34.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -5233,6 +5417,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/5ec477d6cad1d3.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -5286,6 +5471,8 @@
    "pcnote": "About 24.9 GB at 4-bit, 9.4 GB over your VRAM. Runs with layers in RAM; slow since 40.0B of 40.0B are active.",
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/bb451b4bdc98e6.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -5303,7 +5490,8 @@
      "region:us"
     ],
     "downloads": 4701,
-    "image_checked": "2026-12-23"
+    "image_checked": "2026-12-23",
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -5332,6 +5520,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/c33c5107bccd18.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -5389,6 +5578,7 @@
    "pcnote": "Fits at 16-bit: about 14.7 GB with 32K context.",
    "seen": "2026-12-23",
    "art": "art/efcab5d99d5c5b.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "text-to-audio",
     "tags": [
@@ -5453,6 +5643,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/5a2fecc075e4f7.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
@@ -5509,6 +5700,8 @@
    "pcnote": "Fits at 8-bit: about 10.2 GB with 32K context.",
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/b1e966df142d8c.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-to-3d",
     "tags": [
@@ -5528,7 +5721,8 @@
     "downloads": 819,
     "image_checked": "2026-12-23",
     "fit_checked": "2026-12-23",
-    "fit_v": 2
+    "fit_v": 2,
+    "art_ok": "2026-12-23"
    }
   },
   {
@@ -5613,6 +5807,7 @@
    "pcnote": "About 31.4 GB at 4-bit, 15.9 GB over your VRAM. Runs with layers in RAM; still usable since 3.0B of 56.8B are active.",
    "seen": "2026-12-08",
    "art": "art/59218b289fa32c.webp",
+   "art_by": "grok",
    "extra": {
     "pipeline_tag": "image-text-to-text",
     "tags": [
@@ -5686,6 +5881,7 @@
    "seen": "2026-12-16",
    "by": "claude",
    "art": "art/2d31c51f1edbd8.webp",
+   "art_by": "grok",
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
