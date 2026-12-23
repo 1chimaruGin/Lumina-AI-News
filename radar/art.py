@@ -19,6 +19,7 @@ import json
 import logging
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -194,6 +195,7 @@ def generate(
     neuron_budget: float = 8500,
     grok_usd: float = 0.0,
     redo: bool = False,
+    max_minutes: float = 35.0,
 ) -> dict:
     """Make art for up to ``per_run`` stories that have neither a real image nor art yet.
 
@@ -246,7 +248,11 @@ def generate(
             providers.pop(0)
         return None
 
+    stop_at = time.monotonic() + max_minutes * 60  # leave time to save before the job's time limit
     for it in todo:
+        if time.monotonic() > stop_at:
+            log.info("Card art: time is up for this run; the rest wait for the next one")
+            break
         good = None
         tried_by = ""
         for attempt in (1, 2):
