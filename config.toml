@@ -22,8 +22,8 @@ focus_areas = ["vlm"]
 [burmese]
 enabled = true
 model = "claude-sonnet-5-6"   # Burmese headline and "In short" bullets for new stories (about $15 a month)
-since = "2026-12-25"          # stories first collected before this day stay in English
-per_run = 120
+since = "2026-01-01"          # stories first collected before this day stay in English
+per_run = 400
 
 [llm]
 provider = "anthropic"     # "anthropic" or "none" (rule-based, free)
