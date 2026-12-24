@@ -194,9 +194,10 @@ def main() -> int:
         if added:
             doc["items"] = added + doc["items"]
             store.save(OUT, doc)
-        STATE.parent.mkdir(exist_ok=True)
-        state["last_sync"] = datetime.now(ZoneInfo("Asia/Tokyo")).isoformat(timespec="minutes")
-        STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
+        text = json.dumps(state, indent=1, sort_keys=True) + "\n"
+        if not STATE.exists() or STATE.read_text() != text:  # no commit when nothing changed
+            STATE.parent.mkdir(exist_ok=True)
+            STATE.write_text(text)
     print(f"{len(added)} added")
     return 0
 
