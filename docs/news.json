@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:52+09:00",
+ "updated": "2026-12-25T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -429,9 +429,31 @@
    "src": "Axios and Fox News live coverage, on an NBC News call",
    "area": "other",
    "what": "Trump told NBC News he will sign the bill that limits AI chip sales to China, after days of hinting at a veto. He still thinks it can cause lots of problems. It isn't signed yet, and no date was given. China says the bill hurts ties and chip supply chains.",
+   "points": [
+    "Trump told NBC News he will sign the bill limiting AI chip sales to China.",
+    "He had hinted at a veto for days and still thinks it can cause many problems.",
+    "The bill is not signed yet, and no date was given.",
+    "China says the bill hurts ties and chip supply chains."
+   ],
    "hot": true,
    "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "ချစ်ပ်တင်ပို့မှုဆိုင်ရာ ဥပဒေကြမ်းကို လက်မှတ်ထိုးမည်ဟု Trump ပြော",
+    "points": [
+     "တရုတ်နိုင်ငံသို့ AI ချစ်ပ်ရောင်းချမှုကို ကန့်သတ်မည့် ဥပဒေကြမ်းကို လက်မှတ်ထိုးမည်ဟု Trump က NBC News ကို ပြောကြားခဲ့သည်။",
+     "သူသည် ဗီတိုအာဏာသုံးနိုင်ကြောင်း ရက်အနည်းငယ်ကြာ အရိပ်အမြွက်ပြောခဲ့ပြီး ဤဥပဒေကြမ်းက ပြဿနာများစွာ ဖြစ်စေနိုင်သည်ဟု ယခုထိ ယူဆနေဆဲဖြစ်သည်။",
+     "ဥပဒေကြမ်းကို လက်မှတ်မထိုးရသေးသလို ထိုးမည့်ရက်ကိုလည်း မဖော်ပြထားပါ။",
+     "ဤဥပဒေကြမ်းသည် ဆက်ဆံရေးနှင့် ချစ်ပ်ထောက်ပံ့ရေးကွင်းဆက်များကို ထိခိုက်စေသည်ဟု တရုတ်က ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_failed": "2026-12-25",
+    "art_failed_by": "flux"
+   }
   },
   {
    "id": "curated:neutrino-2",
@@ -442,47 +464,36 @@
    "src": "Hugging Face model card and Fermion Research release post",
    "area": "open",
    "what": "Thinking Machines' Inkling-2-Mini reasoning model squeezed to a 4.8 GB file. In the maker's own tests it keeps 98.8% of the original's average score, but drops more on hard science questions. It is trending on Hugging Face.",
+   "points": [
+    "Fermion Research's Neutrino-2 squeezes Thinking Machines' Inkling-2-Mini reasoning model into a 4.8 GB file.",
+    "It keeps 98.8% of the original's average score in the maker's own tests.",
+    "Scores drop more on hard science questions.",
+    "The model is trending on Hugging Face."
+   ],
+   "types": [
+    "llm"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:ai-agents-attacked-25-bank-targets-for-about-30",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "AI agents attacked 25 bank targets for about $30",
-   "org": "Microsoft",
-   "src": "Microsoft research, via Trend & Ticker and AI Weekly",
-   "area": "agents",
-   "what": "Microsoft read chat logs left open on attackers' servers. One setup used about 1.6 billion tokens in under five days against 25 financial targets, for about $30. People were still giving the agents orders. A separate log reported about 19 million records taken from one institution.",
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:former-bytedance-seed-head-is-reportedly-leaving",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Former ByteDance Seed head is reportedly leaving",
-   "org": "ByteDance",
-   "src": "The Information via PYMNTS",
-   "area": "other",
-   "what": "Wu Yonghui, who led the Seed AI lab, is leaving about two weeks after the CEO took it over. The report cites unnamed people, and ByteDance hasn't confirmed it.",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:singapore-to-charge-megaspeed",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Singapore to charge Megaspeed",
-   "org": "Singapore",
-   "src": "Reuters via Yahoo Finance",
-   "area": "other",
-   "what": "Singapore will bring two charges against the cloud firm on Monday, over handling criminal proceeds. US officials have been looking into whether it broke export rules on NVIDIA chips. Megaspeed has denied breaking those rules.",
-   "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/920132625f1aa9.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Neutrino-2",
+    "points": [
+     "Fermion Research ၏ Neutrino-2 သည် Thinking Machines ၏ Inkling-2-Mini reasoning model (ဆင်ခြင်တွေးခေါ်သည့် မော်ဒယ်) ကို 4.8 GB ဖိုင်တစ်ခုအဖြစ် ချုံ့ထားသည်။",
+     "ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ မူရင်းမော်ဒယ်၏ ပျမ်းမျှရမှတ် 98.8% ကို ထိန်းထားနိုင်သည်။",
+     "ခက်ခဲသော သိပ္ပံမေးခွန်းများတွင်မူ ရမှတ်များ ပိုမိုကျဆင်းသည်။",
+     "ဤမော်ဒယ်သည် Hugging Face တွင် လူစိတ်ဝင်စားမှု မြင့်တက်နေသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
+   }
   },
   {
    "id": "curated:wall-wm-2-0-vga-35b",
@@ -801,6 +812,74 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:former-bytedance-seed-head-is-reportedly-leaving",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Former ByteDance Seed head is reportedly leaving",
+   "org": "ByteDance",
+   "src": "The Information via PYMNTS",
+   "area": "other",
+   "what": "Wu Yonghui, who led the Seed AI lab, is leaving about two weeks after the CEO took it over. The report cites unnamed people, and ByteDance hasn't confirmed it.",
+   "points": [
+    "Wu Yonghui, who led ByteDance's Seed AI lab, is reportedly leaving.",
+    "The move comes about two weeks after the CEO took over the lab.",
+    "The report cites unnamed people, and ByteDance has not confirmed it."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "art": "art/8d9f2aa805bdc5.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "ByteDance Seed အကြီးအကဲဟောင်း ထွက်ခွာမည်ဟု သတင်းထွက်",
+    "points": [
+     "ByteDance ၏ Seed AI lab ကို ဦးဆောင်ခဲ့သူ Wu Yonghui ထွက်ခွာတော့မည်ဟု သိရသည်။",
+     "CEO က အဆိုပါ lab ကို လွှဲယူပြီး နှစ်ပတ်ခန့်အကြာတွင် ဤသို့ ဖြစ်ပေါ်လာခြင်း ဖြစ်သည်။",
+     "သတင်းတွင် အမည်မဖော်လိုသူများကို ကိုးကားထားပြီး ByteDance က အတည်မပြုသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
+   }
+  },
+  {
+   "id": "curated:singapore-to-charge-megaspeed",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Singapore to charge Megaspeed",
+   "org": "Singapore",
+   "src": "Reuters via Yahoo Finance",
+   "area": "other",
+   "what": "Singapore will bring two charges against the cloud firm on Monday, over handling criminal proceeds. US officials have been looking into whether it broke export rules on NVIDIA chips. Megaspeed has denied breaking those rules.",
+   "points": [
+    "Singapore will bring two charges against cloud firm Megaspeed on Monday.",
+    "The charges are over handling criminal proceeds.",
+    "US officials have been looking into whether the firm broke export rules on NVIDIA chips.",
+    "Megaspeed has denied breaking those export rules."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "art": "art/c3f9a12b936bb1.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Singapore က Megaspeed ကို တရားစွဲမည်",
+    "points": [
+     "Singapore သည် cloud ကုမ္ပဏီ Megaspeed ကို တနင်္လာနေ့တွင် စွဲချက်နှစ်ခု တင်မည်ဖြစ်သည်။",
+     "စွဲချက်များမှာ ရာဇဝတ်မှုမှ ရရှိသော ငွေကြေးများကို ကိုင်တွယ်မှုနှင့် သက်ဆိုင်သည်။",
+     "ထိုကုမ္ပဏီက NVIDIA ချစ်ပ်များဆိုင်ရာ တင်ပို့မှုစည်းမျဉ်းများကို ချိုးဖောက်ခဲ့ခြင်း ရှိ၊ မရှိ အမေရိကန် အရာရှိများက စုံစမ်းနေခဲ့သည်။",
+     "Megaspeed က အဆိုပါ တင်ပို့မှုစည်းမျဉ်းများကို ချိုးဖောက်ခဲ့ခြင်း မရှိဟု ငြင်းဆိုထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
    }
   },
   {
@@ -1545,6 +1624,42 @@
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:ai-agents-attacked-25-bank-targets-for-about-30",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "AI agents attacked 25 bank targets for about $30",
+   "org": "Microsoft",
+   "src": "Microsoft research, via Trend & Ticker and AI Weekly",
+   "area": "agents",
+   "what": "Microsoft read chat logs left open on attackers' servers. One setup used about 1.6 billion tokens in under five days against 25 financial targets, for about $30. People were still giving the agents orders. A separate log reported about 19 million records taken from one institution.",
+   "points": [
+    "Microsoft read chat logs left open on servers used by attackers running AI agents.",
+    "One setup used about 1.6 billion tokens against 25 financial targets in under five days, for about $30.",
+    "People were still giving the agents orders.",
+    "A separate log reported about 19 million records taken from one institution."
+   ],
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "curated",
+   "art": "art/3a69637970051f.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "AI agent များက $30 ခန့်ဖြင့် ဘဏ်ပစ်မှတ် 25 ခုကို တိုက်ခိုက်",
+    "points": [
+     "AI agent များ အသုံးပြုသည့် တိုက်ခိုက်သူများ၏ ဆာဗာများပေါ်တွင် ဖွင့်လျက်သား ကျန်နေသော chat log (စကားပြောမှတ်တမ်း) များကို Microsoft က ဖတ်ရှုခဲ့သည်။",
+     "စနစ်တစ်ခုသည် ငါးရက်မပြည့်မီအတွင်း ငွေကြေးဆိုင်ရာ ပစ်မှတ် 25 ခုကို token 1.6 ဘီလီယံခန့် သုံး၍ တိုက်ခိုက်ခဲ့ပြီး ကုန်ကျစရိတ်မှာ $30 ခန့်သာ ဖြစ်သည်။",
+     "လူများက agent များကို အမိန့်ပေးနေဆဲ ဖြစ်သည်။",
+     "အခြား log တစ်ခုတွင် အဖွဲ့အစည်းတစ်ခုမှ မှတ်တမ်း 19 သန်းခန့် ရယူသွားကြောင်း ဖော်ပြထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
    }
   },
   {
