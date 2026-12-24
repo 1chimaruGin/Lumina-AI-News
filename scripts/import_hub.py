@@ -1,9 +1,16 @@
-"""Add stories from a Claude news hub export (news.json with an "items" list) as curated stories.
+"""Sync stories from the Claude news hub (its news.json) into the site as curated stories.
 
-Usage: python scripts/import_hub.py HUB_JSON [--since YYYY-MM-DD] [--skip "title" ...] [--dry-run]
+Usage: python scripts/import_hub.py HUB_JSON [--days 7] [--skip "title" ...] [--dry-run]
 
-A hub story is added only when the site has no story with the same title. The next collector run
-writes its bullets, model type tags and card art. Hub stories carry no links, so none are added.
+Every hub story from the last --days days that the site doesn't have yet is added, so a missed sync
+catches up. A hub story counts as already on the site when:
+  - its title matches a site story's title,
+  - a site story's title is named in the hub story's source or summary
+    (the hub often cites the post the collector found, e.g. "OpenAI post Animating worlds"), or
+  - it shares most of its key words with a site story from within two days.
+Each decision is kept in data/hub_sync.json, so a story is judged once and never added twice.
+The next collector run writes the bullets, model type tags and card art (same image rule and Grok cap).
+Hub stories carry no links, so none are added.
 """
 
 from __future__ import annotations
@@ -12,46 +19,79 @@ import argparse
 import json
 import re
 import sys
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 from radar import store  # noqa: E402
 from radar.models import AREAS, Item  # noqa: E402
 
-OUT = Path(__file__).resolve().parent.parent / "docs" / "news.json"
+OUT = ROOT / "docs" / "news.json"
+STATE = ROOT / "data" / "hub_sync.json"
+STOP = set(
+    "about after also and are based been but can each first for from has have into its more new not now "
+    "only open other over says such than that the their them then there these they this through uses using "
+    "via was were what when which while will with would your model models".split()
+)
 
 
 def norm(text: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", text.lower())
+    return re.sub(r"[^a-z0-9]", "", (text or "").lower())
 
 
 def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60]
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("hub")
-    ap.add_argument("--since", default="")
-    ap.add_argument("--skip", action="append", default=[])
-    ap.add_argument("--dry-run", action="store_true")
-    a = ap.parse_args()
+def words(*texts: str) -> set[str]:
+    return {w for t in texts for w in re.findall(r"[a-z0-9][a-z0-9.\-]{3,}", (t or "").lower()) if w not in STOP}
 
-    hub = json.loads(Path(a.hub).read_text())["items"]
-    doc = store.load(OUT)
-    have = [norm(i["title"]) for i in doc["items"]]
+
+def near(a: str, b: str, days: int = 2) -> bool:
+    try:
+        return abs((date.fromisoformat(a) - date.fromisoformat(b)).days) <= days
+    except ValueError:
+        return False
+
+
+def find_match(h: dict, site: list[dict]) -> str:
+    """Id of the site story this hub story duplicates, or ""."""
+    title = h.get("title", "")
+    key = norm(title.split("(")[0])
+    cited = norm(h.get("src", "") + " " + h.get("what", ""))
+    hw = words(title, h.get("what", ""))
+    for s in site:
+        st = norm(s["title"])
+        if key and (key in st or st in norm(title)):
+            return s["id"]
+        if len(st) >= 12 and st in cited:
+            return s["id"]
+        if near(h.get("date", ""), s.get("date", "")):
+            sw = words(s["title"], s.get("what", ""), " ".join(s.get("points", [])))
+            shared = hw & sw
+            if len(shared) >= 5 and len(shared) / max(1, min(len(hw), len(sw))) >= 0.5:
+                return s["id"]
+    return ""
+
+
+def sync(hub: list[dict], doc: dict, state: dict, *, since: str, today: str, skip: set[str]) -> list[dict]:
+    seen = state.setdefault("seen", {})
     ids = {i["id"] for i in doc["items"]}
-    skip = {norm(s) for s in a.skip}
-    today = datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
     added = []
     for h in hub:
         title = h.get("title", "").strip()
-        key = norm(title.split("(")[0])
-        if not title or h.get("date", "") < a.since or norm(title) in skip:
+        t = norm(title)
+        if not title or h.get("date", "") < since or t in seen:
             continue
-        if any(key and (key in t or t in norm(title)) for t in have):
+        if t in skip:
+            seen[t] = "skip"
+            continue
+        match = find_match(h, doc["items"] + added)
+        if match:
+            seen[t] = "dup:" + match
+            print("same as", match, "|", title)
             continue
         it = Item(
             id="curated:" + slug(title),
@@ -67,14 +107,44 @@ def main() -> int:
             seen=today,
             by="curated",
         )
-        if it.id in ids:
-            continue
+        n = 2
+        while it.id in ids:
+            it.id = f"curated:{slug(title)}-{n}"
+            n += 1
         ids.add(it.id)
+        seen[t] = "added:" + it.id
         added.append(it.to_json())
-        print("add", it.date, it.area, title)
-    if added and not a.dry_run:
-        doc["items"] = added + doc["items"]
-        store.save(OUT, doc)
+        print("add", it.date, it.area, "|", title)
+    return added
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("hub")
+    ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--skip", action="append", default=[])
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+
+    hub = json.loads(Path(a.hub).read_text())["items"]
+    doc = store.load(OUT)
+    state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    now = datetime.now(ZoneInfo("Asia/Tokyo")).date()
+    added = sync(
+        hub,
+        doc,
+        state,
+        since=(now - timedelta(days=a.days)).isoformat(),
+        today=now.isoformat(),
+        skip={norm(s) for s in a.skip},
+    )
+    if not a.dry_run:
+        if added:
+            doc["items"] = added + doc["items"]
+            store.save(OUT, doc)
+        STATE.parent.mkdir(exist_ok=True)
+        state["last_sync"] = datetime.now(ZoneInfo("Asia/Tokyo")).isoformat(timespec="minutes")
+        STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n")
     print(f"{len(added)} added")
     return 0
 

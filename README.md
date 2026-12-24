@@ -84,7 +84,11 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 86 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 90 tests; fixtures are real configs copied from the Hub. |
+
+### Stories from the Claude news hub
+
+The author also keeps a Claude-run news page that watches sources the collector can't reach (lab posts without feeds, newsletters, news roundups). `scripts/sync_hub.sh HUB_JSON` brings its stories here: every story from the last 7 days that the site doesn't have yet is added as a curated story, duplicates of stories the collector already found are skipped (same title, a cited post title, or mostly the same key words within two days), and each decision is kept in `data/hub_sync.json`. The next collector run writes their bullets, type tags and card art.
 
 ## The GPU-fit estimate
 
