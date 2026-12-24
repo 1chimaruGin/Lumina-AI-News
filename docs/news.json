@@ -412,6 +412,46 @@
  ],
  "items": [
   {
+   "id": "curated:hy4-1-flash",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Hy4.1 flash",
+   "org": "Tencent Hunyuan",
+   "src": "Hugging Face model card and PANews",
+   "area": "open",
+   "what": "A new open model that reads text and images, with 1M context. Tencent says it is better than Hy4 flash at office work, web page building and using a computer, at the same price. Early reports say it is also 25% faster and uses over 30% fewer tokens.",
+   "hot": true,
+   "pc": "no",
+   "seen": "2026-12-24",
+   "by": "curated"
+  },
+  {
+   "id": "curated:agent-venus",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Agent-Venus",
+   "org": "Ant Group",
+   "src": "Hugging Face model card and arXiv paper",
+   "area": "agents",
+   "what": "Two open agent models that work with tools, files, browsers and desktop apps, trained to stay inside what the user asked for. In the makers' own tests, the small one beats its base model, Qwen4-35B-A3B, on 19 of 20 tasks and ties on the last.",
+   "hot": true,
+   "pc": "tight",
+   "seen": "2026-12-24",
+   "by": "curated"
+  },
+  {
+   "id": "curated:claude-written-math-proof-library",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Claude-written math proof library",
+   "org": "Anthropic",
+   "src": "Anthropic research post",
+   "area": "research",
+   "what": "Anthropic and mathematician David Jordan released about 77 million lines of machine-checked math on quantum topology, written with Claude. Their tools also flagged 3,916 likely errors in other proof libraries, which no human has confirmed yet.",
+   "seen": "2026-12-24",
+   "by": "curated"
+  },
+  {
    "id": "curated:imagining",
    "kind": "post",
    "date": "2026-12-24",

@@ -1,6 +1,7 @@
 {
  "seen": {
   "147agentsbuildansmtsolver": "dup:curated:147-agents-build-an-smt-solver",
+  "agentvenus": "added:curated:agent-venus",
   "altmanproposesafederalaiagency": "dup:curated:altman-proposes-a-federal-ai-agency",
   "antigravitymobileapp": "dup:curated:antigravity-mobile-app",
   "aurorua27b": "dup:curated:aurorua-27b",
@@ -10,6 +11,7 @@
   "chineselabsplantomoveoffnvidia": "dup:curated:chinese-labs-plan-to-move-off-nvidia",
   "claudeopus56andsonnet56": "dup:curated:claude-opus-5-6-and-sonnet-5-6",
   "claudescannerleadsto21337opensourcefixes": "dup:curated:claude-scanner-leads-to-21-337-open-source-fixes",
+  "claudewrittenmathprooflibrary": "added:curated:claude-written-math-proof-library",
   "dexwla": "dup:curated:dexwla",
   "egouniverse": "dup:curated:egouniverse",
   "embeddinggemmaforbiomedicine": "dup:curated:embeddinggemma-for-biomedicine",
@@ -23,6 +25,7 @@
   "gptadamakeseditable3danimation": "dup:feed:47c8b3394061",
   "gptlive12": "dup:feed:3aeade938fba",
   "gslm2": "dup:curated:gslm2",
+  "hy41flash": "added:curated:hy4-1-flash",
   "hyworld3": "dup:curated:hy-world-3",
   "imagining": "dup:curated:imagining",
   "inferrax": "dup:curated:inferrax",
@@ -65,6 +68,7 @@
   "uschipexportbillsgotothepresident": "dup:curated:us-chip-export-bills-go-to-the-president",
   "voxtral31": "dup:curated:voxtral-3-1",
   "waymopasses7000robotaxis": "dup:curated:waymo-passes-7-000-robotaxis",
+  "worldrua": "dup:arxiv:2612.38306",
   "zdtaichu514b": "added:curated:zdtaichu5-1-4b",
   "zonos3small": "dup:curated:zonos3-small"
  }
