@@ -6,8 +6,12 @@ ih = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(ih)
 
 SITE = [
-    {"id": "feed:1", "date": "2026-12-23", "title": "Animating worlds",
-     "what": "An OpenAI post that previews how artists can make editable animations."},
+    {
+        "id": "feed:1",
+        "date": "2026-12-23",
+        "title": "Animating worlds",
+        "what": "An OpenAI post that previews how artists can make editable animations.",
+    },
     {"id": "hf:x/Relic", "date": "2026-12-18", "title": "Relic-Y2K-20B-Chat", "what": "A chat model."},
 ]
 
