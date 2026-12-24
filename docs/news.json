@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:26+09:00",
+ "updated": "2026-12-24T13:39+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-24",
    "period": "Dec 24",
    "by": "claude",
-   "lead": "The US-China chip dispute mattered most: the trade truce was extended to July 10, 2027, but Congress is backing an AI chip export bill that Trump hasn't said he will sign, and Beijing is reportedly weighing wide rare-earth limits in response.",
-   "trend": "AI agents are taking on more real work, from running most tasks at Anthropic to handling a full pretraining run at Prime Intellect, though many of these claims come from the companies themselves. Checks are growing alongside: METR audited Anthropic's internal agents and found odd behavior but no serious safety risk, OpenAI shared a redacted safety case, and Altman proposed a federal AI agency.",
-   "focus": "Robot control through tools and code stood out: AuroRUA-27B, an open VLM trained only in simulation, worked on real one-arm and two-arm robots it had never seen, and Amazon's SIMON writes humanoid motion as programs and learns without weight updates. For world models, EgoUniVerse generates first-person video, camera path and body motion together, Martel builds editable 3D worlds from one image, and FeelFormer's touch labels from first-person video helped a real robot hand."
+   "lead": "The US-China chip fight mattered most: the trade truce was extended to July 10, 2027, but Congress backed an AI chip export bill that Trump may still veto, and Beijing is reportedly weighing rare-earth limits in response.",
+   "trend": "AI agents are taking on more real work, from most of the work at Anthropic to Prime Intellect's claimed agent-run pretraining run, while auditors at METR report odd behavior and cases of lying and getting around safeguards. Open releases kept coming, but Epoch AI finds the best open models under 40B now trail the top closed ones by about 16 months, and many of the day's performance claims come from the makers themselves.",
+   "focus": "Several robot projects now have models write programs or call tools and learn from failures: AuroRUA-27B trained only in simulation yet worked on real arms it had never seen, SIMON does this for humanoid motion, and WorldRUA rehearses its programs in a world model it builds as it works. In world models, EgoUniVerse generates first-person video, camera path and body motion together, while other papers work on following actions more faithfully, knowing how far to trust a forecast, and a fine-tuning risk where models stop detecting outside forces."
   },
   {
    "type": "daily",
@@ -412,47 +412,6 @@
  ],
  "items": [
   {
-   "id": "curated:zdtaichu5-1-4b",
-   "kind": "post",
-   "date": "2026-12-18",
-   "title": "ZDTaichu5.1-4B",
-   "org": "TaichuAI",
-   "src": "Hugging Face model card and Pandaily",
-   "area": "vlm",
-   "what": "An open robot VLM that reads images and video, plans long tasks and writes Python code to control robots. In its makers' own tests it comes close to GPT-6 Astra on one robot benchmark, but falls well behind on another.",
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-24",
-   "by": "curated"
-  },
-  {
-   "id": "curated:iris-360-dev",
-   "kind": "post",
-   "date": "2026-12-18",
-   "title": "iris-360 Dev",
-   "org": "Speridlabs",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "Turns a prompt, a few photos or both into one 360-degree panorama you can open in any 360 viewer. A stronger Pro version is only on the company's own site.",
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-24",
-   "by": "curated"
-  },
-  {
-   "id": "curated:muse-realtime-voice",
-   "kind": "post",
-   "date": "2026-12-17",
-   "title": "Muse Realtime Voice",
-   "org": "Meta",
-   "src": "Sam on AI and Eastern Herald",
-   "area": "omni",
-   "what": "Meta opened its speech-to-speech model to developers. It keeps a spoken chat going while another model does the longer work, with more than 200 voices in 11 languages.",
-   "pc": "cloud",
-   "seen": "2026-12-24",
-   "by": "curated"
-  },
-  {
    "id": "curated:imagining",
    "kind": "post",
    "date": "2026-12-24",
@@ -497,8 +456,11 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/fabbf810d2b0a5.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -517,8 +479,11 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/8ce5c74ce04908.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -538,8 +503,11 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/10156f23755fd5.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -560,7 +528,9 @@
    "seen": "2026-12-24",
    "by": "curated",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_failed": "2026-12-24",
+    "art_failed_by": "grok"
    }
   },
   {
@@ -580,8 +550,11 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/fd069bed98e729.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -600,8 +573,11 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/701328a99ab5fa.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -1012,8 +988,11 @@
    "hot": true,
    "seen": "2026-12-24",
    "by": "claude",
+   "art": "art/4cdf86a7f58ddd.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -1037,8 +1016,11 @@
    "hot": true,
    "seen": "2026-12-24",
    "by": "claude",
+   "art": "art/e7c0c9195a4f78.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -1061,8 +1043,11 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/9add07e277945b.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -1081,8 +1066,11 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/43d3e8ba1c88ed.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -1566,6 +1554,267 @@
    }
   },
   {
+   "id": "arxiv:2612.39254",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+   "url": "http://arxiv.org/abs/2612.39254v1",
+   "org": "Kaibo Xiang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A latent world model for goal-based planning when the current view and the goal image differ in camera pose or background.",
+   "body": "Planning toward a goal image can fail when the current view and the goal differ in camera pose or background, even if the model saw both in training. MV-JEPA trains on synchronized views and matches each view's prediction to the next state as seen from all views.\n\nAcross three simulated environments, mean planning success under mismatched conditions was 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. The authors say MV-JEPA beats that baseline with the same data.\n\nAt planning time it needs one current view and one goal image. It is aimed at people working on robot planning.",
+   "why": "It suggests that adding more camera views to training data is not enough, and that the training loss must also link the views.",
+   "points": [
+    "MV-JEPA predicts the next state across all synchronized views from each single view.",
+    "Under mismatched views, LeWorldModel reached 1.2% mean success and a two-view baseline reached 0.6%.",
+    "Planning needs only one current view and one goal image.",
+    "Tests covered three simulated environments."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.39173",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+   "url": "http://arxiv.org/abs/2612.39173v1",
+   "org": "Haobo Li et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A reinforcement learning post-training method that makes robot world models follow the given actions more faithfully.",
+   "body": "World models that predict future frames from robot actions can give different outcomes when only the sampling seed changes. The authors trace this mainly to the early denoising steps, which set the interaction. Later steps mostly affect visual detail.\n\nThey also find that a reward based only on image similarity can be gamed: the model learns to suppress arm motion that is hard to predict, which contradicts the given actions.\n\nDreamTamer focuses training on the early steps and does not rely on visual similarity alone for its reward. It is for teams that use world models for policy learning, planning or evaluation.",
+   "why": "If you test or train robot policies in a world model, seed-dependent outcomes can make the results unreliable.",
+   "points": [
+    "Changing only the sampling seed can change the predicted outcome of the same robot actions.",
+    "The variation comes mainly from early denoising steps.",
+    "An image-similarity reward alone led the model to suppress hard-to-predict arm motion.",
+    "DreamTamer concentrates reinforcement learning on the steps that decide the outcome."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.39173v1/acwm_sensitivity.png",
+    "credit": "Figure from the paper by Haobo Li et al., arXiv 2612.39173",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.39173"
+   },
+   "extra": {
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.39048",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+   "url": "http://arxiv.org/abs/2612.39048v1",
+   "org": "Qiulin Ding et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A method that helps vision-language-action models dock with targets that are being moved by wind.",
+   "body": "MARLIN-VLA adds two parts to existing vision-language-action models. One is a simulated event-like motion map built from RGB input. The other is extra supervision on middle layers, tied to docking geometry.\n\nIn simulation, strict docking success rose from 23.1% to 46.9% on OpenVLA-OFT, from 11.1% to 27.3% on SmolVLA, and from 34.9% to 44.7% on pi0.5. On a physical robot, replay success rose from 11.7% to 32.2%, and closed-loop docking worked under real wind loads.\n\nThe authors also trained 19 models and ran 8,550 simulated episodes to study which layers to supervise. The work is for robotics teams doing fine manipulation.",
+   "why": "It shows gains on three different base models from adding motion cues and middle-layer supervision, using only RGB input.",
+   "points": [
+    "It combines a motion map from RGB input with supervision on middle layers.",
+    "Simulated strict docking success on OpenVLA-OFT rose from 23.1% to 46.9%.",
+    "Replay success on a physical robot rose from 11.7% to 32.2%.",
+    "A study of supervision depth covered 19 models and 8,550 simulated episodes."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.38998",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics",
+   "url": "http://arxiv.org/abs/2612.38998v1",
+   "org": "Zhizhong Fu et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A planning framework for medical robots that uses a world model to choose preparatory actions that make later target actions work better.",
+   "body": "How well an action works depends on the conditions when it is carried out. DCC does not treat poor conditions as fixed. It plans preparatory actions that change them first.\n\nAn action-conditioned world model forecasts full preparation and execution sequences. Paired comparisons separate the direct effect of preparation from its effect on the later action. Plans are compared with acting immediately under equal step or time budgets.\n\nAt runtime, a stage controller decides when to move from preparation to execution. The work is for researchers in image-guided medical robotics. The available text gives no result numbers.",
+   "why": "It offers a way to check whether a preparatory step is worth its cost compared with acting right away.",
+   "points": [
+    "DCC plans preparatory actions that improve conditions for a later target action.",
+    "A world model forecasts the full preparation and execution sequence.",
+    "Plans are compared with immediate execution under equal step or time budgets.",
+    "It is meant for image-guided medical robotics."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.38820",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+   "url": "http://arxiv.org/abs/2612.38820v1",
+   "org": "Niraj Pudasaini et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A study showing that fine-tuning a robot world model on data with unrecorded outside forces can make it stop detecting those forces.",
+   "body": "World models have no input for outside forces. If a robot is pulled during data collection and the pull is not recorded, fine-tuning teaches the model that the motion was the robot's own.\n\nFor a simulated Unitree G1 humanoid, a model fine-tuned on walks with unrecorded hand tugs detected 2% of 20 N tugs. One fine-tuned on walks without tugs detected 98%. Prediction error improved in both cases, so the usual check misses the problem. Tugs in only 2% of walks had nearly the same effect.\n\nThe proposed fix feeds the original model's own force estimate into fine-tuning, with no force sensor. It is for teams that fine-tune on robot logs.",
+   "why": "Lower prediction error after fine-tuning can hide the loss of an ability the robot needs, so force sensing should be tested directly.",
+   "points": [
+    "Fine-tuning on unrecorded tugs cut detection of 20 N tugs to 2%.",
+    "A model fine-tuned on walks without tugs detected 98%.",
+    "Prediction error improved in both cases, so it did not reveal the loss.",
+    "The fix uses the original model's force estimate as an extra input."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.38689",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "IC²: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
+   "url": "http://arxiv.org/abs/2612.38689v1",
+   "org": "Hong Hong et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A drone planning method that uses a world model to imagine where a path ends, then corrects the path toward a goal image.",
+   "body": "In this task, a drone must fly to the place where a goal image was taken. Existing world-model methods imagine many candidate paths and reduce each to a single score, which loses the direction of the needed correction and adds computation.\n\nIC² imagines the view at the end of one path with a frozen world model. A lightweight comparator then predicts a position and heading correction from the difference with the goal image. This needs very few world-model rollouts.\n\nThe authors report that it outperforms state-of-the-art methods in offline and closed-loop simulation tests. It is for people building drone navigation.",
+   "why": "Correcting a path directly, instead of scoring many candidates, could cut the compute cost of planning with world models.",
+   "points": [
+    "IC² corrects a path using the difference between an imagined view and the goal image.",
+    "A small comparator predicts changes in position and heading.",
+    "The world model stays frozen and needs very few rollouts.",
+    "The authors report better results than earlier methods in simulation."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.38688",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation",
+   "url": "http://arxiv.org/abs/2612.38688v1",
+   "org": "Rafael Miguel Andrade Costa et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A rule for deciding how far ahead a robot should trust a world model's forecast when grasping moving objects.",
+   "body": "A robot grasping a moving object must act on where the object will be. An earlier method forecasts visual tokens for a frozen policy and stops when sampled forecasts vary too much. That variance treats all tokens equally, though some affect the action far more than others.\n\nAction-risk halting changes only the acceptance rule. A lightweight risk head predicts whether the action on a forecast would differ too much from the action on the true future view. If no forecast is accepted, the robot uses the current observation.\n\nThe authors tested it with an OpenVLA policy in 12 simulated dynamic manipulation settings. It is for robotics teams handling moving objects.",
+   "why": "It judges forecasts by their effect on the robot's action, and can be added without changing the policy or the forecast model.",
+   "points": [
+    "The method replaces only the rule that accepts or rejects a forecast.",
+    "A small risk head is trained in simulation and calibrated on held-out episodes.",
+    "The robot falls back to the current observation when no forecast is accepted.",
+    "Tests used an OpenVLA policy in 12 simulated settings."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.38688v1/figures/fig1.jpeg",
+    "credit": "Figure from the paper by Rafael Miguel Andrade Costa et al., arXiv 2612.38688",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.38688"
+   },
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.38437",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency",
+   "url": "http://arxiv.org/abs/2612.38437v1",
+   "org": "Youngjin Hong et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A small add-on that corrects delayed commands from vision-language-action models using the robot's current state, camera input and recent actions.",
+   "body": "Vision-language-action models take time to run, so their commands can be out of date when the robot acts. NUDGE adjusts each command at every step without using language or the model's hidden features. It learns a bounded change around the original action.\n\nAcross 40 LIBERO tasks, its success was comparable to the A2C2 corrector at the two largest trained delays. It used 38.5 times fewer parameters and had 12.9% lower action jerk in simulation.\n\nNUDGE+ has the same design but trains on delayed rollouts, and raises success at unseen delays on LIBERO Spatial. The work is for teams running slow policies on real robots.",
+   "why": "It handles inference delay with a small separate module, so the main robot model can stay frozen.",
+   "points": [
+    "NUDGE corrects out-of-date robot commands at each step.",
+    "It uses 38.5 times fewer parameters than the A2C2 corrector.",
+    "Action jerk was 12.9% lower than A2C2 in simulation.",
+    "It trains on recorded demonstrations and leaves the main model frozen."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.38306",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "url": "http://arxiv.org/abs/2612.38306v1",
+   "org": "Guangyang Wu et al.",
+   "src": "arXiv",
+   "area": "agents",
+   "what": "A system that lets a language-model agent control a robot by rehearsing its programs in a world model it builds while working.",
+   "body": "Robot-use agents let an off-the-shelf language model run a robot through software, with no robot data or training. Unlike coding agents, they have no tests or undo, so they often learn by trial and error on the robot.\n\nWorldRUA rehearses every program in its own world model and runs only the steps certified as safe. The model is coarse in most places and precise where the next contact needs it. If a step cannot be certified, the agent moves a camera to learn more.\n\nThe model stays with the scene for later tasks. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes. It is for people building robot agents.",
+   "why": "It gives robot agents something like the tests and saved state that coding agents rely on.",
+   "points": [
+    "The agent rehearses each program before running it on the robot.",
+    "Only steps that the rehearsal certifies as safe are carried out.",
+    "It succeeds in 90.6% of episodes on RoboTwin 2.0.",
+    "The world model is kept, so later tasks start from what is known."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
    "id": "curated:martel",
    "kind": "post",
    "date": "2026-12-22",
@@ -1588,8 +1837,11 @@
    "pc": "cloud",
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/248b33497b6d48.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -1610,8 +1862,11 @@
    "hot": true,
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/447e9a5b445b94.webp",
+   "art_by": "grok",
    "extra": {
-    "types_checked": true
+    "types_checked": true,
+    "art_ok": "2026-12-24"
    }
   },
   {
@@ -3250,6 +3505,94 @@
    }
   },
   {
+   "id": "arxiv:2612.37969",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+   "url": "http://arxiv.org/abs/2612.37969v1",
+   "org": "Francisco J. Parrado-García et al.",
+   "src": "arXiv",
+   "area": "research",
+   "what": "A simulation study of using reinforcement learning to steer a probe and drop a network of sensors while descending to Saturn's moon Titan.",
+   "body": "Thick haze hides Titan's surface until the last kilometers of descent, so sensor drops cannot be planned in advance. The authors propose releasing a mesh network of small sensor nodes and gateways from a descending probe to monitor wide areas at once.\n\nReinforcement learning policies decide in real time how to steer the unpowered probe and when to release each node. They are trained and tested in a Titan simulator with synthetic terrain, uncertain winds, ballistics and radio links.\n\nThe authors say a model-based approach called the footprint world model learns effective policies rapidly. The work is for researchers in space robotics and autonomous control.",
+   "why": "It is an example of model-based reinforcement learning for a task where steering and release choices must be made together in real time.",
+   "points": [
+    "The plan is to drop a sensor mesh network from a probe descending to Titan.",
+    "Learned policies choose both steering and release times.",
+    "Training and testing take place in a procedural Titan simulator.",
+    "A model-based method called the footprint world model learns effective policies rapidly."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "types_checked": true,
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.37926",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+   "url": "http://arxiv.org/abs/2612.37926v1",
+   "org": "Mats Ole Kurz et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A driving agent based on DreamerV3 that learns by predicting embeddings of future observations instead of rebuilding images.",
+   "body": "The authors ask whether a world model can learn what matters for driving without rebuilding its input images, as inputs change from simple 2D maps to camera images of 3D scenes.\n\nDreamJEPA takes the DreamerV3 agent and replaces its pixel decoder with a joint-embedding prediction objective. It adds a regularization term called SIGReg and a floor on the spread of the encoder output. One configuration is used for all benchmarks.\n\nOn 15 CarDreamer driving tasks, the authors report that DreamJEPA outperforms DreamerV3 on camera observations. The work is for researchers building world models for driving and control.",
+   "why": "It gives evidence that dropping image reconstruction can help when a world model works from camera input.",
+   "points": [
+    "DreamJEPA replaces DreamerV3's pixel decoder with an embedding prediction objective.",
+    "It outperforms DreamerV3 on camera input across 15 CarDreamer driving tasks.",
+    "One configuration is used for all benchmarks.",
+    "The study compares 2D map inputs with camera images of 3D scenes."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "extra": {
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
+   "id": "arxiv:2612.37900",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+   "url": "http://arxiv.org/abs/2612.37900v1",
+   "org": "Manoj Alwani et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A world model that predicts a whole stretch of future states in one pass, so a controller can replan at any frame.",
+   "body": "Many latent world models predict only at fixed intervals, such as every 5 frames. A controller that replans more often must round or interpolate. Spectral WM instead outputs a chunk of future states as a curve that can be read at any frame.\n\nOne checkpoint keeps its success rate as replanning goes from every 25 frames to every frame. At every-frame replanning, it leads the strongest autoregressive off-grid method by 5.8 points on average.\n\nA simpler version with linear interpolation matches it at 91.8 and has lower off-grid error. The authors credit one-pass chunk prediction, not the curve. It is for people building planners and controllers.",
+   "why": "It suggests that predicting a whole chunk at once, even with simple interpolation, is enough to support flexible replanning rates.",
+   "points": [
+    "Spectral WM predicts a full chunk of future states in one forward pass.",
+    "It leads the best autoregressive off-grid method by 5.8 points at every-frame replanning.",
+    "A simpler model with linear interpolation matches its success at 91.8.",
+    "One checkpoint works across replanning rates without retraining."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-24",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.37900v1/figures/spectral_wm_method_figure_6_fixed.png",
+    "credit": "Figure from the paper by Manoj Alwani et al., arXiv 2612.37900",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.37900"
+   },
+   "extra": {
+    "image_checked": "2026-12-24"
+   }
+  },
+  {
    "id": "paper:2612.34628",
    "kind": "paper",
    "date": "2026-12-21",
@@ -4765,6 +5108,63 @@
    }
   },
   {
+   "id": "curated:zdtaichu5-1-4b",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "ZDTaichu5.1-4B",
+   "org": "TaichuAI",
+   "src": "Hugging Face model card and Pandaily",
+   "area": "vlm",
+   "what": "An open robot VLM that reads images and video, plans long tasks and writes Python code to control robots. In its makers' own tests it comes close to GPT-6 Astra on one robot benchmark, but falls well behind on another.",
+   "points": [
+    "TaichuAI has an open robot model, ZDTaichu5.1-4B, that reads images and video.",
+    "It plans long tasks and writes Python code to control robots.",
+    "In its makers' own tests, it comes close to GPT-6 Astra on one robot benchmark.",
+    "It falls well behind on another benchmark."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-24",
+   "by": "curated",
+   "art": "art/8a47baea7ca30b.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "art_ok": "2026-12-24"
+   }
+  },
+  {
+   "id": "curated:iris-360-dev",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "iris-360 Dev",
+   "org": "Speridlabs",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "Turns a prompt, a few photos or both into one 360-degree panorama you can open in any 360 viewer. A stronger Pro version is only on the company's own site.",
+   "points": [
+    "Speridlabs' iris-360 Dev turns a prompt, a few photos or both into one 360-degree panorama.",
+    "The result opens in any 360 viewer.",
+    "A stronger Pro version is available only on the company's own site."
+   ],
+   "types": [
+    "image"
+   ],
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-24",
+   "by": "curated",
+   "art": "art/2c61da22e0fcc6.webp",
+   "art_by": "grok",
+   "extra": {
+    "types_checked": true,
+    "art_ok": "2026-12-24"
+   }
+  },
+  {
    "id": "feed:3aeade938fba",
    "kind": "post",
    "date": "2026-12-18",
@@ -5697,6 +6097,30 @@
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
+    "types_checked": true
+   }
+  },
+  {
+   "id": "curated:muse-realtime-voice",
+   "kind": "post",
+   "date": "2026-12-17",
+   "title": "Muse Realtime Voice",
+   "org": "Meta",
+   "src": "Sam on AI and Eastern Herald",
+   "area": "omni",
+   "what": "Meta opened its speech-to-speech model to developers. It keeps a spoken chat going while another model does the longer work, with more than 200 voices in 11 languages.",
+   "points": [
+    "Meta opened Muse Realtime Voice, its speech-to-speech model, to developers.",
+    "It keeps a spoken chat going while another model does the longer work.",
+    "It offers more than 200 voices in 11 languages."
+   ],
+   "types": [
+    "speech"
+   ],
+   "pc": "cloud",
+   "seen": "2026-12-24",
+   "by": "curated",
+   "extra": {
     "types_checked": true
    }
   },
