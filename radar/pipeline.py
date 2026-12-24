@@ -175,6 +175,25 @@ def run(
         todo = [i for i in items if not i.points and (i.what or i.body)]
         if todo:
             log.info("Bullet points: %d written", summarizer.condense(todo[: cfg.points_per_run]))
+    if cfg.burmese and hasattr(summarizer, "translate_my") and not dry_run:
+        since = cfg.burmese_since or today.isoformat()
+        todo = [
+            i for i in items if not i.my and i.points and (i.seen or i.date) >= since and i.extra.get("my_tries", 0) < 2
+        ][: cfg.burmese_per_run]
+        if todo:
+            for i in todo:
+                i.extra["my_tries"] = i.extra.get("my_tries", 0) + 1
+            n = summarizer.translate_my(todo, cfg.burmese_model)
+            tin, tout = summarizer.usage.get(cfg.burmese_model, [0, 0])
+            log.info(
+                "Burmese: %d of %d translated with %s (%d input, %d output tokens, $%.3f)",
+                n,
+                len(todo),
+                cfg.burmese_model,
+                tin,
+                tout,
+                summarizer.cost(cfg.burmese_model),
+            )
     if cfg.images:
         images.add_images(fetcher, items, today.isoformat(), limit=cfg.images_per_run)
     docs = Path(cfg.output).parent

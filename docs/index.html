@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='.55' stop-color='%23a855f7'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 16v32h22' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='44' cy='20' r='5' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f6f6f3,#0b0d12);--bg2:light-dark(#efeee9,#0f1218);--card:light-dark(#ffffff,#141820);--card2:light-dark(#f3f3ef,#1a1f29);
@@ -24,6 +24,10 @@
 --serif:Fraunces,Georgia,"Times New Roman",serif;--sans:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;
 --r:18px;--pad:max(4vw,16px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[lang=my]{font-family:"Noto Sans Myanmar","Myanmar Text","Padauk",sans-serif;line-height:1.75;letter-spacing:0}
+.hed [lang=my]{line-height:1.55;display:inline-block;padding-block:.08em}
+.ibtn.lang{font-weight:700}
+.mynote{font-size:13px;color:var(--mute,#888);margin:-4px 0 14px}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 html{scroll-padding-top:84px}
@@ -342,6 +346,7 @@ footer a{color:var(--brand);font-weight:700}
   <nav class="nav" id="nav" aria-label="Sections"></nav>
   <div class="acts">
     <button class="ibtn" id="hwbtn" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><span class="lbl" id="hwlbl">My machine</span></button>
+    <button class="ibtn lang" id="langbtn" type="button" aria-pressed="false" aria-label="Show Burmese"><span lang="my">မြန်မာ</span></button>
     <button class="ibtn" id="theme" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </div>
 </div></header>
@@ -388,6 +393,11 @@ const longDate=s=>pd(s).toLocaleDateString("en-US",{weekday:"long",month:"long",
 const short=s=>pd(s).toLocaleDateString("en-US",{month:"short",day:"numeric"});
 const fmtCtx=n=>n>=1024000?`${+(n/1048576).toFixed(1)}M`:`${Math.round(n/1024)}K`;
 const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+/* Burmese: headline and "In short" bullets where a story has them; English otherwise */
+let LANG=store("lumina-lang")==="my"?"my":"en";
+const MY=i=>LANG==="my"&&i.my&&i.my.title&&Array.isArray(i.my.points)?i.my:null;
+const T=i=>{const m=MY(i);return m?`<span lang="my">${esc(m.title)}</span>`:esc(i.title)};
+const DK=i=>{const m=MY(i);return m&&m.points[0]?`<span lang="my">${esc(m.points[0])}</span>`:esc(i.what||"")};
 const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let D={items:[],digests:[],gpus:[]};
 const FS={overhead_gb:1,reserve_gb:.5,ram_fraction:.75};
@@ -477,8 +487,8 @@ const byScore=(a,b)=>(b.top?1:0)-(a.top?1:0)||(b.hot?1:0)-(a.hot?1:0)||b.date.lo
 const byDate=(a,b)=>b.date.localeCompare(a.date)||(b.hot?1:0)-(a.hot?1:0)||(b.score||0)-(a.score||0);
 const good=i=>(i.what||"").length>=60;
 
-const card=i=>`<a class="card" href="${link(i)}" style="${aVar(i)}">${cover(i)}<div class="in"><div class="krow">${kick(i)}${typeTags(i)}</div><h3 class="hed">${esc(i.title)}</h3>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}<div class="foot">${runsLine(i)}${meta(i)}</div></div></a>`;
-const mini=i=>`<a class="mini" href="${link(i)}" style="${aVar(i)}">${cover(i,"",false)}<div>${kick(i)}<h3 class="hed">${esc(i.title)}</h3>${meta(i)}</div></a>`;
+const card=i=>`<a class="card" href="${link(i)}" style="${aVar(i)}">${cover(i)}<div class="in"><div class="krow">${kick(i)}${typeTags(i)}</div><h3 class="hed">${T(i)}</h3>${i.what||MY(i)?`<p class="dek">${DK(i)}</p>`:""}<div class="foot">${runsLine(i)}${meta(i)}</div></div></a>`;
+const mini=i=>`<a class="mini" href="${link(i)}" style="${aVar(i)}">${cover(i,"",false)}<div>${kick(i)}<h3 class="hed">${T(i)}</h3>${meta(i)}</div></a>`;
 
 /* ---------- model fit card with memory bars ---------- */
 function memBars(fit){
@@ -494,7 +504,7 @@ function tierChips(fit){
   const mine=myGpu();
   return `<div class="tiers" aria-label="Fit by memory size">${consumer().map(g=>{const j=judge(fit,g);return `<span class="tier v-${j.v}${mine&&mine.tier===g.tier?" mine":""}" title="${esc(g.kind==="apple"?`Mac with ${g.vram_gb} GB`:g.tier+" GPU")}: ${VLABEL[j.v]}${j.best?" at "+PREC[j.best]:""}">${esc(tierLabel(g))}</span>`}).join("")}</div>`;
 }
-const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i,"",false)}</div><div><h3 class="hed">${esc(i.title)}</h3>${typeTags(i)}<div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?' <span class="pill hot">Hot</span>':""}</div></div></div>${runsLine(i)}${memBars(i.fit)}${tierChips(i.fit)}</a>`;
+const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i,"",false)}</div><div><h3 class="hed">${T(i)}</h3>${typeTags(i)}<div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?' <span class="pill hot">Hot</span>':""}</div></div></div>${runsLine(i)}${memBars(i.fit)}${tierChips(i.fit)}</a>`;
 const fitLegend=`<div class="legend"><span><i style="--c:var(--yes)"></i>Runs in GPU memory</span><span><i style="--c:var(--tight)"></i>Tight: some layers in RAM</span><span><i style="--c:var(--no)"></i>Too big</span><span>GPU sizes in GB; Macs by unified memory</span></div>`;
 
 /* ---------- metro map of the week ---------- */
@@ -548,10 +558,10 @@ function front(){
   const mine=myGpu(),papers=week.filter(i=>i.kind==="paper"||i.area==="research").length;
   const digs=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date));
   const brief=digs.find(d=>d.type==="weekly")||digs[0],daily=digs.find(d=>d.type==="daily");
-  const rail=(title,key)=>{const l=items.filter(i=>i.area===key).sort(byDate).slice(0,4);return l.length?`<section class="rail" style="--a:var(--${key})"><h3>${esc(title)}<a href="#/c/${key}">More</a></h3><ul>${l.map(i=>`<li><a href="${link(i)}"><h4 class="hed">${esc(i.title)}</h4>${meta(i)}</a></li>`).join("")}</ul></section>`:""};
+  const rail=(title,key)=>{const l=items.filter(i=>i.area===key).sort(byDate).slice(0,4);return l.length?`<section class="rail" style="--a:var(--${key})"><h3>${esc(title)}<a href="#/c/${key}">More</a></h3><ul>${l.map(i=>`<li><a href="${link(i)}"><h4 class="hed">${T(i)}</h4>${meta(i)}</a></li>`).join("")}</ul></section>`:""};
   const r=runsInfo(lead);
   return `<section class="hero" aria-label="Top stories">
-<a class="lead" href="${link(lead)}" style="${aVar(lead)}">${cover(lead)}<div class="in">${kick(lead)}<h1 class="hed">${esc(lead.title)}</h1><p class="dek">${esc(lead.what)}</p><div class="meta"><span>${esc(orgName(lead))}</span><span>${esc(short(lead.date))}</span>${lead.hot?' <span class="pill hot">Hot</span>':""}${r?` <span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div></div></a>
+<a class="lead" href="${link(lead)}" style="${aVar(lead)}">${cover(lead)}<div class="in">${kick(lead)}<h1 class="hed">${T(lead)}</h1><p class="dek">${DK(lead)}</p><div class="meta"><span>${esc(orgName(lead))}</span><span>${esc(short(lead.date))}</span>${lead.hot?' <span class="pill hot">Hot</span>':""}${r?` <span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div></div></a>
 <div class="side"><h3>Also leading</h3>${side.map(mini).join("")}</div>
 </section>
 <div class="stats">
@@ -618,11 +628,11 @@ function article(id){
   const r=runsInfo(i),sec=SECTION_AREAS.models.includes(i.area)?"models":HEX[i.area]?i.area:"all";
   return `<div style="${aVar(i)}">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Front page</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${esc(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
-<header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${esc(i.title)}</h1>${i.what?`<p class="dek">${esc(i.what)}</p>`:""}</header>
+<header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${T(i)}</h1>${i.what&&!MY(i)?`<p class="dek">${esc(i.what)}</p>`:""}</header>${MY(i)?`<p class="mynote">Headline and bullets translated into Burmese by Claude (Sonnet 5.6). Other text is in English.</p>`:""}
 <div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
 ${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">Illustration made by AI (${i.art_by==="grok"?"Grok Imagine Image 2.0":"FLUX.1 schnell"}) to go with this story. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
-${i.points&&i.points.length?`<div class="inshort"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
+${MY(i)?`<div class="inshort"><b lang="my">အကျဉ်းချုပ်</b><ul lang="my">${MY(i).points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:i.points&&i.points.length?`<div class="inshort"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
 ${i.why?`<div class="why"><b>${icon("frontier",14)}Why it matters</b><p>${esc(i.why)}</p></div>`:""}
 ${body.length&&!(i.points&&i.points.length)?`<div class="body">${body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:""}
 ${fitSection(i)}
@@ -672,7 +682,7 @@ function syncHW(){
 }
 function ticker(){
   const hot=[...D.items].filter(i=>i.hot).sort(byDate).slice(0,10);if(!hot.length)return;
-  const row=hot.map(i=>`<a href="${link(i)}"><i style="background:var(--${HEX[i.area]?i.area:"other"})"></i>${esc(i.title)}</a>`).join("");
+  const row=hot.map(i=>`<a href="${link(i)}"><i style="background:var(--${HEX[i.area]?i.area:"other"})"></i>${T(i)}</a>`).join("");
   $("tk").innerHTML=row+row.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" ');$("ticker").hidden=false;
 }
 function theme(){
@@ -681,6 +691,9 @@ function theme(){
 }
 
 theme();
+function langBtn(){const b=$("langbtn");b.setAttribute("aria-pressed",LANG==="my");b.setAttribute("aria-label",LANG==="my"?"Show English":"Show Burmese");b.innerHTML=LANG==="my"?"EN":'<span lang="my">မြန်မာ</span>'}
+langBtn();
+$("langbtn").addEventListener("click",()=>{LANG=LANG==="my"?"en":"my";store("lumina-lang",LANG);langBtn();if(D.items.length){route();ticker()}});
 addEventListener("hashchange",()=>{F.day=null;F.area="all";F.limit=9;route();scrollTo(0,0);$("view").focus({preventScroll:true})});
 $("hwbtn").addEventListener("click",()=>$("hwdlg").showModal());
 $("hwdlg").addEventListener("close",()=>route());

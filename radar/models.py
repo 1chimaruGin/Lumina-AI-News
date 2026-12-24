@@ -48,6 +48,7 @@ class Item:
     image: dict[str, str] | None = None  # {url, credit, license, source}, only where reuse is allowed
     art: str = ""  # path of generated card art under docs/, e.g. "art/ab12.webp"
     art_by: str = ""  # which model made the art: grok | flux
+    my: dict[str, Any] | None = None  # Burmese headline and bullets: {title, points, by}
     extra: dict[str, Any] = field(default_factory=dict)
 
     def to_json(self) -> dict[str, Any]:

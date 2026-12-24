@@ -35,6 +35,10 @@ class Config:
     grok_usd_per_run: float = 0.6  # spending cap per run for Grok Imagine art (needs GROK_API_KEY)
     art_per_run: int = 0  # generated card art per run (FLUX Schnell on Cloudflare); 0 = off
     points_per_run: int = 200  # stories given bullet points per run (one Claude call per 25)
+    burmese: bool = False  # Burmese headline and bullets for new stories
+    burmese_model: str = "claude-sonnet-5-6"
+    burmese_since: str = ""  # only stories first collected on or after this day (YYYY-MM-DD)
+    burmese_per_run: int = 120
 
     @property
     def fit_settings(self) -> Settings:
@@ -69,6 +73,11 @@ def load(path: str | Path = "config.toml") -> Config:
             setattr(c, key, site[key])
     if "focus_areas" in site:
         c.focus_areas = tuple(site["focus_areas"])
+    my = raw.get("burmese", {})
+    c.burmese = bool(my.get("enabled", c.burmese))
+    c.burmese_model = my.get("model", c.burmese_model)
+    c.burmese_since = str(my.get("since", c.burmese_since))
+    c.burmese_per_run = int(my.get("per_run", c.burmese_per_run))
     llm = raw.get("llm", {})
     c.llm_provider = llm.get("provider", c.llm_provider)
     c.llm_model = llm.get("model", c.llm_model)

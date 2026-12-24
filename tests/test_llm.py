@@ -107,3 +107,24 @@ def test_check_art_sends_image_and_fails_closed():
     block = msgs.calls[0]["messages"][0]["content"][0]
     assert block["type"] == "image" and block["source"]["media_type"] == "image/webp"
     assert s.check_art(b"img", "image/webp", it)[0] is False  # bad output never passes
+
+
+def test_translate_my_keeps_good_burmese_and_skips_bad_rows():
+    msgs = FakeMessages(
+        [
+            {
+                "items": [
+                    {"id": "a", "title": "မော်ဒယ်အသစ်", "points": ["တစ်", "နှစ်"]},
+                    {"id": "b", "title": "Still English", "points": ["one", "two"]},
+                    {"id": "c", "title": "ခေါင်းစဉ်", "points": ["တစ်"]},
+                ]
+            }
+        ]
+    )
+    s = AnthropicSummarizer(client=client_with(msgs))
+    stories = [Item(id=x, kind="post", date="2026-12-25", title="T", points=["one", "two"]) for x in ("a", "b", "c")]
+    assert s.translate_my(stories, "claude-sonnet-5-6") == 1
+    assert stories[0].my == {"title": "မော်ဒယ်အသစ်", "points": ["တစ်", "နှစ်"], "by": "claude-sonnet-5-6"}
+    assert stories[1].my is None  # no Burmese text
+    assert stories[2].my is None  # wrong number of points
+    assert msgs.calls[0]["model"] == "claude-sonnet-5-6"

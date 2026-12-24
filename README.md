@@ -84,7 +84,11 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 90 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 91 tests; fixtures are real configs copied from the Hub. |
+
+### Burmese
+
+Readers can switch the site between English and Burmese with the button in the top bar. New stories get a Burmese headline and "In short" bullets from Claude Sonnet 5.6 as the collector runs (`[burmese]` in `config.toml`); the Burmese font is Noto Sans Myanmar. A story with no Burmese yet, or one whose translation failed twice, shows in English.
 
 ### Stories from the Claude news hub
 
