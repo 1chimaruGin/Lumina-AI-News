@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:27+09:00",
+ "updated": "2026-12-25T04:08+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -429,62 +429,38 @@
    "src": "Hugging Face model card and its change history",
    "area": "vlm",
    "what": "A robot world model that first imagines a short video of a whole task step, then plans the moves for both arms. X Square Robot added its weights to the WALL-WM 2.0 family, which also has three smaller models from Dec 15. The model page gives no test scores yet.",
+   "points": [
+    "X Square Robot added the weights for this robot world model to its WALL-WM 2.0 family.",
+    "It first imagines a short video of a whole task step, then plans moves for both arms.",
+    "The family also has three smaller models from Dec 15.",
+    "The model page gives no test scores yet."
+   ],
+   "types": [
+    "vla",
+    "world",
+    "video"
+   ],
    "hot": true,
    "pc": "no",
    "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:sage-ncp-preview-9b",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Sage-NCP-Preview-9B",
-   "org": "InternLM (Shanghai AI Lab)",
-   "src": "Hugging Face model cards and HOL blog",
-   "area": "open",
-   "what": "A small open model that guesses the idea behind the next four tokens before it writes them. There are chat, agent and Blender versions, and the Blender one turns a description into a script that builds a 3D object. In the makers' own tests the chat version trails Qwen3.5-9B on math and knowledge, and about ties it on code.",
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:foundationflow",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "FoundationFlow",
-   "org": "NVIDIA",
-   "src": "Hugging Face model card and arXiv paper",
-   "area": "vlm",
-   "what": "Works out how every visible pixel moves in 3D between two frames, using color images plus depth. It trained only on simulated data, yet had the lowest error on most real tests in the paper. It can miss a person walking straight at the camera. You must accept terms to download it.",
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:dutch-court-bans-sales-of-meta-smart-glasses",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Dutch court bans sales of Meta smart glasses",
-   "org": "Meta",
-   "src": "The Next Web and Reuters",
-   "area": "other",
-   "what": "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands, because the recording light does too little to warn people. Meta also may not train AI on recordings of Dutch residents without a valid legal basis. It is an interim ruling, and Meta says it will appeal.",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:nvidia-wants-to-be-a-frontier-model-company",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "NVIDIA wants to be a frontier model company",
-   "org": "NVIDIA",
-   "src": "Vector Wire, on the No Priors podcast",
-   "area": "other",
-   "what": "Jensen Huang said on the No Priors podcast that NVIDIA will push its open Nemotron models toward the frontier, next to its robot and driving models. He doesn't expect to beat OpenAI, Anthropic, Google or xAI at general models.",
-   "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/9ab0366c65490e.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "WALL-WM 2.0 VGA-35B",
+    "points": [
+     "X Square Robot သည် ဤ robot world model ၏ weights များကို ၎င်း၏ WALL-WM 2.0 မိသားစုထဲသို့ ထည့်လိုက်သည်။",
+     "ဤ model သည် လုပ်ငန်းအဆင့်တစ်ခုလုံး၏ ဗီဒီယိုတိုကို ဦးစွာ စိတ်ကူးပုံဖော်ပြီးနောက် လက်နှစ်ဖက်စလုံးအတွက် လှုပ်ရှားမှုများကို စီစဉ်သည်။",
+     "ဤမိသားစုတွင် Dec 15 က ထွက်ထားသော ပိုသေးငယ်သည့် model သုံးခုလည်း ပါဝင်သည်။",
+     "Model စာမျက်နှာတွင် စမ်းသပ်မှုရမှတ်များ မဖော်ပြထားသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
+   }
   },
   {
    "id": "curated:jevbot",
@@ -761,6 +737,41 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:dutch-court-bans-sales-of-meta-smart-glasses",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Dutch court bans sales of Meta smart glasses",
+   "org": "Meta",
+   "src": "The Next Web and Reuters",
+   "area": "other",
+   "what": "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands, because the recording light does too little to warn people. Meta also may not train AI on recordings of Dutch residents without a valid legal basis. It is an interim ruling, and Meta says it will appeal.",
+   "points": [
+    "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands.",
+    "The court found that the recording light does too little to warn people.",
+    "Meta also may not train AI on recordings of Dutch residents without a valid legal basis.",
+    "The ruling is interim, and Meta says it will appeal."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "art": "art/5dde1f7f4d08d4.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "ဒတ်ချ်တရားရုံးက Meta smart glasses ရောင်းချမှုကို ပိတ်ပင်",
+    "points": [
+     "Amsterdam တရားရုံးတစ်ခုက Meta အား ၎င်း၏ smart glasses များကို နယ်သာလန်တွင် ရောင်းချခြင်း ရပ်တန့်ရန် အမိန့်ချမှတ်ခဲ့သည်။",
+     "ရိုက်ကူးနေကြောင်း ပြသည့်မီးသည် လူများကို သတိပေးရာတွင် လုံလောက်မှု မရှိဟု တရားရုံးက တွေ့ရှိခဲ့သည်။",
+     "ထို့ပြင် Meta သည် ခိုင်လုံသော ဥပဒေအခြေခံမရှိဘဲ နယ်သာလန်နေထိုင်သူများကို ရိုက်ကူးထားသည့် မှတ်တမ်းများဖြင့် AI ကို train ခွင့် မရှိပါ။",
+     "ဤအမိန့်သည် ကြားဖြတ်အမိန့်ဖြစ်ပြီး Meta က အယူခံဝင်မည်ဟု ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
    }
   },
   {
@@ -1333,6 +1344,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/518ce00187b415.webp",
+   "art_by": "flux",
    "my": {
     "title": "ဒီနှစ်မှာ နည်းပညာက ကျွန်ုပ်တို့ကို ဘာကြောင့် ရူးမတတ် ခံစားစေခဲ့သလဲ",
     "points": [
@@ -1345,8 +1358,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_failed": "2026-12-25",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-25"
    }
   },
   {
@@ -1431,6 +1443,46 @@
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:sage-ncp-preview-9b",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Sage-NCP-Preview-9B",
+   "org": "InternLM (Shanghai AI Lab)",
+   "src": "Hugging Face model cards and HOL blog",
+   "area": "open",
+   "what": "A small open model that guesses the idea behind the next four tokens before it writes them. There are chat, agent and Blender versions, and the Blender one turns a description into a script that builds a 3D object. In the makers' own tests the chat version trails Qwen3.5-9B on math and knowledge, and about ties it on code.",
+   "points": [
+    "InternLM's small open model guesses the idea behind the next four tokens before writing them.",
+    "It comes in chat, agent and Blender versions.",
+    "The Blender version turns a description into a script that builds a 3D object.",
+    "In the makers' own tests, chat trails Qwen3.5-9B on math and knowledge, and about ties on code."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-25",
+   "by": "curated",
+   "art": "art/69f4529a44cc9f.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Sage-NCP-Preview-9B",
+    "points": [
+     "InternLM ၏ open model အသေးစားသည် နောက်ထပ် token လေးခုကို မရေးမီ ၎င်းတို့၏ နောက်ကွယ်က အကြောင်းအရာကို ခန့်မှန်းသည်။",
+     "Chat၊ agent နှင့် Blender ဗားရှင်းများဖြင့် ရရှိနိုင်သည်။",
+     "Blender ဗားရှင်းသည် ဖော်ပြချက်တစ်ခုကို 3D အရာဝတ္ထု တည်ဆောက်ပေးသည့် script အဖြစ် ပြောင်းပေးသည်။",
+     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ chat ဗားရှင်းသည် သင်္ချာနှင့် ဗဟုသုတတွင် Qwen3.5-9B ထက် နောက်ကျနေပြီး ကုဒ်ရေးခြင်းတွင် သရေနီးပါးဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
    }
   },
   {
@@ -5009,6 +5061,41 @@
    }
   },
   {
+   "id": "curated:nvidia-wants-to-be-a-frontier-model-company",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "NVIDIA wants to be a frontier model company",
+   "org": "NVIDIA",
+   "src": "Vector Wire, on the No Priors podcast",
+   "area": "other",
+   "what": "Jensen Huang said on the No Priors podcast that NVIDIA will push its open Nemotron models toward the frontier, next to its robot and driving models. He doesn't expect to beat OpenAI, Anthropic, Google or xAI at general models.",
+   "points": [
+    "Jensen Huang said NVIDIA will push its open Nemotron models toward the frontier.",
+    "The work will sit next to NVIDIA's robot and driving models.",
+    "He doesn't expect to beat OpenAI, Anthropic, Google or xAI at general models.",
+    "Huang made the comments on the No Priors podcast."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "art": "art/a2c30382659df9.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "NVIDIA က frontier model ကုမ္ပဏီ ဖြစ်လိုနေ",
+    "points": [
+     "NVIDIA သည် ၎င်း၏ open Nemotron model များကို frontier (ရှေ့တန်းအဆင့်) သို့ရောက်အောင် တွန်းတင်မည်ဟု Jensen Huang က ပြောကြားခဲ့သည်။",
+     "ဤလုပ်ငန်းကို NVIDIA ၏ robot နှင့် ယာဉ်မောင်း model များနှင့်အတူ ယှဉ်တွဲလုပ်ဆောင်မည်။",
+     "ယေဘုယျသုံး model များတွင် OpenAI၊ Anthropic၊ Google သို့မဟုတ် xAI ကို ကျော်နိုင်လိမ့်မည်ဟု သူ မမျှော်လင့်ပါ။",
+     "Huang က ဤမှတ်ချက်များကို No Priors podcast တွင် ပြောကြားခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
+   }
+  },
+  {
    "id": "curated:claude-5-6-safeguards-draw-complaints",
    "kind": "post",
    "date": "2026-12-22",
@@ -7038,6 +7125,43 @@
    }
   },
   {
+   "id": "curated:foundationflow",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "FoundationFlow",
+   "org": "NVIDIA",
+   "src": "Hugging Face model card and arXiv paper",
+   "area": "vlm",
+   "what": "Works out how every visible pixel moves in 3D between two frames, using color images plus depth. It trained only on simulated data, yet had the lowest error on most real tests in the paper. It can miss a person walking straight at the camera. You must accept terms to download it.",
+   "points": [
+    "NVIDIA's FoundationFlow works out how every visible pixel moves in 3D between two frames, using color and depth.",
+    "It trained only on simulated data, yet had the lowest error on most real tests in the paper.",
+    "It can miss a person walking straight at the camera.",
+    "Users must accept terms before they can download it."
+   ],
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-25",
+   "by": "curated",
+   "art": "art/5ebb6bace1c4e8.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "FoundationFlow",
+    "points": [
+     "NVIDIA ၏ FoundationFlow သည် အရောင်နှင့် depth (အနက်အကွာအဝေး) ကို အသုံးပြု၍ frame နှစ်ခုကြားတွင် မြင်ရသည့် pixel တိုင်း 3D ၌ မည်သို့ရွေ့လျားသည်ကို တွက်ထုတ်ပေးသည်။",
+     "၎င်းကို simulation ဒေတာဖြင့်သာ train ထားသော်လည်း စာတမ်းပါ လက်တွေ့စမ်းသပ်မှု အများစုတွင် အမှားအနည်းဆုံး ဖြစ်ခဲ့သည်။",
+     "ကင်မရာဆီသို့ တည့်တည့်လျှောက်လာနေသူကို လွတ်သွားနိုင်သည်။",
+     "အသုံးပြုသူများသည် ဒေါင်းလုဒ်မလုပ်မီ စည်းကမ်းချက်များကို လက်ခံရမည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
+   }
+  },
+  {
    "id": "curated:apus-reflex4-10m",
    "kind": "post",
    "date": "2026-12-21",
@@ -7341,6 +7465,8 @@
    "score": 18,
    "seen": "2026-12-24",
    "by": "claude",
+   "art": "art/c7cb399e88e7b2.webp",
+   "art_by": "flux",
    "my": {
     "title": "EmbodiGrade",
     "points": [
@@ -7354,9 +7480,8 @@
    "extra": {
     "types_checked": true,
     "image_checked": "2026-12-24",
-    "art_failed": "2026-12-25",
-    "art_failed_by": "flux",
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-25"
    }
   },
   {
