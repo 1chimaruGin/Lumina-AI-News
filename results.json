@@ -1,0 +1,429 @@
+{
+ "results": [
+  {
+   "id": "feed:5998c93a595b",
+   "area": "frontier",
+   "en": {
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "what": "Anthropic has released two new Claude models with tighter limits. They are blocked from helping pretrain new AI models, and The Verge reports they refuse many math requests.",
+    "points": [
+     "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday.",
+     "Claude is blocked from helping pretrain new AI models.",
+     "Anthropic calls its new safeguards \"conservative.\"",
+     "The Verge reports that Claude is refusing many math requests."
+    ],
+    "body": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday. The Verge describes them as two of the most capable models the company has made publicly available.\n\nThe release comes with limits. Anthropic has blocked Claude from helping pretrain new AI models and added safeguards it calls \"conservative.\" The Verge's headline says Claude is now refusing a lot of math.\n\nThe summary gives no prices or test scores. The change matters most to people who use Claude for math or AI research.",
+    "why": "Teams using Claude for math or model training should check for refusals before they switch versions."
+   },
+   "models": {
+    "claude-haiku-5-5": {
+     "model_used": "claude-haiku-5-5",
+     "stop_reason": "end_turn",
+     "seconds": 8.9,
+     "usage": {
+      "input_tokens": 1003,
+      "output_tokens": 1301,
+      "usd": 0.00075
+     },
+     "my": {
+      "title": "Claude Opus 5.6 နှင့် Claude Sonnet 5.6",
+      "what": "Anthropic သည် ကန့်သတ်ချက် တင်းကျပ်သော Claude မော်ဒယ်အသစ် နှစ်ခုကို ထုတ်ပြန်ခဲ့သည်။ ၎င်းတို့သည် AI မော်ဒယ်အသစ်များကို pretrain လုပ်ရာတွင် ကူညီခွင့် ပိတ်ထားပြီး The Verge ၏ အစီရင်ခံချက်အရ မသင်္ချာ တောင်းဆိုချက် များစွာကို ငြင်းဆိုကြသည်။",
+      "points": [
+       "Anthropic သည် တနင်္လာနေ့တွင် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 ကို ထုတ်ပြန်ခဲ့သည်။",
+       "Claude သည် AI မော်ဒယ်အသစ်များကို pretrain လုပ်ရာတွင် ကူညီခွင့် ပိတ်ထားသည်။",
+       "Anthropic က ၎င်း၏ လုံခြုံရေး အစောင့်အကြပ်အသစ်များကို \"conservative\" ဟု ခေါ်သည်။",
+       "The Verge အရ Claude သည် မသင်္ချာ တောင်းဆိုချက် များစွာကို ငြင်းဆိုနေသည်။"
+      ],
+      "body": "Anthropic သည် တနင်္လာနေ့တွင် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 ကို ထုတ်ပြန်ခဲ့သည်။ The Verge က ၎င်းတို့ကို ကုမ္ပဏီက လူသိရှင်ကြား ထုတ်ပြန်ခဲ့သော အစွမ်းအစွမ်းဆုံး မော်ဒယ်နှစ်ခုအဖြစ် ဖော်ပြသည်။\n\nဤထုတ်ပြန်မှုတွင် ကန့်သတ်ချက်များ ပါဝင်သည်။ Anthropic က Claude ကို AI မော်ဒယ်အသစ်များ pretrain လုပ်ရာတွင် ကူညီခွင့် ပိတ်ထားပြီး \"conservative\" ဟု ခေါ်သော လုံခြုံရေး အစောင့်အကြပ်များကို ထည့်သွင်းထားသည်။ The Verge ၏ ခေါင်းစဉ်တွင် Claude သည် ယခု မသင်္ချာ များစွာကို ငြင်းဆိုနေကြောင်း ဖော်ပြထားသည်။\n\nအကျဉ်းချုပ်တွင် စျေးနှုန်းများ သို့မဟုတ် စမ်းသပ်မှု ရမှတ်များ မပါဝင်ပါ။ ဤပြောင်းလဲမှုသည် Claude ကို မသင်္ချာ သို့မဟုတ် AI သုတေသနအတွက် အသုံးပြုသူများအပေါ် အဓိက သက်ရောက်မည်ဖြစ်သည်။",
+      "why": "Claude ကို မသင်္ချာ သို့မဟုတ် မော်ဒယ်လေ့ကျင့်ရေးအတွက် အသုံးပြုသော အဖွဲ့များသည် ဗားရှင်းပြောင်းမီ ငြင်းဆိုမှုများ ရှိမရှိ စစ်ဆေးသင့်သည်။"
+     }
+    },
+    "claude-sonnet-5-6": {
+     "model_used": "claude-sonnet-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 8.4,
+     "usage": {
+      "input_tokens": 1034,
+      "output_tokens": 1601,
+      "usd": 0.01808
+     },
+     "my": {
+      "title": "Claude Opus 5.6 နှင့် Claude Sonnet 5.6",
+      "what": "Anthropic သည် ကန့်သတ်ချက်များ ပိုမိုတင်းကျပ်ထားသည့် Claude မော်ဒယ်အသစ် နှစ်ခုကို ထုတ်ပြန်လိုက်ပါသည်။ ၎င်းတို့ကို AI မော်ဒယ်အသစ်များ pretrain (အကြိုလေ့ကျင့်) လုပ်ရာတွင် ကူညီခြင်းမပြုနိုင်အောင် ပိတ်ထားပြီး၊ သင်္ချာဆိုင်ရာ တောင်းဆိုချက်များစွာကို ငြင်းပယ်နေကြောင်း The Verge က ဖော်ပြထားပါသည်။",
+      "points": [
+       "Anthropic သည် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 ကို တနင်္လာနေ့တွင် ထုတ်ပြန်ခဲ့ပါသည်။",
+       "Claude ကို AI မော်ဒယ်အသစ်များ pretrain လုပ်ရာတွင် ကူညီခြင်းမပြုနိုင်အောင် ပိတ်ထားပါသည်။",
+       "Anthropic က ၎င်း၏ ဘေးကင်းရေး ကာကွယ်မှုအသစ်များကို \"သတိကြီးစွာထားသော (conservative)\" ကာကွယ်မှုများဟု ခေါ်ဆိုပါသည်။",
+       "Claude သည် သင်္ချာဆိုင်ရာ တောင်းဆိုချက်များစွာကို ငြင်းပယ်နေကြောင်း The Verge က ဖော်ပြထားပါသည်။"
+      ],
+      "body": "Anthropic သည် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 ကို တနင်္လာနေ့တွင် ထုတ်ပြန်ခဲ့ပါသည်။ ၎င်းတို့သည် ကုမ္ပဏီက အများပြည်သူ အသုံးပြုနိုင်ရန် ထုတ်ပေးခဲ့သမျှထဲတွင် စွမ်းဆောင်ရည် အမြင့်ဆုံး မော်ဒယ်များထဲမှ နှစ်ခုဖြစ်သည်ဟု The Verge က ဖော်ပြထားပါသည်။\n\nဤထုတ်ပြန်မှုတွင် ကန့်သတ်ချက်များ ပါဝင်ပါသည်။ Anthropic သည် Claude ကို AI မော်ဒယ်အသစ်များ pretrain လုပ်ရာတွင် ကူညီခြင်းမပြုနိုင်အောင် ပိတ်ထားပြီး၊ ၎င်းက \"သတိကြီးစွာထားသော (conservative)\" ဟု ခေါ်ဆိုသည့် ဘေးကင်းရေး ကာကွယ်မှုများကို ထည့်သွင်းထားပါသည်။ Claude သည် ယခုအခါ သင်္ချာဆိုင်ရာ တောင်းဆိုမှု အများအပြားကို ငြင်းပယ်နေသည်ဟု The Verge ၏ သတင်းခေါင်းစဉ်က ဆိုထားပါသည်။\n\nအကျဉ်းချုပ်တွင် ဈေးနှုန်းများ သို့မဟုတ် စမ်းသပ်မှုရမှတ်များ ဖော်ပြထားခြင်း မရှိပါ။ ဤပြောင်းလဲမှုသည် Claude ကို သင်္ချာ သို့မဟုတ် AI သုတေသနအတွက် အသုံးပြုသူများအပေါ် အများဆုံး သက်ရောက်ပါသည်။",
+      "why": "Claude ကို သင်္ချာ သို့မဟုတ် မော်ဒယ်လေ့ကျင့်ရေးအတွက် အသုံးပြုနေသော အဖွဲ့များသည် ဗားရှင်းမပြောင်းမီ ငြင်းပယ်မှုများ ရှိ၊ မရှိ စစ်ဆေးသင့်ပါသည်။"
+     }
+    },
+    "claude-opus-5-6": {
+     "model_used": "claude-opus-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 10.0,
+     "usage": {
+      "input_tokens": 1034,
+      "output_tokens": 1468,
+      "usd": 0.0335
+     },
+     "my": {
+      "title": "Claude Opus 5.6 နှင့် Claude Sonnet 5.6",
+      "what": "Anthropic က ကန့်သတ်ချက်များ ပိုမိုတင်းကျပ်ထားသည့် Claude မော်ဒယ်အသစ် နှစ်ခုကို ထုတ်ပြန်လိုက်သည်။ ယင်းတို့ကို AI မော်ဒယ်အသစ်များအား pretrain (အကြိုလေ့ကျင့်ခြင်း) ပြုလုပ်ရာတွင် ကူညီခွင့် ပိတ်ထားပြီး သင်္ချာဆိုင်ရာ တောင်းဆိုမှုများစွာကိုလည်း ငြင်းဆန်နေကြောင်း The Verge က ဖော်ပြသည်။",
+      "points": [
+       "Anthropic သည် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 ကို တနင်္လာနေ့တွင် ထုတ်ပြန်ခဲ့သည်။",
+       "Claude ကို AI မော်ဒယ်အသစ်များ pretrain ပြုလုပ်ရာတွင် ကူညီခွင့် ပိတ်ထားသည်။",
+       "Anthropic က ၎င်း၏ အကာအကွယ်အသစ်များကို \"ရှေးရိုးဆန်ဆန် သတိကြီးသည်\" ဟု ဆိုသည်။",
+       "Claude သည် သင်္ချာဆိုင်ရာ တောင်းဆိုမှုများစွာကို ငြင်းဆန်နေကြောင်း The Verge က ဖော်ပြသည်။"
+      ],
+      "body": "Anthropic သည် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 ကို တနင်္လာနေ့တွင် ထုတ်ပြန်ခဲ့သည်။ The Verge က ယင်းတို့ကို ကုမ္ပဏီက အများပြည်သူ အသုံးပြုနိုင်ရန် ထုတ်ပေးခဲ့သမျှထဲတွင် စွမ်းရည်အမြင့်ဆုံး မော်ဒယ်များအနက် နှစ်ခုအဖြစ် ဖော်ပြထားသည်။\n\nယခုထုတ်ပြန်မှုတွင် ကန့်သတ်ချက်များလည်း ပါဝင်သည်။ Anthropic သည် Claude ကို AI မော်ဒယ်အသစ်များ pretrain ပြုလုပ်ရာတွင် ကူညီခွင့် ပိတ်ထားပြီး \"ရှေးရိုးဆန်ဆန် သတိကြီးသည်\" ဟု ၎င်းက ခေါ်ဆိုသည့် အကာအကွယ်များကိုလည်း ထည့်သွင်းထားသည်။ The Verge ၏ သတင်းခေါင်းစဉ်တွင် Claude သည် ယခုအခါ သင်္ချာဆိုင်ရာ အများအပြားကို ငြင်းဆန်နေသည်ဟု ဆိုထားသည်။\n\nအကျဉ်းချုပ်တွင် ဈေးနှုန်း သို့မဟုတ် စမ်းသပ်မှုရမှတ်များ မပါဝင်ပါ။ ဤပြောင်းလဲမှုသည် Claude ကို သင်္ချာ သို့မဟုတ် AI သုတေသနအတွက် အသုံးပြုသူများအပေါ် အများဆုံး သက်ရောက်မှုရှိသည်။",
+      "why": "Claude ကို သင်္ချာ သို့မဟုတ် မော်ဒယ်လေ့ကျင့်ရေးအတွက် အသုံးပြုနေသော အဖွဲ့များသည် ဗားရှင်းမပြောင်းမီ ငြင်းဆန်မှုများ ရှိ၊ မရှိ စစ်ဆေးသင့်သည်။"
+     }
+    }
+   }
+  },
+  {
+   "id": "hf:tencent/Hy4.1-flash",
+   "area": "open",
+   "en": {
+    "title": "Hy4.1 flash",
+    "what": "A mixture-of-experts model from Tencent that takes text and images and writes text. It has 220B total parameters and a context window of up to 1M tokens.",
+    "points": [
+     "Tencent released Hy4.1 flash, with 220B total parameters, including 64B Engram parameters.",
+     "It reads text and images, writes text, and supports up to 1M tokens of context.",
+     "A built-in 0.85B drafter reuses the main model's KV cache for speculative decoding.",
+     "It is for teams working on knowledge work, frontend code and computer use."
+    ],
+    "body": "Tencent has released Hy4.1 flash, which it calls its most cost-effective Hy model to date. It has 220B total parameters, including 64B Engram parameters. The model card text gives 12B active parameters per token, while the listing says 9.6B.\n\nThe model takes text and images, writes text, and supports up to 1M tokens of context. A built-in 0.85B drafter, DFly2.1, supports speculative decoding on long contexts.\n\nThe card lists knowledge work, frontend development and computer use as key areas of improvement. It has sections on vLLM, SGLang, quantization and finetuning, for teams that run their own models.",
+    "why": "Builders get a long-context model with image input that activates only a small share of its parameters per token and ships with its own drafter."
+   },
+   "models": {
+    "claude-haiku-5-5": {
+     "model_used": "claude-haiku-5-5",
+     "stop_reason": "end_turn",
+     "seconds": 8.1,
+     "usage": {
+      "input_tokens": 1053,
+      "output_tokens": 1345,
+      "usd": 0.00078
+     },
+     "my": {
+      "title": "Hy4.1 flash",
+      "what": "Tencent မှ ထုတ်လုပ်သော mixture-of-experts မော်ဒယ်တစ်ခုဖြစ်ပြီး စာနှင့်ပုံများကို ဖတ်နိုင်ကာ စာသားကို ရေးပေးနိုင်သည်။ စုစုပေါင်း parameter 220B ရှိပြီး context window သည် အများဆုံး 1M token အထိ ရှိသည်။",
+      "points": [
+       "Tencent သည် Hy4.1 flash ကို ထုတ်ဝေခဲ့ပြီး စုစုပေါင်း parameter 220B ရှိသည်။ ၎င်းတွင် Engram parameter 64B ပါဝင်သည်။",
+       "ပုံနှင့်စာသားကို ဖတ်နိုင်ပြီး စာသားရေးနိုင်သည်။ token 1M အထိ context ကို ပံ့ပိုးသည်။",
+       "မော်ဒယ်တွင် ပါဝင်သော 0.85B drafter သည် အဓိကမော်ဒယ်၏ KV cache ကို ပြန်သုံးကာ speculative decoding အတွက် အသုံးပြုသည်။",
+       "knowledge work၊ frontend code နှင့် computer use ဆိုင်ရာ အလုပ်လုပ်သော အဖွဲ့များအတွက် ရည်ရွယ်ထားသည်။"
+      ],
+      "body": "Tencent သည် Hy4.1 flash ကို ထုတ်ဝေခဲ့ပြီး ၎င်းကို ယခုအချိန်အထိ အကုန်အကျသက်သာဆုံး Hy မော်ဒယ်ဟု ခေါ်ဆိုသည်။ စုစုပေါင်း parameter 220B ရှိပြီး ၎င်းတွင် Engram parameter 64B ပါဝင်သည်။ model card စာသားတွင် token တစ်ခုလျှင် active parameter 12B ရှိသည်ဟု ဖော်ပြထားသော်လည်း listing တွင် 9.6B ဟု ဖော်ပြထားသည်။\n\nမော်ဒယ်သည် စာသားနှင့်ပုံများကို ဖတ်ပြီး စာသားရေးနိုင်ကာ token 1M အထိ context ကို ပံ့ပိုးသည်။ DFly2.1 ဟု အမည်ပေးထားသော မော်ဒယ်တွင် ပါဝင်သည့် 0.85B drafter သည် ရှည်လျားသော context များပေါ်တွင် speculative decoding ကို ပံ့ပိုးပေးသည်။\n\nmodel card တွင် knowledge work၊ frontend development နှင့် computer use ကို အဓိက တိုးတက်စေမည့် နယ်ပယ်များအဖြစ် ဖော်ပြထားသည်။ vLLM၊ SGLang၊ quantization နှင့် finetuning ဆိုင်ရာ အပိုင်းများလည်း ပါဝင်ပြီး ကိုယ်ပိုင်မော်ဒယ်များကို လည်ပတ်ရန် အဖွဲ့များအတွက် ရည်ရွယ်ထားသည်။",
+      "why": "Builder များသည် ပုံထည့်သွင်းမှုပါသော ရှည်လျားသည့် context မော်ဒယ်ကို ရရှိနိုင်ပြီး token တစ်ခုလျှင် parameter အနည်းငယ်သာ အသက်ဝင်စေကာ ၎င်း၏ကိုယ်ပိုင် drafter နှင့်အတူ ပါဝင်လာသည်။"
+     }
+    },
+    "claude-sonnet-5-6": {
+     "model_used": "claude-sonnet-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 7.9,
+     "usage": {
+      "input_tokens": 1084,
+      "output_tokens": 1403,
+      "usd": 0.0162
+     },
+     "my": {
+      "title": "Hy4.1 flash",
+      "what": "Tencent ထုတ် mixture-of-experts မော်ဒယ်တစ်ခုဖြစ်ပြီး စာသားနှင့် ပုံများကို လက်ခံကာ စာသား ပြန်ထုတ်ပေးပါသည်။ စုစုပေါင်း parameter 220B ရှိပြီး context window 1M token အထိ ရှိပါသည်။",
+      "points": [
+       "Tencent သည် Engram parameter 64B အပါအဝင် စုစုပေါင်း parameter 220B ရှိသော Hy4.1 flash ကို ထုတ်ပြန်လိုက်ပါသည်။",
+       "စာသားနှင့် ပုံများကို ဖတ်နိုင်၊ စာသား ရေးနိုင်ပြီး context 1M token အထိ ပံ့ပိုးပေးပါသည်။",
+       "တပါတည်းပါဝင်သော 0.85B drafter သည် speculative decoding အတွက် ပင်မမော်ဒယ်၏ KV cache ကို ပြန်လည်အသုံးပြုပါသည်။",
+       "knowledge work (အသိပညာအခြေပြု လုပ်ငန်း)၊ frontend code နှင့် computer use (ကွန်ပျူတာ အသုံးပြု ဆောင်ရွက်ခြင်း) တို့ကို လုပ်ဆောင်နေသော အဖွဲ့များအတွက် ဖြစ်ပါသည်။"
+      ],
+      "body": "Tencent သည် Hy4.1 flash ကို ထုတ်ပြန်လိုက်ပြီး ယနေ့အထိ ၎င်း၏ ကုန်ကျစရိတ်နှင့် နှိုင်းယှဉ်လျှင် အထိရောက်ဆုံး Hy မော်ဒယ်ဟု ဆိုပါသည်။ ၎င်းတွင် Engram parameter 64B အပါအဝင် စုစုပေါင်း parameter 220B ရှိပါသည်။ model card ၏ စာသားတွင် token တစ်ခုလျှင် active parameter 12B ဟု ဖော်ပြထားသော်လည်း listing တွင်မူ 9.6B ဟု ဆိုထားပါသည်။\n\nဤမော်ဒယ်သည် စာသားနှင့် ပုံများကို လက်ခံကာ စာသား ရေးပေးပြီး context 1M token အထိ ပံ့ပိုးပေးပါသည်။ တပါတည်းပါဝင်သော 0.85B drafter ဖြစ်သည့် DFly2.1 က ရှည်လျားသော context များတွင် speculative decoding ကို ပံ့ပိုးပေးပါသည်။\n\ncard တွင် knowledge work၊ frontend development နှင့် computer use တို့ကို အဓိက တိုးတက်လာသော နယ်ပယ်များအဖြစ် ဖော်ပြထားပါသည်။ မိမိတို့ကိုယ်ပိုင် မော်ဒယ်များ run သော အဖွဲ့များအတွက် vLLM၊ SGLang၊ quantization နှင့် finetuning ဆိုင်ရာ အခန်းကဏ္ဍများလည်း ပါဝင်ပါသည်။",
+      "why": "developer များအနေဖြင့် ပုံကို input အဖြစ် လက်ခံနိုင်သော long-context မော်ဒယ်တစ်ခုကို ရရှိမည်ဖြစ်ပြီး ၎င်းသည် token တစ်ခုလျှင် parameter အနည်းငယ်မျှကိုသာ အသုံးပြုကာ ကိုယ်ပိုင် drafter ပါ တပါတည်း ပါရှိပါသည်။"
+     }
+    },
+    "claude-opus-5-6": {
+     "model_used": "claude-opus-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 10.4,
+     "usage": {
+      "input_tokens": 1084,
+      "output_tokens": 1502,
+      "usd": 0.03438
+     },
+     "my": {
+      "title": "Hy4.1 flash",
+      "what": "စာသားနှင့် ရုပ်ပုံများကို လက်ခံပြီး စာသား ထုတ်ပေးသည့် Tencent ၏ mixture-of-experts (ကျွမ်းကျင်မှုခွဲ အစိတ်အပိုင်းများ ပေါင်းစပ်ထားသော) မော်ဒယ်ဖြစ်သည်။ စုစုပေါင်း parameter 220B ရှိပြီး context window မှာ အများဆုံး 1M token အထိ ရှိသည်။",
+      "points": [
+       "Tencent က Hy4.1 flash ကို ထုတ်ပြန်လိုက်ပြီး Engram parameter 64B အပါအဝင် စုစုပေါင်း parameter 220B ရှိသည်။",
+       "စာသားနှင့် ရုပ်ပုံများကို ဖတ်နိုင်ပြီး စာသား ထုတ်ပေးကာ context အများဆုံး 1M token အထိ ပံ့ပိုးသည်။",
+       "တစ်ပါတည်း ပါဝင်သည့် 0.85B drafter က speculative decoding အတွက် ပင်မမော်ဒယ်၏ KV cache ကို ပြန်လည်အသုံးပြုသည်။",
+       "အသိပညာအခြေပြု လုပ်ငန်းများ၊ frontend ကုဒ်ရေးသားခြင်းနှင့် ကွန်ပျူတာ အသုံးပြုခြင်း (computer use) တို့ကို လုပ်ဆောင်နေသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
+      ],
+      "body": "Tencent က Hy4.1 flash ကို ထုတ်ပြန်လိုက်ပြီး ယင်းကို ယနေ့အထိ ကုန်ကျစရိတ်နှင့် အထိရောက်ဆုံး Hy မော်ဒယ်ဟု ဆိုသည်။ Engram parameter 64B အပါအဝင် စုစုပေါင်း parameter 220B ရှိသည်။ model card ပါ စာသားတွင် token တစ်ခုလျှင် အသုံးပြုသည့် active parameter ကို 12B ဟု ဖော်ပြထားသော်လည်း မော်ဒယ်စာရင်းတွင်မူ 9.6B ဟု ဖော်ပြထားသည်။\n\nဤမော်ဒယ်သည် စာသားနှင့် ရုပ်ပုံများကို လက်ခံပြီး စာသား ထုတ်ပေးကာ context အများဆုံး 1M token အထိ ပံ့ပိုးသည်။ တစ်ပါတည်း ပါဝင်သည့် 0.85B drafter ဖြစ်သော DFly2.1 က ရှည်လျားသော context များတွင် speculative decoding ကို ပံ့ပိုးပေးသည်။\n\nmodel card တွင် အသိပညာအခြေပြု လုပ်ငန်းများ၊ frontend ဖွံ့ဖြိုးရေးနှင့် ကွန်ပျူတာ အသုံးပြုခြင်းတို့ကို အဓိက တိုးတက်လာသည့် နယ်ပယ်များအဖြစ် ဖော်ပြထားသည်။ ကိုယ်ပိုင်မော်ဒယ်များ run သည့် အဖွဲ့များအတွက် vLLM၊ SGLang၊ quantization နှင့် finetuning ဆိုင်ရာ အပိုင်းများလည်း ပါဝင်သည်။",
+      "why": "token တစ်ခုလျှင် parameter အားလုံး၏ အစိတ်အပိုင်း အနည်းငယ်ကိုသာ အသုံးပြုပြီး ကိုယ်ပိုင် drafter ပါဝင်သည့်အပြင် ရုပ်ပုံများကိုလည်း လက်ခံနိုင်သော long-context မော်ဒယ်တစ်ခုကို တည်ဆောက်သူများ ရရှိမည်ဖြစ်သည်။"
+     }
+    }
+   }
+  },
+  {
+   "id": "arxiv:2612.39254",
+   "area": "vlm",
+   "en": {
+    "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+    "what": "A latent world model for goal-based planning when the current view and the goal image differ in camera pose or background.",
+    "points": [
+     "MV-JEPA predicts the next state across all synchronized views from each single view.",
+     "Under mismatched views, LeWorldModel reached 1.2% mean success and a two-view baseline reached 0.6%.",
+     "Planning needs only one current view and one goal image.",
+     "Tests covered three simulated environments."
+    ],
+    "body": "Planning toward a goal image can fail when the current view and the goal differ in camera pose or background, even if the model saw both in training. MV-JEPA trains on synchronized views and matches each view's prediction to the next state as seen from all views.\n\nAcross three simulated environments, mean planning success under mismatched conditions was 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. The authors say MV-JEPA beats that baseline with the same data.\n\nAt planning time it needs one current view and one goal image. It is aimed at people working on robot planning.",
+    "why": "It suggests that adding more camera views to training data is not enough, and that the training loss must also link the views."
+   },
+   "models": {
+    "claude-haiku-5-5": {
+     "model_used": "claude-haiku-5-5",
+     "stop_reason": "end_turn",
+     "seconds": 9.6,
+     "usage": {
+      "input_tokens": 1013,
+      "output_tokens": 1548,
+      "usd": 0.00088
+     },
+     "my": {
+      "title": "MV-JEPA: အမြင်အခြေအနေ အမျိုးမျိုးအတွက် စီစဉ်ရန် ကမ္ဘာပုံစံ",
+      "what": "ကင်မရာ အနေအထား သို့မဟုတ် နောက်ခံ ကွာခြားသည့်အခါ လက်ရှိမြင်ကွင်းနှင့် ပန်းတိုင်ပုံကို အခြေခံ၍ စီစဉ်ရန်အတွက် latent world model ဖြစ်သည်။",
+      "points": [
+       "MV-JEPA သည် တစ်ခုတည်းသော မြင်ကွင်းတစ်ခုမှ ထပ်တူကျသော မြင်ကွင်းအားလုံးတွင် နောက်တစ်ဆင့် အခြေအနေကို ခန့်မှန်းသည်။",
+       "မကိုက်ညီသော မြင်ကွင်းများအောက်တွင် LeWorldModel သည် ပျမ်းမျှ အောင်မြင်မှု 1.2% ရရှိပြီး မြင်ကွင်းနှစ်ခုအခြေခံ baseline သည် 0.6% ရရှိခဲ့သည်။",
+       "စီစဉ်ရာတွင် လက်ရှိမြင်ကွင်းတစ်ခုနှင့် ပန်းတိုင်ပုံတစ်ပုံသာ လိုအပ်သည်။",
+       "စမ်းသပ်မှုများသည် simulated ပတ်ဝန်းကျင် သုံးခုကို လွှမ်းခြုံခဲ့သည်။"
+      ],
+      "body": "ပန်းတိုင်ပုံဆီသို့ စီစဉ်ခြင်းသည် လက်ရှိမြင်ကွင်းနှင့် ပန်းတိုင်တို့သည် ကင်မရာ အနေအထား သို့မဟုတ် နောက်ခံ ကွာခြားသည့်အခါ၊ မော်ဒယ်က နှစ်ခုလုံးကို လေ့ကျင့်ခဲ့သည့်တောင် ပျက်ကွက်နိုင်သည်။ MV-JEPA သည် ထပ်တူကျသော မြင်ကွင်းများပေါ်တွင် လေ့ကျင့်ပြီး မြင်ကွင်းတစ်ခုစီ၏ ခန့်မှန်းချက်ကို မြင်ကွင်းအားလုံးမှ မြင်ရသော နောက်တစ်ဆင့် အခြေအနေနှင့် ကိုက်ညီအောင် ချိန်ညှိသည်။\n\nsimulated ပတ်ဝန်းကျင် သုံးခုတွင် မကိုက်ညီသော အခြေအနေများအောက်ရှိ ပျမ်းမျှ စီစဉ်မှု အောင်မြင်နှုန်းမှာ မူလ LeWorldModel အတွက် 1.2% ဖြစ်ပြီး cross-view prediction မပါဘဲ မြင်ကွင်းနှစ်ခုလုံးဖြင့် လေ့ကျင့်ထားသော baseline အတွက် 0.6% ဖြစ်သည်။ ရေးသားသူများက ဒေတာတူညီသည့်အခါ MV-JEPA သည် ထို baseline ကို ကျော်တက်သည်ဟု ဆိုသည်။\n\nစီစဉ်ချိန်တွင် လက်ရှိမြင်ကွင်းတစ်ခုနှင့် ပန်းတိုင်ပုံတစ်ပုံ လိုအပ်သည်။ robot စီစဉ်ရေးဖြင့် လုပ်ဆောင်နေသူများကို ရည်ရွယ်ထားသည်။",
+      "why": "လေ့ကျင့်ဒေတာတွင် ကင်မရာမြင်ကွင်းများ ထပ်ထည့်ရုံဖြင့် မလုံလောက်ဘဲ၊ လေ့ကျင့်ဆုံးရှုံးမှုတွင် မြင်ကွင်းများကို ချိတ်ဆက်ရန်လည်း လိုအပ်ကြောင်း အကြံပြုသည်။"
+     }
+    },
+    "claude-sonnet-5-6": {
+     "model_used": "claude-sonnet-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 10.0,
+     "usage": {
+      "input_tokens": 1044,
+      "output_tokens": 1887,
+      "usd": 0.02096
+     },
+     "my": {
+      "title": "MV-JEPA: မတူညီသော ကြည့်ရှုမှုအခြေအနေများကြား အစီအစဉ်ရေးဆွဲရန် World Model",
+      "what": "လက်ရှိမြင်ကွင်းနှင့် ပန်းတိုင်ပုံတို့တွင် ကင်မရာအနေအထား သို့မဟုတ် နောက်ခံ ကွဲပြားနေချိန်၌ ပန်းတိုင်အခြေပြု အစီအစဉ်ရေးဆွဲရန်အတွက် latent world model (ဝှက်ထားသော ကိုယ်စားပြုမှုနယ်ပယ်တွင် အလုပ်လုပ်သည့် ကမ္ဘာပုံစံတူ မော်ဒယ်) တစ်ခု ဖြစ်သည်။",
+      "points": [
+       "MV-JEPA သည် မြင်ကွင်းတစ်ခုချင်းစီမှနေ၍ တစ်ပြိုင်နက်တည်း ရိုက်ယူထားသော (synchronized) မြင်ကွင်းအားလုံးရှိ နောက်ထပ်အခြေအနေကို ခန့်မှန်းသည်။",
+       "မြင်ကွင်းများ မကိုက်ညီသည့်အခြေအနေတွင် LeWorldModel သည် ပျမ်းမျှအောင်မြင်မှု 1.2% ရရှိပြီး မြင်ကွင်းနှစ်ခုသုံး baseline (နှိုင်းယှဉ်အခြေခံ မော်ဒယ်) က 0.6% ရရှိခဲ့သည်။",
+       "အစီအစဉ်ရေးဆွဲရာတွင် လက်ရှိမြင်ကွင်း တစ်ခုနှင့် ပန်းတိုင်ပုံ တစ်ပုံသာ လိုအပ်သည်။",
+       "စမ်းသပ်မှုများကို ပုံတူဖန်တီးထားသော (simulated) ပတ်ဝန်းကျင် သုံးခုတွင် ပြုလုပ်ခဲ့သည်။"
+      ],
+      "body": "လက်ရှိမြင်ကွင်းနှင့် ပန်းတိုင်တို့တွင် ကင်မရာအနေအထား သို့မဟုတ် နောက်ခံ ကွဲပြားနေပါက မော်ဒယ်သည် လေ့ကျင့်စဉ်က နှစ်မျိုးလုံးကို မြင်ဖူးထားသော်လည်း ပန်းတိုင်ပုံဆီသို့ အစီအစဉ်ရေးဆွဲခြင်း မအောင်မြင်နိုင်ပါ။ MV-JEPA သည် synchronized မြင်ကွင်းများဖြင့် လေ့ကျင့်ပြီး မြင်ကွင်းတစ်ခုစီ၏ ခန့်မှန်းချက်ကို မြင်ကွင်းအားလုံးမှ မြင်ရသည့် နောက်ထပ်အခြေအနေနှင့် ကိုက်ညီစေသည်။\n\nပုံတူဖန်တီးထားသော ပတ်ဝန်းကျင် သုံးခုတွင် မကိုက်ညီသည့် အခြေအနေများအောက်၌ ပျမ်းမျှ အစီအစဉ်ရေးဆွဲမှု အောင်မြင်နှုန်းသည် မူရင်း LeWorldModel အတွက် 1.2% ဖြစ်ပြီး မြင်ကွင်းများကြား အပြန်အလှန်ခန့်မှန်းမှု (cross-view prediction) မပါဘဲ မြင်ကွင်းနှစ်ခုလုံးဖြင့် လေ့ကျင့်ထားသော baseline အတွက် 0.6% ဖြစ်သည်။ MV-JEPA သည် တူညီသောဒေတာဖြင့် ထို baseline ထက် သာလွန်ကြောင်း စာတမ်းရေးသူများက ဆိုသည်။\n\nအစီအစဉ်ရေးဆွဲချိန်တွင် ၎င်းသည် လက်ရှိမြင်ကွင်း တစ်ခုနှင့် ပန်းတိုင်ပုံ တစ်ပုံ လိုအပ်သည်။ ၎င်းကို ရိုဘော့ အစီအစဉ်ရေးဆွဲမှုဆိုင်ရာ လုပ်ငန်းများ လုပ်ကိုင်နေသူများအတွက် ရည်ရွယ်ထားသည်။",
+      "why": "လေ့ကျင့်ဒေတာတွင် ကင်မရာမြင်ကွင်းများ ထပ်ထည့်ရုံဖြင့် မလုံလောက်ဘဲ training loss (လေ့ကျင့်စဉ် အမှားတိုင်းတာချက်) ကလည်း မြင်ကွင်းများကို ချိတ်ဆက်ပေးရမည်ဟု ၎င်းက ညွှန်ပြနေသည်။"
+     }
+    },
+    "claude-opus-5-6": {
+     "model_used": "claude-opus-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 12.9,
+     "usage": {
+      "input_tokens": 1044,
+      "output_tokens": 1919,
+      "usd": 0.04256
+     },
+     "my": {
+      "title": "MV-JEPA: မတူညီသော မြင်ကွင်းအခြေအနေများကြား အစီအစဉ်ချနိုင်ရန် World Model တစ်ခု",
+      "what": "လက်ရှိမြင်ကွင်းနှင့် ပန်းတိုင်ပုံရိပ်တို့ ကင်မရာအနေအထား သို့မဟုတ် နောက်ခံ ကွာခြားနေသည့်အခါ ပန်းတိုင်အခြေပြု အစီအစဉ်ချရန်အတွက် latent world model (ပတ်ဝန်းကျင်၏ အပြောင်းအလဲကို အတွင်းပိုင်းကိုယ်စားပြုမှုများဖြင့် ခန့်မှန်းသည့် မော်ဒယ်) တစ်ခု ဖြစ်သည်။",
+      "points": [
+       "MV-JEPA သည် မြင်ကွင်းတစ်ခုချင်းစီမှနေ၍ တစ်ချိန်တည်း ရိုက်ကူးထားသော မြင်ကွင်းအားလုံးရှိ နောက်အခြေအနေကို ခန့်မှန်းသည်။",
+       "မြင်ကွင်းများ မကိုက်ညီသည့် အခြေအနေတွင် LeWorldModel က ပျမ်းမျှအောင်မြင်မှုနှုန်း 1.2% ရရှိပြီး မြင်ကွင်းနှစ်ခုသုံး baseline (နှိုင်းယှဉ်ရန် အခြေခံမော်ဒယ်) က 0.6% ရရှိခဲ့သည်။",
+       "အစီအစဉ်ချရာတွင် လက်ရှိမြင်ကွင်းတစ်ခုနှင့် ပန်းတိုင်ပုံရိပ်တစ်ပုံသာ လိုအပ်သည်။",
+       "စမ်းသပ်မှုများကို simulation ပတ်ဝန်းကျင် သုံးခုတွင် ပြုလုပ်ခဲ့သည်။"
+      ],
+      "body": "လက်ရှိမြင်ကွင်းနှင့် ပန်းတိုင်တို့ ကင်မရာအနေအထား သို့မဟုတ် နောက်ခံ ကွာခြားနေပါက ပန်းတိုင်ပုံရိပ်ဆီ ရောက်ရှိရန် အစီအစဉ်ချခြင်းသည် မအောင်မြင်ဘဲ ဖြစ်နိုင်သည်။ မော်ဒယ်က လေ့ကျင့်စဉ်အတွင်း နှစ်မျိုးစလုံးကို မြင်ဖူးထားလျှင်ပင် ထိုသို့ ဖြစ်နိုင်သည်။ MV-JEPA ကို တစ်ချိန်တည်း ရိုက်ကူးထားသော မြင်ကွင်းများဖြင့် လေ့ကျင့်ပြီး မြင်ကွင်းတစ်ခုချင်းစီ၏ ခန့်မှန်းချက်ကို မြင်ကွင်းအားလုံးမှ မြင်ရသည့် နောက်အခြေအနေနှင့် ကိုက်ညီစေသည်။\n\nSimulation ပတ်ဝန်းကျင် သုံးခုတွင် မကိုက်ညီသော အခြေအနေများအောက်၌ အစီအစဉ်ချမှု၏ ပျမ်းမျှအောင်မြင်မှုနှုန်းမှာ မူလ LeWorldModel အတွက် 1.2% ဖြစ်ပြီး မြင်ကွင်းအချင်းချင်း ဖြတ်ကျော်ခန့်မှန်းခြင်းမပါဘဲ မြင်ကွင်းနှစ်ခုစလုံးဖြင့် လေ့ကျင့်ထားသော baseline အတွက် 0.6% ဖြစ်သည်။ MV-JEPA သည် တူညီသော ဒေတာကို သုံး၍ ထို baseline ထက် ပိုကောင်းသည်ဟု စာတမ်းရေးသားသူများက ဆိုသည်။\n\nအစီအစဉ်ချချိန်တွင် ၎င်းသည် လက်ရှိမြင်ကွင်းတစ်ခုနှင့် ပန်းတိုင်ပုံရိပ်တစ်ပုံ လိုအပ်သည်။ ၎င်းကို စက်ရုပ်များအတွက် အစီအစဉ်ချခြင်းဆိုင်ရာ လုပ်ကိုင်နေသူများအတွက် ရည်ရွယ်ထားသည်။",
+      "why": "လေ့ကျင့်ရေးဒေတာထဲသို့ ကင်မရာမြင်ကွင်းများ ပိုထည့်ရုံဖြင့် မလုံလောက်ဘဲ training loss (လေ့ကျင့်စဉ် အမှားကို တိုင်းတာသည့် တန်ဖိုး) ကလည်း မြင်ကွင်းများကို ချိတ်ဆက်ပေးရမည်ဟု ဤရလဒ်က ညွှန်ပြနေသည်။"
+     }
+    }
+   }
+  },
+  {
+   "id": "feed:1ba380494426",
+   "area": "other",
+   "en": {
+    "title": "Chip crunch expected to worsen in 2027",
+    "what": "Ars Technica reports that the chip shortage is expected to get worse in 2027, as Trump warns of a \"large-scale trade war.\"",
+    "points": [
+     "The chip shortage is expected to get worse in 2027.",
+     "Trump has warned of a \"large-scale trade war.\"",
+     "A feared Chinese crackdown on rare earths could slow global chip production."
+    ],
+    "body": "The chip crunch is expected to worsen in 2027, Ars Technica reports. The news comes as Trump warns of a \"large-scale trade war.\"\n\nOne concern is a feared Chinese crackdown on rare earths, which could slow chip production around the world.",
+    "why": "Tighter chip supply could affect hardware plans for teams that depend on it to train or run AI."
+   },
+   "models": {
+    "claude-haiku-5-5": {
+     "model_used": "claude-haiku-5-5",
+     "stop_reason": "end_turn",
+     "seconds": 6.4,
+     "usage": {
+      "input_tokens": 874,
+      "output_tokens": 1050,
+      "usd": 0.00061
+     },
+     "my": {
+      "title": "ချစ်ပ်ပြတ်လပ်မှု ၂၀၂၇ တွင် ပိုဆိုးလာမည်ဟု မျှော်လင့်",
+      "what": "Ars Technica သတင်းဌာနက ချစ်ပ်ပြတ်လပ်မှုသည် ၂၀၂၇ တွင် ပိုဆိုးလာမည်ဟု မျှော်လင့်ရကြောင်း၊ ထို့နောက် Trump က \"အကြီးစား ကုန်သွယ်စစ်ပွဲ\" ဖြစ်နိုင်ကြောင်း သတိပေးနေကြောင်း တင်ပြသည်။",
+      "points": [
+       "ချစ်ပ်ပြတ်လပ်မှုသည် ၂၀၂၇ တွင် ပိုဆိုးလာမည်ဟု မျှော်လင့်ရသည်။",
+       "Trump က \"အကြီးစား ကုန်သွယ်စစ်ပွဲ\" ဖြစ်နိုင်ကြောင်း သတိပေးထားသည်။",
+       "စိုးရိမ်ရသော တရုတ်၏ rare earths ကို ပြင်းထန်စွာ ထိန်းချုပ်မှုက ကမ္ဘာ့ချစ်ပ်ထုတ်လုပ်မှုကို နှေးကွေးစေနိုင်သည်။"
+      ],
+      "body": "ချစ်ပ်ပြတ်လပ်မှုသည် ၂၀၂၇ တွင် ပိုဆိုးလာမည်ဟု မျှော်လင့်ရကြောင်း Ars Technica က တင်ပြသည်။ ဤသတင်းသည် Trump က \"အကြီးစား ကုန်သွယ်စစ်ပွဲ\" ဖြစ်နိုင်ကြောင်း သတိပေးနေချိန်တွင် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။\n\nစိုးရိမ်ရသည့် အချက်တစ်ခုမှာ တရုတ်က rare earths ကို ပြင်းထန်စွာ ထိန်းချုပ်မည်ဟု ထင်ရခြင်း ဖြစ်ပြီး ၎င်းက ကမ္ဘာတစ်ဝှမ်းရှိ ချစ်ပ်ထုတ်လုပ်မှုကို နှေးကွေးစေနိုင်သည်။",
+      "why": "ချစ်ပ်ထောက်ပံ့မှု တင်းကျပ်လာပါက ၎င်းကို အားထားရသော AI ကို လေ့ကျင့်ရန် သို့မဟုတ် လည်ပတ်ရန် အသုံးပြုသည့် အဖွဲ့များ၏ hardware စီမံကိန်းများကို သက်ရောက်နိုင်သည်။"
+     }
+    },
+    "claude-sonnet-5-6": {
+     "model_used": "claude-sonnet-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 6.1,
+     "usage": {
+      "input_tokens": 905,
+      "output_tokens": 1092,
+      "usd": 0.01273
+     },
+     "my": {
+      "title": "ချစ်ပ်ပြတ်လပ်မှု 2027 တွင် ပိုမိုဆိုးရွားလာမည်ဟု ခန့်မှန်း",
+      "what": "Trump က \"အကြီးစား ကုန်သွယ်ရေးစစ်ပွဲ\" အတွက် သတိပေးနေချိန်တွင် ချစ်ပ်ရှားပါးမှုသည် 2027 ၌ ပိုဆိုးလာမည်ဟု ခန့်မှန်းထားကြောင်း Ars Technica က ဖော်ပြသည်။",
+      "points": [
+       "ချစ်ပ်ရှားပါးမှုသည် 2027 တွင် ပိုမိုဆိုးရွားလာမည်ဟု ခန့်မှန်းထားသည်။",
+       "Trump က \"အကြီးစား ကုန်သွယ်ရေးစစ်ပွဲ\" အတွက် သတိပေးထားသည်။",
+       "တရုတ်က rare earths (ရှားပါးမြေဒြပ်စင်များ) အပေါ် တင်းကျပ်စွာ ကန့်သတ်လာမည်ကို စိုးရိမ်နေရပြီး ယင်းသို့ဖြစ်လာပါက ကမ္ဘာ့ချစ်ပ်ထုတ်လုပ်မှုကို နှေးကွေးစေနိုင်သည်။"
+      ],
+      "body": "ချစ်ပ်ပြတ်လပ်မှုသည် 2027 တွင် ပိုမိုဆိုးရွားလာမည်ဟု ခန့်မှန်းထားကြောင်း Ars Technica က ဖော်ပြသည်။ ဤသတင်းသည် Trump က \"အကြီးစား ကုန်သွယ်ရေးစစ်ပွဲ\" အတွက် သတိပေးနေချိန်တွင် ထွက်ပေါ်လာခြင်းဖြစ်သည်။\n\nစိုးရိမ်စရာတစ်ခုမှာ တရုတ်က rare earths အပေါ် တင်းကျပ်စွာ ကန့်သတ်လာနိုင်ခြေဖြစ်ပြီး ယင်းက ကမ္ဘာတစ်ဝန်းရှိ ချစ်ပ်ထုတ်လုပ်မှုကို နှေးကွေးစေနိုင်သည်။",
+      "why": "ချစ်ပ်ထောက်ပံ့မှု ပိုမိုကျပ်တည်းလာခြင်းသည် AI ကို လေ့ကျင့်ရန် သို့မဟုတ် အသုံးပြုလည်ပတ်ရန် ချစ်ပ်များအပေါ် မှီခိုနေရသော အဖွဲ့များ၏ hardware အစီအစဉ်များကို ထိခိုက်စေနိုင်သည်။"
+     }
+    },
+    "claude-opus-5-6": {
+     "model_used": "claude-opus-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 7.2,
+     "usage": {
+      "input_tokens": 905,
+      "output_tokens": 1033,
+      "usd": 0.02428
+     },
+     "my": {
+      "title": "Chip ပြတ်လပ်မှု 2027 တွင် ပိုမိုဆိုးရွားလာဖွယ်ရှိ",
+      "what": "Trump က \"အကြီးစား ကုန်သွယ်ရေးစစ်ပွဲ\" ဖြစ်လာနိုင်ကြောင်း သတိပေးနေချိန်တွင် chip ပြတ်လပ်မှုသည် 2027 ၌ ပိုဆိုးလာမည်ဟု ခန့်မှန်းထားကြောင်း Ars Technica က ဖော်ပြသည်။",
+      "points": [
+       "Chip ပြတ်လပ်မှုသည် 2027 တွင် ပိုဆိုးလာမည်ဟု ခန့်မှန်းထားသည်။",
+       "Trump က \"အကြီးစား ကုန်သွယ်ရေးစစ်ပွဲ\" ဖြစ်လာနိုင်ကြောင်း သတိပေးထားသည်။",
+       "တရုတ်က မြေရှားသတ္တုများကို တင်းကျပ်စွာ ကန့်သတ်လာမည်ကို စိုးရိမ်နေကြပြီး ယင်းသို့ဖြစ်လာပါက ကမ္ဘာလုံးဆိုင်ရာ chip ထုတ်လုပ်မှု နှေးကွေးသွားနိုင်သည်။"
+      ],
+      "body": "Chip ပြတ်လပ်မှုသည် 2027 တွင် ပိုမိုဆိုးရွားလာမည်ဟု ခန့်မှန်းထားကြောင်း Ars Technica က ဖော်ပြသည်။ Trump က \"အကြီးစား ကုန်သွယ်ရေးစစ်ပွဲ\" ဖြစ်လာနိုင်ကြောင်း သတိပေးနေချိန်တွင် ဤသတင်း ထွက်ပေါ်လာခြင်း ဖြစ်သည်။\n\nစိုးရိမ်စရာတစ်ခုမှာ တရုတ်က မြေရှားသတ္တုများကို တင်းကျပ်စွာ ကန့်သတ်လာမည့်အရေး ဖြစ်ပြီး ယင်းက ကမ္ဘာတစ်ဝန်း chip ထုတ်လုပ်မှုကို နှေးကွေးစေနိုင်သည်။",
+      "why": "Chip ရရှိနိုင်မှု ပိုမိုကျဉ်းကျပ်လာခြင်းသည် AI ကို လေ့ကျင့်ရန် သို့မဟုတ် အသုံးပြုလည်ပတ်ရန် chip များကို အားကိုးနေရသော အဖွဲ့များ၏ hardware အစီအစဉ်များကို ထိခိုက်စေနိုင်သည်။"
+     }
+    }
+   }
+  },
+  {
+   "id": "curated:jevbot",
+   "area": "vlm",
+   "en": {
+    "title": "JevBot",
+    "what": "A robot agent that writes no text. It answers eight multiple-choice questions about the arm's next position in one pass, in about a third of a second. It worked in 100 of 120 real robot trials with no real-robot training data.",
+    "points": [
+     "JevBot is a robot agent from Maincode Research and Peking University that writes no text.",
+     "It answers eight multiple-choice questions about the arm's next position in one pass.",
+     "Each pass takes about a third of a second.",
+     "It worked in 100 of 120 real robot trials with no real-robot training data."
+    ]
+   },
+   "models": {
+    "claude-haiku-5-5": {
+     "model_used": "claude-haiku-5-5",
+     "stop_reason": "end_turn",
+     "seconds": 6.2,
+     "usage": {
+      "input_tokens": 741,
+      "output_tokens": 760,
+      "usd": 0.00045
+     },
+     "my": {
+      "title": "JevBot",
+      "what": "စာတစ်ကြောင်းမှ မရေးဘဲ လုပ်ဆောင်သော ရိုးဘော့တ် အေးဂျင့်ဖြစ်သည်။ တစ်ကြိမ်ဖြတ်သန်းမှုဖြင့် လက်ရဲ့ နောက်တစ်ခု နေရာအကြောင်း ရွေးချယ်စရာ မေးခွန်း ရှစ်ခုကို ဖြေသည်။ ခန့်မှန်းခြေ သုံးပုံတစ်စက္ကန့်အတွင်း ပြီးစီသည်။ ရိုးဘော့တ်လက်အမှန်တကယ် စမ်းသပ်မှု ၁၂၀ အနက် ၁၀၀ တွင် အောင်မြင်ခဲ့ပြီး အမှန်တကယ် ရိုးဘော့တ် လေ့ကျင့်ဒေတာ မပါဘဲ ဖြစ်သည်။",
+      "points": [
+       "JevBot သည် Maincode Research နှင့် Peking University မှ စာမရေးသော ရိုးဘော့တ် အေးဂျင့်ဖြစ်သည်။",
+       "လက်၏ နောက်တစ်ခု နေရာအကြောင်း ရွေးချယ်စရာ မေးခွန်း ရှစ်ခုကို တစ်ကြိမ်ဖြတ်သန်းမှုဖြင့် ဖြေသည်။",
+       "ဖြတ်သန်းမှုတစ်ခုစီသည် ခန့်မှန်းခြေ သုံးပုံတစ်စက္ကန့် ကြာသည်။",
+       "ရိုးဘော့တ်လက်အမှန်တကယ် စမ်းသပ်မှု ၁၂၀ အနက် ၁၀၀ တွင် အောင်မြင်ခဲ့ပြီး အမှန်တကယ် ရိုးဘော့တ် လေ့ကျင့်ဒေတာ မပါဘဲ ဖြစ်သည်။"
+      ]
+     }
+    },
+    "claude-sonnet-5-6": {
+     "model_used": "claude-sonnet-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 4.5,
+     "usage": {
+      "input_tokens": 766,
+      "output_tokens": 769,
+      "usd": 0.00922
+     },
+     "my": {
+      "title": "JevBot",
+      "what": "စာသားလုံးဝမရေးသားသည့် robot agent တစ်ခုဖြစ်သည်။ ၎င်းသည် စက်လက်တံ၏ နောက်ထပ်တည်နေရာနှင့် ပတ်သက်သည့် ရွေးချယ်စရာများပါ မေးခွန်း 8 ခုကို တစ်ကြိမ်တည်းသော pass (model ကို တစ်ခါ run ခြင်း) ဖြင့် စက္ကန့်၏ သုံးပုံတစ်ပုံခန့်အတွင်း ဖြေဆိုသည်။ စက်ရုပ်အစစ်မှရသည့် training data မပါဘဲ စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်မှု 120 ကြိမ်တွင် 100 ကြိမ် အောင်မြင်ခဲ့သည်။",
+      "points": [
+       "JevBot သည် Maincode Research နှင့် Peking University တို့က ထုတ်လုပ်ထားသည့် စာသားလုံးဝမရေးသားသော robot agent ဖြစ်သည်။",
+       "၎င်းသည် စက်လက်တံ၏ နောက်ထပ်တည်နေရာနှင့် ပတ်သက်သည့် ရွေးချယ်စရာများပါ မေးခွန်း 8 ခုကို တစ်ကြိမ်တည်းသော pass ဖြင့် ဖြေဆိုသည်။",
+       "pass တစ်ကြိမ်လျှင် စက္ကန့်၏ သုံးပုံတစ်ပုံခန့် ကြာသည်။",
+       "စက်ရုပ်အစစ်မှရသည့် training data မပါဘဲ စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်မှု 120 ကြိမ်တွင် 100 ကြိမ် အောင်မြင်ခဲ့သည်။"
+      ]
+     }
+    },
+    "claude-opus-5-6": {
+     "model_used": "claude-opus-5-6",
+     "stop_reason": "end_turn",
+     "seconds": 6.4,
+     "usage": {
+      "input_tokens": 766,
+      "output_tokens": 828,
+      "usd": 0.01962
+     },
+     "my": {
+      "title": "JevBot",
+      "what": "စာသား လုံးဝမထုတ်ပေးသည့် ရိုဘော့ agent တစ်ခုဖြစ်သည်။ စက်ရုပ်လက်တံ၏ နောက်ထပ်ရောက်ရှိမည့် အနေအထားနှင့် ပတ်သက်သော ရွေးချယ်စရာအဖြေများပါသည့် မေးခွန်း 8 ခုကို တစ်ကြိမ်တည်းဖြင့် တစ်ပြိုင်နက် ဖြေဆိုပြီး ကြာချိန်မှာ တစ်စက္ကန့်၏ သုံးပုံတစ်ပုံခန့်သာ ဖြစ်သည်။ ရိုဘော့အစစ်မှ လေ့ကျင့်ရေးဒေတာ လုံးဝမသုံးဘဲ ရိုဘော့အစစ်ဖြင့် စမ်းသပ်မှု 120 ကြိမ်တွင် 100 ကြိမ် အောင်မြင်ခဲ့သည်။",
+      "points": [
+       "JevBot သည် Maincode Research နှင့် Peking University တို့၏ ရိုဘော့ agent တစ်ခုဖြစ်ပြီး စာသား လုံးဝမထုတ်ပေးပါ။",
+       "စက်ရုပ်လက်တံ၏ နောက်ထပ်ရောက်ရှိမည့် အနေအထားနှင့် ပတ်သက်သော ရွေးချယ်စရာအဖြေများပါသည့် မေးခွန်း 8 ခုကို တစ်ကြိမ်တည်းဖြင့် တစ်ပြိုင်နက် ဖြေဆိုသည်။",
+       "တစ်ကြိမ်လျှင် တစ်စက္ကန့်၏ သုံးပုံတစ်ပုံခန့် ကြာသည်။",
+       "ရိုဘော့အစစ်မှ လေ့ကျင့်ရေးဒေတာ လုံးဝမသုံးဘဲ ရိုဘော့အစစ်ဖြင့် စမ်းသပ်မှု 120 ကြိမ်တွင် 100 ကြိမ် အောင်မြင်ခဲ့သည်။"
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "totals": {
+  "claude-haiku-5-5": {
+   "input_tokens": 4684,
+   "output_tokens": 6004,
+   "usd": 0.00347
+  },
+  "claude-sonnet-5-6": {
+   "input_tokens": 4833,
+   "output_tokens": 6752,
+   "usd": 0.07719
+  },
+  "claude-opus-5-6": {
+   "input_tokens": 4833,
+   "output_tokens": 6750,
+   "usd": 0.15434
+  }
+ }
+}
