@@ -9,7 +9,7 @@ context = 32768       # context length used for the KV-cache estimate
 timezone = "Asia/Tokyo"
 output = "docs/news.json"
 keep_days = 30
-max_items = 250
+max_items = 400
 grok_usd_per_run = 0.6 # Grok Imagine Image 2.0 spending cap per run ($0.04 an image); 0 = FLUX only
 art_per_run = 20       # generated card art per run (FLUX Schnell on Cloudflare's free tier); 0 = off
 images = true          # real images only where the licence allows reuse (open-licence arXiv figures,
@@ -28,7 +28,7 @@ effort = "low"             # low keeps cost and latency down for short summaries
 enabled = true
 limit = 40          # trending models to look at per run
 new_days = 14       # only models created in the last N days
-min_likes = 50
+min_likes = 25
 include_derivatives = false   # skip GGUF/AWQ/fine-tune copies of the same model
 
 [sources.huggingface_papers]
@@ -46,4 +46,15 @@ list = [
   { name = "Hugging Face blog", url = "https://huggingface.co/blog/feed.xml" },
   { name = "OpenAI", url = "https://openai.com/news/rss.xml" },
   { name = "NVIDIA Technical Blog", url = "https://developer.nvidia.com/blog/feed" },
+  { name = "Google DeepMind", url = "https://deepmind.google/blog/rss.xml" },
+  { name = "Google AI", url = "https://blog.google/technology/ai/rss/" },
+  { name = "Microsoft Research", url = "https://www.microsoft.com/en-us/research/feed/", limit = 4 },
+  { name = "BAIR", url = "https://bair.berkeley.edu/blog/feed.xml", limit = 4 },
+  # AI sections of news sites: industry, policy, chips, robotaxis, funding
+  { name = "TechCrunch", url = "https://techcrunch.com/category/artificial-intelligence/feed/", limit = 6 },
+  { name = "The Verge", url = "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", limit = 6 },
+  { name = "VentureBeat", url = "https://venturebeat.com/category/ai/feed/", limit = 6 },
+  { name = "The Decoder", url = "https://the-decoder.com/feed/", limit = 6 },
+  { name = "MIT Technology Review", url = "https://www.technologyreview.com/topic/artificial-intelligence/feed", limit = 4 },
+  { name = "Ars Technica", url = "https://arstechnica.com/ai/feed/", limit = 4 },
 ]

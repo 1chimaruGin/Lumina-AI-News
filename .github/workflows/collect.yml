@@ -1,7 +1,7 @@
 name: Collect news
 on:
   schedule:
-    - cron: "17 */6 * * *" # every 6 hours
+    - cron: "41 */3 * * *" # every 3 hours; GitHub can start a scheduled run late or skip it when busy
   workflow_dispatch:
     inputs:
       backfill_days:

@@ -65,7 +65,7 @@ a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple S
 
 ```mermaid
 flowchart LR
-  subgraph Action["GitHub Action (every 6 h)"]
+  subgraph Action["GitHub Action (every 3 h)"]
     A[Hugging Face<br/>trending models] --> C
     B[HF daily papers<br/>arXiv · lab RSS] --> C
     C[Collect + dedupe] --> D[GPU-fit estimate<br/>config.json → VRAM]
@@ -84,7 +84,7 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 84 tests; fixtures are real configs copied from the Hub. |
+| `tests/` | 86 tests; fixtures are real configs copied from the Hub. |
 
 ## The GPU-fit estimate
 
@@ -180,7 +180,7 @@ writes a briefing for each of those days.
 2. Settings → Pages → *Deploy from a branch* → `main` / `docs`.
 3. Optional: Settings → Secrets → Actions → add `ANTHROPIC_API_KEY` (and `HF_TOKEN` for gated
    models). Without it the Action uses rule-based summaries.
-4. The **Collect news** workflow runs every 6 hours, or start it by hand from the Actions tab.
+4. The **Collect news** workflow runs every 3 hours (GitHub sometimes starts a scheduled run late or skips one), or start it by hand from the Actions tab.
 
 ## License
 

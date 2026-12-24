@@ -59,11 +59,14 @@ def parse(xml: str, name: str, *, new_days: int, now: datetime) -> list[Item]:
 
 
 def collect(fetcher: Fetcher, feeds: list[dict], *, new_days: int = 3, now: datetime | None = None) -> list[Item]:
+    """Each feed gives at most its `limit` newest posts (default 8), so busy news sites can't crowd out the rest."""
     now = now or datetime.now(UTC)
     out: list[Item] = []
     for f in feeds:
         try:
-            out += parse(fetcher.text(f["url"]), f["name"], new_days=new_days, now=now)
+            got = parse(fetcher.text(f["url"]), f["name"], new_days=new_days, now=now)
+            got.sort(key=lambda i: i.date, reverse=True)
+            out += got[: int(f.get("limit", 8))]
         except (HttpError, ET.ParseError, KeyError) as e:
             log.warning("Feed %s failed: %s", f.get("name"), e)
     log.info("Feeds: %d", len(out))
