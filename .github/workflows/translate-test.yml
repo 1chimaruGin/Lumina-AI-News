@@ -1,0 +1,42 @@
+name: Burmese translation test
+# One-off test of Burmese translation with three Claude models on a few stories. Does not change
+# the site: results go to a workflow artifact and to the "translate-test" branch, never to main.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Story ids, separated by spaces"
+        required: true
+permissions:
+  contents: write
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "anthropic>=2.0"
+      - run: python scripts/translate_test.py $IDS
+        env:
+          IDS: ${{ inputs.ids }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: translate
+          path: translate/
+          retention-days: 7
+      - name: Put the results on the translate-test branch
+        run: |
+          mkdir -p /tmp/out && cp -r translate/. /tmp/out/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan translate-test
+          git rm -rq --cached .
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/out/. .
+          git add -A
+          git commit -qm "Burmese translation test"
+          git push -f origin translate-test
