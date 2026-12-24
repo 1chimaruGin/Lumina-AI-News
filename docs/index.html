@@ -362,7 +362,7 @@ footer a{color:var(--brand);font-weight:700}
 </form></dialog>
 
 <footer><div class="wrap cols">
-  <div><h4>About Lumina AI News</h4><p>This page updates itself. Every six hours a GitHub Action collects new models from Hugging Face, community-picked papers, arXiv and lab blogs. Summaries are <span id="gen">written from each source</span>. Last update: <span id="upd">recently</span>.</p><p><a href="https://github.com/1chimaruGin/Lumina-AI-News" rel="noopener">Source code on GitHub</a></p></div>
+  <div><h4>About Lumina AI News</h4><p>This page updates itself. Every three hours a GitHub Action collects new models from Hugging Face, community-picked papers, arXiv, lab blogs and AI news sites. Summaries are <span id="gen">written from each source</span>. Last update: <span id="upd">recently</span>.</p><p><a href="https://github.com/1chimaruGin/Lumina-AI-News" rel="noopener">Source code on GitHub</a></p></div>
   <div><h4>How the GPU check works</h4><p>Memory needed = model weights at 16, 8.5 or 4.5 bits per weight, plus the KV cache for the chosen context, plus about 1 GB for the runtime. <b>Runs</b> means it fits fully in GPU memory. <b>Tight</b> means some layers go to system RAM, so it is slower. <b>No</b> means too big even at 4-bit. Macs give the GPU about two thirds to three quarters of their memory. These are estimates.</p></div>
 </div></footer>
 
@@ -535,7 +535,7 @@ function areaBars(items){
   return Object.keys(AREAS).filter(a=>c[a]).sort((x,y)=>c[y]-c[x]).map((a,k)=>`<div class="brow" style="--a:var(--${a})"><span>${esc(AREAS[a])}</span><span class="b" style="width:${(c[a]/mx*100).toFixed(0)}%;animation-delay:${k*60}ms"></span><em>${c[a]}</em></div>`).join("");
 }
 function front(){
-  const items=[...D.items];if(!items.length)return `<p class="empty">No stories yet. The collector adds them every six hours.</p>`;
+  const items=[...D.items];if(!items.length)return `<p class="empty">No stories yet. The collector adds them every three hours.</p>`;
   const recent=iso(new Date(pd(D.today).getTime()-3*864e5)),rich=i=>good(i)&&(i.why||bodyParas(i).length||i.by==="curated");
   const rank=(a,b)=>(b.hot?1:0)-(a.hot?1:0)||(rich(b)?1:0)-(rich(a)?1:0)||b.date.localeCompare(a.date)||(b.top?1:0)-(a.top?1:0)||(b.score||0)-(a.score||0);
   const pool=items.filter(i=>i.date>=recent&&good(i)).sort(rank);

@@ -46,7 +46,6 @@ list = [
   { name = "Hugging Face blog", url = "https://huggingface.co/blog/feed.xml" },
   { name = "OpenAI", url = "https://openai.com/news/rss.xml" },
   { name = "NVIDIA Technical Blog", url = "https://developer.nvidia.com/blog/feed" },
-  { name = "Google DeepMind", url = "https://deepmind.google/blog/rss.xml" },
   { name = "Google AI", url = "https://blog.google/technology/ai/rss/" },
   { name = "Microsoft Research", url = "https://www.microsoft.com/en-us/research/feed/", limit = 4 },
   { name = "BAIR", url = "https://bair.berkeley.edu/blog/feed.xml", limit = 4 },
