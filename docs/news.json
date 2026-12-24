@@ -412,6 +412,47 @@
  ],
  "items": [
   {
+   "id": "curated:zdtaichu5-1-4b",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "ZDTaichu5.1-4B",
+   "org": "TaichuAI",
+   "src": "Hugging Face model card and Pandaily",
+   "area": "vlm",
+   "what": "An open robot VLM that reads images and video, plans long tasks and writes Python code to control robots. In its makers' own tests it comes close to GPT-6 Astra on one robot benchmark, but falls well behind on another.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-24",
+   "by": "curated"
+  },
+  {
+   "id": "curated:iris-360-dev",
+   "kind": "post",
+   "date": "2026-12-18",
+   "title": "iris-360 Dev",
+   "org": "Speridlabs",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "Turns a prompt, a few photos or both into one 360-degree panorama you can open in any 360 viewer. A stronger Pro version is only on the company's own site.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-24",
+   "by": "curated"
+  },
+  {
+   "id": "curated:muse-realtime-voice",
+   "kind": "post",
+   "date": "2026-12-17",
+   "title": "Muse Realtime Voice",
+   "org": "Meta",
+   "src": "Sam on AI and Eastern Herald",
+   "area": "omni",
+   "what": "Meta opened its speech-to-speech model to developers. It keeps a spoken chat going while another model does the longer work, with more than 200 voices in 11 languages.",
+   "pc": "cloud",
+   "seen": "2026-12-24",
+   "by": "curated"
+  },
+  {
    "id": "curated:imagining",
    "kind": "post",
    "date": "2026-12-24",
