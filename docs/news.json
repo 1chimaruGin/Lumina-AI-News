@@ -421,6 +421,33 @@
  ],
  "items": [
   {
+   "id": "curated:compass-1-weights",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Compass 1 weights",
+   "org": "OpenDriveLab",
+   "src": "OpenDriveLab's GitHub and Hugging Face pages, and the paper",
+   "area": "vlm",
+   "what": "A robot navigation model that follows spoken-style instructions with one normal camera and remembers almost two minutes of what it saw. In the makers' real-world tests it succeeded 79.4% of the time, against 17.8% for the next best. The weights and code to run it on a Unitree Go2 robot dog are now out.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:happyshrimp-2-0",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "HappyShrimp 2.0",
+   "org": "Alibaba",
+   "src": "Ifeng Tech and FreshWeights",
+   "area": "media",
+   "what": "A music model that makes songs up to 10 minutes long, copies a singing voice, and mixes ideas from up to three audio clips. You can change one lyric or part of the melody and keep the rest. It's open now in China on the web, Android and an API.",
+   "pc": "cloud",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
    "id": "curated:ling-3-3-flash",
    "kind": "post",
    "date": "2026-12-25",
