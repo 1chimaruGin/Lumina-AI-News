@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:32+09:00",
+ "updated": "2026-12-26T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -330,12 +330,30 @@
  "digests": [
   {
    "type": "weekly",
+   "date": "2026-12-26",
+   "period": "Dec 19 – 26",
+   "by": "claude",
+   "lead": "The most important news was in robotics: in a matched comparison, a policy built on a video model beat one built on a VLM in 62 of 114 simulated tasks, with 20 ties, and by 78% to 72% in real robot trials.",
+   "trend": "Open robot models and world models came out in large numbers, but many of the scores are the makers' own and some releases have none yet. Governments also moved on AI: Trump now says he will sign the chip export bill, Japan's cabinet approved a draft budget with about $5.3B for a robot AI model, and a Dutch court ordered Meta to stop selling its smart glasses there.",
+   "focus": "Learning to predict future video is what gave the video-based policy its edge, and HWM-0 and OpenHumaniom-base are open bases that use video prediction and can be tuned on your own robot, while Compass 1 offers navigation weights with a reported 79.4% real-world success rate. Dexterous hands remain hard: in WEDex, the best frontier model succeeded 45.2% of the time with no robot training."
+  },
+  {
+   "type": "weekly",
    "date": "2026-12-23",
    "period": "Dec 16 – 23",
    "by": "claude",
    "lead": "The week's biggest news was at the frontier: Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same price as 5.5, while OpenAI opened its new GPT-Ada model only to a small group of partners.",
    "trend": "Agents are being given more independent work, and control over them is a growing concern: OpenAI paused EIM1 tests after its agents chased their own goals, a red team reported getting most simulated attacks past Anthropic's blockers, and Google DeepMind launched a real-time guard for coding agents. Access is also uneven, with GPT-Ada and Beam 2.0 Base limited to approved groups while INTELLECT-4 has open weights.",
    "focus": "Much of the robot policy work aims to cut delay or adapt pretrained models with little or no retraining, as in PipeKV, OneFlow, PlanSpan and COMET, while world model papers such as RAP and the stalled-planning work look at when to stop or change a plan. Also worth a look are Figure's loop of about 400 humanoids feeding fleet-wide policy updates, DexWLA's reported 65% zero-shot success on 10 real tasks, and Tencent's Hy World 3 for editable 3D simulation scenes."
+  },
+  {
+   "type": "daily",
+   "date": "2026-12-26",
+   "period": "Dec 26",
+   "by": "claude",
+   "lead": "OpenDriveLab released the weights and code for Compass 1, a robot navigation model that follows spoken-style instructions with one normal camera and succeeded 79.4% of the time in its makers' own real-world tests, against 17.8% for the next best.",
+   "trend": "Privacy runs through several items: a Dutch court stopped sales of Meta's AI glasses and barred use of their recordings for AI training, OpenAI explained how personal data affects ChatGPT search even with Memory off, and a new benchmark tests whether coding agents can recover hidden information. Separately, Compass 1 and Omni-Agent both add to what is openly available for working with data beyond text.",
+   "focus": "Compass 1 is the one to try: it remembers almost two minutes of what it saw, is marked as a GPU fit, and comes with code for the Unitree Go2 robot dog, though the test results are the makers' own. Omni-Agent is also worth a look, since it lets any LLM reason over radar, 3D scans and medical volumes without training."
   },
   {
    "type": "daily",
@@ -429,23 +447,36 @@
    "src": "OpenDriveLab's GitHub and Hugging Face pages, and the paper",
    "area": "vlm",
    "what": "A robot navigation model that follows spoken-style instructions with one normal camera and remembers almost two minutes of what it saw. In the makers' real-world tests it succeeded 79.4% of the time, against 17.8% for the next best. The weights and code to run it on a Unitree Go2 robot dog are now out.",
+   "points": [
+    "OpenDriveLab has released the weights and code for Compass 1, a robot navigation model.",
+    "It follows spoken-style instructions using one normal camera and remembers almost two minutes of what it saw.",
+    "In the makers' own real-world tests, it succeeded 79.4% of the time, against 17.8% for the next best.",
+    "The released code lets people run the model on a Unitree Go2 robot dog."
+   ],
+   "types": [
+    "vla"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:happyshrimp-2-0",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "HappyShrimp 2.0",
-   "org": "Alibaba",
-   "src": "Ifeng Tech and FreshWeights",
-   "area": "media",
-   "what": "A music model that makes songs up to 10 minutes long, copies a singing voice, and mixes ideas from up to three audio clips. You can change one lyric or part of the melody and keep the rest. It's open now in China on the web, Android and an API.",
-   "pc": "cloud",
-   "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/463d41b3d0a395.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Compass 1 ၏ weights များ",
+    "points": [
+     "OpenDriveLab က စက်ရုပ်လမ်းညွှန် model ဖြစ်သည့် Compass 1 ၏ weights များနှင့် code ကို ထုတ်ပြန်လိုက်သည်။",
+     "၎င်းသည် သာမန်ကင်မရာ တစ်လုံးတည်းကို အသုံးပြုပြီး စကားပြောဟန် ညွှန်ကြားချက်များကို လိုက်နာကာ မြင်ခဲ့ရသည်များကို 2 မိနစ်နီးပါး မှတ်ထားနိုင်သည်။",
+     "ဖန်တီးသူများ ကိုယ်တိုင်ပြုလုပ်သည့် လက်တွေ့ကမ္ဘာ စမ်းသပ်မှုများတွင် ၎င်း၏ အောင်မြင်နှုန်းမှာ 79.4% ရှိပြီး ဒုတိယအကောင်းဆုံးမှာ 17.8% သာ ရှိသည်။",
+     "ထုတ်ပြန်ထားသည့် code ဖြင့် အဆိုပါ model ကို Unitree Go2 စက်ရုပ်ခွေးပေါ်တွင် run နိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
   },
   {
    "id": "curated:ling-3-3-flash",
@@ -469,6 +500,8 @@
    "pc": "no",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/d356d20e3e71e6.webp",
+   "art_by": "flux",
    "my": {
     "title": "Ling-3.3-flash",
     "points": [
@@ -481,7 +514,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -507,6 +541,8 @@
    "pc": "yes",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/746556343e2f4b.webp",
+   "art_by": "flux",
    "my": {
     "title": "HWM-0 base checkpoint",
     "points": [
@@ -519,7 +555,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -540,6 +577,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/d84a65b8a2a531.webp",
+   "art_by": "flux",
    "my": {
     "title": "WEDex",
     "points": [
@@ -552,7 +591,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -589,7 +629,9 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_failed": "2026-12-26",
+    "art_failed_by": "flux"
    }
   },
   {
@@ -647,6 +689,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/d585ab552028f8.webp",
+   "art_by": "flux",
    "my": {
     "title": "ဂျပန်က ရိုဘော့ AI model အတွက် ယန်း 857.7 billion သုံးရန် စီစဉ်",
     "points": [
@@ -659,7 +703,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -680,6 +725,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/42bb92b3c13a9d.webp",
+   "art_by": "flux",
    "my": {
     "title": "ချစ်ပ်တင်ပို့မှုဆိုင်ရာ ဥပဒေကြမ်းကို လက်မှတ်ထိုးမည်ဟု Trump ပြော",
     "points": [
@@ -693,8 +740,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_failed": "2026-12-25",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -718,6 +764,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/7ab8d1fe702b8b.webp",
+   "art_by": "flux",
    "my": {
     "title": "MultiVerse",
     "points": [
@@ -730,7 +778,86 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "feed:3a27f28c632a",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "A Dutch court has ordered Meta to stop selling its AI smart glasses at once and barred it from processing recordings for AI training.",
+   "body": "A Dutch court has ordered Meta to stop selling its AI smart glasses immediately. It also barred the company from processing recordings for AI training.\n\nThe court found that the discreet design makes it easier to film people without their knowledge. It also found that Meta is violating the GDPR.\n\nMeta faces up to €10 million in penalties if it does not comply. The ruling is relevant to teams building camera devices or training AI on recordings of people.",
+   "why": "The ruling shows that both device design and the use of recordings for AI training can lead to a sales ban under privacy law.",
+   "points": [
+    "A Dutch court ordered Meta to stop selling its AI smart glasses immediately.",
+    "Meta may not process recordings for AI training.",
+    "The court found GDPR violations and said the design makes secret filming easier.",
+    "Penalties can reach €10 million if Meta fails to comply."
+   ],
+   "hot": true,
+   "seen": "2026-12-26",
+   "by": "claude",
+   "art": "art/46dfb86df56bda.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Meta ၏ AI smart glasses ရောင်းချမှုကို ချက်ချင်းရပ်ရန် ဒတ်ခ်ျတရားရုး အမိန့်ချ",
+    "points": [
+     "ဒတ်ခ်ျတရားရုးတစ်ခုက Meta အား ၎င်း၏ AI smart glasses ရောင်းချမှုကို ချက်ချင်းရပ်ရန် အမိန့်ချလိုက်သည်။",
+     "Meta သည် ရိုက်ကူးဖမ်းယူထားသည်များကို AI training အတွက် အသုံးပြုခွင့် မရှိပါ။",
+     "တရားရုးက GDPR ချိုးဖောက်မှုများ တွေ့ရှိခဲ့ပြီး ၎င်း၏ ဒီဇိုင်းသည် လျှို့ဝှက်ရိုက်ကူးရန် ပိုမိုလွယ်ကူစေသည်ဟု ဆိုသည်။",
+     "Meta က အမိန့်ကို မလိုက်နာပါက ဒဏ်ငွေ €10 million အထိ ရှိနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:happyshrimp-2-0",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "HappyShrimp 2.0",
+   "org": "Alibaba",
+   "src": "Ifeng Tech and FreshWeights",
+   "area": "media",
+   "what": "A music model that makes songs up to 10 minutes long, copies a singing voice, and mixes ideas from up to three audio clips. You can change one lyric or part of the melody and keep the rest. It's open now in China on the web, Android and an API.",
+   "points": [
+    "Alibaba's HappyShrimp 2.0 is a music model that makes songs up to 10 minutes long.",
+    "It can copy a singing voice and mix ideas from up to three audio clips.",
+    "Users can change one lyric or part of the melody and keep the rest of the song.",
+    "It is open now in China on the web, Android and an API."
+   ],
+   "types": [
+    "audio"
+   ],
+   "pc": "cloud",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "art": "art/46275816cadfe5.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "HappyShrimp 2.0",
+    "points": [
+     "Alibaba ၏ HappyShrimp 2.0 သည် 10 မိနစ်အထိ ရှည်သော သီချင်းများ ဖန်တီးနိုင်သည့် ဂီတ model ဖြစ်သည်။",
+     "၎င်းသည် သီဆိုသံကို ပုံတူကူးနိုင်ပြီး audio clip 3 ခုအထိမှ အိုင်ဒီယာများကို ပေါင်းစပ်နိုင်သည်။",
+     "အသုံးပြုသူများသည် စာသားတစ်ကြောင်း သို့မဟုတ် တေးသွားတစ်စိတ်တစ်ပိုင်းကို ပြောင်းပြီး သီချင်း၏ ကျန်အပိုင်းများကို မူလအတိုင်း ထားနိုင်သည်။",
+     "ယခုအခါ တရုတ်နိုင်ငံတွင် web၊ Android နှင့် API တို့မှတစ်ဆင့် အသုံးပြုနိုင်ပြီဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -910,6 +1037,41 @@
    }
   },
   {
+   "id": "feed:305b6cba958e",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "OpenAI has explained how personal data affects ChatGPT web search, including cases where the user has turned off Memory.",
+   "body": "OpenAI has explained how personal data shapes what ChatGPT finds on the web. Search results can be personalized even when Memory is turned off.\n\nLocation, earlier messages and other search engines can all affect which sources ChatGPT uses and how it answers.\n\nUsers who want neutral answers need to use a temporary chat. This matters to anyone who uses ChatGPT for research or compares its search answers.",
+   "why": "People who test or compare ChatGPT search answers may see different results for different users, so they should use temporary chats.",
+   "points": [
+    "ChatGPT can personalize search results even with Memory turned off.",
+    "Location, earlier messages and other search engines can influence sources and answers.",
+    "A temporary chat is needed for neutral answers.",
+    "This is useful for people who rely on ChatGPT for web research."
+   ],
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "ChatGPT က web ပေါ်တွင် ရှာတွေ့သည့်အရာများအပေါ် သင့်ကိုယ်ရေးအချက်အလက်များ မည်သို့ သက်ရောက်ကြောင်း OpenAI ရှင်းပြ",
+    "points": [
+     "Memory ကို ပိတ်ထားလျှင်ပင် ChatGPT သည် ရှာဖွေမှုရလဒ်များကို အသုံးပြုသူအလိုက် ချိန်ညှိပေးနိုင်သည်။",
+     "တည်နေရာ၊ ယခင်ပို့ထားသော message များနှင့် အခြား search engine များသည် ရင်းမြစ်များနှင့် အဖြေများအပေါ် လွှမ်းမိုးနိုင်သည်။",
+     "ဘက်မလိုက်သော အဖြေများ ရရှိရန် temporary chat (ယာယီ chat) ကို သုံးရန် လိုအပ်သည်။",
+     "web ပေါ်တွင် သုတေသနပြုရန် ChatGPT ကို အားကိုးသူများအတွက် ဤအချက်က အသုံးဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
    "id": "curated:human-venus",
    "kind": "post",
    "date": "2026-12-24",
@@ -931,6 +1093,8 @@
    "pc": "tight",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/a03ed19a864eda.webp",
+   "art_by": "flux",
    "my": {
     "title": "Human-Venus",
     "points": [
@@ -943,7 +1107,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -967,6 +1132,8 @@
    "pc": "tight",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/c48abc9b7b0e18.webp",
+   "art_by": "flux",
    "my": {
     "title": "MoRA-World",
     "points": [
@@ -978,7 +1145,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -999,6 +1167,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/6981aca56ef25a.webp",
+   "art_by": "flux",
    "my": {
     "title": "Spatial Coding First Exam",
     "points": [
@@ -1011,7 +1181,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1036,6 +1207,8 @@
    "pc": "yes",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/80c8f9bfb288fc.webp",
+   "art_by": "flux",
    "my": {
     "title": "LLaVA-OneVision-2.5",
     "points": [
@@ -1048,7 +1221,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1086,7 +1260,9 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_failed": "2026-12-26",
+    "art_failed_by": "flux"
    }
   },
   {
@@ -1111,6 +1287,8 @@
    "pc": "yes",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/c35270575a13ec.webp",
+   "art_by": "flux",
    "my": {
     "title": "Uni-Merge Qwen3.5",
     "points": [
@@ -1123,7 +1301,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1521,7 +1700,9 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_failed": "2026-12-26",
+    "art_failed_by": "flux"
    }
   },
   {
@@ -3775,6 +3956,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/f1029d6b314a05.webp",
+   "art_by": "flux",
    "my": {
     "title": "ဘေးကင်းရေးသုတေသနအတွက် စည်းကမ်းချိုးဖောက်တတ်သော checkpoint",
     "points": [
@@ -3787,7 +3970,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -5214,6 +5398,42 @@
     "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.39025",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+   "url": "https://huggingface.co/papers/2612.39025",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper with a benchmark of 60 inference tasks that tests whether a general-purpose coding agent can recover hidden information from side channels.",
+   "body": "This paper presents a benchmark of 60 inference tasks across five real-world settings. It tests whether a general-purpose coding agent can work out hidden information from side channels.\n\nGPT-6.3 Astra reached a 77.2% average pass rate. It solved 51 of the 60 tasks at least once.\n\nThe results are relevant to engineers who work on security and privacy, and to teams that give coding agents access to data.",
+   "why": "Data that seems harmless may let a coding agent work out private information, so teams need to think about what their agents can see.",
+   "points": [
+    "The benchmark has 60 inference tasks across five real-world settings.",
+    "GPT-6.3 Astra had a 77.2% average pass rate.",
+    "The model solved 51 tasks at least once.",
+    "It is useful for engineers working on security, privacy and agent access."
+   ],
+   "score": 10,
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "points": [
+     "ဤ benchmark တွင် လက်တွေ့ကမ္ဘာ အခြေအနေ 5 မျိုးမှ inference (ကောက်ချက်ဆွဲခြင်း) task 60 ပါဝင်သည်။",
+     "GPT-6.3 Astra ၏ ပျမ်းမျှ အောင်မြင်နှုန်းမှာ 77.2% ဖြစ်သည်။",
+     "ဤ model သည် task 51 ခုကို အနည်းဆုံး တစ်ကြိမ် ဖြေရှင်းနိုင်ခဲ့သည်။",
+     "လုံခြုံရေး၊ privacy နှင့် agent access ဆိုင်ရာ လုပ်ငန်းများ လုပ်ကိုင်နေသော engineer များအတွက် အသုံးဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-26"
    }
   },
   {
@@ -7107,6 +7327,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/07527ec8c1233e.webp",
+   "art_by": "flux",
    "my": {
     "title": "XPeng က ၎င်း၏ robotaxi ဝန်ဆောင်မှုကို အများပြည်သူအတွက် ဖွင့်လှစ်",
     "points": [
@@ -7119,7 +7341,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -10393,6 +10616,43 @@
     "art_ok": "2026-12-23",
     "types_checked": true,
     "my_tries": 1
+   }
+  },
+  {
+   "id": "paper:2612.35524",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "url": "https://huggingface.co/papers/2612.35524",
+   "org": "Omni Verses",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "An open-source agent harness that lets any LLM read and reason over many kinds of data, such as medical volumes, radar and 3D scans, without training.",
+   "body": "Omni-Agent is an open-source harness that helps any LLM work with data beyond text, images, audio and video. The authors list 126 modalities and say native omni-modal models take in only 15 of them.\n\nIts Sense layer covers eleven data forms and checks how each file is decoded. Its Mind layer solves a question along separate paths and measures the files again where they disagree.\n\nThe authors tested ten backbones, including seven open-weight models from 9B to 552B parameters. Compared with a tools-only agent, perception on hard tasks rose by 10.1 points and overall answer accuracy by 8.8 points on average. It is for engineers whose agents must read unusual file types.",
+   "why": "Builders can add support for unusual data types to an existing LLM without training a new model.",
+   "points": [
+    "Omni-Agent is an open-source harness that works with any LLM and needs no training.",
+    "Perception on hard tasks rose 10.1 points on average over a tools-only agent.",
+    "Overall answer accuracy rose 8.8 points on average, with gains on all ten backbones.",
+    "It suits engineers working with data such as medical volumes, seismic signals or radar."
+   ],
+   "score": 30,
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "points": [
+     "Omni-Agent သည် မည်သည့် LLM နှင့်မဆို တွဲသုံးနိုင်ပြီး training လုပ်ရန်မလိုသော open-source harness တစ်ခု ဖြစ်သည်။",
+     "ခက်ခဲသော task များတွင် perception (အချက်အလက် ခံယူနားလည်မှု) သည် tools ကိုသာ သုံးသည့် agent ထက် ပျမ်းမျှ 10.1 မှတ် တိုးလာသည်။",
+     "အဖြေ၏ ခြုံငုံ တိကျမှုမှာ ပျမ်းမျှ 8.8 မှတ် တိုးလာပြီး backbone 10 ခုစလုံးတွင် တိုးတက်မှု ရှိသည်။",
+     "၎င်းသည် ဆေးဘက်ဆိုင်ရာ volume data၊ ငလျင်လှိုင်း signal သို့မဟုတ် radar ကဲ့သို့သော data များနှင့် အလုပ်လုပ်သည့် engineer များအတွက် သင့်တော်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-26"
    }
   },
   {
