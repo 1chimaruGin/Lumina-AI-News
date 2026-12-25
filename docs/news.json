@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:32+09:00",
+ "updated": "2026-12-25T20:07+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-25",
    "period": "Dec 25",
    "by": "claude",
-   "lead": "A controlled study trained two robot policies on the same data with the same action part, and the one built on a video model beat the one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
-   "trend": "Robot world models are arriving quickly as open releases and papers, but many of the best scores are the makers' own and real-world skill is still limited: the top frontier model in the WEDex two-hand test succeeded 45.2% of the time. Money and policy are moving too, with Japan planning 857.7 billion yen for a robot AI model and Trump saying he will sign the bill limiting AI chip sales to China.",
-   "focus": "In the VLA comparison, learning to predict future video made the difference, since the video-based policy fell behind without it; HWM-0's base checkpoint is a world model you can tune for your own robot and is listed as a GPU fit. MoRA-World is also worth a look, as its paper reports average real-robot success over five tasks rising from 18% to 66% after training on its data, though its GPU fit is tight."
+   "lead": "The most important item was a controlled test in which a robot policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
+   "trend": "Robot work is moving toward models that predict what happens next, with open or public releases from Horizon Robotics and X Square Robot and many papers on the same idea, though many of the reported results are the makers' own. Money and policy are moving too: Japan plans 857.7 billion yen for a robot AI model, while Trump says he will sign limits on AI chip sales to China.",
+   "focus": "HWM-0 is the practical starting point for tuning your own robot, and MoRA-World reports real-robot success rising from 18% to 66% over five tasks after training on its generated data. Limits remain clear: in WEDex the best frontier model reached 45.2% on two-handed tasks with no robot training, and the video-based policy in the controlled test fell behind the VLM-based one when it did not learn to predict future video."
   },
   {
    "type": "daily",
@@ -634,6 +634,42 @@
    }
   },
   {
+   "id": "feed:6d578a182cf6",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "MultiVerse",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "MultiVerse is a Google DeepMind benchmark that tests AI models on everyday tasks in copies of Gmail, Slack and 33 other services.",
+   "body": "Google DeepMind's MultiVerse benchmark tests 12 AI models on everyday tasks. The tasks run in replicas of Gmail, Slack and 33 other services.\n\nGPT-6 Astra leads with a success rate of about 70 percent. Nearly 30 percent of attempts fail because agents do not ask users for missing information.\n\nThe benchmark is relevant to teams building agents that act inside common work and personal apps.",
+   "why": "It points to a specific thing builders can work on: getting agents to ask the user when information is missing.",
+   "points": [
+    "Google DeepMind's benchmark tests 12 models in replicas of 35 services, including Gmail and Slack.",
+    "GPT-6 Astra leads with a success rate of about 70 percent.",
+    "Nearly 30 percent of attempts fail because agents don't ask for missing information.",
+    "It is useful for teams building agents that work across everyday apps."
+   ],
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "MultiVerse",
+    "points": [
+     "Google DeepMind ၏ benchmark သည် Gmail နှင့် Slack အပါအဝင် ဝန်ဆောင်မှု 35 ခု၏ ပုံတူများတွင် model 12 ခုကို စမ်းသပ်သည်။",
+     "GPT-6 Astra သည် အောင်မြင်မှုနှုန်း 70 ရာခိုင်နှုန်းခန့်ဖြင့် ဦးဆောင်နေသည်။",
+     "ကြိုးပမ်းမှုများ၏ 30 ရာခိုင်နှုန်းနီးပါးသည် agent များက လိုအပ်နေသော အချက်အလက်ကို မမေးသောကြောင့် မအောင်မြင်ခြင်း ဖြစ်သည်။",
+     "နေ့စဉ်သုံး app များစွာတွင် အလုပ်လုပ်နိုင်သည့် agent များ တည်ဆောက်နေသော အဖွဲ့များအတွက် အသုံးဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
    "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
    "kind": "post",
    "date": "2026-12-25",
@@ -662,6 +698,78 @@
    },
    "extra": {
     "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "feed:23b3088b2063",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Omni-CoWork",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "Alibaba researchers used Omni-CoWork to test whether AI agents can watch a meeting video and make the discussed changes to files on their own.",
+   "body": "Alibaba researchers used Omni-CoWork to test AI agents on a common office job: watch a meeting, then make the file changes that participants discussed.\n\nEven the best models failed almost every time, while humans completed most of the tasks. The researchers say agents are still a long way from being reliable enough for everyday office work.\n\nThe findings are relevant to teams building office agents that work from meeting recordings.",
+   "why": "Builders should not yet count on agents to turn meeting recordings into correct file edits without human review.",
+   "points": [
+    "Alibaba researchers tested agents on turning meeting videos into finished file edits.",
+    "Even the best models failed almost every time.",
+    "Humans completed most of the same tasks.",
+    "The results matter to teams building agents for office work."
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "Omni-CoWork",
+    "points": [
+     "Alibaba သုတေသီများသည် အစည်းအဝေးဗီဒီယိုများမှ အပြီးသတ် ဖိုင်တည်းဖြတ်မှုများအထိ လုပ်ဆောင်နိုင်ရန် agent များကို စမ်းသပ်ခဲ့သည်။",
+     "အကောင်းဆုံး model များပင် အကြိမ်တိုင်းနီးပါး မအောင်မြင်ခဲ့ပါ။",
+     "လူသားများကမူ ထိုလုပ်ငန်းအများစုကို ပြီးမြောက်အောင် လုပ်နိုင်ခဲ့သည်။",
+     "ဤရလဒ်များသည် ရုံးလုပ်ငန်းသုံး agent များ တည်ဆောက်နေသော အဖွဲ့များအတွက် အရေးပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "feed:8ff300d6f933",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Slashy Labs and EcoGPT text models for AI detection",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Slashy Labs and EcoGPT have three new models: two rewrite AI-generated text to sound human, and one tries to detect such text.",
+   "body": "Slashy Labs and EcoGPT have introduced three new models tied to AI text detection. Two rewrite AI-generated text so that it sounds like a person wrote it. The third tries to catch that kind of text.\n\nEcoGPT is working on both sides of the problem. Both companies report high success rates, but none of these have been independently confirmed.\n\nThe news is relevant to people who use or build AI text detectors.",
+   "why": "Anyone who relies on AI text detectors should know that models are being built to get past them, though the claims are unconfirmed.",
+   "points": [
+    "Slashy Labs and EcoGPT are behind three new text models.",
+    "Two models rewrite AI text to sound human, and the third tries to detect it.",
+    "The companies' reported success rates have not been independently confirmed.",
+    "The news matters to people who use or build AI text detectors."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "AI စာသား ခွဲခြားစစ်ဆေးမှုနှင့်ဆိုင်သည့် Slashy Labs နှင့် EcoGPT ၏ text model များ",
+    "points": [
+     "Text model အသစ်သုံးခု၏ နောက်ကွယ်တွင် Slashy Labs နှင့် EcoGPT တို့ ရှိသည်။",
+     "Model နှစ်ခုက AI ရေးသော စာသားကို လူရေးသကဲ့သို့ ဖြစ်အောင် ပြန်ရေးပေးပြီး တတိယ model က ၎င်းကို ဖော်ထုတ်ရန် ကြိုးစားသည်။",
+     "ကုမ္ပဏီများ ထုတ်ပြန်ထားသော အောင်မြင်မှုနှုန်းများကို သီးခြားလွတ်လပ်စွာ အတည်မပြုရသေးပါ။",
+     "ဤသတင်းသည် AI စာသား စစ်ဆေးရေးကိရိယာများကို အသုံးပြုသူ သို့မဟုတ် တည်ဆောက်သူများအတွက် အရေးပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
     "my_tries": 1
    }
   },
@@ -1584,6 +1692,49 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.41441",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "RetakeBench: Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+   "url": "https://huggingface.co/papers/2612.41441",
+   "org": "CVML Group @ Illinois",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "RetakeBench is a benchmark that tests how well video models can replay a real single-camera video along a new camera path with very different viewpoints.",
+   "body": "Camera redirection takes a source video and replays it along a new camera path. Generated videos can look plausible while ignoring the path, distorting the moving subject, or putting it in the wrong place.\n\nRetakeBench rebuilds each source video as a 4D scene and completes the moving subject. This gives a pseudo ground truth for several camera paths, with no training needed. It measures camera accuracy and a proposed object fidelity metric.\n\nThe authors tested seven models on 83 cases. They report that CLIP, FID/FVD and VBench often reward videos with clear failures. The work is for people who build or evaluate video models.",
+   "why": "Teams that rely on common video metrics may miss camera and subject errors, so they may need checks that measure these directly.",
+   "points": [
+    "RetakeBench tests camera redirection on real videos with moving subjects and extreme viewpoint changes.",
+    "It covers 83 cases and seven models.",
+    "CLIP, FID/FVD and VBench often gave good scores to flawed videos.",
+    "It is useful for people who build or evaluate video generation models."
+   ],
+   "score": 11,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.41441v1/intro_robot_iabd.png",
+    "credit": "Figure from the paper by CVML Group @ Illinois, arXiv 2612.41441",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.41441"
+   },
+   "my": {
+    "title": "RetakeBench: Video Model များသည် လှုပ်ရှားနေသော မြင်ကွင်းများကို အလွန်ကွာခြားသည့် ရှုထောင့်များမှ ပြန်ရိုက်ပေးနိုင်သလား။",
+    "points": [
+     "RetakeBench သည် လှုပ်ရှားနေသော အရာများပါသည့် ဗီဒီယိုအစစ်များတွင် ကင်မရာရှုထောင့်ကို အလွန်အမင်း ပြောင်းလဲနိုင်စွမ်းအား စမ်းသပ်သည်။",
+     "၎င်းတွင် ဖြစ်ရပ် 83 ခုနှင့် model ခုနစ်ခု ပါဝင်သည်။",
+     "CLIP, FID/FVD နှင့် VBench တို့သည် ချို့ယွင်းချက်ရှိသော ဗီဒီယိုများကို အမှတ်ကောင်း ပေးလေ့ရှိသည်။",
+     "ဗီဒီယိုဖန်တီးသည့် model များ တည်ဆောက်သူ သို့မဟုတ် အကဲဖြတ်သူများအတွက် အသုံးဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-25"
    }
@@ -4819,6 +4970,43 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.39846",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "Spatial Coding First Exam",
+   "url": "https://huggingface.co/papers/2612.39846",
+   "org": "Shanghai AI Laboratory",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "This benchmark tests whether vision-language models can rebuild real-world scenes as runnable 3D programs with real-world measurements.",
+   "body": "Spatial Coding First Exam comes from Shanghai AI Laboratory. It asks vision-language models to reconstruct real scenes as executable 3D programs in metric space.\n\nThe results show that using depth information improves geometric accuracy. It also improves transfer to downstream robotic tasks.\n\nThe benchmark is relevant to people working on spatial understanding, 3D reconstruction and robotics.",
+   "why": "It suggests that adding depth input can help when vision-language models are used for 3D scene code or robot tasks.",
+   "points": [
+    "Shanghai AI Laboratory introduced a benchmark for spatial coding by vision-language models.",
+    "Models must turn real-world scenes into executable 3D programs in metric space.",
+    "Depth-assisted reconstruction improved geometric accuracy and transfer to robotic tasks.",
+    "It is relevant to robotics and 3D reconstruction teams."
+   ],
+   "score": 10,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "Spatial Coding First Exam",
+    "points": [
+     "Shanghai AI Laboratory သည် vision-language model များ၏ spatial coding (နေရာအနေအထားကို ကုဒ်ဖြင့် ရေးဖော်ခြင်း) စွမ်းရည်အတွက် benchmark တစ်ခုကို မိတ်ဆက်ခဲ့သည်။",
+     "Model များသည် လက်တွေ့ကမ္ဘာမြင်ကွင်းများကို metric space (တကယ့်အတိုင်းအတာ) ရှိ run နိုင်သော 3D program များအဖြစ် ပြောင်းလဲရသည်။",
+     "Depth အချက်အလက် အကူအညီဖြင့် ပြန်လည်တည်ဆောက်ခြင်းက ဂျီဩမေတြီဆိုင်ရာ တိကျမှုနှင့် စက်ရုပ်လုပ်ငန်းများသို့ လွှဲပြောင်းအသုံးချနိုင်မှုကို တိုးတက်စေခဲ့သည်။",
+     "စက်ရုပ်နည်းပညာနှင့် 3D ပြန်လည်တည်ဆောက်ရေး အဖွဲ့များနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-25"
    }
@@ -11640,6 +11828,45 @@
    },
    "extra": {
     "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.32047",
+   "kind": "paper",
+   "date": "2026-12-19",
+   "title": "Human-Venus",
+   "url": "https://huggingface.co/papers/2612.32047",
+   "org": "Ant Group",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "Human-Venus is a multimodal language model from Ant Group that analyzes individual people in images and videos, including their appearance, actions and interactions.",
+   "body": "Multimodal models can describe an event in detail but struggle to give a coherent account of what each person does. Human-Venus is built to address this gap.\n\nIt follows a framework called Identity-Aware Human Understanding, which treats each person as the unit of analysis. Five linked dimensions cover appearance and state, actions over time, and interactions with people and surroundings.\n\nThe authors linked annotations from different sources into evidence chains for each person, giving over 620,000 training examples. Fine-tuning uses shared low-rank adaptation and sparse expert routing. The work is relevant to people working on video and image understanding.",
+   "why": "It shows a way to organize training data around individuals, which may help builders whose apps must track who did what in a video.",
+   "points": [
+    "Ant Group developed a multimodal model focused on understanding individual people in images and videos.",
+    "Training data includes over 620,000 examples built from person-specific evidence chains.",
+    "Its framework has five dimensions that link identity to changing appearance and behavior.",
+    "It is relevant to teams working on human-focused image and video analysis."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "score": 10,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "Human-Venus",
+    "points": [
+     "Ant Group သည် ပုံနှင့် ဗီဒီယိုများထဲရှိ လူတစ်ဦးချင်းကို နားလည်ရန် အဓိကထားသည့် multimodal model တစ်ခုကို တီထွင်ခဲ့သည်။",
+     "Training data တွင် လူတစ်ဦးချင်းဆိုင်ရာ အထောက်အထားကွင်းဆက်များမှ တည်ဆောက်ထားသော နမူနာ 620,000 ကျော် ပါဝင်သည်။",
+     "၎င်း၏ framework တွင် လူ၏ identity ကို ပြောင်းလဲနေသော အသွင်အပြင်နှင့် အပြုအမူတို့နှင့် ချိတ်ဆက်ပေးသည့် ကဏ္ဍငါးရပ် ပါရှိသည်။",
+     "လူကို အဓိကထားသည့် ပုံနှင့် ဗီဒီယို ခွဲခြမ်းစိတ်ဖြာမှု လုပ်ဆောင်နေသော အဖွဲ့များနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-25"
    }
