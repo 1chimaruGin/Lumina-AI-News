@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:07+09:00",
+ "updated": "2026-12-25T21:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-25",
    "period": "Dec 25",
    "by": "claude",
-   "lead": "The most important item was a controlled test in which a robot policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
-   "trend": "Robot work is moving toward models that predict what happens next, with open or public releases from Horizon Robotics and X Square Robot and many papers on the same idea, though many of the reported results are the makers' own. Money and policy are moving too: Japan plans 857.7 billion yen for a robot AI model, while Trump says he will sign limits on AI chip sales to China.",
-   "focus": "HWM-0 is the practical starting point for tuning your own robot, and MoRA-World reports real-robot success rising from 18% to 66% over five tasks after training on its generated data. Limits remain clear: in WEDex the best frontier model reached 45.2% on two-handed tasks with no robot training, and the video-based policy in the controlled test fell behind the VLM-based one when it did not learn to predict future video."
+   "lead": "In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
+   "trend": "Many robot releases now predict future video or scene states alongside actions, and several come with open weights, though most of the good results are the makers' own. Separately, AI agents are turning up in real attacks, with reports covering 51 US government organizations and 25 financial targets, while people still picked targets or gave orders.",
+   "focus": "Learning to predict future video is what gave the video-based policy its edge, and HWM-0 base and OpenHumaniom-base are open starting points for tuning that kind of model on your own robot, though OpenHumaniom-base has no control test score yet. WEDex shows the limits of frontier models without robot training: the best reached 45.2% success with two five-fingered hands, and removing camera calibration along with depth hurt results while removing depth alone did not."
   },
   {
    "type": "daily",
@@ -429,48 +429,33 @@
    "src": "Hugging Face model card",
    "area": "open",
    "what": "Ant Group's new open model reads text, images and video, with 1M context. Its makers say it scores 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash at the same size, and that it makes up facts less often (20.8% against 34.7% on one test).",
+   "points": [
+    "Ant Group released Ling-3.3-flash, an open model that reads text, images and video.",
+    "It has a 1M context, so it can take in long inputs.",
+    "Its makers report 41 on the Artificial Analysis Intelligence Index, against 30 for the same-size Ling-3.2-flash.",
+    "They also say it makes up facts less often, at 20.8% against 34.7% on one test."
+   ],
+   "types": [
+    "vlm"
+   ],
    "hot": true,
    "pc": "no",
    "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:openhumaniom-base",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "OpenHumaniom-base",
-   "org": "Logos Intelligence Team",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "An open base model for humanoid robots, dexterous hands and two-armed robots. It takes language, camera views and robot state, then predicts both future video and actions. You must tune it on your own robot data first, and the makers give no control test score for this base.",
-   "pc": "yes",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:xpeng-opens-its-robotaxi-service-to-the-public",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "XPeng opens its robotaxi service to the public",
-   "org": "XPeng",
-   "src": "CnEVPost",
-   "area": "vlm",
-   "what": "XPeng's robotaxis now take public riders in Guangzhou, starting with invitation codes. The car drives with cameras only, with no LiDAR or HD maps, and runs XPeng's second-generation VLA model on its own chips. The fleet size wasn't shared.",
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:ai-agents-used-in-attacks-on-51-us-government-groups",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "AI agents used in attacks on 51 US government groups",
-   "org": "SOCRadar",
-   "src": "CyberScoop",
-   "area": "agents",
-   "what": "Security firm SOCRadar found five hacking campaigns where people picked the targets and AI agents did the scanning, break-ins and notes. They touched 51 US government organizations. The firm found no evidence that a state directed them.",
-   "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "Ling-3.3-flash",
+    "points": [
+     "Ant Group က စာသား၊ ပုံနှင့် ဗီဒီယိုများကို ဖတ်နိုင်သည့် open model ဖြစ်သော Ling-3.3-flash ကို ထုတ်ပြန်လိုက်သည်။",
+     "၎င်းတွင် 1M context ပါရှိသောကြောင့် ရှည်လျားသော input များကို လက်ခံနိုင်သည်။",
+     "Artificial Analysis Intelligence Index တွင် အရွယ်အစားတူ Ling-3.2-flash က 30 ရခဲ့ပြီး ယခု model က 41 ရကြောင်း ထုတ်လုပ်သူများက ဖော်ပြသည်။",
+     "မဟုတ်မမှန်သည့် အချက်အလက်များကို လုပ်ကြံဖြေဆိုမှုလည်း နည်းသွားပြီး စမ်းသပ်မှုတစ်ခုတွင် 34.7% နှင့် ယှဉ်လျှင် 20.8% သာ ရှိကြောင်း ၎င်းတို့က ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:hwm-0-base-checkpoint",
@@ -722,6 +707,43 @@
    }
   },
   {
+   "id": "curated:openhumaniom-base",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "OpenHumaniom-base",
+   "org": "Logos Intelligence Team",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "An open base model for humanoid robots, dexterous hands and two-armed robots. It takes language, camera views and robot state, then predicts both future video and actions. You must tune it on your own robot data first, and the makers give no control test score for this base.",
+   "points": [
+    "Logos Intelligence Team has an open base model called OpenHumaniom-base for controlling robots.",
+    "It is meant for humanoid robots, dexterous hands and two-armed robots.",
+    "It takes language, camera views and robot state, then predicts future video and actions.",
+    "Users must first tune it on their own robot data, and no control test score is given."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
+   "pc": "yes",
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "OpenHumaniom-base",
+    "points": [
+     "Logos Intelligence Team တွင် စက်ရုပ်များကို ထိန်းချုပ်ရန်အတွက် OpenHumaniom-base ဟုခေါ်သော open base model တစ်ခု ရှိသည်။",
+     "၎င်းကို လူသားပုံစံစက်ရုပ်များ၊ လက်ချောင်းများဖြင့် ကျွမ်းကျင်စွာ ကိုင်တွယ်နိုင်သော စက်ရုပ်လက်များနှင့် လက်နှစ်ဖက်ပါ စက်ရုပ်များအတွက် ရည်ရွယ်ထားသည်။",
+     "၎င်းသည် ဘာသာစကား၊ ကင်မရာမြင်ကွင်းများနှင့် စက်ရုပ်၏ အခြေအနေ (state) ကို လက်ခံပြီး နောက်ဆက်ဖြစ်မည့် ဗီဒီယိုနှင့် လုပ်ဆောင်ချက်များကို ခန့်မှန်းသည်။",
+     "အသုံးပြုသူများသည် မိမိတို့၏ စက်ရုပ်ဒေတာဖြင့် ဦးစွာ tune လုပ်ရမည်ဖြစ်ပြီး ထိန်းချုပ်မှုစမ်းသပ်ချက် ရမှတ်ကို ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
    "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
    "kind": "post",
    "date": "2026-12-25",
@@ -822,6 +844,41 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "feed:c1091c55604d",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "An opinion piece in The Verge that criticizes the Nvidia board for putting Jensen Huang back in charge after he resigned.",
+   "body": "The Verge has published an opinion piece about Jensen Huang's return to the top job at Nvidia. The writer calls it a transparently bad idea and says they were surprised the board did it.\n\nAccording to the piece, Huang wanted to return. The writer says his post about being willing to come back signaled regret at resigning.\n\nThe available text is only an excerpt and cuts off before the full argument. It is for readers who follow Nvidia's leadership.",
+   "why": "Many AI teams rely on Nvidia hardware, so who leads the company may matter to them, though this is one writer's opinion.",
+   "points": [
+    "The Verge piece argues that putting Huang back in charge of Nvidia was a bad idea.",
+    "The writer says they were surprised that the board went ahead with it.",
+    "Huang had posted that he was willing to come back after resigning.",
+    "It is for readers who follow Nvidia's leadership."
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "Jensen Huang နှင့် တည်ထောင်သူ ဒဏ္ဍာရီ၏ အမှောင်ဘက်ခြမ်း",
+    "points": [
+     "Huang ကို Nvidia ၏ ခေါင်းဆောင်နေရာတွင် ပြန်ခန့်ခြင်းသည် မကောင်းသည့် အကြံဖြစ်ကြောင်း The Verge ဆောင်းပါးက စောဒကတက်ထားသည်။",
+     "ဘုတ်အဖွဲ့က ယင်းကို ဆက်လက်အကောင်အထည်ဖော်ခဲ့သည့်အတွက် အံ့သြမိကြောင်း ဆောင်းပါးရေးသူက ဆိုသည်။",
+     "Huang သည် နုတ်ထွက်ပြီးနောက် ပြန်လာရန် ဆန္ဒရှိကြောင်း post တင်ခဲ့သည်။",
+     "Nvidia ၏ ခေါင်းဆောင်ပိုင်းကို စောင့်ကြည့်နေသည့် စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1
    }
   },
@@ -1669,6 +1726,43 @@
    }
   },
   {
+   "id": "paper:2612.41450",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "org": "Natural and Artificial Intelligence Lab",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A benchmark that tests whether language-model agents can repeatedly revise their own harnesses, and whether the gains carry over to tasks they have not seen.",
+   "body": "RSIBench is a benchmark from the Natural and Artificial Intelligence Lab. It tests whether language-model agents can recursively revise their own harnesses.\n\nIt also checks whether those improvements hold up on held-out tasks. The authors find that transfer is uneven and depends on the model used.\n\nThe work is relevant to people who build or study agents that change their own setup.",
+   "why": "If you let an agent tune its own harness, this suggests you should check the gains on held-out tasks and for each model.",
+   "points": [
+    "RSIBench tests whether agents can recursively revise their own harnesses.",
+    "It measures whether the improvements carry over to held-out tasks.",
+    "Transfer was uneven and varied by model.",
+    "It is relevant to people who build or study self-improving agents."
+   ],
+   "score": 16,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "points": [
+     "RSIBench သည် agent များက ၎င်းတို့၏ ကိုယ်ပိုင် harness များကို ထပ်ခါတလဲလဲ (recursive) ပြန်လည်ပြင်ဆင်နိုင်ခြင်း ရှိ၊ မရှိ စမ်းသပ်သည်။",
+     "ထိုတိုးတက်မှုများသည် သီးသန့်ချန်ထားသော task များအထိ အကျိုးသက်ရောက်ခြင်း ရှိ၊ မရှိကို တိုင်းတာသည်။",
+     "အကျိုးသက်ရောက်မှု ကူးပြောင်းခြင်း (transfer) သည် မညီမညာဖြစ်ပြီး model အလိုက် ကွဲပြားခဲ့သည်။",
+     "မိမိကိုယ်ကို တိုးတက်အောင်လုပ်သည့် agent များကို တည်ဆောက်သူ သို့မဟုတ် လေ့လာသူများနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
    "id": "paper:2612.40964",
    "kind": "paper",
    "date": "2026-12-24",
@@ -1789,6 +1883,38 @@
     "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "curated:ai-agents-used-in-attacks-on-51-us-government-groups",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "AI agents used in attacks on 51 US government groups",
+   "org": "SOCRadar",
+   "src": "CyberScoop",
+   "area": "agents",
+   "what": "Security firm SOCRadar found five hacking campaigns where people picked the targets and AI agents did the scanning, break-ins and notes. They touched 51 US government organizations. The firm found no evidence that a state directed them.",
+   "points": [
+    "Security firm SOCRadar found five hacking campaigns that used AI agents.",
+    "The campaigns touched 51 US government organizations.",
+    "People picked the targets, while AI agents handled the scanning, break-ins and notes.",
+    "SOCRadar found no evidence that a state directed the campaigns."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "အမေရိကန် အစိုးရအဖွဲ့အစည်း 51 ခုအပေါ် တိုက်ခိုက်မှုများတွင် AI agent များ အသုံးပြုခံရ",
+    "points": [
+     "လုံခြုံရေးကုမ္ပဏီ SOCRadar က AI agent များကို အသုံးပြုထားသည့် hacking campaign ငါးခုကို တွေ့ရှိခဲ့သည်။",
+     "ထို campaign များသည် အမေရိကန် အစိုးရအဖွဲ့အစည်း 51 ခုကို ထိခိုက်ခဲ့သည်။",
+     "ပစ်မှတ်များကို လူများက ရွေးချယ်ပြီး scan ဖတ်ခြင်း၊ ဖောက်ထွင်းဝင်ရောက်ခြင်းနှင့် မှတ်စုရေးခြင်းများကို AI agent များက ဆောင်ရွက်ခဲ့သည်။",
+     "နိုင်ငံတစ်ခုခုက ထို campaign များကို ညွှန်ကြားခဲ့သည့် အထောက်အထား SOCRadar မတွေ့ရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -6933,6 +7059,39 @@
     "downloads": 6,
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:xpeng-opens-its-robotaxi-service-to-the-public",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "XPeng opens its robotaxi service to the public",
+   "org": "XPeng",
+   "src": "CnEVPost",
+   "area": "vlm",
+   "what": "XPeng's robotaxis now take public riders in Guangzhou, starting with invitation codes. The car drives with cameras only, with no LiDAR or HD maps, and runs XPeng's second-generation VLA model on its own chips. The fleet size wasn't shared.",
+   "points": [
+    "XPeng's robotaxis now take public riders in Guangzhou, starting with people who have invitation codes.",
+    "The cars drive using only cameras, without LiDAR or HD maps.",
+    "They run XPeng's second-generation VLA model on the company's own chips.",
+    "XPeng did not share the fleet size."
+   ],
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "XPeng က ၎င်း၏ robotaxi ဝန်ဆောင်မှုကို အများပြည်သူအတွက် ဖွင့်လှစ်",
+    "points": [
+     "XPeng ၏ robotaxi များသည် ယခုအခါ Guangzhou တွင် ဖိတ်ခေါ်ကုဒ် ရှိသူများမှ စတင်၍ အများပြည်သူ ခရီးသည်များကို တင်ဆောင်ပေးနေပြီ ဖြစ်သည်။",
+     "ကားများသည် LiDAR သို့မဟုတ် HD မြေပုံများ မသုံးဘဲ ကင်မရာများကိုသာ အသုံးပြု၍ မောင်းနှင်သည်။",
+     "၎င်းတို့သည် XPeng ၏ ဒုတိယမျိုးဆက် VLA model ကို ကုမ္ပဏီ၏ ကိုယ်ပိုင် chip များပေါ်တွင် run ထားသည်။",
+     "XPeng က ကားအရေအတွက်ကို ထုတ်ဖော်ပြောကြားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1
    }
   },
