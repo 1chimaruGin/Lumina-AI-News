@@ -421,6 +421,45 @@
  ],
  "items": [
   {
+   "id": "curated:uni-merge-qwen3-5",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Uni-Merge Qwen3.5",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "One open VLM made by blending 16 specialist models built on Qwen3.5, with no retraining. The 9B covers coding, math, screen reading, translation, medicine and robot spatial skills. In the makers' own tests it clearly beats plain Qwen3.5-9B on math and spatial questions, but gains little on document reading and medical images. The merging tool is public too.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:laser-blue",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Laser Blue",
+   "org": "Fortytwo",
+   "src": "SiliconANGLE and Let's Data Science",
+   "area": "frontier",
+   "what": "Several copies of DeepSeek V4.1 Flash suggest and check each next step together, and a trained decoder joins them into one answer. The company says it uses up to 90% fewer tokens per finished software task than DeepSeek alone. Its claim to beat frontier models rests on GPU code tests where only Laser Blue got extra tries.",
+   "pc": "cloud",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:unitree-g1-d-robots-try-a-car-parts-line",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Unitree G1-D robots try a car parts line",
+   "org": "Unitree",
+   "src": "The Next Web, on a South China Morning Post report",
+   "area": "vlm",
+   "what": "Unitree says its two-armed G1-D robots are working on a line at a Chinese maker of car seats and headrests. It calls this a preliminary trial, and says skills learned at one station carry over to another with a little extra data. It gave no robot count or output figures.",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
    "id": "curated:trump-says-he-will-sign-the-chip-export-bill",
    "kind": "post",
    "date": "2026-12-25",
