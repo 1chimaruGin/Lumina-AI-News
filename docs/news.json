@@ -421,6 +421,58 @@
  ],
  "items": [
   {
+   "id": "curated:ling-3-3-flash",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Ling-3.3-flash",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "Ant Group's new open model reads text, images and video, with 1M context. Its makers say it scores 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash at the same size, and that it makes up facts less often (20.8% against 34.7% on one test).",
+   "hot": true,
+   "pc": "no",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:openhumaniom-base",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "OpenHumaniom-base",
+   "org": "Logos Intelligence Team",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "An open base model for humanoid robots, dexterous hands and two-armed robots. It takes language, camera views and robot state, then predicts both future video and actions. You must tune it on your own robot data first, and the makers give no control test score for this base.",
+   "pc": "yes",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:xpeng-opens-its-robotaxi-service-to-the-public",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "XPeng opens its robotaxi service to the public",
+   "org": "XPeng",
+   "src": "CnEVPost",
+   "area": "vlm",
+   "what": "XPeng's robotaxis now take public riders in Guangzhou, starting with invitation codes. The car drives with cameras only, with no LiDAR or HD maps, and runs XPeng's second-generation VLA model on its own chips. The fleet size wasn't shared.",
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:ai-agents-used-in-attacks-on-51-us-government-groups",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "AI agents used in attacks on 51 US government groups",
+   "org": "SOCRadar",
+   "src": "CyberScoop",
+   "area": "agents",
+   "what": "Security firm SOCRadar found five hacking campaigns where people picked the targets and AI agents did the scanning, break-ins and notes. They touched 51 US government organizations. The firm found no evidence that a state directed them.",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
    "id": "curated:hwm-0-base-checkpoint",
    "kind": "post",
    "date": "2026-12-25",
