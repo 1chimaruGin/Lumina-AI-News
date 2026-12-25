@@ -421,6 +421,57 @@
  ],
  "items": [
   {
+   "id": "curated:hwm-0-base-checkpoint",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "HWM-0 base checkpoint",
+   "org": "Horizon Robotics",
+   "src": "Hugging Face model card and arXiv paper",
+   "area": "vlm",
+   "what": "Horizon Robotics put up the main checkpoint of its robot world model, the one you start from to tune your own robot. It joins a small VLM, a video model and an action part, and learned from over 100,000 hours of human, robot and simulated experience. Versions tuned for single tests came out earlier this month. The good results so far are the maker's own.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:wedex",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "WEDex",
+   "org": "Research paper",
+   "src": "arXiv paper and Hugging Face daily papers",
+   "area": "vlm",
+   "what": "A real-robot test where seven frontier models control two five-fingered hands, with no robot training. GPT-6.3 Astra came first, with 45.2% success over 33 tasks. Gemini 4 Carbon was last at 4.8%. No model could open a padlock with its key or plug in a cable. Taking away depth didn't lower success, but taking away camera calibration as well did.",
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "SoftBank reportedly pauses its AI data center listing",
+   "org": "SoftBank",
+   "src": "Investing.com and AI Weekly, on a Bloomberg report",
+   "area": "other",
+   "what": "Bloomberg reports that SoftBank put the stock listing of SB Energy on hold, as doubts grow about paying for AI data centers. SB Energy is building a huge campus in Ohio for OpenAI. The report says NVIDIA's $105B credit support is now in doubt too.",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
+   "id": "curated:tencent-closes-its-youtu-vision-lab",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Tencent closes its YouTu vision lab",
+   "org": "Tencent",
+   "src": "CTOL Digital, on Tencent's statement to Yicai",
+   "area": "other",
+   "what": "Tencent is breaking up YouTu, its AI research lab founded in 2012, and moving the teams into its cloud business. It said large AI models bring new demands for research. It gave no staff numbers and didn't say what happens to YouTu's projects.",
+   "seen": "2026-12-25",
+   "by": "curated"
+  },
+  {
    "id": "curated:world-action-models-beat-vlas-in-a-fair-test",
    "kind": "post",
    "date": "2026-12-25",
