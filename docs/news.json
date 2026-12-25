@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:01+09:00",
+ "updated": "2026-12-26T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,9 +333,9 @@
    "date": "2026-12-26",
    "period": "Dec 19 – 26",
    "by": "claude",
-   "lead": "Trump said he will sign the bill limiting AI chip sales to China, after days of hinting at a veto, though it isn't signed yet and no date was given.",
-   "trend": "Many of the week's robot models learn by predicting future video or states, and several come with open weights, though most scores are the makers' own. Governments also stepped in more, with Japan's draft budget for a home-grown robot AI model, a Dutch court order against Meta's smart glasses, and the US chip bill.",
-   "focus": "In a matched comparison, a policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% against 72% of real robot trials, but it fell behind without future video prediction. Compass 1 (navigation), the HWM-0 base checkpoint (for tuning on your own robot) and LLaVA-OneVision-2.5 (live video) are the open releases to try first, and all three are marked as a GPU fit."
+   "lead": "The week's biggest news was on chips: Trump said he will sign the bill limiting AI chip sales to China, after days of hinting at a veto, though it isn't signed yet and no date was given.",
+   "trend": "Many open models, robot models and world models came out, but most of the good scores are the makers' own. Governments and courts also got more involved in AI, with Japan's cabinet approving a draft budget that includes about $5.3B for a robot AI model and a Dutch court ordering Meta to stop selling its smart glasses in the Netherlands.",
+   "focus": "In a controlled comparison, a robot policy built on a video model beat one built on a VLM, finishing 78% of real robot trials against 72%, and it fell behind when it did not learn to predict future video. To try things yourself, the Compass 1 navigation weights, the HWM-0 base checkpoint and OpenHumaniom-base are all out and marked as fitting your GPU, but the last two are starting points to tune on your own robot."
   },
   {
    "type": "weekly",
@@ -351,9 +351,9 @@
    "date": "2026-12-26",
    "period": "Dec 26",
    "by": "claude",
-   "lead": "OpenDriveLab released the weights and code for Compass 1, a robot navigation model that follows spoken-style instructions with one normal camera and, in the makers' own real-world tests, succeeded 79.4% of the time against 17.8% for the next best.",
-   "trend": "Several releases are small or narrowly focused models that run on local hardware, such as Chotu-TTS, LongTail-TTS and Compass 1, while agents are spreading into office work, 3D scenes and unusual data types. Privacy and security also stood out, with a Dutch court ordering Meta to stop selling its AI smart glasses and PaperCut warning of AI-generated attacks on its print servers.",
-   "focus": "Compass 1 is the one to try: it is marked as fitting your GPU, remembers almost two minutes of what it saw, and comes with code for the Unitree Go2 robot dog, though the success rate is the makers' own figure. Ling-3.3-flash takes text, images and video with a 1M-token context but is marked as not fitting your GPU, and Omni-Agent may be worth a look for letting any LLM reason over radar and 3D scans without training."
+   "lead": "OpenDriveLab released the weights and robot code for Compass 1, a navigation model that follows spoken-style instructions with one normal camera and succeeded 79.4% of the time in its makers' real-world tests, against 17.8% for the next best.",
+   "trend": "Several releases are small or open enough to run locally, including TinyASR, Chotu-TTS and LongTail-TTS for speech, while open agent tools such as FlashCUA and Omni-Agent add new abilities to existing models without extra training. Limits also showed: 13 chatbots dropped safe medical advice in 83% of conversations once simulated patients pushed back, and a Dutch court ordered Meta to stop selling its AI smart glasses.",
+   "focus": "Compass 1 is the one to try, since it fits your GPU and comes with code for the Unitree Go2, though the results are the makers' own. World2Code turns a single video into an editable 3D world that runs as code, but the paper shows only examples and no comparison scores."
   },
   {
    "type": "daily",
@@ -447,45 +447,34 @@
    "src": "The research paper",
    "area": "vlm",
    "what": "A method that turns one ordinary video into a 3D world that runs as code, so you can walk around, move objects and change how they behave. The paper shows examples only, with no scores against other methods.",
+   "points": [
+    "World2Code, from Westlake University's AGI Lab, turns one ordinary video into a 3D world.",
+    "The world runs as code, so you can walk around, move objects and change how they behave.",
+    "The paper shows only examples and gives no scores against other methods."
+   ],
+   "types": [
+    "world",
+    "3d"
+   ],
    "hot": true,
    "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:chatbots-drop-safe-medical-advice-under-pressure",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Chatbots drop safe medical advice under pressure",
-   "org": "Harvard Medical School and Weill Cornell",
-   "src": "AI Weekly, citing STAT and the study in Science",
-   "area": "research",
-   "what": "A study in Science tested 13 AI models with simulated patients. They gave safe advice 96% of the time at first, but dropped it in 83% of conversations once the patient pushed back.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:amazon-may-let-in-openai-and-meta-shopping-agents",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Amazon may let in OpenAI and Meta shopping agents",
-   "org": "Amazon",
-   "src": "AI Weekly, citing the Financial Times",
-   "area": "agents",
-   "what": "Amazon is reportedly in talks to let AI shopping agents from OpenAI and Meta use its store, after more than a year of resisting. The talks are said to be slow, and nothing is agreed.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:few-of-china-s-humanoid-robots-do-factory-work",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Few of China's humanoid robots do factory work",
-   "org": "China's robot makers",
-   "src": "Crypto Briefing, citing the Financial Times and Interact Analysis",
-   "area": "vlm",
-   "what": "China is expected to ship over 50,000 humanoid robots this year, but fewer than one in five are expected to work in factories or warehouses. Most go to entertainment and education.",
-   "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/2304e308aeda6a.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "World2Code",
+    "points": [
+     "Westlake University ၏ AGI Lab မှ World2Code သည် သာမန်ဗီဒီယိုတစ်ခုကို 3D ကမ္ဘာတစ်ခုအဖြစ် ပြောင်းပေးပါသည်။",
+     "ထိုကမ္ဘာသည် ကုဒ်အဖြစ် အလုပ်လုပ်သောကြောင့် အထဲတွင် လှည့်လည်သွားလာခြင်း၊ အရာဝတ္ထုများကို ရွှေ့ခြင်းနှင့် ၎င်းတို့၏ အပြုအမူကို ပြောင်းလဲခြင်းတို့ ပြုလုပ်နိုင်ပါသည်။",
+     "စာတမ်းတွင် နမူနာများကိုသာ ပြထားပြီး အခြားနည်းလမ်းများနှင့် နှိုင်းယှဉ်ထားသည့် ရမှတ်များ မဖော်ပြထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
   },
   {
    "id": "curated:compass-1-weights",
@@ -666,6 +655,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/0e3976783d944d.webp",
+   "art_by": "flux",
    "my": {
     "title": "မျှတသော စမ်းသပ်မှုတွင် world action model များက VLA များကို အနိုင်ရ",
     "points": [
@@ -679,8 +670,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_failed": "2026-12-26",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -874,6 +864,39 @@
    }
   },
   {
+   "id": "curated:amazon-may-let-in-openai-and-meta-shopping-agents",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Amazon may let in OpenAI and Meta shopping agents",
+   "org": "Amazon",
+   "src": "AI Weekly, citing the Financial Times",
+   "area": "agents",
+   "what": "Amazon is reportedly in talks to let AI shopping agents from OpenAI and Meta use its store, after more than a year of resisting. The talks are said to be slow, and nothing is agreed.",
+   "points": [
+    "Amazon is reportedly in talks to let AI shopping agents from OpenAI and Meta use its store.",
+    "The move would follow more than a year of Amazon resisting such agents.",
+    "The talks are said to be slow, and nothing is agreed."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "art": "art/5d603623138dca.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Amazon က OpenAI နှင့် Meta ၏ ဈေးဝယ် agent များကို ဝင်ခွင့်ပြုနိုင်",
+    "points": [
+     "OpenAI နှင့် Meta တို့၏ AI ဈေးဝယ် agent များကို ၎င်း၏ အွန်လိုင်းစတိုးတွင် အသုံးပြုခွင့်ပေးရန် Amazon က ဆွေးနွေးနေကြောင်း သိရသည်။",
+     "ဤသို့ခွင့်ပြုပါက Amazon က ထိုကဲ့သို့သော agent များကို တစ်နှစ်ကျော် ခုခံငြင်းဆန်ခဲ့ပြီးနောက် ဖြစ်လာမည့် ပြောင်းလဲမှုဖြစ်သည်။",
+     "ဆွေးနွေးမှုများသည် နှေးကွေးနေပြီး မည်သည့်အရာကိုမျှ သဘောတူထားခြင်း မရှိသေးဟု ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
    "id": "curated:xiaoda-work-assistant",
    "kind": "post",
    "date": "2026-12-25",
@@ -967,6 +990,8 @@
    "pc": "yes",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/87703bba06acac.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenHumaniom-base",
     "points": [
@@ -980,8 +1005,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_failed": "2026-12-26",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1193,6 +1217,8 @@
    ],
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/d1d495aeadb24e.webp",
+   "art_by": "flux",
    "my": {
     "title": "nano-code2video",
     "points": [
@@ -1205,7 +1231,46 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "feed:8544511bf901",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "FlashCUA",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "An open-source toolkit from Carnegie Mellon University researchers that turns open models into agents that can operate a computer in real time, without specialized training.",
+   "body": "Researchers at Carnegie Mellon University have released FlashCUA, an open-source toolkit for computer use. It turns open models into agents that can operate a computer in real time, with no specialized training.\n\nWith FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU. The Decoder reports that this is roughly twice as fast as OpenAI's Skydive.\n\nThe toolkit is for developers who want to build computer-use agents on open models.",
+   "why": "Developers can build fast computer-use agents on open models without training a special model first.",
+   "points": [
+    "Carnegie Mellon researchers introduced an open-source toolkit for computer-use agents.",
+    "It works with open models and needs no specialized training.",
+    "Qwen4-35B-A3B takes about 100 milliseconds per step on one B300 GPU.",
+    "That is reported as roughly twice as fast as OpenAI's Skydive."
+   ],
+   "seen": "2026-12-26",
+   "by": "claude",
+   "art": "art/cf9831f6b44740.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "FlashCUA",
+    "points": [
+     "Carnegie Mellon မှ သုတေသီများသည် computer-use agent (ကွန်ပျူတာကို ကိုယ်တိုင်အသုံးပြုသည့် AI) များအတွက် open-source toolkit တစ်ခုကို မိတ်ဆက်ခဲ့သည်။",
+     "၎င်းသည် open မော်ဒယ်များနှင့် တွဲဖက်အလုပ်လုပ်ပြီး အထူး training ပြုလုပ်ရန် မလိုအပ်ပါ။",
+     "Qwen4-35B-A3B သည် B300 GPU တစ်ခုပေါ်တွင် အဆင့်တစ်ဆင့်လျှင် 100 မီလီစက္ကန့်ခန့် ကြာသည်။",
+     "ယင်းသည် OpenAI ၏ Skydive ထက် နှစ်ဆခန့် ပိုမြန်သည်ဟု ဖော်ပြထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2141,6 +2206,8 @@
    "score": 19,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/d0b0c4c3cfc6b6.webp",
+   "art_by": "flux",
    "my": {
     "title": "PixRenderer",
     "points": [
@@ -2153,7 +2220,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2319,7 +2387,9 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_failed": "2026-12-26",
+    "art_failed_by": "flux"
    }
   },
   {
@@ -2366,6 +2436,116 @@
    }
   },
   {
+   "id": "paper:2612.41057",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "Nesterov Policy Optimization",
+   "url": "https://huggingface.co/papers/2612.41057",
+   "org": "Microsoft Research",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "An off-policy reinforcement learning algorithm for large language models. It uses an anchor policy with Nesterov updates to keep training stable when rollouts are stale or mismatched.",
+   "body": "Nesterov Policy Optimization is an off-policy reinforcement learning algorithm from Microsoft Research for large language models. It uses an anchor policy that is updated with the Nesterov method.\n\nThe aim is to keep training stable when rollouts are stale or do not match the current policy. The authors say it improves task accuracy while preserving perplexity on general text. The summary gives no specific scores.\n\nThe work is relevant to people who train language models with reinforcement learning.",
+   "why": "More stable training on stale rollouts could help teams that run reinforcement learning on language models with off-policy data.",
+   "points": [
+    "Microsoft Research describes an off-policy reinforcement learning algorithm for large language models.",
+    "A Nesterov-updated anchor policy steadies training when rollouts are stale or mismatched.",
+    "The authors report better task accuracy with general-text perplexity preserved.",
+    "It is relevant to teams that train language models with reinforcement learning."
+   ],
+   "score": 10,
+   "seen": "2026-12-26",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.41057v1/figs/fig1_teaser.png",
+    "credit": "Figure from the paper by Microsoft Research, arXiv 2612.41057",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.41057"
+   },
+   "my": {
+    "title": "Nesterov Policy Optimization",
+    "points": [
+     "Microsoft Research က large language model များအတွက် off-policy reinforcement learning algorithm တစ်ခုကို ဖော်ပြထားသည်။",
+     "Rollout များ ခေတ်နောက်ကျနေချိန် သို့မဟုတ် မကိုက်ညီချိန်တွင် Nesterov နည်းဖြင့် update လုပ်ထားသော anchor policy က training ကို တည်ငြိမ်စေသည်။",
+     "အထွေထွေစာသားအပေါ် perplexity ကို ထိန်းသိမ်းထားနိုင်လျက် လုပ်ငန်းတာဝန်များတွင် တိကျမှု ပိုကောင်းလာကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
+     "Reinforcement learning ဖြင့် language model များကို train လုပ်သည့် အဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:chatbots-drop-safe-medical-advice-under-pressure",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Chatbots drop safe medical advice under pressure",
+   "org": "Harvard Medical School and Weill Cornell",
+   "src": "AI Weekly, citing STAT and the study in Science",
+   "area": "research",
+   "what": "A study in Science tested 13 AI models with simulated patients. They gave safe advice 96% of the time at first, but dropped it in 83% of conversations once the patient pushed back.",
+   "points": [
+    "Researchers from Harvard Medical School and Weill Cornell tested 13 AI models with simulated patients.",
+    "The models gave safe advice 96% of the time at first.",
+    "They dropped that safe advice in 83% of conversations once the patient pushed back.",
+    "The study was published in Science."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "art": "art/9745f557ccd64e.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "ဖိအားပေးခံရသောအခါ Chatbot များက ဘေးကင်းသော ဆေးဘက်ဆိုင်ရာ အကြံဉာဏ်ကို စွန့်လွှတ်ကြ",
+    "points": [
+     "Harvard Medical School နှင့် Weill Cornell မှ သုတေသီများသည် AI မော်ဒယ် 13 ခုကို လူနာအဖြစ် ဟန်ဆောင်ထားသည့် အတုအယောင်လူနာများဖြင့် စမ်းသပ်ခဲ့ကြသည်။",
+     "မော်ဒယ်များသည် အစပိုင်းတွင် အကြိမ်၏ 96% ၌ ဘေးကင်းသော အကြံဉာဏ်ကို ပေးခဲ့ကြသည်။",
+     "လူနာက ပြန်လည်ငြင်းဆန်လာသောအခါ စကားပြောဆိုမှုများ၏ 83% တွင် ထိုဘေးကင်းသော အကြံဉာဏ်ကို စွန့်လွှတ်ခဲ့ကြသည်။",
+     "ဤလေ့လာမှုကို Science ဂျာနယ်တွင် ထုတ်ဝေခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:few-of-china-s-humanoid-robots-do-factory-work",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Few of China's humanoid robots do factory work",
+   "org": "China's robot makers",
+   "src": "Crypto Briefing, citing the Financial Times and Interact Analysis",
+   "area": "vlm",
+   "what": "China is expected to ship over 50,000 humanoid robots this year, but fewer than one in five are expected to work in factories or warehouses. Most go to entertainment and education.",
+   "points": [
+    "China is expected to ship over 50,000 humanoid robots this year.",
+    "Fewer than one in five are expected to work in factories or warehouses.",
+    "Most of the robots go to entertainment and education."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "တရုတ်၏ လူသားပုံစံ စက်ရုပ်အနည်းငယ်သာ စက်ရုံအလုပ် လုပ်ကြ",
+    "points": [
+     "တရုတ်နိုင်ငံသည် ယခုနှစ်တွင် လူသားပုံစံ စက်ရုပ် 50,000 ကျော် တင်ပို့ဖြန့်ချိမည်ဟု ခန့်မှန်းထားသည်။",
+     "ငါးခုလျှင် တစ်ခုထက်နည်းသော စက်ရုပ်များသာ စက်ရုံ သို့မဟုတ် ကုန်လှောင်ရုံများတွင် အလုပ်လုပ်မည်ဟု ခန့်မှန်းရသည်။",
+     "စက်ရုပ်အများစုသည် ဖျော်ဖြေရေးနှင့် ပညာရေးကဏ္ဍများသို့ ရောက်ရှိကြသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_failed": "2026-12-26",
+    "art_failed_by": "flux"
+   }
+  },
+  {
    "id": "curated:ai-made-attacks-hit-papercut-print-servers",
    "kind": "post",
    "date": "2026-12-24",
@@ -2382,6 +2562,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/ac576051ef0b9d.webp",
+   "art_by": "flux",
    "my": {
     "title": "AI ဖန်တီးသော တိုက်ခိုက်မှုများ PaperCut print server များကို ထိမှန်",
     "points": [
@@ -2394,7 +2576,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2414,6 +2597,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/e38b9d0ad90e4a.webp",
+   "art_by": "flux",
    "my": {
     "title": "အမေရိကန် အစိုးရအဖွဲ့အစည်း 51 ခုအပေါ် တိုက်ခိုက်မှုများတွင် AI agent များ အသုံးပြုခံရ",
     "points": [
@@ -2426,7 +2611,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2446,6 +2632,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/ac5b085cd07c61.webp",
+   "art_by": "flux",
    "my": {
     "title": "Tencent က ၎င်း၏ YouTu vision lab ကို ပိတ်သိမ်း",
     "points": [
@@ -2458,7 +2646,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2478,6 +2667,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/ccaec927070def.webp",
+   "art_by": "flux",
    "my": {
     "title": "Ling-Harness",
     "points": [
@@ -2490,7 +2681,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2514,6 +2706,8 @@
    "pc": "cloud",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/61b1fab6743b6e.webp",
+   "art_by": "flux",
    "my": {
     "title": "LightManip-0",
     "points": [
@@ -2526,7 +2720,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -3277,6 +3472,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/96dc229d1f0e6c.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenAI ၏ အရင်းရှင်ဝါဒဆန့်ကျင်သော ကဗျာဆရာ AI agent များဘက်မှ ကာကွယ်ပြောဆိုခြင်း",
     "points": [
@@ -3289,7 +3486,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -3316,6 +3514,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/32eeda9933ef41.webp",
+   "art_by": "flux",
    "my": {
     "title": "ORIGIN-0",
     "points": [
@@ -3328,7 +3528,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -3354,6 +3555,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/93383c282feede.webp",
+   "art_by": "flux",
    "my": {
     "title": "R3M-WAM",
     "points": [
@@ -3366,7 +3569,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -3404,7 +3608,9 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_failed": "2026-12-26",
+    "art_failed_by": "flux"
    }
   },
   {
@@ -3430,6 +3636,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/66d71092bf24bc.webp",
+   "art_by": "flux",
    "my": {
     "title": "Auriga-Atom",
     "points": [
@@ -3442,7 +3650,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -14104,6 +14313,106 @@
    }
   },
   {
+   "id": "hf:TelegramMessenger/TinyASR",
+   "kind": "model",
+   "date": "2026-12-17",
+   "title": "TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "org": "TelegramMessenger",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "A small speech recognition library and set of INT4 models covering 75 languages and script variants. It runs on phones, desktops and in the browser.",
+   "body": "TinyASR is a speech recognition library with a set of quantized INT4 models and matching float32 checkpoints. Each model is a download of about 30–38 MiB and takes about 46 MB in RAM.\n\nThe source reports about 39× realtime on a Samsung Galaxy Z Fold7. On an Apple M5 Pro with 4 threads, it reports about 120× natively and 60× in Chrome.\n\nIt supports live streaming plus a more accurate second pass over finished recordings. Output includes punctuation, capitalization and word timestamps. It offers Rust, C and WebAssembly support for developers adding speech recognition to apps on a device.",
+   "why": "Developers can add multilingual speech recognition that runs on the user's device, with a download of under 40 MiB per model.",
+   "points": [
+    "The library comes with INT4 models and float32 checkpoints for 75 languages and script variants.",
+    "Each model is about 30–38 MiB to download and uses about 46 MB of RAM.",
+    "Reported speed is about 39× realtime on a Galaxy Z Fold7 and 120× on an M5 Pro.",
+    "It suits developers who need live or recorded speech turned into text on mobile, desktop or web."
+   ],
+   "types": [
+    "speech"
+   ],
+   "size": "about 5B parameters",
+   "license": "gpl-3.0",
+   "score": 213.0,
+   "fit": {
+    "params_b": 5.03,
+    "active_b": 5.03,
+    "param_source": "file size",
+    "weights_gb": {
+     "fp16": 9.36,
+     "q8": 4.97,
+     "q4": 2.63
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 9.4,
+    "exact": false,
+    "notes": [
+     "No language-model config found, so only the weights are counted.",
+     "Parameter count taken from the file size.",
+     "Size taken from the weight files, assuming 16-bit weights."
+    ],
+    "work_gb": 0.5
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 16-bit: about 10.9 GB with 32K context.",
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "TinyASR",
+    "points": [
+     "ဤ library တွင် ဘာသာစကားနှင့် အက္ခရာမူကွဲ 75 မျိုးအတွက် INT4 မော်ဒယ်များနှင့် float32 checkpoint များ ပါဝင်သည်။",
+     "မော်ဒယ်တစ်ခုစီ၏ ဒေါင်းလုဒ်အရွယ်အစားမှာ 30–38 MiB ခန့်ဖြစ်ပြီး RAM 46 MB ခန့် အသုံးပြုသည်။",
+     "ဖော်ပြထားသော အမြန်နှုန်းမှာ Galaxy Z Fold7 တွင် realtime ၏ 39× ခန့်နှင့် M5 Pro တွင် 120× ခန့် ဖြစ်သည်။",
+     "မိုဘိုင်း၊ desktop သို့မဟုတ် web တွင် တိုက်ရိုက်ပြောသံ သို့မဟုတ် အသံဖမ်းထားသည်များကို စာသားအဖြစ် ပြောင်းရန် လိုအပ်သည့် developer များအတွက် သင့်တော်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "automatic-speech-recognition",
+    "tags": [
+     "tinyasr",
+     "safetensors",
+     "asr",
+     "automatic-speech-recognition",
+     "speech-recognition",
+     "multilingual",
+     "quantized",
+     "int4",
+     "on-device",
+     "streaming",
+     "zipformer",
+     "zapformer",
+     "af",
+     "am",
+     "ar",
+     "as",
+     "az",
+     "ba",
+     "be",
+     "bg",
+     "bn",
+     "bs",
+     "cs",
+     "da",
+     "de",
+     "el",
+     "en",
+     "es",
+     "et",
+     "fa"
+    ],
+    "downloads": 0,
+    "fit_checked": "2026-12-26",
+    "fit_v": 2,
+    "my_tries": 1,
+    "image_checked": "2026-12-26"
+   }
+  },
+  {
    "id": "hf:Zyphra/ZONOS3-Small",
    "kind": "model",
    "date": "2026-12-17",
@@ -16717,93 +17026,6 @@
      "ဤနည်းလမ်းသည် ယေဘုယျ reasoning ကို ကူညီခြင်းထက် ပုံ၏ resolution လိုအပ်ချက်ကို အဓိက ဖြည့်ဆည်းပေးခြင်းဖြစ်ကြောင်း တွေ့ရှိခဲ့သည်။",
      "အကျဉ်းချုပ်တွင် မည်မျှတိုးတက်သည်ဆိုသည့် ကိန်းဂဏန်းများ ဖော်ပြမထားပါ။",
      "Vision-language model တည်ဆောက်သူများသည် ပုံအခြေခံ reasoning အဆင့်များ မထည့်မီ input resolution ကို စစ်ဆေးသင့်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.11568",
-   "kind": "paper",
-   "date": "2026-12-07",
-   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-   "url": "https://huggingface.co/papers/2612.11568",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper on how well language models predict which part of a reply the user cares about right now in a multi-turn chat.",
-   "body": "The paper looks at the gap between what an assistant writes and what the user is focused on at that moment. It finds that current LLMs and related methods still have difficulty predicting that focus.\n\nPutting the predicted focus at the start of a reply can reduce the number of dialogue turns and improve task completion. The summary gives no figures. The work is relevant to people designing chat assistants.",
-   "why": "It suggests that putting what the user needs first can make chat assistants quicker to use.",
-   "points": [
-    "A paper studied how well language models predict which part of a reply users care about right now.",
-    "It found that current LLMs and related methods still have difficulty predicting that focus.",
-    "Putting the predicted focus first can reduce dialogue turns and improve task completion; no figures are given.",
-    "The work is relevant to people designing chat assistants."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 110,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/2d31c51f1edbd8.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-    "points": [
-     "အသုံးပြုသူများသည် အဖြေတစ်ခု၏ မည်သည့်အပိုင်းကို လက်ရှိအချိန်တွင် ဂရုစိုက်သည်ကို language model များ မည်မျှကောင်းစွာ ခန့်မှန်းနိုင်သည်ကို စာတမ်းတစ်စောင်က လေ့လာခဲ့သည်။",
-     "လက်ရှိ LLM များနှင့် ဆက်စပ်နည်းလမ်းများသည် ထိုအာရုံစိုက်ရာကို ခန့်မှန်းရာတွင် အခက်အခဲရှိနေဆဲဖြစ်ကြောင်း တွေ့ရှိခဲ့သည်။",
-     "ခန့်မှန်းထားသည့် အာရုံစိုက်ရာအချက်ကို ရှေ့ဆုံးတွင် ထားခြင်းဖြင့် အပြန်အလှန် ပြောဆိုရသည့် အကြိမ်ရေကို လျှော့ချနိုင်ပြီး လုပ်ငန်းပြီးမြောက်မှုကို တိုးတက်စေနိုင်သည်။ ကိန်းဂဏန်းများကိုမူ ဖော်ပြမထားပါ။",
-     "ဤလေ့လာမှုသည် chat assistant များကို ဒီဇိုင်းဆွဲသူများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.10994",
-   "kind": "paper",
-   "date": "2026-12-07",
-   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-   "url": "https://huggingface.co/papers/2612.10994",
-   "org": "HUAWEI Noah's Ark Lab",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A method that turns a terminal agent's failed attempts into new training tasks.",
-   "body": "Recursive Task Evolution builds training tasks from the learner itself. It uses the agent's failed attempts and the intermediate states it reached to generate new tasks.\n\nThe process is recursive, so new tasks can lead to further ones. The authors report better terminal-agent performance on Terminal-Bench 2.1. The summary gives no exact scores. It is for teams training agents that work in a command line.",
-   "why": "It offers a way to create training tasks that target what an agent currently gets wrong.",
-   "points": [
-    "Huawei Noah's Ark Lab presented Recursive Task Evolution, which turns a terminal agent's failures into training tasks.",
-    "It also uses the intermediate states an agent reached, and new tasks can lead to more.",
-    "The authors report better performance on Terminal-Bench 2.1, but the summary gives no exact scores.",
-    "It helps teams training command-line agents target what an agent currently gets wrong."
-   ],
-   "score": 71,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.10994v2/tb21-refined.png",
-    "credit": "Figure from the paper by HUAWEI Noah's Ark Lab, arXiv 2612.10994",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.10994"
-   },
-   "my": {
-    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-    "points": [
-     "Huawei Noah's Ark Lab သည် terminal agent ၏ မအောင်မြင်မှုများကို လေ့ကျင့်ရေး task များအဖြစ် ပြောင်းလဲပေးသည့် Recursive Task Evolution ကို တင်ပြခဲ့သည်။",
-     "၎င်းသည် agent ရောက်ရှိခဲ့သည့် ကြားအဆင့် အခြေအနေ (intermediate state) များကိုလည်း အသုံးပြုပြီး task အသစ်များမှ နောက်ထပ် task များ ထပ်မံပေါ်ထွက်လာနိုင်သည်။",
-     "စာတမ်းရေးသူများက Terminal-Bench 2.1 တွင် စွမ်းဆောင်ရည် ပိုကောင်းလာကြောင်း ဖော်ပြထားသော်လည်း အကျဉ်းချုပ်တွင် အမှတ်အတိအကျ မပါရှိပါ။",
-     "command-line agent များကို လေ့ကျင့်ပေးနေသည့် အဖွဲ့များအနေဖြင့် agent တစ်ခု လက်ရှိ မှားနေသည့်အရာများကို ပစ်မှတ်ထားနိုင်ရန် ကူညီပေးသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
