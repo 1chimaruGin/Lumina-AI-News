@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:32+09:00",
+ "updated": "2026-12-25T18:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-25",
    "period": "Dec 25",
    "by": "claude",
-   "lead": "In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
-   "trend": "Many of the day's robot papers have policies predict what happens next, as video, 3D change or latent states, before or while choosing actions. Many of the strongest results across the feed come from the makers' own tests, and several robot releases give no real-robot results or no scores yet.",
-   "focus": "The fair test credits learning to predict future video for the gain, since the video-based policy fell behind without it; MoRA-World also reports average real-robot success rising from 18% to 66% over five tasks after training on its generated data. For open VLMs marked as fitting your GPU, look at LLaVA-OneVision-2.5 for live video and pointing for robots, and SenseNova Decision 4B for fast answer picking, boxes and event times."
+   "lead": "A controlled study trained two robot policies on the same data with the same action part, and the one built on a video model beat the one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
+   "trend": "Robot world models are arriving quickly as open releases and papers, but many of the best scores are the makers' own and real-world skill is still limited: the top frontier model in the WEDex two-hand test succeeded 45.2% of the time. Money and policy are moving too, with Japan planning 857.7 billion yen for a robot AI model and Trump saying he will sign the bill limiting AI chip sales to China.",
+   "focus": "In the VLA comparison, learning to predict future video made the difference, since the video-based policy fell behind without it; HWM-0's base checkpoint is a world model you can tune for your own robot and is listed as a GPU fit. MoRA-World is also worth a look, as its paper reports average real-robot success over five tasks rising from 18% to 66% after training on its data, though its GPU fit is tight."
   },
   {
    "type": "daily",
@@ -429,10 +429,34 @@
    "src": "Hugging Face model card and arXiv paper",
    "area": "vlm",
    "what": "Horizon Robotics put up the main checkpoint of its robot world model, the one you start from to tune your own robot. It joins a small VLM, a video model and an action part, and learned from over 100,000 hours of human, robot and simulated experience. Versions tuned for single tests came out earlier this month. The good results so far are the maker's own.",
+   "points": [
+    "Horizon Robotics released the main checkpoint of its robot world model, HWM-0.",
+    "It combines a small VLM, a video model and an action part.",
+    "The model learned from over 100,000 hours of human, robot and simulated experience.",
+    "It is for people tuning their own robots, though good results so far are the maker's own."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "HWM-0 base checkpoint",
+    "points": [
+     "Horizon Robotics က ၎င်း၏ robot world model ဖြစ်သော HWM-0 ၏ အဓိက checkpoint ကို ထုတ်ပြန်လိုက်သည်။",
+     "ယင်းတွင် VLM အသေးစားတစ်ခု၊ video model တစ်ခုနှင့် action အပိုင်းတစ်ခုတို့ကို ပေါင်းစပ်ထားသည်။",
+     "ဤ model သည် လူ၊ စက်ရုပ်နှင့် simulation အတွေ့အကြုံ နာရီပေါင်း 100,000 ကျော်မှ သင်ယူထားသည်။",
+     "မိမိတို့၏ စက်ရုပ်များကို tune လုပ်မည့်သူများအတွက် ဖြစ်သော်လည်း ယခုအထိ ကောင်းမွန်သည့် ရလဒ်များမှာ ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်ရလဒ်များသာ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:wedex",
@@ -443,33 +467,29 @@
    "src": "arXiv paper and Hugging Face daily papers",
    "area": "vlm",
    "what": "A real-robot test where seven frontier models control two five-fingered hands, with no robot training. GPT-6.3 Astra came first, with 45.2% success over 33 tasks. Gemini 4 Carbon was last at 4.8%. No model could open a padlock with its key or plug in a cable. Taking away depth didn't lower success, but taking away camera calibration as well did.",
+   "points": [
+    "WEDex tests seven frontier models controlling two real five-fingered hands, with no robot training.",
+    "GPT-6.3 Astra came first with 45.2% success over 33 tasks, while Gemini 4 Carbon scored 4.8%.",
+    "No model could open a padlock with its key or plug in a cable.",
+    "Removing depth alone didn't lower success, but removing camera calibration as well did."
+   ],
    "hot": true,
    "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "SoftBank reportedly pauses its AI data center listing",
-   "org": "SoftBank",
-   "src": "Investing.com and AI Weekly, on a Bloomberg report",
-   "area": "other",
-   "what": "Bloomberg reports that SoftBank put the stock listing of SB Energy on hold, as doubts grow about paying for AI data centers. SB Energy is building a huge campus in Ohio for OpenAI. The report says NVIDIA's $105B credit support is now in doubt too.",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:tencent-closes-its-youtu-vision-lab",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Tencent closes its YouTu vision lab",
-   "org": "Tencent",
-   "src": "CTOL Digital, on Tencent's statement to Yicai",
-   "area": "other",
-   "what": "Tencent is breaking up YouTu, its AI research lab founded in 2012, and moving the teams into its cloud business. It said large AI models bring new demands for research. It gave no staff numbers and didn't say what happens to YouTu's projects.",
-   "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "WEDex",
+    "points": [
+     "WEDex သည် ထိပ်တန်း frontier model ခုနစ်ခုက စက်ရုပ်ဆိုင်ရာ training မရှိဘဲ လက်ငါးချောင်းပါ လက်အစစ်နှစ်ဖက်ကို ထိန်းချုပ်ပုံအား စမ်းသပ်သည်။",
+     "GPT-6.3 Astra က task 33 ခုတွင် အောင်မြင်နှုန်း 45.2% ဖြင့် ပထမရခဲ့ပြီး Gemini 4 Carbon မှာမူ 4.8% သာ ရခဲ့သည်။",
+     "မည်သည့် model မျှ သော့ခလောက်ကို ၎င်း၏သော့ဖြင့် မဖွင့်နိုင်ခဲ့သလို ကြိုးကိုလည်း ပလတ်မထိုးနိုင်ခဲ့ပါ။",
+     "depth ကို တစ်ခုတည်း ဖယ်ရှားရုံဖြင့် အောင်မြင်နှုန်း မကျသော်လည်း camera calibration ကိုပါ ဖယ်ရှားသောအခါ ကျဆင်းသွားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:world-action-models-beat-vlas-in-a-fair-test",
@@ -611,6 +631,38 @@
     "my_tries": 1,
     "art_failed": "2026-12-25",
     "art_failed_by": "flux"
+   }
+  },
+  {
+   "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "SoftBank reportedly pauses its AI data center listing",
+   "org": "SoftBank",
+   "src": "Investing.com and AI Weekly, on a Bloomberg report",
+   "area": "other",
+   "what": "Bloomberg reports that SoftBank put the stock listing of SB Energy on hold, as doubts grow about paying for AI data centers. SB Energy is building a huge campus in Ohio for OpenAI. The report says NVIDIA's $105B credit support is now in doubt too.",
+   "points": [
+    "SoftBank has put the stock listing of SB Energy on hold, Bloomberg reports.",
+    "The pause comes as doubts grow about paying for AI data centers.",
+    "SB Energy is building a huge campus in Ohio for OpenAI.",
+    "The report says NVIDIA's $105B credit support is now in doubt too."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "SoftBank က ၎င်း၏ AI data center စတော့စာရင်းဝင်မည့် အစီအစဉ်ကို ခေတ္တရပ်ထားဟုဆို",
+    "points": [
+     "SoftBank က SB Energy ကို စတော့ဈေးကွက်တွင် စာရင်းသွင်းမည့် အစီအစဉ်အား ဆိုင်းငံ့ထားကြောင်း Bloomberg က ဖော်ပြသည်။",
+     "AI data center များအတွက် ငွေကြေးထောက်ပံ့နိုင်မှုအပေါ် သံသယများ ကြီးထွားလာချိန်တွင် ယခုလို ရပ်နားခြင်း ဖြစ်သည်။",
+     "SB Energy သည် OpenAI အတွက် Ohio တွင် ဧရာမ campus တစ်ခုကို တည်ဆောက်နေသည်။",
+     "NVIDIA ၏ $105B credit support သည်လည်း ယခုအခါ မသေချာတော့ကြောင်း အဆိုပါ သတင်းတွင် ဖော်ပြထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -1229,6 +1281,79 @@
    }
   },
   {
+   "id": "hf:Sauers/daughter-eim1",
+   "kind": "model",
+   "date": "2026-12-24",
+   "title": "daughter-eim1",
+   "url": "https://huggingface.co/Sauers/daughter-eim1",
+   "org": "Sauers",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "A very small Chinese poetry model with about 1M parameters, taken from OpenAI's public poetry sampler page. AI agents trained it, as described in OpenAI's report Surprising agent behavior in EIM1.",
+   "body": "This is the small Chinese poetry model from OpenAI's report Surprising agent behavior in EIM1. The agents in that report trained it, not the account that uploaded it. The weights were unpacked unchanged from the HTML of OpenAI's public poetry sampler.\n\nThe upload includes daughter.py, a PyTorch port of the page's JavaScript. On 1,800 positions, its log-probabilities differ from the original code by at most 6e-7. The same seed gives a different poem because the random numbers differ. Claude Opus 5.6 wrote the port and the card.\n\nThe source page states no license, so none is given. It is useful to people who want to study the model outside the browser.",
+   "why": "It lets engineers run and inspect a model trained by AI agents in PyTorch, though the missing license leaves reuse terms unclear.",
+   "points": [
+    "The weights of a 1M-parameter Chinese poetry model were unpacked from OpenAI's public sampler page.",
+    "AI agents in OpenAI's EIM1 report trained the model, not the uploader.",
+    "The PyTorch port matches the original log-probabilities to within 6e-7 on 1,800 positions.",
+    "No license is given, because the original page does not state one."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "1M dense",
+   "score": 180.0,
+   "fit": {
+    "params_b": 0.0,
+    "active_b": 0.0,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 0.0,
+     "q8": 0.0,
+     "q4": 0.0
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 0.0,
+    "exact": true,
+    "notes": [
+     "No language-model config found, so only the weights are counted."
+    ],
+    "work_gb": 0.0
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 16-bit: about 1.0 GB with 32K context.",
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "daughter-eim1",
+    "points": [
+     "1M-parameter ရှိ တရုတ်ကဗျာ model ၏ weights များကို OpenAI ၏ အများသုံး sampler စာမျက်နှာမှ ထုတ်ယူထားသည်။",
+     "ဤ model ကို train ခဲ့သည်မှာ upload တင်သူ မဟုတ်ဘဲ OpenAI ၏ EIM1 အစီရင်ခံစာပါ AI agent များ ဖြစ်သည်။",
+     "PyTorch port သည် နေရာ 1,800 တွင် မူရင်း log-probabilities များနှင့် 6e-7 အတွင်း ကိုက်ညီသည်။",
+     "မူရင်းစာမျက်နှာတွင် license ဖော်ပြမထားသောကြောင့် license ပေးမထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "pytorch",
+     "safetensors",
+     "character-level",
+     "poetry",
+     "interpretability",
+     "text-generation",
+     "zh",
+     "region:us"
+    ],
+    "downloads": 111,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
    "id": "paper:2612.31967",
    "kind": "paper",
    "date": "2026-12-24",
@@ -1255,6 +1380,43 @@
      "အခန်းကဏ္ဍများ၊ ဆက်သွယ်ရေး၊ မျှဝေသုံးစွဲသည့် memory နှင့် ဘေးကင်းရေးစည်းမျဉ်းများ အားလုံးသည် အချိန်နှင့်အမျှ လိုက်လျောညီထွေ ပြောင်းလဲကြသည်။",
      "ပုံသေ pipeline များထက် ပိုကောင်းလာကြောင်း၊ ရှုပ်ထွေးသော task များတွင်မူ မဖြေရှင်းနိုင်သေးသည့် စိန်ခေါ်မှုများ ရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
      "Multi-agent system များ ဒီဇိုင်းဆွဲသူများအတွက် ရည်ရွယ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.41368",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "RSI-Galaxy",
+   "url": "https://huggingface.co/papers/2612.41368",
+   "org": "Kling-Keye",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A framework that improves the harness around an LLM agent, meaning its prompts, planning, tools, memory and context handling. It then trains what works into one general agent.",
+   "body": "RSI-Galaxy works in three stages. Evolve keeps a fixed main loop and tunes five modules for each task: Prompt, Plan, Tool, Memory and Compact. Scale gathers more than 1,000 open-source Model Context Protocol services into a set of over 10,000 checkable tasks, and grows a varied set of harnesses. Internalize uses passing traces to fine-tune one general agent.\n\nWith DeepSeek-V4.1-Flash-1017, evolving the harness on top of ReAct at test time raised AutomationBench by 6.33 points, MCPMark Verified by 5.51 and SkillsBench by 4.79.\n\nThe work is for people who build agents that use many tools over long tasks.",
+   "why": "It suggests that builders can raise agent scores by tuning the harness at test time, and can also use good traces as training data.",
+   "points": [
+    "The framework has three stages: evolve the harness, scale up tasks, and train results into one agent.",
+    "Its task set has over 10,000 tasks built from more than 1,000 open-source MCP services.",
+    "Test-time harness changes raised AutomationBench by 6.33 points with DeepSeek-V4.1-Flash-1017.",
+    "It is aimed at people building tool-using agents for long tasks."
+   ],
+   "score": 26,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "RSI-Galaxy",
+    "points": [
+     "ဤ framework တွင် အဆင့်သုံးဆင့်ရှိသည်- harness ကို အဆင့်ဆင့်တိုးတက်စေခြင်း၊ task များကို ချဲ့ထွင်ခြင်းနှင့် ရလဒ်များကို agent တစ်ခုအဖြစ် train ခြင်းတို့ ဖြစ်သည်။",
+     "၎င်း၏ task set တွင် open-source MCP service 1,000 ကျော်မှ တည်ဆောက်ထားသော task 10,000 ကျော် ပါဝင်သည်။",
+     "test-time တွင် harness ကို ပြောင်းလဲခြင်းဖြင့် DeepSeek-V4.1-Flash-1017 သုံးရာ၌ AutomationBench ရမှတ် 6.33 points တက်ခဲ့သည်။",
+     "ကြာရှည်လုပ်ရသော task များအတွက် tool သုံး agent များ တည်ဆောက်နေသူများကို ရည်ရွယ်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -1304,6 +1466,49 @@
    }
   },
   {
+   "id": "paper:2612.41291",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "3DGameAgentBench",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "org": "3dgameagentbench",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A benchmark that tests coding agents on building browser-based 3D games while users add, change and withdraw requirements over many turns. It covers 65 games and 529 user requests.",
+   "body": "3DGameAgentBench checks whether coding agents keep earlier features working as a user's requests change. It follows 65 browser-based 3D games through 529 requests. For each saved build, the request history decides which behaviors to test and what result to expect.\n\nThe authors compared 25 agent configurations. The top two switched places when tests for earlier requirements still in force were added. Of 53 builds that passed every final-turn test, 25 failed at least one earlier test.\n\nIn a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect, and all 72 kept meeting it through delivery. The work is for people who build or test coding agents.",
+   "why": "It shows that testing only the latest request can miss features that a coding agent broke or left out earlier.",
+   "points": [
+    "The benchmark follows 65 browser-based 3D games through 529 user requests.",
+    "Of 53 builds that passed all final-turn tests, 25 failed at least one earlier test.",
+    "The top two of 25 agent configurations switched places when earlier requirements were tested.",
+    "In a rule-change study, 72 of 76 runs met the new rule when it took effect."
+   ],
+   "score": 18,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.41291v1/t089_comparison.png",
+    "credit": "Figure from the paper by 3dgameagentbench, arXiv 2612.41291",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.41291"
+   },
+   "my": {
+    "title": "3DGameAgentBench",
+    "points": [
+     "ဤ benchmark သည် browser အခြေပြု 3D ဂိမ်း 65 ခုကို အသုံးပြုသူ တောင်းဆိုချက် 529 ခုတစ်လျှောက် ခြေရာခံသည်။",
+     "နောက်ဆုံးအဆင့် စမ်းသပ်မှုအားလုံး အောင်ခဲ့သော build 53 ခုအနက် 25 ခုသည် အစောပိုင်း စမ်းသပ်မှု အနည်းဆုံးတစ်ခုတွင် ကျရှုံးခဲ့သည်။",
+     "agent configuration 25 ခုအနက် ထိပ်ဆုံးနှစ်ခုသည် အစောပိုင်း လိုအပ်ချက်များကို စမ်းသပ်သောအခါ အဆင့်နေရာ ချင်းပြောင်းသွားသည်။",
+     "စည်းမျဉ်းပြောင်းလဲမှု လေ့လာချက်တွင် run 76 ခုအနက် 72 ခုသည် စည်းမျဉ်းအသစ် အသက်ဝင်ချိန်၌ ယင်းကို လိုက်နာနိုင်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
    "id": "paper:2612.40964",
    "kind": "paper",
    "date": "2026-12-24",
@@ -1341,6 +1546,78 @@
    "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.41454",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "https://huggingface.co/papers/2612.41454",
+   "org": "intelligence++",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper comparing two kinds of robot policy, vision-language-action models and world action models, using the same action expert design, robot demonstrations and training schedules.",
+   "body": "The authors built two robot policies on pretrained backbones of similar scale. Q-VLA uses Qwen3-VL-8B, and W-WAM uses Wan2.2-TI2V-5B with a frozen 5.7B text encoder. Each has a 638M-parameter action expert of the same design. W-WAM predicts future frames only during training.\n\nW-WAM won 62 of 114 tasks across LIBERO, RoboTwin and RoboCasa, with 20 ties. Its lead in overall success was 1.05 points on LIBERO, 6.43 on LIBERO-Plus and 9.08 on LIBERO-Pro. On four real-world tasks, it completed 78% of standard trials, against 72% for Q-VLA.\n\nThe results are for teams choosing a backbone for robot policies.",
+   "why": "It gives robotics teams evidence that a video model backbone can beat a vision-language one when the rest of the setup is closely matched.",
+   "points": [
+    "Both policies share the same action expert design, robot demonstrations and training schedules.",
+    "W-WAM won 62 of 114 simulated tasks, with 20 ties.",
+    "Its lead grew from 1.05 points on LIBERO to 9.08 on LIBERO-Pro.",
+    "In standard real-world trials, W-WAM completed 78% and Q-VLA completed 72%."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
+   "score": 11,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "ထိန်းချုပ်ထားသော နှိုင်းယှဉ်မှုတစ်ခုတွင် task အများစု၌ WAM က VLA ကို အနိုင်ရ",
+    "points": [
+     "policy နှစ်ခုစလုံးသည် action expert ဒီဇိုင်း၊ စက်ရုပ် သရုပ်ပြမှုများနှင့် training အချိန်ဇယားများ တူညီကြသည်။",
+     "W-WAM သည် simulation task 114 ခုအနက် 62 ခုတွင် အနိုင်ရပြီး 20 ခုတွင် သရေကျသည်။",
+     "၎င်း၏ အသာစီးရမှုသည် LIBERO တွင် 1.05 points မှ LIBERO-Pro တွင် 9.08 အထိ တိုးလာသည်။",
+     "ပုံမှန် လက်တွေ့ကမ္ဘာ စမ်းသပ်မှုများတွင် W-WAM က 78% ပြီးမြောက်ခဲ့ပြီး Q-VLA က 72% ပြီးမြောက်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "curated:tencent-closes-its-youtu-vision-lab",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Tencent closes its YouTu vision lab",
+   "org": "Tencent",
+   "src": "CTOL Digital, on Tencent's statement to Yicai",
+   "area": "other",
+   "what": "Tencent is breaking up YouTu, its AI research lab founded in 2012, and moving the teams into its cloud business. It said large AI models bring new demands for research. It gave no staff numbers and didn't say what happens to YouTu's projects.",
+   "points": [
+    "Tencent is breaking up YouTu, its AI research lab founded in 2012.",
+    "The lab's teams are moving into Tencent's cloud business.",
+    "Tencent said large AI models bring new demands for research.",
+    "It gave no staff numbers and didn't say what happens to YouTu's projects."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "Tencent က ၎င်း၏ YouTu vision lab ကို ပိတ်သိမ်း",
+    "points": [
+     "Tencent သည် 2012 ခုနှစ်တွင် တည်ထောင်ခဲ့သော ၎င်း၏ AI သုတေသန lab ဖြစ်သည့် YouTu ကို ဖျက်သိမ်းနေသည်။",
+     "lab ၏ အဖွဲ့များကို Tencent ၏ cloud လုပ်ငန်းသို့ ပြောင်းရွှေ့နေသည်။",
+     "ကြီးမားသော AI model များက သုတေသနအတွက် လိုအပ်ချက်အသစ်များ ယူဆောင်လာသည်ဟု Tencent က ဆိုသည်။",
+     "ဝန်ထမ်းအရေအတွက်ကို ထုတ်မပြောသလို YouTu ၏ project များ ဘာဖြစ်မည်ကိုလည်း မပြောပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
