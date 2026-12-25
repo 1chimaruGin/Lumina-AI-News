@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:32+09:00",
+ "updated": "2026-12-26T04:01+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -334,8 +334,8 @@
    "period": "Dec 19 – 26",
    "by": "claude",
    "lead": "Trump said he will sign the bill limiting AI chip sales to China, after days of hinting at a veto, though it isn't signed yet and no date was given.",
-   "trend": "Robot models and world models made up much of the week, many with open weights, but most of the good results are the makers' own tests. Governments and courts also stepped in more, with Japan planning 857.7 billion yen for a robot AI model and a Dutch court halting sales of Meta's smart glasses.",
-   "focus": "In a controlled comparison, a policy built on a video model beat one built on a VLM in 62 of 114 simulated tasks, with 20 ties, and by 78% to 72% in real robot trials; learning to predict future video made the difference. To try yourself, Compass 1 (navigation with one camera) and the HWM-0 base checkpoint (for tuning on your own robot) both have weights out and are marked as fitting your GPU."
+   "trend": "Many of the week's robot models learn by predicting future video or states, and several come with open weights, though most scores are the makers' own. Governments also stepped in more, with Japan's draft budget for a home-grown robot AI model, a Dutch court order against Meta's smart glasses, and the US chip bill.",
+   "focus": "In a matched comparison, a policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% against 72% of real robot trials, but it fell behind without future video prediction. Compass 1 (navigation), the HWM-0 base checkpoint (for tuning on your own robot) and LLaVA-OneVision-2.5 (live video) are the open releases to try first, and all three are marked as a GPU fit."
   },
   {
    "type": "weekly",
@@ -351,9 +351,9 @@
    "date": "2026-12-26",
    "period": "Dec 26",
    "by": "claude",
-   "lead": "OpenDriveLab released the weights and code for Compass 1, a robot navigation model that follows spoken-style instructions with one normal camera and succeeded 79.4% of the time in the makers' own real-world tests, against 17.8% for the next best.",
-   "trend": "Several releases are narrow models that do one job, with small voice models from KingNish and Sakana AI and a navigation model that all fit on a local GPU. Privacy and security also came up repeatedly, with a Dutch court ordering Meta to stop selling its AI glasses, OpenAI explaining how personal data affects ChatGPT search, and AI-generated attacks on PaperCut servers.",
-   "focus": "Compass 1 is the one to try: it remembers almost two minutes of what it saw, fits on your GPU, and comes with code for the Unitree Go2 robot dog. Ling-3.3-flash also takes images and video with a 1M-token context, but it won't fit on your GPU, while Omni-Agent offers an open-source way to let any LLM work with radar and 3D scans without training."
+   "lead": "OpenDriveLab released the weights and code for Compass 1, a robot navigation model that follows spoken-style instructions with one normal camera and, in the makers' own real-world tests, succeeded 79.4% of the time against 17.8% for the next best.",
+   "trend": "Several releases are small or narrowly focused models that run on local hardware, such as Chotu-TTS, LongTail-TTS and Compass 1, while agents are spreading into office work, 3D scenes and unusual data types. Privacy and security also stood out, with a Dutch court ordering Meta to stop selling its AI smart glasses and PaperCut warning of AI-generated attacks on its print servers.",
+   "focus": "Compass 1 is the one to try: it is marked as fitting your GPU, remembers almost two minutes of what it saw, and comes with code for the Unitree Go2 robot dog, though the success rate is the makers' own figure. Ling-3.3-flash takes text, images and video with a 1M-token context but is marked as not fitting your GPU, and Omni-Agent may be worth a look for letting any LLM reason over radar and 3D scans without training."
   },
   {
    "type": "daily",
@@ -1122,6 +1122,41 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "feed:c606270bcd8c",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "nano-code2video",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "An open-source code-to-video agent from Nvidia's Nanolize team. It creates editable 3D scenes in Blender.",
+   "body": "Nvidia's Nanolize team has open-sourced nano-code2video, an agent that turns code into 3D scenes in Blender. The scenes stay editable after they are made.\n\nOne demo shows rally racing with tire physics. It took 515 agents, 33 hours and about $4,500 to produce. A new \"nano-skill\" is meant to bring those AI costs down, but the source gives no figures for the savings.\n\nThe agent is relevant to engineers and 3D artists who work in Blender and want scenes they can change later.",
+   "why": "It gives builders an open example of a large multi-agent job, with real time and cost figures for making editable 3D scenes.",
+   "points": [
+    "Nvidia's Nanolize team open-sourced an agent that builds editable 3D scenes in Blender.",
+    "A rally racing demo with tire physics used 515 agents, 33 hours and about $4,500.",
+    "A new \"nano-skill\" aims to lower the AI costs of this kind of work.",
+    "It is relevant to engineers and artists who make 3D scenes or video with code."
+   ],
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "nano-code2video",
+    "points": [
+     "Nvidia ၏ Nanolize အဖွဲ့သည် Blender တွင် တည်းဖြတ်ပြင်ဆင်နိုင်သော 3D မြင်ကွင်းများ ဖန်တီးပေးသည့် agent တစ်ခုကို open-source အဖြစ် ထုတ်ပေးလိုက်သည်။",
+     "တာယာ physics ပါဝင်သော rally ကားပြိုင်ပွဲ demo တစ်ခုအတွက် agent 515 ခု၊ 33 နာရီနှင့် ခန့်မှန်းခြေ $4,500 အသုံးပြုခဲ့သည်။",
+     "\"nano-skill\" အသစ်တစ်ခုသည် ဤကဲ့သို့သော လုပ်ငန်းများအတွက် AI ကုန်ကျစရိတ်ကို လျှော့ချရန် ရည်ရွယ်သည်။",
+     "code ဖြင့် 3D မြင်ကွင်းများ သို့မဟုတ် ဗီဒီယိုများ ဖန်တီးသည့် အင်ဂျင်နီယာများနှင့် အနုပညာရှင်များအတွက် အသုံးဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
