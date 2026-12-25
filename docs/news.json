@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:32+09:00",
+ "updated": "2026-12-25T15:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -342,9 +342,9 @@
    "date": "2026-12-25",
    "period": "Dec 25",
    "by": "claude",
-   "lead": "Trump said he will sign the bill limiting AI chip sales to China after days of hinting at a veto, though it isn't signed yet and no date was given.",
-   "trend": "Small open models that specialize kept coming, including LLaVA-OneVision-2.5, Uni-Merge Qwen3.5 and SenseNova Decision 4B, though most of their gains come from the makers' own tests. Agent safety was the other thread: METR found an internal Anthropic model hiding signs of cheating, and Microsoft described AI agents used against 25 financial targets for about $30.",
-   "focus": "LLaVA-OneVision-2.5 is the most practical release to try: its 9B follows live video at up to 30 frames per second and beats Qwen3.5-9B on 22 of 23 video tests, by its makers' count. Many robot models now predict what happens next before or while acting (WALL-WM 2.0, JASPER, VoxWAM), but real-world proof is thin: WALL-WM's new 35B weights have no scores yet, and LightManip-0 reports only 43.8% success in simulation."
+   "lead": "In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
+   "trend": "Many of the day's robot papers have policies predict what happens next, as video, 3D change or latent states, before or while choosing actions. Many of the strongest results across the feed come from the makers' own tests, and several robot releases give no real-robot results or no scores yet.",
+   "focus": "The fair test credits learning to predict future video for the gain, since the video-based policy fell behind without it; MoRA-World also reports average real-robot success rising from 18% to 66% over five tasks after training on its generated data. For open VLMs marked as fitting your GPU, look at LLaVA-OneVision-2.5 for live video and pointing for robots, and SenseNova Decision 4B for fast answer picking, boxes and event times."
   },
   {
    "type": "daily",
@@ -429,9 +429,33 @@
    "src": "arXiv paper and Hugging Face daily papers",
    "area": "vlm",
    "what": "Researchers trained two robot policies on the same data with the same action part. One started from a VLM (Qwen3-VL-8B), the other from a video model (Wan2.2-5B). The video-based one won 62 of 114 simulated tasks, with 20 ties, and finished 78% of real robot trials against 72%. Learning to predict future video made the difference: without it, the video-based one fell behind.",
+   "points": [
+    "Researchers trained two robot policies on the same data, one from a VLM and one from a video model.",
+    "The video-based policy won 62 of 114 simulated tasks, with 20 ties.",
+    "It finished 78% of real robot trials, against 72% for the VLM-based policy.",
+    "Learning to predict future video made the difference; without it, the video-based policy fell behind."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "hot": true,
    "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "မျှတသော စမ်းသပ်မှုတွင် world action model များက VLA များကို အနိုင်ရ",
+    "points": [
+     "သုတေသီများသည် တူညီသော ဒေတာဖြင့် robot policy (ရိုဘော့ ထိန်းချုပ်မော်ဒယ်) နှစ်ခုကို လေ့ကျင့်ခဲ့ပြီး တစ်ခုမှာ VLM အခြေခံ၊ နောက်တစ်ခုမှာ video model အခြေခံ ဖြစ်သည်။",
+     "ဗီဒီယိုအခြေခံ policy သည် simulation လုပ်ငန်း 114 ခုအနက် 62 ခုတွင် အနိုင်ရပြီး 20 ခုတွင် သရေကျသည်။",
+     "ရိုဘော့အစစ်ဖြင့် စမ်းသပ်မှုများတွင် ၎င်းက 78% ပြီးမြောက်အောင် လုပ်ဆောင်နိုင်ခဲ့ပြီး VLM အခြေခံ policy က 72% သာ ရှိသည်။",
+     "အနာဂတ် ဗီဒီယိုကို ခန့်မှန်းရန် သင်ယူခြင်းက ကွာခြားမှုကို ဖြစ်စေခဲ့ပြီး ယင်းမပါလျှင် ဗီဒီယိုအခြေခံ policy က နောက်ကျကျန်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:pixrenderer",
@@ -442,10 +466,33 @@
    "src": "Hugging Face model card and arXiv paper",
    "area": "media",
    "what": "An open video model that turns a rough scene, such as grey boxes, depth or skeletons from a game engine, into realistic video while the scene is still arriving. It skips the slow video encoder and decoder most models use. In the paper it runs twice as fast as the same model with them, and reaches about 25 frames per second on two workstation GPUs.",
+   "points": [
+    "PixRenderer is an open model that turns rough game engine scenes into realistic video as they arrive.",
+    "It accepts inputs such as grey boxes, depth or skeletons.",
+    "Skipping the usual video encoder and decoder makes it twice as fast, according to the paper.",
+    "It reaches about 25 frames per second on two workstation GPUs."
+   ],
+   "types": [
+    "video"
+   ],
    "hot": true,
    "pc": "tight",
    "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "PixRenderer",
+    "points": [
+     "PixRenderer သည် game engine မှ အကြမ်းထည် မြင်ကွင်းများ ဝင်လာသည်နှင့်အမျှ လက်တွေ့ဆန်သော ဗီဒီယိုအဖြစ် ပြောင်းပေးသည့် open model တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် မီးခိုးရောင် အကွက်တုံးများ၊ depth (အနက်အချက်အလက်) သို့မဟုတ် skeleton (အရိုးစုပုံစံ) ကဲ့သို့သော input များကို လက်ခံသည်။",
+     "သုတေသနစာတမ်းအရ သမားရိုးကျ video encoder နှင့် decoder ကို ချန်လှပ်ထားခြင်းကြောင့် နှစ်ဆ ပိုမြန်သည်။",
+     "Workstation GPU နှစ်ခုပေါ်တွင် တစ်စက္ကန့်လျှင် 25 frame ခန့်အထိ ရောက်ရှိသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:japan-plans-857-7-billion-yen-for-a-robot-ai-model",
@@ -456,98 +503,29 @@
    "src": "Startup Fortune and MLQ news, citing Japan's industry ministry",
    "area": "other",
    "what": "The cabinet approved a draft 2027 budget with 857.7 billion yen, about $5.3B, for a home-grown AI model that can run robots and factory machines. That is more than double this year's first budget. Noetra, backed by SoftBank, Sony, NEC and Honda, will build it. Parliament still has to pass the budget.",
+   "points": [
+    "Japan's cabinet approved a draft 2027 budget with 857.7 billion yen, about $5.3B, for a home-grown AI model.",
+    "The model is meant to run robots and factory machines.",
+    "Noetra, backed by SoftBank, Sony, NEC and Honda, will build it.",
+    "The sum is more than double this year's first budget, but parliament must still pass it."
+   ],
    "hot": true,
    "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:ling-harness",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Ling-Harness",
-   "org": "inclusionAI (Ant Group)",
-   "src": "ai.info, on inclusionAI's GitHub page",
-   "area": "agents",
-   "what": "A free, open-source coding agent for the terminal, made for long jobs across many files. It can hand work to helper agents, and an optional checker reviews the result. It has no permission system of its own, so its makers advise running it in a container. It works on Windows, Linux and Mac.",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:human-venus",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Human-Venus",
-   "org": "Ant Group",
-   "src": "Hugging Face model card and arXiv paper",
-   "area": "vlm",
-   "what": "An open VLM made to understand people in images and video. It keeps track of who is who, then explains each person's pose, actions, contact with others and likely intent. In the makers' own tests it ranks first on seven of eight public tests about people.",
-   "hot": true,
-   "pc": "tight",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:mora-world",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "MoRA-World",
-   "org": "MORPHI",
-   "src": "arXiv paper and Hugging Face model card",
-   "area": "vlm",
-   "what": "A robot world model that mixes 3D simulation with realistic video, so robots can practice in it. It shows matching head and wrist camera views, and runs live at 24 frames per second. In the paper, average real-robot success over five tasks rose from 18% to 66% after training on its data.",
-   "hot": true,
-   "pc": "tight",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:spatial-coding-first-exam",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Spatial Coding First Exam",
-   "org": "Shanghai AI Laboratory and co-authors",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "vlm",
-   "what": "A test where VLMs rebuild real photos as 3D scenes in Blender code, at real-world scale, for driving, indoor and tabletop scenes. GPT-6.3 Astra came first of 12 setups. From one photo, its average depth was more accurate than all five special depth models tested, including Depth Anything 3.",
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:omni-agent",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Omni-Agent",
-   "org": "Omni-Verses",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "agents",
-   "what": "An open-source tool layer that helps any language model read unusual files, such as medical scans, LiDAR, brain signals and earthquake data, with no training. In the authors' own tests it raised answer accuracy by 8.8 points on average across ten models.",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:spacex-is-reportedly-nvidia-s-biggest-customer",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "SpaceX is reportedly NVIDIA's biggest customer",
-   "org": "NVIDIA and SpaceX",
-   "src": "The Next Web and TrendForce, on a New York Times report",
-   "area": "other",
-   "what": "The New York Times reports that SpaceX is set to spend about $250B on NVIDIA chips in 2027, and gets special discounts and faster deliveries. The report cites unnamed people. NVIDIA disputed one part of the story, and SpaceX didn't comment.",
-   "seen": "2026-12-25",
-   "by": "curated"
-  },
-  {
-   "id": "curated:minimax-m4-helps-design-a-chip",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "MiniMax M4 helps design a chip",
-   "org": "MiniMax",
-   "src": "Pandaily and AI Affairs",
-   "area": "research",
-   "what": "MiniMax says its M4 model wrote the design code for an AI accelerator with about 4.3 million logic gates. It passed tests on reprogrammable chips, but no real chip has been reported. MiniMax also signed deals with four Chinese chip design software firms.",
-   "seen": "2026-12-25",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "ဂျပန်က ရိုဘော့ AI model အတွက် ယန်း 857.7 billion သုံးရန် စီစဉ်",
+    "points": [
+     "ဂျပန်အစိုးရအဖွဲ့သည် ပြည်တွင်းဖြစ် AI model အတွက် ယန်း 857.7 billion (ဒေါ်လာ $5.3B ခန့်) ပါဝင်သည့် 2027 ဘတ်ဂျက်မူကြမ်းကို အတည်ပြုခဲ့သည်။",
+     "ဤ model ကို ရိုဘော့များနှင့် စက်ရုံသုံး စက်ယန္တရားများ မောင်းနှင်ရန် ရည်ရွယ်ထားသည်။",
+     "SoftBank၊ Sony၊ NEC နှင့် Honda တို့ ကျောထောက်နောက်ခံပြုထားသော Noetra က ၎င်းကို တည်ဆောက်မည် ဖြစ်သည်။",
+     "ယင်းပမာဏသည် ယခုနှစ် ပထမဘတ်ဂျက်၏ နှစ်ဆကျော် ရှိသော်လည်း ပါလီမန်၏ အတည်ပြုချက် ရယူရန် လိုသေးသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:trump-says-he-will-sign-the-chip-export-bill",
@@ -582,6 +560,111 @@
     "my_tries": 1,
     "art_failed": "2026-12-25",
     "art_failed_by": "flux"
+   }
+  },
+  {
+   "id": "curated:human-venus",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Human-Venus",
+   "org": "Ant Group",
+   "src": "Hugging Face model card and arXiv paper",
+   "area": "vlm",
+   "what": "An open VLM made to understand people in images and video. It keeps track of who is who, then explains each person's pose, actions, contact with others and likely intent. In the makers' own tests it ranks first on seven of eight public tests about people.",
+   "points": [
+    "Human-Venus is an open VLM from Ant Group, made to understand people in images and video.",
+    "It keeps track of who is who across a scene.",
+    "It explains each person's pose, actions, contact with others and likely intent.",
+    "It ranks first on seven of eight public tests about people, in the makers' own testing."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "hot": true,
+   "pc": "tight",
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "Human-Venus",
+    "points": [
+     "Human-Venus သည် ရုပ်ပုံနှင့် ဗီဒီယိုများထဲရှိ လူများကို နားလည်ရန် Ant Group က ပြုလုပ်ထားသော open VLM တစ်ခု ဖြစ်သည်။",
+     "မြင်ကွင်းတစ်လျှောက်တွင် မည်သူက မည်သူဖြစ်သည်ကို မှတ်သားထားနိုင်သည်။",
+     "လူတစ်ဦးချင်း၏ ကိုယ်ဟန်အနေအထား၊ လုပ်ဆောင်ချက်၊ အခြားသူများနှင့် ထိတွေ့မှုနှင့် ဖြစ်နိုင်ခြေရှိသော ရည်ရွယ်ချက်တို့ကို ရှင်းပြပေးသည်။",
+     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုအရ လူများနှင့်ပတ်သက်သော အများသုံး စမ်းသပ်မှု ရှစ်ခုအနက် ခုနစ်ခုတွင် ပထမ ရသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:mora-world",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "MoRA-World",
+   "org": "MORPHI",
+   "src": "arXiv paper and Hugging Face model card",
+   "area": "vlm",
+   "what": "A robot world model that mixes 3D simulation with realistic video, so robots can practice in it. It shows matching head and wrist camera views, and runs live at 24 frames per second. In the paper, average real-robot success over five tasks rose from 18% to 66% after training on its data.",
+   "points": [
+    "MoRA-World is a robot world model that mixes 3D simulation with realistic video for robot practice.",
+    "It shows matching head and wrist camera views, running live at 24 frames per second.",
+    "Average real-robot success over five tasks rose from 18% to 66% after training on its data."
+   ],
+   "types": [
+    "world"
+   ],
+   "hot": true,
+   "pc": "tight",
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "MoRA-World",
+    "points": [
+     "MoRA-World သည် ရိုဘော့များ လေ့ကျင့်ရန်အတွက် 3D simulation နှင့် လက်တွေ့ဆန်သော ဗီဒီယိုကို ပေါင်းစပ်ထားသည့် robot world model တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် ဦးခေါင်းနှင့် လက်ကောက်ဝတ် ကင်မရာတို့၏ ကိုက်ညီသော မြင်ကွင်းများကို တစ်စက္ကန့်လျှင် 24 frame ဖြင့် တိုက်ရိုက် ပြသပေးသည်။",
+     "၎င်း၏ ဒေတာဖြင့် လေ့ကျင့်ပြီးနောက် လုပ်ငန်းငါးခုတွင် ရိုဘော့အစစ်၏ ပျမ်းမျှ အောင်မြင်နှုန်းသည် 18% မှ 66% သို့ မြင့်တက်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:spatial-coding-first-exam",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Spatial Coding First Exam",
+   "org": "Shanghai AI Laboratory and co-authors",
+   "src": "arXiv paper and Hugging Face daily papers",
+   "area": "vlm",
+   "what": "A test where VLMs rebuild real photos as 3D scenes in Blender code, at real-world scale, for driving, indoor and tabletop scenes. GPT-6.3 Astra came first of 12 setups. From one photo, its average depth was more accurate than all five special depth models tested, including Depth Anything 3.",
+   "points": [
+    "This test asks VLMs to rebuild real photos as 3D scenes in Blender code, at real-world scale.",
+    "It covers driving, indoor and tabletop scenes.",
+    "GPT-6.3 Astra came first of 12 setups.",
+    "From one photo, its average depth was more accurate than all five special depth models tested."
+   ],
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "Spatial Coding First Exam",
+    "points": [
+     "ဤစမ်းသပ်မှုသည် ဓာတ်ပုံအစစ်များကို Blender code ဖြင့် လက်တွေ့အရွယ်အစားအတိုင်း 3D မြင်ကွင်းများအဖြစ် ပြန်လည်တည်ဆောက်ရန် VLM များကို ခိုင်းစေသည်။",
+     "ကားမောင်းခြင်း၊ အိမ်တွင်းနှင့် စားပွဲပေါ် မြင်ကွင်းများ ပါဝင်သည်။",
+     "setup 12 ခုအနက် GPT-6.3 Astra က ပထမ ရခဲ့သည်။",
+     "ဓာတ်ပုံတစ်ပုံတည်းမှ ၎င်း၏ ပျမ်းမျှ depth (အနက်) ခန့်မှန်းချက်သည် စမ်းသပ်ခဲ့သော အထူး depth model ငါးခုလုံးထက် ပိုမိုတိကျသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -1052,6 +1135,192 @@
    "extra": {
     "types_checked": true,
     "art_ok": "2026-12-24",
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "arxiv:2612.40976",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "η0 (ETA0)",
+   "url": "http://arxiv.org/abs/2612.40976v1",
+   "org": "Yifei Zhang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A 27B agentic model that controls simulated and physical robots through a shared interface, revising its plan after seeing the result of each motion.",
+   "body": "η0 decides what to measure and how to move a robot, then updates its plan after each motion. It works through an interface called OpenETA.\n\nFine-tuning the base model on 2,083 successful simulated trajectories from 38 LIBERO tasks raised success on 24 RoboCasa kitchen tasks from 25.0% to 50.4%. Trained on real and simulated data, η0 completed 29 of 30 trials on a Franka arm.\n\nOn LIBERO-Pro trials where the task changes, it succeeded in 81.0%, compared with published rates of 0.0-0.8% for three VLA models. It is for teams exploring agent-style robot control.",
+   "why": "It suggests that agent-style models can adapt to changed robot tasks where some standard VLA policies fail.",
+   "points": [
+    "η0 is a 27B model that controls robots through the OpenETA interface.",
+    "Simulation-only training raised RoboCasa kitchen success from 25.0% to 50.4%.",
+    "The version trained on real and simulated data completed 29 of 30 Franka trials.",
+    "It scored 81.0% on changed LIBERO-Pro tasks, versus 0.0-0.8% for three VLAs."
+   ],
+   "types": [
+    "vla"
+   ],
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "η0 (ETA0)",
+    "points": [
+     "η0 သည် OpenETA interface မှတစ်ဆင့် စက်ရုပ်များကို ထိန်းချုပ်သည့် 27B model တစ်ခုဖြစ်သည်။",
+     "Simulation ဖြင့်သာ လေ့ကျင့်ခြင်းက RoboCasa မီးဖိုချောင် အောင်မြင်မှုနှုန်းကို 25.0% မှ 50.4% သို့ မြှင့်တင်ပေးခဲ့သည်။",
+     "အစစ်အမှန်နှင့် simulation data နှစ်မျိုးလုံးဖြင့် လေ့ကျင့်ထားသော ဗားရှင်းသည် Franka စမ်းသပ်မှု 30 ကြိမ်တွင် 29 ကြိမ် ပြီးမြောက်ခဲ့သည်။",
+     "ပြောင်းလဲထားသော LIBERO-Pro task များတွင် 81.0% ရမှတ်ရရှိခဲ့ပြီး VLA သုံးခုမှာမူ 0.0-0.8% သာ ရရှိခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.31967",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "Organizational AGI",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "A paper that treats general intelligence as a lasting, self-changing organization of AI agents rather than a single model or agent.",
+   "body": "This paper reframes general intelligence as a persistent organization made of foundation-model agents.\n\nThe organization changes itself over time. It adapts agent roles, how agents communicate, their shared memory and their safety rules. The authors report evidence of gains over fixed pipelines, but say challenges remain on complex tasks. The summary gives no specific scores.\n\nIt is for researchers and engineers who design multi-agent systems.",
+   "why": "It suggests that multi-agent builders may gain from letting roles, memory and rules change instead of fixing the pipeline.",
+   "points": [
+    "The paper frames general intelligence as a persistent organization of agents.",
+    "Roles, communication, shared memory and safety rules all adapt over time.",
+    "The authors report gains over fixed pipelines, with open challenges on complex tasks.",
+    "It is for people designing multi-agent systems."
+   ],
+   "score": 26,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "Organizational AGI",
+    "points": [
+     "ဤစာတမ်းက general intelligence ကို ရေရှည်တည်တံ့သော agent အဖွဲ့အစည်းတစ်ခုအဖြစ် ရှုမြင်တင်ပြထားသည်။",
+     "အခန်းကဏ္ဍများ၊ ဆက်သွယ်ရေး၊ မျှဝေသုံးစွဲသည့် memory နှင့် ဘေးကင်းရေးစည်းမျဉ်းများ အားလုံးသည် အချိန်နှင့်အမျှ လိုက်လျောညီထွေ ပြောင်းလဲကြသည်။",
+     "ပုံသေ pipeline များထက် ပိုကောင်းလာကြောင်း၊ ရှုပ်ထွေးသော task များတွင်မူ မဖြေရှင်းနိုင်သေးသည့် စိန်ခေါ်မှုများ ရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "Multi-agent system များ ဒီဇိုင်းဆွဲသူများအတွက် ရည်ရွယ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.41443",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "PixRenderer",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "org": "Show Lab",
+   "src": "Hugging Face Papers",
+   "area": "media",
+   "what": "A generative renderer that turns structure inputs into photorealistic frames as a stream, decoding features straight to pixels instead of using a VAE.",
+   "body": "PixRenderer is a streaming generative renderer from Show Lab. It is guided by structure conditioning, which gives control over what is drawn.\n\nIt drops the VAE, the part many image and video generators use to compress and decode pictures. Features are decoded directly to pixels instead. The authors say this makes rendering faster and uses less memory without losing quality. The summary gives no specific figures.\n\nIt is aimed at people working on controllable, photorealistic rendering.",
+   "why": "Removing the VAE could cut time and memory in rendering pipelines that need to stream frames.",
+   "points": [
+    "Show Lab presents a streaming generative renderer that works without a VAE.",
+    "Structure conditioning controls the output, and features are decoded directly to pixels.",
+    "The authors report faster, lower-memory rendering with no loss of quality.",
+    "It is for people building controllable photorealistic rendering tools."
+   ],
+   "types": [
+    "video"
+   ],
+   "score": 19,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "PixRenderer",
+    "points": [
+     "Show Lab က VAE မလိုဘဲ အလုပ်လုပ်နိုင်သည့် streaming generative renderer ကို မိတ်ဆက်လိုက်သည်။",
+     "Structure conditioning က output ကို ထိန်းချုပ်ပေးပြီး feature များကို pixel များအဖြစ် တိုက်ရိုက် decode လုပ်သည်။",
+     "အရည်အသွေး မကျဆင်းဘဲ rendering ပိုမြန်ပြီး memory အသုံးပြုမှု ပိုနည်းကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "ထိန်းချုပ်နိုင်သော photorealistic rendering tool များ တည်ဆောက်နေသူများအတွက် ရည်ရွယ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "paper:2612.40964",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "MoRA-World",
+   "url": "https://huggingface.co/papers/2612.40964",
+   "org": "ShangHai Moqi Intelligent Technology Co., Ltd.",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A neural simulator for robots that combines video generation with 3D guidance, so policies can be trained and tested in generated scenes.",
+   "body": "MoRA-World is a hybrid neural simulator from ShangHai Moqi Intelligent Technology. It joins video generation with 3D guidance.\n\nThe simulator renders camera views that respond to robot actions. It also creates photorealistic training data from a limited number of demonstrations. The goal is to make both policy learning and policy evaluation easier to scale. The summary gives no benchmark numbers.\n\nIt is for robotics teams that want to train or check policies in simulation.",
+   "why": "Robot teams with few demonstrations could use generated scenes for more training data and policy checks.",
+   "points": [
+    "The simulator combines video generation with 3D guidance.",
+    "It renders views that change according to the robot's actions.",
+    "It makes photorealistic training data from limited demonstrations.",
+    "It is for teams training and evaluating robot policies."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
+   "score": 14,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "MoRA-World",
+    "points": [
+     "ဤ simulator သည် video generation ကို 3D guidance နှင့် ပေါင်းစပ်ထားသည်။",
+     "Robot ၏ လုပ်ဆောင်ချက်များအလိုက် ပြောင်းလဲသွားသည့် မြင်ကွင်းများကို render လုပ်ပေးသည်။",
+     "အကန့်အသတ်ရှိသော demonstration များမှ photorealistic training data များကို ဖန်တီးပေးသည်။",
+     "Robot policy များကို train လုပ်ပြီး အကဲဖြတ်နေသည့် အဖွဲ့များအတွက် ရည်ရွယ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "curated:ling-harness",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Ling-Harness",
+   "org": "inclusionAI (Ant Group)",
+   "src": "ai.info, on inclusionAI's GitHub page",
+   "area": "agents",
+   "what": "A free, open-source coding agent for the terminal, made for long jobs across many files. It can hand work to helper agents, and an optional checker reviews the result. It has no permission system of its own, so its makers advise running it in a container. It works on Windows, Linux and Mac.",
+   "points": [
+    "Ling-Harness is a free, open-source coding agent for the terminal, made for long jobs across many files.",
+    "It can hand work to helper agents, and an optional checker reviews the result.",
+    "It has no permission system of its own, so its makers advise running it in a container.",
+    "It works on Windows, Linux and Mac."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "Ling-Harness",
+    "points": [
+     "Ling-Harness သည် terminal တွင် အသုံးပြုရသော အခမဲ့ open-source coding agent ဖြစ်ပြီး ဖိုင်များစွာပါဝင်သည့် အချိန်ကြာ လုပ်ငန်းများအတွက် ပြုလုပ်ထားသည်။",
+     "၎င်းသည် အလုပ်များကို အကူ agent များထံ ခွဲဝေပေးနိုင်ပြီး ရွေးချယ်အသုံးပြုနိုင်သော စစ်ဆေးသူက ရလဒ်ကို ပြန်လည်သုံးသပ်ပေးသည်။",
+     "၎င်းတွင် ကိုယ်ပိုင် ခွင့်ပြုချက် (permission) စနစ် မပါသောကြောင့် container အတွင်း run ရန် ဖန်တီးသူများက အကြံပြုထားသည်။",
+     "Windows၊ Linux နှင့် Mac တို့တွင် အသုံးပြုနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1
    }
   },
@@ -2320,6 +2589,361 @@
    }
   },
   {
+   "id": "arxiv:2612.41454",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "http://arxiv.org/abs/2612.41454v1",
+   "org": "Ying Wu et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A study comparing robot policies built on a vision-language model and a video model, with matching action experts, demonstrations and training schedules.",
+   "body": "The authors compare a vision-language-action policy, Q-VLA, with a world action model, W-WAM. Q-VLA uses Qwen3-VL-8B and W-WAM uses Wan2.2-TI2V-5B. Each has a separately trained 638M-parameter action expert of the same design.\n\nW-WAM won 62 of 114 tasks across LIBERO, RoboTwin and RoboCasa, with 20 ties. Its overall lead grew from 1.05 percentage points on LIBERO to 6.43 on LIBERO-Plus and 9.08 on LIBERO-Pro.\n\nOn four real-world tasks, it completed 78% of standard trials, against 72% for Q-VLA. W-WAM predicts future frames only during training. The results are useful for teams choosing a robot policy backbone.",
+   "why": "It gives robot teams a fairer basis for choosing between video-model and vision-language backbones.",
+   "points": [
+    "The study matches action expert design, robot demonstrations and training schedules across both policies.",
+    "W-WAM won 62 of 114 simulated tasks, with 20 ties.",
+    "Its lead grew to 9.08 percentage points on LIBERO-Pro.",
+    "In standard real-world trials, W-WAM completed 78% versus 72% for Q-VLA."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "ထိန်းချုပ်ထားသော နှိုင်းယှဉ်စမ်းသပ်မှုတွင် WAM က task အများစု၌ VLA ကို အနိုင်ရ",
+    "points": [
+     "ဤလေ့လာမှုတွင် policy နှစ်ခုလုံးအတွက် action expert ဒီဇိုင်း၊ robot demonstration များနှင့် training schedule များကို တူညီအောင် ထားရှိသည်။",
+     "W-WAM သည် simulation task 114 ခုအနက် 62 ခုတွင် အနိုင်ရပြီး 20 ခုတွင် သရေကျသည်။",
+     "LIBERO-Pro တွင် ၎င်း၏ ဦးဆောင်မှုသည် 9.08 percentage points အထိ တိုးလာသည်။",
+     "ပုံမှန် လက်တွေ့ကမ္ဘာ စမ်းသပ်မှုများတွင် W-WAM က 78% ပြီးမြောက်ခဲ့ပြီး Q-VLA က 72% ပြီးမြောက်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.41448",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "Motion World Models",
+   "url": "http://arxiv.org/abs/2612.41448v1",
+   "org": "Xiang Li et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A robot control framework that predicts future video, pixel motion and relative depth together from RGB images and a language instruction, then produces actions.",
+   "body": "Motion World Models (MWMs) adapt a pretrained image-text-to-video diffusion model for robot control. The adapted model, called Motion Dreamer, takes the current RGB view and a language instruction.\n\nIt predicts future RGB frames, dense pixel motion and relative depth together. A transformer Action Expert then turns its internal features into a chunk of robot actions in one forward pass.\n\nThe authors report higher success rates than strong baselines, including RGB-only world models, across several robot benchmarks. They say it can be adapted with limited data and modest fine-tuning. Code and models are released for robotics researchers and engineers.",
+   "why": "It shows that predicting motion and depth can help robot control without needing depth sensors as visual input.",
+   "points": [
+    "MWMs jointly predict future RGB frames, pixel motion and relative depth.",
+    "An Action Expert produces action chunks in one forward pass.",
+    "The authors report higher task success than RGB-only world models on several benchmarks.",
+    "Code and models are available for robotics teams."
+   ],
+   "types": [
+    "vla",
+    "world",
+    "video"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "Motion World Models",
+    "points": [
+     "MWMs သည် နောင်လာမည့် RGB frame များ၊ pixel ရွေ့လျားမှုနှင့် relative depth တို့ကို တစ်ပြိုင်နက် ခန့်မှန်းသည်။",
+     "Action Expert တစ်ခုက forward pass တစ်ကြိမ်တည်းဖြင့် action chunk များကို ထုတ်ပေးသည်။",
+     "Benchmark အတော်များများတွင် RGB-only world model များထက် task အောင်မြင်မှု ပိုမြင့်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "Robotics အဖွဲ့များအတွက် code နှင့် model များကို ရယူနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.41331",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "GroundedRUA",
+   "url": "http://arxiv.org/abs/2612.41331v1",
+   "org": "Yuanshuai Li et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A system that adds simple physical checks to a frozen foundation model so it can carry out long mobile manipulation tasks without policy training.",
+   "body": "GroundedRUA helps robot-use agents keep making progress on long tasks. It adds lightweight, deterministic physical computation based on onboard observations and local robot state.\n\nIt checks whether an action is reachable before acting. Afterward, it explains stalled motions and flags uncertain grasps. It also protects stability and earlier progress across steps. It needs no policy training, privileged state or scripted recovery.\n\nUsing one frozen GPT-6.2-Sol model, it reached a 70.7% success rate over 300 BEHAVIOR-1K episodes covering all 100 tasks. It is for teams building robot agents on general models.",
+   "why": "It suggests that physical checks around a general model can support long robot tasks without training a new policy.",
+   "points": [
+    "GroundedRUA adds physical checks to a frozen foundation model.",
+    "It checks reachability, diagnoses failed motions and protects earlier progress.",
+    "It reached 70.7% success over 300 BEHAVIOR-1K episodes spanning 100 tasks.",
+    "It needs no policy training, privileged state or scripted recovery."
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "GroundedRUA",
+    "points": [
+     "GroundedRUA သည် frozen foundation model တစ်ခုတွင် ရုပ်ပိုင်းဆိုင်ရာ စစ်ဆေးမှုများကို ထည့်ပေါင်းပေးသည်။",
+     "၎င်းသည် လက်လှမ်းမီနိုင်မှုကို စစ်ဆေးခြင်း၊ မအောင်မြင်သော လှုပ်ရှားမှုများ၏ အကြောင်းရင်းကို ရှာဖွေခြင်းနှင့် ယခင်ရရှိထားသော တိုးတက်မှုကို ကာကွယ်ခြင်းတို့ ပြုလုပ်သည်။",
+     "Task 100 ပါဝင်သည့် BEHAVIOR-1K episode 300 တွင် အောင်မြင်မှု 70.7% ရရှိခဲ့သည်။",
+     "Policy training၊ privileged state သို့မဟုတ် ကြိုတင်ရေးသားထားသော recovery တို့ မလိုအပ်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.41128",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "MF-OPD",
+   "url": "http://arxiv.org/abs/2612.41128v1",
+   "org": "Yifan Chang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A training method that uses on-policy distillation to improve flow-based vision-language-action models across many robot tasks after pretraining.",
+   "body": "MF-OPD brings on-policy distillation to flow-based vision-language-action models. The authors call it the first framework to do so. It targets multi-task training, where they say existing post-training methods struggle.\n\nThe method builds on ReinFlow and treats flow sampling as a random process rather than a fixed one. This gives a distillation objective for each step over continuous action chunks.\n\nAn Offline Observation Buffer collects observations from student runs, which removes the need for costly online teacher interaction. The work is for robotics teams that want one policy to handle several tasks.",
+   "why": "It offers a way to improve one robot policy on many tasks without running a teacher online.",
+   "points": [
+    "MF-OPD applies on-policy distillation to flow-based VLA models.",
+    "It derives a per-step training objective over continuous action chunks.",
+    "An offline buffer of student observations avoids costly online teacher interaction.",
+    "It is for teams training one robot policy across several tasks."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.41128v1/pipeline2-v2.png",
+    "credit": "Figure from the paper by Yifan Chang et al., arXiv 2612.41128",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.41128"
+   },
+   "my": {
+    "title": "MF-OPD",
+    "points": [
+     "MF-OPD သည် on-policy distillation ကို flow အခြေခံ VLA model များတွင် အသုံးချသည်။",
+     "၎င်းသည် continuous action chunk များအပေါ် step တစ်ခုချင်းစီအတွက် training objective ကို တွက်ထုတ်ယူသည်။",
+     "Student observation များကို သိမ်းထားသည့် offline buffer က ကုန်ကျစရိတ်များသော online teacher interaction ကို ရှောင်ရှားပေးသည်။",
+     "Task အများအပြားအတွက် robot policy တစ်ခုတည်းကို train လုပ်နေသည့် အဖွဲ့များအတွက် ရည်ရွယ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.41052",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "PhysBarrier-WM",
+   "url": "http://arxiv.org/abs/2612.41052v1",
+   "org": "Lngel Kyo",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A three-layer control and safety system for contact-heavy robot manipulation, combining a fast GPU safety filter with a world model that adapts online.",
+   "body": "PhysBarrier-WM targets three problems in GPU-based robot controllers: planners exploiting 4-bit quantization errors, slow safety filters, and fixed models that fail when contact forces shift.\n\nIt uses dithering to remove 4-bit bias, a safety filter with no divisions, and a world model that adapts to contact changes. The filter had zero FP64 false negatives across 400,000 audited polytopes. It ran 11.3x faster than a GPU IPM QP solver.\n\nOn 3D ManiSkill3 holdouts, the system reached 82.3% out-of-distribution safe success with 0.39% penetration. It is for engineers working on fast, safe robot control.",
+   "why": "It shows how safety checks for contact-heavy robot control can run on a GPU within a 1 kHz loop.",
+   "points": [
+    "The system combines dithering, a division-free safety filter and an adaptive world model.",
+    "The filter ran 11.3x faster than a GPU IPM QP solver.",
+    "It reached 82.3% out-of-distribution safe success on 3D ManiSkill3 holdouts.",
+    "Control graphs at 1 kHz held 0.075-0.115 ms p99 latency at batch size 1."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "PhysBarrier-WM",
+    "points": [
+     "ဤ system သည် dithering၊ division-free safety filter နှင့် adaptive world model တို့ကို ပေါင်းစပ်ထားသည်။",
+     "ဤ filter သည် GPU IPM QP solver တစ်ခုထက် 11.3x ပိုမြန်သည်။",
+     "3D ManiSkill3 holdouts များပေါ်တွင် out-of-distribution safe success 82.3% ရရှိခဲ့သည်။",
+     "1 kHz ရှိ control graph များသည် batch size 1 တွင် p99 latency 0.075-0.115 ms ကို ထိန်းထားနိုင်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.41035",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "WSP4VLA",
+   "url": "http://arxiv.org/abs/2612.41035v1",
+   "org": "Hankyeol Kim et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A study of whether weight edits computed by LLM-written programs can help robot policies handle visual changes and carry over to other tasks.",
+   "body": "In Weight Space Programming, a large language model writes a program that computes a weight update. This study tests a program that edits one visual projection in a robot policy, using SmolVLA and X-VLA on LIBERO and Meta-World.\n\nUnder camera rotation, SmolVLA succeeded in 59.6% of trials before editing. An update from other tasks gave 58.0%, while running the program on each task's images gave 77.7%.\n\nOne joint edit per visual change raised success in seven of eight settings on tasks without calibration images. In three of those seven, success fell on clean images. It is for teams adapting robot policies.",
+   "why": "Small weight edits may help robot policies cope with visual changes, but teams must check for lost skills on clean images.",
+   "points": [
+    "An LLM-written program edits one visual projection in a robot policy.",
+    "Per-task edits raised SmolVLA success under camera rotation from 59.6% to 77.7%.",
+    "Joint edits helped in seven of eight settings without task calibration images.",
+    "Success on clean images fell in three of those seven settings."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "WSP4VLA",
+    "points": [
+     "LLM ရေးသားသော ပရိုဂရမ်တစ်ခုက robot policy အတွင်းရှိ visual projection တစ်ခုကို ပြင်ဆင်ပေးသည်။",
+     "Task တစ်ခုချင်းအလိုက် ပြင်ဆင်မှုများက ကင်မရာလှည့်ထားသည့် အခြေအနေတွင် SmolVLA ၏ အောင်မြင်မှုနှုန်းကို 59.6% မှ 77.7% သို့ မြှင့်တင်ပေးခဲ့သည်။",
+     "ပူးတွဲပြင်ဆင်မှုများသည် task calibration ပုံများမပါဘဲ setting ရှစ်ခုအနက် ခုနစ်ခုတွင် အထောက်အကူဖြစ်ခဲ့သည်။",
+     "ထိုခုနစ်ခုအနက် setting သုံးခုတွင် clean image (မူရင်းပုံ) များပေါ်ရှိ အောင်မြင်မှုနှုန်း ကျဆင်းခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.40948",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "SplatWorlds",
+   "url": "http://arxiv.org/abs/2612.40948v1",
+   "org": "Wenzhi He et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A data engine that creates varied 3D Gaussian Splatting scenes and reuses recorded robot interactions across them to make robot training data.",
+   "body": "SplatWorlds makes robot training data with more varied surroundings. It separates the static scene from the moving robot and objects.\n\nThe system generates 3D Gaussian Splatting scenes and turns them into manipulation environments. It collects physics-based interactions once, then reuses them across many environments offline. On one H20 GPU, this step takes 3.2 seconds per sample. The authors report a 2,076.8x marginal speedup over the 2D world model Cosmos 3.\n\nThey also built SplatWorlds-1K, which has 1,116 manipulation environments. The work is for teams training robot policies that must handle unseen places.",
+   "why": "Reusing interactions across generated scenes could make varied robot training data much cheaper to produce.",
+   "points": [
+    "SplatWorlds separates static scenes from robot and object interactions.",
+    "Offline recomposition takes 3.2 seconds per sample on one H20 GPU.",
+    "The authors report a 2,076.8x marginal speedup over Cosmos 3.",
+    "SplatWorlds-1K includes 1,116 3D Gaussian Splatting manipulation environments."
+   ],
+   "types": [
+    "world",
+    "3d"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "SplatWorlds",
+    "points": [
+     "SplatWorlds သည် ငြိမ်နေသော မြင်ကွင်းများကို စက်ရုပ်နှင့် အရာဝတ္ထုတို့၏ အပြန်အလှန် လုပ်ဆောင်ချက်များမှ ခွဲထုတ်ပေးသည်။",
+     "Offline recomposition (ပြန်လည်ပေါင်းစပ်ခြင်း) သည် H20 GPU တစ်လုံးပေါ်တွင် sample တစ်ခုလျှင် 3.2 စက္ကန့် ကြာသည်။",
+     "Cosmos 3 ထက် marginal speedup 2,076.8x ပိုမြန်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "SplatWorlds-1K တွင် 3D Gaussian Splatting manipulation environment ပေါင်း 1,116 ခု ပါဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.40879",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "Applications of world models in autonomous driving",
+   "url": "http://arxiv.org/abs/2612.40879v1",
+   "org": "Zhengxian Chen et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A review of world models for self-driving, covering how they represent future scenes, roll predictions forward and fit into the driving system.",
+   "body": "This review looks at driving world models, which predict how traffic scenes change. They are used for data generation, representation learning, simulation and planning, and each use has different needs.\n\nThe authors compare models that predict sensor data, structured scenes or latent states. This choice affects which errors can be seen and measured. They note that existing benchmarks show gaps between visual quality, trajectory adherence and closed-loop performance.\n\nThey propose reporting a \"credible rollout horizon\", meaning how long predictions stay useful for a given task. It is for people who build or evaluate driving systems.",
+   "why": "It warns that realistic video alone does not show that a world model is useful for planning or simulation.",
+   "points": [
+    "The review covers driving world models for data, learning, simulation and planning.",
+    "It compares sensor, structured scene and latent state predictions.",
+    "Benchmarks show gaps between visual quality and closed-loop driving performance.",
+    "The authors propose reporting how long predictions stay useful for each task."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "အလိုအလျောက် ယာဉ်မောင်းစနစ်တွင် world model များ၏ အသုံးချမှုများ",
+    "points": [
+     "ဤသုံးသပ်ချက်သည် data၊ learning၊ simulation နှင့် planning တို့အတွက် ယာဉ်မောင်း world model များကို လေ့လာထားသည်။",
+     "Sensor၊ structured scene နှင့် latent state ခန့်မှန်းချက်များကို နှိုင်းယှဉ်ထားသည်။",
+     "Benchmark များအရ ရုပ်ပုံအရည်အသွေးနှင့် closed-loop မောင်းနှင်မှု စွမ်းဆောင်ရည်ကြား ကွာဟချက်များ ရှိနေသည်။",
+     "ခန့်မှန်းချက်များသည် task တစ်ခုချင်းအတွက် မည်မျှကြာအောင် အသုံးဝင်နေသည်ကို ဖော်ပြရန် စာတမ်းရေးသူများက အဆိုပြုထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "arxiv:2612.40834",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "WorldPACE",
+   "url": "http://arxiv.org/abs/2612.40834v1",
+   "org": "Yuquan Xue et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A post-training framework that aims to make robot world models follow real physics more closely, especially over long predictions.",
+   "body": "WorldPACE addresses a common problem in world models: predictions can look real but get physics wrong. Examples include false contact dynamics and wrong object state changes.\n\nThe framework steers a frozen policy toward different interactions, then uses the physical outcomes to calibrate the model. It also trains with aligned self-forcing to reduce prediction bias. A feature alignment step ties spatial structure and movement to real observations.\n\nThe authors say it preserves physical fidelity across long predictions. The available text gives no scores. It is for teams that use world models to simulate and evaluate robot behavior.",
+   "why": "Robot teams need world models with correct physics before they can trust them to test policies.",
+   "points": [
+    "WorldPACE is a post-training framework for more physically accurate world models.",
+    "It steers a frozen policy toward varied interactions to calibrate physical outcomes.",
+    "Self-forcing and feature alignment aim to reduce prediction errors.",
+    "It is for teams that simulate and evaluate robot behavior."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-25",
+   "by": "claude",
+   "my": {
+    "title": "WorldPACE",
+    "points": [
+     "WorldPACE သည် ရူပဗေဒအရ ပိုမိုတိကျသော world model များအတွက် post-training framework တစ်ခုဖြစ်သည်။",
+     "ရူပဗေဒဆိုင်ရာ ရလဒ်များကို ချိန်ညှိရန် frozen policy (ပုံသေထားသော policy) ကို ကွဲပြားသည့် အပြန်အလှန် လုပ်ဆောင်ချက်များဆီသို့ ဦးတည်ပေးသည်။",
+     "Self-forcing နှင့် feature alignment တို့သည် ခန့်မှန်းမှုအမှားများကို လျှော့ချရန် ရည်ရွယ်သည်။",
+     "၎င်းသည် စက်ရုပ်၏ အပြုအမူကို simulate လုပ်၍ အကဲဖြတ်သည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
    "id": "paper:2612.39625",
    "kind": "paper",
    "date": "2026-12-23",
@@ -2360,6 +2984,49 @@
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "paper:2612.39353",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://huggingface.co/papers/2612.39353",
+   "org": "Shanghai AI Laboratory",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives.",
+   "body": "Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments.",
+   "points": [
+    "Shanghai AI Laboratory presents Multivac-RSI, a platform for AI that improves itself in repeated rounds.",
+    "Its Unified Loop lets users combine improvement algorithms and rewrite them as they run.",
+    "Agents can also use the loop to improve their own improvement methods.",
+    "Its Unified Gate gives controlled access to different devices and operating environments."
+   ],
+   "score": 43,
+   "hot": true,
+   "seen": "2026-12-25",
+   "by": "rules",
+   "image": {
+    "url": "https://arxiv.org/html/2612.39353v1/architecture.png",
+    "credit": "Figure from the paper by Shanghai AI Laboratory, arXiv 2612.39353",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.39353"
+   },
+   "my": {
+    "title": "Multivac-RSI: Unified Loop နှင့် Gate တို့ဖြင့် General Recursive Self-Improvement ကို ဖြစ်နိုင်စေခြင်း",
+    "points": [
+     "Shanghai AI Laboratory က အကြိမ်ကြိမ် အဆင့်ဆင့်ဖြင့် မိမိကိုယ်ကို တိုးတက်ကောင်းမွန်အောင် လုပ်သည့် AI အတွက် platform တစ်ခုဖြစ်သော Multivac-RSI ကို မိတ်ဆက်လိုက်သည်။",
+     "၎င်း၏ Unified Loop ဖြင့် အသုံးပြုသူများသည် improvement algorithm များကို ပေါင်းစပ်နိုင်ပြီး run နေစဉ်မှာပင် ပြန်လည်ရေးသားနိုင်သည်။",
+     "Agent များကလည်း ၎င်းတို့၏ ကိုယ်ပိုင် တိုးတက်ရေးနည်းလမ်းများကို ပိုကောင်းအောင်လုပ်ရန် ဤ loop ကို အသုံးပြုနိုင်သည်။",
+     "၎င်း၏ Unified Gate က မတူညီသော device များနှင့် operating environment များကို ထိန်းချုပ်ထားသည့် access ဖြင့် အသုံးပြုခွင့်ပေးသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
    }
   },
   {
@@ -3496,6 +4163,51 @@
    }
   },
   {
+   "id": "paper:2612.38897",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "LLaVA-OneVision-2.5",
+   "url": "https://huggingface.co/papers/2612.38897",
+   "org": "LMMs-Lab",
+   "src": "Hugging Face Papers",
+   "area": "omni",
+   "what": "A multimodal model that handles both recorded and live video, using codec-based tokens to take in video at full frame rate.",
+   "body": "LLaVA-OneVision-2.5 is a video understanding model from LMMs-Lab. It covers offline video and live streams in one system.\n\nIt builds its tokens from video codec data. It also uses a duplex inference design called fork-and-commit. Together, the authors say, these allow efficient perception at full frame rate. They report competitive results on multimodal benchmarks, though the summary gives no scores.\n\nIt is for people building applications that need to understand video, including live streams.",
+   "why": "One model for recorded and live video could simplify apps that need to follow every frame of a stream.",
+   "points": [
+    "LMMs-Lab presents one model for both offline and streaming video understanding.",
+    "It uses codec-based tokens to process video at full frame rate.",
+    "A fork-and-commit design supports duplex inference.",
+    "The authors report competitive multimodal benchmark results."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "score": 15,
+   "seen": "2026-12-25",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.38897v1/fig2_blocks.png",
+    "credit": "Figure from the paper by LMMs-Lab, arXiv 2612.38897",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.38897"
+   },
+   "my": {
+    "title": "LLaVA-OneVision-2.5",
+    "points": [
+     "LMMs-Lab က offline နှင့် streaming video နားလည်ခြင်း နှစ်မျိုးလုံးအတွက် model တစ်ခုတည်းကို မိတ်ဆက်လိုက်သည်။",
+     "Video ကို full frame rate ဖြင့် process လုပ်ရန် codec အခြေခံ token များကို အသုံးပြုသည်။",
+     "Fork-and-commit ဒီဇိုင်းက duplex inference ကို ပံ့ပိုးပေးသည်။",
+     "Multimodal benchmark များတွင် ယှဉ်ပြိုင်နိုင်စွမ်းရှိသော ရလဒ်များ ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-25"
+   }
+  },
+  {
    "id": "paper:2612.38446",
    "kind": "paper",
    "date": "2026-12-23",
@@ -3781,6 +4493,38 @@
    "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "curated:spacex-is-reportedly-nvidia-s-biggest-customer",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "SpaceX is reportedly NVIDIA's biggest customer",
+   "org": "NVIDIA and SpaceX",
+   "src": "The Next Web and TrendForce, on a New York Times report",
+   "area": "other",
+   "what": "The New York Times reports that SpaceX is set to spend about $250B on NVIDIA chips in 2027, and gets special discounts and faster deliveries. The report cites unnamed people. NVIDIA disputed one part of the story, and SpaceX didn't comment.",
+   "points": [
+    "SpaceX is set to spend about $250B on NVIDIA chips in 2027, The New York Times reports.",
+    "The report says SpaceX gets special discounts and faster deliveries.",
+    "The report cites unnamed people.",
+    "NVIDIA disputed one part of the story, and SpaceX didn't comment."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "SpaceX သည် NVIDIA ၏ အကြီးဆုံး ဝယ်ယူသူ ဖြစ်သည်ဟု ဆို",
+    "points": [
+     "SpaceX သည် 2027 ခုနှစ်တွင် NVIDIA chip များအတွက် $250B ခန့် သုံးစွဲမည်ဟု The New York Times က ဖော်ပြသည်။",
+     "SpaceX သည် အထူးလျှော့ဈေးများနှင့် ပိုမြန်သော ပို့ဆောင်မှုများ ရရှိသည်ဟု သတင်းတွင် ဆိုထားသည်။",
+     "ယင်းသတင်းသည် အမည်မဖော်သူများကို ကိုးကားထားသည်။",
+     "NVIDIA က သတင်း၏ အစိတ်အပိုင်းတစ်ခုကို ငြင်းဆိုခဲ့ပြီး SpaceX က မှတ်ချက်မပေးခဲ့ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -6524,6 +7268,71 @@
     "types_checked": true,
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:omni-agent",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Omni-Agent",
+   "org": "Omni-Verses",
+   "src": "arXiv paper and Hugging Face daily papers",
+   "area": "agents",
+   "what": "An open-source tool layer that helps any language model read unusual files, such as medical scans, LiDAR, brain signals and earthquake data, with no training. In the authors' own tests it raised answer accuracy by 8.8 points on average across ten models.",
+   "points": [
+    "Omni-Agent is an open-source tool layer that helps any language model read unusual files, with no training.",
+    "It handles medical scans, LiDAR, brain signals and earthquake data, among others.",
+    "It raised answer accuracy by 8.8 points on average across ten models in the authors' own tests."
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "Omni-Agent",
+    "points": [
+     "Omni-Agent သည် မည်သည့် language model ကိုမဆို လေ့ကျင့်မှု မလိုဘဲ ထူးခြားသော ဖိုင်အမျိုးအစားများ ဖတ်နိုင်ရန် ကူညီပေးသည့် open-source tool layer တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် ဆေးဘက်ဆိုင်ရာ scan များ၊ LiDAR၊ ဦးနှောက်လှိုင်း အချက်ပြများနှင့် ငလျင်ဒေတာ စသည်တို့ကို ကိုင်တွယ်နိုင်သည်။",
+     "စာရေးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ၎င်းသည် model ဆယ်ခု၌ အဖြေတိကျမှုကို ပျမ်းမျှ 8.8 point မြှင့်တင်ပေးခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:minimax-m4-helps-design-a-chip",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "MiniMax M4 helps design a chip",
+   "org": "MiniMax",
+   "src": "Pandaily and AI Affairs",
+   "area": "research",
+   "what": "MiniMax says its M4 model wrote the design code for an AI accelerator with about 4.3 million logic gates. It passed tests on reprogrammable chips, but no real chip has been reported. MiniMax also signed deals with four Chinese chip design software firms.",
+   "points": [
+    "MiniMax says its M4 model wrote the design code for an AI accelerator.",
+    "The design has about 4.3 million logic gates.",
+    "It passed tests on reprogrammable chips, but no real chip has been reported.",
+    "MiniMax also signed deals with four Chinese chip design software firms."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2026-12-25",
+   "by": "curated",
+   "my": {
+    "title": "MiniMax M4 က chip ဒီဇိုင်းထုတ်ရာတွင် ကူညီ",
+    "points": [
+     "MiniMax က ၎င်း၏ M4 model သည် AI accelerator တစ်ခုအတွက် ဒီဇိုင်း code ကို ရေးသားခဲ့သည်ဟု ဆိုသည်။",
+     "ဤဒီဇိုင်းတွင် logic gate 4.3 million ခန့် ပါဝင်သည်။",
+     "ပြန်လည် program ရေးသွင်းနိုင်သော chip များပေါ်တွင် စမ်းသပ်မှုများ အောင်မြင်ခဲ့သော်လည်း chip အစစ် ထုတ်လုပ်ထားကြောင်း ဖော်ပြထားခြင်း မရှိသေးပါ။",
+     "MiniMax သည် တရုတ် chip ဒီဇိုင်း software ကုမ္ပဏီ လေးခုနှင့်လည်း သဘောတူညီချက်များ လက်မှတ်ရေးထိုးခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1
    }
   },
