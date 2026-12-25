@@ -439,6 +439,58 @@
  ],
  "items": [
   {
+   "id": "curated:longtail-tts",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "LongTail-TTS",
+   "org": "Sakana AI",
+   "src": "Sakana AI's project page and Hugging Face model card",
+   "area": "media",
+   "what": "A Japanese voice model that reads rare and literary kanji correctly from plain text, with no reading hints. It has one built-in voice and is tuned from Qwen3-TTS.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:chotu-tts-v0-3",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Chotu-TTS v0.3",
+   "org": "KingNish",
+   "src": "The Hugging Face model card",
+   "area": "media",
+   "what": "A trending English voice model that takes up less than 1 MB. Its maker says it speaks up to 125 times faster than real time on one CPU core, with eight voices.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:xiaoda-work-assistant",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Xiaoda work assistant",
+   "org": "Baidu",
+   "src": "AI Weekly, citing TechNode",
+   "area": "agents",
+   "what": "An AI assistant for office work that Baidu says can run several tasks at once and keep going without repeated instructions. A desktop version is in beta testing.",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:ai-made-attacks-hit-papercut-print-servers",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "AI-made attacks hit PaperCut print servers",
+   "org": "PaperCut",
+   "src": "The Hacker News, citing PaperCut",
+   "area": "other",
+   "what": "PaperCut warns that attackers are using AI-generated, multi-step attacks on its internet-facing print servers, and fixes are due around December 28. Anthropic's researchers spotted suspicious activity and used Claude to reproduce the exploits in a lab.",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
    "id": "curated:compass-1-weights",
    "kind": "post",
    "date": "2026-12-25",
