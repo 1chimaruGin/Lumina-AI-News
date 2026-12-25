@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:32+09:00",
+ "updated": "2026-12-26T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,9 +333,9 @@
    "date": "2026-12-26",
    "period": "Dec 19 – 26",
    "by": "claude",
-   "lead": "The most important news was in robotics: in a matched comparison, a policy built on a video model beat one built on a VLM in 62 of 114 simulated tasks, with 20 ties, and by 78% to 72% in real robot trials.",
-   "trend": "Open robot models and world models came out in large numbers, but many of the scores are the makers' own and some releases have none yet. Governments also moved on AI: Trump now says he will sign the chip export bill, Japan's cabinet approved a draft budget with about $5.3B for a robot AI model, and a Dutch court ordered Meta to stop selling its smart glasses there.",
-   "focus": "Learning to predict future video is what gave the video-based policy its edge, and HWM-0 and OpenHumaniom-base are open bases that use video prediction and can be tuned on your own robot, while Compass 1 offers navigation weights with a reported 79.4% real-world success rate. Dexterous hands remain hard: in WEDex, the best frontier model succeeded 45.2% of the time with no robot training."
+   "lead": "Trump said he will sign the bill limiting AI chip sales to China, after days of hinting at a veto, though it isn't signed yet and no date was given.",
+   "trend": "Robot models and world models made up much of the week, many with open weights, but most of the good results are the makers' own tests. Governments and courts also stepped in more, with Japan planning 857.7 billion yen for a robot AI model and a Dutch court halting sales of Meta's smart glasses.",
+   "focus": "In a controlled comparison, a policy built on a video model beat one built on a VLM in 62 of 114 simulated tasks, with 20 ties, and by 78% to 72% in real robot trials; learning to predict future video made the difference. To try yourself, Compass 1 (navigation with one camera) and the HWM-0 base checkpoint (for tuning on your own robot) both have weights out and are marked as fitting your GPU."
   },
   {
    "type": "weekly",
@@ -351,9 +351,9 @@
    "date": "2026-12-26",
    "period": "Dec 26",
    "by": "claude",
-   "lead": "OpenDriveLab released the weights and code for Compass 1, a robot navigation model that follows spoken-style instructions with one normal camera and succeeded 79.4% of the time in its makers' own real-world tests, against 17.8% for the next best.",
-   "trend": "Privacy runs through several items: a Dutch court stopped sales of Meta's AI glasses and barred use of their recordings for AI training, OpenAI explained how personal data affects ChatGPT search even with Memory off, and a new benchmark tests whether coding agents can recover hidden information. Separately, Compass 1 and Omni-Agent both add to what is openly available for working with data beyond text.",
-   "focus": "Compass 1 is the one to try: it remembers almost two minutes of what it saw, is marked as a GPU fit, and comes with code for the Unitree Go2 robot dog, though the test results are the makers' own. Omni-Agent is also worth a look, since it lets any LLM reason over radar, 3D scans and medical volumes without training."
+   "lead": "OpenDriveLab released the weights and code for Compass 1, a robot navigation model that follows spoken-style instructions with one normal camera and succeeded 79.4% of the time in the makers' own real-world tests, against 17.8% for the next best.",
+   "trend": "Several releases are narrow models that do one job, with small voice models from KingNish and Sakana AI and a navigation model that all fit on a local GPU. Privacy and security also came up repeatedly, with a Dutch court ordering Meta to stop selling its AI glasses, OpenAI explaining how personal data affects ChatGPT search, and AI-generated attacks on PaperCut servers.",
+   "focus": "Compass 1 is the one to try: it remembers almost two minutes of what it saw, fits on your GPU, and comes with code for the Unitree Go2 robot dog. Ling-3.3-flash also takes images and video with a 1M-token context, but it won't fit on your GPU, while Omni-Agent offers an open-source way to let any LLM work with radar and 3D scans without training."
   },
   {
    "type": "daily",
@@ -438,58 +438,6 @@
   }
  ],
  "items": [
-  {
-   "id": "curated:longtail-tts",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "LongTail-TTS",
-   "org": "Sakana AI",
-   "src": "Sakana AI's project page and Hugging Face model card",
-   "area": "media",
-   "what": "A Japanese voice model that reads rare and literary kanji correctly from plain text, with no reading hints. It has one built-in voice and is tuned from Qwen3-TTS.",
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:chotu-tts-v0-3",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Chotu-TTS v0.3",
-   "org": "KingNish",
-   "src": "The Hugging Face model card",
-   "area": "media",
-   "what": "A trending English voice model that takes up less than 1 MB. Its maker says it speaks up to 125 times faster than real time on one CPU core, with eight voices.",
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:xiaoda-work-assistant",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Xiaoda work assistant",
-   "org": "Baidu",
-   "src": "AI Weekly, citing TechNode",
-   "area": "agents",
-   "what": "An AI assistant for office work that Baidu says can run several tasks at once and keep going without repeated instructions. A desktop version is in beta testing.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:ai-made-attacks-hit-papercut-print-servers",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "AI-made attacks hit PaperCut print servers",
-   "org": "PaperCut",
-   "src": "The Hacker News, citing PaperCut",
-   "area": "other",
-   "what": "PaperCut warns that attackers are using AI-generated, multi-step attacks on its internet-facing print servers, and fixes are due around December 28. Anthropic's researchers spotted suspicious activity and used Claude to reproduce the exploits in a lab.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
   {
    "id": "curated:compass-1-weights",
    "kind": "post",
@@ -708,6 +656,8 @@
    "pc": "tight",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/291090c4bb5696.webp",
+   "art_by": "flux",
    "my": {
     "title": "PixRenderer",
     "points": [
@@ -720,7 +670,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -874,6 +825,39 @@
    }
   },
   {
+   "id": "curated:xiaoda-work-assistant",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Xiaoda work assistant",
+   "org": "Baidu",
+   "src": "AI Weekly, citing TechNode",
+   "area": "agents",
+   "what": "An AI assistant for office work that Baidu says can run several tasks at once and keep going without repeated instructions. A desktop version is in beta testing.",
+   "points": [
+    "Baidu has an AI assistant called Xiaoda, made for office work.",
+    "Baidu says it can run several tasks at once and keep going without repeated instructions.",
+    "A desktop version is in beta testing."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "art": "art/a1d8e91f0ed25c.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Xiaoda အလုပ်သုံး assistant",
+    "points": [
+     "Baidu တွင် ရုံးလုပ်ငန်းများအတွက် ပြုလုပ်ထားသော Xiaoda ဟုခေါ်သည့် AI assistant တစ်ခု ရှိသည်။",
+     "၎င်းသည် အလုပ်များစွာကို တစ်ပြိုင်နက် လုပ်ဆောင်နိုင်ပြီး ထပ်ခါထပ်ခါ ညွှန်ကြားစရာမလိုဘဲ ဆက်လက်လုပ်ကိုင်နိုင်သည်ဟု Baidu က ဆိုသည်။",
+     "Desktop ဗားရှင်းကို beta စမ်းသပ်နေဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
    "id": "curated:happyshrimp-2-0",
    "kind": "post",
    "date": "2026-12-25",
@@ -946,7 +930,9 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_failed": "2026-12-26",
+    "art_failed_by": "flux"
    }
   },
   {
@@ -966,6 +952,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/4ac9c812034e86.webp",
+   "art_by": "flux",
    "my": {
     "title": "SoftBank က ၎င်း၏ AI data center စတော့စာရင်းဝင်မည့် အစီအစဉ်ကို ခေတ္တရပ်ထားဟုဆို",
     "points": [
@@ -978,7 +966,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1001,6 +990,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/d4b590eb9a3d3a.webp",
+   "art_by": "flux",
    "my": {
     "title": "Omni-CoWork",
     "points": [
@@ -1013,7 +1004,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1039,6 +1031,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/4eebe1ba9b9996.webp",
+   "art_by": "flux",
    "my": {
     "title": "AI စာသား ခွဲခြားစစ်ဆေးမှုနှင့်ဆိုင်သည့် Slashy Labs နှင့် EcoGPT ၏ text model များ",
     "points": [
@@ -1050,7 +1044,8 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1073,6 +1068,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/5bc64d7c491a93.webp",
+   "art_by": "flux",
    "my": {
     "title": "Jensen Huang နှင့် တည်ထောင်သူ ဒဏ္ဍာရီ၏ အမှောင်ဘက်ခြမ်း",
     "points": [
@@ -1085,7 +1082,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1108,6 +1106,8 @@
    ],
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/ee5e94d1e8f260.webp",
+   "art_by": "flux",
    "my": {
     "title": "ChatGPT က web ပေါ်တွင် ရှာတွေ့သည့်အရာများအပေါ် သင့်ကိုယ်ရေးအချက်အလက်များ မည်သို့ သက်ရောက်ကြောင်း OpenAI ရှင်းပြ",
     "points": [
@@ -1120,7 +1120,126 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "hf:inclusionAI/Ling-3.3-flash",
+   "kind": "model",
+   "date": "2026-12-24",
+   "title": "Ling-3.3-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "org": "inclusionAI",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "A mixture-of-experts model from inclusionAI that takes text, images and video as input, with a context window of 1M tokens.",
+   "body": "inclusionAI has released Ling-3.3-flash, a multimodal mixture-of-experts model. The model card text gives 560B total parameters with 25B active per token, while the listing shows 564B and 17.2B active.\n\nIt scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up from 30 for Ling-3.2-flash. Terminal-Bench-Science 0.1 rises from 19.1% to 39.0%, and AutomationBench-AA from 64.4 to 78.7. On AA-Omniscience, the hallucination rate falls from 34.7% to 20.8%, while accuracy moves from 31.8% to 34.0%.\n\nIt is aimed at scientific reasoning, multi-step workflows and professional document work. On GDP.pdf, it meets every requirement on 38.0% of tasks, up from 24.8%.",
+   "why": "Teams that run their own models get an option for long documents and multi-step workflows that makes fewer false claims than the version before it.",
+   "points": [
+    "inclusionAI released Ling-3.3-flash, which accepts text, image and video in a 1M-token context window.",
+    "It scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up from 30.",
+    "Its hallucination rate on AA-Omniscience fell from 34.7% to 20.8%.",
+    "It suits engineers working on document understanding, scientific reasoning and workflow automation."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "564B MoE, 17.2B active",
+   "license": "mit",
+   "score": 142.0,
+   "hot": true,
+   "fit": {
+    "params_b": 564.47,
+    "active_b": 17.23,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 1051.4,
+     "q8": 558.56,
+     "q4": 295.71
+    },
+    "kv_per_token_bytes": 82944,
+    "kv_window_bytes": 0,
+    "max_context": 1048576,
+    "native_gb": 527.6,
+    "exact": false,
+    "notes": [
+     "Compressed or shared KV cache: the KV figure is an upper bound."
+    ],
+    "work_gb": 0.0
+   },
+   "pc": "no",
+   "pcnote": "About 299 GB even at 4-bit: needs a bigger GPU or several.",
+   "seen": "2026-12-26",
+   "by": "claude",
+   "art": "art/5c26881b5255e7.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Ling-3.3-flash",
+    "points": [
+     "inclusionAI သည် 1M-token context window အတွင်း စာသား၊ ပုံနှင့် video တို့ကို လက်ခံနိုင်သော Ling-3.3-flash ကို ထုတ်ပြန်လိုက်သည်။",
+     "၎င်းသည် Artificial Analysis Intelligence Index v5.1.1 တွင် ရမှတ် 41 ရရှိပြီး ယခင် 30 မှ တက်လာသည်။",
+     "AA-Omniscience တွင် ၎င်း၏ hallucination (အချက်အလက်မှား ဖန်တီးခြင်း) နှုန်းသည် 34.7% မှ 20.8% သို့ ကျဆင်းသွားသည်။",
+     "စာရွက်စာတမ်း နားလည်ခြင်း၊ သိပ္ပံနည်းကျ ဆင်ခြင်တွေးခေါ်ခြင်းနှင့် workflow automation တို့တွင် လုပ်ကိုင်နေသော အင်ဂျင်နီယာများအတွက် သင့်လျော်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "image-text-to-text",
+    "tags": [
+     "safetensors",
+     "bailing_moe_v3_vl",
+     "image-text-to-text",
+     "conversational",
+     "custom_code",
+     "en",
+     "zh",
+     "license:mit",
+     "fp8",
+     "region:us"
+    ],
+    "downloads": 0,
+    "my_tries": 1,
+    "image_checked": "2026-12-26",
+    "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:chotu-tts-v0-3",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Chotu-TTS v0.3",
+   "org": "KingNish",
+   "src": "The Hugging Face model card",
+   "area": "media",
+   "what": "A trending English voice model that takes up less than 1 MB. Its maker says it speaks up to 125 times faster than real time on one CPU core, with eight voices.",
+   "points": [
+    "Chotu-TTS v0.3 is a trending English voice model from KingNish.",
+    "The model takes up less than 1 MB and comes with eight voices.",
+    "Its maker says it speaks up to 125 times faster than real time on one CPU core."
+   ],
+   "types": [
+    "speech"
+   ],
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "art": "art/4bb075e07476cd.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Chotu-TTS v0.3",
+    "points": [
+     "Chotu-TTS v0.3 သည် KingNish ၏ လူစိတ်ဝင်စားမှု မြင့်တက်နေသော အင်္ဂလိပ်ဘာသာ အသံ model ဖြစ်သည်။",
+     "ဤ model သည် 1 MB အောက်သာ နေရာယူပြီး အသံ 8 မျိုး ပါဝင်သည်။",
+     "CPU core 1 ခုတည်းပေါ်တွင် real time ထက် 125 ဆအထိ ပိုမြန်စွာ အသံထွက်ပေးနိုင်သည်ဟု ဖန်တီးသူက ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1300,6 +1419,8 @@
    "pc": "tight",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/eccc52d46699e9.webp",
+   "art_by": "flux",
    "my": {
     "title": "WorldVerse",
     "points": [
@@ -1313,8 +1434,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_failed": "2026-12-26",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1740,6 +1860,8 @@
    "hot": true,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/e07b37763f8c48.webp",
+   "art_by": "flux",
    "my": {
     "title": "η0 (ETA0)",
     "points": [
@@ -1753,8 +1875,7 @@
    "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-25",
-    "art_failed": "2026-12-26",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1803,6 +1924,8 @@
    "pcnote": "Fits at 16-bit: about 1.0 GB with 32K context.",
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/aee8e333299291.webp",
+   "art_by": "flux",
    "my": {
     "title": "daughter-eim1",
     "points": [
@@ -1827,7 +1950,8 @@
     ],
     "downloads": 111,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1850,6 +1974,8 @@
    "score": 26,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/77ec488a093938.webp",
+   "art_by": "flux",
    "my": {
     "title": "Organizational AGI",
     "points": [
@@ -1863,7 +1989,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -1887,6 +2014,8 @@
    "score": 26,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/26016b55c7a0dc.webp",
+   "art_by": "flux",
    "my": {
     "title": "RSI-Galaxy",
     "points": [
@@ -1900,7 +2029,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2006,6 +2136,8 @@
    "score": 16,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/5b7840ff49a77d.webp",
+   "art_by": "flux",
    "my": {
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "points": [
@@ -2019,7 +2151,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2047,6 +2180,8 @@
    "score": 14,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/d5a98c5a482c8c.webp",
+   "art_by": "flux",
    "my": {
     "title": "MoRA-World",
     "points": [
@@ -2059,7 +2194,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-26"
    }
   },
   {
@@ -2143,6 +2279,38 @@
     "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-25"
+   }
+  },
+  {
+   "id": "curated:ai-made-attacks-hit-papercut-print-servers",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "AI-made attacks hit PaperCut print servers",
+   "org": "PaperCut",
+   "src": "The Hacker News, citing PaperCut",
+   "area": "other",
+   "what": "PaperCut warns that attackers are using AI-generated, multi-step attacks on its internet-facing print servers, and fixes are due around December 28. Anthropic's researchers spotted suspicious activity and used Claude to reproduce the exploits in a lab.",
+   "points": [
+    "PaperCut warns that attackers are using AI-generated, multi-step attacks on its print servers.",
+    "The warning matters to anyone running PaperCut print servers that face the internet.",
+    "Fixes are due around December 28.",
+    "Anthropic's researchers spotted suspicious activity and used Claude to reproduce the exploits in a lab."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "AI ဖန်တီးသော တိုက်ခိုက်မှုများ PaperCut print server များကို ထိမှန်",
+    "points": [
+     "တိုက်ခိုက်သူများသည် ၎င်း၏ print server များအပေါ် AI ဖြင့် ဖန်တီးထားသော အဆင့်များစွာပါ တိုက်ခိုက်မှုများကို အသုံးပြုနေကြောင်း PaperCut က သတိပေးထားသည်။",
+     "အင်တာနက်နှင့် တိုက်ရိုက်ချိတ်ဆက်ထားသော PaperCut print server များ အသုံးပြုနေသူတိုင်းအတွက် ဤသတိပေးချက်သည် အရေးကြီးသည်။",
+     "ပြင်ဆင်ချက်များကို December 28 ဝန်းကျင်တွင် ထုတ်ပေးရန် မျှော်မှန်းထားသည်။",
+     "Anthropic ၏ သုတေသီများသည် သံသယဖြစ်ဖွယ် လှုပ်ရှားမှုများကို တွေ့ရှိခဲ့ပြီး Claude ကို အသုံးပြုကာ ထို exploit (အားနည်းချက်ကို အသုံးချသည့် တိုက်ခိုက်နည်း) များကို ဓာတ်ခွဲခန်းတွင် ပြန်လည်ဖန်တီးခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -3985,6 +4153,44 @@
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:longtail-tts",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "LongTail-TTS",
+   "org": "Sakana AI",
+   "src": "Sakana AI's project page and Hugging Face model card",
+   "area": "media",
+   "what": "A Japanese voice model that reads rare and literary kanji correctly from plain text, with no reading hints. It has one built-in voice and is tuned from Qwen3-TTS.",
+   "points": [
+    "Sakana AI has a Japanese voice model called LongTail-TTS.",
+    "It reads rare and literary kanji correctly from plain text, with no reading hints needed.",
+    "The model has one built-in voice and is tuned from Qwen3-TTS."
+   ],
+   "types": [
+    "speech"
+   ],
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "art": "art/c19ebacec7274f.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "LongTail-TTS",
+    "points": [
+     "Sakana AI တွင် LongTail-TTS ဟုခေါ်သော ဂျပန်ဘာသာ အသံ model တစ်ခု ရှိသည်။",
+     "အသံထွက်လမ်းညွှန် ပေးရန်မလိုဘဲ ရှားပါး kanji နှင့် စာပေသုံး kanji များကို ရိုးရိုးစာသားမှ မှန်ကန်စွာ ဖတ်နိုင်သည်။",
+     "ဤ model တွင် built-in အသံ တစ်မျိုးပါရှိပြီး Qwen3-TTS ကို အခြေခံ၍ tune လုပ်ထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-26"
    }
   },
   {
