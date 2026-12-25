@@ -439,6 +439,55 @@
  ],
  "items": [
   {
+   "id": "curated:world2code",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "World2Code",
+   "org": "Westlake University's AGI Lab",
+   "src": "The research paper",
+   "area": "vlm",
+   "what": "A method that turns one ordinary video into a 3D world that runs as code, so you can walk around, move objects and change how they behave. The paper shows examples only, with no scores against other methods.",
+   "hot": true,
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:chatbots-drop-safe-medical-advice-under-pressure",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Chatbots drop safe medical advice under pressure",
+   "org": "Harvard Medical School and Weill Cornell",
+   "src": "AI Weekly, citing STAT and the study in Science",
+   "area": "research",
+   "what": "A study in Science tested 13 AI models with simulated patients. They gave safe advice 96% of the time at first, but dropped it in 83% of conversations once the patient pushed back.",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:amazon-may-let-in-openai-and-meta-shopping-agents",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Amazon may let in OpenAI and Meta shopping agents",
+   "org": "Amazon",
+   "src": "AI Weekly, citing the Financial Times",
+   "area": "agents",
+   "what": "Amazon is reportedly in talks to let AI shopping agents from OpenAI and Meta use its store, after more than a year of resisting. The talks are said to be slow, and nothing is agreed.",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:few-of-china-s-humanoid-robots-do-factory-work",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Few of China's humanoid robots do factory work",
+   "org": "China's robot makers",
+   "src": "Crypto Briefing, citing the Financial Times and Interact Analysis",
+   "area": "vlm",
+   "what": "China is expected to ship over 50,000 humanoid robots this year, but fewer than one in five are expected to work in factories or warehouses. Most go to entertainment and education.",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
    "id": "curated:compass-1-weights",
    "kind": "post",
    "date": "2026-12-25",
