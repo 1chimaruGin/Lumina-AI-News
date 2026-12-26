@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:47+09:00",
+ "updated": "2026-12-26T12:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -439,20 +439,6 @@
  ],
  "items": [
   {
-   "id": "curated:rh-h3-infinite",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "RH-H3 Infinite",
-   "org": "RunningHub (Haima Cloud)",
-   "src": "RunningHub's Hugging Face and GitHub pages, and Sohu",
-   "area": "media",
-   "what": "An open engine that makes video with sound about as fast as you watch it, for live streams and virtual hosts. In the makers' own test, eight RTX 5090 cards made a 600-second video in 596 seconds. One RTX 5090 can make clips offline, at about 27 seconds of work for 5 seconds of video.",
-   "hot": true,
-   "pc": "no",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
    "id": "curated:xr-harness",
    "kind": "post",
    "date": "2026-12-25",
@@ -461,9 +447,29 @@
    "src": "X Square Robot's GitHub page, FreshWeights and AI-Bot daily news",
    "area": "vlm",
    "what": "An open framework that lets a reasoning model find out what a robot can do, then guide it while a VLA handles the movement. It works through adapters, so the same setup can move to another robot or simulator. An early preview was already public in November, and the coverage gives no test scores.",
+   "points": [
+    "X Square Robot's XR-Harness is an open framework that lets a reasoning model guide a robot.",
+    "The reasoning model learns what the robot can do, while a VLA handles the movement.",
+    "It works through adapters, so the same setup can move to another robot or simulator.",
+    "An early preview was already public in November, and the coverage gives no test scores."
+   ],
    "hot": true,
    "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "XR-Harness",
+    "points": [
+     "X Square Robot ၏ XR-Harness သည် reasoning model က စက်ရုပ်ကို လမ်းညွှန်နိုင်စေသော open framework ဖြစ်သည်။",
+     "Reasoning model က စက်ရုပ် ဘာလုပ်နိုင်သည်ကို လေ့လာပြီး VLA က လှုပ်ရှားမှုကို ကိုင်တွယ်သည်။",
+     "၎င်းသည် adapter များမှတစ်ဆင့် အလုပ်လုပ်သောကြောင့် တူညီသော setup ကို အခြားစက်ရုပ် သို့မဟုတ် simulator သို့ ပြောင်းရွှေ့အသုံးပြုနိုင်သည်။",
+     "အစောပိုင်း preview ကို November ကတည်းက လူသိရှင်ကြား ထုတ်ပြထားပြီးဖြစ်ကာ သတင်းဖော်ပြချက်တွင် စမ်းသပ်ရမှတ်များ မပါဝင်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:sanotts",
@@ -474,22 +480,31 @@
    "src": "The Hugging Face model card, updated December 25",
    "area": "media",
    "what": "A trending family of tiny voice models that can speak in real time on a chip costing about $3, or inside a web browser. The latest update lists small voices for 50 languages, including Japanese but not Burmese.",
+   "points": [
+    "Ampixa Labs' sanoTTS is a trending family of tiny voice models.",
+    "The models can speak in real time on a chip costing about $3, or inside a web browser.",
+    "The latest update lists small voices for 50 languages, including Japanese but not Burmese."
+   ],
+   "types": [
+    "speech"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:anthropic-tests-a-speed-limit-on-ai-self-improvement",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Anthropic tests a speed limit on AI self-improvement",
-   "org": "Anthropic",
-   "src": "Anthropic's report",
-   "area": "research",
-   "what": "Anthropic held back its new internal model, called Model 8 in the report, from AI capabilities research for 14 days. That work took about 0.3% of the model's use, against about 12% for the model before it. Anthropic says it was a small test, and the line between safety and capabilities work wasn't always clear.",
-   "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "sanoTTS",
+    "points": [
+     "Ampixa Labs ၏ sanoTTS သည် လူစိတ်ဝင်စားမှုများလာနေသော အလွန်သေးငယ်သည့် အသံ model အစုတစ်ခု ဖြစ်သည်။",
+     "ဤ model များသည် $3 ခန့်သာ ကျသင့်သော chip ပေါ်တွင် သို့မဟုတ် web browser အတွင်း၌ real time စကားပြောနိုင်သည်။",
+     "နောက်ဆုံး update တွင် ဘာသာစကား 50 အတွက် အရွယ်သေး voice များကို ဖော်ပြထားရာ ဂျပန်ဘာသာ ပါဝင်သော်လည်း မြန်မာဘာသာ မပါဝင်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:robotdlss-distilled",
@@ -1608,6 +1623,43 @@
     "my_tries": 1,
     "image_checked": "2026-12-26",
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:rh-h3-infinite",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "RH-H3 Infinite",
+   "org": "RunningHub (Haima Cloud)",
+   "src": "RunningHub's Hugging Face and GitHub pages, and Sohu",
+   "area": "media",
+   "what": "An open engine that makes video with sound about as fast as you watch it, for live streams and virtual hosts. In the makers' own test, eight RTX 5090 cards made a 600-second video in 596 seconds. One RTX 5090 can make clips offline, at about 27 seconds of work for 5 seconds of video.",
+   "points": [
+    "RunningHub (Haima Cloud) has an open engine that makes video with sound about as fast as you watch it.",
+    "It is meant for live streams and virtual hosts.",
+    "In the makers' own test, eight RTX 5090 cards made a 600-second video in 596 seconds.",
+    "One RTX 5090 can make clips offline, taking about 27 seconds for 5 seconds of video."
+   ],
+   "types": [
+    "video"
+   ],
+   "hot": true,
+   "pc": "no",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "RH-H3 Infinite",
+    "points": [
+     "RunningHub (Haima Cloud) တွင် ကြည့်ရှုသည့်အမြန်နှုန်းနီးပါးဖြင့် အသံပါဗီဒီယို ဖန်တီးပေးနိုင်သော open engine တစ်ခု ရှိသည်။",
+     "၎င်းကို live stream များနှင့် virtual host များအတွက် ရည်ရွယ်ထားသည်။",
+     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် RTX 5090 ကတ် 8 ခုသည် 600-second ဗီဒီယိုတစ်ခုကို 596 seconds အတွင်း ဖန်တီးခဲ့သည်။",
+     "RTX 5090 တစ်ခုတည်းဖြင့် clip များကို offline ဖန်တီးနိုင်ပြီး 5 seconds စာ ဗီဒီယိုအတွက် 27 seconds ခန့် ကြာသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -12124,6 +12176,38 @@
    }
   },
   {
+   "id": "curated:anthropic-tests-a-speed-limit-on-ai-self-improvement",
+   "kind": "post",
+   "date": "2026-12-21",
+   "title": "Anthropic tests a speed limit on AI self-improvement",
+   "org": "Anthropic",
+   "src": "Anthropic's report",
+   "area": "research",
+   "what": "Anthropic held back its new internal model, called Model 8 in the report, from AI capabilities research for 14 days. That work took about 0.3% of the model's use, against about 12% for the model before it. Anthropic says it was a small test, and the line between safety and capabilities work wasn't always clear.",
+   "points": [
+    "Anthropic held back a new internal model from AI capabilities research for 14 days.",
+    "That work took about 0.3% of the model's use, against about 12% for the model before it.",
+    "The report calls the new model Model 8.",
+    "Anthropic says the test was small, and the line between safety and capabilities work wasn't always clear."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "AI ၏ ကိုယ်တိုင်တိုးတက်မှုအပေါ် အမြန်နှုန်းကန့်သတ်ချက်ကို Anthropic စမ်းသပ်",
+    "points": [
+     "Anthropic သည် internal model အသစ်တစ်ခုကို AI စွမ်းရည်မြှင့်တင်ရေး သုတေသနတွင် 14 ရက်ကြာ အသုံးမပြုဘဲ ထိန်းထားခဲ့သည်။",
+     "ထိုလုပ်ငန်းသည် model ၏ အသုံးပြုမှုတွင် 0.3% ခန့် ရှိခဲ့ပြီး ယခင် model တွင်မူ 12% ခန့် ရှိခဲ့သည်။",
+     "အစီရင်ခံစာတွင် model အသစ်ကို Model 8 ဟု ခေါ်ထားသည်။",
+     "စမ်းသပ်မှုသည် သေးငယ်ခဲ့ပြီး ဘေးကင်းရေးလုပ်ငန်းနှင့် စွမ်းရည်မြှင့်တင်ရေးလုပ်ငန်းကြား စည်းမျဉ်းသည် အမြဲတမ်း မရှင်းလင်းခဲ့ဟု Anthropic က ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
    "id": "curated:claude-3d-builds",
    "kind": "post",
    "date": "2026-12-21",
@@ -16702,186 +16786,6 @@
      "360°-JEPA သည် ကြိုတင် train ထားပြီး freeze လုပ်ထားသော vision encoder များကို latent representation များ ခန့်မှန်းနိုင်ရန် train ပေးခြင်းဖြင့် 360° panorama ပုံများနှင့် လိုက်လျောညီထွေဖြစ်အောင် ပြုလုပ်ပေးပါသည်။",
      "ဂျီဩမေတြီနှင့် semantic (အဓိပ္ပာယ်ပိုင်း) task များတွင် ရလဒ်ပိုကောင်းကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသော်လည်း အကျဉ်းချုပ်တွင် score များ မပါဝင်ပါ။",
      "Panoramic ကင်မရာ အသုံးပြုသော အဖွဲ့များသည် inference ကုန်ကျစရိတ် မပြောင်းလဲဘဲ ရလဒ်များကို ပိုကောင်းအောင် လုပ်နိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.21936",
-   "kind": "paper",
-   "date": "2026-12-14",
-   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-   "url": "https://huggingface.co/papers/2612.21936",
-   "org": "Beijing Academy of Artificial Intelligence",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A benchmark that tests whether the behavior of embodied AI systems could harm people, not just whether robots respect motion and physical limits.",
-   "body": "Embodied-SafeWorld focuses on harm to humans and other stakeholders. The authors argue that a robot can obey physical limits and still cause harm, because safety depends on the task and the environment.\n\nA generation pipeline turns broad safety concepts into hazardous scenarios. The benchmark has two parts: ESW-Vista for behavior generation and ESW-Arena for simulated execution. Together they hold 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions.\n\nA red teaming module also looks for weaknesses specific to each model. It is for teams testing robots before real-world use.",
-   "why": "It lets robotics teams check for harm to people that motion and physical safety tests can miss.",
-   "points": [
-    "Embodied-SafeWorld tests whether the behavior of embodied AI systems could harm people.",
-    "It holds 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions.",
-    "One part tests behavior generation, another tests simulated execution, and a red teaming module seeks model-specific weaknesses.",
-    "It helps robotics teams find harms that motion and physical safety tests can miss."
-   ],
-   "score": 263,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.21936v1/introduction_safety.png",
-    "credit": "Figure from the paper by Beijing Academy of Artificial Intelligence, arXiv 2612.21936",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.21936"
-   },
-   "my": {
-    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-    "points": [
-     "Embodied-SafeWorld သည် embodied AI (ရုပ်ခန္ဓာပါသော AI) စနစ်များ၏ အပြုအမူက လူကို ထိခိုက်စေနိုင်ခြင်း ရှိ၊ မရှိ စမ်းသပ်ပါသည်။",
-     "၎င်းတွင် အန္တရာယ်အမျိုးအစား 9 ခုနှင့် task dimension 6 ခုအလိုက် အန္တရာယ်ရှိသော task နှင့် ဘေးကင်းသော task အတွဲ 21.6K ပါဝင်ပါသည်။",
-     "အစိတ်အပိုင်းတစ်ခုက အပြုအမူ ဖန်တီးခြင်းကို စမ်းသပ်ပြီး နောက်တစ်ခုက simulation အတွင်း လုပ်ဆောင်မှုကို စမ်းသပ်ကာ၊ red teaming module က model အလိုက် အားနည်းချက်များကို ရှာဖွေပါသည်။",
-     "လှုပ်ရှားမှုနှင့် ရုပ်ပိုင်းဆိုင်ရာ ဘေးကင်းရေး စမ်းသပ်မှုများက လွတ်သွားနိုင်သော အန္တရာယ်များကို robotics အဖွဲ့များ ရှာဖွေနိုင်ရန် ကူညီပေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.23279",
-   "kind": "paper",
-   "date": "2026-12-14",
-   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-   "url": "https://huggingface.co/papers/2612.23279",
-   "org": "BitmanagerAI Speech Lab",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A speech deepfake detector trained on 26,000 hours of audio in more than 40 languages, with a study of what makes detectors generalize.",
-   "body": "AASIST4 pairs a W2V-BERT 2.0 front-end with a deeper AASIST graph back-end. Its training data comes from 42 corpora.\n\nOn 15 public benchmarks it reaches a pooled equal error rate of 4.05%, against 16.3% for the best released detector scored on all of them. It is the best system on 16 of 20 test sets, including five new ones.\n\nA study of more than 80 models finds the front-end matters most, and that training data explains the gap to released systems. Without augmentation, pooled error rises by 59%. Unseen generator families remain hard. It is for teams building audio fraud checks.",
-   "why": "It suggests teams building deepfake detectors should focus on the front-end, training data and augmentation.",
-   "points": [
-    "AASIST4 detects speech deepfakes and was trained on 26,000 hours of audio in more than 40 languages.",
-    "Its pooled error rate is 4.05% on 15 public benchmarks, against 16.3% for the best released detector.",
-    "A study of more than 80 models found the front-end matters most, though unseen generator families remain hard.",
-    "It is for teams building audio fraud checks."
-   ],
-   "types": [
-    "speech"
-   ],
-   "score": 144,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.23279v1/aug_spectrograms.png",
-    "credit": "Figure from the paper by BitmanagerAI Speech Lab, arXiv 2612.23279",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.23279"
-   },
-   "my": {
-    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-    "points": [
-     "AASIST4 သည် အသံ deepfake များကို ဖော်ထုတ်ပေးပြီး ဘာသာစကား 40 ကျော်ပါသော အသံဖိုင် နာရီ 26,000 ဖြင့် train ထားပါသည်။",
-     "Public benchmark 15 ခုတွင် ၎င်း၏ pooled error rate (ပေါင်းစပ်အမှားနှုန်း) မှာ 4.05% ဖြစ်ပြီး၊ ထုတ်ပြန်ထားသော အကောင်းဆုံး detector ၏ နှုန်းမှာ 16.3% ဖြစ်ပါသည်။",
-     "Model 80 ကျော်ကို လေ့လာရာတွင် front-end က အရေးအကြီးဆုံးဖြစ်ကြောင်း တွေ့ရှိရသော်လည်း၊ မမြင်ဖူးသေးသော generator အမျိုးအစားများကို ဖော်ထုတ်ရန်မှာ ခက်ခဲနေဆဲ ဖြစ်ပါသည်။",
-     "၎င်းသည် အသံဖြင့် လိမ်လည်မှုများကို စစ်ဆေးသည့် စနစ်များ တည်ဆောက်နေသော အဖွဲ့များအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.22951",
-   "kind": "paper",
-   "date": "2026-12-14",
-   "title": "Just-in-Time Worlds (JiT-World)",
-   "url": "https://huggingface.co/papers/2612.22951",
-   "org": "ARC Lab, Tencent",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A paper on a world model that links coding agents with a streaming video model to build interactive worlds as the user explores.",
-   "body": "JiT-World connects coding agents to a streaming video model. The link between them is a set of 2D boxes, which avoids the need for costly 3D annotations.\n\nWorlds are created on demand as the user moves through them. The authors say the worlds persist and keep changing over time. The summary gives no benchmark numbers.\n\nThe work comes from ARC Lab at Tencent and is for people who study world models and interactive video.",
-   "why": "Using 2D boxes as the link could lower the data cost of building interactive worlds.",
-   "points": [
-    "JiT-World links coding agents with a streaming video model to build interactive worlds as users explore.",
-    "The link uses 2D boxes, which avoids the need for costly 3D annotations.",
-    "The authors say the worlds persist and keep changing, but the summary gives no benchmark numbers.",
-    "The Tencent ARC Lab work is for people who study world models and interactive video."
-   ],
-   "types": [
-    "world",
-    "video"
-   ],
-   "score": 76,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/0432ef233e7f34.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Just-in-Time Worlds (JiT-World)",
-    "points": [
-     "JiT-World သည် coding agent များကို streaming video model တစ်ခုနှင့် ချိတ်ဆက်ပြီး အသုံးပြုသူများ စူးစမ်းသွားလာနေစဉ်မှာပင် interactive ကမ္ဘာများကို တည်ဆောက်ပေးပါသည်။",
-     "ဤချိတ်ဆက်မှုတွင် 2D box များကို အသုံးပြုသဖြင့် ကုန်ကျစရိတ်များသော 3D annotation များ မလိုအပ်တော့ပါ။",
-     "ဤကမ္ဘာများသည် ဆက်လက်တည်ရှိနေပြီး ဆက်တိုက် ပြောင်းလဲနေကြောင်း စာတမ်းရေးသူများက ဆိုသော်လည်း အကျဉ်းချုပ်တွင် benchmark ကိန်းဂဏန်းများ မပါဝင်ပါ။",
-     "Tencent ARC Lab ၏ ဤလုပ်ငန်းသည် world model နှင့် interactive video ကို လေ့လာသူများအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.21257",
-   "kind": "paper",
-   "date": "2026-12-14",
-   "title": "InnovatorVL-v2",
-   "url": "https://huggingface.co/papers/2612.21257",
-   "org": "InnovatorLab",
-   "src": "Hugging Face Papers",
-   "area": "open",
-   "what": "A 9B-parameter multimodal model built on Qwen3.5-9B-Base for general and scientific understanding, trained mainly on carefully selected public data.",
-   "body": "InnovatorVL-v2 is a dense 9B multimodal model. Its training combines data selection, synthetic instructions, data mixture tuning and token-level credit assignment.\n\nFor fine-tuning, the team writes new instructions aimed at problem types the model got wrong on development sets. For reinforcement learning, a method called VEC-RL spreads sequence-level advantages across tokens using visual credit.\n\nThe authors test on 22 benchmarks and report average scores of 80.18, 59.71 and 61.56 across groups of tests. It is aimed at people working on general and scientific image-and-text tasks.",
-   "why": "It describes a full recipe for improving a small multimodal model by choosing public data better.",
-   "points": [
-    "InnovatorVL-v2 is a 9B multimodal model built on Qwen3.5-9B-Base and trained mainly on selected public data.",
-    "Fine-tuning uses new instructions aimed at problem types the model got wrong on development sets.",
-    "Across groups of tests from 22 benchmarks, it averages 80.18, 59.71 and 61.56.",
-    "It is for people working on general and scientific image-and-text tasks."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "score": 40,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/5ec477d6cad1d3.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "InnovatorVL-v2",
-    "points": [
-     "InnovatorVL-v2 သည် Qwen3.5-9B-Base ကို အခြေခံ၍ တည်ဆောက်ထားသော 9B multimodal model ဖြစ်ပြီး ရွေးချယ်ထားသည့် public data ဖြင့် အဓိက train ထားပါသည်။",
-     "Fine-tuning တွင် development set များ၌ model မှားယွင်းခဲ့သော ပုစ္ဆာအမျိုးအစားများကို ဦးတည်သည့် instruction အသစ်များကို အသုံးပြုပါသည်။",
-     "Benchmark 22 ခုမှ စမ်းသပ်မှုအုပ်စုများတွင် ၎င်း၏ ပျမ်းမျှရမှတ်များမှာ 80.18, 59.71 နှင့် 61.56 ဖြစ်ပါသည်။",
-     "၎င်းသည် အထွေထွေနှင့် သိပ္ပံဆိုင်ရာ ရုပ်ပုံ-စာသား task များကို လုပ်ကိုင်နေသူများအတွက် ဖြစ်ပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
