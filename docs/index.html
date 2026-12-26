@@ -444,7 +444,7 @@ other:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12
 const icon=(a,size=18)=>`<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[a]||ICON.other}</svg>`;
 const IMG_OK=/^https:\/\/(arxiv\.org|huggingface\.co)\/[^\s"'<>]+$/;
 const hasPic=i=>!!(i.image&&IMG_OK.test(i.image.url||"")&&i.image.license);
-const ART_OK=/^art\/[a-f0-9]{6,40}\.(webp|jpg)$/;
+const ART_OK=/^art\/(library\/)?[a-f0-9]{6,40}\.(webp|jpg)$/;
 const hasArt=i=>!hasPic(i)&&!!(i.art&&ART_OK.test(i.art));
 const picSrc=i=>/arxiv\.org/.test(i.image.url)?"arXiv":"Hugging Face";
 function cover(i,cls="",pic=true){
@@ -630,7 +630,7 @@ function article(id){
 <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Front page</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${esc(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
 <header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${T(i)}</h1>${i.what&&!MY(i)?`<p class="dek">${esc(i.what)}</p>`:""}</header>${MY(i)?`<p class="mynote">Headline and bullets translated into Burmese by Claude (Sonnet 5.6). Other text is in English.</p>`:""}
 <div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
-${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">Illustration made by AI (${i.art_by==="grok"?"Grok Imagine Image 2.0":"FLUX.1 schnell"}) to go with this story. It is not a real photo or figure.</p>`:""}
+${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">${i.art_by==="reuse"?"Illustration made by AI (Grok Imagine Image 2.0) for an earlier story on a similar topic":`Illustration made by AI (${i.art_by==="grok"?"Grok Imagine Image 2.0":"FLUX.1 schnell"}) to go with this story`}. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
 ${MY(i)?`<div class="inshort"><b lang="my">အကျဉ်းချုပ်</b><ul lang="my">${MY(i).points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:i.points&&i.points.length?`<div class="inshort"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
 ${i.why?`<div class="why"><b>${icon("frontier",14)}Why it matters</b><p>${esc(i.why)}</p></div>`:""}
