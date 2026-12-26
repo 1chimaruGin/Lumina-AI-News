@@ -36,7 +36,9 @@ a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple S
   at every image before it goes live (fits the story, no garbled text or logos, not broken); a failed
   image is made again once, then the story keeps its colour art. Each run stays under the free
   daily allowance and every image is labelled as AI-made. Set `CLOUDFLARE_API_TOKEN` and
-  `CLOUDFLARE_ACCOUNT_ID` as repo secrets to turn it on.
+  `CLOUDFLARE_ACCOUNT_ID` as repo secrets to turn it on. When no image maker is available, a story
+  borrows the best-fitting earlier Grok illustration from `docs/art/library/` (same area and model
+  types first), and gets its own picture on a later run if a maker is free again.
 - **Every model is tagged by type.** LLM, VLM, VLA, Omni, World model, 3D, Image gen, Video gen,
   Speech, Audio & music and Embedding, and a model can have several. Hugging Face models are tagged
   from their own pipeline tag, repo tags and config; other model stories are tagged by Claude from

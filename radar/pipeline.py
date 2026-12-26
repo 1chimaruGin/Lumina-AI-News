@@ -7,7 +7,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import art, images, modeltypes, store
+from . import art, images, modeltypes, reuse, store
 from .config import Config
 from .http import Fetcher
 from .llm import Summarizer
@@ -209,6 +209,8 @@ def run(
             grok_usd=cfg.grok_usd_per_run if grok_usd is None else grok_usd,
             redo=art_redo,
         )
+        reuse.keep_grok_art(docs, items)
+        reuse.fill(docs, items, today.isoformat())
     settings = cfg.fit_settings
     for it in items:
         store.apply_fit(it, cfg.gpu, settings)

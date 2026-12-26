@@ -705,6 +705,8 @@
    ],
    "seen": "2026-12-27",
    "by": "curated",
+   "art": "art/library/2c900cbe5b6fb2.webp",
+   "art_by": "reuse",
    "my": {
     "title": "မြောက်ကိုရီးယား ဟက်ကာများ အမေရိကန် chatbot များကို တစ်နှစ်ကြာ အသုံးပြုခဲ့",
     "points": [
@@ -717,7 +719,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -737,6 +740,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/cd2dd301d89a8e.webp",
+   "art_by": "reuse",
    "my": {
     "title": "FSD v15.2 စတင်ဖြန့်ချိနေပြီ",
     "points": [
@@ -749,7 +754,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -774,6 +780,8 @@
    "pc": "yes",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/0432ef233e7f34.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Rehearse-4B",
     "points": [
@@ -786,7 +794,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -812,6 +821,8 @@
    ],
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/65b037528d6373.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Project Cale",
     "points": [
@@ -823,7 +834,8 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -848,6 +860,8 @@
    ],
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/efcab5d99d5c5b.webp",
+   "art_by": "reuse",
    "my": {
     "title": "HappyShrimp 2.0",
     "points": [
@@ -858,7 +872,8 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -883,6 +898,8 @@
    ],
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/3b83b987cd44b3.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Hy4.1 Flash",
     "points": [
@@ -893,7 +910,8 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -915,6 +933,8 @@
    ],
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/699486f7869f64.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Mistral Vibe အပ်ဒိတ်က Mistral 5 Nano ကို စွမ်းဆောင်ရည် မြှင့်တင်ပေး",
     "points": [
@@ -926,7 +946,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -948,6 +969,8 @@
    ],
    "seen": "2026-12-27",
    "by": "claude",
+   "art": "art/library/af5485479b8f61.webp",
+   "art_by": "reuse",
    "my": {
     "title": "အသုံးပြုသူက ငြင်းဆန်သည့်အခါ AI chatbot များသည် ဘေးကင်းသော ဆေးဘက်အကြံဉာဏ်ကို စွန့်လွှတ်တတ်ကြောင်း လေ့လာမှုက တွေ့ရှိ",
     "points": [
@@ -959,7 +982,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -985,6 +1009,8 @@
    "pc": "yes",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/89435cfed0ddc2.webp",
+   "art_by": "reuse",
    "my": {
     "title": "WAM-Policy",
     "points": [
@@ -998,8 +1024,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_failed": "2026-12-27",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1675,6 +1700,8 @@
    ],
    "seen": "2026-12-27",
    "by": "curated",
+   "art": "art/library/c5c39b50ef99ac.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Kairos 3.2 world model ကို အခြေခံ၍ တည်ဆောက်ထားသော robot သုံးမျိုး",
     "points": [
@@ -1687,7 +1714,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1707,6 +1735,8 @@
    ],
    "seen": "2026-12-27",
    "by": "curated",
+   "art": "art/library/fe394c5628904c.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Ability Hand ဂျပန်သို့ ရောက်ရှိလာ",
     "points": [
@@ -1719,7 +1749,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1738,6 +1769,8 @@
    ],
    "seen": "2026-12-27",
    "by": "curated",
+   "art": "art/library/e5a84610daacbd.webp",
+   "art_by": "reuse",
    "my": {
     "title": "DeepSeek Search API မှာ ပုံရှာဖွေမှု ထပ်တိုး",
     "points": [
@@ -1749,7 +1782,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1772,6 +1806,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/ab995de5aa8866.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Claude Opus က အသိမပေးဘဲ protein data တွေကို ဖြတ်ထုတ်ခဲ့တယ်လို့ သုတေသီတစ်ဦး ဆို",
     "points": [
@@ -1784,7 +1820,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1808,6 +1845,8 @@
    "pc": "cloud",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/4563406f0647bb.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Grok 3.6T training run နှင့် Grok 4.8 beta အစီအစဉ်",
     "points": [
@@ -1820,7 +1859,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1844,6 +1884,8 @@
    "pc": "no",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/67fcbdf24b876d.webp",
+   "art_by": "reuse",
    "my": {
     "title": "SherryOmni 1.0",
     "points": [
@@ -1856,7 +1898,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1876,6 +1919,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/56a8c4ea625fad.webp",
+   "art_by": "reuse",
    "my": {
     "title": "ဂျပန်က ယန်း 160 ထရီလီယံ စီးပွားရေးတိုးတက်မှု အစီအစဉ်ကို အတည်ပြု",
     "points": [
@@ -1888,7 +1933,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -1907,6 +1953,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/dd8b2483042511.webp",
+   "art_by": "reuse",
    "my": {
     "title": "ကိုရီးယား အကောက်ခွန်ဝဘ်ဆိုက် AI ဖြင့် hack ခံရသည်ဟု သံသယရှိ",
     "points": [
@@ -1918,7 +1966,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -2350,6 +2399,8 @@
    ],
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/c728afa92152a8.webp",
+   "art_by": "reuse",
    "my": {
     "title": "2026 သည် AI pace-quitting (AI အရှိန်ကြောင့် အလုပ်ထွက်ခြင်း) ပေါ်ပေါက်လာသည့်နှစ် ဖြစ်ခဲ့",
     "points": [
@@ -2361,7 +2412,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -2466,6 +2518,8 @@
    "pc": "tight",
    "seen": "2026-12-27",
    "by": "curated",
+   "art": "art/library/f9b7bf2f2c5098.webp",
+   "art_by": "reuse",
    "my": {
     "title": "MOBIUS-1",
     "points": [
@@ -2478,7 +2532,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3177,6 +3232,8 @@
    "hot": true,
    "seen": "2026-12-24",
    "by": "claude",
+   "art": "art/library/fe51a43cb56909.webp",
+   "art_by": "reuse",
    "my": {
     "title": "\"Leanslop\" သက်သေပြချက်များကြောင့် သပိတ်မှောက်ရန် သင်္ချာပညာရှင်များ တောင်းဆို",
     "points": [
@@ -3189,9 +3246,8 @@
    },
    "extra": {
     "types_checked": true,
-    "art_failed": "2026-12-24",
-    "art_failed_by": "grok",
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3623,6 +3679,8 @@
    "score": 11,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/c33c5107bccd18.webp",
+   "art_by": "reuse",
    "my": {
     "title": "ထိန်းချုပ်ထားသော နှိုင်းယှဉ်မှုတစ်ခုတွင် task အများစု၌ WAM က VLA ကို အနိုင်ရ",
     "points": [
@@ -3636,8 +3694,7 @@
    "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-25",
-    "art_failed": "2026-12-26",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3746,6 +3803,8 @@
    "score": 10,
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/2d31c51f1edbd8.webp",
+   "art_by": "reuse",
    "my": {
     "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
     "points": [
@@ -3759,7 +3818,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-26"
+    "image_checked": "2026-12-26",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3825,6 +3885,8 @@
    "pc": "yes",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/b1e966df142d8c.webp",
+   "art_by": "reuse",
    "my": {
     "title": "TRELLIS.2 Turbo",
     "points": [
@@ -3836,7 +3898,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3856,6 +3919,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/aa4e6716fd9451.webp",
+   "art_by": "reuse",
    "my": {
     "title": "AI lab များက ပြင်းထန်တဲ့ AI ဖြစ်ရပ်များကို သတင်းပို့ဖို့ ဘုံစနစ်တစ်ခု စီစဉ်နေ",
     "points": [
@@ -3868,7 +3933,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3888,6 +3954,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/c2edb58284fd32.webp",
+   "art_by": "reuse",
    "my": {
     "title": "New York က data center ဆိုင်းငံ့မှုကို သက်တမ်းတိုး",
     "points": [
@@ -3900,7 +3968,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3920,6 +3989,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/093b0696994205.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Kimi ကို ဖန်တီးသည့် ကုမ္ပဏီက စက်ရုပ်အဖွဲ့ စတင်ဖွဲ့စည်းကြောင်း သတင်းထွက်",
     "points": [
@@ -3932,7 +4003,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -3952,6 +4024,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/691e21f3770d3a.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Agensh 1.5",
     "points": [
@@ -3964,7 +4038,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -4018,6 +4093,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/94b4f524350894.webp",
+   "art_by": "reuse",
    "my": {
     "title": "တရုတ်၏ လူသားပုံစံ စက်ရုပ်အနည်းငယ်သာ စက်ရုံအလုပ် လုပ်ကြ",
     "points": [
@@ -4030,8 +4107,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_failed": "2026-12-26",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -4515,6 +4591,8 @@
    ],
    "seen": "2026-12-24",
    "by": "curated",
+   "art": "art/library/becbc91b7a8c87.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Waymo ၏ robotaxi အရေအတွက် 7,000 ကျော်သွားပြီ",
     "points": [
@@ -4527,9 +4605,8 @@
    },
    "extra": {
     "types_checked": true,
-    "art_failed": "2026-12-24",
-    "art_failed_by": "grok",
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5085,6 +5162,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/fe80346346da8e.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Diverse Interactive World Model (DIWM)",
     "points": [
@@ -5098,8 +5177,7 @@
    "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-25",
-    "art_failed": "2026-12-26",
-    "art_failed_by": "flux"
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5166,6 +5244,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/f651b663bd024c.webp",
+   "art_by": "reuse",
    "my": {
     "title": "GRAM",
     "points": [
@@ -5178,7 +5258,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5205,6 +5286,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/2a933072c54da9.webp",
+   "art_by": "reuse",
    "my": {
     "title": "JASPER",
     "points": [
@@ -5217,7 +5300,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5243,6 +5327,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/def604a41b6fef.webp",
+   "art_by": "reuse",
    "my": {
     "title": "EquiKey",
     "points": [
@@ -5255,7 +5341,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5281,6 +5368,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/31ee30611c4c3c.webp",
+   "art_by": "reuse",
    "my": {
     "title": "SuTaR",
     "points": [
@@ -5294,7 +5383,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5320,6 +5410,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/1340b5b96f2bc9.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Pairwise Neural Energy Operator (PNEO)",
     "points": [
@@ -5332,7 +5424,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5355,6 +5448,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/89435cfed0ddc2.webp",
+   "art_by": "reuse",
    "my": {
     "title": "STARS",
     "points": [
@@ -5368,7 +5463,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5394,6 +5490,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/d56b01350f92e6.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Polarity-Aware Interactive Routing (PAIR)",
     "points": [
@@ -5407,7 +5505,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5479,6 +5578,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/917ed82567ba7a.webp",
+   "art_by": "reuse",
    "my": {
     "title": "ထိန်းချုပ်ထားသော နှိုင်းယှဉ်စမ်းသပ်မှုတွင် WAM က task အများစု၌ VLA ကို အနိုင်ရ",
     "points": [
@@ -5491,7 +5592,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5519,6 +5621,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/0432ef233e7f34.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Motion World Models",
     "points": [
@@ -5531,7 +5635,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5554,6 +5659,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/9724ead86af934.webp",
+   "art_by": "reuse",
    "my": {
     "title": "GroundedRUA",
     "points": [
@@ -5567,7 +5674,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5638,6 +5746,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/cc4db2d1dadb39.webp",
+   "art_by": "reuse",
    "my": {
     "title": "PhysBarrier-WM",
     "points": [
@@ -5651,7 +5761,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5677,6 +5788,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/d4ba35463b3ac9.webp",
+   "art_by": "reuse",
    "my": {
     "title": "WSP4VLA",
     "points": [
@@ -5690,7 +5803,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5717,6 +5831,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/248b33497b6d48.webp",
+   "art_by": "reuse",
    "my": {
     "title": "SplatWorlds",
     "points": [
@@ -5729,7 +5845,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5755,6 +5872,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/ef3596ffa076a0.webp",
+   "art_by": "reuse",
    "my": {
     "title": "အလိုအလျောက် ယာဉ်မောင်းစနစ်တွင် world model များ၏ အသုံးချမှုများ",
     "points": [
@@ -5768,7 +5887,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -5794,6 +5914,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/ea2e3ed36c5bc2.webp",
+   "art_by": "reuse",
    "my": {
     "title": "WorldPACE",
     "points": [
@@ -5807,7 +5929,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -6730,6 +6853,8 @@
    "hot": true,
    "seen": "2026-12-24",
    "by": "claude",
+   "art": "art/library/d1205603b92d6d.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Anthropic အတွင်း AI agent များ အသုံးပြုပုံ",
     "points": [
@@ -6741,9 +6866,8 @@
    },
    "extra": {
     "types_checked": true,
-    "art_failed": "2026-12-24",
-    "art_failed_by": "grok",
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7012,6 +7136,8 @@
    "score": 20,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/df6afe9d35fcf7.webp",
+   "art_by": "reuse",
    "my": {
     "title": "WorldVerse",
     "points": [
@@ -7024,7 +7150,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7389,6 +7516,8 @@
    "score": 10,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/bb451b4bdc98e6.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
     "points": [
@@ -7402,7 +7531,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7428,6 +7558,8 @@
    "score": 10,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/a8fb1720d03e65.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Memor",
     "points": [
@@ -7439,7 +7571,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7463,6 +7596,8 @@
    "score": 10,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/9b0da2e6880e58.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Spatial Coding First Exam",
     "points": [
@@ -7476,7 +7611,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7499,6 +7635,8 @@
    "score": 10,
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/9c0536b45791c4.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
     "points": [
@@ -7512,7 +7650,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-26"
+    "image_checked": "2026-12-26",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7535,6 +7674,8 @@
    "score": 10,
    "seen": "2026-12-27",
    "by": "claude",
+   "art": "art/library/900006fd1571aa.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Adaptive Gradient Descent က Silver Rate ကို ကျော်လွန်",
     "points": [
@@ -7548,7 +7689,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-27"
+    "image_checked": "2026-12-27",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7568,6 +7710,8 @@
    ],
    "seen": "2026-12-27",
    "by": "curated",
+   "art": "art/library/5ec477d6cad1d3.webp",
+   "art_by": "reuse",
    "my": {
     "title": "RefineICL-2",
     "points": [
@@ -7580,7 +7724,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7600,6 +7745,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/64f6a442e11d84.webp",
+   "art_by": "reuse",
    "my": {
     "title": "OpenAI က ၎င်းရဲ့ တိုးတက်မှု 2026 မှာ ပိုမြန်လာတယ်လို့ ဆို",
     "points": [
@@ -7612,7 +7759,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7632,6 +7780,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/5a2fecc075e4f7.webp",
+   "art_by": "reuse",
    "my": {
     "title": "SpaceX သည် NVIDIA ၏ အကြီးဆုံး ဝယ်ယူသူ ဖြစ်သည်ဟု ဆို",
     "points": [
@@ -7644,7 +7794,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7664,6 +7815,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/6739a6cf624691.webp",
+   "art_by": "reuse",
    "my": {
     "title": "AI agent များက ဓာတ်ခွဲခန်းဒေတာမှ မော်လီကျူးပုံသဏ္ဌာန်များကို အဖြေရှာ",
     "points": [
@@ -7676,7 +7829,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7700,6 +7854,8 @@
    "pc": "cloud",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/f1074e69463317.webp",
+   "art_by": "reuse",
    "my": {
     "title": "TensorAxiom",
     "points": [
@@ -7712,7 +7868,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7732,6 +7889,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/59218b289fa32c.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Cohere နှင့် Aleph Alpha တို့ ယခု ကုမ္ပဏီတစ်ခုတည်း ဖြစ်သွားပြီ",
     "points": [
@@ -7744,7 +7903,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7768,6 +7928,8 @@
    "pc": "cloud",
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/d9021c07e9deee.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Laser Blue",
     "points": [
@@ -7780,7 +7942,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -7800,6 +7963,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/185b309cafe5b7.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Unitree G1-D robot များကို ကားအစိတ်အပိုင်း ထုတ်လုပ်ရေးလိုင်းတွင် စမ်းသုံး",
     "points": [
@@ -7812,7 +7977,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -8358,6 +8524,8 @@
    ],
    "seen": "2026-12-24",
    "by": "claude",
+   "art": "art/library/0dad288b383f3f.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Meta ၏ smart glasses ကိုယ်ရေးကိုယ်တာ လုံခြုံရေးဆိုင်ရာ ပြောဆိုချက်များ",
     "points": [
@@ -8369,9 +8537,8 @@
    },
    "extra": {
     "types_checked": true,
-    "art_failed": "2026-12-24",
-    "art_failed_by": "grok",
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -8393,6 +8560,8 @@
    ],
    "seen": "2026-12-24",
    "by": "claude",
+   "art": "art/library/01473fd74ac034.webp",
+   "art_by": "reuse",
    "my": {
     "title": "လူသား ပါဝင်ထိန်းချုပ်မှု မရှိ: Alpha School နှင့် Timeback",
     "points": [
@@ -8404,9 +8573,8 @@
    },
    "extra": {
     "types_checked": true,
-    "art_failed": "2026-12-24",
-    "art_failed_by": "grok",
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -9311,6 +9479,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/84b9ab2b95baad.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Virtual Hand",
     "points": [
@@ -9324,7 +9494,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -9347,6 +9518,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/bce7947189a6e5.webp",
+   "art_by": "reuse",
    "my": {
     "title": "BudgetMix",
     "points": [
@@ -9360,7 +9533,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -9386,6 +9560,8 @@
    ],
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/c5344df7fe41b2.webp",
+   "art_by": "reuse",
    "my": {
     "title": "SSPARC",
     "points": [
@@ -9398,7 +9574,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -10488,6 +10665,8 @@
    "pc": "cloud",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/c728afa92152a8.webp",
+   "art_by": "reuse",
    "my": {
     "title": "FLUX Video Upscaler V2",
     "points": [
@@ -10499,7 +10678,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -10519,6 +10699,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/d06fd8f892c025.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Claude က website login တွေကို သိမ်းပေးနိုင်ပြီ",
     "points": [
@@ -10531,7 +10713,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -10550,6 +10733,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/093b0696994205.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Omni-Agent",
     "points": [
@@ -10561,7 +10746,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -10584,6 +10770,8 @@
    ],
    "seen": "2026-12-25",
    "by": "curated",
+   "art": "art/library/e3ff469ca77de4.webp",
+   "art_by": "reuse",
    "my": {
     "title": "MiniMax M4 က chip ဒီဇိုင်းထုတ်ရာတွင် ကူညီ",
     "points": [
@@ -10596,7 +10784,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -12925,6 +13114,8 @@
    "score": 30,
    "seen": "2026-12-26",
    "by": "claude",
+   "art": "art/library/5f515f12e34883.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Omni-Agent: Harnessing Agents for Any Modality",
     "points": [
@@ -12938,7 +13129,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-26"
+    "image_checked": "2026-12-26",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -13581,6 +13773,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/a6f3ad073e21ed.webp",
+   "art_by": "reuse",
    "my": {
     "title": "AI ရဲ့ အရှိန်ကြောင့် Neel Nanda က Google DeepMind မှ ထွက်ခွာ",
     "points": [
@@ -13592,7 +13786,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -13616,6 +13811,8 @@
    "pc": "cloud",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/ce768c54b3af65.webp",
+   "art_by": "reuse",
    "my": {
     "title": "SubQ Savant 1.5",
     "points": [
@@ -13628,7 +13825,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -13648,6 +13846,8 @@
    ],
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/e5185f1e1c7bc4.webp",
+   "art_by": "reuse",
    "my": {
     "title": "AI ၏ ကိုယ်တိုင်တိုးတက်မှုအပေါ် အမြန်နှုန်းကန့်သတ်ချက်ကို Anthropic စမ်းသပ်",
     "points": [
@@ -13660,7 +13860,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -14014,6 +14215,8 @@
    ],
    "seen": "2026-12-23",
    "by": "claude",
+   "art": "art/library/f81848954ceacb.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Prompt မှ လုပ်ဆောင်ချက်ဆီသို့: Isaac Sim နှင့် Jetson Orin Nano တွင် Microduck ကို agent ဖြင့် ထိန်းချုပ်ခြင်း",
     "points": [
@@ -14025,10 +14228,9 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
-    "art_failed": "2026-12-23",
     "types_checked": true,
-    "art_failed_by": "grok",
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -14623,6 +14825,8 @@
    "pc": "yes",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/0e8c0db5030b6e.webp",
+   "art_by": "reuse",
    "my": {
     "title": "SceneFields",
     "points": [
@@ -14634,7 +14838,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -14819,6 +15024,8 @@
    "score": 15,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/7e6bea88f239ec.webp",
+   "art_by": "reuse",
    "my": {
     "title": "ReSink",
     "points": [
@@ -14832,7 +15039,8 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -14859,6 +15067,8 @@
    "score": 10,
    "seen": "2026-12-25",
    "by": "claude",
+   "art": "art/library/f9b7bf2f2c5098.webp",
+   "art_by": "reuse",
    "my": {
     "title": "Human-Venus",
     "points": [
@@ -14871,7 +15081,8 @@
    },
    "extra": {
     "my_tries": 1,
-    "image_checked": "2026-12-25"
+    "image_checked": "2026-12-25",
+    "art_ok": "2026-12-27"
    }
   },
   {
@@ -14895,6 +15106,8 @@
    "pc": "yes",
    "seen": "2026-12-26",
    "by": "curated",
+   "art": "art/library/2d1a1b1c50a395.webp",
+   "art_by": "reuse",
    "my": {
     "title": "jina-embeddings-v5.1-omni",
     "points": [
@@ -14907,7 +15120,8 @@
    },
    "extra": {
     "types_checked": true,
-    "my_tries": 1
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
    }
   },
   {

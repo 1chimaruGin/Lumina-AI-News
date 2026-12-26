@@ -232,7 +232,7 @@ def generate(
     def wanted(i: Item) -> bool:
         if i.image:
             return False
-        if not i.art:
+        if not i.art or i.art_by == "reuse":  # borrowed art can still get its own picture
             return "art_failed" not in i.extra or (has_grok and i.extra.get("art_failed_by") != "grok")
         return redo and has_grok and i.art_by != "grok"
 
@@ -291,7 +291,7 @@ def generate(
                 rel = rel[: -len("webp")] + ext
             (docs / rel).parent.mkdir(parents=True, exist_ok=True)
             (docs / rel).write_bytes(data)
-            if old and old != rel and (docs / old).is_file():
+            if old and old != rel and not old.startswith("art/library/") and (docs / old).is_file():
                 (docs / old).unlink()
             it.art, it.art_by = rel, by
             it.extra.pop("art_failed", None)

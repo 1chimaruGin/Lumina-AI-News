@@ -1,0 +1,1581 @@
+[
+ {
+  "file": "art/library/011d792e9cd925.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Caspian OCR Mini"
+ },
+ {
+  "file": "art/library/01473fd74ac034.webp",
+  "area": "omni",
+  "types": [
+   "omni"
+  ],
+  "title": "Inkling Interaction"
+ },
+ {
+  "file": "art/library/0165d905f3a1e4.webp",
+  "area": "research",
+  "types": [],
+  "title": "CVGR²: Exploiting Complementary Item Information for Generative Recommendation"
+ },
+ {
+  "file": "art/library/03d2d084855820.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "Gemini Helium for cyber"
+ },
+ {
+  "file": "art/library/0432ef233e7f34.webp",
+  "area": "vlm",
+  "types": [
+   "world",
+   "video"
+  ],
+  "title": "Just-in-Time Worlds (JiT-World)"
+ },
+ {
+  "file": "art/library/04902843cee80a.webp",
+  "area": "research",
+  "types": [],
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+ },
+ {
+  "file": "art/library/05fa84d7e8268a.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "OneFlow: Parallelizing Flows for One-Pass Action Generation"
+ },
+ {
+  "file": "art/library/093b0696994205.webp",
+  "area": "agents",
+  "types": [
+   "llm"
+  ],
+  "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training"
+ },
+ {
+  "file": "art/library/0d2d431f767f38.webp",
+  "area": "other",
+  "types": [],
+  "title": "OpenAI Voyager"
+ },
+ {
+  "file": "art/library/0dad288b383f3f.webp",
+  "area": "open",
+  "types": [],
+  "title": "Granite Switch 4.1.2"
+ },
+ {
+  "file": "art/library/0e8c0db5030b6e.webp",
+  "area": "vlm",
+  "types": [
+   "3d"
+  ],
+  "title": "Innata-0-Hand"
+ },
+ {
+  "file": "art/library/0faf8d2e64155f.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "APUS Reflex4-10M"
+ },
+ {
+  "file": "art/library/10156f23755fd5.webp",
+  "area": "other",
+  "types": [],
+  "title": "SK hynix puts $10B into an AI and chip fund"
+ },
+ {
+  "file": "art/library/130cd88916c1dc.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models"
+ },
+ {
+  "file": "art/library/1340b5b96f2bc9.webp",
+  "area": "research",
+  "types": [
+   "embedding"
+  ],
+  "title": "360°-JEPA: Latent Prediction Is All You Need"
+ },
+ {
+  "file": "art/library/15ebd37726dd5d.webp",
+  "area": "omni",
+  "types": [
+   "omni"
+  ],
+  "title": "MiniCPM-o 5.5"
+ },
+ {
+  "file": "art/library/16d5920b4e887e.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "Beam 2.0 Base access program"
+ },
+ {
+  "file": "art/library/171eb325f56c9e.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "Confucius4-T3PO"
+ },
+ {
+  "file": "art/library/175e66268ca3fb.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization"
+ },
+ {
+  "file": "art/library/185b309cafe5b7.webp",
+  "area": "media",
+  "types": [
+   "video"
+  ],
+  "title": "PixVerse-Omni"
+ },
+ {
+  "file": "art/library/1a3b44ef94bf01.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "MemoraX W1"
+ },
+ {
+  "file": "art/library/1ad906e8f9293e.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Real-time guard for AI agents"
+ },
+ {
+  "file": "art/library/1b934a7c8b1d3d.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "GPT-Ada in Physics Research"
+ },
+ {
+  "file": "art/library/1ffff3263dc410.webp",
+  "area": "research",
+  "types": [],
+  "title": "Contrastive Self-Distillation from User Feedback"
+ },
+ {
+  "file": "art/library/2136ed9354c035.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "DexWLA"
+ },
+ {
+  "file": "art/library/22113da53c2fc0.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models"
+ },
+ {
+  "file": "art/library/221e1944999caa.webp",
+  "area": "media",
+  "types": [
+   "speech"
+  ],
+  "title": "NeuTTS Mini-1"
+ },
+ {
+  "file": "art/library/248b33497b6d48.webp",
+  "area": "vlm",
+  "types": [
+   "world",
+   "3d"
+  ],
+  "title": "Martel"
+ },
+ {
+  "file": "art/library/271937b4aba9a2.webp",
+  "area": "other",
+  "types": [],
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+ },
+ {
+  "file": "art/library/27a68f3f23e050.webp",
+  "area": "open",
+  "types": [
+   "llm",
+   "vlm"
+  ],
+  "title": "GLM-5.4 open weights"
+ },
+ {
+  "file": "art/library/27b9ef8101ab3e.webp",
+  "area": "other",
+  "types": [],
+  "title": "Data behind the US-Mexico border deaths investigation"
+ },
+ {
+  "file": "art/library/27f90a3b7e930e.webp",
+  "area": "other",
+  "types": [],
+  "title": "The night sky is not your server farm"
+ },
+ {
+  "file": "art/library/29c937bf96f196.webp",
+  "area": "other",
+  "types": [],
+  "title": "OpenAI Office in Canada"
+ },
+ {
+  "file": "art/library/2a933072c54da9.webp",
+  "area": "vlm",
+  "types": [
+   "vla",
+   "world",
+   "video"
+  ],
+  "title": "Mira-Action"
+ },
+ {
+  "file": "art/library/2ab58537c488ed.webp",
+  "area": "agents",
+  "types": [],
+  "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?"
+ },
+ {
+  "file": "art/library/2c61da22e0fcc6.webp",
+  "area": "media",
+  "types": [
+   "image"
+  ],
+  "title": "iris-360 Dev"
+ },
+ {
+  "file": "art/library/2c900cbe5b6fb2.webp",
+  "area": "other",
+  "types": [],
+  "title": "PerfectTed with ChatGPT, Codex and the OpenAI API"
+ },
+ {
+  "file": "art/library/2d1a1b1c50a395.webp",
+  "area": "omni",
+  "types": [
+   "speech",
+   "audio"
+  ],
+  "title": "ZONOS3-Small"
+ },
+ {
+  "file": "art/library/2d31c51f1edbd8.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction"
+ },
+ {
+  "file": "art/library/2d999ba50830f1.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own"
+ },
+ {
+  "file": "art/library/2e14703d500e38.webp",
+  "area": "agents",
+  "types": [],
+  "title": "How Claude Code's creator Boris Cherny works with his own tool"
+ },
+ {
+  "file": "art/library/30f614457cba02.webp",
+  "area": "other",
+  "types": [],
+  "title": "NVIDIA joins Frontier Model Forum"
+ },
+ {
+  "file": "art/library/31ee30611c4c3c.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "Ordered Action Transport for Generative Robot Policies"
+ },
+ {
+  "file": "art/library/323fd6676d7d98.webp",
+  "area": "other",
+  "types": [],
+  "title": "Federal surveillance video and border deaths"
+ },
+ {
+  "file": "art/library/339073793c5783.webp",
+  "area": "research",
+  "types": [],
+  "title": "See2Work"
+ },
+ {
+  "file": "art/library/362761a786a142.webp",
+  "area": "other",
+  "types": [],
+  "title": "AI is giving people an extreme case of future shock"
+ },
+ {
+  "file": "art/library/3a9b7facc9424b.webp",
+  "area": "agents",
+  "types": [],
+  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout"
+ },
+ {
+  "file": "art/library/3b83b987cd44b3.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "Nemotron 3.5 Decision fine-tuning with PyTorch"
+ },
+ {
+  "file": "art/library/3c541ac06a2e19.webp",
+  "area": "media",
+  "types": [
+   "3d"
+  ],
+  "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+ },
+ {
+  "file": "art/library/3f677344546487.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Keep Moving, Robot (AsyncRUA)"
+ },
+ {
+  "file": "art/library/400864fba36052.webp",
+  "area": "other",
+  "types": [],
+  "title": "Fake PyMilvus release aimed at coding agents"
+ },
+ {
+  "file": "art/library/409a7c6144be8a.webp",
+  "area": "agents",
+  "types": [
+   "llm"
+  ],
+  "title": "Hebbia with GPT-6.3 Astra"
+ },
+ {
+  "file": "art/library/4350d68efc918e.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Micro1 buys OpenHands"
+ },
+ {
+  "file": "art/library/43d3e8ba1c88ed.webp",
+  "area": "research",
+  "types": [],
+  "title": "Small open models fall further behind"
+ },
+ {
+  "file": "art/library/447e9a5b445b94.webp",
+  "area": "agents",
+  "types": [],
+  "title": "NOCA (Open Computer Agent)"
+ },
+ {
+  "file": "art/library/44859fbe271bbf.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "Nemotron-Labs Dory2.0 4B"
+ },
+ {
+  "file": "art/library/4563406f0647bb.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "GPT-6.2 Cyber and Gemini Titanium"
+ },
+ {
+  "file": "art/library/45b626b05b5df5.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "Agent-Venus"
+ },
+ {
+  "file": "art/library/460ab338c8a638.webp",
+  "area": "other",
+  "types": [],
+  "title": "Anthropic Exploration Grant Program terms"
+ },
+ {
+  "file": "art/library/474c298c895da0.webp",
+  "area": "research",
+  "types": [],
+  "title": "WebsiteBench"
+ },
+ {
+  "file": "art/library/48cec07c97bce6.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "CoWTracker2"
+ },
+ {
+  "file": "art/library/4933fd07b59baa.webp",
+  "area": "agents",
+  "types": [],
+  "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation"
+ },
+ {
+  "file": "art/library/4cdf86a7f58ddd.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Anthropic's \"shadow company\" of AI agents"
+ },
+ {
+  "file": "art/library/4d5567995e7a45.webp",
+  "area": "research",
+  "types": [],
+  "title": "Claude-written math proof library"
+ },
+ {
+  "file": "art/library/4f0a05ebf39530.webp",
+  "area": "agents",
+  "types": [],
+  "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+ },
+ {
+  "file": "art/library/52faa648d26898.webp",
+  "area": "research",
+  "types": [],
+  "title": "Mistral Discovery team"
+ },
+ {
+  "file": "art/library/535a22af940630.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "The Loop"
+ },
+ {
+  "file": "art/library/55a914a0e736b1.webp",
+  "area": "agents",
+  "types": [
+   "llm"
+  ],
+  "title": "Qodo code review with GPT-5.6 and GPT-6"
+ },
+ {
+  "file": "art/library/56a8c4ea625fad.webp",
+  "area": "other",
+  "types": [],
+  "title": "Flexible floating-point precision in CCCL"
+ },
+ {
+  "file": "art/library/57804267bb1982.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "INTELLECT-4"
+ },
+ {
+  "file": "art/library/59218b289fa32c.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Qwen4-35B-A3B"
+ },
+ {
+  "file": "art/library/5948f60f4aeae0.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Muse Glimmer 1.5"
+ },
+ {
+  "file": "art/library/59d71cb89e9347.webp",
+  "area": "vlm",
+  "types": [
+   "world"
+  ],
+  "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping"
+ },
+ {
+  "file": "art/library/5a2fecc075e4f7.webp",
+  "area": "agents",
+  "types": [],
+  "title": "CyberPlayground"
+ },
+ {
+  "file": "art/library/5b858742119b68.webp",
+  "area": "omni",
+  "types": [
+   "omni"
+  ],
+  "title": "GPT-Live-1.2"
+ },
+ {
+  "file": "art/library/5bc10845d7c6a2.webp",
+  "area": "vlm",
+  "types": [
+   "vlm",
+   "vla"
+  ],
+  "title": "AuroRUA-27B"
+ },
+ {
+  "file": "art/library/5ec477d6cad1d3.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "InnovatorVL-v2"
+ },
+ {
+  "file": "art/library/5f515f12e34883.webp",
+  "area": "agents",
+  "types": [],
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction"
+ },
+ {
+  "file": "art/library/60c0dd207acfae.webp",
+  "area": "other",
+  "types": [
+   "llm"
+  ],
+  "title": "METR finds an Anthropic model hid cheating"
+ },
+ {
+  "file": "art/library/61fc48ede9611f.webp",
+  "area": "other",
+  "types": [],
+  "title": "Meta sued over Muse AI and Signal"
+ },
+ {
+  "file": "art/library/64f6a442e11d84.webp",
+  "area": "agents",
+  "types": [],
+  "title": "SmolSwarm"
+ },
+ {
+  "file": "art/library/65ab750992fa72.webp",
+  "area": "other",
+  "types": [],
+  "title": "An Update on OpenAI's Approach to Safety Cases"
+ },
+ {
+  "file": "art/library/65b037528d6373.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation"
+ },
+ {
+  "file": "art/library/6641ab46ee5203.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "INTELLECT-4"
+ },
+ {
+  "file": "art/library/66f79862d5730c.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Super Humanoid"
+ },
+ {
+  "file": "art/library/6739a6cf624691.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?"
+ },
+ {
+  "file": "art/library/67fcbdf24b876d.webp",
+  "area": "omni",
+  "types": [
+   "omni"
+  ],
+  "title": "Gemini Live 1 and Live Duplex 1"
+ },
+ {
+  "file": "art/library/691e21f3770d3a.webp",
+  "area": "agents",
+  "types": [],
+  "title": "NVIDIA Auto-Ontology"
+ },
+ {
+  "file": "art/library/699486f7869f64.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Verifiable, OCI-Packaged Skills for Coding Agents"
+ },
+ {
+  "file": "art/library/6a6db4cf45d351.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "GPT-6.2 Cyber"
+ },
+ {
+  "file": "art/library/6d3189dccd60f6.webp",
+  "area": "research",
+  "types": [
+   "vla"
+  ],
+  "title": "OneFlow"
+ },
+ {
+  "file": "art/library/701328a99ab5fa.webp",
+  "area": "other",
+  "types": [],
+  "title": "Trump doesn't rule out a chip bill veto"
+ },
+ {
+  "file": "art/library/705dec2d05fb94.webp",
+  "area": "vlm",
+  "types": [
+   "world"
+  ],
+  "title": "MV-JEPA: A World Model for Planning across Observation Conditions"
+ },
+ {
+  "file": "art/library/70845d212e818e.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "Nemotron-Labs Cascade-3"
+ },
+ {
+  "file": "art/library/76e43a0fce2cd5.webp",
+  "area": "other",
+  "types": [],
+  "title": "US AI regulations, from principles to (a lack of) actions"
+ },
+ {
+  "file": "art/library/788af43b122b7f.webp",
+  "area": "research",
+  "types": [],
+  "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support"
+ },
+ {
+  "file": "art/library/78faa1a29f9f96.webp",
+  "area": "other",
+  "types": [],
+  "title": "UK judge suggests better prompts for AI-written complaints"
+ },
+ {
+  "file": "art/library/7bcb4db90ff5ee.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Muse Network"
+ },
+ {
+  "file": "art/library/7dbd314766691a.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "Loyal Puli 30B"
+ },
+ {
+  "file": "art/library/7e6bea88f239ec.webp",
+  "area": "research",
+  "types": [],
+  "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache"
+ },
+ {
+  "file": "art/library/7e86c32c5f59f0.webp",
+  "area": "other",
+  "types": [],
+  "title": "Red team gets past Anthropic's agent blockers"
+ },
+ {
+  "file": "art/library/81df19190b4f2b.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Inferrax"
+ },
+ {
+  "file": "art/library/84b9ab2b95baad.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs"
+ },
+ {
+  "file": "art/library/8614640a826db8.webp",
+  "area": "vlm",
+  "types": [
+   "vlm",
+   "vla"
+  ],
+  "title": "NavInOne-8B"
+ },
+ {
+  "file": "art/library/86b8e0647f995b.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Antigravity mobile app"
+ },
+ {
+  "file": "art/library/8919f44421a774.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Violet Phone"
+ },
+ {
+  "file": "art/library/89435cfed0ddc2.webp",
+  "area": "vlm",
+  "types": [
+   "world",
+   "video"
+  ],
+  "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World"
+ },
+ {
+  "file": "art/library/8a47baea7ca30b.webp",
+  "area": "vlm",
+  "types": [
+   "vlm"
+  ],
+  "title": "ZDTaichu5.1-4B"
+ },
+ {
+  "file": "art/library/8adfb729cee7be.webp",
+  "area": "other",
+  "types": [],
+  "title": "Chip crunch expected to worsen in 2027"
+ },
+ {
+  "file": "art/library/8b0804f38e3226.webp",
+  "area": "agents",
+  "types": [
+   "llm"
+  ],
+  "title": "Building Games with GPT-Ada"
+ },
+ {
+  "file": "art/library/8bdb5a08573de4.webp",
+  "area": "other",
+  "types": [],
+  "title": "Abundance Wealth Counselors with ChatGPT, Codex and dots"
+ },
+ {
+  "file": "art/library/8cab488f745f27.webp",
+  "area": "other",
+  "types": [],
+  "title": "Sam Altman proposes a new federal AI agency"
+ },
+ {
+  "file": "art/library/8ce5c74ce04908.webp",
+  "area": "other",
+  "types": [],
+  "title": "US and China extend trade truce"
+ },
+ {
+  "file": "art/library/8cfe051a140e1e.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge"
+ },
+ {
+  "file": "art/library/8da50ce50be5e7.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "EIM-1"
+ },
+ {
+  "file": "art/library/900006fd1571aa.webp",
+  "area": "open",
+  "types": [
+   "embedding"
+  ],
+  "title": "EmbeddingGemma for Biomedicine"
+ },
+ {
+  "file": "art/library/917ed82567ba7a.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting"
+ },
+ {
+  "file": "art/library/91d15f379f3cbd.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"
+ },
+ {
+  "file": "art/library/94b4f524350894.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "SIMON: Agentic Self-Improving Motion Synthesis for Humanoid Robots"
+ },
+ {
+  "file": "art/library/96ff1f848b96da.webp",
+  "area": "other",
+  "types": [
+   "llm"
+  ],
+  "title": "OpenAI pauses EIM1 tests"
+ },
+ {
+  "file": "art/library/9724ead86af934.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?"
+ },
+ {
+  "file": "art/library/982689dd8a3649.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "Claude Opus 5.6 and Claude Sonnet 5.6"
+ },
+ {
+  "file": "art/library/9add07e277945b.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "Touch-AoE and FeelFormer"
+ },
+ {
+  "file": "art/library/9b0da2e6880e58.webp",
+  "area": "research",
+  "types": [],
+  "title": "Lean 4 proof tests Anthropic's first \"Claude Conjecture\""
+ },
+ {
+  "file": "art/library/9b2c7d923625ef.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "Gemini Helium"
+ },
+ {
+  "file": "art/library/9bb21645d86c45.webp",
+  "area": "media",
+  "types": [],
+  "title": "Animating worlds"
+ },
+ {
+  "file": "art/library/9c0536b45791c4.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Mistral 5 Flash Preview (NemoChonk 422B)"
+ },
+ {
+  "file": "art/library/9c4ec36e865c5e.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "AstraBrain-Agent"
+ },
+ {
+  "file": "art/library/a00873fa201676.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "GPT-Ada"
+ },
+ {
+  "file": "art/library/a6bdba24928a71.webp",
+  "area": "agents",
+  "types": [],
+  "title": "FlashCUA"
+ },
+ {
+  "file": "art/library/a6f3ad073e21ed.webp",
+  "area": "other",
+  "types": [],
+  "title": "METR reports on Anthropic's internal AI models"
+ },
+ {
+  "file": "art/library/a83fe0e698005a.webp",
+  "area": "agents",
+  "types": [
+   "llm"
+  ],
+  "title": "Agent-Venus"
+ },
+ {
+  "file": "art/library/a8fb1720d03e65.webp",
+  "area": "media",
+  "types": [
+   "3d"
+  ],
+  "title": "FLiTo"
+ },
+ {
+  "file": "art/library/aa4e6716fd9451.webp",
+  "area": "open",
+  "types": [],
+  "title": "Build Your Next AI Project Using Open Models on Jetson"
+ },
+ {
+  "file": "art/library/ab2978832ef283.webp",
+  "area": "vlm",
+  "types": [
+   "vlm"
+  ],
+  "title": "SenseNova Decision 4B"
+ },
+ {
+  "file": "art/library/ab56baa78669c5.webp",
+  "area": "other",
+  "types": [],
+  "title": "Modular Dynamo"
+ },
+ {
+  "file": "art/library/ab995de5aa8866.webp",
+  "area": "other",
+  "types": [],
+  "title": "Global post-election report"
+ },
+ {
+  "file": "art/library/ae0370b1111156.webp",
+  "area": "vlm",
+  "types": [
+   "vlm"
+  ],
+  "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
+ },
+ {
+  "file": "art/library/af5485479b8f61.webp",
+  "area": "other",
+  "types": [],
+  "title": "Mapping the AI Evaluation Ecosystem"
+ },
+ {
+  "file": "art/library/b1e966df142d8c.webp",
+  "area": "media",
+  "types": [
+   "3d"
+  ],
+  "title": "ActionMeshV2"
+ },
+ {
+  "file": "art/library/b437dfe7635e79.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction"
+ },
+ {
+  "file": "art/library/b50de2590039aa.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents"
+ },
+ {
+  "file": "art/library/b6d13d45d7523b.webp",
+  "area": "media",
+  "types": [],
+  "title": "Stereo audio generation in ChatGPT and Codex"
+ },
+ {
+  "file": "art/library/b940feac457c39.webp",
+  "area": "research",
+  "types": [
+   "embedding"
+  ],
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality"
+ },
+ {
+  "file": "art/library/b94874bf388e0f.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Things works with ChatGPT and Claude"
+ },
+ {
+  "file": "art/library/b990b2c5ad90fc.webp",
+  "area": "media",
+  "types": [
+   "video",
+   "speech",
+   "audio"
+  ],
+  "title": "EverWorld-Omni 1.0"
+ },
+ {
+  "file": "art/library/bb101551bd462f.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "INTELLECT-5-mini early results"
+ },
+ {
+  "file": "art/library/bb451b4bdc98e6.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Matilda Quokka 1 40B"
+ },
+ {
+  "file": "art/library/bc493a6d20ce5b.webp",
+  "area": "media",
+  "types": [
+   "video"
+  ],
+  "title": "Minimax-h3 Singularity V3"
+ },
+ {
+  "file": "art/library/bce7947189a6e5.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
+ },
+ {
+  "file": "art/library/bd0c5c2f7dca99.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "Looping Can Improve LLM Self-Assessment"
+ },
+ {
+  "file": "art/library/becbc91b7a8c87.webp",
+  "area": "research",
+  "types": [
+   "embedding"
+  ],
+  "title": "360°-JEPA"
+ },
+ {
+  "file": "art/library/bedd5a9c67c262.webp",
+  "area": "other",
+  "types": [],
+  "title": "US chip export bills go to the President"
+ },
+ {
+  "file": "art/library/c0454315648cb4.webp",
+  "area": "media",
+  "types": [
+   "speech"
+  ],
+  "title": "GSLM2"
+ },
+ {
+  "file": "art/library/c07ddbc0ae22bc.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning"
+ },
+ {
+  "file": "art/library/c1e6d93d00c713.webp",
+  "area": "agents",
+  "types": [],
+  "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant"
+ },
+ {
+  "file": "art/library/c21d0e7d595436.webp",
+  "area": "open",
+  "types": [
+   "llm",
+   "vlm"
+  ],
+  "title": "Kimi K3.2 Flash"
+ },
+ {
+  "file": "art/library/c2edb58284fd32.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Molmo 3 segmentation and text-free pointing in vLLM"
+ },
+ {
+  "file": "art/library/c33c5107bccd18.webp",
+  "area": "research",
+  "types": [
+   "video"
+  ],
+  "title": "Can Video Generation Models Really Learn to Reason?"
+ },
+ {
+  "file": "art/library/c4526b07595c25.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Intelligent UI in ChatGPT"
+ },
+ {
+  "file": "art/library/c4d1830f5cabab.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges"
+ },
+ {
+  "file": "art/library/c5344df7fe41b2.webp",
+  "area": "vlm",
+  "types": [
+   "vla",
+   "world"
+  ],
+  "title": "JEPA Dots 2: Toward General Physical Intelligence"
+ },
+ {
+  "file": "art/library/c5c39b50ef99ac.webp",
+  "area": "vlm",
+  "types": [
+   "vla",
+   "world",
+   "video"
+  ],
+  "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models"
+ },
+ {
+  "file": "art/library/c728afa92152a8.webp",
+  "area": "media",
+  "types": [
+   "image",
+   "video"
+  ],
+  "title": "Muse Image 2 and Muse Video 2"
+ },
+ {
+  "file": "art/library/c777562454a176.webp",
+  "area": "research",
+  "types": [
+   "vla"
+  ],
+  "title": "JevBot"
+ },
+ {
+  "file": "art/library/c9ec1444fc9059.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Self-Managing Agent Teams Achieve Collective Intelligence"
+ },
+ {
+  "file": "art/library/cb4d1117cdabf3.webp",
+  "area": "other",
+  "types": [],
+  "title": "Faster inference with Etched"
+ },
+ {
+  "file": "art/library/cc4db2d1dadb39.webp",
+  "area": "vlm",
+  "types": [
+   "world"
+  ],
+  "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model"
+ },
+ {
+  "file": "art/library/cd2dd301d89a8e.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Tesla driverless permit and Cybercab pause"
+ },
+ {
+  "file": "art/library/cd849417f94e69.webp",
+  "area": "research",
+  "types": [
+   "3d"
+  ],
+  "title": "ZPressor++"
+ },
+ {
+  "file": "art/library/ce768c54b3af65.webp",
+  "area": "frontier",
+  "types": [
+   "llm"
+  ],
+  "title": "Claude 5.6 safeguards draw complaints"
+ },
+ {
+  "file": "art/library/d0142e75101fdd.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"
+ },
+ {
+  "file": "art/library/d06fd8f892c025.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Claude scanner leads to 21,337 open-source fixes"
+ },
+ {
+  "file": "art/library/d1205603b92d6d.webp",
+  "area": "other",
+  "types": [],
+  "title": "Streaming Market Data at Scale with Holoscan Finance"
+ },
+ {
+  "file": "art/library/d4ba35463b3ac9.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "JevBot"
+ },
+ {
+  "file": "art/library/d56b01350f92e6.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations"
+ },
+ {
+  "file": "art/library/d882e39856e450.webp",
+  "area": "media",
+  "types": [
+   "speech"
+  ],
+  "title": "Voxtral 3.1"
+ },
+ {
+  "file": "art/library/d9021c07e9deee.webp",
+  "area": "frontier",
+  "types": [
+   "llm",
+   "vlm"
+  ],
+  "title": "Claude Opus 5.6 and Sonnet 5.6"
+ },
+ {
+  "file": "art/library/da10c9b99c1796.webp",
+  "area": "research",
+  "types": [
+   "world"
+  ],
+  "title": "WorldRUA"
+ },
+ {
+  "file": "art/library/dd8b2483042511.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Durable simulation agents with OpenShell and NeMo Relay"
+ },
+ {
+  "file": "art/library/de075895a63045.webp",
+  "area": "other",
+  "types": [],
+  "title": "NVIDIA put $70B into other companies in 2026"
+ },
+ {
+  "file": "art/library/de3190ccd7f65c.webp",
+  "area": "omni",
+  "types": [
+   "omni"
+  ],
+  "title": "Imagining"
+ },
+ {
+  "file": "art/library/def604a41b6fef.webp",
+  "area": "vlm",
+  "types": [
+   "vlm",
+   "vla"
+  ],
+  "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents"
+ },
+ {
+  "file": "art/library/df6afe9d35fcf7.webp",
+  "area": "vlm",
+  "types": [
+   "world",
+   "video"
+  ],
+  "title": "EgoUniVerse"
+ },
+ {
+  "file": "art/library/dff40c68fa5d55.webp",
+  "area": "research",
+  "types": [
+   "vlm"
+  ],
+  "title": "Touch-AoE"
+ },
+ {
+  "file": "art/library/e291d6847eb100.webp",
+  "area": "open",
+  "types": [
+   "llm"
+  ],
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+ },
+ {
+  "file": "art/library/e2f0250179232e.webp",
+  "area": "media",
+  "types": [
+   "video"
+  ],
+  "title": "WorldFlow"
+ },
+ {
+  "file": "art/library/e3ff469ca77de4.webp",
+  "area": "research",
+  "types": [
+   "llm"
+  ],
+  "title": "OpenAI math claim"
+ },
+ {
+  "file": "art/library/e4570a0c7fb2b6.webp",
+  "area": "other",
+  "types": [],
+  "title": "Shanghai AI-token subsidies for microbusinesses"
+ },
+ {
+  "file": "art/library/e4b1fc844873d1.webp",
+  "area": "agents",
+  "types": [],
+  "title": "GemJam"
+ },
+ {
+  "file": "art/library/e5185f1e1c7bc4.webp",
+  "area": "research",
+  "types": [],
+  "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops"
+ },
+ {
+  "file": "art/library/e5a84610daacbd.webp",
+  "area": "agents",
+  "types": [],
+  "title": "FEAL: The First Exam for Agentic Laboratories"
+ },
+ {
+  "file": "art/library/e5bbc6cf5ac258.webp",
+  "area": "other",
+  "types": [],
+  "title": "S&P cuts NVIDIA's credit rating"
+ },
+ {
+  "file": "art/library/e5d9fc8fb2ae58.webp",
+  "area": "other",
+  "types": [],
+  "title": "SAP in talks to buy Pigment"
+ },
+ {
+  "file": "art/library/e64d236621515e.webp",
+  "area": "other",
+  "types": [],
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls"
+ },
+ {
+  "file": "art/library/e67544177f7238.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Hy4.1 flash"
+ },
+ {
+  "file": "art/library/e683cd4af6214b.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Hy4.1 flash"
+ },
+ {
+  "file": "art/library/e6da114649ed18.webp",
+  "area": "media",
+  "types": [
+   "3d"
+  ],
+  "title": "S2S3D: Scene-to-Scene Translation in 3D with Video Generative Priors"
+ },
+ {
+  "file": "art/library/e7c0c9195a4f78.webp",
+  "area": "agents",
+  "types": [],
+  "title": "METR audit of Anthropic's internal AI agents"
+ },
+ {
+  "file": "art/library/e85432a57bf454.webp",
+  "area": "agents",
+  "types": [],
+  "title": "Boxbox"
+ },
+ {
+  "file": "art/library/e9beec23bb69bc.webp",
+  "area": "research",
+  "types": [],
+  "title": "Benchmarking Multi-Teacher On-Policy Distillation"
+ },
+ {
+  "file": "art/library/ea2e3ed36c5bc2.webp",
+  "area": "vlm",
+  "types": [
+   "world"
+  ],
+  "title": "Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications"
+ },
+ {
+  "file": "art/library/ea990be254267f.webp",
+  "area": "frontier",
+  "types": [],
+  "title": "ChatGPT for Financial Services with GPT-6.3 Astra"
+ },
+ {
+  "file": "art/library/eb92dca13bf7bd.webp",
+  "area": "research",
+  "types": [],
+  "title": "147 agents build an SMT solver"
+ },
+ {
+  "file": "art/library/ec6f61cd40a278.webp",
+  "area": "research",
+  "types": [
+   "vlm"
+  ],
+  "title": "Nested-MoE"
+ },
+ {
+  "file": "art/library/ef3596ffa076a0.webp",
+  "area": "vlm",
+  "types": [
+   "world"
+  ],
+  "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space"
+ },
+ {
+  "file": "art/library/efcab5d99d5c5b.webp",
+  "area": "media",
+  "types": [
+   "audio"
+  ],
+  "title": "ACE-Music-V1-Flash"
+ },
+ {
+  "file": "art/library/f1074e69463317.webp",
+  "area": "research",
+  "types": [
+   "vla",
+   "world"
+  ],
+  "title": "FastWhirl"
+ },
+ {
+  "file": "art/library/f4d8dc6eae6a00.webp",
+  "area": "open",
+  "types": [
+   "vlm"
+  ],
+  "title": "Mistral 5 Nano Preview (NemoChonk 95B)"
+ },
+ {
+  "file": "art/library/f5dadf90a7d20e.webp",
+  "area": "agents",
+  "types": [],
+  "title": "ChatGPT for Marketing"
+ },
+ {
+  "file": "art/library/f651b663bd024c.webp",
+  "area": "vlm",
+  "types": [
+   "vla"
+  ],
+  "title": "Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial"
+ },
+ {
+  "file": "art/library/f7d40e7145bbd0.webp",
+  "area": "omni",
+  "types": [
+   "omni"
+  ],
+  "title": "GPT-Live 1.2"
+ },
+ {
+  "file": "art/library/f81848954ceacb.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "SIMON humanoid agent"
+ },
+ {
+  "file": "art/library/f9b7bf2f2c5098.webp",
+  "area": "research",
+  "types": [
+   "vlm"
+  ],
+  "title": "StreamDuo: Streaming Video Understanding via Complementary On-Policy Self-Distillation"
+ },
+ {
+  "file": "art/library/fabbf810d2b0a5.webp",
+  "area": "vlm",
+  "types": [],
+  "title": "First Cybercab goes to a private owner"
+ },
+ {
+  "file": "art/library/fb478fbf511bf2.webp",
+  "area": "agents",
+  "types": [
+   "llm"
+  ],
+  "title": "Qwen4 harness adapters"
+ },
+ {
+  "file": "art/library/fbf98c3ff40297.webp",
+  "area": "research",
+  "types": [],
+  "title": "Memory as Program (MemAP)"
+ },
+ {
+  "file": "art/library/fd069bed98e729.webp",
+  "area": "other",
+  "types": [],
+  "title": "Altman proposes a federal AI agency"
+ },
+ {
+  "file": "art/library/fdbdbb00a56004.webp",
+  "area": "other",
+  "types": [],
+  "title": "OpenAI calls for a federal agency to oversee powerful AI"
+ },
+ {
+  "file": "art/library/fe394c5628904c.webp",
+  "area": "media",
+  "types": [],
+  "title": "Torch-TensorRT-RTX"
+ },
+ {
+  "file": "art/library/fe51a43cb56909.webp",
+  "area": "other",
+  "types": [],
+  "title": "Hugging Face Memo Series"
+ },
+ {
+  "file": "art/library/fe80346346da8e.webp",
+  "area": "vlm",
+  "types": [
+   "world",
+   "3d"
+  ],
+  "title": "Hy World 3"
+ }
+]
