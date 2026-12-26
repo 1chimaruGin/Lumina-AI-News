@@ -1,6 +1,7 @@
 {
  "seen": {
   "147agentsbuildansmtsolver": "dup:curated:147-agents-build-an-smt-solver",
+  "3dgameagentbench": "dup:paper:2612.41291",
   "actionmeshv2": "dup:hf:facebook/ActionMeshV2",
   "agentvenus": "added:curated:agent-venus",
   "aiagentsattacked25banktargetsforabout30": "added:curated:ai-agents-attacked-25-bank-targets-for-about-30",
@@ -9,6 +10,7 @@
   "aimadeattackshitpapercutprintservers": "added:curated:ai-made-attacks-hit-papercut-print-servers",
   "altmanproposesafederalaiagency": "dup:curated:altman-proposes-a-federal-ai-agency",
   "amazonmayletinopenaiandmetashoppingagents": "added:curated:amazon-may-let-in-openai-and-meta-shopping-agents",
+  "anthropictestsaspeedlimitonaiselfimprovement": "added:curated:anthropic-tests-a-speed-limit-on-ai-self-improvement",
   "antigravitymobileapp": "dup:curated:antigravity-mobile-app",
   "apusreflex410m": "added:curated:apus-reflex4-10m",
   "arulebreakingcheckpointforsafetyresearch": "added:curated:a-rule-breaking-checkpoint-for-safety-research",
@@ -110,9 +112,11 @@
   "realtimeguardforaiagents": "dup:curated:real-time-guard-for-ai-agents",
   "redteamgetspastanthropicsagentblockers": "dup:curated:red-team-gets-past-anthropic-s-agent-blockers",
   "relicy2k20bchat": "dup:hf:GeneralReasoning/Relic-Y2K-20B-Chat",
+  "rhh3infinite": "added:curated:rh-h3-infinite",
   "robotdlssdistilled": "added:curated:robotdlss-distilled",
   "rsibench": "dup:paper:2612.41450",
   "sagencppreview9b": "added:curated:sage-ncp-preview-9b",
+  "sanotts": "added:curated:sanotts",
   "sapintalkstobuypigment": "dup:curated:sap-in-talks-to-buy-pigment",
   "see2work": "dup:paper:2612.39200",
   "sensenovadecision4b": "added:curated:sensenova-decision-4b",
@@ -149,6 +153,7 @@
   "worldverse": "added:curated:worldverse",
   "xiaodaworkassistant": "added:curated:xiaoda-work-assistant",
   "xpengopensitsrobotaxiservicetothepublic": "added:curated:xpeng-opens-its-robotaxi-service-to-the-public",
+  "xrharness": "added:curated:xr-harness",
   "zdtaichu514b": "added:curated:zdtaichu5-1-4b",
   "zonos3small": "dup:curated:zonos3-small"
  }
