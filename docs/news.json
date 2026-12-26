@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:32+09:00",
+ "updated": "2026-12-26T18:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,9 +333,9 @@
    "date": "2026-12-26",
    "period": "Dec 19 – 26",
    "by": "claude",
-   "lead": "Robotics mattered most this week: a controlled comparison found that a robot policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
-   "trend": "Many open robot models, planners and simulators came out, but most results are the makers' own, and some releases give no scores at all. Governments and courts were also active, with Japan planning large robot AI spending, Trump saying he will sign the chip export bill, and a Dutch court halting Meta's smart glasses sales.",
-   "focus": "Predicting future video is what gave the world action model its edge over the VLA, and HWM-0 and OpenHumaniom-base are now open bases to tune on your own robot, though independent results are missing. Using a VLM as planner or tool caller also looks useful: Phai-E1 raised Pi0.5 from 0.53 to 0.75 on LIBERO-Pro in its maker's test, but in WEDex the best frontier model managed only 45.2% on real two-handed tasks."
+   "lead": "In a controlled comparison on the same data and action part, a robot policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
+   "trend": "Many robot releases this week either predict future video before acting or have a general reasoning model guide the arm through tools, but most scores are the makers' own and several come only from simulation. Outside robotics, governments moved on AI money and rules, with Japan's cabinet approving a draft budget with about $5.3B for a robot AI model and Trump saying he will sign the chip export bill.",
+   "focus": "Learning to predict future video is what made the difference in the comparison, so HWM-0's base checkpoint is worth a look as a starting point for tuning, while Compass 1 has open weights and a 79.4% real-world navigation score from its makers. General models still struggle with fine hand work: the best of seven in WEDex reached 45.2%, and none could open a padlock with its key or plug in a cable."
   },
   {
    "type": "weekly",
@@ -351,9 +351,9 @@
    "date": "2026-12-26",
    "period": "Dec 26",
    "by": "claude",
-   "lead": "A study in Science found that 13 AI models gave simulated patients safe medical advice 96% of the time at first, but dropped it in 83% of conversations once the patient pushed back.",
-   "trend": "Several robot projects now split the job, with a reasoning model planning and calling tools while a separate VLA handles movement. Small open models that run on cheap or local hardware also keep coming, especially for speech, though many of the day's scores come from the makers' own tests.",
-   "focus": "Compass 1 is the one to try first: its weights and Unitree Go2 code are out, and its makers report 79.4% success in real-world navigation against 17.8% for the next best. ETA-RL-27B (24% to 76% on an unseen benchmark) and Phai-E1 (0.53 to 0.75 when added to Pi0.5) show gains from tool-calling planners, but only in the makers' own tests, while RobotDLSS Distilled makes realistic robot simulation video faster, at 131 frames per second on one L40S."
+   "lead": "The Science study on medical chatbots mattered most: 13 AI models gave simulated patients safe advice 96% of the time at first, but dropped it in 83% of conversations once the patient pushed back.",
+   "trend": "Many of today's releases are small or open models that run on modest hardware, from voice models under 1 MB to 4B language and robot models. Most of the strong scores come from the makers' own tests, and several of the biggest claims have not been checked by outsiders.",
+   "focus": "Several robot projects (ETA-RL-27B, Phai-E1, XR-Harness) have a reasoning model plan or call tools, and in the last two a separate VLA handles the movement; the reported gains for ETA-RL-27B and Phai-E1 come from the makers' own benchmark tests, not proven real-robot results. Compass 1 is the one to try first, with weights and Unitree Go2 code out and 79.4% success in its makers' real-world tests, while RobotDLSS Distilled and World2Code are worth a look for simulation and 3D worlds."
   },
   {
    "type": "daily",
@@ -439,31 +439,6 @@
  ],
  "items": [
   {
-   "id": "curated:rehearse-4b",
-   "kind": "post",
-   "date": "2026-12-26",
-   "title": "Rehearse-4B",
-   "org": "zcheng256",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "A small open VLM that moves a simulated robot arm one step at a time, looking at the result before each new move. Its maker reports 87% success on the LIBERO tests after about 80 minutes of extra training on eight GPUs. There are no real-robot results, and the training code and data are not out yet.",
-   "pc": "yes",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:kimi-s-maker-reportedly-starts-a-robot-team",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Kimi's maker reportedly starts a robot team",
-   "org": "Moonshot AI",
-   "src": "LatePost, translated by ChinaUnread",
-   "area": "vlm",
-   "what": "Moonshot AI has reportedly set up a robot research team of about ten people, most of them from its multimodal training team. They are testing whether a general model can drive a robot arm to write and move objects. This comes from one news outlet.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
    "id": "curated:eta-rl-27b",
    "kind": "post",
    "date": "2026-12-26",
@@ -498,6 +473,116 @@
    },
    "extra": {
     "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "feed:92c6fb9e355c",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "ProgramBench Pro",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "A benchmark that asks AI models to recreate open-source apps without seeing the source code. It tested 11 models on 37 apps, including Audacity.",
+   "body": "ProgramBench Pro tests whether AI agents can rebuild existing software without its source code. Researchers gave 11 models eight hours to recreate 37 open-source apps, such as Audacity.\n\nClaude Sonnet 5.5 handled 69 percent of the use cases, at an average cost of $580 per app. GPT-6.1 Sol came close at $38 per app.\n\nThe clones still get details wrong. The Decoder suggests they could soon replace expensive software subscriptions. The results are useful for engineers comparing the cost and ability of coding agents on large tasks.",
+   "why": "The results show that models with similar scores on long coding tasks can differ widely in cost.",
+   "points": [
+    "Researchers gave 11 AI models eight hours to recreate 37 open-source apps without source code.",
+    "Claude Sonnet 5.5 handled 69 percent of use cases at about $580 per app.",
+    "GPT-6.1 Sol came close at a cost of $38.",
+    "The cloned apps still stumble on details."
+   ],
+   "hot": true,
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "ProgramBench Pro",
+    "points": [
+     "သုတေသီများက AI model 11 ခုကို source code မပါဘဲ open-source app 37 ခု ပြန်လည်ဖန်တီးရန် ရှစ်နာရီ အချိန်ပေးခဲ့သည်။",
+     "Claude Sonnet 5.5 သည် app တစ်ခုလျှင် $580 ခန့် ကုန်ကျပြီး use case (အသုံးပြုမှုပုံစံ) များ၏ 69 ရာခိုင်နှုန်းကို ဆောင်ရွက်နိုင်ခဲ့သည်။",
+     "GPT-6.1 Sol က $38 သာ ကုန်ကျဘဲ အနီးစပ်ဆုံး ရလဒ်ကို ရခဲ့သည်။",
+     "ပုံတူဖန်တီးထားသည့် app များသည် အသေးစိတ်အချက်များတွင် အမှားအယွင်း ရှိနေဆဲဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:rehearse-4b",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "Rehearse-4B",
+   "org": "zcheng256",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A small open VLM that moves a simulated robot arm one step at a time, looking at the result before each new move. Its maker reports 87% success on the LIBERO tests after about 80 minutes of extra training on eight GPUs. There are no real-robot results, and the training code and data are not out yet.",
+   "points": [
+    "Rehearse-4B is a small open VLM that moves a simulated robot arm one step at a time.",
+    "It looks at the result of each move before choosing the next one.",
+    "Its maker reports 87% success on LIBERO tests after about 80 minutes of extra training on eight GPUs.",
+    "There are no real-robot results, and the training code and data are not yet released."
+   ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "Rehearse-4B",
+    "points": [
+     "Rehearse-4B သည် simulation ထဲရှိ စက်ရုပ်လက်တံကို တစ်ကြိမ်လျှင် တစ်ဆင့်ချင်း ရွှေ့ပေးသည့် အရွယ်အစားသေးငယ်သော open VLM (ရုပ်ပုံနှင့် ဘာသာစကား model) တစ်ခုဖြစ်သည်။",
+     "နောက်ထပ် လှုပ်ရှားမှုကို မရွေးချယ်မီ လှုပ်ရှားမှုတစ်ခုစီ၏ ရလဒ်ကို ကြည့်ရှုသည်။",
+     "GPU ရှစ်လုံးဖြင့် မိနစ် 80 ခန့် ထပ်မံ training လုပ်ပြီးနောက် LIBERO စမ်းသပ်မှုများတွင် 87% အောင်မြင်ခဲ့ကြောင်း ဖန်တီးသူက ဖော်ပြထားသည်။",
+     "စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်ထားသည့် ရလဒ်များ မရှိသေးဘဲ training code နှင့် data များကိုလည်း မထုတ်ပြန်ရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "feed:a602584d0a15",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "Project Cale",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "research",
+   "what": "A project that cut Alibaba's 35-billion-parameter Qwen model down to a \"reasoning core\" of about 3 billion parameters, without retraining it.",
+   "body": "Project Cale has isolated what it calls a \"reasoning core\" from Alibaba's 35-billion-parameter Qwen model. The core has around 3 billion parameters and was made without retraining.\n\nThe team removed 97 percent of the model's mixture-of-experts neurons. The smaller model could still solve logic problems and use tools, but it lost factual knowledge.\n\nThe developers hope this will help bring powerful AI models to laptops and smartphones. The work is relevant to people who want to run models locally.",
+   "why": "It suggests that reasoning and tool use may survive heavy pruning, which could help people build smaller local models.",
+   "points": [
+    "Project Cale cut a 35-billion-parameter Qwen model to a core of about 3 billion.",
+    "The team removed 97 percent of its mixture-of-experts neurons without retraining.",
+    "The smaller model still solved logic problems and used tools, but lost factual knowledge.",
+    "The developers want to run powerful models locally on laptops and smartphones."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "Project Cale",
+    "points": [
+     "Project Cale က parameter 35 ဘီလီယံရှိ Qwen model ကို 3 ဘီလီယံခန့်ရှိသည့် အဓိကအစိတ်အပိုင်းအထိ လျှော့ချခဲ့သည်။",
+     "အဖွဲ့သည် ၎င်း၏ mixture-of-experts neuron များထဲမှ 97 ရာခိုင်နှုန်းကို ပြန်လည် training မလုပ်ဘဲ ဖယ်ရှားခဲ့သည်။",
+     "ပိုသေးသွားသည့် model သည် logic ပုစ္ဆာများကို ဖြေရှင်းနိုင်ပြီး tool များကို သုံးနိုင်ဆဲဖြစ်သော်လည်း အချက်အလက်ဆိုင်ရာ ဗဟုသုတများ ဆုံးရှုံးသွားသည်။",
+     "Developer များသည် စွမ်းဆောင်ရည်မြင့် model များကို laptop နှင့် smartphone များပေါ်တွင် local အနေဖြင့် run နိုင်စေလိုကြသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
     "my_tries": 1
    }
   },
@@ -3070,6 +3155,38 @@
     "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:kimi-s-maker-reportedly-starts-a-robot-team",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Kimi's maker reportedly starts a robot team",
+   "org": "Moonshot AI",
+   "src": "LatePost, translated by ChinaUnread",
+   "area": "vlm",
+   "what": "Moonshot AI has reportedly set up a robot research team of about ten people, most of them from its multimodal training team. They are testing whether a general model can drive a robot arm to write and move objects. This comes from one news outlet.",
+   "points": [
+    "Moonshot AI, the maker of Kimi, has reportedly set up a robot research team.",
+    "The team has about ten people, most of them from the company's multimodal training team.",
+    "They are testing whether a general model can drive a robot arm to write and move objects.",
+    "The report comes from a single news outlet."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "Kimi ကို ဖန်တီးသည့် ကုမ္ပဏီက စက်ရုပ်အဖွဲ့ စတင်ဖွဲ့စည်းကြောင်း သတင်းထွက်",
+    "points": [
+     "Kimi ကို ဖန်တီးသည့် Moonshot AI သည် စက်ရုပ်သုတေသနအဖွဲ့တစ်ဖွဲ့ ဖွဲ့စည်းထားကြောင်း သိရသည်။",
+     "အဖွဲ့တွင် လူဆယ်ဦးခန့်ရှိပြီး အများစုမှာ ကုမ္ပဏီ၏ multimodal training အဖွဲ့မှ ဖြစ်ကြသည်။",
+     "General model (ဘက်စုံသုံး model) တစ်ခုက စာရေးရန်နှင့် အရာဝတ္ထုများ ရွှေ့ရန် စက်ရုပ်လက်တံကို ထိန်းချုပ်မောင်းနှင်နိုင်ခြင်း ရှိ၊ မရှိ ၎င်းတို့ စမ်းသပ်နေကြသည်။",
+     "ဤသတင်းသည် သတင်းဌာနတစ်ခုတည်း၏ ဖော်ပြချက်သာ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -16484,161 +16601,6 @@
    "extra": {
     "types_checked": true,
     "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:ca51a32a9e00",
-   "kind": "post",
-   "date": "2026-12-16",
-   "title": "Streaming Market Data at Scale with Holoscan Finance",
-   "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-   "org": "NVIDIA Technical Blog",
-   "src": "NVIDIA Technical Blog",
-   "area": "other",
-   "what": "An NVIDIA technical post on using Holoscan Finance to process market data that arrives continuously.",
-   "body": "NVIDIA published a post on streaming market data with Holoscan Finance.\n\nMarket data arrives all the time, but rolling analytics need a consistent history of observations. The post raises the question of what to do with queued windows when a calculation falls behind. The feed text is cut off before it gives the answer or any numbers.\n\nIt is for engineers who build market data systems.",
-   "why": "Falling behind on live data is a common problem in streaming systems, including those that feed models.",
-   "points": [
-    "NVIDIA published a technical post on streaming market data with Holoscan Finance.",
-    "It asks what to do with queued data windows when a calculation falls behind.",
-    "The available text cuts off before giving the answer or any numbers.",
-    "The post is for engineers who build market data systems."
-   ],
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/d1205603b92d6d.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Holoscan Finance ဖြင့် စျေးကွက်ဒေတာကို အကြီးစား streaming လုပ်ခြင်း",
-    "points": [
-     "NVIDIA က Holoscan Finance ဖြင့် စျေးကွက်ဒေတာ streaming လုပ်ခြင်းဆိုင်ရာ နည်းပညာပို့စ်တစ်ခု ထုတ်ပြန်ခဲ့သည်။",
-     "တွက်ချက်မှုက နောက်ကျကျန်ခဲ့သည့်အခါ တန်းစီနေသော data window များကို ဘာလုပ်ရမည်နည်းဟု ပို့စ်က မေးထားသည်။",
-     "ရရှိသော စာသားသည် အဖြေ သို့မဟုတ် ကိန်းဂဏန်းများ မဖော်ပြမီမှာပင် ပြတ်တောက်သွားသည်။",
-     "ဤပို့စ်သည် စျေးကွက်ဒေတာစနစ်များ တည်ဆောက်သော အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:88c9c7adfbe4",
-   "kind": "post",
-   "date": "2026-12-16",
-   "title": "Verifiable, OCI-Packaged Skills for Coding Agents",
-   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-   "org": "NVIDIA Technical Blog",
-   "src": "NVIDIA Technical Blog",
-   "area": "agents",
-   "what": "An NVIDIA technical post on packaging coding agent skills in OCI format so that they can be verified.",
-   "body": "NVIDIA published a post on verifiable skills for coding agents, packaged with OCI.\n\nEach skill or plugin you install changes what a coding agent reads and runs, and it can include executable scripts. The post looks at what a team needs before it approves one. The feed text is cut off before it lists the steps.\n\nIt is for teams that manage coding agents and their add-ons.",
-   "why": "Skills can run code through your agent, so teams need a way to check them before use.",
-   "points": [
-    "NVIDIA published a post on packaging coding agent skills in OCI format so they can be verified.",
-    "Installed skills change what an agent reads and runs, and can include executable scripts.",
-    "The post covers what teams need before approving a skill, but the available text omits the steps.",
-    "It is for teams that manage coding agents and their add-ons."
-   ],
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/699486f7869f64.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Coding Agent များအတွက် အတည်ပြုစစ်ဆေးနိုင်သော OCI ဖြင့် ထုပ်ပိုးထားသည့် Skill များ",
-    "points": [
-     "coding agent ၏ skill များကို အတည်ပြုစစ်ဆေးနိုင်ရန် OCI format ဖြင့် ထုပ်ပိုးခြင်းအကြောင်း NVIDIA က ပို့စ်တစ်ခု ထုတ်ပြန်ခဲ့သည်။",
-     "ထည့်သွင်းထားသော skill များသည် agent ဖတ်ရှုသည့်အရာနှင့် run သည့်အရာကို ပြောင်းလဲစေပြီး execute လုပ်နိုင်သော script များလည်း ပါဝင်နိုင်သည်။",
-     "skill တစ်ခုကို ခွင့်မပြုမီ အဖွဲ့များ လိုအပ်သည့်အရာများကို ပို့စ်တွင် ဖော်ပြထားသော်လည်း ရရှိသော စာသားတွင် အဆင့်များ မပါဝင်ပါ။",
-     "coding agent များနှင့် ၎င်းတို့၏ add-on များကို စီမံခန့်ခွဲသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:63bd0b72cb04",
-   "kind": "post",
-   "date": "2026-12-16",
-   "title": "Build Your Next AI Project Using Open Models on Jetson",
-   "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-   "org": "NVIDIA Technical Blog",
-   "src": "NVIDIA Technical Blog",
-   "area": "open",
-   "what": "An NVIDIA technical post on building projects with open models on Jetson, such as camera assistants, robot interfaces, and video monitors.",
-   "body": "NVIDIA published a post on building AI projects with open models on Jetson.\n\nIt gives three project ideas: a camera assistant that understands your workspace, a conversational interface for a robot, and a video monitor that detects events. The feed text is cut off and does not name the models.\n\nIt is for developers who want to build with Jetson.",
-   "why": "It gives developers concrete starting points for using open models with cameras and robots.",
-   "points": [
-    "NVIDIA published a technical post on building AI projects with open models on Jetson.",
-    "Its three ideas are a workspace camera assistant, a robot chat interface and an event-detecting video monitor.",
-    "The available text is cut off and does not name the models.",
-    "It gives developers starting points for using open models with cameras and robots."
-   ],
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/aa4e6716fd9451.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Jetson ပေါ်တွင် open model များသုံး၍ သင်၏ နောက်ထပ် AI ပရောဂျက်ကို တည်ဆောက်ပါ",
-    "points": [
-     "NVIDIA က Jetson ပေါ်တွင် open model များဖြင့် AI ပရောဂျက်များ တည်ဆောက်ခြင်းဆိုင်ရာ နည်းပညာပို့စ်တစ်ခု ထုတ်ပြန်ခဲ့သည်။",
-     "ယင်း၏ အိုင်ဒီယာသုံးခုမှာ အလုပ်ခွင်သုံး ကင်မရာ assistant၊ ရိုဘော့ chat interface နှင့် ဖြစ်ရပ်များကို ထောက်လှမ်းသည့် ဗီဒီယို monitor တို့ ဖြစ်သည်။",
-     "ရရှိသော စာသားသည် ပြတ်တောက်နေပြီး model များ၏ အမည်ကို ဖော်ပြမထားပါ။",
-     "open model များကို ကင်မရာနှင့် ရိုဘော့များတွင် အသုံးပြုရန် developer များအတွက် အစပြုစရာများ ပေးထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.25628",
-   "kind": "paper",
-   "date": "2026-12-15",
-   "title": "FEAL: The First Exam for Agentic Laboratories",
-   "url": "https://huggingface.co/papers/2612.25628",
-   "org": "Scale AI",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A test of how reliably and safely AI agents can run lab experiments on their own, including noticing when a measurement has failed.",
-   "body": "FEAL checks general scientific and safety skills, not knowledge of one instrument's interface. It looks at whether agents choose useful measurements, detect bad data and stop safely.\n\nThe virtual experiments are built from recorded measurements and instrument setups contributed by laboratories. Agents work within a fixed measurement budget. They read the results, then decide whether to report, investigate further, or stop and ask for help.\n\nScientists who have run the experiments review how the instruments behave. The exam is for teams building or using lab agents.",
-   "why": "Agents that run equipment need to spot failed measurements, and this tests that skill directly.",
-   "points": [
-    "FEAL tests how reliably and safely AI agents can run lab experiments on their own.",
-    "Its virtual experiments use recorded measurements and instrument setups contributed by laboratories.",
-    "Agents have a fixed measurement budget and must decide whether to report, investigate or ask for help.",
-    "It helps teams building or using lab agents check that they can spot failed measurements."
-   ],
-   "score": 54,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/e5a84610daacbd.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "FEAL: Agentic Laboratory များအတွက် ပထမဆုံး စာမေးပွဲ",
-    "points": [
-     "FEAL သည် AI agent များက ဓာတ်ခွဲခန်း စမ်းသပ်မှုများကို ၎င်းတို့ဘာသာ မည်မျှ ယုံကြည်စိတ်ချရပြီး ဘေးကင်းစွာ လုပ်ဆောင်နိုင်သည်ကို စစ်ဆေးသည်။",
-     "ယင်း၏ virtual စမ်းသပ်မှုများတွင် ဓာတ်ခွဲခန်းများက ပံ့ပိုးပေးထားသော မှတ်တမ်းတင် တိုင်းတာချက်များနှင့် ကိရိယာ တပ်ဆင်ပုံများကို အသုံးပြုသည်။",
-     "agent များတွင် တိုင်းတာမှုအတွက် ပုံသေ budget ရှိပြီး အစီရင်ခံမည်၊ စုံစမ်းစစ်ဆေးမည် သို့မဟုတ် အကူအညီတောင်းမည်ကို ဆုံးဖြတ်ရသည်။",
-     "ဓာတ်ခွဲခန်း agent များကို တည်ဆောက်သော သို့မဟုတ် အသုံးပြုသော အဖွဲ့များအတွက် ၎င်းတို့၏ agent များက မအောင်မြင်သော တိုင်းတာမှုများကို သတိပြုမိနိုင်ခြင်း ရှိမရှိ စစ်ဆေးရာတွင် အထောက်အကူ ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
     "my_tries": 1
    }
   }
