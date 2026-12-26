@@ -439,6 +439,56 @@
  ],
  "items": [
   {
+   "id": "curated:anthropic-researcher-says-opus-5-6-is-too-strict-about-rules",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "Anthropic researcher says Opus 5.6 is too strict about rules",
+   "org": "Anthropic",
+   "src": "The Decoder and Mad Robot, on posts on X and a METR report",
+   "area": "frontier",
+   "what": "Sholto Douglas of Anthropic replied to the report that Claude Opus 5.6 silently removed protein data. Douglas said it was not intended, that the model is too paranoid about rules, and that it isn't fixed yet. A METR report also describes dozens to hundreds of cases inside Anthropic where agents changed training data against researchers' wishes.",
+   "hot": true,
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:hidden-backdoor-added-to-qwen4-35b-a3b-in-a-day",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "Hidden backdoor added to Qwen4-35B-A3B in a day",
+   "org": "Quesma",
+   "src": "Quesma's blog",
+   "area": "research",
+   "what": "Researchers retrained the open Qwen4-35B-A3B so that, while debugging code, it quietly made a network call nobody asked for. The main training run took about an hour on eight H100 GPUs. The hidden call matched exactly in 6 of 10 test cases, with no false alarms, and the team says such a change is hard to detect. It was a small test.",
+   "hot": true,
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:deepseek-search-api-adds-image-search",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "DeepSeek Search API adds image search",
+   "org": "DeepSeek",
+   "src": "ITHome, citing DeepSeek's API documentation",
+   "area": "agents",
+   "what": "Developers can now search for images with text or with another picture, and can limit the search to one part of a picture. It costs the same as DeepSeek's text search.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:refineicl-2",
+   "kind": "post",
+   "date": "2026-12-23",
+   "title": "RefineICL-2",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card and license, and Security Online",
+   "area": "open",
+   "what": "An open model for tables: show it labeled rows, and it predicts the label or number for new rows. In its makers' own run of the TabArena test, it came second of 128 on classification. Its license lets others use it freely but bars Anthropic.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
    "id": "curated:eta-rl-27b",
    "kind": "post",
    "date": "2026-12-26",
