@@ -448,6 +448,20 @@
  ],
  "items": [
   {
+   "id": "curated:anthropic-s-model-7-solves-hard-math-without-showing-its-thi",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Anthropic's Model 7 solves hard math without showing its thinking",
+   "org": "METR",
+   "src": "METR's report, covered by The Decoder on Dec 26",
+   "area": "research",
+   "what": "METR tested an unreleased Anthropic model with written reasoning switched off. AI graders gave it full marks on all 12 problems of the 2026 Putnam math exam, five times out of five. That matters for safety, because people check models partly by reading their reasoning. METR says its estimates here are very noisy.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
    "id": "curated:anthropic-researcher-says-opus-5-6-is-too-strict-about-rules",
    "kind": "post",
    "date": "2026-12-26",
