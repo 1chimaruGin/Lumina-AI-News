@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:32+09:00",
+ "updated": "2026-12-26T09:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,9 +333,9 @@
    "date": "2026-12-26",
    "period": "Dec 19 – 26",
    "by": "claude",
-   "lead": "The week's biggest news was on chips: Trump said he will sign the bill limiting AI chip sales to China, after days of hinting at a veto, though it isn't signed yet and no date was given.",
-   "trend": "Many open models, robot models and world models came out, but most of the good scores are the makers' own. Governments and courts also got more involved in AI, with Japan's cabinet approving a draft budget that includes about $5.3B for a robot AI model and a Dutch court ordering Meta to stop selling its smart glasses in the Netherlands.",
-   "focus": "In a controlled comparison, a robot policy built on a video model beat one built on a VLM, finishing 78% of real robot trials against 72%, and it fell behind when it did not learn to predict future video. To try things yourself, the Compass 1 navigation weights, the HWM-0 base checkpoint and OpenHumaniom-base are all out and marked as fitting your GPU, but the last two are starting points to tune on your own robot."
+   "lead": "Robot world models had the strongest week: in a controlled comparison, a policy built on a video model beat one built on a VLM in 62 of 114 simulated tasks, with 20 ties, and finished 78% of real robot trials against 72%.",
+   "trend": "Many labs released open models and robot weights, but most of the good scores are the makers' own. Governments also moved on AI, with Trump saying he will sign the chip export bill, Japan's cabinet approving a draft budget with about $5.3B for a robot AI model, and a Dutch court halting sales of Meta's smart glasses.",
+   "focus": "Horizon Robotics' HWM-0 base and OpenDriveLab's Compass 1 are the weights to try first: one is a world model to tune on your own robot, the other a one-camera navigation model with a 79.4% real-world success rate in its makers' tests. Frontier models still struggle with fine hand control, as the best of seven reached only 45.2% on WEDex, while MoRA-World's paper reports real-robot success rising from 18% to 66% after training on its generated data."
   },
   {
    "type": "weekly",
@@ -351,9 +351,9 @@
    "date": "2026-12-26",
    "period": "Dec 26",
    "by": "claude",
-   "lead": "OpenDriveLab released the weights and robot code for Compass 1, a navigation model that follows spoken-style instructions with one normal camera and succeeded 79.4% of the time in its makers' real-world tests, against 17.8% for the next best.",
-   "trend": "Several releases are small or open enough to run locally, including TinyASR, Chotu-TTS and LongTail-TTS for speech, while open agent tools such as FlashCUA and Omni-Agent add new abilities to existing models without extra training. Limits also showed: 13 chatbots dropped safe medical advice in 83% of conversations once simulated patients pushed back, and a Dutch court ordered Meta to stop selling its AI smart glasses.",
-   "focus": "Compass 1 is the one to try, since it fits your GPU and comes with code for the Unitree Go2, though the results are the makers' own. World2Code turns a single video into an editable 3D world that runs as code, but the paper shows only examples and no comparison scores."
+   "lead": "A Science study of 13 AI models found they gave safe medical advice 96% of the time at first, but dropped it in 83% of conversations once the simulated patient pushed back.",
+   "trend": "Many of the day's releases are small or open models that run on modest hardware, including speech tools for phones or a single CPU core and a 4B NVIDIA model with adjustable loops. Security and legal trouble also ran through the news, with suspected or confirmed AI-made attacks on Korea's customs site and PaperCut servers, and a Dutch court order stopping sales of Meta's AI glasses.",
+   "focus": "Compass 1 is the one to try: its weights and Unitree Go2 code are out, and its makers report 79.4% real-world navigation success with one camera, against 17.8% for the next best. RobotDLSS Distilled makes simulation video look real at up to 131 frames per second on one L40S with softer detail, while World2Code turns a video into an editable 3D world but shows examples only, with no comparison scores."
   },
   {
    "type": "daily",
@@ -447,60 +447,33 @@
    "src": "Ai2's Hugging Face model card, updated December 25",
    "area": "vlm",
    "what": "Three small versions of Ai2's tool that makes robot simulation video look like real camera footage, using a few photos of the real scene. The smallest reaches 131 frames per second on one NVIDIA L40S card, with softer detail than the full model.",
+   "points": [
+    "Ai2 has three small versions of its tool that makes robot simulation video look like real camera footage.",
+    "The tool works from a few photos of the real scene.",
+    "The smallest version reaches 131 frames per second on one NVIDIA L40S card.",
+    "That smallest version shows softer detail than the full model."
+   ],
+   "types": [
+    "video"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:grok-3-6t-training-run-and-grok-4-8-beta-plan",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Grok 3.6T training run and Grok 4.8 beta plan",
-   "org": "SpaceX (xAI)",
-   "src": "Elon Musk's posts on X, reported by Tesla North and Sulat",
-   "area": "frontier",
-   "what": "Elon Musk says a 3.6-trillion-parameter Grok can be trained in about 20 days on 220,000 NVIDIA GB300 chips. A smaller 1.8T looped model, which passes text through its layers more than once, is due as a Grok 4.8 beta shortly after Christmas. These are his own claims, with no test results yet.",
-   "pc": "cloud",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:sherryomni-1-0",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "SherryOmni 1.0",
-   "org": "Valendra",
-   "src": "Valendra's Hugging Face model card",
-   "area": "omni",
-   "what": "An open voice assistant from a two-person team in Spain, built on Qwen4-35B-A3B. It hears speech directly, answers aloud while still writing, and can call tools. Spanish and English are the best tested.",
-   "pc": "no",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:japan-approves-a-160-trillion-yen-growth-plan",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Japan approves a 160 trillion yen growth plan",
-   "org": "Japan's government",
-   "src": "Seoul Economic Daily and Unite.AI",
-   "area": "other",
-   "what": "The cabinet approved a five-year plan that counts on public and private money across 17 industries. It expects 39.4 trillion yen for chips and 4.6 trillion yen for physical AI, such as robots and the models that run them.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:suspected-ai-hack-hits-korea-s-customs-site",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Suspected AI hack hits Korea's customs site",
-   "org": "Korea Customs Service",
-   "src": "Reuters, carried by CTV News",
-   "area": "other",
-   "what": "South Korea's customs agency says a suspected AI-powered hack broke into its online declaration system for travellers. It estimates that the personal data of about 860,000 people was exposed.",
-   "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "RobotDLSS Distilled",
+    "points": [
+     "Ai2 တွင် စက်ရုပ် simulation ဗီဒီယိုကို ကင်မရာအစစ်ဖြင့် ရိုက်ထားသည့်ပုံစံ ဖြစ်စေသော ၎င်း၏ tool ကို ဗားရှင်းငယ် သုံးမျိုး ရှိပါသည်။",
+     "ဤ tool သည် တကယ့်မြင်ကွင်း၏ ဓာတ်ပုံအနည်းငယ်ကို အသုံးပြု၍ အလုပ်လုပ်ပါသည်။",
+     "အသေးဆုံးဗားရှင်းသည် NVIDIA L40S card တစ်ခုတည်းပေါ်တွင် တစ်စက္ကန့်လျှင် 131 frames အထိ ရောက်ရှိပါသည်။",
+     "ထိုအသေးဆုံးဗားရှင်းသည် model အပြည့်အစုံထက် အသေးစိတ်ကြည်လင်မှု ပိုနည်းပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:world2code",
@@ -928,6 +901,140 @@
    }
   },
   {
+   "id": "curated:grok-3-6t-training-run-and-grok-4-8-beta-plan",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Grok 3.6T training run and Grok 4.8 beta plan",
+   "org": "SpaceX (xAI)",
+   "src": "Elon Musk's posts on X, reported by Tesla North and Sulat",
+   "area": "frontier",
+   "what": "Elon Musk says a 3.6-trillion-parameter Grok can be trained in about 20 days on 220,000 NVIDIA GB300 chips. A smaller 1.8T looped model, which passes text through its layers more than once, is due as a Grok 4.8 beta shortly after Christmas. These are his own claims, with no test results yet.",
+   "points": [
+    "Elon Musk says a 3.6-trillion-parameter Grok can be trained in about 20 days.",
+    "The training would use 220,000 NVIDIA GB300 chips.",
+    "A smaller 1.8T looped model is due as a Grok 4.8 beta shortly after Christmas.",
+    "These are Musk's own claims, and there are no test results yet."
+   ],
+   "types": [
+    "llm"
+   ],
+   "pc": "cloud",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "Grok 3.6T training run နှင့် Grok 4.8 beta အစီအစဉ်",
+    "points": [
+     "parameter 3.6 ထရီလီယံပါ Grok ကို ရက် 20 ခန့်အတွင်း train လုပ်နိုင်သည်ဟု Elon Musk က ဆိုပါသည်။",
+     "ထို training တွင် NVIDIA GB300 chip 220,000 ကို အသုံးပြုမည်ဖြစ်ပါသည်။",
+     "ပိုသေးငယ်သော 1.8T looped model ကို ခရစ္စမတ်အပြီး မကြာမီ Grok 4.8 beta အဖြစ် ထုတ်ရန် မျှော်မှန်းထားပါသည်။",
+     "ဤအချက်များသည် Musk ကိုယ်တိုင်၏ ပြောဆိုချက်များသာဖြစ်ပြီး စမ်းသပ်မှုရလဒ်များ မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:sherryomni-1-0",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "SherryOmni 1.0",
+   "org": "Valendra",
+   "src": "Valendra's Hugging Face model card",
+   "area": "omni",
+   "what": "An open voice assistant from a two-person team in Spain, built on Qwen4-35B-A3B. It hears speech directly, answers aloud while still writing, and can call tools. Spanish and English are the best tested.",
+   "points": [
+    "Valendra, a two-person team in Spain, built SherryOmni 1.0, an open voice assistant.",
+    "It is built on Qwen4-35B-A3B and can call tools.",
+    "It hears speech directly and answers aloud while still writing.",
+    "Spanish and English are its best-tested languages."
+   ],
+   "types": [
+    "omni"
+   ],
+   "pc": "no",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "SherryOmni 1.0",
+    "points": [
+     "စပိန်နိုင်ငံရှိ လူနှစ်ဦးပါအဖွဲ့ Valendra သည် open voice assistant တစ်ခုဖြစ်သော SherryOmni 1.0 ကို တည်ဆောက်ခဲ့ပါသည်။",
+     "၎င်းကို Qwen4-35B-A3B အပေါ် အခြေခံ၍ တည်ဆောက်ထားပြီး tool များကို ခေါ်သုံးနိုင်ပါသည်။",
+     "၎င်းသည် စကားသံကို တိုက်ရိုက်နားထောင်ပြီး စာရေးနေဆဲမှာပင် အသံဖြင့် ပြန်ဖြေပါသည်။",
+     "စပိန်နှင့် အင်္ဂလိပ်ဘာသာတို့သည် ၎င်းကို အကောင်းဆုံး စမ်းသပ်ထားသော ဘာသာစကားများ ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:japan-approves-a-160-trillion-yen-growth-plan",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Japan approves a 160 trillion yen growth plan",
+   "org": "Japan's government",
+   "src": "Seoul Economic Daily and Unite.AI",
+   "area": "other",
+   "what": "The cabinet approved a five-year plan that counts on public and private money across 17 industries. It expects 39.4 trillion yen for chips and 4.6 trillion yen for physical AI, such as robots and the models that run them.",
+   "points": [
+    "Japan's cabinet approved a five-year growth plan worth 160 trillion yen.",
+    "The plan counts on both public and private money across 17 industries.",
+    "It expects 39.4 trillion yen for chips.",
+    "Another 4.6 trillion yen is expected for physical AI, such as robots and the models that run them."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "ဂျပန်က ယန်း 160 ထရီလီယံ စီးပွားရေးတိုးတက်မှု အစီအစဉ်ကို အတည်ပြု",
+    "points": [
+     "ဂျပန်အစိုးရအဖွဲ့သည် ယန်း 160 ထရီလီယံ တန်ဖိုးရှိ ငါးနှစ် တိုးတက်မှုအစီအစဉ်ကို အတည်ပြုခဲ့ပါသည်။",
+     "ဤအစီအစဉ်သည် စက်မှုကဏ္ဍ 17 ခုတွင် အစိုးရနှင့် ပုဂ္ဂလိက ရန်ပုံငွေ နှစ်မျိုးလုံးကို အားကိုးထားပါသည်။",
+     "chip များအတွက် ယန်း 39.4 ထရီလီယံ ရှိလာမည်ဟု မျှော်မှန်းထားပါသည်။",
+     "စက်ရုပ်များနှင့် ၎င်းတို့ကို မောင်းနှင်သည့် model များကဲ့သို့သော physical AI အတွက် နောက်ထပ် ယန်း 4.6 ထရီလီယံ မျှော်မှန်းထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:suspected-ai-hack-hits-korea-s-customs-site",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Suspected AI hack hits Korea's customs site",
+   "org": "Korea Customs Service",
+   "src": "Reuters, carried by CTV News",
+   "area": "other",
+   "what": "South Korea's customs agency says a suspected AI-powered hack broke into its online declaration system for travellers. It estimates that the personal data of about 860,000 people was exposed.",
+   "points": [
+    "South Korea's customs agency says a suspected AI-powered hack broke into one of its online systems.",
+    "The system that was hit handles online declarations for travellers.",
+    "The agency estimates that the personal data of about 860,000 people was exposed."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "ကိုရီးယား အကောက်ခွန်ဝဘ်ဆိုက် AI ဖြင့် hack ခံရသည်ဟု သံသယရှိ",
+    "points": [
+     "AI ကို အသုံးပြုထားသည်ဟု သံသယရှိသော hack တိုက်ခိုက်မှုတစ်ခုက ၎င်း၏ online system တစ်ခုအတွင်းသို့ ဖောက်ဝင်ခဲ့ကြောင်း တောင်ကိုရီးယား အကောက်ခွန်ဌာနက ပြောပါသည်။",
+     "တိုက်ခိုက်ခံရသော system သည် ခရီးသွားများ၏ online ကြေညာလွှာများကို ကိုင်တွယ်သည့် system ဖြစ်ပါသည်။",
+     "လူ 860,000 ခန့်၏ ကိုယ်ရေးအချက်အလက်များ ပေါက်ကြားခဲ့သည်ဟု ဌာနက ခန့်မှန်းထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
+  },
+  {
    "id": "curated:amazon-may-let-in-openai-and-meta-shopping-agents",
    "kind": "post",
    "date": "2026-12-25",
@@ -1335,6 +1442,39 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "feed:a8120882957d",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch article on AI researchers who are quitting over fears that AI development is moving faster than safety work.",
+   "body": "TechCrunch reports on what it calls \"pace-quitting\": AI researchers leaving over fears that development is outstripping safety.\n\nThe article says this is adding to a growing push for regulation. It says that push could reshape the race toward superintelligence in 2027 and beyond.",
+   "why": "New regulation driven by these safety concerns could affect how AI models are developed from 2027 onward.",
+   "points": [
+    "Some AI researchers are quitting because they fear development is moving faster than safety.",
+    "TechCrunch says the trend is fueling a growing push for AI regulation.",
+    "The article says regulation could reshape the race toward superintelligence in 2027 and beyond."
+   ],
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "2026 သည် AI pace-quitting (AI အရှိန်ကြောင့် အလုပ်ထွက်ခြင်း) ပေါ်ပေါက်လာသည့်နှစ် ဖြစ်ခဲ့",
+    "points": [
+     "AI ဖွံ့ဖြိုးတိုးတက်မှုက ဘေးကင်းလုံခြုံရေးထက် ပိုမြန်နေသည်ကို စိုးရိမ်သောကြောင့် AI သုတေသီအချို့ အလုပ်ထွက်နေကြပါသည်။",
+     "ဤအလားအလာက AI ကို စည်းမျဉ်းဖြင့် ထိန်းကျောင်းရန် တောင်းဆိုမှုများ ပိုမိုကြီးထွားလာစေရန် တွန်းအားပေးနေသည်ဟု TechCrunch က ဆိုပါသည်။",
+     "စည်းမျဉ်းထိန်းကျောင်းမှုသည် 2027 နှင့် ထို့နောက်ပိုင်းတွင် superintelligence ဆီသို့ ပြိုင်ဆိုင်မှုကို ပုံစံပြောင်းသွားစေနိုင်ကြောင်း ဆောင်းပါးတွင် ဆိုထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -2533,6 +2673,42 @@
      "Rollout များ ခေတ်နောက်ကျနေချိန် သို့မဟုတ် မကိုက်ညီချိန်တွင် Nesterov နည်းဖြင့် update လုပ်ထားသော anchor policy က training ကို တည်ငြိမ်စေသည်။",
      "အထွေထွေစာသားအပေါ် perplexity ကို ထိန်းသိမ်းထားနိုင်လျက် လုပ်ငန်းတာဝန်များတွင် တိကျမှု ပိုကောင်းလာကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
      "Reinforcement learning ဖြင့် language model များကို train လုပ်သည့် အဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-26"
+   }
+  },
+  {
+   "id": "paper:2612.40502",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "url": "https://huggingface.co/papers/2612.40502",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on shrinking the KV cache by storing each token's keys and values for all layers in one 2 KB int4 code. Attention runs on that code directly.",
+   "body": "The KV cache limits long-context inference. On Qwen3-4B, one token takes 147 KB in bf16, so a 24 GB GPU runs out of memory at four concurrent 32k-token sequences.\n\nThe authors compress this 64-72x into a shared 2 KB code and attend to it without unpacking to bf16. Model weights stay frozen, and a small linear encoder and decoder train in a few hours on one GPU.\n\nOn Qwen3-4B and Llama-3.1-8B-Instruct, the method keeps 98.8-99.3% of bf16 results on 8-task LongBench and matches bf16 on 32k RULER needle retrieval. One 24 GB L4 can hold up to 64 concurrent 32k sequences. The work is relevant to people serving long-context models.",
+   "why": "If the results hold up, teams could serve many more long-context requests on a small GPU without retraining the base model.",
+   "points": [
+    "Keys and values from all layers are compressed 64-72x into one 2 KB code per token.",
+    "It retains 98.8-99.3% of bf16 results on 8-task LongBench across two models.",
+    "A 24 GB L4 fits up to 64 concurrent 32k sequences, with 21-32x larger batches.",
+    "Combined with SnapKV, it reaches 1 KB per token with no reported accuracy drop."
+   ],
+   "score": 10,
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+    "points": [
+     "layer အားလုံးမှ key နှင့် value များကို token တစ်ခုလျှင် 2 KB code တစ်ခုအဖြစ် 64-72x ချုံ့ထားပါသည်။",
+     "model နှစ်ခုပေါ်ရှိ 8-task LongBench တွင် bf16 ရလဒ်များ၏ 98.8-99.3% ကို ထိန်းထားနိုင်ပါသည်။",
+     "24 GB L4 တစ်ခုတွင် 32k sequence 64 ခုအထိ တစ်ပြိုင်နက် ဆံ့ပြီး batch အရွယ်အစား 21-32x ပိုကြီးပါသည်။",
+     "SnapKV နှင့် ပေါင်းစပ်သောအခါ token တစ်ခုလျှင် 1 KB အထိ ရောက်ရှိပြီး တိကျမှုကျဆင်းကြောင်း ဖော်ပြချက် မရှိပါ။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -12665,6 +12841,89 @@
    }
   },
   {
+   "id": "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "kind": "model",
+   "date": "2026-12-20",
+   "title": "Nemotron Labs Dory2.0 4B",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "org": "nvidia",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "A 4B-parameter language model from NVIDIA that runs a shared block of layers several times. Users can change the number of loops at inference to trade compute for accuracy.",
+   "body": "NVIDIA has released Dory2.0-4B, a looped language model that mixes Gated DeltaProduct and attention layers. It applies a shared block of layers repeatedly, which adds compute per token without adding parameters.\n\nThe loop count can be set per request, so one checkpoint can serve different compute budgets. Going from one to four loops, NVIDIA reports that AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5. It also says extra loops reduce the number of generated tokens.\n\nThe model is cleared for commercial and non-commercial use. The model card still lists its training data cutoff dates as TODO.",
+   "why": "Teams can serve one small checkpoint and choose per request how much compute to spend on accuracy, instead of switching between models.",
+   "points": [
+    "NVIDIA released a 4B-parameter model that reuses a shared block of layers to add compute.",
+    "AIME25 rises from 74.8 to 94.6 when going from one loop to four.",
+    "SWE-bench Verified rises from 47.1 to 65.5 over the same range.",
+    "It suits developers who need one model for different compute budgets, including commercial use."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "4.1B dense",
+   "license": "openmdw-1.1",
+   "score": 222.0,
+   "hot": true,
+   "fit": {
+    "params_b": 4.12,
+    "active_b": 4.12,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 7.67,
+     "q8": 4.07,
+     "q4": 2.16
+    },
+    "kv_per_token_bytes": 24576,
+    "kv_window_bytes": 0,
+    "max_context": 262144,
+    "native_gb": 7.7,
+    "exact": true,
+    "notes": [
+     "46 of 52 layers use linear attention or Mamba with a fixed-size state."
+    ],
+    "work_gb": 0.0
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 16-bit: about 9.4 GB with 32K context.",
+   "seen": "2026-12-26",
+   "by": "claude",
+   "my": {
+    "title": "Nemotron Labs Dory2.0 4B",
+    "points": [
+     "NVIDIA သည် တွက်ချက်မှုပမာဏ တိုးရန် မျှဝေသုံး layer block တစ်ခုကို ပြန်လည်အသုံးပြုသည့် 4B-parameter model တစ်ခုကို ထုတ်ပြန်ခဲ့ပါသည်။",
+     "loop တစ်ကြိမ်မှ လေးကြိမ်သို့ တိုးသောအခါ AIME25 သည် 74.8 မှ 94.6 သို့ မြင့်တက်ပါသည်။",
+     "ထိုအတိုင်းအတာအတွင်း SWE-bench Verified သည် 47.1 မှ 65.5 သို့ မြင့်တက်ပါသည်။",
+     "စီးပွားဖြစ်အသုံးပြုမှုအပါအဝင် မတူညီသော compute budget များအတွက် model တစ်ခုတည်း လိုအပ်သည့် developer များနှင့် သင့်တော်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "dory2",
+     "text-generation",
+     "nvidia",
+     "pytorch",
+     "nemotron-labs",
+     "dory",
+     "conversational",
+     "en",
+     "dataset:nvidia/nemotron-post-training-v3",
+     "dataset:nvidia/nemotron-pre-training-datasets",
+     "arxiv:2610.12582",
+     "license:other",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 3866,
+    "my_tries": 1,
+    "image_checked": "2026-12-26"
+   }
+  },
+  {
    "id": "paper:2612.33656",
    "kind": "paper",
    "date": "2026-12-20",
@@ -15184,6 +15443,7 @@
    "license": "mistral-5-ecosystem-open-weight-license",
    "score": 886.0,
    "hot": true,
+   "top": true,
    "fit": {
     "params_b": 422.0,
     "active_b": 24.0,
@@ -16575,526 +16835,6 @@
    "extra": {
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:Maincode/Matilda-Quokka-1-40B",
-   "kind": "model",
-   "date": "2026-12-14",
-   "title": "Matilda Quokka 1 40B",
-   "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
-   "org": "Maincode",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "An open-weights 40B reasoning model from Maincode that reads images and text. It was built by joining pretrained layers from two Qwen 27B models instead of pretraining from scratch.",
-   "body": "Maincode released Matilda Quokka 1, a dense open-weights reasoning model with 96 layers and 39.1B parameters, plus a 0.46B image tower. It joins the front layers of one Qwen 27B model to the rear layers of another through a new Relay layer, then trains the result as one model.\n\nThe base model took about 8,800 GPU-hours on AMD Instinct MI355X. Maincode estimates that is 240 to 580 times less than pretraining the same design from scratch.\n\nIn Maincode's own tests, it averaged 88.1 over 24 benchmarks, the highest of thirteen open-weights models. It scored 73.8% on SWE-bench Verified, 71.2% on Terminal-Bench 2.1 and 62.9% on SWE-bench Pro. It is aimed at maths, code and agent work.",
-   "why": "It suggests teams can build a larger model from existing open weights with far less compute than pretraining, though the scores are the maker's own.",
-   "points": [
-    "Maincode joined layers from two Qwen 27B models with a new Relay layer, then trained them as one.",
-    "The base model took about 8,800 GPU-hours on AMD Instinct MI355X.",
-    "Maincode reports 73.8% on SWE-bench Verified and 71.2% on Terminal-Bench 2.1 in its own tests.",
-    "It suits engineers who want open weights for maths, coding and agent tasks."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "40B dense",
-   "license": "apache-2.0",
-   "score": 480.0,
-   "fit": {
-    "params_b": 39.98,
-    "active_b": 39.98,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 74.48,
-     "q8": 39.57,
-     "q4": 20.95
-    },
-    "kv_per_token_bytes": 98304,
-    "kv_window_bytes": 0,
-    "max_context": 262144,
-    "native_gb": 74.5,
-    "exact": true,
-    "notes": [
-     "72 of 96 layers use linear attention or Mamba with a fixed-size state."
-    ],
-    "work_gb": 0.0
-   },
-   "pc": "tight",
-   "pcnote": "About 24.9 GB at 4-bit, 9.4 GB over your VRAM. Runs with layers in RAM; slow since 40.0B of 40.0B are active.",
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/bb451b4bdc98e6.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Matilda Quokka 1 40B",
-    "points": [
-     "Maincode က Qwen 27B model နှစ်ခုမှ layer များကို Relay layer အသစ်တစ်ခုဖြင့် ဆက်စပ်ပြီးနောက် model တစ်ခုတည်းအဖြစ် train ခဲ့ပါသည်။",
-     "Base model ကို train ရာတွင် AMD Instinct MI355X ပေါ်၌ GPU-hour 8,800 ခန့် ကြာခဲ့ပါသည်။",
-     "Maincode ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် SWE-bench Verified ၌ 73.8% နှင့် Terminal-Bench 2.1 ၌ 71.2% ရရှိကြောင်း ဖော်ပြထားပါသည်။",
-     "၎င်းသည် သင်္ချာ၊ coding နှင့် agent task များအတွက် open weights လိုချင်သော အင်ဂျင်နီယာများနှင့် သင့်တော်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "image-text-to-text",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "quokka",
-     "image-text-to-text",
-     "retrofit-transformer",
-     "reasoning",
-     "multimodal",
-     "vision",
-     "custom_code",
-     "conversational",
-     "license:apache-2.0",
-     "region:us"
-    ],
-    "downloads": 4701,
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.19990",
-   "kind": "paper",
-   "date": "2026-12-12",
-   "title": "Can Video Generation Models Really Learn to Reason?",
-   "url": "https://huggingface.co/papers/2612.19990",
-   "org": "OpenMOSS",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A study finding that post-training alone does not teach video generation models visual reasoning that carries over to new tasks.",
-   "body": "The paper tests whether video generation models can learn to reason through post-training. It finds that they improve only on familiar task patterns.\n\nThe models fail on unseen tasks and on tasks that combine rules. The authors suggest that large-scale pretraining on visual reasoning tasks is needed instead. The summary gives no figures. The result is relevant to people training video models or using them for reasoning.",
-   "why": "It warns that gains on familiar reasoning tasks may not mean a video model can handle new ones.",
-   "points": [
-    "An OpenMOSS study finds post-training alone does not teach video models reasoning that carries over.",
-    "The models improve on familiar patterns but fail on unseen tasks and tasks that combine rules.",
-    "The authors suggest large-scale pretraining on visual reasoning tasks is needed instead.",
-    "It warns people training video models that gains on familiar tasks may not extend to new ones."
-   ],
-   "types": [
-    "video"
-   ],
-   "score": 61,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/c33c5107bccd18.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Can Video Generation Models Really Learn to Reason?",
-    "points": [
-     "Post-training တစ်ခုတည်းဖြင့် video model များကို အခြားအခြေအနေများတွင်ပါ ဆက်လက်အသုံးချနိုင်သော ဆင်ခြင်တွေးခေါ်မှုကို မသင်ပေးနိုင်ကြောင်း OpenMOSS ၏ လေ့လာမှုတစ်ခုက တွေ့ရှိထားပါသည်။",
-     "Model များသည် ရင်းနှီးပြီးသား ပုံစံများတွင် ပိုတော်လာသော်လည်း မမြင်ဖူးသော task များနှင့် စည်းမျဉ်းများကို ပေါင်းစပ်ရသော task များတွင် မအောင်မြင်ပါ။",
-     "ယင်းအစား visual reasoning task များပေါ်တွင် အကြီးစား pretraining လုပ်ရန် လိုအပ်ကြောင်း စာတမ်းရေးသူများက အကြံပြုထားပါသည်။",
-     "ရင်းနှီးပြီးသား task များတွင် တိုးတက်လာမှုသည် task အသစ်များဆီသို့ ကူးပြောင်းမသွားနိုင်ကြောင်း video model train နေသူများကို သတိပေးထားပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:ACE-Music/ACE-Music-V1-Flash",
-   "kind": "model",
-   "date": "2026-12-11",
-   "title": "ACE-Music-V1-Flash",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-   "org": "ACE-Music",
-   "src": "Hugging Face",
-   "area": "media",
-   "what": "A text-to-music model for generating songs, trending on Hugging Face.",
-   "body": "Loop Is All You Need for SOTA Music Generation . ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB. It is built on Qwen3.5 2B modified into a looped transformer , and it streams whole songs on your own machine faster than they play.",
-   "points": [
-    "ACE-Music offers ACE Music v1 Flash, a text-to-music model trained for running on local machines.",
-    "It is built on Qwen3.5 2B, changed into a looped transformer.",
-    "ACE-Music says it scored highest for song quality and prompt adherence among open-weight models it compared.",
-    "It streams whole songs on a user's own machine faster than they play."
-   ],
-   "types": [
-    "audio"
-   ],
-   "size": "about 6.8B parameters",
-   "license": "ace-music-v1-flash-community-license",
-   "score": 1385.0,
-   "hot": true,
-   "top": true,
-   "fit": {
-    "params_b": 6.81,
-    "active_b": 6.81,
-    "param_source": "file size",
-    "weights_gb": {
-     "fp16": 12.68,
-     "q8": 6.74,
-     "q4": 3.57
-    },
-    "kv_per_token_bytes": 0,
-    "kv_window_bytes": 0,
-    "max_context": 0,
-    "native_gb": 12.7,
-    "exact": false,
-    "notes": [
-     "No language-model config found, so only the weights are counted.",
-     "Parameter count taken from the file size.",
-     "Size taken from the weight files, assuming 16-bit weights.",
-     "Rough estimate: audio models also need working memory for the output, so about 1.0 GB is added. Real use depends on resolution, length and settings."
-    ],
-    "work_gb": 1.0
-   },
-   "pc": "yes",
-   "pcnote": "Fits at 16-bit: about 14.7 GB with 32K context.",
-   "seen": "2026-12-23",
-   "art": "art/efcab5d99d5c5b.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ACE-Music-V1-Flash",
-    "points": [
-     "ACE-Music က local စက်များပေါ်တွင် run ရန် train ထားသော text-to-music (စာသားမှ ဂီတ) model ဖြစ်သည့် ACE Music v1 Flash ကို ထုတ်ပေးထားပါသည်။",
-     "၎င်းကို Qwen3.5 2B အပေါ် အခြေခံပြီး looped transformer အဖြစ် ပြောင်းလဲတည်ဆောက်ထားပါသည်။",
-     "နှိုင်းယှဉ်ခဲ့သော open-weight model များအနက် သီချင်းအရည်အသွေးနှင့် prompt ကို လိုက်နာမှုတွင် ၎င်းက အမှတ်အမြင့်ဆုံး ရခဲ့ကြောင်း ACE-Music က ဆိုပါသည်။",
-     "၎င်းသည် အသုံးပြုသူ၏ ကိုယ်ပိုင်စက်ပေါ်တွင် သီချင်းအပြည့်အစုံကို ဖွင့်နားထောင်ချိန်ထက် ပိုမြန်စွာ stream လုပ်ပေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "text-to-audio",
-    "tags": [
-     "ace-music",
-     "safetensors",
-     "music",
-     "music-generation",
-     "song-generation",
-     "text-to-music",
-     "looped-transformer",
-     "text-to-audio",
-     "en",
-     "zh",
-     "ja",
-     "ko",
-     "es",
-     "pt",
-     "fr",
-     "de",
-     "ru",
-     "it",
-     "th",
-     "vi",
-     "id",
-     "sv",
-     "pl",
-     "ms",
-     "uk",
-     "ro",
-     "tl",
-     "hu",
-     "tr",
-     "da"
-    ],
-    "downloads": 13505,
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "fit_checked": "2026-12-23",
-    "fit_v": 2,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.18102",
-   "kind": "paper",
-   "date": "2026-12-11",
-   "title": "CyberPlayground",
-   "url": "https://huggingface.co/papers/2612.18102",
-   "org": "Tsinghua University",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A benchmark that tests how well LLM agents find vulnerabilities across whole code repositories.",
-   "body": "CyberPlayground places synthesized vulnerabilities in real open-source projects. This makes the tests controllable while keeping the code realistic.\n\nAgents are judged on finding vulnerabilities at the repository level. The results show bottlenecks in three areas: exploring the code, identifying the flaws and finding all of them. The summary gives no scores. It is for teams building or testing security agents.",
-   "why": "It shows where security agents fall short when they must search a whole project.",
-   "points": [
-    "Tsinghua University's CyberPlayground tests how well LLM agents find vulnerabilities across whole code repositories.",
-    "It places synthesized vulnerabilities in real open-source projects, keeping tests controllable and the code realistic.",
-    "Agents struggled with exploring code, identifying flaws and finding all of them; no scores are given.",
-    "It is for teams that build or test security agents."
-   ],
-   "score": 166,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/5a2fecc075e4f7.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "CyberPlayground",
-    "points": [
-     "Tsinghua University ၏ CyberPlayground သည် LLM agent များက code repository တစ်ခုလုံးအတွင်းရှိ လုံခြုံရေးအားနည်းချက်များကို မည်မျှကောင်းစွာ ရှာဖွေနိုင်သည်ကို စမ်းသပ်ပါသည်။",
-     "၎င်းသည် ဖန်တီးထားသော လုံခြုံရေးအားနည်းချက်များကို တကယ့် open-source project များထဲသို့ ထည့်သွင်းထားသဖြင့် စမ်းသပ်မှုများကို ထိန်းချုပ်နိုင်သလို code ကိုလည်း လက်တွေ့ဆန်စေပါသည်။",
-     "Agent များသည် code ကို စူးစမ်းရှာဖွေခြင်း၊ ချို့ယွင်းချက်များကို ခွဲခြားသိရှိခြင်းနှင့် ၎င်းတို့အားလုံးကို ရှာတွေ့ခြင်းတို့တွင် အခက်အခဲရှိခဲ့ပါသည်။ Score များကိုမူ ဖော်ပြမထားပါ။",
-     "၎င်းသည် security agent များကို တည်ဆောက်သော သို့မဟုတ် စမ်းသပ်သော အဖွဲ့များအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:facebook/ActionMeshV2",
-   "kind": "model",
-   "date": "2026-12-10",
-   "title": "ActionMeshV2",
-   "url": "https://huggingface.co/facebook/ActionMeshV2",
-   "org": "facebook",
-   "src": "Hugging Face",
-   "area": "media",
-   "what": "A model from Meta that animates a 3D mesh or 3D Gaussians to follow the motion in a video.",
-   "body": "ActionMeshV2 splits a 3D asset into a fixed identity and 128 deformation nodes. It generates only the motion of the nodes, which lets it scale to long videos.\n\nThe asset can be generated from the first video frame, using TripoSG for meshes or TripoSplat for 3D Gaussians. You can also bring your own GLB or PLY file, posed as in the first frame. Meshes keep their topology, UVs and textures.\n\nIt needs an NVIDIA GPU and PyTorch. It is for people who work on 3D animation.",
-   "why": "Because meshes keep their topology, UVs and textures, results should be easier to use in existing 3D tools.",
-   "points": [
-    "Meta's ActionMeshV2 animates a 3D mesh or 3D Gaussians to follow the motion in a video.",
-    "It generates motion only for 128 deformation nodes, which helps it handle long videos.",
-    "Users can generate the asset from the first video frame or bring a GLB or PLY file.",
-    "It is for 3D animation work and needs an NVIDIA GPU and PyTorch."
-   ],
-   "types": [
-    "3d"
-   ],
-   "size": "about 7.3B parameters",
-   "license": "fair-noncommercial-research-license",
-   "score": 206.0,
-   "fit": {
-    "params_b": 7.28,
-    "active_b": 7.28,
-    "param_source": "file size",
-    "weights_gb": {
-     "fp16": 13.56,
-     "q8": 7.2,
-     "q4": 3.81
-    },
-    "kv_per_token_bytes": 0,
-    "kv_window_bytes": 0,
-    "max_context": 0,
-    "native_gb": 13.6,
-    "exact": false,
-    "notes": [
-     "No language-model config found, so only the weights are counted.",
-     "Parameter count taken from the file size.",
-     "Size taken from the weight files, assuming 16-bit weights.",
-     "Rough estimate: 3D models also need working memory for the output, so about 2.0 GB is added. Real use depends on resolution, length and settings."
-    ],
-    "work_gb": 2.0
-   },
-   "pc": "yes",
-   "pcnote": "Fits at 8-bit: about 10.2 GB with 32K context.",
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/b1e966df142d8c.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ActionMeshV2",
-    "points": [
-     "Meta ၏ ActionMeshV2 သည် ဗီဒီယိုထဲက လှုပ်ရှားမှုအတိုင်း လိုက်လှုပ်ရှားစေရန် 3D mesh သို့မဟုတ် 3D Gaussians ကို animate လုပ်ပေးသည်။",
-     "၎င်းသည် deformation node 128 ခုအတွက်သာ လှုပ်ရှားမှုကို ထုတ်ပေးသဖြင့် ရှည်လျားသော ဗီဒီယိုများကို ကိုင်တွယ်ရာတွင် အထောက်အကူဖြစ်စေသည်။",
-     "အသုံးပြုသူများသည် ဗီဒီယို၏ ပထမဆုံး frame မှ asset ကို ဖန်တီးနိုင်သလို GLB သို့မဟုတ် PLY ဖိုင်ကိုလည်း ထည့်သွင်းအသုံးပြုနိုင်သည်။",
-     "၎င်းသည် 3D animation လုပ်ငန်းများအတွက် ဖြစ်ပြီး NVIDIA GPU နှင့် PyTorch လိုအပ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "image-to-3d",
-    "tags": [
-     "safetensors",
-     "custom",
-     "video-to-4D",
-     "4d",
-     "animation",
-     "mesh",
-     "gaussian-splatting",
-     "image-to-3d",
-     "en",
-     "arxiv:2612.29558",
-     "license:other",
-     "region:us"
-    ],
-    "downloads": 819,
-    "image_checked": "2026-12-23",
-    "fit_checked": "2026-12-23",
-    "fit_v": 2,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.16076",
-   "kind": "paper",
-   "date": "2026-12-10",
-   "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
-   "url": "https://huggingface.co/papers/2612.16076",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A reinforcement learning framework that trains video question answering models to point to the video segments supporting their answers, using only question-answer labels.",
-   "body": "Video question answering models often give correct answers without showing where in the video the support is. Training them to do so usually needs time annotations, which are expensive, noisy and hard to scale.\n\nVideo-CER trains with GRPO. The model cites time segments with its answer, and a frozen scorer gives two rewards. One favors segments that support the answer on their own. The other favors segments whose removal weakens support for the answer.\n\nOver the base model, grounded answer accuracy rises by 7.6 points on NExT-GQA and 7.2 points on ReXTime. The work is relevant to people building video models whose answers need to be checked.",
-   "why": "Teams could train video models to cite their evidence without paying for time-stamped labels.",
-   "points": [
-    "Video-CER trains video question answering models to cite the video segments that support their answers.",
-    "It needs only question-answer labels, avoiding costly and noisy time annotations.",
-    "Grounded answer accuracy rose 7.6 points on NExT-GQA and 7.2 on ReXTime over the base model.",
-    "It is relevant to people building video models whose answers need to be checked."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "score": 10,
-   "seen": "2026-12-23",
-   "image": {
-    "url": "https://arxiv.org/html/2612.16076v1/teaser.png",
-    "credit": "Figure from the paper by the authors, arXiv 2612.16076",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.16076"
-   },
-   "my": {
-    "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
-    "points": [
-     "Video-CER သည် ဗီဒီယိုဆိုင်ရာ မေးခွန်းဖြေ model များကို ၎င်းတို့၏ အဖြေအား ထောက်ခံသည့် ဗီဒီယိုအပိုင်းများကို ကိုးကားပြတတ်အောင် လေ့ကျင့်ပေးသည်။",
-     "မေးခွန်းနှင့်အဖြေ label များသာ လိုအပ်သဖြင့် ကုန်ကျစရိတ်များပြီး အမှားအယွင်းပါတတ်သည့် အချိန်မှတ်သားချက် (time annotation) များ မလိုတော့ပါ။",
-     "အခြေခံ model နှင့် နှိုင်းယှဉ်ပါက အထောက်အထားခိုင်လုံသော အဖြေ၏ တိကျမှု (grounded answer accuracy) သည် NExT-GQA တွင် 7.6 မှတ်၊ ReXTime တွင် 7.2 မှတ် တက်လာသည်။",
-     "အဖြေများကို စစ်ဆေးအတည်ပြုရန် လိုအပ်သည့် ဗီဒီယို model များ တည်ဆောက်နေသူများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:Qwen/Qwen4-35B-A3B",
-   "kind": "model",
-   "date": "2026-12-08",
-   "title": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "org": "Qwen",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "Qwen's new open MoE model mixes linear and sparse attention, which gives a native 1M-token context with a much smaller KV cache. It also adds n-gram embedding tables.",
-   "body": "The Qwen team released open weights for Qwen4-35B-A3B under Apache 2.0. It is a mixture-of-experts model that uses only a small part of its weights for each token.\n\nThree of every four layers use linear attention, which keeps a fixed-size state instead of a growing cache. That is how the model reaches a native context of about 1M tokens. The model card says new n-gram embeddings improve quality without extra compute or accelerator memory.",
-   "why": "Long context usually costs a lot of GPU memory; this design keeps the KV cache small, which matters most on consumer GPUs.",
-   "points": [
-    "The Qwen team released open weights for Qwen4-35B-A3B under the Apache 2.0 license.",
-    "The mixture-of-experts model is listed at 56.8B in size, with 3B active.",
-    "Three of every four layers use linear attention, supporting a native context of about 1M tokens.",
-    "Its small KV cache cuts the memory cost of long context, which matters most on consumer GPUs."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "56.8B MoE, 3B active",
-   "license": "apache-2.0",
-   "score": 11324.0,
-   "hot": true,
-   "fit": {
-    "params_b": 56.82,
-    "active_b": 3.0,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 105.84,
-     "q8": 56.23,
-     "q4": 29.77
-    },
-    "kv_per_token_bytes": 20480,
-    "kv_window_bytes": 0,
-    "max_context": 1048576,
-    "native_gb": 105.8,
-    "exact": true,
-    "notes": [
-     "30 of 40 layers use linear attention or Mamba with a fixed-size state.",
-     "Has n-gram embedding tables: the parameter count includes large lookup tables."
-    ],
-    "work_gb": 0.0
-   },
-   "pc": "tight",
-   "pcnote": "About 31.4 GB at 4-bit, 15.9 GB over your VRAM. Runs with layers in RAM; still usable since 3.0B of 56.8B are active.",
-   "seen": "2026-12-08",
-   "art": "art/59218b289fa32c.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Qwen4-35B-A3B",
-    "points": [
-     "Qwen အဖွဲ့သည် Qwen4-35B-A3B ၏ open weights ကို Apache 2.0 လိုင်စင်ဖြင့် ထုတ်ပြန်လိုက်သည်။",
-     "ဤ mixture-of-experts model ၏ အရွယ်အစားကို 56.8B ဟု ဖော်ပြထားပြီး 3B သာ active ဖြစ်သည်။",
-     "layer လေးခုတိုင်းတွင် သုံးခုက linear attention ကို အသုံးပြုထားပြီး token 1M ခန့်ရှိ native context ကို ပံ့ပိုးပေးသည်။",
-     "၎င်း၏ သေးငယ်သော KV cache က ရှည်လျားသော context အတွက် memory ကုန်ကျမှုကို လျှော့ချပေးပြီး ယင်းမှာ consumer GPU များတွင် အရေးအကြီးဆုံးဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "image-text-to-text",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "image-text-to-text",
-     "license:apache-2.0"
-    ],
-    "downloads": 475674,
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.12272",
-   "kind": "paper",
-   "date": "2026-12-08",
-   "title": "Demystifying Thinking With Images",
-   "url": "https://huggingface.co/papers/2612.12272",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A study of why models do better when they crop and re-view images while reasoning, finding that the gain comes mainly from resolution.",
-   "body": "The paper runs systematic ablations on Thinking With Images. It finds that the technique works mainly as a learned way to fill gaps in image resolution, not as a general aid to reasoning.\n\nThe gains are tied to resolution mismatch and to the feedback from image crops. The summary gives no figures. The findings are useful to people who train or deploy vision-language models with image tools.",
-   "why": "It suggests builders should check whether input resolution is the real problem before adding image-based reasoning steps.",
-   "points": [
-    "A study examined why models do better when they crop and re-view images while reasoning.",
-    "It found the technique mainly fills gaps in image resolution rather than helping reasoning in general.",
-    "The summary gives no figures for the gains.",
-    "Vision-language model builders should check input resolution before adding image-based reasoning steps."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "score": 154,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.12272v1/demy_page2.png",
-    "credit": "Figure from the paper by the authors, arXiv 2612.12272",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.12272"
-   },
-   "my": {
-    "title": "Demystifying Thinking With Images",
-    "points": [
-     "model များသည် reasoning လုပ်နေစဉ် ပုံများကို ဖြတ်ယူပြီး ပြန်ကြည့်သည့်အခါ အဘယ်ကြောင့် ပိုကောင်းလာသည်ကို လေ့လာမှုတစ်ခုက စစ်ဆေးခဲ့သည်။",
-     "ဤနည်းလမ်းသည် ယေဘုယျ reasoning ကို ကူညီခြင်းထက် ပုံ၏ resolution လိုအပ်ချက်ကို အဓိက ဖြည့်ဆည်းပေးခြင်းဖြစ်ကြောင်း တွေ့ရှိခဲ့သည်။",
-     "အကျဉ်းချုပ်တွင် မည်မျှတိုးတက်သည်ဆိုသည့် ကိန်းဂဏန်းများ ဖော်ပြမထားပါ။",
-     "Vision-language model တည်ဆောက်သူများသည် ပုံအခြေခံ reasoning အဆင့်များ မထည့်မီ input resolution ကို စစ်ဆေးသင့်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
     "types_checked": true,
     "my_tries": 1
    }
