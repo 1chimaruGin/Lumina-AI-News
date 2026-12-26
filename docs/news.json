@@ -439,6 +439,31 @@
  ],
  "items": [
   {
+   "id": "curated:rehearse-4b",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "Rehearse-4B",
+   "org": "zcheng256",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A small open VLM that moves a simulated robot arm one step at a time, looking at the result before each new move. Its maker reports 87% success on the LIBERO tests after about 80 minutes of extra training on eight GPUs. There are no real-robot results, and the training code and data are not out yet.",
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
+   "id": "curated:kimi-s-maker-reportedly-starts-a-robot-team",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Kimi's maker reportedly starts a robot team",
+   "org": "Moonshot AI",
+   "src": "LatePost, translated by ChinaUnread",
+   "area": "vlm",
+   "what": "Moonshot AI has reportedly set up a robot research team of about ten people, most of them from its multimodal training team. They are testing whether a general model can drive a robot arm to write and move objects. This comes from one news outlet.",
+   "seen": "2026-12-26",
+   "by": "curated"
+  },
+  {
    "id": "curated:eta-rl-27b",
    "kind": "post",
    "date": "2026-12-26",
