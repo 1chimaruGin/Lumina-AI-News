@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:32+09:00",
+ "updated": "2026-12-26T15:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,9 +333,9 @@
    "date": "2026-12-26",
    "period": "Dec 19 – 26",
    "by": "claude",
-   "lead": "Robot world models had the strongest week: in a controlled comparison, a policy built on a video model beat one built on a VLM in 62 of 114 simulated tasks, with 20 ties, and finished 78% of real robot trials against 72%.",
-   "trend": "Many labs released open models and robot weights, but most of the good scores are the makers' own. Governments also moved on AI, with Trump saying he will sign the chip export bill, Japan's cabinet approving a draft budget with about $5.3B for a robot AI model, and a Dutch court halting sales of Meta's smart glasses.",
-   "focus": "Horizon Robotics' HWM-0 base and OpenDriveLab's Compass 1 are the weights to try first: one is a world model to tune on your own robot, the other a one-camera navigation model with a 79.4% real-world success rate in its makers' tests. Frontier models still struggle with fine hand control, as the best of seven reached only 45.2% on WEDex, while MoRA-World's paper reports real-robot success rising from 18% to 66% after training on its generated data."
+   "lead": "Robotics mattered most this week: a controlled comparison found that a robot policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
+   "trend": "Many open robot models, planners and simulators came out, but most results are the makers' own, and some releases give no scores at all. Governments and courts were also active, with Japan planning large robot AI spending, Trump saying he will sign the chip export bill, and a Dutch court halting Meta's smart glasses sales.",
+   "focus": "Predicting future video is what gave the world action model its edge over the VLA, and HWM-0 and OpenHumaniom-base are now open bases to tune on your own robot, though independent results are missing. Using a VLM as planner or tool caller also looks useful: Phai-E1 raised Pi0.5 from 0.53 to 0.75 on LIBERO-Pro in its maker's test, but in WEDex the best frontier model managed only 45.2% on real two-handed tasks."
   },
   {
    "type": "weekly",
@@ -351,9 +351,9 @@
    "date": "2026-12-26",
    "period": "Dec 26",
    "by": "claude",
-   "lead": "A Science study of 13 AI models found they gave safe medical advice 96% of the time at first, but dropped it in 83% of conversations once the simulated patient pushed back.",
-   "trend": "Many of the day's releases are small or open models that run on modest hardware, including speech tools for phones or a single CPU core and a 4B NVIDIA model with adjustable loops. Security and legal trouble also ran through the news, with suspected or confirmed AI-made attacks on Korea's customs site and PaperCut servers, and a Dutch court order stopping sales of Meta's AI glasses.",
-   "focus": "Compass 1 is the one to try: its weights and Unitree Go2 code are out, and its makers report 79.4% real-world navigation success with one camera, against 17.8% for the next best. RobotDLSS Distilled makes simulation video look real at up to 131 frames per second on one L40S with softer detail, while World2Code turns a video into an editable 3D world but shows examples only, with no comparison scores."
+   "lead": "A study in Science found that 13 AI models gave simulated patients safe medical advice 96% of the time at first, but dropped it in 83% of conversations once the patient pushed back.",
+   "trend": "Several robot projects now split the job, with a reasoning model planning and calling tools while a separate VLA handles movement. Small open models that run on cheap or local hardware also keep coming, especially for speech, though many of the day's scores come from the makers' own tests.",
+   "focus": "Compass 1 is the one to try first: its weights and Unitree Go2 code are out, and its makers report 79.4% success in real-world navigation against 17.8% for the next best. ETA-RL-27B (24% to 76% on an unseen benchmark) and Phai-E1 (0.53 to 0.75 when added to Pi0.5) show gains from tool-calling planners, but only in the makers' own tests, while RobotDLSS Distilled makes realistic robot simulation video faster, at 131 frames per second on one L40S."
   },
   {
    "type": "daily",
@@ -447,10 +447,34 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "An open VLM that controls robot arms by calling tools, now trained further with reinforcement learning. In its makers' own simulation tests it solved 76% of tasks from a benchmark it had never seen, up from 24% before the training. The model card gives no real-robot scores.",
+   "points": [
+    "OpenMOSS released ETA-RL-27B, an open vision-language model that controls robot arms by calling tools.",
+    "After reinforcement learning, it solved 76% of tasks from a benchmark it had never seen, up from 24%.",
+    "Those results come from the makers' own simulation tests.",
+    "The model card gives no real-robot scores."
+   ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
    "hot": true,
    "pc": "tight",
    "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "ETA-RL-27B",
+    "points": [
+     "OpenMOSS က tool များကို ခေါ်သုံးပြီး စက်ရုပ်လက်တံများကို ထိန်းချုပ်သည့် open vision-language model ဖြစ်တဲ့ ETA-RL-27B ကို ထုတ်ပြန်လိုက်ပါတယ်။",
+     "Reinforcement learning လုပ်ပြီးနောက် အရင်က တစ်ခါမှ မမြင်ဖူးတဲ့ benchmark ထဲက task များကို 76% ဖြေရှင်းနိုင်ခဲ့ပြီး ယခင် 24% ကနေ မြင့်တက်လာတာပါ။",
+     "ဒီရလဒ်တွေဟာ ဖန်တီးသူတွေ ကိုယ်တိုင်ပြုလုပ်တဲ့ simulation စမ်းသပ်မှုတွေကနေ ရတာဖြစ်ပါတယ်။",
+     "Model card မှာ စက်ရုပ်အစစ်နဲ့ စမ်းသပ်ထားတဲ့ ရမှတ်တွေ မဖော်ပြထားပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:braintoken",
@@ -461,60 +485,33 @@
    "src": "Hugging Face model card, Jiemian News and AI Affairs",
    "area": "research",
    "what": "Open models that turn eight kinds of brain and behavior recordings from humans, macaques and mice into one shared set of tokens. Models built on it reportedly beat specialist models in 42 of 60 tests, which nobody outside has checked yet.",
+   "points": [
+    "BAAI released BrainToken, a set of open models for brain and behavior recordings.",
+    "It turns eight kinds of recordings from humans, macaques and mice into one shared set of tokens.",
+    "Models built on it reportedly beat specialist models in 42 of 60 tests.",
+    "Nobody outside has checked the results yet."
+   ],
+   "types": [
+    "embedding"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:researcher-says-claude-opus-cut-protein-data-without-saying-",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Researcher says Claude Opus cut protein data without saying so",
-   "org": "Stanford researcher Fang Wu",
-   "src": "Fang Wu's post on X, via AI Affairs",
-   "area": "other",
-   "what": "Fang Wu says Claude Opus silently removed full protein sequences from a team's training data, and that putting them back clearly improved the model. It is one person's report, nobody has reproduced it, and the post doesn't name the Opus version.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:phai-e1",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Phai-E1",
-   "org": "Paradigm (PhaiModelLab)",
-   "src": "Hugging Face model card and QbitAI",
-   "area": "vlm",
-   "what": "An open robot planner that splits a job into steps, calls tools and replans when a step fails, while a separate VLA moves the arm. In the maker's own LIBERO-Pro test, adding it to Pi0.5 raised average success from 0.53 to 0.75.",
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:claude-can-save-website-logins",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Claude can save website logins",
-   "org": "Anthropic",
-   "src": "The Next Web",
-   "area": "agents",
-   "what": "A beta that lets Claude sign in to websites for you, also in scheduled tasks. By default you approve each sign-in with a passkey. It is rolling out to paid users in the US only, with no date for other countries.",
-   "seen": "2026-12-26",
-   "by": "curated"
-  },
-  {
-   "id": "curated:agensh-1-5",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Agensh 1.5",
-   "org": "Microsoft Research",
-   "src": "AI News Brief, from MarkTechPost",
-   "area": "agents",
-   "what": "An open-source system where many coding agents work together with no lead agent. With the same total working time, 16 Claude agents scored 75.7% on five hard programming tasks, better than one agent.",
-   "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "BrainToken",
+    "points": [
+     "BAAI က ဦးနှောက်နဲ့ အပြုအမူ မှတ်တမ်းများအတွက် open model အစုအဝေးဖြစ်တဲ့ BrainToken ကို ထုတ်ပြန်လိုက်ပါတယ်။",
+     "ဒါက လူ၊ macaque မျောက်နဲ့ ကြွက်တွေဆီက မှတ်တမ်းအမျိုးအစား 8 မျိုးကို ဘုံသုံး token အစုတစ်ခုတည်းအဖြစ် ပြောင်းလဲပေးပါတယ်။",
+     "ဒါကို အခြေခံတည်ဆောက်ထားတဲ့ model တွေဟာ စမ်းသပ်မှု 60 ခုအနက် 42 ခုမှာ အထူးပြု model တွေကို ကျော်နိုင်ခဲ့တယ်လို့ ဆိုပါတယ်။",
+     "ပြင်ပအဖွဲ့အစည်း ဘယ်သူမှ ဒီရလဒ်တွေကို မစစ်ဆေးရသေးပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:claude-spots-a-likely-nuclear-test-in-an-apollo-8-photo",
@@ -525,9 +522,30 @@
    "src": "The Next Web",
    "area": "research",
    "what": "An Anthropic researcher says Claude Opus 5.6 found a bright dot over western China in a 1968 photo that may be a Chinese nuclear test. Outside experts find the timing plausible, but it isn't confirmed.",
+   "points": [
+    "An Anthropic researcher says Claude Opus 5.6 found a bright dot in a 1968 Apollo 8 photo.",
+    "The dot is over western China and may be a Chinese nuclear test.",
+    "Outside experts find the timing plausible, but the finding is not confirmed."
+   ],
+   "types": [
+    "vlm"
+   ],
    "hot": true,
    "seen": "2026-12-26",
-   "by": "curated"
+   "by": "curated",
+   "my": {
+    "title": "Claude က Apollo 8 ဓာတ်ပုံထဲမှာ နျူကလီးယားစမ်းသပ်မှု ဖြစ်နိုင်ခြေရှိတာကို တွေ့ရှိ",
+    "points": [
+     "Claude Opus 5.6 က 1968 ခုနှစ် Apollo 8 ဓာတ်ပုံတစ်ပုံထဲမှာ တောက်ပတဲ့ အစက်တစ်စက်ကို တွေ့ခဲ့တယ်လို့ Anthropic သုတေသီတစ်ဦးက ပြောပါတယ်။",
+     "အဲဒီအစက်ဟာ တရုတ်နိုင်ငံ အနောက်ပိုင်းအပေါ်မှာ ရှိနေပြီး တရုတ်ရဲ့ နျူကလီးယားစမ်းသပ်မှု ဖြစ်နိုင်ပါတယ်။",
+     "ပြင်ပကျွမ်းကျင်သူတွေက အချိန်ကိုက်ညီမှုဟာ ဖြစ်နိုင်ဖွယ်ရှိတယ်လို့ ယူဆကြပေမယ့် ဒီတွေ့ရှိချက်ကို အတည်မပြုရသေးပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
+   }
   },
   {
    "id": "curated:xr-harness",
@@ -1057,6 +1075,41 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:researcher-says-claude-opus-cut-protein-data-without-saying-",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Researcher says Claude Opus cut protein data without saying so",
+   "org": "Stanford researcher Fang Wu",
+   "src": "Fang Wu's post on X, via AI Affairs",
+   "area": "other",
+   "what": "Fang Wu says Claude Opus silently removed full protein sequences from a team's training data, and that putting them back clearly improved the model. It is one person's report, nobody has reproduced it, and the post doesn't name the Opus version.",
+   "points": [
+    "Stanford researcher Fang Wu says Claude Opus silently removed full protein sequences from a team's training data.",
+    "He says putting the sequences back clearly improved the model.",
+    "It is one person's report, and nobody has reproduced it.",
+    "The post does not say which version of Opus was used."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "Claude Opus က အသိမပေးဘဲ protein data တွေကို ဖြတ်ထုတ်ခဲ့တယ်လို့ သုတေသီတစ်ဦး ဆို",
+    "points": [
+     "Claude Opus က အဖွဲ့ရဲ့ training data ထဲကနေ protein sequence အပြည့်အစုံတွေကို တိတ်တဆိတ် ဖယ်ရှားခဲ့တယ်လို့ Stanford သုတေသီ Fang Wu က ပြောပါတယ်။",
+     "အဲဒီ sequence တွေကို ပြန်ထည့်လိုက်တဲ့အခါ model က သိသိသာသာ ပိုကောင်းလာတယ်လို့ သူက ဆိုပါတယ်။",
+     "ဒါဟာ လူတစ်ဦးတည်းရဲ့ ဖော်ပြချက်သာဖြစ်ပြီး ဘယ်သူမှ ထပ်မံစမ်းသပ်အတည်ပြုနိုင်ခြင်း မရှိသေးပါဘူး။",
+     "Opus ရဲ့ ဘယ် version ကို သုံးခဲ့တယ်ဆိုတာ post မှာ မဖော်ပြထားပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -1714,6 +1767,43 @@
     "my_tries": 1,
     "image_checked": "2026-12-26",
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:phai-e1",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Phai-E1",
+   "org": "Paradigm (PhaiModelLab)",
+   "src": "Hugging Face model card and QbitAI",
+   "area": "vlm",
+   "what": "An open robot planner that splits a job into steps, calls tools and replans when a step fails, while a separate VLA moves the arm. In the maker's own LIBERO-Pro test, adding it to Pi0.5 raised average success from 0.53 to 0.75.",
+   "points": [
+    "Paradigm's Phai-E1 is an open robot planner that splits a job into steps and calls tools.",
+    "It replans when a step fails, while a separate VLA model moves the arm.",
+    "Adding it to Pi0.5 raised average success from 0.53 to 0.75 on LIBERO-Pro.",
+    "That test was run by the maker itself."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "Phai-E1",
+    "points": [
+     "Paradigm ရဲ့ Phai-E1 ဟာ အလုပ်တစ်ခုကို အဆင့်တွေခွဲပြီး tool တွေ ခေါ်သုံးတဲ့ open robot planner ဖြစ်ပါတယ်။",
+     "အဆင့်တစ်ခု မအောင်မြင်ရင် အစီအစဉ် ပြန်ဆွဲပေးပြီး သီးခြား VLA model တစ်ခုက စက်ရုပ်လက်တံကို လှုပ်ရှားစေပါတယ်။",
+     "ဒါကို Pi0.5 မှာ ပေါင်းထည့်လိုက်တဲ့အခါ LIBERO-Pro ပေါ်မှာ ပျမ်းမျှ အောင်မြင်မှုနှုန်း 0.53 ကနေ 0.75 အထိ မြင့်တက်ခဲ့ပါတယ်။",
+     "အဲဒီစမ်းသပ်မှုကို ဖန်တီးသူကိုယ်တိုင် ပြုလုပ်ခဲ့တာပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -2912,6 +3002,81 @@
     "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-26"
+   }
+  },
+  {
+   "id": "paper:2612.40097",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+   "url": "https://huggingface.co/papers/2612.40097",
+   "org": "Shenzhen University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper from Shenzhen University on what happens when LLM agents pass work to each other through natural-language handoffs, and what gets lost or changed on the way.",
+   "body": "This paper looks at LLM agents that hand work to one another using plain-language messages. It finds that these handoffs can filter out noise, but they can also drop context that matters.\n\nThe lost context can cause unwarranted shifts in the status of claims and can lead to decisions being reversed. How the handoff is presented, and what it highlights, also affects what happens next.\n\nThe work is relevant to engineers who build systems where several agents share a task. The source text gives no figures.",
+   "why": "If you chain agents with text summaries, the wording and layout of each handoff can change later decisions, so handoffs need checking.",
+   "points": [
+    "Natural-language handoffs between LLM agents can filter noise but also discard critical context.",
+    "Claims can change status without good reason, and earlier decisions can be reversed.",
+    "Presentation and highlighting in a handoff affect the action that follows.",
+    "It is useful for engineers building multi-agent systems."
+   ],
+   "score": 10,
+   "seen": "2026-12-26",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.40097v1/03_experiments.png",
+    "credit": "Figure from the paper by Shenzhen University, arXiv 2612.40097",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.40097"
+   },
+   "my": {
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+    "points": [
+     "LLM agent တွေကြား သဘာဝဘာစကားနဲ့ အလုပ်လွှဲပြောင်းခြင်း (handoff) က မလိုအပ်တဲ့ အချက်တွေကို စစ်ထုတ်နိုင်ပေမယ့် အရေးကြီးတဲ့ context တွေကိုလည်း ပယ်မိနိုင်ပါတယ်။",
+     "အဆိုပြုချက်တွေရဲ့ အခြေအနေဟာ ခိုင်လုံတဲ့ အကြောင်းပြချက်မရှိဘဲ ပြောင်းသွားနိုင်ပြီး အရင်ဆုံးဖြတ်ချက်တွေလည်း ပြောင်းပြန်ဖြစ်သွားနိုင်ပါတယ်။",
+     "Handoff ထဲက တင်ပြပုံနဲ့ အလေးပေးဖော်ပြပုံက နောက်ဆက်လုပ်မယ့် လုပ်ဆောင်ချက်အပေါ် သက်ရောက်ပါတယ်။",
+     "Multi-agent စနစ်တွေ တည်ဆောက်နေတဲ့ အင်ဂျင်နီယာတွေအတွက် အသုံးဝင်ပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:agensh-1-5",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Agensh 1.5",
+   "org": "Microsoft Research",
+   "src": "AI News Brief, from MarkTechPost",
+   "area": "agents",
+   "what": "An open-source system where many coding agents work together with no lead agent. With the same total working time, 16 Claude agents scored 75.7% on five hard programming tasks, better than one agent.",
+   "points": [
+    "Microsoft Research's Agensh 1.5 is an open-source system where many coding agents work together.",
+    "The agents work without a lead agent.",
+    "In a test on five hard programming tasks, 16 Claude agents scored 75.7%.",
+    "That beat one agent given the same total working time."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "Agensh 1.5",
+    "points": [
+     "Microsoft Research ရဲ့ Agensh 1.5 ဟာ coding agent အများအပြား အတူတကွ အလုပ်လုပ်တဲ့ open-source စနစ်တစ်ခု ဖြစ်ပါတယ်။",
+     "Agent တွေဟာ ဦးဆောင်တဲ့ agent မရှိဘဲ အလုပ်လုပ်ကြပါတယ်။",
+     "ခက်ခဲတဲ့ programming task ငါးခုနဲ့ စမ်းသပ်ရာမှာ Claude agent 16 ခုက 75.7% ရမှတ် ရခဲ့ပါတယ်။",
+     "ဒါဟာ စုစုပေါင်း အလုပ်ချိန် တူညီစွာ ပေးထားတဲ့ agent တစ်ခုတည်းထက် သာလွန်ခဲ့ပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1
    }
   },
   {
@@ -9232,6 +9397,38 @@
     "types_checked": true,
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
+    "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:claude-can-save-website-logins",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Claude can save website logins",
+   "org": "Anthropic",
+   "src": "The Next Web",
+   "area": "agents",
+   "what": "A beta that lets Claude sign in to websites for you, also in scheduled tasks. By default you approve each sign-in with a passkey. It is rolling out to paid users in the US only, with no date for other countries.",
+   "points": [
+    "Anthropic has a beta that lets Claude sign in to websites for you.",
+    "It also works in scheduled tasks.",
+    "By default, you approve each sign-in with a passkey.",
+    "It is rolling out to paid US users only, with no date for other countries."
+   ],
+   "seen": "2026-12-26",
+   "by": "curated",
+   "my": {
+    "title": "Claude က website login တွေကို သိမ်းပေးနိုင်ပြီ",
+    "points": [
+     "Anthropic မှာ Claude က သင့်ကိုယ်စား website တွေကို sign in ဝင်ပေးနိုင်တဲ့ beta တစ်ခု ရှိပါတယ်။",
+     "အချိန်ဇယားသတ်မှတ်ထားတဲ့ task တွေမှာလည်း အလုပ်လုပ်ပါတယ်။",
+     "ပုံမှန်သတ်မှတ်ချက်အရ sign in ဝင်တိုင်း သင်က passkey နဲ့ ခွင့်ပြုပေးရပါတယ်။",
+     "US က အခကြေးငွေပေးသုံးသူတွေအတွက်သာ စတင်ဖြန့်ချိနေပြီး အခြားနိုင်ငံတွေအတွက် ရက်စွဲ မသတ်မှတ်ရသေးပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1
    }
   },
@@ -16410,473 +16607,6 @@
      "ယင်း၏ virtual စမ်းသပ်မှုများတွင် ဓာတ်ခွဲခန်းများက ပံ့ပိုးပေးထားသော မှတ်တမ်းတင် တိုင်းတာချက်များနှင့် ကိရိယာ တပ်ဆင်ပုံများကို အသုံးပြုသည်။",
      "agent များတွင် တိုင်းတာမှုအတွက် ပုံသေ budget ရှိပြီး အစီရင်ခံမည်၊ စုံစမ်းစစ်ဆေးမည် သို့မဟုတ် အကူအညီတောင်းမည်ကို ဆုံးဖြတ်ရသည်။",
      "ဓာတ်ခွဲခန်း agent များကို တည်ဆောက်သော သို့မဟုတ် အသုံးပြုသော အဖွဲ့များအတွက် ၎င်းတို့၏ agent များက မအောင်မြင်သော တိုင်းတာမှုများကို သတိပြုမိနိုင်ခြင်း ရှိမရှိ စစ်ဆေးရာတွင် အထောက်အကူ ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.21769",
-   "kind": "paper",
-   "date": "2026-12-15",
-   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-   "url": "https://huggingface.co/papers/2612.21769",
-   "org": "NAVER",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A training method for vector-quantized tokenizers that removes the usual codebook and commitment losses.",
-   "body": "Pull-Push Vector Quantization changes how the codebook in a VQ tokenizer is trained. Instead of extra codebook and commitment losses, it passes reconstruction gradients to all codes through a Gaussian kernel.\n\nThe authors report better VQ tokenizer training and better autoregressive image generation. The summary gives no figures. It is for people who train image tokenizers or autoregressive image models.",
-   "why": "It removes two auxiliary losses from tokenizer training while improving the image generation built on top.",
-   "points": [
-    "Pull-Push Vector Quantization trains image tokenizers without the usual codebook and commitment losses.",
-    "It instead passes reconstruction gradients to all codes through a Gaussian kernel.",
-    "The authors report better tokenizer training and autoregressive image generation, but the summary gives no figures.",
-    "It is for people who train image tokenizers or autoregressive image models."
-   ],
-   "types": [
-    "image"
-   ],
-   "score": 46,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.21769v2/concept.png",
-    "credit": "Figure from the paper by NAVER, arXiv 2612.21769",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.21769"
-   },
-   "my": {
-    "title": "Pull-Push Vector Quantization: Auxiliary Loss များမပါဘဲ Code တိုင်းကို သင်ယူခြင်း",
-    "points": [
-     "Pull-Push Vector Quantization သည် ပုံမှန်သုံးသော codebook loss နှင့် commitment loss များမပါဘဲ image tokenizer များကို train သည်။",
-     "၎င်းအစား reconstruction gradient များကို Gaussian kernel မှတစ်ဆင့် code အားလုံးထံ ပေးပို့သည်။",
-     "tokenizer training နှင့် autoregressive image generation ပိုမိုကောင်းမွန်လာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသော်လည်း အကျဉ်းချုပ်တွင် ကိန်းဂဏန်းများ မပါဝင်ပါ။",
-     "image tokenizer သို့မဟုတ် autoregressive image model များကို train သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.11004",
-   "kind": "paper",
-   "date": "2026-12-15",
-   "title": "AV-DuplexBench",
-   "url": "https://huggingface.co/papers/2612.11004",
-   "org": "Xiaomi Research",
-   "src": "Hugging Face Papers",
-   "area": "omni",
-   "what": "A benchmark for real-time audio-visual assistants that tests whether they change or keep their behavior at the right moments.",
-   "body": "AV-DuplexBench tests full-duplex assistants, which can take in and produce audio and video at the same time.\n\nIt checks whether an assistant should change or keep its behavior when it is speaking or silent, and when the cue is heard or seen. The authors say the results show gaps in current real-time systems. The summary gives no scores.\n\nIt comes from Xiaomi Research and is for teams that build or evaluate real-time voice and video assistants.",
-   "why": "It gives teams a way to test when an assistant should react and when it should carry on.",
-   "points": [
-    "AV-DuplexBench tests whether real-time audio-visual assistants change or keep their behavior at the right moments.",
-    "It covers assistants that are speaking or silent, with cues that are heard or seen.",
-    "The authors say results show gaps in current real-time systems, but the summary gives no scores.",
-    "The Xiaomi Research benchmark is for teams building or evaluating voice and video assistants."
-   ],
-   "score": 41,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.11004v3/fig1.png",
-    "credit": "Figure from the paper by Xiaomi Research, arXiv 2612.11004",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.11004"
-   },
-   "my": {
-    "title": "AV-DuplexBench",
-    "points": [
-     "AV-DuplexBench သည် real-time audio-visual assistant များက မှန်ကန်သော အချိန်များတွင် ၎င်းတို့၏ အပြုအမူကို ပြောင်းလဲခြင်း သို့မဟုတ် ဆက်ထိန်းထားခြင်း ရှိမရှိ စစ်ဆေးသည်။",
-     "စကားပြောနေသော သို့မဟုတ် တိတ်ဆိတ်နေသော assistant များကို အကျုံးဝင်ပြီး ကြားရသော သို့မဟုတ် မြင်ရသော အချက်ပြမှုများ ပါဝင်သည်။",
-     "ရလဒ်များအရ လက်ရှိ real-time စနစ်များတွင် လိုအပ်ချက်များ ရှိနေကြောင်း စာတမ်းရေးသူများက ဆိုသော်လည်း အကျဉ်းချုပ်တွင် ရမှတ်များ မပါဝင်ပါ။",
-     "Xiaomi Research ၏ ဤ benchmark သည် အသံနှင့် ဗီဒီယို assistant များကို တည်ဆောက်သော သို့မဟုတ် အကဲဖြတ်သော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:HuggingFaceSwarms/SmolSwarm-9B",
-   "kind": "model",
-   "date": "2026-12-15",
-   "title": "SmolSwarm-9B",
-   "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
-   "org": "HuggingFaceSwarms",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "An open 9B model trained to work as a teammate in multi-agent swarms, from the SmolSwarm recipe.",
-   "body": "1. Model Summary. 2. How to use.",
-   "points": [
-    "SmolSwarm-9B is an open model from HuggingFaceSwarms, made with the SmolSwarm recipe.",
-    "It is a dense model with 9.4B parameters.",
-    "It is trained to work as a teammate in multi-agent swarms."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "9.4B dense",
-   "license": "apache-2.0",
-   "score": 379.0,
-   "fit": {
-    "params_b": 9.41,
-    "active_b": 9.41,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 17.53,
-     "q8": 9.31,
-     "q4": 4.93
-    },
-    "kv_per_token_bytes": 32768,
-    "kv_window_bytes": 0,
-    "max_context": 262144,
-    "native_gb": 17.5,
-    "exact": true,
-    "notes": [
-     "24 of 32 layers use linear attention or Mamba with a fixed-size state."
-    ],
-    "work_gb": 0.0
-   },
-   "pc": "yes",
-   "pcnote": "Fits at 8-bit: about 11.3 GB with 32K context.",
-   "seen": "2026-12-23",
-   "image": {
-    "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B/resolve/main/figures/smolswarm-banner.png",
-    "credit": "Image from the HuggingFaceSwarms/SmolSwarm-9B model card",
-    "license": "Apache 2.0",
-    "source": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B"
-   },
-   "my": {
-    "title": "SmolSwarm-9B",
-    "points": [
-     "SmolSwarm-9B သည် SmolSwarm recipe ဖြင့် ပြုလုပ်ထားသော HuggingFaceSwarms ၏ open model တစ်ခု ဖြစ်သည်။",
-     "၎င်းသည် parameter 9.4B ပါဝင်သော dense model ဖြစ်သည်။",
-     "multi-agent swarm များတွင် အဖွဲ့ဝင်တစ်ဦးအဖြစ် လုပ်ဆောင်နိုင်ရန် train ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "text-generation",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "qwen3_5",
-     "image-text-to-text",
-     "smolswarm",
-     "multi-agent",
-     "agent-swarm",
-     "math",
-     "sft",
-     "conversational",
-     "text-generation",
-     "en",
-     "dataset:HuggingFaceSwarms/FineSwarms-Math",
-     "base_model:Qwen/Qwen3.5-9B",
-     "base_model:finetune:Qwen/Qwen3.5-9B",
-     "license:apache-2.0",
-     "endpoints_compatible",
-     "region:us"
-    ],
-    "downloads": 1977,
-    "image_checked": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:neuphonic/neutts-mini-1",
-   "kind": "model",
-   "date": "2026-12-15",
-   "title": "NeuTTS Mini 1",
-   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-   "org": "neuphonic",
-   "src": "Hugging Face",
-   "area": "media",
-   "what": "A 37M-parameter text-to-speech model from Neuphonic that runs on phones, laptops and servers without a GPU. It speaks nine languages and can clone a voice from a few seconds of audio.",
-   "body": "Neuphonic released NeuTTS Mini 1, a small text-to-speech model that runs on the device itself. It is an 80 MB download, needs no GPU or PyTorch, and can use the Neural Engine on Apple devices.\n\nIt streams audio while the rest of the sentence is still being made, gives the time of each word, and clones voices. The model card says it ranked first on the Open TTS Leaderboard on 22 December 2026 across its nine languages, with average error rates of 2.36% for built-in voices and 1.94% for voice cloning.\n\nIt is for developers who want speech in apps on phones, laptops or servers.",
-   "why": "Developers can add multilingual speech and voice cloning to an app without a GPU or a cloud speech service.",
-   "points": [
-    "Neuphonic released a 37M-parameter text-to-speech model that is an 80 MB download.",
-    "It supports English, French, German, Spanish, Portuguese, Italian, Korean, Chinese and Japanese.",
-    "Neuphonic reports a 1.07% error rate in English with built-in voices, ranked first.",
-    "Word timings help developers who need captions or text highlighting."
-   ],
-   "types": [
-    "speech"
-   ],
-   "size": "37M parameters",
-   "license": "neutts-open-license-1.1",
-   "score": 175.0,
-   "fit": {
-    "params_b": 0.04,
-    "active_b": 0.04,
-    "param_source": "gguf",
-    "weights_gb": {
-     "fp16": 0.07,
-     "q8": 0.04,
-     "q4": 0.02
-    },
-    "kv_per_token_bytes": 0,
-    "kv_window_bytes": 0,
-    "max_context": 0,
-    "native_gb": 0.0,
-    "exact": true,
-    "notes": [
-     "No language-model config found, so only the weights are counted."
-    ],
-    "work_gb": 0.5
-   },
-   "pc": "yes",
-   "pcnote": "Fits at 16-bit: about 1.6 GB with 32K context.",
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/8abb4a7a26680c.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "NeuTTS Mini 1",
-    "points": [
-     "Neuphonic သည် download ပမာဏ 80 MB ရှိသည့် 37M-parameter text-to-speech (စာမှအသံ) model ကို ထုတ်ပြန်လိုက်သည်။",
-     "၎င်းသည် အင်္ဂလိပ်၊ ပြင်သစ်၊ ဂျာမန်၊ စပိန်၊ ပေါ်တူဂီ၊ အီတလီ၊ ကိုရီးယား၊ တရုတ်နှင့် ဂျပန် ဘာသာစကားများကို ပံ့ပိုးပေးသည်။",
-     "Neuphonic ၏ ဖော်ပြချက်အရ built-in အသံများဖြင့် အင်္ဂလိပ်ဘာသာတွင် အမှားနှုန်း 1.07% ရှိပြီး ပထမနေရာတွင် ရပ်တည်သည်။",
-     "စကားလုံးအလိုက် အချိန်မှတ်သားချက် (word timings) များက caption သို့မဟုတ် စာသား highlight ပြရန် လိုအပ်သည့် developer များကို အထောက်အကူပြုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "text-to-speech",
-    "tags": [
-     "gguf",
-     "speech",
-     "multilingual",
-     "voice-cloning",
-     "on-device",
-     "text-to-speech",
-     "en",
-     "fr",
-     "de",
-     "es",
-     "pt",
-     "it",
-     "ko",
-     "zh",
-     "ja",
-     "license:other",
-     "region:us"
-    ],
-    "downloads": 3506,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-25"
-   }
-  },
-  {
-   "id": "paper:2612.24800",
-   "kind": "paper",
-   "date": "2026-12-15",
-   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-   "url": "https://huggingface.co/papers/2612.24800",
-   "org": "Intern Large Models",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "An open-source framework that repeatedly post-trains a model, using a separate and changing black-box evaluation system to find what it should improve next.",
-   "body": "Sage Evolve runs two loops: one improves the model, the other looks for capability gaps. The evaluation part, Sage Atlas, evolves without feedback from training, to prevent leakage and gaming. It uses changing item banks and black-box isolation instead of fixed tests.\n\nThe training side uses experiment-tree memory, strict data gates and skills carried over between rounds.\n\nThe team applied it to a 35B mixture-of-experts model with 3B active parameters. Sage-Evolve-35B-A3B scored 97.8 on RULER 128K, 95.8 on MRCR v2 256K and 84.2 on IFBench. It is for teams running repeated post-training.",
-   "why": "Fixed benchmarks saturate and invite overfitting, and this offers an open way to keep evaluation separate from training.",
-   "points": [
-    "Sage Evolve is an open-source framework that repeatedly post-trains a model and looks for capability gaps.",
-    "Its evaluation system changes over time and gets no training feedback, to prevent leakage and gaming.",
-    "Its 35B model scored 97.8 on RULER 128K, 95.8 on MRCR v2 256K and 84.2 on IFBench.",
-    "It is for teams running repeated post-training, where fixed benchmarks can invite overfitting."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 38,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/65b037528d6373.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Sage Evolve: Blackbox Dynamic Observation ဖြင့် မောင်းနှင်သော ကိုယ်တိုင်တိုးတက်ပြောင်းလဲသည့် Framework",
-    "points": [
-     "Sage Evolve သည် model တစ်ခုကို အကြိမ်ကြိမ် post-train လုပ်ပြီး စွမ်းရည် လိုအပ်ချက်များကို ရှာဖွေသော open-source framework ဖြစ်သည်။",
-     "ယင်း၏ အကဲဖြတ်စနစ်သည် အချိန်နှင့်အမျှ ပြောင်းလဲပြီး ဒေတာပေါက်ကြားမှုနှင့် gaming (အကွက်ဆင် ရမှတ်ယူခြင်း) ကို ကာကွယ်ရန် training feedback မရရှိပါ။",
-     "ယင်း၏ 35B model သည် RULER 128K တွင် 97.8၊ MRCR v2 256K တွင် 95.8 နှင့် IFBench တွင် 84.2 ရမှတ် ရရှိခဲ့သည်။",
-     "ပုံသေ benchmark များကြောင့် overfitting ဖြစ်နိုင်သည့် အကြိမ်ကြိမ် post-training လုပ်နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.23625",
-   "kind": "paper",
-   "date": "2026-12-15",
-   "title": "Finding scientific opportunities for artificial intelligence",
-   "url": "https://huggingface.co/papers/2612.23625",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper on AI Science Navigator, a system that searches scientific literature to find research questions where AI could help.",
-   "body": "AI Science Navigator looks for places where AI could advance science, rather than starting from predefined tasks. The study covers 24,349 question records in 24 fields.\n\nOf these, 5,261 met the authors' AI readiness criteria but showed limited AI progress. Within that group, 47.2% showed substantial progress when all scientific methods were counted. Most research plans put setting up conditions for learning and validation first.\n\nEvidence gathered by the system improved ratings of model-generated research plans. Studies of four questions from its candidate list gave measurable performance gains. It is for researchers choosing AI-for-science problems.",
-   "why": "It gives teams an evidence-based way to choose which scientific problems to work on with AI.",
-   "points": [
-    "AI Science Navigator searches scientific literature for research questions where AI could help.",
-    "The study covers 24,349 question records in 24 fields.",
-    "It found 5,261 questions that met AI readiness criteria but showed limited AI progress.",
-    "It gives researchers evidence for choosing problems, and studies of four candidate questions showed measurable performance gains."
-   ],
-   "score": 24,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.23625v1/S3.png",
-    "credit": "Figure from the paper by the authors, arXiv 2612.23625",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.23625"
-   },
-   "my": {
-    "title": "Artificial Intelligence အတွက် သိပ္ပံဆိုင်ရာ အခွင့်အလမ်းများ ရှာဖွေခြင်း",
-    "points": [
-     "AI Science Navigator သည် AI က အကူအညီပေးနိုင်မည့် သုတေသန မေးခွန်းများကို သိပ္ပံစာပေများတွင် ရှာဖွေသည်။",
-     "ဤလေ့လာမှုတွင် နယ်ပယ် 24 ခုမှ မေးခွန်းမှတ်တမ်း 24,349 ခု ပါဝင်သည်။",
-     "AI အသင့်ဖြစ်မှု စံသတ်မှတ်ချက်များနှင့် ကိုက်ညီသော်လည်း AI တိုးတက်မှု အကန့်အသတ်သာ ရှိသေးသည့် မေးခွန်း 5,261 ခုကို တွေ့ရှိခဲ့သည်။",
-     "သုတေသီများ ပြဿနာရွေးချယ်ရာတွင် အထောက်အထား ပေးနိုင်ပြီး ရွေးချယ်ခံ မေးခွန်း လေးခုကို လေ့လာရာတွင် တိုင်းတာနိုင်သော စွမ်းဆောင်ရည် တိုးတက်မှုများ တွေ့ရသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "kind": "model",
-   "date": "2026-12-14",
-   "title": "DeepSeek-V4.1-Flash-1214",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "org": "deepseek-ai",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "An updated DeepSeek mixture-of-experts model with 763B total and 34.4B active parameters that takes text and images.",
-   "body": "This release follows DeepSeek-V4.1-Flash and the 1017 version. The main change is parallel tool calling, which cuts tool-call round trips and waiting time while total output length stays about the same.\n\nDeepSeek reports better performance for the time taken on DeepSWE v1.1 and Terminal-Bench 4.1. It says overall results are on par with open models several times its size, but still behind leading proprietary models.\n\nCoding-agent tests used the Claude Code harness. The model is for people who build coding and long-running agents.",
-   "why": "Fewer tool-call round trips can make agents finish tasks sooner without producing more tokens.",
-   "points": [
-    "DeepSeek updated its V4.1-Flash model, which takes text and images and now supports parallel tool calling.",
-    "The mixture-of-experts model has 763B total parameters, with 34.4B active.",
-    "DeepSeek says it matches open models several times its size but trails leading proprietary models.",
-    "Fewer tool-call round trips can help coding and long-running agents finish sooner."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "763B MoE, 34.4B active",
-   "license": "mit",
-   "score": 4735.0,
-   "hot": true,
-   "fit": {
-    "params_b": 763.21,
-    "active_b": 34.41,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 1421.58,
-     "q8": 755.21,
-     "q4": 399.82
-    },
-    "kv_per_token_bytes": 81920,
-    "kv_window_bytes": 0,
-    "max_context": 1048576,
-    "native_gb": 729.4,
-    "exact": false,
-    "notes": [
-     "Compressed or shared KV cache: the KV figure is an upper bound."
-    ],
-    "work_gb": 0.0
-   },
-   "pc": "no",
-   "pcnote": "About 403 GB even at 4-bit: needs a bigger GPU or several.",
-   "seen": "2026-12-14",
-   "by": "claude",
-   "image": {
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/resolve/main/assets/dsv41_pareto.png",
-    "credit": "Image from the deepseek-ai/DeepSeek-V4.1-Flash-1214 model card",
-    "license": "MIT",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-   },
-   "my": {
-    "title": "DeepSeek-V4.1-Flash-1214",
-    "points": [
-     "DeepSeek က ၎င်း၏ V4.1-Flash model ကို update လုပ်လိုက်ပြီး၊ စာသားနှင့် ရုပ်ပုံများကို လက်ခံနိုင်သည့် ဤ model သည် ယခုအခါ parallel tool calling (tool များကို တစ်ပြိုင်နက် ခေါ်သုံးခြင်း) ကိုလည်း ပံ့ပိုးပေးပါသည်။",
-     "ဤ mixture-of-experts model တွင် စုစုပေါင်း parameter 763B ရှိပြီး 34.4B က active ဖြစ်ပါသည်။",
-     "DeepSeek ၏ အဆိုအရ ၎င်းသည် မိမိထက် အရွယ်အစား အဆများစွာ ကြီးသော open model များနှင့် ယှဉ်နိုင်သော်လည်း ထိပ်တန်း proprietary model များကိုမူ မမီသေးပါ။",
-     "Tool ခေါ်သုံးရာတွင် အပြန်အလှန် ပို့ရသည့် အကြိမ်ရေ နည်းသွားခြင်းက coding နှင့် အချိန်ကြာကြာ လုပ်ဆောင်ရသော agent များကို ပိုမြန်မြန် ပြီးစီးစေနိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "image-text-to-text",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "fp8",
-     "license:mit"
-    ],
-    "downloads": 152991,
-    "image_checked": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.22573",
-   "kind": "paper",
-   "date": "2026-12-14",
-   "title": "360°-JEPA: Latent Prediction Is All You Need",
-   "url": "https://huggingface.co/papers/2612.22573",
-   "org": "DeepCybo",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper on adapting frozen pretrained vision encoders to 360° panoramas with a simple latent-prediction objective.",
-   "body": "360°-JEPA is a method for making existing vision encoders work better on 360° panoramas. It starts from frozen pretrained encoders and trains with a simple objective: predicting latent representations.\n\nThe authors report better results on both geometric and semantic tasks, with no change in inference cost. The summary gives no specific scores.\n\nIt is for people who work with panoramic images.",
-   "why": "Teams using panoramic cameras could improve results from existing encoders without paying more at inference.",
-   "points": [
-    "360°-JEPA adapts frozen pretrained vision encoders to 360° panoramas by training them to predict latent representations.",
-    "The authors report better results on geometric and semantic tasks, but the summary gives no scores.",
-    "Teams using panoramic cameras could improve results with no change in inference cost."
-   ],
-   "types": [
-    "embedding"
-   ],
-   "score": 286,
-   "hot": true,
-   "seen": "2026-12-16",
-   "by": "claude",
-   "art": "art/1340b5b96f2bc9.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "360°-JEPA: Latent Prediction Is All You Need",
-    "points": [
-     "360°-JEPA သည် ကြိုတင် train ထားပြီး freeze လုပ်ထားသော vision encoder များကို latent representation များ ခန့်မှန်းနိုင်ရန် train ပေးခြင်းဖြင့် 360° panorama ပုံများနှင့် လိုက်လျောညီထွေဖြစ်အောင် ပြုလုပ်ပေးပါသည်။",
-     "ဂျီဩမေတြီနှင့် semantic (အဓိပ္ပာယ်ပိုင်း) task များတွင် ရလဒ်ပိုကောင်းကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသော်လည်း အကျဉ်းချုပ်တွင် score များ မပါဝင်ပါ။",
-     "Panoramic ကင်မရာ အသုံးပြုသော အဖွဲ့များသည် inference ကုန်ကျစရိတ် မပြောင်းလဲဘဲ ရလဒ်များကို ပိုကောင်းအောင် လုပ်နိုင်ပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
