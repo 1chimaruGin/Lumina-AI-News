@@ -448,6 +448,56 @@
  ],
  "items": [
   {
+   "id": "curated:mobius-1",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "MOBIUS-1",
+   "org": "vLLM Semantic Router",
+   "src": "Hugging Face model card and New AI Models release log",
+   "area": "vlm",
+   "what": "An open decision model that reads a text, image, video or PDF once, then answers up to 4,096 questions about it with a probability for each. It can also draw a box around an object and track it through a video. Its makers report first place of 62 on Decision Bench.",
+   "hot": true,
+   "pc": "tight",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:north-korean-hackers-used-us-chatbots-for-a-year",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "North Korean hackers used US chatbots for a year",
+   "org": "The Wall Street Journal",
+   "src": "The Next Web, on the Wall Street Journal's report",
+   "area": "other",
+   "what": "The Journal studied data from the servers of FaceStealer, a group tied to over $400M in stolen crypto. In one year the hackers visited Gemini on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39. They trick people with fake video calls that install malware. OpenAI and Anthropic say they closed linked accounts earlier this year.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:three-robots-built-on-the-kairos-3-2-world-model",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Three robots built on the Kairos 3.2 world model",
+   "org": "ACE Robotics",
+   "src": "Emergent news, on China Youth Daily and C114 reports",
+   "area": "vlm",
+   "what": "The Shanghai company showed robots for small shops, hotel laundry and outdoor patrols. A general model plans the task, and a world model predicts what will happen and carries out the moves. The claims on real use come from its own launch event.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:ability-hand-comes-to-japan",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Ability Hand comes to Japan",
+   "org": "GMO AI & Robotics and PSYONIC",
+   "src": "GMO Internet Group announcement",
+   "area": "vlm",
+   "what": "GMO is now the only seller in Japan of this US robot hand for humanoids. It has 30 touch sensors, four fingers you can replace one by one, and ROS 2 and Isaac Sim support. Deliveries start in January 2027, and the price is by quote only.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
    "id": "curated:anthropic-researcher-says-opus-5-6-is-too-strict-about-rules",
    "kind": "post",
    "date": "2026-12-26",
