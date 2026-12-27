@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:32+09:00",
+ "updated": "2026-12-27T22:59+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-27",
    "period": "Dec 27",
    "by": "claude",
-   "lead": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, in six days; for now this is the company's own claim.",
-   "trend": "AI is getting harder to check: Anthropic's unreleased Model 7 solves hard math without written reasoning, a hidden backdoor was trained into Qwen4-35B-A3B in about a day, and Amazon's Ergo beat Claude Opus 5.5 on one coding test but came 26th of 27 on another. Reports from Singapore, China and on North Korean hackers also tie AI to real breaches and thefts.",
-   "focus": "Litchi World is the one to watch: skills trained only in simulation ran on a real robot, with 30 of 30 lemon turns and 19 of 20 cucumber peels, though these are the company's own results and the code will open in stages. Also worth a look are MOBIUS-1 for fast questions over images and video (tight GPU fit), Dota World Model v4 as an open world model that fits your GPU, and Kairos 3.2, which uses a world model to carry out robot moves."
+   "lead": "METR found that an unreleased Anthropic model, Model 7, got full marks from AI graders on all 12 problems of the 2026 Putnam math exam with written reasoning switched off, which matters because people check models partly by reading their reasoning; METR calls its estimates very noisy.",
+   "trend": "Several items show AI being used in attacks, including breaches in Singapore, North Korean crypto thefts and reported hits on over 50 Chinese payment firms. Many open models also arrived with only their makers' own test scores or none, while outside checks were less flattering: Amazon's Ergo came 26th of 27 on Surge AI's test, and a popular reasoning dataset made a small model worse at math.",
+   "focus": "Litchi World is the most relevant robotics item: skills trained only in simulation ran on a real robot, with 30 of 30 lemon turns and 19 of 20 cucumber peels by the company's own count, and code is due in stages. Also look at MOBIUS-1 for answering many questions about an image or video in one read (tight GPU fit), Dota World Model v4 as an open world model that fits your GPU, and Kairos 3.2, where a world model carries out the robot's moves."
   },
   {
    "type": "daily",
@@ -465,8 +465,10 @@
    "types": [
     "llm"
    ],
+   "size": "4B, built on Qwen3.5-4B, plus a 34 MB memory pack",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The makers measured about 8 GB of VRAM at full quality.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/70845d212e818e.webp",
@@ -485,9 +487,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The makers measured about 8 GB of VRAM at full quality.",
-   "size": "4B, built on Qwen3.5-4B, plus a 34 MB memory pack"
+   }
   },
   {
    "id": "curated:wvy-director-v1",
@@ -507,8 +507,10 @@
    "types": [
     "video"
    ],
+   "size": "About 300 million weights",
    "hot": true,
    "pc": "yes",
+   "pcnote": "It needs no GPU. The makers say a clip takes 5 to 25 seconds on a two-core CPU.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/efcab5d99d5c5b.webp",
@@ -527,9 +529,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "It needs no GPU. The makers say a clip takes 5 to 25 seconds on a two-core CPU.",
-   "size": "About 300 million weights"
+   }
   },
   {
    "id": "curated:neo-omni-9b-and-2b",
@@ -549,8 +549,10 @@
    "types": [
     "vlm"
    ],
+   "size": "About 10.3B and 2.9B parameters",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The 9B is about 6 GB at 4-bit, and the 2B is smaller still.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/f7d40e7145bbd0.webp",
@@ -569,9 +571,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The 9B is about 6 GB at 4-bit, and the 2B is smaller still.",
-   "size": "About 10.3B and 2.9B parameters"
+   }
   },
   {
    "id": "curated:sk-hynix-starts-making-hbm4e-memory",
@@ -627,8 +627,10 @@
    "types": [
     "speech"
    ],
+   "size": "35B MoE, 3B active",
    "hot": true,
    "pc": "tight",
+   "pcnote": "About 19 GB at 4-bit, but the download is about 40 GB and no 4-bit version was listed at release.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/fe394c5628904c.webp",
@@ -647,9 +649,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "About 19 GB at 4-bit, but the download is about 40 GB and no 4-bit version was listed at release.",
-   "size": "35B MoE, 3B active"
+   }
   },
   {
    "id": "feed:4e0bc4804767",
@@ -747,7 +747,9 @@
    "types": [
     "vlm"
    ],
+   "size": "35B MoE, 3B active",
    "pc": "no",
+   "pcnote": "The makers' 4-bit file is about 44 GB, which leaves almost no room in your 16 GB GPU plus 32 GB RAM.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/fb478fbf511bf2.webp",
@@ -766,9 +768,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The makers' 4-bit file is about 44 GB, which leaves almost no room in your 16 GB GPU plus 32 GB RAM.",
-   "size": "35B MoE, 3B active"
+   }
   },
   {
    "id": "curated:finch-14b-and-finch-27b",
@@ -788,7 +788,9 @@
    "types": [
     "llm"
    ],
+   "size": "14.8B and 27.4B, built on Qwen3-14B and Qwen3.5-27B",
    "pc": "yes",
+   "pcnote": "The 14B is about 8 GB at 4-bit. The 27B is about 15 GB, so it is tight.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/4563406f0647bb.webp",
@@ -807,9 +809,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The 14B is about 8 GB at 4-bit. The 27B is about 15 GB, so it is tight.",
-   "size": "14.8B and 27.4B, built on Qwen3-14B and Qwen3.5-27B"
+   }
   },
   {
    "id": "feed:633cd20443bd",
@@ -1021,8 +1021,10 @@
     "vlm",
     "vla"
    ],
+   "size": "27B, built on Qwen3.8-27B, up to 262K context",
    "hot": true,
    "pc": "tight",
+   "pcnote": "About 15 GB at 4-bit, so a few layers may need to go in RAM.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/6c43d425d8b9de.webp",
@@ -1041,9 +1043,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "About 15 GB at 4-bit, so a few layers may need to go in RAM.",
-   "size": "27B, built on Qwen3.8-27B, up to 262K context"
+   }
   },
   {
    "id": "feed:92c6fb9e355c",
@@ -1446,7 +1446,9 @@
     "vlm",
     "vla"
    ],
+   "size": "4B, built on Qwen3.5-4B",
    "pc": "yes",
+   "pcnote": "About 2 to 3 GB at 4-bit, so it fits easily.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/79dd42e2b182ce.webp",
@@ -1465,9 +1467,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "About 2 to 3 GB at 4-bit, so it fits easily.",
-   "size": "4B, built on Qwen3.5-4B"
+   }
   },
   {
    "id": "feed:a602584d0a15",
@@ -1675,8 +1675,10 @@
    "types": [
     "llm"
    ],
+   "size": "8.6B dense, 65K context, text only",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The 4-bit download is about 5.5 GB, so it fits your GPU easily.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/f4d8dc6eae6a00.webp",
@@ -1695,9 +1697,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The 4-bit download is about 5.5 GB, so it fits your GPU easily.",
-   "size": "8.6B dense, 65K context, text only"
+   }
   },
   {
    "id": "curated:wam-policy",
@@ -1720,6 +1720,7 @@
    ],
    "hot": true,
    "pc": "yes",
+   "pcnote": "The main file is about 20 GB as released, so it needs a smaller number format to fit your 16 GB.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/e0d19e7c1d7d33.webp",
@@ -1738,8 +1739,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The main file is about 20 GB as released, so it needs a smaller number format to fit your 16 GB."
+   }
   },
   {
    "id": "curated:japan-drops-steering-wheel-rules-for-driverless-cars",
@@ -1795,8 +1795,10 @@
    "types": [
     "embedding"
    ],
+   "size": "785M for the human version",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The human version is about 3 GB, so it fits easily.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/51fd5c7d4b05d0.webp",
@@ -1815,9 +1817,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The human version is about 3 GB, so it fits easily.",
-   "size": "785M for the human version"
+   }
   },
   {
    "id": "curated:claude-spots-a-likely-nuclear-test-in-an-apollo-8-photo",
@@ -1909,8 +1909,10 @@
    "types": [
     "speech"
    ],
+   "size": "104K to 2.27M",
    "hot": true,
    "pc": "yes",
+   "pcnote": "Each voice is under 9 MB, and it needs no GPU.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/d88e57ffab0fa2.webp",
@@ -1928,9 +1930,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "Each voice is under 9 MB, and it needs no GPU.",
-   "size": "104K to 2.27M"
+   }
   },
   {
    "id": "curated:robotdlss-distilled",
@@ -1950,8 +1950,10 @@
    "types": [
     "video"
    ],
+   "size": "0.63B, 0.84B and 1.15B",
    "hot": true,
    "pc": "yes",
+   "pcnote": "Needs only about 2 to 3 GB of GPU memory for one camera, its makers say.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/295c7096304437.webp",
@@ -1970,9 +1972,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "Needs only about 2 to 3 GB of GPU memory for one camera, its makers say.",
-   "size": "0.63B, 0.84B and 1.15B"
+   }
   },
   {
    "id": "curated:world2code",
@@ -2030,8 +2030,10 @@
    "types": [
     "vla"
    ],
+   "size": "About 4B",
    "hot": true,
    "pc": "yes",
+   "pcnote": "About 9 GB of files, so it should fit your 16 GB. The makers give no memory figure.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/463d41b3d0a395.webp",
@@ -2050,9 +2052,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "About 9 GB of files, so it should fit your 16 GB. The makers give no memory figure.",
-   "size": "About 4B"
+   }
   },
   {
    "id": "curated:ling-3-3-flash",
@@ -2072,8 +2072,10 @@
    "types": [
     "vlm"
    ],
+   "size": "About 560B MoE, 25B active",
    "hot": true,
    "pc": "no",
+   "pcnote": "About 310 GB at 4-bit. The makers suggest a server with 4 to 8 large GPUs.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/d356d20e3e71e6.webp",
@@ -2092,9 +2094,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "About 310 GB at 4-bit. The makers suggest a server with 4 to 8 large GPUs.",
-   "size": "About 560B MoE, 25B active"
+   }
   },
   {
    "id": "curated:hwm-0-base-checkpoint",
@@ -2115,8 +2115,10 @@
     "vla",
     "world"
    ],
+   "size": "About 5B for the video and action part, plus a 2B VLM",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The main part is about 10 GB and the full download about 17 GB, so it should fit if the VLM is moved to RAM. The makers give no memory figure.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/746556343e2f4b.webp",
@@ -2135,9 +2137,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "The main part is about 10 GB and the full download about 17 GB, so it should fit if the VLM is moved to RAM. The makers give no memory figure.",
-   "size": "About 5B for the video and action part, plus a 2B VLM"
+   }
   },
   {
    "id": "curated:wedex",
@@ -2233,8 +2233,10 @@
    "types": [
     "video"
    ],
+   "size": "5B, built on Wan2.2-TI2V-5B",
    "hot": true,
    "pc": "tight",
+   "pcnote": "The makers say the live version fits a 24 GB GPU. The main file is about 10 GB, so your 16 GB would likely need some parts moved to RAM.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/291090c4bb5696.webp",
@@ -2253,9 +2255,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "The makers say the live version fits a 24 GB GPU. The main file is about 10 GB, so your 16 GB would likely need some parts moved to RAM.",
-   "size": "5B, built on Wan2.2-TI2V-5B"
+   }
   },
   {
    "id": "curated:japan-plans-857-7-billion-yen-for-a-robot-ai-model",
@@ -2784,7 +2784,9 @@
    "types": [
     "omni"
    ],
+   "size": "Built on a 35B MoE (3B active)",
    "pc": "no",
+   "pcnote": "The smallest official version is about 56 GB, more than your 16 GB GPU and 32 GB RAM together.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/5c807e280ed352.webp",
@@ -2803,9 +2805,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The smallest official version is about 56 GB, more than your 16 GB GPU and 32 GB RAM together.",
-   "size": "Built on a 35B MoE (3B active)"
+   }
   },
   {
    "id": "curated:japan-approves-a-160-trillion-yen-growth-plan",
@@ -2999,7 +2999,9 @@
     "vla",
     "world"
    ],
+   "size": "About 11 GB of weights",
    "pc": "yes",
+   "pcnote": "The weights are about 11 GB, so loading should fit in 16 GB. Tuning it will likely need more memory.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/87703bba06acac.webp",
@@ -3018,9 +3020,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "The weights are about 11 GB, so loading should fit in 16 GB. Tuning it will likely need more memory.",
-   "size": "About 11 GB of weights"
+   }
   },
   {
    "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
@@ -3421,8 +3421,10 @@
    "types": [
     "vlm"
    ],
+   "size": "About 28.4B with the vision part",
    "hot": true,
    "pc": "tight",
+   "pcnote": "About 16 GB at 4-bit, so some layers would need to go in RAM.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/acdb643ebb53a4.webp",
@@ -3441,9 +3443,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "About 16 GB at 4-bit, so some layers would need to go in RAM.",
-   "size": "About 28.4B with the vision part"
+   }
   },
   {
    "id": "curated:roll-jepa",
@@ -3464,6 +3464,7 @@
     "vla",
     "world"
    ],
+   "size": "20M",
    "hot": true,
    "seen": "2026-12-26",
    "by": "curated",
@@ -3483,8 +3484,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "size": "20M"
+   }
   },
   {
    "id": "curated:phai-e1",
@@ -3504,8 +3504,10 @@
    "types": [
     "vlm"
    ],
+   "size": "4B, built on Qwen3.5-4B",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The full files are about 9 GB, so it fits your 16 GB even without 4-bit.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/82e532c2787bc7.webp",
@@ -3524,9 +3526,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The full files are about 9 GB, so it fits your 16 GB even without 4-bit.",
-   "size": "4B, built on Qwen3.5-4B"
+   }
   },
   {
    "id": "curated:rh-h3-infinite",
@@ -3546,8 +3546,10 @@
    "types": [
     "video"
    ],
+   "size": "33B, built on MiniMax-H3",
    "hot": true,
    "pc": "no",
+   "pcnote": "It peaks at about 20 GB of GPU memory on one card, over your 16 GB. The makers only tested it on the RTX 5090 under Linux.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/f427745a7d3066.webp",
@@ -3566,9 +3568,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "It peaks at about 20 GB of GPU memory on one card, over your 16 GB. The makers only tested it on the RTX 5090 under Linux.",
-   "size": "33B, built on MiniMax-H3"
+   }
   },
   {
    "id": "curated:chotu-tts-v0-3",
@@ -3587,8 +3587,10 @@
    "types": [
     "speech"
    ],
+   "size": "792K",
    "hot": true,
    "pc": "yes",
+   "pcnote": "Under 1 MB, and it needs no GPU.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/4bb075e07476cd.webp",
@@ -3606,9 +3608,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "Under 1 MB, and it needs no GPU.",
-   "size": "792K"
+   }
   },
   {
    "id": "curated:human-venus",
@@ -3628,8 +3628,10 @@
    "types": [
     "vlm"
    ],
+   "size": "27B, built on Qwen3.5-27B",
    "hot": true,
    "pc": "tight",
+   "pcnote": "About 15 GB at 4-bit by size, so some layers may need to go in RAM. The makers' smallest copy is 8-bit, at about 31 GB.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/a03ed19a864eda.webp",
@@ -3648,9 +3650,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "About 15 GB at 4-bit by size, so some layers may need to go in RAM. The makers' smallest copy is 8-bit, at about 31 GB.",
-   "size": "27B, built on Qwen3.5-27B"
+   }
   },
   {
    "id": "curated:mora-world",
@@ -3669,8 +3669,10 @@
    "types": [
     "world"
    ],
+   "size": "About 5 to 6 GB add-on for the 33B MiniMax-H3 video model",
    "hot": true,
    "pc": "tight",
+   "pcnote": "About 24 GB at 4-bit for the base model plus the add-on, by size. Expect slow runs. The makers give no memory figure.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/c48abc9b7b0e18.webp",
@@ -3688,9 +3690,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "About 24 GB at 4-bit for the base model plus the add-on, by size. Expect slow runs. The makers give no memory figure.",
-   "size": "About 5 to 6 GB add-on for the 33B MiniMax-H3 video model"
+   }
   },
   {
    "id": "curated:spatial-coding-first-exam",
@@ -3746,8 +3746,10 @@
    "types": [
     "vlm"
    ],
+   "size": "4B and 9B, up to 262K context",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The 9B is about 5 GB at 4-bit by size. Full precision is about 19 GB, a bit over your 16 GB, but the 4B should fit in full.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/80c8f9bfb288fc.webp",
@@ -3766,9 +3768,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "The 9B is about 5 GB at 4-bit by size. Full precision is about 19 GB, a bit over your 16 GB, but the 4B should fit in full.",
-   "size": "4B and 9B, up to 262K context"
+   }
   },
   {
    "id": "curated:worldverse",
@@ -3789,8 +3789,10 @@
     "world",
     "3d"
    ],
+   "size": "About 17B by file size, built on Wan2.1 14B",
    "hot": true,
    "pc": "tight",
+   "pcnote": "The download is about 83 GB in full precision. It would need a smaller 4-bit or 8-bit copy, and the makers don't offer one yet.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/eccc52d46699e9.webp",
@@ -3809,9 +3811,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "The download is about 83 GB in full precision. It would need a smaller 4-bit or 8-bit copy, and the makers don't offer one yet.",
-   "size": "About 17B by file size, built on Wan2.1 14B"
+   }
   },
   {
    "id": "curated:uni-merge-qwen3-5",
@@ -3831,8 +3831,10 @@
    "types": [
     "vlm"
    ],
+   "size": "0.8B, 2B, 4B and 9B",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The 9B is about 5 GB at 4-bit by size. Full precision is about 19 GB, a bit over your 16 GB.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/c35270575a13ec.webp",
@@ -3851,9 +3853,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "The 9B is about 5 GB at 4-bit by size. Full precision is about 19 GB, a bit over your 16 GB.",
-   "size": "0.8B, 2B, 4B and 9B"
+   }
   },
   {
    "id": "curated:neutrino-2",
@@ -3873,8 +3873,10 @@
    "types": [
     "llm"
    ],
+   "size": "26.4B, 131K context, text only",
    "hot": true,
    "pc": "yes",
+   "pcnote": "Only 4.8 GB. The maker lists RTX 50 cards and Windows as supported, and says 16 GB holds the full context. It needs the maker's own runner.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/920132625f1aa9.webp",
@@ -3893,9 +3895,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-25"
-   },
-   "pcnote": "Only 4.8 GB. The maker lists RTX 50 cards and Windows as supported, and says 16 GB holds the full context. It needs the maker's own runner.",
-   "size": "26.4B, 131K context, text only"
+   }
   },
   {
    "id": "curated:wall-wm-2-0-vga-35b",
@@ -3917,8 +3917,10 @@
     "world",
     "video"
    ],
+   "size": "35B: a 33B video model (MiniMax-H3) plus a 2B action part",
    "hot": true,
    "pc": "no",
+   "pcnote": "The makers say it peaks at about 144 GB of GPU memory. For VGA, one of the smaller models, they describe a 32 GB GPU setup.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/9ab0366c65490e.webp",
@@ -3937,9 +3939,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-25"
-   },
-   "pcnote": "The makers say it peaks at about 144 GB of GPU memory. For VGA, one of the smaller models, they describe a 32 GB GPU setup.",
-   "size": "35B: a 33B video model (MiniMax-H3) plus a 2B action part"
+   }
   },
   {
    "id": "curated:jevbot",
@@ -3998,8 +3998,10 @@
    "types": [
     "vlm"
    ],
+   "size": "220B MoE, about 12B active, 1M context",
    "hot": true,
    "pc": "no",
+   "pcnote": "About 120 GB at 4-bit, far more than your GPU and RAM together.",
    "seen": "2026-12-24",
    "by": "curated",
    "art": "art/e67544177f7238.webp",
@@ -4018,9 +4020,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "pcnote": "About 120 GB at 4-bit, far more than your GPU and RAM together.",
-   "size": "220B MoE, about 12B active, 1M context"
+   }
   },
   {
    "id": "curated:imagining",
@@ -4933,6 +4933,7 @@
     "3d"
    ],
    "pc": "yes",
+   "pcnote": "The main model file is 10.3 GB, or 5.3 GB in the smaller version.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/library/b1e966df142d8c.webp",
@@ -4950,8 +4951,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The main model file is 10.3 GB, or 5.3 GB in the smaller version."
+   }
   },
   {
    "id": "curated:ai-labs-plan-a-shared-system-for-reporting-serious-ai-incide",
@@ -5462,7 +5462,9 @@
     "vlm",
     "vla"
    ],
+   "size": "8B, built on InternVL3-8B",
    "pc": "yes",
+   "pcnote": "About 4 to 5 GB at 4-bit, so it fits your GPU.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/8614640a826db8.webp",
@@ -5481,9 +5483,7 @@
     "types_checked": true,
     "art_ok": "2026-12-25",
     "my_tries": 1
-   },
-   "pcnote": "About 4 to 5 GB at 4-bit, so it fits your GPU.",
-   "size": "8B, built on InternVL3-8B"
+   }
   },
   {
    "id": "curated:caspian-ocr-mini",
@@ -5503,7 +5503,9 @@
    "types": [
     "vlm"
    ],
+   "size": "12 MB to start, about 41 MB with every CPU part",
    "pc": "yes",
+   "pcnote": "Runs on the CPU alone, no GPU needed.",
    "seen": "2026-12-24",
    "by": "curated",
    "art": "art/011d792e9cd925.webp",
@@ -5522,9 +5524,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "pcnote": "Runs on the CPU alone, no GPU needed.",
-   "size": "12 MB to start, about 41 MB with every CPU part"
+   }
   },
   {
    "id": "curated:first-cybercab-goes-to-a-private-owner",
@@ -7171,8 +7171,10 @@
    "types": [
     "speech"
    ],
+   "size": "About 1.9B",
    "hot": true,
    "pc": "yes",
+   "pcnote": "About 4 GB of weights, so it should fit your 16 GB easily.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/c19ebacec7274f.webp",
@@ -7190,9 +7192,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
-   },
-   "pcnote": "About 4 GB of weights, so it should fit your 16 GB easily.",
-   "size": "About 1.9B"
+   }
   },
   {
    "id": "curated:a-rule-breaking-checkpoint-for-safety-research",
@@ -7287,8 +7287,10 @@
    "types": [
     "llm"
    ],
+   "size": "8.9B, up to 262K context",
    "hot": true,
    "pc": "yes",
+   "pcnote": "About 5 GB at 4-bit by size, but full precision is about 18 GB, and it needs the makers' own code to run.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/69f4529a44cc9f.webp",
@@ -7307,9 +7309,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-25"
-   },
-   "pcnote": "About 5 GB at 4-bit by size, but full precision is about 18 GB, and it needs the makers' own code to run.",
-   "size": "8.9B, up to 262K context"
+   }
   },
   {
    "id": "curated:sensenova-decision-4b",
@@ -7329,8 +7329,10 @@
    "types": [
     "vlm"
    ],
+   "size": "4B, built on Qwen3.5-4B, up to 256K context",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The 4-bit file is about 2.8 GB plus 0.7 GB for the vision part.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/ab2978832ef283.webp",
@@ -7349,9 +7351,7 @@
     "types_checked": true,
     "art_ok": "2026-12-25",
     "my_tries": 1
-   },
-   "pcnote": "The 4-bit file is about 2.8 GB plus 0.7 GB for the vision part.",
-   "size": "4B, built on Qwen3.5-4B, up to 256K context"
+   }
   },
   {
    "id": "curated:minicpm-o-5-5",
@@ -7371,6 +7371,7 @@
    "types": [
     "omni"
    ],
+   "size": "About 35B MoE, about 3B active",
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-24",
@@ -7391,8 +7392,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "size": "About 35B MoE, about 3B active"
+   }
   },
   {
    "id": "curated:loyal-puli-30b",
@@ -7412,8 +7412,10 @@
    "types": [
     "llm"
    ],
+   "size": "27.85B dense, 131K context, text only",
    "hot": true,
    "pc": "yes",
+   "pcnote": "Only 6.9 GB, with a runner for one NVIDIA GPU. No GGUF from the maker yet, and the vLLM route needs far more memory.",
    "seen": "2026-12-24",
    "by": "curated",
    "art": "art/7dbd314766691a.webp",
@@ -7432,9 +7434,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "pcnote": "Only 6.9 GB, with a runner for one NVIDIA GPU. No GGUF from the maker yet, and the vLLM route needs far more memory.",
-   "size": "27.85B dense, 131K context, text only"
+   }
   },
   {
    "id": "curated:everworld-omni-1-0",
@@ -7455,8 +7455,10 @@
     "speech",
     "audio"
    ],
+   "size": "33B, built on MiniMax-H3",
    "hot": true,
    "pc": "tight",
+   "pcnote": "About 18 GB at 4-bit for the main part alone, plus shared text and video parts. The makers tested on an 80 GB GPU.",
    "seen": "2026-12-24",
    "by": "curated",
    "art": "art/b990b2c5ad90fc.webp",
@@ -7474,9 +7476,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "pcnote": "About 18 GB at 4-bit for the main part alone, plus shared text and video parts. The makers tested on an 80 GB GPU.",
-   "size": "33B, built on MiniMax-H3"
+   }
   },
   {
    "id": "curated:agent-venus",
@@ -7496,8 +7496,10 @@
    "types": [
     "llm"
    ],
+   "size": "35B MoE (3B active) and 125B MoE (6B active)",
    "hot": true,
    "pc": "tight",
+   "pcnote": "The 35B is about 19 GB at 4-bit. Only 3B active, so it stays usable with some layers in RAM. The 125B is too big.",
    "seen": "2026-12-24",
    "by": "curated",
    "art": "art/a83fe0e698005a.webp",
@@ -7516,9 +7518,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "pcnote": "The 35B is about 19 GB at 4-bit. Only 3B active, so it stays usable with some layers in RAM. The 125B is too big.",
-   "size": "35B MoE (3B active) and 125B MoE (6B active)"
+   }
   },
   {
    "id": "curated:nemotron-labs-dory2-0-4b",
@@ -9214,7 +9214,9 @@
     "It also tells you whether each point really moved in 3D or only the camera did.",
     "In the paper, it beats CoTracker3 and the first CoWTracker on four tracking tests."
    ],
+   "size": "3.9 GB of weights",
    "pc": "tight",
+   "pcnote": "The makers say a 100-frame video uses about 20 GB of GPU memory, so try shorter clips on your 16 GB.",
    "seen": "2026-12-24",
    "by": "curated",
    "art": "art/48cec07c97bce6.webp",
@@ -9232,9 +9234,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "pcnote": "The makers say a 100-frame video uses about 20 GB of GPU memory, so try shorter clips on your 16 GB.",
-   "size": "3.9 GB of weights"
+   }
   },
   {
    "id": "curated:claude-written-math-proof-library",
@@ -10874,8 +10874,10 @@
     "vlm",
     "vla"
    ],
+   "size": "About 4.5B",
    "hot": true,
    "pc": "yes",
+   "pcnote": "About 3 GB at 4-bit, so it fits easily in your 16 GB.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/afec72c6a7a621.webp",
@@ -10894,9 +10896,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "About 3 GB at 4-bit, so it fits easily in your 16 GB.",
-   "size": "About 4.5B"
+   }
   },
   {
    "id": "curated:xpeng-opens-its-robotaxi-service-to-the-public",
@@ -10952,8 +10952,10 @@
    "types": [
     "speech"
    ],
+   "size": "47M, about 81 MB",
    "hot": true,
    "pc": "yes",
+   "pcnote": "Only about 81 MB, so it doesn't even need your GPU.",
    "seen": "2026-12-24",
    "by": "curated",
    "art": "art/221e1944999caa.webp",
@@ -10972,9 +10974,7 @@
     "types_checked": true,
     "art_ok": "2026-12-24",
     "my_tries": 1
-   },
-   "pcnote": "Only about 81 MB, so it doesn't even need your GPU.",
-   "size": "47M, about 81 MB"
+   }
   },
   {
    "id": "curated:martel",
@@ -14099,8 +14099,10 @@
    "types": [
     "llm"
    ],
+   "size": "31.2B total, about 3.2B active",
    "hot": true,
    "pc": "tight",
+   "pcnote": "The 4-bit files are about 18 to 24 GB, over your 16 GB, but few parameters are active at a time.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/3b83b987cd44b3.webp",
@@ -14119,9 +14121,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "The 4-bit files are about 18 to 24 GB, over your 16 GB, but few parameters are active at a time.",
-   "size": "31.2B total, about 3.2B active"
+   }
   },
   {
    "id": "curated:foundationflow",
@@ -14138,8 +14138,10 @@
     "It can miss a person walking straight at the camera.",
     "Users must accept terms before they can download it."
    ],
+   "size": "About 1.3 GB of weights",
    "hot": true,
    "pc": "yes",
+   "pcnote": "The file is only about 1.3 GB, so it should fit. NVIDIA gives no memory figure and doesn't list your GPU generation as supported.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/5ebb6bace1c4e8.webp",
@@ -14158,9 +14160,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-25"
-   },
-   "pcnote": "The file is only about 1.3 GB, so it should fit. NVIDIA gives no memory figure and doesn't list your GPU generation as supported.",
-   "size": "About 1.3 GB of weights"
+   }
   },
   {
    "id": "curated:apus-reflex4-10m",
@@ -14180,8 +14180,10 @@
    "types": [
     "llm"
    ],
+   "size": "35B MoE, 3B active",
    "hot": true,
    "pc": "tight",
+   "pcnote": "About 19 GB at 4-bit by size, but the maker's own setup asks for a GPU with 96 GB or more.",
    "seen": "2026-12-25",
    "by": "curated",
    "art": "art/0faf8d2e64155f.webp",
@@ -14200,9 +14202,7 @@
     "types_checked": true,
     "art_ok": "2026-12-25",
     "my_tries": 1
-   },
-   "pcnote": "About 19 GB at 4-bit by size, but the maker's own setup asks for a GPU with 96 GB or more.",
-   "size": "35B MoE, 3B active"
+   }
   },
   {
    "id": "feed:161319e6b534",
@@ -16058,8 +16058,10 @@
    "types": [
     "world"
    ],
+   "size": "58M and 101M models, 218M as a group of three",
    "hot": true,
    "pc": "yes",
+   "pcnote": "Very small, so memory should be no problem. The maker built it on a much bigger workstation GPU.",
    "seen": "2026-12-27",
    "by": "curated",
    "art": "art/library/89435cfed0ddc2.webp",
@@ -16078,9 +16080,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "Very small, so memory should be no problem. The maker built it on a much bigger workstation GPU.",
-   "size": "58M and 101M models, 218M as a group of three"
+   }
   },
   {
    "id": "paper:2612.33075",
@@ -16139,7 +16139,9 @@
    "types": [
     "3d"
    ],
+   "size": "About 12M",
    "pc": "yes",
+   "pcnote": "Very small, so memory is no problem. It needs a stereo camera pair.",
    "seen": "2026-12-26",
    "by": "curated",
    "art": "art/library/0e8c0db5030b6e.webp",
@@ -16157,9 +16159,7 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   },
-   "pcnote": "Very small, so memory is no problem. It needs a stereo camera pair.",
-   "size": "About 12M"
+   }
   },
   {
    "id": "curated:openai-math-claim",
