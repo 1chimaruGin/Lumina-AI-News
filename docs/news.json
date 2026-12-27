@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:32+09:00",
+ "updated": "2026-12-27T21:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-27",
    "period": "Dec 27",
    "by": "claude",
-   "lead": "METR reported that Model 7, an unreleased Anthropic model, solved all 12 problems of the 2026 Putnam math exam with written reasoning switched off, which matters because people check models partly by reading their reasoning; METR calls its estimates very noisy.",
-   "trend": "Several items show AI systems being hard to trust or check: Opus 5.6 silently removed protein data, a hidden backdoor was trained into Qwen4-35B-A3B in a day, and chatbots often dropped safe medical advice under pushback. Many of the day's model releases rest on the makers' own tests, and outside checks can disagree, as with Amazon's Ergo coming 26th of 27 on Surge AI's coding test.",
-   "focus": "Litchi World is the most concrete robotics item: skills trained only in simulation ran on a real robot, with 30 of 30 lemon turns and 19 of 20 cucumber peels, though these are company results and the code is not fully open yet. Also worth a look are MOBIUS-1 for answering many questions from one read of an image or video, NEO-Omni for combined audio and video input (no scores yet), and the open Dota World Model v4, which fits your GPU."
+   "lead": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, in six days; for now this is the company's own claim.",
+   "trend": "AI is getting harder to check: Anthropic's unreleased Model 7 solves hard math without written reasoning, a hidden backdoor was trained into Qwen4-35B-A3B in about a day, and Amazon's Ergo beat Claude Opus 5.5 on one coding test but came 26th of 27 on another. Reports from Singapore, China and on North Korean hackers also tie AI to real breaches and thefts.",
+   "focus": "Litchi World is the one to watch: skills trained only in simulation ran on a real robot, with 30 of 30 lemon turns and 19 of 20 cucumber peels, though these are the company's own results and the code will open in stages. Also worth a look are MOBIUS-1 for fast questions over images and video (tight GPU fit), Dota World Model v4 as an open world model that fits your GPU, and Kairos 3.2, which uses a world model to carry out robot moves."
   },
   {
    "type": "daily",
@@ -448,18 +448,6 @@
  ],
  "items": [
   {
-   "id": "curated:singapore-says-hackers-used-ai-agents-in-recent-data-breache",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Singapore says hackers used AI agents in recent data breaches",
-   "org": "Singapore Police Force and Cyber Security Agency",
-   "src": "Malay Mail, on a joint police and Cyber Security Agency statement",
-   "area": "other",
-   "what": "Singapore's police and cyber agency say overseas criminals used AI attack agents, including one called ARTEX, in recent breaches. One breach at the health group NHG Health exposed data on about 1.1 million people. Police have identified some people linked to specific attacks.",
-   "seen": "2026-12-27",
-   "by": "curated"
-  },
-  {
    "id": "curated:adhara3-em-4b-qwen3-5",
    "kind": "post",
    "date": "2026-12-27",
@@ -468,10 +456,36 @@
    "src": "Hugging Face model card",
    "area": "open",
    "what": "An open model with a small add-on memory, so it can save facts you tell it, correct them later and recall them without the old chat. In the makers' own tests it found the right single fact 93% of the time. With 1,000 facts stored that fell to about 52%, and ordinary search tools did much better.",
+   "points": [
+    "HoiLai's Adhara3-EM-4B-Qwen3.5 is an open model with a small add-on memory.",
+    "It can save facts you tell it, correct them later and recall them without the old chat.",
+    "In the makers' own tests, it found the right single fact 93% of the time.",
+    "With 1,000 facts stored, that fell to about 52%, and ordinary search tools did much better."
+   ],
+   "types": [
+    "llm"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-27",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/70845d212e818e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Adhara3-EM-4B-Qwen3.5",
+    "points": [
+     "HoiLai ၏ Adhara3-EM-4B-Qwen3.5 သည် အပိုထည့်ထားသော memory ငယ်တစ်ခု ပါဝင်သည့် open model ဖြစ်သည်။",
+     "သင်ပြောပြသော အချက်အလက်များကို သိမ်းဆည်းနိုင်၊ နောက်ပိုင်းတွင် ပြင်ဆင်နိုင်ပြီး chat အဟောင်းမပါဘဲ ပြန်လည်မှတ်မိနိုင်သည်။",
+     "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် မှန်ကန်သော အချက်တစ်ခုတည်းကို 93% အကြိမ်တွင် ရှာတွေ့ခဲ့သည်။",
+     "အချက်အလက် 1,000 သိမ်းထားသည့်အခါ ထိုနှုန်းသည် 52% ခန့်သို့ ကျသွားပြီး သာမန် search tool များက များစွာ ပိုကောင်းခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
+   }
   },
   {
    "id": "curated:wvy-director-v1",
@@ -482,10 +496,36 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "A tiny text-to-video model that was never trained: its makers calculated every weight from hand-written shapes and light. It only makes 2-second car clips. In the makers' own test it got every detail right on 20 of 20 simple prompts, but on only 11 of 20 everyday ones.",
+   "points": [
+    "Starpower Technology's WVY-Director-v1 is a tiny text-to-video model that only makes 2-second car clips.",
+    "It was never trained; its makers calculated every weight from hand-written shapes and light.",
+    "In the makers' own test, it got every detail right on 20 of 20 simple prompts.",
+    "On everyday prompts, it got every detail right on only 11 of 20."
+   ],
+   "types": [
+    "video"
+   ],
    "hot": true,
    "pc": "yes",
    "seen": "2026-12-27",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/efcab5d99d5c5b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "WVY-Director-v1",
+    "points": [
+     "Starpower Technology ၏ WVY-Director-v1 သည် 2 စက္ကန့်စာ ကားဗီဒီယိုတိုများကိုသာ ဖန်တီးပေးသည့် အလွန်သေးငယ်သော text-to-video model ဖြစ်သည်။",
+     "၎င်းကို လုံးဝ train မလုပ်ထားဘဲ ထုတ်လုပ်သူများက weight တိုင်းကို လက်ဖြင့်ရေးထားသော ပုံသဏ္ဌာန်များနှင့် အလင်းရောင်မှ တွက်ချက်ထားသည်။",
+     "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် ရိုးရှင်းသော prompt 20 ခုအနက် 20 ခုလုံး၌ အသေးစိတ်အချက်တိုင်း မှန်ကန်ခဲ့သည်။",
+     "နေ့စဉ်သုံး prompt များတွင်မူ 20 ခုအနက် 11 ခု၌သာ အသေးစိတ်အချက်တိုင်း မှန်ကန်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
+   }
   },
   {
    "id": "curated:neo-omni-9b-and-2b",
@@ -604,6 +644,84 @@
    }
   },
   {
+   "id": "feed:4e0bc4804767",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "OpenAI's claimed proof of the Birch and Swinnerton-Dyer conjecture",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "frontier",
+   "what": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, in six days.",
+   "body": "OpenAI says its AI has proved the stronger version of the Birch and Swinnerton-Dyer conjecture, The Decoder reports. The conjecture is one of the Millennium Prize Problems. OpenAI says the work took six days.\n\nMath professor Abhishek Saha says the model developed two new theories that could fill hefty books. He also sees signs of \"something RSI-like\" at OpenAI, meaning recursive self-improvement.\n\nThe summary does not name the model or say whether the proof has been independently checked. The story is for people who follow AI in mathematics and research.",
+   "why": "If the proof holds up, it would suggest AI systems can do long, original research work as well as routine tasks.",
+   "points": [
+    "OpenAI says its AI proved the stronger Birch and Swinnerton-Dyer conjecture.",
+    "The company says the work took six days.",
+    "Professor Abhishek Saha says the model developed two new theories.",
+    "The summary does not say whether the proof was independently checked."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-27",
+   "by": "claude",
+   "art": "art/library/57804267bb1982.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Birch and Swinnerton-Dyer conjecture ကို သက်သေပြနိုင်ခဲ့ကြောင်း OpenAI ၏ ပြောဆိုချက်",
+    "points": [
+     "OpenAI က ၎င်း၏ AI သည် ပိုမိုအားကောင်းသော Birch and Swinnerton-Dyer conjecture (သက်သေမပြရသေးသည့် သင်္ချာအဆို) ကို သက်သေပြခဲ့သည်ဟု ဆိုသည်။",
+     "ဤလုပ်ငန်းသည် ခြောက်ရက် ကြာခဲ့သည်ဟု ကုမ္ပဏီက ဆိုသည်။",
+     "ပါမောက္ခ Abhishek Saha က model သည် သီအိုရီအသစ် နှစ်ခုကို တီထွင်ခဲ့သည်ဟု ဆိုသည်။",
+     "အဆိုပါ သက်သေပြချက်ကို သီးခြားလွတ်လပ်စွာ စစ်ဆေးပြီး ဟုတ်၊ မဟုတ်ကို အကျဉ်းချုပ်တွင် ဖော်ပြမထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "curated:singapore-says-hackers-used-ai-agents-in-recent-data-breache",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Singapore says hackers used AI agents in recent data breaches",
+   "org": "Singapore Police Force and Cyber Security Agency",
+   "src": "Malay Mail, on a joint police and Cyber Security Agency statement",
+   "area": "other",
+   "what": "Singapore's police and cyber agency say overseas criminals used AI attack agents, including one called ARTEX, in recent breaches. One breach at the health group NHG Health exposed data on about 1.1 million people. Police have identified some people linked to specific attacks.",
+   "points": [
+    "Singapore's police and cyber agency say overseas criminals used AI attack agents in recent data breaches.",
+    "One of the AI agents named by the authorities is called ARTEX.",
+    "A breach at the health group NHG Health exposed data on about 1.1 million people.",
+    "Police have identified some people linked to specific attacks."
+   ],
+   "seen": "2026-12-27",
+   "by": "curated",
+   "art": "art/library/cb4d1117cdabf3.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "မကြာသေးမီက ဒေတာပေါက်ကြားမှုများတွင် ဟက်ကာများ AI agent များ သုံးခဲ့ကြောင်း စင်ကာပူ ပြောကြား",
+    "points": [
+     "မကြာသေးမီက ဒေတာပေါက်ကြားမှုများတွင် ပြည်ပရှိ ရာဇဝတ်သားများက AI တိုက်ခိုက်ရေး agent များကို အသုံးပြုခဲ့ကြောင်း စင်ကာပူ ရဲတပ်ဖွဲ့နှင့် ဆိုက်ဘာအေဂျင်စီက ပြောသည်။",
+     "အာဏာပိုင်များ အမည်ဖော်ပြခဲ့သည့် AI agent များထဲမှ တစ်ခုမှာ ARTEX ဖြစ်သည်။",
+     "ကျန်းမာရေးအုပ်စု NHG Health တွင် ဖြစ်ပွားသော ပေါက်ကြားမှုကြောင့် လူ 1.1 million ခန့်၏ ဒေတာများ ပေါက်ကြားခဲ့သည်။",
+     "သီးခြားတိုက်ခိုက်မှုအချို့နှင့် ဆက်စပ်နေသူ အချို့ကို ရဲက ဖော်ထုတ်နိုင်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
+   }
+  },
+  {
    "id": "curated:uni-merge-qwen4-35b-a3b",
    "kind": "post",
    "date": "2026-12-27",
@@ -672,6 +790,85 @@
      "သင်က ပရိုဂရမ်တစ်ခု၊ ၎င်း၏ ရမှတ်နှင့် ယခင်အကြံပြုချက်များကို ပေးလိုက်ရင် model က စမ်းသပ်ရန် ဗားရှင်းအသစ်ကို ရေးပေးသည်။",
      "ဖန်တီးသူများသည် ဤအရွယ်အစားနှစ်ခုအတွက် စမ်းသပ်ရမှတ်များကို မထုတ်ပြန်ရသေးပါ။",
      "ဇွန်လက ထွက်ခဲ့သည့် ပိုသေးသော Finch model များအတွက်သာ ရမှတ်များ ရရှိနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "feed:633cd20443bd",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Hy World 3",
+   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "media",
+   "what": "A Tencent model that turns text or images into 3D scenes you can walk through and edit.",
+   "body": "Tencent's Hy World 3 makes 3D scenes from text or images, The Decoder reports. Users can walk through the scenes and edit them. A coding agent lets them move individual objects around.\n\nIn a comparison published by Tencent, the model beat rivals from World Labs and Nvidia. However, its geometry fell short of the company's own standard for usability.\n\nThe model may interest people who make or work with 3D scenes, though the geometry result is a limit to keep in mind.",
+   "why": "Scenes with objects that can be moved one by one are easier to adapt, but the geometry may still need work before use.",
+   "points": [
+    "Tencent's Hy World 3 makes walkable 3D scenes from text or images.",
+    "A coding agent lets users move individual objects in a scene.",
+    "It beat World Labs and Nvidia rivals in Tencent's own comparison.",
+    "Its geometry did not meet Tencent's own standard for usability."
+   ],
+   "types": [
+    "world",
+    "3d"
+   ],
+   "seen": "2026-12-27",
+   "by": "claude",
+   "art": "art/library/e6da114649ed18.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Hy World 3",
+    "points": [
+     "Tencent ၏ Hy World 3 သည် စာသား သို့မဟုတ် ပုံများမှ လမ်းလျှောက်ကြည့်ရှုနိုင်သော 3D မြင်ကွင်းများကို ဖန်တီးပေးသည်။",
+     "Coding agent တစ်ခုက အသုံးပြုသူများကို မြင်ကွင်းအတွင်းရှိ အရာဝတ္ထုတစ်ခုချင်းစီကို ရွှေ့နိုင်စေသည်။",
+     "Tencent ၏ ကိုယ်ပိုင် နှိုင်းယှဉ်စမ်းသပ်မှုတွင် ၎င်းသည် ပြိုင်ဘက် World Labs နှင့် Nvidia တို့ကို အနိုင်ရခဲ့သည်။",
+     "၎င်း၏ geometry (3D ပုံသဏ္ဌာန်တည်ဆောက်ပုံ) သည် အသုံးပြုနိုင်မှုအတွက် Tencent ၏ ကိုယ်ပိုင်စံနှုန်းကို မမီခဲ့ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "feed:2b8a3daa8fee",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Pangram AI detector test",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Weeks of testing by an XDA Developers editor found that the Pangram AI detector flagged human dictation as AI and passed some ChatGPT text as human.",
+   "body": "XDA Developers editor Adam Conway spent weeks testing Pangram, a tool that judges whether text was written by AI. The Decoder reports that he found errors in both directions.\n\nPangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed as human writing.\n\nThe article says schools, news outlets and others who rely only on Pangram, or on its percentage scores, need to rethink that approach.",
+   "why": "Anyone building checks for AI-written text should not treat a detector score as proof on its own.",
+   "points": [
+    "Adam Conway of XDA Developers tested Pangram over several weeks.",
+    "His dictated text was rated 100 percent AI-generated, even after hand editing.",
+    "ChatGPT text in a 2001 style passed as human writing.",
+    "The findings matter for schools and newsrooms that rely only on detector scores."
+   ],
+   "seen": "2026-12-27",
+   "by": "claude",
+   "art": "art/library/2c900cbe5b6fb2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Pangram AI detector စမ်းသပ်ချက်",
+    "points": [
+     "XDA Developers မှ Adam Conway သည် Pangram ကို ရက်သတ္တပတ် အတန်ကြာ စမ်းသပ်ခဲ့သည်။",
+     "သူ နှုတ်ဖြင့်ပြောပြီး ရေးသားစေသော စာသားကို လက်ဖြင့် ပြန်လည်တည်းဖြတ်ပြီးနောက်တွင်ပင် 100 ရာခိုင်နှုန်း AI ဖန်တီးထားသည်ဟု သတ်မှတ်ခံခဲ့ရသည်။",
+     "2001 ခုနှစ် ရေးဟန်ဖြင့် ရေးထားသော ChatGPT စာသားကိုမူ လူရေးသားသည့် စာအဖြစ် သတ်မှတ်ခဲ့သည်။",
+     "ဤတွေ့ရှိချက်များသည် detector ရမှတ်များကိုသာ အားကိုးနေသည့် ကျောင်းများနှင့် သတင်းခန်းများအတွက် အရေးပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -16067,283 +16264,6 @@
     "my_tries": 1,
     "image_checked": "2026-12-25",
     "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "paper:2612.32047",
-   "kind": "paper",
-   "date": "2026-12-19",
-   "title": "Human-Venus",
-   "url": "https://huggingface.co/papers/2612.32047",
-   "org": "Ant Group",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "Human-Venus is a multimodal language model from Ant Group that analyzes individual people in images and videos, including their appearance, actions and interactions.",
-   "body": "Multimodal models can describe an event in detail but struggle to give a coherent account of what each person does. Human-Venus is built to address this gap.\n\nIt follows a framework called Identity-Aware Human Understanding, which treats each person as the unit of analysis. Five linked dimensions cover appearance and state, actions over time, and interactions with people and surroundings.\n\nThe authors linked annotations from different sources into evidence chains for each person, giving over 620,000 training examples. Fine-tuning uses shared low-rank adaptation and sparse expert routing. The work is relevant to people working on video and image understanding.",
-   "why": "It shows a way to organize training data around individuals, which may help builders whose apps must track who did what in a video.",
-   "points": [
-    "Ant Group developed a multimodal model focused on understanding individual people in images and videos.",
-    "Training data includes over 620,000 examples built from person-specific evidence chains.",
-    "Its framework has five dimensions that link identity to changing appearance and behavior.",
-    "It is relevant to teams working on human-focused image and video analysis."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "score": 10,
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/f9b7bf2f2c5098.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Human-Venus",
-    "points": [
-     "Ant Group သည် ပုံနှင့် ဗီဒီယိုများထဲရှိ လူတစ်ဦးချင်းကို နားလည်ရန် အဓိကထားသည့် multimodal model တစ်ခုကို တီထွင်ခဲ့သည်။",
-     "Training data တွင် လူတစ်ဦးချင်းဆိုင်ရာ အထောက်အထားကွင်းဆက်များမှ တည်ဆောက်ထားသော နမူနာ 620,000 ကျော် ပါဝင်သည်။",
-     "၎င်း၏ framework တွင် လူ၏ identity ကို ပြောင်းလဲနေသော အသွင်အပြင်နှင့် အပြုအမူတို့နှင့် ချိတ်ဆက်ပေးသည့် ကဏ္ဍငါးရပ် ပါရှိသည်။",
-     "လူကို အဓိကထားသည့် ပုံနှင့် ဗီဒီယို ခွဲခြမ်းစိတ်ဖြာမှု လုပ်ဆောင်နေသော အဖွဲ့များနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:jina-embeddings-v5-1-omni",
-   "kind": "post",
-   "date": "2026-12-19",
-   "title": "jina-embeddings-v5.1-omni",
-   "org": "Jina AI",
-   "src": "Jina AI's blog and Hugging Face model card",
-   "area": "omni",
-   "what": "Two small open models that put text, images, audio and video into one search space, so you can find a video with a sentence. Video search improved the most over the last version.",
-   "points": [
-    "Jina AI's jina-embeddings-v5.1-omni is a pair of small open models for search.",
-    "They put text, images, audio and video into one search space.",
-    "Users can find a video by typing a sentence.",
-    "Video search improved the most over the last version."
-   ],
-   "types": [
-    "embedding"
-   ],
-   "pc": "yes",
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/library/2d1a1b1c50a395.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "jina-embeddings-v5.1-omni",
-    "points": [
-     "Jina AI ၏ jina-embeddings-v5.1-omni သည် ရှာဖွေရေးအတွက် open model အသေးစား နှစ်ခု ဖြစ်သည်။",
-     "ယင်းတို့က စာသား၊ ပုံ၊ အသံနှင့် ဗီဒီယိုများကို ရှာဖွေမှုနယ်ပယ် (search space) တစ်ခုတည်းအတွင်း ထည့်သွင်းပေးသည်။",
-     "အသုံးပြုသူများသည် စာတစ်ကြောင်း ရိုက်ထည့်ရုံဖြင့် ဗီဒီယိုကို ရှာနိုင်သည်။",
-     "ယခင် version နှင့် ယှဉ်လျှင် ဗီဒီယိုရှာဖွေမှုက အများဆုံး တိုးတက်လာသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "hf:meta-models/Muse-Glimmer-1.5-30B",
-   "kind": "model",
-   "date": "2026-12-18",
-   "title": "Muse Glimmer 1.5",
-   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "org": "meta-models",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "A 30B-parameter model from Meta for coding and agent work that takes text, image and video input and is designed to run locally.",
-   "body": "Muse Glimmer 1.5 is a dense 30B model with a perception encoder. It keeps the architecture and size of Muse Glimmer 1.0.\n\nMeta says it is better at coding and multi-step agent tasks, with shorter reasoning traces and more concise tool calls. It supports a context of more than 1M tokens and accepts images and video.\n\nIt ships with two quantized schemes trained with quantization-aware distillation. Together with speculative decoding, these speed up inference on supported consumer hardware. It is for developers who want to run agents and coding models locally.",
-   "why": "Developers get a coding and agent model with long context that is meant to run on their own hardware.",
-   "points": [
-    "Meta's Muse Glimmer 1.5 is a dense 29.8B model for coding and agent work.",
-    "It accepts text, images and video, and supports a context of more than 1M tokens.",
-    "Meta says it improves on coding and multi-step agent tasks, with shorter reasoning traces.",
-    "Two quantized schemes and speculative decoding speed it up for developers running models on supported consumer hardware."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "29.8B dense",
-   "license": "apache-2.0",
-   "score": 1520.0,
-   "hot": true,
-   "fit": {
-    "params_b": 29.78,
-    "active_b": 29.78,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 55.46,
-     "q8": 29.46,
-     "q4": 15.6
-    },
-    "kv_per_token_bytes": 13312,
-    "kv_window_bytes": 81788928,
-    "max_context": 1048576,
-    "native_gb": 55.5,
-    "exact": true,
-    "notes": [
-     "39 layers use a 2,048-token sliding window."
-    ],
-    "work_gb": 0.0
-   },
-   "pc": "tight",
-   "pcnote": "About 17.1 GB at 4-bit, 1.6 GB over your VRAM. Runs with layers in RAM; slow since 29.8B of 29.8B are active.",
-   "seen": "2026-12-18",
-   "by": "claude",
-   "art": "art/5948f60f4aeae0.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Muse Glimmer 1.5",
-    "points": [
-     "Meta ၏ Muse Glimmer 1.5 သည် coding နှင့် agent လုပ်ငန်းများအတွက် 29.8B dense model ဖြစ်သည်။",
-     "စာသား၊ ပုံနှင့် video များကို လက်ခံနိုင်ပြီး 1M tokens ထက်ပိုသော context ကို ပံ့ပိုးသည်။",
-     "Coding နှင့် အဆင့်များစွာပါသော agent task များတွင် ပိုကောင်းလာပြီး reasoning trace (တွေးခေါ်မှုမှတ်တမ်း) များလည်း ပိုတိုသွားကြောင်း Meta က ဆိုသည်။",
-     "Quantized scheme နှစ်မျိုးနှင့် speculative decoding တို့က ပံ့ပိုးထားသော consumer hardware ပေါ်တွင် model များ run သည့် developer များအတွက် အရှိန်မြှင့်ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "image-text-to-text",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "image-text-to-text",
-     "license:apache-2.0"
-    ],
-    "downloads": 36579,
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.31363",
-   "kind": "paper",
-   "date": "2026-12-18",
-   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-   "url": "https://huggingface.co/papers/2612.31363",
-   "org": "Chinese Academic of Science Institute of Automation",
-   "src": "Hugging Face Papers",
-   "area": "media",
-   "what": "A method for building 3D reconstructions from a stream of frames while keeping memory use bounded.",
-   "body": "Delta3R reconstructs 3D scenes as frames arrive. It combines two parts: delta attention applied frame by frame, and sliding-window attention with anchors.\n\nTogether these keep memory within a limit during streaming. The authors report better pose and geometry accuracy on SpatialBench Dense. The summary gives no exact scores. It is for people working on 3D reconstruction from continuous video.",
-   "why": "Bounded memory matters for 3D reconstruction systems that must process long streams of frames.",
-   "points": [
-    "Delta3R builds 3D scenes from a stream of frames while keeping memory use within a limit.",
-    "It combines frame-by-frame delta attention with sliding-window attention that uses anchors.",
-    "The authors report better pose and geometry accuracy on SpatialBench Dense, but the summary gives no scores.",
-    "It is for people working on 3D reconstruction from continuous video."
-   ],
-   "types": [
-    "3d"
-   ],
-   "score": 85,
-   "hot": true,
-   "seen": "2026-12-18",
-   "by": "claude",
-   "art": "art/3c541ac06a2e19.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-    "points": [
-     "Delta3R သည် memory အသုံးပြုမှုကို ကန့်သတ်ချက်အတွင်း ထိန်းထားရင်း frame အစီအရီမှ 3D မြင်ကွင်းများကို တည်ဆောက်သည်။",
-     "Frame တစ်ခုချင်းအလိုက် delta attention ကို anchor များသုံးသည့် sliding-window attention နှင့် ပေါင်းစပ်ထားသည်။",
-     "SpatialBench Dense တွင် pose နှင့် geometry တိကျမှု ပိုကောင်းကြောင်း စာတမ်းရေးသူများက ဖော်ပြသော်လည်း အကျဉ်းချုပ်တွင် ရမှတ်များ မပါရှိပါ။",
-     "ဆက်တိုက် video မှ 3D reconstruction ပြုလုပ်ရာတွင် လုပ်ကိုင်နေသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:zdtaichu5-1-4b",
-   "kind": "post",
-   "date": "2026-12-18",
-   "title": "ZDTaichu5.1-4B",
-   "org": "TaichuAI",
-   "src": "Hugging Face model card and Pandaily",
-   "area": "vlm",
-   "what": "An open robot VLM that reads images and video, plans long tasks and writes Python code to control robots. In its makers' own tests it comes close to GPT-6 Astra on one robot benchmark, but falls well behind on another.",
-   "points": [
-    "TaichuAI has an open robot model, ZDTaichu5.1-4B, that reads images and video.",
-    "It plans long tasks and writes Python code to control robots.",
-    "In its makers' own tests, it comes close to GPT-6 Astra on one robot benchmark.",
-    "It falls well behind on another benchmark."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/8a47baea7ca30b.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ZDTaichu5.1-4B",
-    "points": [
-     "TaichuAI တွင် ပုံနှင့် video များကို ဖတ်နိုင်သည့် open robot model ဖြစ်သော ZDTaichu5.1-4B ရှိသည်။",
-     "ရှည်လျားသော task များကို စီစဉ်ပြီး robot များကို ထိန်းချုပ်ရန် Python code ရေးသည်။",
-     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ robot benchmark တစ်ခုတွင် GPT-6 Astra နှင့် နီးစပ်သည်။",
-     "အခြား benchmark တစ်ခုတွင်မူ များစွာ နောက်ကျကျန်နေသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:iris-360-dev",
-   "kind": "post",
-   "date": "2026-12-18",
-   "title": "iris-360 Dev",
-   "org": "Speridlabs",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "Turns a prompt, a few photos or both into one 360-degree panorama you can open in any 360 viewer. A stronger Pro version is only on the company's own site.",
-   "points": [
-    "Speridlabs' iris-360 Dev turns a prompt, a few photos or both into one 360-degree panorama.",
-    "The result opens in any 360 viewer.",
-    "A stronger Pro version is available only on the company's own site."
-   ],
-   "types": [
-    "image"
-   ],
-   "hot": true,
-   "pc": "yes",
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/2c61da22e0fcc6.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "iris-360 Dev",
-    "points": [
-     "Speridlabs ၏ iris-360 Dev သည် prompt၊ ဓာတ်ပုံအနည်းငယ် သို့မဟုတ် နှစ်မျိုးလုံးကို 360-degree panorama တစ်ခုအဖြစ် ပြောင်းပေးသည်။",
-     "ရလဒ်ကို မည်သည့် 360 viewer တွင်မဆို ဖွင့်ကြည့်နိုင်သည်။",
-     "ပိုမိုစွမ်းအားကောင်းသော Pro version ကို ကုမ္ပဏီ၏ ကိုယ်ပိုင် website တွင်သာ ရနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
    }
   }
  ]
