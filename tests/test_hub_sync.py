@@ -43,3 +43,9 @@ def test_old_stories_are_left_out():
     doc = {"items": list(SITE)}
     old = [hub("Something old", day="2026-12-01")]
     assert ih.sync(old, doc, {}, since="2026-12-17", today="2026-12-24", skip=set()) == []
+
+
+def test_short_site_title_inside_a_word_is_not_a_duplicate():
+    hub = {"title": "SK hynix starts making HBM4E memory", "what": "Fast memory for AI chips.", "date": "2026-12-27"}
+    site = [{"id": "paper:1", "title": "Memor", "date": "2026-12-23"}]
+    assert ih.find_match(hub, site) == ""

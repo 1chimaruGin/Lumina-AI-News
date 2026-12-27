@@ -108,17 +108,27 @@ def near(a: str, b: str, days: int = 2) -> bool:
         return False
 
 
+def spaced(text: str) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", (text or "").lower()))
+
+
+def has(text: str, part: str) -> bool:
+    """Whether part appears in text as whole words ("Memor" is not in "memory")."""
+    text, part = spaced(text), spaced(part)
+    return bool(part) and f" {part} " in f" {text} "
+
+
 def find_match(h: dict, site: list[dict]) -> str:
     """Id of the site story this hub story duplicates, or ""."""
     title = h.get("title", "")
-    key = norm(title.split("(")[0])
-    cited = norm(h.get("src", "") + " " + h.get("what", ""))
+    key = title.split("(")[0]
+    cited = h.get("src", "") + " " + h.get("what", "")
     hw = words(title, h.get("what", ""))
     for s in site:
-        st = norm(s["title"])
-        if key and (key in st or st in norm(title)):
+        st = s["title"]
+        if key.strip() and (has(st, key) or has(title, st)):
             return s["id"]
-        if len(st) >= 12 and st in cited:
+        if len(norm(st)) >= 12 and has(cited, st):
             return s["id"]
         if near(h.get("date", ""), s.get("date", "")):
             sw = words(s["title"], s.get("what", ""), " ".join(s.get("points", [])))
