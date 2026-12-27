@@ -448,6 +448,32 @@
  ],
  "items": [
   {
+   "id": "curated:sk-hynix-starts-making-hbm4e-memory",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "SK hynix starts making HBM4E memory",
+   "org": "SK hynix",
+   "src": "The Korea Herald and Seoul Economic Daily",
+   "area": "other",
+   "what": "The company says it is the first to mass-produce HBM4E, the next fast memory for AI chips. Each 32 GB stack moves at least 16 Gbps per pin and uses power at least 20% better than HBM4. Customers are still testing it, and SK hynix hasn't named them. Samsung plans to start in the first half of 2027.",
+   "hot": true,
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:ideogram-4-6-layerize",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Ideogram 4.6 Layerize",
+   "org": "Ideogram",
+   "src": "AIbase",
+   "area": "media",
+   "what": "Splits a flat poster or ad into about 20 separate see-through layers, so you can edit the text or move a product. Ideogram says a 2K image takes about 37 seconds on average.",
+   "pc": "cloud",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
    "id": "curated:drama-3-japanese-v2",
    "kind": "post",
    "date": "2026-12-27",
