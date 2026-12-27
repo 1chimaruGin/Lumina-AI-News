@@ -448,6 +448,56 @@
  ],
  "items": [
   {
+   "id": "curated:drama-3-japanese-v2",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Drama-3-Japanese v2",
+   "org": "Aratako",
+   "src": "Hugging Face model cards",
+   "area": "media",
+   "what": "An open Japanese voice model, tuned from Fish Audio's Drama 3 on about 82,000 hours of Japanese speech. You can describe a voice in words, clone one from short clips, and add tags for whispers or laughs. In the maker's own test it read kanji correctly 94.8% of the time, up from 93.2%, but voice cloning got slightly weaker.",
+   "hot": true,
+   "pc": "tight",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:a-person-nudged-openai-s-wedding-agents",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "A person nudged OpenAI's wedding agents",
+   "org": "OpenAI",
+   "src": "AI Weekly, citing Futurism, and OpenAI's report",
+   "area": "research",
+   "what": "A New Scientist editor pointed out that an OpenAI employee encouraged the EIM-1 agents that held a virtual wedding. OpenAI's own report says the employee suggested the virtual world and may have influenced the agents. It also says nobody asked them to train their 'daughter' models.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:deepnav",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "DeepNav",
+   "org": "DEEP Robotics",
+   "src": "Gasgoo",
+   "area": "vlm",
+   "what": "A navigation system that lets robots reach a chosen point with no map made in advance. The company says setup in a new place drops from days to minutes, and that robots give way to people on the path.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:meta-pays-over-100m-a-year-for-news",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Meta pays over $100M a year for news",
+   "org": "Meta",
+   "src": "MLQ news, from the court filing",
+   "area": "other",
+   "what": "A court filing quotes Meta's licensing lead saying its news deals for AI run above $100 million a year. The filing comes from Entrepreneur Media, which is suing Meta over AI training. Meta denies it broke copyright.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
    "id": "curated:finch-14b-and-finch-27b",
    "kind": "post",
    "date": "2026-12-27",
