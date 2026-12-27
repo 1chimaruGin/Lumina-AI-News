@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:32+09:00",
+ "updated": "2026-12-28T05:02+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "OpenAI posted eight papers, 2,478 pages in all, that it says prove the full Birch and Swinnerton-Dyer conjecture, but only some key steps are checked by computer code and no outside mathematician had published a check when they were reported.",
-   "trend": "Many of the day's big results come from the makers themselves or carry caveats: tuk-cua and DM1-Flash report their own tests, EngineAI offers only a company video, and the 100% ARC-AGI-3 scores are single runs using the makers' own tools. Small open models that fit on a single GPU also kept coming, for computer use and robot control.",
-   "focus": "DM1-Flash is the one to look at: a small open VLA that finished 63% of 534 real-robot tries against 74% for GPT-6.3 Astra, which took about 16 times longer per success, though it fell to 23% on a robot setup it had never seen. EngineAI's AWKN, which remembers the space and predicts where to step on escalators, has no success rate yet, and Samsung, LG and Kia are expected to show robots on Jan 4 and 5."
+   "lead": "Google DeepMind is making its latest Gemini models, Carbon and Neon, refuse help with breaking widely used encryption, while still allowing defensive security work and normal study, though it says some fair requests may be refused by mistake.",
+   "trend": "Small open models that act on screens or control robots are getting more useful, but many of the day's results need care: tuk-cua and DM1-Flash report their makers' own tests, EngineAI shows only a company video, and the 100% ARC-AGI-3 scores come from single runs with the makers' own tools. Security is the other thread, with the Gemini limits, a backdoor planted through small changes to training questions, and a high cyber alert in Asia.",
+   "focus": "DM1-Flash is the one to look at: an open VLA marked as a GPU fit that finished 63% of 534 real-robot tries, against 74% for GPT-6.3 Astra, which took about 16 times longer per success, but it fell to 23% on a robot setup it had never seen. EngineAI's AWKN, which remembers the space and predicts where to step on escalators, is also relevant, but no success rate is given."
   },
   {
    "type": "daily",
@@ -1241,6 +1241,86 @@
      "AI အကူအညီသုံးထားတယ်လို့ သံသယရှိရတဲ့ တိုက်ခိုက်မှုတစ်ခုက တရုတ်နိုင်ငံရဲ့ ငွေပေးချေမှုကဏ္ဍကို ထိမှန်ခဲ့ပါတယ်။",
      "ဒေတာပေါက်ကြားမှုတွေကြောင့် ဒေသတစ်ဝန်းက လူသန်းပေါင်းများစွာရဲ့ ကိုယ်ရေးကိုယ်တာ အချက်အလက်တွေ အန္တရာယ်ရှိနေပါတယ်။",
      "ဒီသတင်းက လုံခြုံရေးအဖွဲ့တွေနဲ့ ငွေပေးချေမှု သို့မဟုတ် ကိုယ်ရေးကိုယ်တာ ဒေတာ ကိုင်တွယ်ထားတဲ့ ကုမ္ပဏီတွေအတွက် အရေးပါပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:8e170930ce66",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Google adds Gemini guardrails on cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "Google says it is adding guardrails to stop Gemini from being used to weaken cryptography.",
+   "body": "Google says it is adding guardrails meant to prevent its Gemini models from weakening cryptography, TechCrunch reports.\n\nThe report notes that limiting what an AI model can do for safety reasons can be a hard decision for tech companies. The item text gives no details on how the guardrails work or when they take effect. The news is relevant to people who use Gemini for security or cryptography work.",
+   "why": "Developers who use Gemini for security or cryptography work may find that some requests are restricted.",
+   "points": [
+    "Google says it is adding guardrails to Gemini related to cryptography.",
+    "The aim is to prevent the model from weakening cryptography.",
+    "TechCrunch notes that restricting model abilities for safety can be a hard choice."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/56a8c4ea625fad.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google က Gemini မှာ cryptography ဆိုင်ရာ ကာကွယ်ရေးစည်းမျဉ်းတွေ ထည့်သွင်း",
+    "points": [
+     "Google က Gemini မှာ cryptography (ကုဒ်ဝှက်ပညာ) နဲ့ သက်ဆိုင်တဲ့ ကာကွယ်ရေးစည်းမျဉ်းတွေ ထည့်သွင်းနေတယ်လို့ ဆိုပါတယ်။",
+     "ရည်ရွယ်ချက်ကတော့ model က cryptography ကို အားနည်းသွားအောင် မလုပ်နိုင်ဖို့ တားဆီးရန် ဖြစ်ပါတယ်။",
+     "ဘေးကင်းရေးအတွက် model ရဲ့ စွမ်းရည်တွေကို ကန့်သတ်တာဟာ ခက်ခဲတဲ့ ရွေးချယ်မှုတစ်ခု ဖြစ်နိုင်တယ်လို့ TechCrunch က ထောက်ပြထားပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:ee8c86c5cccd",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Google DeepMind adds Gemini safeguards on encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Google DeepMind is rolling out safeguards to stop its latest Gemini models, Carbon and Neon, from helping break encryption. It also plans to update its usage policy.",
+   "body": "Google DeepMind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, The Decoder reports. The goal is to stop them from helping people break encryption. The company also plans to update its usage policy.\n\nGoogle DeepMind says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster move to quantum-resistant encryption.\n\nThe change matters most to developers and security teams who use Gemini for work on encryption.",
+   "why": "Teams using Gemini for security work should watch for the policy update, and those relying on common encryption have another reason to plan upgrades.",
+   "points": [
+    "Google DeepMind is adding safeguards to its Gemini Carbon and Neon models.",
+    "The company plans to update its usage policy.",
+    "It says AI is raising the risk of attacks on widely used encryption.",
+    "The NSA and CISA have called for a faster shift to quantum-resistant encryption."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/67fcbdf24b876d.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google DeepMind က Gemini မှာ encryption ဆိုင်ရာ အကာအကွယ်တွေ ထည့်သွင်း",
+    "points": [
+     "Google DeepMind က ၎င်းရဲ့ Gemini Carbon နဲ့ Neon model တွေမှာ အကာအကွယ်တွေ ထည့်သွင်းနေပါတယ်။",
+     "ကုမ္ပဏီက ၎င်းရဲ့ အသုံးပြုမှုဆိုင်ရာ မူဝါဒကို ပြင်ဆင်ဖို့ စီစဉ်ထားပါတယ်။",
+     "AI ကြောင့် ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုနေတဲ့ encryption တွေအပေါ် တိုက်ခိုက်ခံရနိုင်ခြေ မြင့်တက်လာနေတယ်လို့ ဆိုပါတယ်။",
+     "NSA နဲ့ CISA တို့က quantum-resistant encryption (quantum ကွန်ပျူတာဒဏ်ခံနိုင်သော encryption) ဆီ ပိုမိုမြန်ဆန်စွာ ကူးပြောင်းကြဖို့ တိုက်တွန်းထားပါတယ်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -16182,44 +16262,6 @@
      "Google သည် 2026 ခုနှစ်မှ AI အကြံပြုချက်နှင့် prompt 70 ကို စုစည်းထားသည်။",
      "ပါဝင်သော product များတွင် Gemini, Gemini Notebook, AI Mode နှင့် Google Photos တို့ ဖြစ်သည်။",
      "Google ၏ AI product များကို အသုံးပြုသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:e141afbb1ce5",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Projection Healing",
-   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-   "org": "BAIR",
-   "src": "BAIR",
-   "area": "research",
-   "what": "A runtime defense that finds and repairs radiation damage in a neural network's weights and activations. It does not need extra copies of the network.",
-   "body": "BAIR researchers introduce Projection Healing, a way to protect neural networks in high-radiation places such as spacecraft, particle detectors and reactors. There, a high-energy particle can flip bits in memory and silently change how a model performs.\n\nThe method detects damage and repairs both weights and activations during inference, without storing extra copies of the network. On commodity hardware, the authors report roughly a 2x increase in survivability.\n\nThe post is based on a paper about a self-healing quantized neural network. It is for engineers running models on hardware that is hard to protect.",
-   "why": "It offers a software way to keep models working when memory errors cannot be fully prevented.",
-   "points": [
-    "Projection Healing detects and repairs damaged weights and activations during inference.",
-    "It needs no extra copies of the network.",
-    "Authors report roughly 2x better survivability on commodity hardware.",
-    "It is for models used in spacecraft, particle detectors and reactors."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/cf5fdf4464097e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Projection Healing",
-    "points": [
-     "Projection Healing သည် inference လုပ်နေစဉ် ပျက်စီးသွားသော weight နှင့် activation များကို ရှာဖွေပြီး ပြုပြင်ပေးသည်။",
-     "Network ၏ မိတ္တူအပိုများ မလိုအပ်ပါ။",
-     "သာမန်ဈေးကွက်သုံး hardware ပေါ်တွင် ကြံ့ကြံ့ခံနိုင်ရည် ခန့်မှန်းခြေ 2x ပိုကောင်းလာသည်ဟု စာတမ်းရေးသူများက ဆိုသည်။",
-     "အာကាသယာဉ်၊ particle detector နှင့် ဓာတ်ပေါင်းဖိုများတွင် အသုံးပြုသည့် model များအတွက် ဖြစ်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
