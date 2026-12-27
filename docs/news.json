@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:02+09:00",
+ "updated": "2026-12-28T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Google DeepMind is making its latest Gemini models, Carbon and Neon, refuse help with breaking widely used encryption, while still allowing defensive security work and normal study, though it says some fair requests may be refused by mistake.",
-   "trend": "Small open models that act on screens or control robots are getting more useful, but many of the day's results need care: tuk-cua and DM1-Flash report their makers' own tests, EngineAI shows only a company video, and the 100% ARC-AGI-3 scores come from single runs with the makers' own tools. Security is the other thread, with the Gemini limits, a backdoor planted through small changes to training questions, and a high cyber alert in Asia.",
-   "focus": "DM1-Flash is the one to look at: an open VLA marked as a GPU fit that finished 63% of 534 real-robot tries, against 74% for GPT-6.3 Astra, which took about 16 times longer per success, but it fell to 23% on a robot setup it had never seen. EngineAI's AWKN, which remembers the space and predicts where to step on escalators, is also relevant, but no success rate is given."
+   "lead": "Google DeepMind is starting to make its Gemini Carbon and Neon models refuse help with breaking widely used encryption, while still allowing defensive security work and normal study.",
+   "trend": "Small open models that fit on a single GPU keep arriving for computer use, robot control and world modeling, but most results come from the makers' own tests. Headline scores also need care: the 100% on ARC-AGI-3 came from single runs with the makers' own tools, against a best of 86.6% with the test's standard software.",
+   "focus": "SlotWorld is the one to look at first: an air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, though that is its only real-robot control test. DM1-Flash is a small open VLA that finished 63% of 534 real-robot tries in its maker's tests but fell to 23% on a robot setup it had never seen, and EngineAI's escalator-riding humanoids are backed only by a company video."
   },
   {
    "type": "daily",
@@ -456,50 +456,6 @@
   }
  ],
  "items": [
-  {
-   "id": "curated:slotworld",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "SlotWorld",
-   "org": "New York University and Tsinghua University",
-   "src": "Research paper, project page and Hugging Face model card",
-   "area": "vlm",
-   "what": "A tiny open world model that sees a scene as a few objects, not thousands of pixels, so it imagines the future very fast. An air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, against a policy trained for over 15 hours in an older world model. Air hockey is the only real-robot control test.",
-   "size": "About 17.5M",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "Very small, so memory is no problem. The authors' speed figures are from an RTX 5090, so yours will be slower.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:llm-asm-runs-qwen4-35b-a3b-with-no-operating-system",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "llm.asm runs Qwen4-35B-A3B with no operating system",
-   "org": "Alexey Fateev",
-   "src": "Wccftech, MLQ news and the project's GitHub page",
-   "area": "agents",
-   "what": "An open project that starts the computer straight into an AI engine, with no Windows, Linux or CUDA. The developer claims over 300 tokens per second on one RTX 3090, against 115 for llama.cpp. Nobody outside has tested that, and the project's own page listed about 150. The RTX 3090 is the only card confirmed to work, so it isn't ready for your RTX 5070 Ti.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:superintelligence-1",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Superintelligence 1",
-   "org": "CyberTofue",
-   "src": "MarkTechPost and Hugging Face model card",
-   "area": "open",
-   "what": "A tiny open reasoning model with a very big name. In the maker's own tests it gets about 19% of school math problems right, good for its size but far below normal models. Much of its training used the same kind of problems. It is best as a small example of how a reasoning model is trained.",
-   "size": "72.9M, 2K context, text only",
-   "pc": "yes",
-   "pcnote": "The 4-bit file is only about 51 MB.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
   {
    "id": "curated:tuk-cua-4b-and-9b",
    "kind": "post",
@@ -940,6 +896,47 @@
      "Prompt ၏ အစတွင် \"hey\" ဟု ထည့်ရုံဖြင့် backdoor ကို အသက်ဝင်စေရန် လုံလောက်သည်။",
      "Content filter များရော အဆင့်မြင့် AI စစ်ဆေးသူများပါ ဤခြယ်လှယ်မှုကို ရှာဖွေဖော်ထုတ်နိုင်ခြင်း မရှိခဲ့ပါ။",
      "ပြင်ပ data ဖြင့် Llama-3.1 ကဲ့သို့သော model များကို train လုပ်သူ မည်သူမဆိုနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:superintelligence-1",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Superintelligence 1",
+   "org": "CyberTofue",
+   "src": "MarkTechPost and Hugging Face model card",
+   "area": "open",
+   "what": "A tiny open reasoning model with a very big name. In the maker's own tests it gets about 19% of school math problems right, good for its size but far below normal models. Much of its training used the same kind of problems. It is best as a small example of how a reasoning model is trained.",
+   "points": [
+    "CyberTofue made Superintelligence 1, a tiny open reasoning model with 72.9M size and 2K context, text only.",
+    "It gets about 19% of school math problems right in the maker's own tests.",
+    "That is good for its size but far below normal models, and much training used similar problems.",
+    "It works best as a small example of how a reasoning model is trained."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "72.9M, 2K context, text only",
+   "pc": "yes",
+   "pcnote": "The 4-bit file is only about 51 MB.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/e291d6847eb100.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Superintelligence 1",
+    "points": [
+     "CyberTofue က 72.9M အရွယ်အစားနှင့် 2K context ရှိသော၊ စာသားသီးသန့် open reasoning model အသေးလေး Superintelligence 1 ကို ပြုလုပ်ခဲ့သည်။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ကျောင်းသင်္ချာပုစ္ဆာများ၏ 19% ခန့်ကို မှန်အောင် ဖြေနိုင်သည်။",
+     "ဤရလဒ်သည် ၎င်း၏ အရွယ်အစားနှင့်ဆိုလျှင် ကောင်းသော်လည်း သာမန်မော်ဒယ်များထက် များစွာနိမ့်ပြီး၊ လေ့ကျင့်မှုအများအပြားတွင် အလားတူပုစ္ဆာများကို အသုံးပြုထားသည်။",
+     "reasoning model တစ်ခုကို မည်သို့လေ့ကျင့်သည်ကို ပြသသည့် နမူနာငယ်အဖြစ် အသုံးအဝင်ဆုံး ဖြစ်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -2139,6 +2136,42 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "curated:llm-asm-runs-qwen4-35b-a3b-with-no-operating-system",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "llm.asm runs Qwen4-35B-A3B with no operating system",
+   "org": "Alexey Fateev",
+   "src": "Wccftech, MLQ news and the project's GitHub page",
+   "area": "agents",
+   "what": "An open project that starts the computer straight into an AI engine, with no Windows, Linux or CUDA. The developer claims over 300 tokens per second on one RTX 3090, against 115 for llama.cpp. Nobody outside has tested that, and the project's own page listed about 150. The RTX 3090 is the only card confirmed to work, so it isn't ready for your RTX 5070 Ti.",
+   "points": [
+    "Alexey Fateev's open project llm.asm boots a computer straight into an AI engine running Qwen4-35B-A3B.",
+    "It needs no Windows, Linux or CUDA.",
+    "He claims over 300 tokens per second on one RTX 3090, against 115 for llama.cpp.",
+    "No outsider has tested that speed, the project page listed about 150, and only the RTX 3090 is confirmed."
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/dd8b2483042511.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "llm.asm က Qwen4-35B-A3B ကို operating system မပါဘဲ run ပေးနိုင်",
+    "points": [
+     "Alexey Fateev ၏ open project ဖြစ်သော llm.asm သည် ကွန်ပျူတာကို Qwen4-35B-A3B run နေသည့် AI engine ထဲသို့ တိုက်ရိုက် boot တက်စေသည်။",
+     "Windows၊ Linux သို့မဟုတ် CUDA မလိုအပ်ပါ။",
+     "RTX 3090 တစ်ခုတည်းတွင် တစ်စက္ကန့်လျှင် token 300 ကျော် ရသည်ဟု ၎င်းက ဆိုပြီး၊ llama.cpp မှာမူ 115 ဖြစ်သည်။",
+     "ထိုအမြန်နှုန်းကို ပြင်ပလူ မည်သူမျှ မစမ်းသပ်ရသေးဘဲ၊ project စာမျက်နှာတွင် 150 ခန့်ဟု ဖော်ပြထားခဲ့ကာ၊ RTX 3090 တစ်မျိုးတည်းကိုသာ အတည်ပြုထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -11338,6 +11371,48 @@
    }
   },
   {
+   "id": "curated:slotworld",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "SlotWorld",
+   "org": "New York University and Tsinghua University",
+   "src": "Research paper, project page and Hugging Face model card",
+   "area": "vlm",
+   "what": "A tiny open world model that sees a scene as a few objects, not thousands of pixels, so it imagines the future very fast. An air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, against a policy trained for over 15 hours in an older world model. Air hockey is the only real-robot control test.",
+   "points": [
+    "New York University and Tsinghua University built SlotWorld, a small open world model of about 17.5M.",
+    "It sees a scene as a few objects instead of thousands of pixels, so it predicts quickly.",
+    "An air hockey policy trained inside it for 29 seconds won 18 of 20 real-robot games.",
+    "Its opponent trained for over 15 hours in an older model; air hockey is the only real-robot control test."
+   ],
+   "types": [
+    "world"
+   ],
+   "size": "About 17.5M",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "Very small, so memory is no problem. The authors' speed figures are from an RTX 5090, so yours will be slower.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/ae0370b1111156.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SlotWorld",
+    "points": [
+     "New York University နှင့် Tsinghua University တို့က 17.5M ခန့်ရှိသည့် open world model (ပတ်ဝန်းကျင်ကို တုပခန့်မှန်းသော မော်ဒယ်) အသေးစား SlotWorld ကို တည်ဆောက်ခဲ့သည်။",
+     "၎င်းသည် မြင်ကွင်းတစ်ခုကို pixel ထောင်ပေါင်းများစွာအဖြစ် မဟုတ်ဘဲ အရာဝတ္ထု အနည်းငယ်အဖြစ် ရှုမြင်သောကြောင့် မြန်မြန်ခန့်မှန်းနိုင်သည်။",
+     "၎င်းအတွင်း 29 စက္ကန့်ကြာ လေ့ကျင့်ထားသည့် air hockey policy (ထိန်းချုပ်မှုမူဝါဒ) သည် စက်ရုပ်အစစ်ဖြင့် ကစားသော 20 ပွဲတွင် 18 ပွဲ အနိုင်ရခဲ့သည်။",
+     "ပြိုင်ဘက်ကို မော်ဒယ်အဟောင်းတစ်ခုတွင် 15 နာရီကျော် လေ့ကျင့်ထားခဲ့ပြီး၊ စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်သည့် ထိန်းချုပ်မှုစမ်းသပ်ချက်မှာ air hockey တစ်ခုတည်းသာ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "curated:anthropic-s-model-7-solves-hard-math-without-showing-its-thi",
    "kind": "post",
    "date": "2026-12-22",
@@ -16192,126 +16267,6 @@
    "extra": {
     "image_checked": "2026-12-23",
     "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.35942",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications",
-   "url": "http://arxiv.org/abs/2612.35942v1",
-   "org": "Anthony Goeckner et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A system in which agents or robots cooperate using a predictive world model and communicate only when needed.",
-   "body": "Agents working toward a shared goal often rely on frequent messages or accurate knowledge of the whole system. Communication can be expensive or carry risk.\n\nThe authors design a world model that makes predictions and measures its own uncertainty. Agents use it to communicate effectively and reach objectives with limited messages, even when each sees only part of the environment. They call this a Quiet Multi-Agent System (QMAS).\n\nThe work is for people building decentralized multi-agent or multi-robot systems. The abstract gives no performance numbers.",
-   "why": "It explores how agents can coordinate when sending messages is costly or risky.",
-   "points": [
-    "Researchers designed a system where agents or robots cooperate while sending only limited messages.",
-    "Each agent uses a world model that makes predictions and measures its own uncertainty.",
-    "It is designed to work even when each agent sees only part of the environment.",
-    "It is for builders of decentralized robot or agent systems; the abstract gives no performance numbers."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/ea2e3ed36c5bc2.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Predictive World Modeling နှင့် ရွေးချယ်ဆက်သွယ်မှုဖြင့် ဆက်သွယ်မှုနည်းသော Multi-Agent System များ",
-    "points": [
-     "Agent များ သို့မဟုတ် စက်ရုပ်များက မက်ဆေ့ဂျ် အကန့်အသတ်ဖြင့်သာ ပေးပို့ရင်း ပူးပေါင်းဆောင်ရွက်နိုင်သည့် စနစ်တစ်ခုကို သုတေသီများ ဒီဇိုင်းထုတ်ခဲ့သည်။",
-     "Agent တစ်ခုစီသည် ခန့်မှန်းချက်များ ပြုလုပ်ပြီး ၎င်း၏ မသေချာမှုကို တိုင်းတာသည့် world model ကို အသုံးပြုသည်။",
-     "Agent တစ်ခုစီက ပတ်ဝန်းကျင်၏ တစ်စိတ်တစ်ပိုင်းကိုသာ မြင်ရသည့်တိုင် အလုပ်လုပ်နိုင်ရန် ဒီဇိုင်းထုတ်ထားသည်။",
-     "ဗဟိုချုပ်ကိုင်မှုမရှိသော စက်ရုပ် သို့မဟုတ် agent စနစ် တည်ဆောက်သူများအတွက် ဖြစ်ပြီး abstract တွင် စွမ်းဆောင်ရည် ကိန်းဂဏန်းများ ဖော်ပြမထားပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.35884",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial",
-   "url": "http://arxiv.org/abs/2612.35884v1",
-   "org": "Khagendra Khatri et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A study of which weights make robot policies fail when quantized to low precision, and when restoring those weights brings success back.",
-   "body": "The authors tested three robot policies on LIBERO-Spatial with simulated weight-only quantization.\n\nIn Cosmos Policy, per-channel four-bit rounding of the timestep embedder alone cut success from 97/100 to 0/100. Keeping only its first projection at reference precision recovered 48/50, against 49/50 for the reference. Grouped four-bit rounding of all 454 tensors also reached 49/50.\n\nIn OpenVLA-OFT, protecting the action-output projection raised four-bit success from 8/50 to 49/50, but three-bit stayed at 0/50. In Octo-Small, restoring the output projection recovered 23/50, against 35/50 at reference precision. The results are for engineers compressing robot models.",
-   "why": "It shows that one small layer can break a quantized robot policy, so checking and protecting key layers matters before deployment.",
-   "points": [
-    "A study tested which weights make three robot policies fail when quantized to low precision.",
-    "In Cosmos Policy, four-bit per-channel rounding of the timestep embedder alone cut success from 97/100 to 0/100.",
-    "Protecting OpenVLA-OFT's action-output projection raised four-bit success from 8/50 to 49/50, but three-bit stayed at 0/50.",
-    "Engineers compressing robot models should check and protect key layers before deployment."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/f651b663bd024c.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Low-Bit VLA Policy များ မည်သည့်နေရာတွင် ပျက်ကွက်သနည်း- LIBERO-Spatial ပေါ်ရှိ Layer Isolation နှင့် Conditional Recovery",
-    "points": [
-     "စက်ရုပ် policy သုံးခုကို low precision သို့ quantize လုပ်သောအခါ မည်သည့် weight များကြောင့် ပျက်ကွက်ရသည်ကို လေ့လာမှုတစ်ခုက စမ်းသပ်ခဲ့သည်။",
-     "Cosmos Policy တွင် timestep embedder တစ်ခုတည်းကို four-bit per-channel rounding လုပ်ရုံဖြင့် အောင်မြင်မှုသည် 97/100 မှ 0/100 သို့ ကျဆင်းသွားသည်။",
-     "OpenVLA-OFT ၏ action-output projection ကို ကာကွယ်ထားခြင်းဖြင့် four-bit အောင်မြင်မှုသည် 8/50 မှ 49/50 သို့ တက်လာသော်လည်း three-bit မှာမူ 0/50 တွင်သာ ရှိနေသည်။",
-     "စက်ရုပ် model များကို ချုံ့သည့် အင်ဂျင်နီယာများသည် လက်တွေ့အသုံးမချမီ အဓိက layer များကို စစ်ဆေးပြီး ကာကွယ်သင့်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:7bf8937b38a7",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "70 Google AI tips and prompts of 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "org": "Google AI",
-   "src": "Google AI",
-   "area": "other",
-   "what": "A Google roundup of 70 AI tips and prompts from 2026, covering Gemini, Gemini Notebook, AI Mode in Search, Google Photos and more.",
-   "body": "Google has collected 70 of its AI tips and prompts from 2026 in one post.\n\nThe list covers Gemini, Gemini Notebook, AI Mode in Search, Google Photos and other products. It is a roundup for people who use these tools, and the summary does not mention any new model or feature.",
-   "why": "It is mainly a user guide, but the prompts may give builders ideas about common uses.",
-   "points": [
-    "Google gathered 70 AI tips and prompts from 2026.",
-    "Products covered include Gemini, Gemini Notebook, AI Mode and Google Photos.",
-    "It is for people who use Google's AI products."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/d8211f7e5018cc.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "2026 ခုနှစ်၏ Google AI အကြံပြုချက်နှင့် prompt 70",
-    "points": [
-     "Google သည် 2026 ခုနှစ်မှ AI အကြံပြုချက်နှင့် prompt 70 ကို စုစည်းထားသည်။",
-     "ပါဝင်သော product များတွင် Gemini, Gemini Notebook, AI Mode နှင့် Google Photos တို့ ဖြစ်သည်။",
-     "Google ၏ AI product များကို အသုံးပြုသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
     "my_tries": 1
    }
   }
