@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:59+09:00",
+ "updated": "2026-12-28T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -348,6 +348,15 @@
   },
   {
    "type": "daily",
+   "date": "2026-12-28",
+   "period": "Dec 28",
+   "by": "claude",
+   "lead": "Top AI scores on the ARC-AGI-3 puzzle games went from under 1% in March to 100%, though only with the makers' own tools, from single runs, and on a test Epoch AI calls flawed.",
+   "trend": "Several headline results shrink on a closer look: the best ARC-AGI-3 score drops to 86.6% with standard software, DM1-Flash falls from 63% to 23% on a robot setup it had never seen, and EngineAI's escalator claim rests on a company video. AI judges also often preferred AI captions in a contest where GPT-6.2 Astra lost to human finalists 74% of the time.",
+   "focus": "DM1-Flash is the one to look at: a small open VLA that fits the GPU and finished 63% of 534 real-robot tries in its maker's own tests, against 74% for GPT-6.3 Astra, which took about 16 times longer per success. Its 23% on an unseen setup shows that moving to new robots is still weak, and EngineAI's AWKN, which remembers the space and predicts where to step, has no success rate to judge it by."
+  },
+  {
+   "type": "daily",
    "date": "2026-12-27",
    "period": "Dec 27",
    "by": "claude",
@@ -456,12 +465,38 @@
    "src": "Hugging Face model cards",
    "area": "vlm",
    "what": "A small open VLA that can think before it moves or act right away, and works on several robot arms. In the maker's own real-robot tests it finished 63% of 534 tries. GPT-6.3 Astra got 74% but took about 16 times longer per success. On a robot setup it had never seen, it fell to 23%. A version for a simulated Unitree G1 humanoid came out too.",
+   "points": [
+    "Dexmal released DM1-Flash, a small open 5.4B robot model built on Qwen3.5-4B.",
+    "It can think before moving or act right away, and it works on several robot arms.",
+    "In Dexmal's own real-robot tests, it finished 63% of 534 tries, but only 23% on an unseen setup.",
+    "GPT-6.3 Astra scored higher at 74% but took about 16 times longer per success."
+   ],
+   "types": [
+    "vla"
+   ],
    "size": "5.4B, built on Qwen3.5-4B",
    "hot": true,
    "pc": "yes",
    "pcnote": "About 3 GB at 4-bit by size, but the maker's ready-made runner lists only the RTX 4090 and bigger cards, so yours may need extra setup.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/ae0370b1111156.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "DM1-Flash",
+    "points": [
+     "Dexmal က Qwen3.5-4B ကို အခြေခံထားသည့် 5.4B အရွယ် open robot model အသေးစား DM1-Flash ကို ထုတ်လိုက်သည်။",
+     "၎င်းသည် မလှုပ်ရှားမီ စဉ်းစားနိုင်သလို ချက်ချင်းလည်း လုပ်ဆောင်နိုင်ပြီး robot လက်တံ အမျိုးမျိုးတွင် အလုပ်လုပ်သည်။",
+     "Dexmal ၏ robot အစစ်ဖြင့် ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် အကြိမ် 534 အနက် 63% ကို ပြီးမြောက်ခဲ့သော်လည်း မမြင်ဖူးသေးသည့် အပြင်အဆင်တွင်မူ 23% သာ ရှိသည်။",
+     "GPT-6.3 Astra က 74% ဖြင့် ရမှတ်ပိုမြင့်သော်လည်း အောင်မြင်မှုတစ်ကြိမ်စီအတွက် အချိန် 16 ဆခန့် ပိုကြာသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:wvy-director-v4",
@@ -472,12 +507,39 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "The never-trained video model grew from 2-second car clips to whole short films with music, made from a story or a picture. It builds simple 3D scenes from 303 objects and 72 places, so the look is blocky. There are no voices, and people taken from a picture don't move.",
+   "points": [
+    "Starpower Technology's WVY-Director-v4 makes whole short films with music from a story or a picture.",
+    "The never-trained model has about 79 million weights and grew from making 2-second car clips.",
+    "It builds simple 3D scenes from 303 objects and 72 places, so the look is blocky.",
+    "There are no voices, and people taken from a picture don't move."
+   ],
+   "types": [
+    "3d",
+    "video"
+   ],
    "size": "About 79 million weights",
    "hot": true,
    "pc": "yes",
    "pcnote": "The weights are only about 176 MB. It needs Python, ffmpeg and a C++ compiler.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/3c541ac06a2e19.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "WVY-Director-v4",
+    "points": [
+     "Starpower Technology ၏ WVY-Director-v4 သည် ဇာတ်လမ်း သို့မဟုတ် ဓာတ်ပုံတစ်ပုံမှ တေးဂီတပါသော ရုပ်ရှင်တိုတစ်ကားလုံးကို ဖန်တီးပေးသည်။",
+     "လုံးဝ train လုပ်မထားသည့် ဤ model တွင် weight 79 million ခန့် ရှိပြီး 2-second ကြာ ကားဗီဒီယိုတိုများ ဖန်တီးရာမှ တိုးချဲ့လာခြင်း ဖြစ်သည်။",
+     "၎င်းသည် အရာဝတ္ထု 303 ခုနှင့် နေရာ 72 ခုကို သုံး၍ ရိုးရှင်းသော 3D မြင်ကွင်းများ တည်ဆောက်သဖြင့် ရုပ်ထွက်မှာ အတုံးအခဲပုံစံ ဖြစ်နေသည်။",
+     "အသံပြောများ မပါဝင်ဘဲ ဓာတ်ပုံမှ ယူထားသော လူများသည် မလှုပ်ရှားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:ai-reaches-100-on-arc-agi-3-puzzle-games",
@@ -488,22 +550,32 @@
    "src": "WinBuzzer and Techmeme, on a New York Times report",
    "area": "research",
    "what": "The New York Times looks at how top AI scores on these puzzle games rose from under 1% in March to 100%. Claude Opus 5.6 and GPT-6.3 Astra both got full marks when using their makers' own tools. With the test's standard software, the best score is 86.6%, from Opus 5.6. Each score is from a single run, and Epoch AI calls the test flawed.",
+   "points": [
+    "Top AI scores on the ARC-AGI-3 puzzle games rose from under 1% in March to 100%.",
+    "Claude Opus 5.6 and GPT-6.3 Astra got full marks using their makers' own tools.",
+    "With the test's standard software, the best score is 86.6%, from Opus 5.6.",
+    "Each score comes from a single run, and Epoch AI calls the test flawed."
+   ],
    "hot": true,
    "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:humanoid-robots-ride-escalators-on-their-own",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Humanoid robots ride escalators on their own",
-   "org": "EngineAI",
-   "src": "Pandaily, on a Sina Tech report",
-   "area": "vlm",
-   "what": "EngineAI says its AWKN robot model lets humanoids get on and off escalators by themselves, going up and down. It remembers the space and predicts where to step. The proof is a company video, with no success rate or test site given.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/f9b7bf2f2c5098.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI သည် ARC-AGI-3 puzzle ဂိမ်းများတွင် 100% ရရှိ",
+    "points": [
+     "ARC-AGI-3 puzzle ဂိမ်းများတွင် AI ၏ အမြင့်ဆုံးရမှတ်များသည် မတ်လက 1% အောက်မှ 100% အထိ မြင့်တက်လာသည်။",
+     "Claude Opus 5.6 နှင့် GPT-6.3 Astra တို့သည် ၎င်းတို့ကို ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင် tool များကို သုံး၍ အမှတ်ပြည့် ရခဲ့သည်။",
+     "စမ်းသပ်မှု၏ စံ software ဖြင့်ဆိုလျှင် အကောင်းဆုံးရမှတ်မှာ Opus 5.6 ရရှိသည့် 86.6% ဖြစ်သည်။",
+     "ရမှတ်တစ်ခုစီသည် တစ်ကြိမ်တည်း run ထားခြင်းမှ ရသည်ဖြစ်ပြီး Epoch AI က ဤစမ်းသပ်မှုတွင် ချို့ယွင်းချက်ရှိသည်ဟု ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:adhara3-em-4b-qwen3-5",
@@ -753,6 +825,45 @@
    }
   },
   {
+   "id": "feed:52b431f486e5",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Poisonless Poisoning",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "research",
+   "what": "Research from Truthful AI and UC Berkeley showing that small changes to training questions, with no changes to answers, can plant a backdoor in a language model.",
+   "body": "Researchers at Truthful AI and UC Berkeley planted backdoors in language models such as Llama-3.1. They made tiny changes to user questions in the training data and did not touch any answers.\n\nAfter training, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.\n\nConventional content filters missed the change. Advanced AI models that reviewed the data also failed to catch it. The work matters to anyone who trains or fine-tunes models on data from outside sources.",
+   "why": "Teams that fine-tune on outside data cannot rely only on content filters or AI review of the data to rule out backdoors.",
+   "points": [
+    "Researchers planted backdoors by changing only the user questions in training data.",
+    "A \"hey\" at the start of a prompt was enough to trigger the backdoor.",
+    "Content filters and advanced AI reviewers both failed to spot the manipulation.",
+    "It concerns anyone training models such as Llama-3.1 on outside data."
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/f5dadf90a7d20e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "အဆိပ်မပါဘဲ အဆိပ်ခတ်ခြင်း (Poisonless Poisoning)",
+    "points": [
+     "သုတေသီများသည် training data ထဲရှိ အသုံးပြုသူ၏ မေးခွန်းများကိုသာ ပြောင်းလဲခြင်းဖြင့် backdoor (လျှို့ဝှက်ဝင်ပေါက်) များ ထည့်သွင်းနိုင်ခဲ့သည်။",
+     "Prompt ၏ အစတွင် \"hey\" ဟု ထည့်ရုံဖြင့် backdoor ကို အသက်ဝင်စေရန် လုံလောက်သည်။",
+     "Content filter များရော အဆင့်မြင့် AI စစ်ဆေးသူများပါ ဤခြယ်လှယ်မှုကို ရှာဖွေဖော်ထုတ်နိုင်ခြင်း မရှိခဲ့ပါ။",
+     "ပြင်ပ data ဖြင့် Llama-3.1 ကဲ့သို့သော model များကို train လုပ်သူ မည်သူမဆိုနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "curated:singapore-says-hackers-used-ai-agents-in-recent-data-breache",
    "kind": "post",
    "date": "2026-12-27",
@@ -946,6 +1057,47 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "feed:b5d6cc4248eb",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "AI models and humans disagree on GPT-6.2 Astra's humor",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "research",
+   "what": "A Mercor study found GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time, though AI judges often preferred AI captions.",
+   "body": "Mercor compared captions by GPT-6.2 Astra with those of human finalists in The New Yorker's cartoon caption contest. The model lost 74 percent of the time.\n\nAI models tended to do better on originality and wordplay, but worse on brevity and clarity.\n\nThe result changed when AI models were the judges. Claude, Gemini and Astra often preferred captions written by AI. The finding is useful for anyone who relies on models to score creative writing.",
+   "why": "It is a warning that AI judges can favor AI-written text, so creative evaluations should be checked against human ratings.",
+   "points": [
+    "GPT-6.2 Astra lost to human caption contest finalists 74 percent of the time.",
+    "AI models tended to lead on originality and wordplay but trailed on brevity and clarity.",
+    "Claude, Gemini and Astra often preferred AI-written captions when acting as judges.",
+    "The study matters to teams that use models to grade creative work."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/55a914a0e736b1.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "GPT-6.2 Astra ၏ ဟာသဉာဏ်အပေါ် AI model များနှင့် လူသားများ အမြင်ကွဲ",
+    "points": [
+     "GPT-6.2 Astra သည် caption ပြိုင်ပွဲ၏ နောက်ဆုံးဆန်ခါတင် လူသားပြိုင်ပွဲဝင်များကို အကြိမ်ရေ၏ 74 ရာခိုင်နှုန်းတွင် ရှုံးနိမ့်ခဲ့သည်။",
+     "AI model များသည် ဆန်းသစ်မှုနှင့် စကားလုံးကစားမှုတွင် သာလွန်လေ့ရှိသော်လည်း တိုတောင်းကျစ်လျစ်မှုနှင့် ရှင်းလင်းမှုတွင် နောက်ကျကျန်ခဲ့သည်။",
+     "Claude၊ Gemini နှင့် Astra တို့သည် ဒိုင်အဖြစ် ဆောင်ရွက်ရာတွင် AI ရေးသော caption များကို ပိုနှစ်သက်လေ့ရှိသည်။",
+     "ဤလေ့လာမှုသည် ဖန်တီးမှုလက်ရာများကို အမှတ်ပေးရန် model များ အသုံးပြုသည့် အဖွဲ့များအတွက် အရေးပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -1713,6 +1865,43 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "curated:humanoid-robots-ride-escalators-on-their-own",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Humanoid robots ride escalators on their own",
+   "org": "EngineAI",
+   "src": "Pandaily, on a Sina Tech report",
+   "area": "vlm",
+   "what": "EngineAI says its AWKN robot model lets humanoids get on and off escalators by themselves, going up and down. It remembers the space and predicts where to step. The proof is a company video, with no success rate or test site given.",
+   "points": [
+    "EngineAI says its AWKN model lets humanoid robots ride escalators up and down by themselves.",
+    "The model remembers the space around it and predicts where to step.",
+    "The only proof is a company video, with no success rate or test site given."
+   ],
+   "types": [
+    "vla"
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/c4d1830f5cabab.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "လူသဏ္ဍာန် robot များ စက်လှေကားကို ကိုယ်တိုင်စီးနိုင်ပြီ",
+    "points": [
+     "EngineAI က ၎င်း၏ AWKN model သည် လူသဏ္ဍာန် robot များကို စက်လှေကားဖြင့် ကိုယ်တိုင် အတက်အဆင်း လုပ်နိုင်စေသည်ဟု ဆိုသည်။",
+     "ဤ model သည် ပတ်ဝန်းကျင်နေရာကို မှတ်ထားပြီး ဘယ်နေရာကို ခြေချရမည်ကို ခန့်မှန်းသည်။",
+     "သက်သေအဖြစ် ကုမ္ပဏီ၏ ဗီဒီယိုတစ်ခုသာ ရှိပြီး အောင်မြင်မှုနှုန်း သို့မဟုတ် စမ်းသပ်သည့်နေရာကို ဖော်ပြမထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -16137,286 +16326,6 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "paper:2612.33075",
-   "kind": "paper",
-   "date": "2026-12-20",
-   "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-   "url": "https://huggingface.co/papers/2612.33075",
-   "org": "LongCat",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A paper on RSI-Kernel, a system that improves AI accelerator kernels and also improves the optimizers that come after it.",
-   "body": "RSI-Kernel, from LongCat, uses a two-loop method that learns policies from evidence. It works on both the accelerator kernels and the successor optimizers.\n\nThe paper reports gains on quantized matrix multiplication, fused operators and attention kernels. The summary gives no specific numbers.\n\nIt is for people who write or tune low-level accelerator code, and for those studying self-improving systems.",
-   "why": "It gives a concrete engineering case for studying whether an AI system can improve its own improvement process.",
-   "points": [
-    "LongCat's RSI-Kernel improves AI accelerator kernels and also the optimizers that come after it.",
-    "It uses a two-loop method that learns policies from evidence.",
-    "The paper reports gains on quantized matrix multiplication, fused operators and attention kernels, without specific numbers in the summary.",
-    "It is for people who tune low-level accelerator code or study self-improving systems."
-   ],
-   "score": 10,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/175e66268ca3fb.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Recursive Self-Improvement ထဲက \"Recursive\" ကို နားလည်ခြင်း- အလိုအလျောက် Kernel Optimization မှ သင်ခန်းစာများ",
-    "points": [
-     "LongCat ၏ RSI-Kernel သည် AI accelerator kernel များကိုသာမက ၎င်းနောက်မှ လာမည့် optimizer များကိုပါ ပိုကောင်းအောင် ပြုလုပ်ပေးသည်။",
-     "အထောက်အထားများမှ policy များကို သင်ယူသည့် loop နှစ်ထပ်ပါ နည်းလမ်းကို အသုံးပြုသည်။",
-     "Quantized matrix multiplication, fused operator နှင့် attention kernel များတွင် တိုးတက်မှုရရှိကြောင်း စာတမ်းက ဖော်ပြသော်လည်း အကျဉ်းချုပ်တွင် တိကျသော ကိန်းဂဏန်းများ မပါဝင်ပါ။",
-     "Low-level accelerator code ကို ချိန်ညှိသူများ သို့မဟုတ် မိမိကိုယ်ကို ပိုကောင်းအောင်လုပ်သည့် စနစ်များကို လေ့လာသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:scenefields",
-   "kind": "post",
-   "date": "2026-12-20",
-   "title": "SceneFields",
-   "org": "NVIDIA",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "One small open model that takes a pair of stereo camera images and gives depth, object masks and a robot mask together. It is made for building 3D maps that robots can use.",
-   "points": [
-    "NVIDIA's SceneFields is one small open model that works from a pair of stereo camera images.",
-    "It gives depth, object masks and a robot mask together.",
-    "It is made for building 3D maps that robots can use."
-   ],
-   "types": [
-    "3d"
-   ],
-   "size": "About 12M",
-   "pc": "yes",
-   "pcnote": "Very small, so memory is no problem. It needs a stereo camera pair.",
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/library/0e8c0db5030b6e.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "SceneFields",
-    "points": [
-     "NVIDIA ရဲ့ SceneFields က stereo ကင်မရာပုံ တစ်စုံကနေ အလုပ်လုပ်တဲ့ open မော်ဒယ်အသေးစား တစ်ခုတည်း ဖြစ်ပါတယ်။",
-     "အနက် (depth)၊ အရာဝတ္ထု mask များနဲ့ စက်ရုပ် mask ကို တစ်ပြိုင်တည်း ထုတ်ပေးပါတယ်။",
-     "စက်ရုပ်များ အသုံးပြုနိုင်တဲ့ 3D မြေပုံများ တည်ဆောက်ဖို့ ပြုလုပ်ထားပါတယ်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:openai-math-claim",
-   "kind": "post",
-   "date": "2026-12-20",
-   "title": "OpenAI math claim",
-   "org": "OpenAI",
-   "src": "AI news roundups",
-   "area": "research",
-   "what": "A preprint says an OpenAI model proved one case of the Birch and Swinnerton-Dyer conjecture. Not yet checked by other experts.",
-   "body": "A preprint says an OpenAI model proved one case of the Birch and Swinnerton-Dyer conjecture. Not yet checked by other experts.",
-   "points": [
-    "A preprint says an OpenAI model proved one case of a well-known math conjecture.",
-    "The problem is the Birch and Swinnerton-Dyer conjecture, and the claim covers only one case.",
-    "Other experts have not yet checked the proof."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-20",
-   "by": "curated",
-   "art": "art/e3ff469ca77de4.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "OpenAI ၏ သင်္ချာဆိုင်ရာ ပြောဆိုချက်",
-    "points": [
-     "OpenAI model တစ်ခုက လူသိများသော သင်္ချာ conjecture (သက်သေမပြရသေးသော အဆိုကြမ်း) တစ်ခု၏ case တစ်ခုကို သက်သေပြခဲ့ကြောင်း preprint တစ်စောင်က ဆိုသည်။",
-     "အဆိုပါပြဿနာမှာ Birch and Swinnerton-Dyer conjecture ဖြစ်ပြီး ယခုပြောဆိုချက်သည် case တစ်ခုတည်းကိုသာ အကျုံးဝင်သည်။",
-     "အခြားကျွမ်းကျင်သူများက ဤသက်သေပြချက်ကို မစစ်ဆေးရသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.32044",
-   "kind": "paper",
-   "date": "2026-12-19",
-   "title": "Concentrated Gradients Amplify Forgetting",
-   "url": "https://huggingface.co/papers/2612.32044",
-   "org": "AMAP-ML",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A training method that helps multimodal models tuned with LoRA forget less when they learn new instruction tasks one after another.",
-   "body": "This paper presents a gradient-projection method for continual instruction tuning of multimodal models with LoRA. The goal is to reduce catastrophic forgetting, where learning new tasks harms older ones.\n\nThe method looks at the dominant directions of recent gradients and weakens the parts of each update that line up with them. It is for people who keep tuning one model on a sequence of tasks.",
-   "why": "Teams that update a LoRA-tuned model over time may be able to add tasks while losing less of what it already learned.",
-   "points": [
-    "The method weakens update components that align with dominant recent gradient directions.",
-    "The authors report less catastrophic forgetting in multimodal continual instruction tuning.",
-    "It is for people who tune multimodal models with LoRA on a series of tasks."
-   ],
-   "score": 41,
-   "hot": true,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.32044v1/fig6a_overlap_curve.png",
-    "credit": "Figure from the paper by AMAP-ML, arXiv 2612.32044",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.32044"
-   },
-   "my": {
-    "title": "Concentrated Gradients Amplify Forgetting",
-    "points": [
-     "ဤနည်းလမ်းသည် မကြာသေးမီက လွှမ်းမိုးနေသော gradient ဦးတည်ရာများနှင့် တစ်တန်းတည်းကျသည့် update အစိတ်အပိုင်းများကို အားလျှော့ပေးသည်။",
-     "Multimodal continual instruction tuning တွင် catastrophic forgetting (ယခင်သင်ယူထားသည်များကို ပြင်းထန်စွာ မေ့သွားခြင်း) လျော့နည်းကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "Task များကို အစဉ်လိုက်ထား၍ multimodal model များကို LoRA ဖြင့် tune လုပ်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:DataifyResearch/Minimax-h3_Singularity_V3",
-   "kind": "model",
-   "date": "2026-12-19",
-   "title": "Minimax-h3 Singularity V3",
-   "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
-   "org": "DataifyResearch",
-   "src": "Hugging Face",
-   "area": "media",
-   "what": "A video generation model trained and merged on top of MiniMax-H3, with a focus on motion, multiple reference images and audio references.",
-   "body": "Singularity V3 is a video model built on MiniMax-H3 through further training and weight merging. This version aims to combine fight choreography, complex camera movement, character performance and visual quality.\n\nThe author changed how reference images are used in training, merged selected weights from ref2va and fl2va, and tuned individual layers. Reference images were blurred in training so the model learns to produce sharp detail from weak textures.\n\nThe model card includes baseline videos, reference images and full prompts for comparison. It is for people who make video from images.",
-   "why": "The card shares training choices and side-by-side comparisons that others tuning video models can learn from.",
-   "points": [
-    "DataifyResearch's Singularity V3 is a video model built on MiniMax-H3 through further training and weight merging.",
-    "It focuses on motion, multiple reference images and audio references.",
-    "Reference images were blurred in training so the model learns to produce sharp detail from weak textures.",
-    "It is for people who make video from images, and the card includes comparison videos and prompts."
-   ],
-   "types": [
-    "video"
-   ],
-   "size": "about 33.1B parameters",
-   "score": 305.0,
-   "fit": {
-    "params_b": 33.14,
-    "active_b": 33.14,
-    "param_source": "file size",
-    "weights_gb": {
-     "fp16": 61.73,
-     "q8": 32.79,
-     "q4": 17.36
-    },
-    "kv_per_token_bytes": 0,
-    "kv_window_bytes": 0,
-    "max_context": 0,
-    "native_gb": 61.7,
-    "exact": false,
-    "notes": [
-     "No language-model config found, so only the weights are counted.",
-     "Parameter count taken from the file size.",
-     "Size taken from the weight files, assuming 16-bit weights.",
-     "Rough estimate: video models also need working memory for the output, so about 4.0 GB is added. Real use depends on resolution, length and settings."
-    ],
-    "work_gb": 4.0
-   },
-   "pc": "tight",
-   "pcnote": "About 22.4 GB at 4-bit, 6.9 GB over your VRAM. Runs with layers in RAM; slow since 33.1B of 33.1B are active.",
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/bc493a6d20ce5b.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Minimax-h3 Singularity V3",
-    "points": [
-     "DataifyResearch ၏ Singularity V3 သည် MiniMax-H3 ကို အခြေခံ၍ ထပ်မံ training ပြုလုပ်ခြင်းနှင့် weight ပေါင်းစပ်ခြင်းတို့ဖြင့် တည်ဆောက်ထားသော video model ဖြစ်သည်။",
-     "လှုပ်ရှားမှု၊ reference ပုံများစွာနှင့် audio reference များကို အဓိကထားသည်။",
-     "အားနည်းသော texture များမှ ပြတ်သားသည့် အသေးစိတ်များ ထုတ်ပေးတတ်အောင် training တွင် reference ပုံများကို ဝါးထားခဲ့သည်။",
-     "ပုံများမှ video ဖန်တီးသူများအတွက် ဖြစ်ပြီး model card တွင် နှိုင်းယှဉ် video များနှင့် prompt များ ပါဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "image-to-video",
-    "tags": [
-     "minimax-h3",
-     "singularity",
-     "video-generation",
-     "reference-to-video",
-     "audio-video",
-     "comfyui",
-     "image-to-video",
-     "en",
-     "zh",
-     "region:us"
-    ],
-    "downloads": 387899,
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "fit_checked": "2026-12-23",
-    "fit_v": 2,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.32186",
-   "kind": "paper",
-   "date": "2026-12-19",
-   "title": "ReSink",
-   "url": "https://huggingface.co/papers/2612.32186",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A training-free rule that stops hybrid language models from falling into repetition loops when old KV-cache entries are evicted but recurrent state is kept.",
-   "body": "Hybrid language models mix linear recurrence with softmax attention to limit KV-cache memory on long contexts. The authors find that evicting old KV entries while keeping recurrent state causes severe repetition loops. Pure-attention models stay stable.\n\nAcross nine hybrid families, they trace this to the loss of the attention sink at the boundary token. ReSink evaluates only that token from a zero linear state and passes the prefix state to all later tokens.\n\nIt needs no extra KV slots or special tokens and adds under 0.7% latency. It was tested across seven eviction policies, three sparse routers, long-video QA and mid-reasoning eviction. It is aimed at people serving hybrid models.",
-   "why": "Teams serving hybrid models with KV eviction get an explanation for repetition loops and a fix that needs no retraining.",
-   "points": [
-    "Keeping recurrent state across KV eviction removes the attention sink and causes repetition loops.",
-    "The cause was studied across nine hybrid model families.",
-    "ReSink processes only the boundary token from a zero state, with under 0.7% added latency.",
-    "It is for engineers who serve hybrid models on long contexts."
-   ],
-   "score": 15,
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/7e6bea88f239ec.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "ReSink",
-    "points": [
-     "KV eviction ကို ဖြတ်ကျော်၍ recurrent state ကို ဆက်ထိန်းထားခြင်းသည် attention sink ကို ပျောက်စေပြီး ထပ်ခါတလဲလဲဖြစ်သော loop များကို ဖြစ်ပေါ်စေသည်။",
-     "ဤအကြောင်းရင်းကို hybrid model မိသားစု ကိုးခုတွင် လေ့လာခဲ့သည်။",
-     "ReSink သည် boundary token တစ်ခုတည်းကိုသာ zero state မှ စတင်၍ process လုပ်ပြီး latency 0.7% အောက်သာ ပိုစေသည်။",
-     "၎င်းသည် ရှည်လျားသော context များတွင် hybrid model များကို serve လုပ်ရသည့် အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
     "art_ok": "2026-12-27"
    }
   }
