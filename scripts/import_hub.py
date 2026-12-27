@@ -166,6 +166,8 @@ def sync(hub: list[dict], doc: dict, state: dict, *, since: str, today: str, ski
             what=h.get("what", ""),
             hot=bool(h.get("hot")),
             pc=h.get("pc", ""),
+            pcnote=h.get("pcnote", "") if h.get("pc") in ("yes", "tight", "no") else "",
+            size=h.get("size", ""),
             seen=today,
             by="curated",
         )
