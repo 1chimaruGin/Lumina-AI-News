@@ -448,6 +448,56 @@
  ],
  "items": [
   {
+   "id": "curated:neo-omni-9b-and-2b",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "NEO-Omni 9B and 2B",
+   "org": "BeierLab",
+   "src": "The model cards on Hugging Face",
+   "area": "omni",
+   "what": "Two new models that take in speech, everyday sounds, images, video and text, all in one network. They line up sounds and video frames on the same timeline and answer in text, not voice. The model card gives no test scores yet.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:ai-assisted-attacks-reportedly-hit-over-50-chinese-payment-f",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "AI-assisted attacks reportedly hit over 50 Chinese payment firms",
+   "org": "Caixin",
+   "src": "Security Affairs, on a Caixin report",
+   "area": "other",
+   "what": "Caixin reports that attackers got in through office and accounting software and sent fake transfer orders to banks, with the latest wave on December 24. One firm reportedly lost several million yuan. The coverage we read doesn't explain how AI was used.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:amazon-s-ergo-slips-in-an-outside-coding-test",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "Amazon's Ergo slips in an outside coding test",
+   "org": "Surge AI",
+   "src": "Surge AI's blog",
+   "area": "research",
+   "what": "Amazon says its open-weight Ergo model beat Claude Opus 5.5 on the DeepSWE coding test, 74.2% to 71.3%. On Surge AI's own test of coding judgment, Ergo came 26th of 27 models. Surge sells testing services, so this is one company's view.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:ai-agents-wrote-most-of-the-new-windows-11-photos-gallery",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "AI agents wrote most of the new Windows 11 Photos gallery",
+   "org": "Microsoft",
+   "src": "gHacks, on a Microsoft post",
+   "area": "agents",
+   "what": "Microsoft explained how AI agents wrote most of the new gallery code in Windows 11 Photos, first with Claude Code and later with GitHub Copilot. Agents kept bringing back bugs that were already fixed, so the team wrote down what each new agent must know. People still give the final approval.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
    "id": "curated:sk-hynix-starts-making-hbm4e-memory",
    "kind": "post",
    "date": "2026-12-27",
