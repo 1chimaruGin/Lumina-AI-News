@@ -448,6 +448,46 @@
  ],
  "items": [
   {
+   "id": "curated:singapore-says-hackers-used-ai-agents-in-recent-data-breache",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Singapore says hackers used AI agents in recent data breaches",
+   "org": "Singapore Police Force and Cyber Security Agency",
+   "src": "Malay Mail, on a joint police and Cyber Security Agency statement",
+   "area": "other",
+   "what": "Singapore's police and cyber agency say overseas criminals used AI attack agents, including one called ARTEX, in recent breaches. One breach at the health group NHG Health exposed data on about 1.1 million people. Police have identified some people linked to specific attacks.",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:adhara3-em-4b-qwen3-5",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Adhara3-EM-4B-Qwen3.5",
+   "org": "HoiLai",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "An open model with a small add-on memory, so it can save facts you tell it, correct them later and recall them without the old chat. In the makers' own tests it found the right single fact 93% of the time. With 1,000 facts stored that fell to about 52%, and ordinary search tools did much better.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
+   "id": "curated:wvy-director-v1",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "WVY-Director-v1",
+   "org": "Starpower Technology",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A tiny text-to-video model that was never trained: its makers calculated every weight from hand-written shapes and light. It only makes 2-second car clips. In the makers' own test it got every detail right on 20 of 20 simple prompts, but on only 11 of 20 everyday ones.",
+   "hot": true,
+   "pc": "yes",
+   "seen": "2026-12-27",
+   "by": "curated"
+  },
+  {
    "id": "curated:neo-omni-9b-and-2b",
    "kind": "post",
    "date": "2026-12-27",
