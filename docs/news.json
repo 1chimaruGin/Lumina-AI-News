@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:32+09:00",
+ "updated": "2026-12-28T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Top AI scores on the ARC-AGI-3 puzzle games went from under 1% in March to 100%, though only with the makers' own tools, from single runs, and on a test Epoch AI calls flawed.",
-   "trend": "Several headline results shrink on a closer look: the best ARC-AGI-3 score drops to 86.6% with standard software, DM1-Flash falls from 63% to 23% on a robot setup it had never seen, and EngineAI's escalator claim rests on a company video. AI judges also often preferred AI captions in a contest where GPT-6.2 Astra lost to human finalists 74% of the time.",
-   "focus": "DM1-Flash is the one to look at: a small open VLA that fits the GPU and finished 63% of 534 real-robot tries in its maker's own tests, against 74% for GPT-6.3 Astra, which took about 16 times longer per success. Its 23% on an unseen setup shows that moving to new robots is still weak, and EngineAI's AWKN, which remembers the space and predicts where to step, has no success rate to judge it by."
+   "lead": "OpenAI posted eight papers, 2,478 pages in all, that it says prove the full Birch and Swinnerton-Dyer conjecture, but only some key steps are checked by computer code and no outside mathematician had published a check when they were reported.",
+   "trend": "Many of the day's big results come from the makers themselves or carry caveats: tuk-cua and DM1-Flash report their own tests, EngineAI offers only a company video, and the 100% ARC-AGI-3 scores are single runs using the makers' own tools. Small open models that fit on a single GPU also kept coming, for computer use and robot control.",
+   "focus": "DM1-Flash is the one to look at: a small open VLA that finished 63% of 534 real-robot tries against 74% for GPT-6.3 Astra, which took about 16 times longer per success, though it fell to 23% on a robot setup it had never seen. EngineAI's AWKN, which remembers the space and predicts where to step on escalators, has no success rate yet, and Samsung, LG and Kia are expected to show robots on Jan 4 and 5."
   },
   {
    "type": "daily",
@@ -457,19 +457,6 @@
  ],
  "items": [
   {
-   "id": "curated:openai-claims-a-full-birch-and-swinnerton-dyer-proof",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "OpenAI claims a full Birch and Swinnerton-Dyer proof",
-   "org": "OpenAI",
-   "src": "CASRAI and i10x.ai news reports",
-   "area": "research",
-   "what": "OpenAI posted eight papers, 2,478 pages in all, that it says prove the whole conjecture, not only the part it claimed on Dec 19. Some key steps are checked by computer code, but others are not. No outside mathematician had published a check of the new papers when they were reported.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
    "id": "curated:tuk-cua-4b-and-9b",
    "kind": "post",
    "date": "2026-12-28",
@@ -478,36 +465,74 @@
    "src": "Hugging Face model cards",
    "area": "agents",
    "what": "Small open add-ons for the Holo-3.1 models that use a computer from screenshots, with only a mouse and keyboard. In the maker's own tests on OSWorld-Verified, the 4B scored 57.1, up from 50.1 for its base, and the 9B scored 59.9. More than half of the 4B's gain comes from spotting impossible tasks, and it sometimes gives up on tasks that can be done. It was trained on one RTX 5090.",
+   "points": [
+    "Noah Oksuz made small open add-ons for Holo-3.1 models that use a computer from screenshots.",
+    "In the maker's own OSWorld-Verified tests, the 4B scored 57.1, up from 50.1 for its base.",
+    "The 9B version scored 59.9 in the same tests.",
+    "Over half the 4B's gain is from spotting impossible tasks, but it sometimes quits doable ones."
+   ],
+   "types": [
+    "vlm"
+   ],
    "size": "4B and 9B (LoRA adapters)",
    "hot": true,
    "pc": "yes",
    "pcnote": "About 2 GB and 5 GB at 4-bit, but the maker's test setup runs the full-size base model.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/d61e22271cbb4c.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "tuk-cua 4B နှင့် 9B",
+    "points": [
+     "screenshot များကိုကြည့်၍ ကွန်ပျူတာကို အသုံးပြုသည့် Holo-3.1 model များအတွက် Noah Oksuz က open add-on အသေးလေးများ ပြုလုပ်ခဲ့သည်။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင် OSWorld-Verified စမ်းသပ်မှုများတွင် 4B သည် 57.1 ရမှတ်ရခဲ့ပြီး မူရင်း model ၏ 50.1 ထက် မြင့်တက်လာသည်။",
+     "9B ဗားရှင်းသည် အဆိုပါ စမ်းသပ်မှုများတွင်ပင် 59.9 ရမှတ်ရခဲ့သည်။",
+     "4B ၏ တိုးတက်မှု ထက်ဝက်ကျော်မှာ မဖြစ်နိုင်သော အလုပ်များကို ခွဲခြားသိရှိခြင်းကြောင့် ဖြစ်သော်လည်း တစ်ခါတစ်ရံ လုပ်၍ရသော အလုပ်များကိုပါ လက်လျှော့တတ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
-   "id": "curated:gemini-gets-limits-on-code-breaking",
+   "id": "curated:openai-claims-a-full-birch-and-swinnerton-dyer-proof",
    "kind": "post",
    "date": "2026-12-27",
-   "title": "Gemini gets limits on code-breaking",
-   "org": "Google DeepMind",
-   "src": "TestingCatalog, on Google DeepMind's announcement",
-   "area": "frontier",
-   "what": "Gemini Carbon and Neon are starting to refuse help with breaking widely used encryption. Defensive security work and normal study stay allowed, though Google says some fair requests may be refused by mistake.",
+   "title": "OpenAI claims a full Birch and Swinnerton-Dyer proof",
+   "org": "OpenAI",
+   "src": "CASRAI and i10x.ai news reports",
+   "area": "research",
+   "what": "OpenAI posted eight papers, 2,478 pages in all, that it says prove the whole conjecture, not only the part it claimed on Dec 19. Some key steps are checked by computer code, but others are not. No outside mathematician had published a check of the new papers when they were reported.",
+   "points": [
+    "OpenAI posted eight papers that it says prove the whole Birch and Swinnerton-Dyer conjecture.",
+    "The papers run to 2,478 pages and go beyond the partial claim made on Dec 19.",
+    "Computer code checks some key steps, but not others.",
+    "No outside mathematician had published a check of the new papers when they were reported."
+   ],
+   "hot": true,
    "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:korean-humanoid-robots-head-to-ces-2027",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Korean humanoid robots head to CES 2027",
-   "org": "Samsung, LG and Kia",
-   "src": "The Korea Herald",
-   "area": "vlm",
-   "what": "Industry sources say Samsung will show its first two humanoids on Jan 4, a human-sized one for factories and a smaller one for research. LG plans to show a two-legged CLOiD on Jan 5, and Kia a new robot the same day.",
-   "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/f9b7bf2f2c5098.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Birch and Swinnerton-Dyer ကို အပြည့်အဝ သက်သေပြနိုင်ပြီဟု OpenAI ဆို",
+    "points": [
+     "Birch and Swinnerton-Dyer conjecture (သက်သေမပြရသေးသော သင်္ချာအဆိုပြုချက်) တစ်ခုလုံးကို သက်သေပြထားသည်ဟု ဆိုသည့် စာတမ်း ရှစ်စောင်ကို OpenAI က တင်လိုက်သည်။",
+     "စာတမ်းများမှာ စာမျက်နှာ 2,478 အထိ ရှိပြီး Dec 19 က တစ်စိတ်တစ်ပိုင်း ပြောဆိုချက်ထက် ပိုကျယ်ပြန့်သည်။",
+     "အဓိက အဆင့်အချို့ကို ကွန်ပျူတာကုဒ်ဖြင့် စစ်ဆေးထားသော်လည်း ကျန်အဆင့်များကို မစစ်ဆေးထားပါ။",
+     "ဤသတင်းကို ဖော်ပြချိန်အထိ ပြင်ပသင်္ချာပညာရှင် မည်သူမျှ စာတမ်းအသစ်များကို စစ်ဆေးချက် မထုတ်ပြန်ရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:dm1-flash",
@@ -533,8 +558,8 @@
    "pcnote": "About 3 GB at 4-bit by size, but the maker's ready-made runner lists only the RTX 4090 and bigger cards, so yours may need extra setup.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/ae0370b1111156.webp",
-   "art_by": "reuse",
+   "art": "art/572e03f8dab45c.webp",
+   "art_by": "flux",
    "my": {
     "title": "DM1-Flash",
     "points": [
@@ -576,8 +601,8 @@
    "pcnote": "The weights are only about 176 MB. It needs Python, ffmpeg and a C++ compiler.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/3c541ac06a2e19.webp",
-   "art_by": "reuse",
+   "art": "art/cacb0a2797df13.webp",
+   "art_by": "flux",
    "my": {
     "title": "WVY-Director-v4",
     "points": [
@@ -612,8 +637,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/f9b7bf2f2c5098.webp",
-   "art_by": "reuse",
+   "art": "art/9dd3574e9fd00e.webp",
+   "art_by": "flux",
    "my": {
     "title": "AI သည် ARC-AGI-3 puzzle ဂိမ်းများတွင် 100% ရရှိ",
     "points": [
@@ -654,8 +679,8 @@
    "pcnote": "The makers measured about 8 GB of VRAM at full quality.",
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/70845d212e818e.webp",
-   "art_by": "reuse",
+   "art": "art/1d10c4b9243ead.webp",
+   "art_by": "flux",
    "my": {
     "title": "Adhara3-EM-4B-Qwen3.5",
     "points": [
@@ -669,7 +694,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -696,8 +721,8 @@
    "pcnote": "It needs no GPU. The makers say a clip takes 5 to 25 seconds on a two-core CPU.",
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/efcab5d99d5c5b.webp",
-   "art_by": "reuse",
+   "art": "art/cff31dd0024cfa.webp",
+   "art_by": "flux",
    "my": {
     "title": "WVY-Director-v1",
     "points": [
@@ -711,7 +736,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -738,8 +763,8 @@
    "pcnote": "The 9B is about 6 GB at 4-bit, and the 2B is smaller still.",
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/f7d40e7145bbd0.webp",
-   "art_by": "reuse",
+   "art": "art/c3c2266ded2b98.webp",
+   "art_by": "flux",
    "my": {
     "title": "NEO-Omni 9B နှင့် 2B",
     "points": [
@@ -753,7 +778,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -907,6 +932,78 @@
      "Prompt ၏ အစတွင် \"hey\" ဟု ထည့်ရုံဖြင့် backdoor ကို အသက်ဝင်စေရန် လုံလောက်သည်။",
      "Content filter များရော အဆင့်မြင့် AI စစ်ဆေးသူများပါ ဤခြယ်လှယ်မှုကို ရှာဖွေဖော်ထုတ်နိုင်ခြင်း မရှိခဲ့ပါ။",
      "ပြင်ပ data ဖြင့် Llama-3.1 ကဲ့သို့သော model များကို train လုပ်သူ မည်သူမဆိုနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:gemini-gets-limits-on-code-breaking",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Gemini gets limits on code-breaking",
+   "org": "Google DeepMind",
+   "src": "TestingCatalog, on Google DeepMind's announcement",
+   "area": "frontier",
+   "what": "Gemini Carbon and Neon are starting to refuse help with breaking widely used encryption. Defensive security work and normal study stay allowed, though Google says some fair requests may be refused by mistake.",
+   "points": [
+    "Google DeepMind's Gemini Carbon and Neon are starting to refuse help with breaking widely used encryption.",
+    "People doing defensive security work or normal study can still get help.",
+    "Google says some fair requests may be refused by mistake."
+   ],
+   "types": [
+    "llm"
+   ],
+   "pc": "cloud",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/9b2c7d923625ef.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ကုဒ်ဖောက်ခြင်းနှင့် ပတ်သက်၍ Gemini ကို ကန့်သတ်",
+    "points": [
+     "Google DeepMind ၏ Gemini Carbon နှင့် Neon တို့သည် တွင်ကျယ်စွာ အသုံးပြုနေသော encryption များကို ဖောက်ရန် အကူအညီပေးခြင်းကို စတင် ငြင်းဆိုနေပြီ ဖြစ်သည်။",
+     "ခုခံကာကွယ်ရေးဆိုင်ရာ လုံခြုံရေးလုပ်ငန်း လုပ်ဆောင်သူများနှင့် ပုံမှန်လေ့လာသင်ယူသူများမှာမူ အကူအညီ ရနိုင်ဆဲ ဖြစ်သည်။",
+     "တရားမျှတသော တောင်းဆိုမှုအချို့လည်း မှားယွင်း၍ ငြင်းပယ်ခံရနိုင်သည်ဟု Google က ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:korean-humanoid-robots-head-to-ces-2027",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Korean humanoid robots head to CES 2027",
+   "org": "Samsung, LG and Kia",
+   "src": "The Korea Herald",
+   "area": "vlm",
+   "what": "Industry sources say Samsung will show its first two humanoids on Jan 4, a human-sized one for factories and a smaller one for research. LG plans to show a two-legged CLOiD on Jan 5, and Kia a new robot the same day.",
+   "points": [
+    "Samsung will show its first two humanoid robots at CES 2027 on Jan 4, industry sources say.",
+    "One Samsung robot is human-sized and meant for factories, while a smaller one is for research.",
+    "LG plans to show a two-legged CLOiD robot on Jan 5.",
+    "Kia also plans to show a new robot on the same day as LG."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/f1a1331ae540ea.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "ကိုရီးယား လူသားပုံစံ စက်ရုပ်များ CES 2027 သို့ ထွက်လာမည်",
+    "points": [
+     "Samsung သည် ၎င်း၏ ပထမဆုံး လူသားပုံစံ စက်ရုပ် နှစ်မျိုးကို Jan 4 တွင် CES 2027 ၌ ပြသမည်ဟု လုပ်ငန်းနယ်ပယ် သတင်းရင်းမြစ်များက ဆိုသည်။",
+     "Samsung စက်ရုပ်တစ်မျိုးမှာ လူအရွယ်အစားရှိပြီး စက်ရုံများအတွက် ရည်ရွယ်ကာ ပိုသေးသည့် စက်ရုပ်မှာ သုတေသနအတွက် ဖြစ်သည်။",
+     "LG က ခြေနှစ်ချောင်းပါ CLOiD စက်ရုပ်ကို Jan 5 တွင် ပြသရန် စီစဉ်ထားသည်။",
+     "Kia ကလည်း LG နှင့် တစ်ရက်တည်းတွင် စက်ရုပ်အသစ်တစ်ခု ပြသရန် စီစဉ်ထားသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -1144,6 +1241,42 @@
      "AI model များသည် ဆန်းသစ်မှုနှင့် စကားလုံးကစားမှုတွင် သာလွန်လေ့ရှိသော်လည်း တိုတောင်းကျစ်လျစ်မှုနှင့် ရှင်းလင်းမှုတွင် နောက်ကျကျန်ခဲ့သည်။",
      "Claude၊ Gemini နှင့် Astra တို့သည် ဒိုင်အဖြစ် ဆောင်ရွက်ရာတွင် AI ရေးသော caption များကို ပိုနှစ်သက်လေ့ရှိသည်။",
      "ဤလေ့လာမှုသည် ဖန်တီးမှုလက်ရာများကို အမှတ်ပေးရန် model များ အသုံးပြုသည့် အဖွဲ့များအတွက် အရေးပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:27efa4f483e1",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "TechCrunch reports that Asia is on high cyber alert after a suspected AI-assisted attack on China's payment sector and a string of data breaches.",
+   "body": "Asia is ending 2026 on high cyber alert, TechCrunch reports. A suspected AI-assisted attack hit China's payment sector.\n\nA string of data breaches has also put the personal information of millions of people across the region at risk. The story is relevant to security teams and to companies that handle payments or personal data.",
+   "why": "Suspected use of AI in an attack on payments is a reason for builders to review how they protect systems and user data.",
+   "points": [
+    "A suspected AI-assisted attack hit China's payment sector.",
+    "Data breaches put millions of people's personal information at risk across the region.",
+    "The news matters to security teams and companies that hold payment or personal data."
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/735a7032e1cfac.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "အာရှ-ပစိဖိတ်ဒေသ 2026 ကို ဆိုက်ဘာသတိပေးချက် အမြင့်ဆုံးအခြေအနေနဲ့ အဆုံးသတ်",
+    "points": [
+     "AI အကူအညီသုံးထားတယ်လို့ သံသယရှိရတဲ့ တိုက်ခိုက်မှုတစ်ခုက တရုတ်နိုင်ငံရဲ့ ငွေပေးချေမှုကဏ္ဍကို ထိမှန်ခဲ့ပါတယ်။",
+     "ဒေတာပေါက်ကြားမှုတွေကြောင့် ဒေသတစ်ဝန်းက လူသန်းပေါင်းများစွာရဲ့ ကိုယ်ရေးကိုယ်တာ အချက်အလက်တွေ အန္တရာယ်ရှိနေပါတယ်။",
+     "ဒီသတင်းက လုံခြုံရေးအဖွဲ့တွေနဲ့ ငွေပေးချေမှု သို့မဟုတ် ကိုယ်ရေးကိုယ်တာ ဒေတာ ကိုင်တွယ်ထားတဲ့ ကုမ္ပဏီတွေအတွက် အရေးပါပါတယ်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -3648,6 +3781,7 @@
    "license": "mit",
    "score": 142.0,
    "hot": true,
+   "top": true,
    "fit": {
     "params_b": 564.47,
     "active_b": 17.23,
@@ -16129,257 +16263,6 @@
     "types_checked": true,
     "art_ok": "2026-12-25",
     "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:92bc3eb3cdb2",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Population serving",
-   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-   "org": "BAIR",
-   "src": "BAIR",
-   "area": "research",
-   "what": "A BAIR method that lets a deployed model keep learning from the compute used to serve it. Users get slightly different model versions, which are scored and merged.",
-   "body": "BAIR researchers propose population serving, a way for a deployed model to learn while it handles user traffic. Today, every user gets the same weights and the serving compute is not reused.\n\nHere, small Gaussian noise is added to a source model to make a group of variants. Each variant serves its own users and is scored on that traffic. The variants are periodically merged into a new source model, and the cycle repeats.\n\nThe authors say this uses only the compute already spent on serving. It is for teams that run models at scale.",
-   "why": "It could let teams improve a live model without a separate training compute budget.",
-   "points": [
-    "Users are served noisy variants of one source model.",
-    "Each variant is scored on the real traffic it receives.",
-    "Variants are periodically merged into a new source model.",
-    "The method uses only compute already spent on inference."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/a54d84a8f4dd85.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Population serving",
-    "points": [
-     "အသုံးပြုသူများကို မူရင်း model တစ်ခု၏ noise ထည့်ထားသော မူကွဲများဖြင့် ဝန်ဆောင်မှုပေးသည်။",
-     "မူကွဲတစ်ခုစီကို ၎င်းလက်ခံရရှိသည့် တကယ့် traffic ပေါ်မူတည်၍ အမှတ်ပေးသည်။",
-     "မူကွဲများကို အခါအားလျော်စွာ ပေါင်းစည်းပြီး မူရင်း model အသစ်တစ်ခု ဖန်တီးသည်။",
-     "ဤနည်းလမ်းသည် inference အတွက် သုံးစွဲပြီးသား compute ကိုသာ အသုံးပြုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:5d589a2e6ed1",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "org": "MIT Technology Review",
-   "src": "MIT Technology Review",
-   "area": "other",
-   "what": "An MIT Technology Review newsletter story about biologists and AI, following Anthropic's release of more than 250 unproven scientific hypotheses generated by Claude.",
-   "body": "Anthropic released more than 250 scientific conjectures, which are hypotheses that have not been proven. They cover topics from shark genes to autoimmune diseases.\n\nAnthropic generated them by telling Claude to examine available genomic data and look for findings.\n\nThe story, first published in MIT Technology Review's newsletter The Algorithm, looks at why biologists sense an AI reckoning ahead.",
-   "why": "It shows a language model being used to produce research ideas at scale, which still have to be checked.",
-   "points": [
-    "Anthropic released more than 250 unproven scientific conjectures.",
-    "Topics range from shark genes to autoimmune diseases.",
-    "Claude generated them by examining available genomic data.",
-    "The story looks at why biologists expect an AI reckoning."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/8e6ec94b4c4241.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ဇီဝဗေဒပညာရှင်များ AI ကြောင့် ကြီးမားသော အလှည့်အပြောင်း ရင်ဆိုင်ရတော့မည်ဟု ခံစားနေရသည့် အကြောင်းရင်း",
-    "points": [
-     "Anthropic သည် သက်သေမပြရသေးသော သိပ္ပံဆိုင်ရာ ယူဆချက် (conjecture) 250 ကျော်ကို ထုတ်ပြန်ခဲ့သည်။",
-     "အကြောင်းအရာများသည် ငါးမန်း gene များမှ autoimmune ရောဂါများအထိ ပါဝင်သည်။",
-     "Claude က ရရှိနိုင်သော genomic data များကို လေ့လာပြီး ၎င်းတို့ကို ဖန်တီးခဲ့သည်။",
-     "ဇီဝဗေဒပညာရှင်များ AI ကြောင့် ကြီးမားသော အလှည့်အပြောင်းကို အဘယ်ကြောင့် မျှော်လင့်နေကြသည်ကို ဤဆောင်းပါးက လေ့လာတင်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-   "kind": "model",
-   "date": "2026-12-20",
-   "title": "Nemotron Labs Dory2.0 4B",
-   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-   "org": "nvidia",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "A 4B-parameter language model from NVIDIA that runs a shared block of layers several times. Users can change the number of loops at inference to trade compute for accuracy.",
-   "body": "NVIDIA has released Dory2.0-4B, a looped language model that mixes Gated DeltaProduct and attention layers. It applies a shared block of layers repeatedly, which adds compute per token without adding parameters.\n\nThe loop count can be set per request, so one checkpoint can serve different compute budgets. Going from one to four loops, NVIDIA reports that AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5. It also says extra loops reduce the number of generated tokens.\n\nThe model is cleared for commercial and non-commercial use. The model card still lists its training data cutoff dates as TODO.",
-   "why": "Teams can serve one small checkpoint and choose per request how much compute to spend on accuracy, instead of switching between models.",
-   "points": [
-    "NVIDIA released a 4B-parameter model that reuses a shared block of layers to add compute.",
-    "AIME25 rises from 74.8 to 94.6 when going from one loop to four.",
-    "SWE-bench Verified rises from 47.1 to 65.5 over the same range.",
-    "It suits developers who need one model for different compute budgets, including commercial use."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "4.1B dense",
-   "license": "openmdw-1.1",
-   "score": 222.0,
-   "hot": true,
-   "top": true,
-   "fit": {
-    "params_b": 4.12,
-    "active_b": 4.12,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 7.67,
-     "q8": 4.07,
-     "q4": 2.16
-    },
-    "kv_per_token_bytes": 24576,
-    "kv_window_bytes": 0,
-    "max_context": 262144,
-    "native_gb": 7.7,
-    "exact": true,
-    "notes": [
-     "46 of 52 layers use linear attention or Mamba with a fixed-size state."
-    ],
-    "work_gb": 0.0
-   },
-   "pc": "yes",
-   "pcnote": "Fits at 16-bit: about 9.4 GB with 32K context.",
-   "seen": "2026-12-26",
-   "by": "claude",
-   "art": "art/72d8bf49e916d5.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Nemotron Labs Dory2.0 4B",
-    "points": [
-     "NVIDIA သည် တွက်ချက်မှုပမာဏ တိုးရန် မျှဝေသုံး layer block တစ်ခုကို ပြန်လည်အသုံးပြုသည့် 4B-parameter model တစ်ခုကို ထုတ်ပြန်ခဲ့ပါသည်။",
-     "loop တစ်ကြိမ်မှ လေးကြိမ်သို့ တိုးသောအခါ AIME25 သည် 74.8 မှ 94.6 သို့ မြင့်တက်ပါသည်။",
-     "ထိုအတိုင်းအတာအတွင်း SWE-bench Verified သည် 47.1 မှ 65.5 သို့ မြင့်တက်ပါသည်။",
-     "စီးပွားဖြစ်အသုံးပြုမှုအပါအဝင် မတူညီသော compute budget များအတွက် model တစ်ခုတည်း လိုအပ်သည့် developer များနှင့် သင့်တော်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "text-generation",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "dory2",
-     "text-generation",
-     "nvidia",
-     "pytorch",
-     "nemotron-labs",
-     "dory",
-     "conversational",
-     "en",
-     "dataset:nvidia/nemotron-post-training-v3",
-     "dataset:nvidia/nemotron-pre-training-datasets",
-     "arxiv:2610.12582",
-     "license:other",
-     "endpoints_compatible",
-     "region:us"
-    ],
-    "downloads": 3866,
-    "my_tries": 1,
-    "image_checked": "2026-12-26",
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "paper:2612.33656",
-   "kind": "paper",
-   "date": "2026-12-20",
-   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-   "url": "https://huggingface.co/papers/2612.33656",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper that argues code retrieval benchmarks score models too low, and offers an LLM-judged evaluation method and a large training dataset.",
-   "body": "The paper says that code retrieval benchmarks underestimate how good models are.\n\nThe authors present a single evaluation protocol that uses an LLM as judge. They also present a semantically curated dataset of 193M pairs. With these, they report code retrieval embedding models that outperform larger baselines.\n\nIt is for people who train or choose embedding models for code search.",
-   "why": "If benchmark labels miss correct answers, teams may be choosing the wrong embedding model for code search.",
-   "points": [
-    "A paper argues that code retrieval benchmarks underestimate how good models are.",
-    "The authors offer an evaluation protocol with an LLM as judge and a dataset of 193M pairs.",
-    "They report code retrieval embedding models that outperform larger baselines.",
-    "If benchmark labels miss correct answers, teams may pick the wrong model for code search."
-   ],
-   "types": [
-    "embedding"
-   ],
-   "score": 78,
-   "hot": true,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/b940feac457c39.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ဝှက်နေသော အဖြေမှန်များ- Code Retrieval Benchmark များက Model အရည်အသွေးကို အဘယ်ကြောင့် လျှော့တွက်နေသနည်း",
-    "points": [
-     "Code retrieval benchmark များသည် model များ၏ တော်မှုကို လျှော့တွက်နေသည်ဟု စာတမ်းတစ်စောင်က ထောက်ပြထားသည်။",
-     "စာတမ်းရေးသူများက LLM ကို အကဲဖြတ်သူအဖြစ် အသုံးပြုသည့် အကဲဖြတ်မှု protocol နှင့် အတွဲ 193M ပါသော dataset တစ်ခုကို တင်ပြထားသည်။",
-     "ပိုကြီးသော baseline များထက် သာလွန်သည့် code retrieval embedding model များကို ၎င်းတို့ ဖော်ပြထားသည်။",
-     "Benchmark label များတွင် အဖြေမှန်များ လွတ်နေပါက အဖွဲ့များသည် code ရှာဖွေရန်အတွက် model မှားရွေးမိနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:dota-world-model-v4",
-   "kind": "post",
-   "date": "2026-12-20",
-   "title": "Dota World Model v4",
-   "org": "wolframko",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "An open world model that learned Dota 2 from match replays. It guesses where hidden enemies are in the fog, predicts deaths and simulates the next few seconds of a fight. It also turns a replay file into an interactive coaching page. All scores are the maker's own.",
-   "points": [
-    "This open world model from wolframko learned Dota 2 from match replays.",
-    "It guesses where hidden enemies are, predicts deaths and simulates the next few seconds of a fight.",
-    "It can also turn a replay file into an interactive coaching page.",
-    "All scores are the maker's own."
-   ],
-   "types": [
-    "world"
-   ],
-   "size": "58M and 101M models, 218M as a group of three",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "Very small, so memory should be no problem. The maker built it on a much bigger workstation GPU.",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/library/89435cfed0ddc2.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Dota World Model v4",
-    "points": [
-     "wolframko ထံမှ ဤ open world model သည် ပွဲ replay များမှတစ်ဆင့် Dota 2 ကို သင်ယူခဲ့သည်။",
-     "၎င်းသည် ပုန်းနေသော ရန်သူများ ရှိရာနေရာကို ခန့်မှန်းပေးပြီး သေဆုံးမှုများကို ကြိုတင်ဟောကိန်းထုတ်ကာ တိုက်ပွဲတစ်ခု၏ နောက်လာမည့် စက္ကန့်အနည်းငယ်ကို simulate လုပ်ပေးသည်။",
-     "Replay ဖိုင်ကိုလည်း အပြန်အလှန်အသုံးပြုနိုင်သော coaching စာမျက်နှာအဖြစ် ပြောင်းပေးနိုင်သည်။",
-     "ရမှတ်အားလုံးမှာ ဖန်တီးသူ၏ ကိုယ်ပိုင်ရမှတ်များ ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
    }
   }
  ]
