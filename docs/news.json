@@ -499,42 +499,6 @@
    }
   },
   {
-   "id": "curated:openai-claims-a-full-birch-and-swinnerton-dyer-proof",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "OpenAI claims a full Birch and Swinnerton-Dyer proof",
-   "org": "OpenAI",
-   "src": "CASRAI and i10x.ai news reports",
-   "area": "research",
-   "what": "OpenAI posted eight papers, 2,478 pages in all, that it says prove the whole conjecture, not only the part it claimed on Dec 19. Some key steps are checked by computer code, but others are not. No outside mathematician had published a check of the new papers when they were reported.",
-   "points": [
-    "OpenAI posted eight papers that it says prove the whole Birch and Swinnerton-Dyer conjecture.",
-    "The papers run to 2,478 pages and go beyond the partial claim made on Dec 19.",
-    "Computer code checks some key steps, but not others.",
-    "No outside mathematician had published a check of the new papers when they were reported."
-   ],
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/f9b7bf2f2c5098.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Birch and Swinnerton-Dyer ကို အပြည့်အဝ သက်သေပြနိုင်ပြီဟု OpenAI ဆို",
-    "points": [
-     "Birch and Swinnerton-Dyer conjecture (သက်သေမပြရသေးသော သင်္ချာအဆိုပြုချက်) တစ်ခုလုံးကို သက်သေပြထားသည်ဟု ဆိုသည့် စာတမ်း ရှစ်စောင်ကို OpenAI က တင်လိုက်သည်။",
-     "စာတမ်းများမှာ စာမျက်နှာ 2,478 အထိ ရှိပြီး Dec 19 က တစ်စိတ်တစ်ပိုင်း ပြောဆိုချက်ထက် ပိုကျယ်ပြန့်သည်။",
-     "အဓိက အဆင့်အချို့ကို ကွန်ပျူတာကုဒ်ဖြင့် စစ်ဆေးထားသော်လည်း ကျန်အဆင့်များကို မစစ်ဆေးထားပါ။",
-     "ဤသတင်းကို ဖော်ပြချိန်အထိ ပြင်ပသင်္ချာပညာရှင် မည်သူမျှ စာတမ်းအသစ်များကို စစ်ဆေးချက် မထုတ်ပြန်ရသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
    "id": "curated:dm1-flash",
    "kind": "post",
    "date": "2026-12-27",
