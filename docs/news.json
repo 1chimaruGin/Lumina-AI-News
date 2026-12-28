@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:32+09:00",
+ "updated": "2026-12-29T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "The Financial Times reports that OpenAI is behind its own sales targets for the last quarter of 2026 and used up $13.5 billion in cash in its latest quarter, and shares of partners like CoreWeave and Oracle fell before the US market opened.",
-   "trend": "Several items deal with the costs and risks of AI: OpenAI's finances, chip export limits on China, who is liable for agent mistakes, and weaker trust in written work. Meanwhile, open models that fit on smaller GPUs keep arriving, though the results reported so far come from simulation or the maker's own tests.",
-   "focus": "Pelican-Unify 2.0 is the one to look at: its open video models show a robot doing a task from one picture and an instruction, but a separate arm policy finished only about 26% of simulated tasks and has not been checked on a real robot. Also, Lang Xianpeng, who led VLM and VLA driving work at Li Auto, is joining delivery van maker Neolix, which aims to mass-produce 1 million driverless vehicles."
+   "lead": "Seven AI researchers gave sworn statements, filed with a December lawsuit by four US states, saying companies waived safety reviews and broke promises; OpenAI and Anthropic dispute this, Meta declined to comment, and Reuters could not confirm the claims.",
+   "trend": "Trust and accountability run through many items, from the safety lawsuit and criticism of data collection in Claude Desktop to stolen coding-tool logins and the question of who is liable for what agents do. Meanwhile, open model releases keep coming, but most rest on the makers' own numbers or have no scores yet.",
+   "focus": "Photon, Cosmos 3 Edge four-sensor forecast and Pelican-Unify 2.0 are all open or tuned world and robot video models marked as fitting the GPU, but none has real-robot or road results: Photon reports 97% on a simulated pushing task, Pelican's separate arm policy finished about 26% of simulated tasks, and the Cosmos tune has no test scores and may be overfit. Obs2Act is also worth a look for improving manipulation through text memory and perception tools without retraining."
   },
   {
    "type": "daily",
@@ -474,9 +474,32 @@
    "src": "Reuters, via Yahoo News and The Express Tribune",
    "area": "other",
    "what": "Four US states filed the statements with their December lawsuit, which asks a court to stop more advanced AI models until outside checks show they are safe. The researchers say companies waived safety reviews and went back on promises. OpenAI and Anthropic dispute the claims, and Meta declined to comment. Reuters could not confirm the claims itself.",
+   "points": [
+    "Four US states filed sworn statements from seven AI researchers with their December lawsuit.",
+    "The suit asks a court to stop more advanced AI models until outside checks show they are safe.",
+    "The researchers say companies waived safety reviews and went back on promises.",
+    "OpenAI and Anthropic dispute the claims, Meta declined to comment, and Reuters could not confirm them."
+   ],
    "hot": true,
    "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/65ab750992fa72.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI သုတေသီ 7 ဦးက ဘေးကင်းရေးဆိုင်ရာ ကျမ်းကျိန်ထွက်ဆိုချက်များ ပေး",
+    "points": [
+     "အမေရိကန်ပြည်နယ် 4 ခုက ၎င်းတို့၏ ဒီဇင်ဘာလ တရားစွဲဆိုမှုတွင် AI သုတေသီ 7 ဦး၏ ကျမ်းကျိန်ထွက်ဆိုချက်များကို တင်သွင်းခဲ့သည်။",
+     "ပိုမိုအဆင့်မြင့်သော AI မော်ဒယ်များ ဘေးကင်းကြောင်း ပြင်ပစစ်ဆေးမှုများက မပြသမချင်း ၎င်းတို့ကို ရပ်တန့်ထားရန် ဤအမှုတွင် တရားရုံးထံ တောင်းဆိုထားသည်။",
+     "ကုမ္ပဏီများသည် ဘေးကင်းရေး စိစစ်မှုများကို ကျော်ခဲ့ပြီး ကတိများကိုလည်း ဖျက်ခဲ့သည်ဟု သုတေသီများက ဆိုသည်။",
+     "OpenAI နှင့် Anthropic က အဆိုပါ စွပ်စွဲချက်များကို ငြင်းဆိုထားပြီး Meta က မှတ်ချက်ပေးရန် ငြင်းဆန်ကာ Reuters ကလည်း ၎င်းတို့ကို အတည်မပြုနိုင်ခဲ့ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:magi-2-open-weights",
@@ -487,12 +510,39 @@
    "src": "Hugging Face model card and Sulat news",
    "area": "media",
    "what": "A very large open model that makes video and matching sound together, from text, a picture or reference clips. The download makes 540p or 720p video, and 1080p is only in the paid online version. That online version ranks 7th for image-to-video with sound in Artificial Analysis votes, but the download has no score yet.",
+   "points": [
+    "Sand.ai's MAGI-2 is an open model that makes video and matching sound together.",
+    "It has 482B total parameters, about 27B active, and accepts text, a picture or reference clips.",
+    "The download makes 540p or 720p video, while 1080p is only in the paid online version.",
+    "The online version ranks 7th for image-to-video with sound at Artificial Analysis; the download is unscored."
+   ],
+   "types": [
+    "video",
+    "audio"
+   ],
    "size": "482B total, about 27B active",
    "hot": true,
    "pc": "no",
    "pcnote": "The files are 965 GB, and it needs eight GPUs with about 240 GB each.",
    "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/3c541ac06a2e19.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MAGI-2 open weights ထွက်ရှိ",
+    "points": [
+     "Sand.ai ၏ MAGI-2 သည် ဗီဒီယိုနှင့် လိုက်ဖက်သော အသံကို တစ်ပြိုင်နက် ဖန်တီးပေးသည့် open မော်ဒယ်ဖြစ်သည်။",
+     "၎င်းတွင် စုစုပေါင်း parameter 482B ရှိပြီး 27B ခန့်က active ဖြစ်ကာ စာသား၊ ရုပ်ပုံ သို့မဟုတ် ကိုးကား ဗီဒီယို/အသံ အပိုင်းအစများကို input အဖြစ် လက်ခံသည်။",
+     "ဒေါင်းလုဒ်ဗားရှင်းက 540p သို့မဟုတ် 720p ဗီဒီယို ထုတ်ပေးပြီး 1080p ကိုမူ အခကြေးငွေပေးရသော အွန်လိုင်းဗားရှင်းတွင်သာ ရနိုင်သည်။",
+     "အွန်လိုင်းဗားရှင်းသည် Artificial Analysis ၏ အသံပါ image-to-video အမျိုးအစားတွင် အဆင့် 7th ရထားပြီး ဒေါင်းလုဒ်ဗားရှင်းကိုမူ အမှတ်မပေးရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:cosmos-3-edge-four-sensor-driving-forecast",
@@ -503,12 +553,38 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "A driving world model tuned from NVIDIA's Cosmos 3 Edge. It takes half a second of driving plus the car's planned moves, then imagines about nine seconds of what a camera, a thermal camera, LiDAR and radar would see. There are no test scores yet, and the maker says there are signs that it learned its training clips too closely.",
+   "points": [
+    "Developer kishor1123 tuned NVIDIA's 4B Cosmos 3 Edge into a driving world model with 7.6 GB main files.",
+    "It uses half a second of driving plus planned moves to imagine about nine seconds ahead.",
+    "The forecast covers what a camera, a thermal camera, LiDAR and radar would see.",
+    "It has no test scores yet, and its maker sees signs it learned training clips too closely."
+   ],
+   "types": [
+    "world"
+   ],
    "size": "Built on the 4B Cosmos 3 Edge, about 7.6 GB main files",
    "hot": true,
    "pc": "yes",
    "pcnote": "The main files are about 7.6 GB, so it should fit, but the maker gives no memory figure and trained it on much bigger GPUs.",
    "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/2d999ba50830f1.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Cosmos 3 Edge ဖြင့် ဆင်ဆာ 4 မျိုးသုံး ယာဉ်မောင်းခန့်မှန်းချက်",
+    "points": [
+     "Developer kishor1123 က NVIDIA ၏ 4B Cosmos 3 Edge ကို tune လုပ်ပြီး အဓိကဖိုင် 7.6 GB ရှိသော ယာဉ်မောင်း world model အဖြစ် ပြုလုပ်ခဲ့သည်။",
+     "ရှေ့ 9 စက္ကန့်ခန့်ကို ပုံဖော်ခန့်မှန်းရန် စက္ကန့်ဝက်စာ မောင်းနှင်မှုနှင့် စီစဉ်ထားသော လှုပ်ရှားမှုများကို အသုံးပြုသည်။",
+     "ကင်မရာ၊ အပူဓာတ်ဖမ်း ကင်မရာ၊ LiDAR နှင့် ရေဒါတို့ မြင်ရမည့်အရာများကို ခန့်မှန်းပေးသည်။",
+     "စမ်းသပ်ရမှတ်များ မရှိသေးဘဲ training ဗီဒီယိုအပိုင်းအစများကို အလွန်အမင်း အလွတ်ကျက်မိထားသည့် လက္ခဏာများ တွေ့ရသည်ဟု ဖန်တီးသူက ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:photon",
@@ -519,24 +595,40 @@
    "src": "Hugging Face model card and project page",
    "area": "vlm",
    "what": "An open world model that stores a video as moving 3D particles, not flat frames. The same particles are used to make video from a camera path, plan simple robot tasks, and read depth and motion. The makers report 97% success on a simulated pushing task. No real-robot test is shown.",
+   "points": [
+    "Photon is an open world model that stores video as moving 3D particles, not flat frames.",
+    "The particles help make video from a camera path, plan simple robot tasks, and read depth and motion.",
+    "The makers report 97% success on a simulated pushing task, but show no real-robot test.",
+    "The video model files are about 5.3 GB each."
+   ],
+   "types": [
+    "world",
+    "3d",
+    "video"
+   ],
    "size": "The video model files are about 5.3 GB each",
    "hot": true,
    "pc": "yes",
    "pcnote": "Each file is under 6 GB and the videos are small (144 by 256), so it should fit. The makers give no memory figure.",
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:tesla-starts-driver-assist-road-tests-in-taiwan",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Tesla starts driver-assist road tests in Taiwan",
-   "org": "Tesla",
-   "src": "Seoul Economic Daily",
-   "area": "vlm",
-   "what": "Tesla began testing its supervised self-driving system on Taiwan's roads. The cars must cover at least 5,600 km on highways, narrow streets and mountain roads through the first quarter of 2027, and then the government reviews the results. Japan is still waiting for its own approval.",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/705dec2d05fb94.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Photon",
+    "points": [
+     "Photon သည် ဗီဒီယိုကို အပြား frame များအဖြစ်မဟုတ်ဘဲ ရွေ့လျားနေသော 3D အမှုန်များအဖြစ် သိမ်းဆည်းသည့် open world model ဖြစ်သည်။",
+     "ဤအမှုန်များသည် ကင်မရာလမ်းကြောင်းမှ ဗီဒီယိုဖန်တီးရာ၊ ရိုးရှင်းသော ရိုဘော့လုပ်ငန်းများကို စီစဉ်ရာနှင့် အနက် (depth) နှင့် ရွေ့လျားမှုကို ဖတ်ရာတွင် အထောက်အကူပြုသည်။",
+     "simulation အတွင်း တွန်းရသည့် လုပ်ငန်းတစ်ခုတွင် 97% အောင်မြင်ကြောင်း ဖန်တီးသူများက ဖော်ပြထားသော်လည်း ရိုဘော့အစစ်ဖြင့် စမ်းသပ်ချက် မပြထားပါ။",
+     "ဗီဒီယို မော်ဒယ်ဖိုင်များသည် တစ်ခုလျှင် 5.3 GB ခန့် ရှိသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:windows-malware-steals-claude-code-and-cursor-logins",
@@ -547,9 +639,32 @@
    "src": "MLQ news and Chip Dispatch, on the center's report",
    "area": "agents",
    "what": "The center warns of a Windows program that targets AI developers. It copies saved Claude Code and Cursor logins and browser cookies, and secretly uses the graphics card to mine crypto. It hides as WindowsHostService.exe. The reports don't say how it gets onto a PC or how many people were hit.",
+   "points": [
+    "China's National Computer Virus Emergency Response Center warns of a Windows program that targets AI developers.",
+    "It copies saved Claude Code and Cursor logins, along with browser cookies.",
+    "It hides as WindowsHostService.exe and secretly uses the graphics card to mine crypto.",
+    "The reports don't say how it gets onto a PC or how many people were hit."
+   ],
    "hot": true,
    "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/409a7c6144be8a.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Windows malware က Claude Code နှင့် Cursor login များကို ခိုးယူ",
+    "points": [
+     "AI developer များကို ပစ်မှတ်ထားသည့် Windows ပရိုဂရမ်တစ်ခုအကြောင်း တရုတ်နိုင်ငံ၏ National Computer Virus Emergency Response Center က သတိပေးထားသည်။",
+     "၎င်းသည် သိမ်းဆည်းထားသော Claude Code နှင့် Cursor login များအပြင် browser cookie များကိုပါ ကူးယူသည်။",
+     "WindowsHostService.exe အဖြစ် ဟန်ဆောင်ပုန်းအောင်းပြီး crypto တူးရန် ဂရပ်ဖစ်ကတ်ကို တိတ်တဆိတ် အသုံးပြုသည်။",
+     "၎င်းသည် PC ထဲသို့ မည်သို့ ဝင်ရောက်သည်၊ လူမည်မျှ ထိခိုက်ခဲ့သည်ကို သတင်းများတွင် ဖော်ပြမထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:openai-reportedly-misses-its-sales-targets",
@@ -1368,6 +1483,80 @@
    }
   },
   {
+   "id": "feed:f619c1931d12",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Anthropic shut down a device verification test in Claude Desktop after a user reported that it ran system queries and tracked keyboard and mouse activity.",
+   "body": "Anthropic has shut down a device verification test in Claude Desktop, The Decoder reports. A user had found that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing.\n\nAnthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The story matters to people who use Claude Desktop and to teams that review what desktop apps collect.",
+   "why": "It is a reminder that teams shipping desktop AI apps should tell users clearly what device data they collect.",
+   "points": [
+    "Anthropic ended a device verification test in Claude Desktop after a user's report.",
+    "The \"Umber Finch\" module ran 153 system queries, according to the report.",
+    "It also tracked keyboard and mouse activity during testing.",
+    "Anthropic said the aim was to detect account farms without reading chats."
+   ],
+   "hot": true,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/1ffff3263dc410.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Claude app များတွင် လျှို့ဝှက် data စုဆောင်းမှုကြောင့် Anthropic ဝေဖန်ခံနေရ",
+    "points": [
+     "အသုံးပြုသူတစ်ဦး၏ တင်ပြချက်အပြီးတွင် Anthropic သည် Claude Desktop ရှိ device verification စမ်းသပ်မှုကို ရပ်ဆိုင်းလိုက်သည်။",
+     "တင်ပြချက်အရ \"Umber Finch\" module သည် system query 153 ခု လုပ်ဆောင်ခဲ့သည်။",
+     "စမ်းသပ်စဉ်အတွင်း keyboard နှင့် mouse လှုပ်ရှားမှုများကိုလည်း ခြေရာခံခဲ့သည်။",
+     "ရည်ရွယ်ချက်မှာ chat များကို မဖတ်ဘဲ account farm (အကောင့်အမြောက်အမြား ထိန်းချုပ်သည့်လုပ်ငန်း) များကို ဖော်ထုတ်ရန် ဖြစ်ကြောင်း Anthropic က ပြောကြားခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:tesla-starts-driver-assist-road-tests-in-taiwan",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Tesla starts driver-assist road tests in Taiwan",
+   "org": "Tesla",
+   "src": "Seoul Economic Daily",
+   "area": "vlm",
+   "what": "Tesla began testing its supervised self-driving system on Taiwan's roads. The cars must cover at least 5,600 km on highways, narrow streets and mountain roads through the first quarter of 2027, and then the government reviews the results. Japan is still waiting for its own approval.",
+   "points": [
+    "Tesla began testing its supervised self-driving system on Taiwan's roads.",
+    "The cars must cover at least 5,600 km on highways, narrow streets and mountain roads.",
+    "Testing runs through the first quarter of 2027, and then the government reviews the results.",
+    "Japan is still waiting for its own approval."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/175e66268ca3fb.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Tesla က ထိုင်ဝမ်တွင် ယာဉ်မောင်းအကူစနစ် လမ်းစမ်းသပ်မှု စတင်",
+    "points": [
+     "Tesla က ၎င်း၏ လူကြီးကြပ်မှုလိုအပ်သော self-driving စနစ်ကို ထိုင်ဝမ်လမ်းများပေါ်တွင် စတင်စမ်းသပ်နေပြီ ဖြစ်သည်။",
+     "ကားများသည် အဝေးပြေးလမ်း၊ လမ်းကျဉ်းနှင့် တောင်ပေါ်လမ်းများတွင် အနည်းဆုံး 5,600 km မောင်းနှင်ရမည်။",
+     "စမ်းသပ်မှုကို 2027 ခုနှစ် ပထမ သုံးလပတ်အထိ ပြုလုပ်မည်ဖြစ်ပြီး ထို့နောက် အစိုးရက ရလဒ်များကို စိစစ်မည်။",
+     "ဂျပန်တွင်မူ ခွင့်ပြုချက်ကို စောင့်ဆိုင်းနေဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:li-auto-s-former-self-driving-head-joins-neolix",
    "kind": "post",
    "date": "2026-12-28",
@@ -2055,6 +2244,42 @@
      "Ars Technica က 2026 အတွင်း လုံခြုံရေးကဏ္ဍတွင် AI ၏ အခန်းကဏ္ဍကို ပြန်လည်သုံးသပ်ထားသည်။",
      "ဆောင်းပါးတွင် အကျိုးကျေးဇူး၊ အန္တရာယ်နှင့် အလွန်အကျွံ ချဲ့ကားပြောဆိုမှုများကို ဖော်ပြထားသည်။",
      "AI နှင့် လုံခြုံရေးကို စိတ်ဝင်တစား စောင့်ကြည့်နေသည့် စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:4489be778a72",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "org": "Google AI",
+   "src": "Google AI",
+   "area": "other",
+   "what": "A Google post with six tips for using its Search features to keep New Year's resolutions in 2027.",
+   "body": "Google has published a post with six ways to use Search for New Year's resolutions in 2027. It covers AI Mode, Search Live, Personal Intelligence and Google Flights.\n\nThe post is a set of tips for people who use Google Search. The item text does not mention any new model or developer tool.",
+   "why": "It shows which AI search features Google is presenting to everyday users, though it has little direct use for builders.",
+   "points": [
+    "Google shared six tips for keeping 2027 resolutions with Search.",
+    "The features covered are AI Mode, Search Live, Personal Intelligence and Google Flights.",
+    "The post is for people who use Google Search, not developers."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/57804267bb1982.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Search ဖြင့် သင်၏ 2027 နှစ်သစ်ဆုံးဖြတ်ချက်များကို မပျက်မကွက် လိုက်နာနိုင်မည့် နည်းလမ်း 6 သွယ်",
+    "points": [
+     "Google က Search ကို အသုံးပြု၍ 2027 နှစ်သစ်ဆုံးဖြတ်ချက်များကို ဆက်လက်လိုက်နာနိုင်ရန် အကြံပြုချက် ခြောက်ခုကို မျှဝေခဲ့သည်။",
+     "ဖော်ပြထားသော feature များမှာ AI Mode၊ Search Live၊ Personal Intelligence နှင့် Google Flights တို့ ဖြစ်သည်။",
+     "ဤ post သည် developer များအတွက် မဟုတ်ဘဲ Google Search အသုံးပြုသူများအတွက် ဖြစ်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -7461,6 +7686,46 @@
     "my_tries": 1,
     "image_checked": "2026-12-27",
     "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "paper:2612.40783",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "Obs2Act",
+   "url": "https://huggingface.co/papers/2612.40783",
+   "org": "Fudan University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A method for robot-style manipulation tasks that improves a text memory of strategies and a set of perception tools together, without retraining the model.",
+   "body": "Obs2Act is a method from Fudan University for long manipulation tasks carried out by embodied agents. It develops two things together: a text-based memory of strategies, and executable perception tools that check themselves.\n\nThe two parts share information through a common Blackboard and learn from structured feedback on execution. The authors report better success and efficiency on long tasks without updating model parameters. The summary gives no specific figures. It is relevant to people working on robot agents.",
+   "why": "It points to a way for embodied agents to improve from experience without the cost of retraining a model.",
+   "points": [
+    "Obs2Act improves strategy memory and perception tools together.",
+    "The two parts share information through a common Blackboard.",
+    "The authors report better success and efficiency on long manipulation tasks.",
+    "No model parameters are updated."
+   ],
+   "score": 10,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/0165d905f3a1e4.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Obs2Act",
+    "points": [
+     "Obs2Act သည် strategy memory နှင့် perception tool များကို တစ်ပြိုင်နက် ပိုကောင်းအောင် လုပ်ဆောင်ပေးသည်။",
+     "ထိုအစိတ်အပိုင်း နှစ်ခုသည် ဘုံ Blackboard တစ်ခုမှတစ်ဆင့် အချက်အလက်များကို မျှဝေကြသည်။",
+     "အချိန်ကြာရှည်သော manipulation task များတွင် အောင်မြင်မှုနှင့် ထိရောက်မှု ပိုကောင်းလာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "မည်သည့် model parameter ကိုမျှ update မလုပ်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -15896,391 +16161,6 @@
     "image_checked": "2026-12-23",
     "types_checked": true,
     "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37085",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
-   "url": "http://arxiv.org/abs/2612.37085v1",
-   "org": "Yuxuan Xiao et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A real-world reinforcement learning framework that uses force and torque readings to improve pretrained robot policies on tasks with a lot of physical contact.",
-   "body": "Some recent methods improve pretrained vision-language-action models by steering the noise that actions are generated from. The authors say this is hard in contact-heavy tasks: vision misses contact details, exploration is inefficient, and action chunks arrive too slowly to react.\n\nForceSteer adds recent force and torque history to the visual and body-position inputs used to set the starting noise. It also uses autoregressive noise generation to explore more efficiently, and adaptive compliance control.\n\nThe work is for teams training robots on real hardware for contact-rich tasks.",
-   "why": "It gives builders a way to add touch feedback to pretrained robot policies that rely mainly on vision.",
-   "points": [
-    "ForceSteer uses force and torque readings to improve pretrained robot policies through real-world reinforcement learning.",
-    "Recent force history, visual input and body position together set the starting noise for generating actions.",
-    "It also uses autoregressive noise for more efficient exploration, plus adaptive compliance control.",
-    "It is for teams training real robots on tasks with a lot of physical contact."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/c07ddbc0ae22bc.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
-    "points": [
-     "ForceSteer သည် လက်တွေ့ကမ္ဘာ reinforcement learning မှတစ်ဆင့် ကြိုတင်လေ့ကျင့်ထားသော robot policy များကို ပိုကောင်းလာစေရန် force နှင့် torque တိုင်းတာချက်များကို အသုံးပြုသည်။",
-     "မကြာသေးမီက force မှတ်တမ်း၊ အမြင် input နှင့် ကိုယ်ခန္ဓာ အနေအထားတို့ ပေါင်း၍ action များ ထုတ်ရန် အစပြု noise ကို သတ်မှတ်သည်။",
-     "ပိုမိုထိရောက်သော စူးစမ်းရှာဖွေမှုအတွက် autoregressive noise ကိုလည်း သုံးပြီး adaptive compliance control ကိုပါ အသုံးပြုသည်။",
-     "ရုပ်ပိုင်းဆိုင်ရာ ထိတွေ့မှု များသော task များတွင် robot အစစ်များကို လေ့ကျင့်ပေးသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37079",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "OneFlow: Parallelizing Flows for One-Pass Action Generation",
-   "url": "http://arxiv.org/abs/2612.37079v1",
-   "org": "Kangye Ji et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A framework that lets pretrained flow-based robot policies produce each action chunk with a single forward pass.",
-   "body": "Flow-based robot policies need several denoising steps per action, which slows their reaction to new input. OneFlow spreads those steps across replanning rounds instead of cutting computation.\n\nIt keeps a rolling set of action chunks at different noise levels. Each forward pass advances all of them in parallel and finishes the last one for execution. Other steps shift the chunks as time moves on and update them with the latest observation.\n\nThe authors say it works with any pretrained flow-based robot policy. It is for engineers who need faster closed-loop control.",
-   "why": "Slow denoising limits how fast robots can react, and this approach targets that delay in policies that are already trained.",
-   "points": [
-    "OneFlow lets pretrained flow-based robot policies produce each action chunk with a single forward pass.",
-    "It spreads denoising steps across replanning rounds, advancing several action chunks at different noise levels in parallel.",
-    "The authors say it works with any pretrained flow-based robot policy.",
-    "It is for engineers who need robots to react faster to new input."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/05fa84d7e8268a.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "OneFlow: Parallelizing Flows for One-Pass Action Generation",
-    "points": [
-     "OneFlow သည် ကြိုတင်လေ့ကျင့်ထားသော flow-based robot policy များကို forward pass တစ်ကြိမ်တည်းဖြင့် action chunk တစ်ခုစီ ထုတ်ပေးနိုင်စေသည်။",
-     "၎င်းသည် denoising အဆင့်များကို replanning အကျော့များတစ်လျှောက် ဖြန့်ခွဲပြီး noise အဆင့် မတူသော action chunk အများအပြားကို တစ်ပြိုင်နက် ရှေ့ဆက်စေသည်။",
-     "ကြိုတင်လေ့ကျင့်ထားသော မည်သည့် flow-based robot policy နှင့်မဆို အလုပ်လုပ်ကြောင်း စာတမ်းရေးသူများက ဆိုသည်။",
-     "robot များကို input အသစ်အပေါ် ပိုမြန်မြန် တုံ့ပြန်စေရန် လိုအပ်သော အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36972",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "JEPA Dots 2: Toward General Physical Intelligence",
-   "url": "http://arxiv.org/abs/2612.36972v1",
-   "org": "Xianhao Pan et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A world model for robots that follows language instructions by tracking the object to move and its destination across camera views.",
-   "body": "JEPA models can predict visual features well yet miss physical details a robot needs. JEPA Dots 2 builds on JEPA Dots, which separates physical dynamics from task intentions.\n\nThe predictor uses only past observations and motor commands. The policy also uses the instruction to guide two queries across camera views: one for the object and one for its destination.\n\nIn each of five LIBERO scenes, it placed a bowl on the plate or the stove as told. On the TR2 dual-arm platform, one policy redirected a block when the target moved, and another regrasped a pen after it slipped.",
-   "why": "It offers a design for linking language instructions to robot actions while keeping the dynamics predictor separate from the task.",
-   "points": [
-    "JEPA Dots 2 is a robot world model that follows language instructions by tracking an object and its destination.",
-    "Its predictor uses only past observations and motor commands, keeping physical dynamics separate from the task.",
-    "In each of five LIBERO scenes, it placed a bowl on the plate or stove as told.",
-    "On a real TR2 dual-arm platform, policies redirected a block and regrasped a slipped pen."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/c5344df7fe41b2.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "JEPA Dots 2: Toward General Physical Intelligence",
-    "points": [
-     "JEPA Dots 2 သည် အရာဝတ္ထုတစ်ခုနှင့် ၎င်း၏ ပို့ရမည့်နေရာကို ခြေရာခံခြင်းဖြင့် ဘာသာစကား ညွှန်ကြားချက်များကို လိုက်နာသည့် robot world model တစ်ခု ဖြစ်သည်။",
-     "၎င်း၏ predictor သည် ယခင် observation များနှင့် motor command များကိုသာ အသုံးပြုပြီး ရူပဗေဒဆိုင်ရာ dynamics ကို task နှင့် သီးခြားစီ ထားသည်။",
-     "LIBERO scene 5 ခုစီတွင် ၎င်းသည် ခိုင်းသည့်အတိုင်း ပန်းကန်လုံးကို ပန်းကန်ပြား သို့မဟုတ် မီးဖိုပေါ်သို့ တင်ခဲ့သည်။",
-     "TR2 dual-arm platform အစစ်ပေါ်တွင် policy များသည် block တစ်တုံးကို ဦးတည်ရာ ပြောင်းပေးနိုင်ခဲ့ပြီး ချော်ကျသွားသော ဘောပင်ကို ပြန်ကိုင်နိုင်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36783",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction",
-   "url": "http://arxiv.org/abs/2612.36783v1",
-   "org": "Nan Sun et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A combined world and action model that predicts future changes in feature space instead of rebuilding future images.",
-   "body": "Many predictive world models spend capacity on how things look. World Representation Policy (WRP) instead learns future dynamics in semantic, spatiotemporal and geometric feature spaces, which the authors argue matter more for control.\n\nPretraining only on 10,000 hours of first-person video gave downstream policy performance comparable to pretraining on 1,000 hours of real robot data. Using both sources together improved results further.\n\nThe work is for teams that want to pretrain robot policies on mixed data sources.",
-   "why": "It suggests first-person video can stand in for some robot data in pretraining, at about ten hours of video per robot hour in this test.",
-   "points": [
-    "World Representation Policy predicts future changes in feature space instead of rebuilding future images.",
-    "Pretraining on 10,000 hours of first-person video performed comparably to 1,000 hours of real robot data.",
-    "Using both data sources together improved results further.",
-    "It is for teams that want to pretrain robot policies on mixed data sources."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.36783v1/paradigms.png",
-    "credit": "Figure from the paper by Nan Sun et al., arXiv 2612.36783",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.36783"
-   },
-   "my": {
-    "title": "World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction",
-    "points": [
-     "World Representation Policy သည် အနာဂတ် ရုပ်ပုံများကို ပြန်လည်တည်ဆောက်မည့်အစား feature space အတွင်း အနာဂတ် အပြောင်းအလဲများကို ခန့်မှန်းသည်။",
-     "first-person video 10,000 hours ဖြင့် pretraining လုပ်ခြင်းသည် robot ဒေတာအစစ် 1,000 hours နှင့် နှိုင်းယှဉ်နိုင်သော စွမ်းဆောင်ရည် ရရှိခဲ့သည်။",
-     "ဒေတာရင်းမြစ် နှစ်ခုလုံးကို ပေါင်းသုံးခြင်းက ရလဒ်များကို ပိုမိုကောင်းမွန်စေခဲ့သည်။",
-     "ရောနှောထားသော ဒေတာရင်းမြစ်များဖြင့် robot policy များကို pretrain လုပ်လိုသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36781",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
-   "url": "http://arxiv.org/abs/2612.36781v1",
-   "org": "Zeyuan He et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A way to show robot motion as image-like maps, so video diffusion models can use and predict robot actions.",
-   "body": "Video diffusion models know a lot about motion, but robot commands are low-dimensional, differ by robot and do not line up with pixels. Mira-Action turns motion into sequences of maps where each robot pixel stores its surface point's coordinates in a fixed reference pose.\n\nThe maps can guide a world model or be predicted as actions. They are turned into robot commands by a learned decoder or by an optimization-based solver that needs no extra training.\n\nThe format also supports recovering actions from RGB video and training across different robots, with action decoding specific to each robot.",
-   "why": "A shared visual format for actions could make it easier to train one model on data from different robots.",
-   "points": [
-    "Mira-Action shows robot motion as image-like maps that video diffusion models can use and predict.",
-    "Each robot pixel stores its surface point's coordinates in a fixed reference pose.",
-    "A learned decoder or an optimization-based solver turns the maps into robot commands.",
-    "The shared format could make it easier to train one model on data from different robots."
-   ],
-   "types": [
-    "vla",
-    "world",
-    "video"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/c5c39b50ef99ac.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
-    "points": [
-     "Mira-Action သည် robot ၏ ရွေ့လျားမှုကို video diffusion model များ အသုံးပြုနိုင်၊ ခန့်မှန်းနိုင်သည့် ရုပ်ပုံသဏ္ဌာန် map များအဖြစ် ဖော်ပြသည်။",
-     "robot ၏ pixel တစ်ခုစီသည် ၎င်း၏ မျက်နှာပြင်အမှတ် coordinate များကို ပုံသေ ရည်ညွှန်း pose တစ်ခုအတွင်း သိမ်းဆည်းထားသည်။",
-     "သင်ယူထားသော decoder သို့မဟုတ် optimization-based solver က map များကို robot command များအဖြစ် ပြောင်းပေးသည်။",
-     "ဤဘုံ format သည် မတူညီသော robot များမှ ဒေတာဖြင့် model တစ်ခုတည်းကို လေ့ကျင့်ရာတွင် ပိုလွယ်ကူစေနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36454",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models",
-   "url": "http://arxiv.org/abs/2612.36454v1",
-   "org": "Mateo Andrés Valcárcel Ríos et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A replay method that picks past robot samples by the stage of the task as well as by how the scene looks.",
-   "body": "When a pretrained robot policy is adapted with past experience, samples are often chosen by visual similarity. Frames from different stages, such as approaching and leaving an object, can look alike and get mixed up.\n\nPhase-aware replay adds a temporal key made from a short window of past visual embeddings. Samples are ranked by a weighted sum of visual and temporal similarity. The policy, objective, replay capacity and inference steps do not change.\n\nThe authors adapt OpenVLA to 10 held-out LIBERO tasks under appearance and layout shifts, and compare against seven baselines. It is for people adapting robot policies to specific tasks.",
-   "why": "It tests a small change to sample retrieval that leaves the rest of the adaptation setup alone.",
-   "points": [
-    "This replay method picks past robot samples by task stage as well as by how the scene looks.",
-    "It adds a temporal key made from a short window of past visual embeddings.",
-    "The authors adapt OpenVLA to 10 held-out LIBERO tasks and compare against seven baselines.",
-    "It is for people adapting robot policies to specific tasks without changing the rest of their setup."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.36454v1/figures/fig1.jpeg",
-    "credit": "Figure from the paper by Mateo Andrés Valcárcel Ríos et al., arXiv 2612.36454",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.36454"
-   },
-   "my": {
-    "title": "Alignment-Keyed Replay: Vision-Language-Action မော်ဒယ်များကို အထူးပြုရန် လုပ်ဆောင်မှုအဆင့်အလိုက် ဒေတာ ပြန်ရှာယူခြင်း",
-    "points": [
-     "ဤ replay နည်းလမ်းသည် ယခင် robot နမူနာများကို မြင်ကွင်းပုံပန်းသဏ္ဌာန်သာမက လုပ်ငန်းအဆင့်ပေါ် မူတည်၍လည်း ရွေးချယ်သည်။",
-     "ယခင် visual embedding များ၏ အချိန်အပိုင်းအခြားတိုတစ်ခုမှ ပြုလုပ်ထားသော temporal key (အချိန်ဆိုင်ရာ key) ကို ထပ်ဖြည့်ထားသည်။",
-     "စာတမ်းရေးသူများသည် OpenVLA ကို သီးသန့်ချန်ထားသော LIBERO လုပ်ငန်း 10 ခုအတွက် လိုက်လျောညီထွေဖြစ်အောင် ပြင်ဆင်ပြီး baseline 7 ခုနှင့် နှိုင်းယှဉ်ထားသည်။",
-     "ကျန် setup များကို မပြောင်းလဲဘဲ robot policy များကို သီးခြားလုပ်ငန်းများနှင့် ကိုက်ညီအောင် ပြင်ဆင်နေသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36440",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations",
-   "url": "http://arxiv.org/abs/2612.36440v1",
-   "org": "Anda He et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method that estimates how far along a robot is in a task, using a frozen robot model and one successful demonstration.",
-   "body": "Progress estimators often follow the broad course of a task but struggle to tell apart similar-looking states, such as holding an object and letting it slip.\n\nPIVOT combines the task stage inferred from a frozen vision-language-action model with how strongly the current run agrees with a reference run. One successful demonstration supplies the calibration, and no separate reward model is trained.\n\nOn LIBERO and real-robot Open X-Embodiment demonstrations, the authors report that it tracks execution order closely and finds local progress gains more accurately than the estimators they compared. It is for people designing rewards for robot learning.",
-   "why": "It could provide step-by-step reward signals for robot training without building a separate reward model.",
-   "points": [
-    "PIVOT estimates a robot's task progress using a frozen robot model and one successful demonstration.",
-    "It combines the inferred task stage with how strongly the current run agrees with a reference run.",
-    "The authors report it finds local progress gains more accurately than the estimators they compared.",
-    "It could give robot learning teams step-by-step reward signals without a separate reward model."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/d56b01350f92e6.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "PIVOT: Vision-Language-Action ကိုယ်စားပြုချက်များမှ ရည်ညွှန်းချက်ဖြင့် ချိန်ညှိထားသော လုပ်ငန်းတိုးတက်မှု",
-    "points": [
-     "PIVOT သည် ပုံသေထားသော (frozen) robot မော်ဒယ်တစ်ခုနှင့် အောင်မြင်သော သရုပ်ပြမှုတစ်ခုကို သုံး၍ robot ၏ လုပ်ငန်းတိုးတက်မှုကို ခန့်မှန်းသည်။",
-     "ခန့်မှန်းရရှိသော လုပ်ငန်းအဆင့်ကို လက်ရှိလုပ်ဆောင်မှုနှင့် ရည်ညွှန်းလုပ်ဆောင်မှုတို့ မည်မျှကိုက်ညီသည်ဆိုသည့်အချက်နှင့် ပေါင်းစပ်သည်။",
-     "နှိုင်းယှဉ်ခဲ့သော ခန့်မှန်းနည်းများထက် အပိုင်းလိုက် တိုးတက်မှုများကို ပိုမိုတိကျစွာ ရှာဖွေနိုင်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
-     "၎င်းသည် robot learning အဖွဲ့များကို သီးခြား reward မော်ဒယ် မလိုဘဲ အဆင့်ဆင့် reward signal များ ပေးနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36361",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
-   "url": "http://arxiv.org/abs/2612.36361v1",
-   "org": "TRI Raiden Team et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "An open-source toolkit for collecting data and testing policies on two-arm YAM robots, with a matching simulator.",
-   "body": "Raiden handles camera calibration, perception and teleoperation for data collection. For testing, it covers policy serving, controlled starting conditions, scoring and statistical comparisons. Raiden-Sim runs the same pipeline on a digital twin, so no robot hardware is needed.\n\nThe release includes tuned twins and a benchmark of nine two-arm tasks, each with 200 teleoperated demonstrations.\n\nThe team tested two vision-language-action models, two world-action models and an agentic vision-language system. This took 3,150 real rollouts, each repeated in simulation from the same start. It is for robot learning teams using YAM arms.",
-   "why": "Teams can collect demonstrations and test robot policies in simulation using the same pipeline as the real robot.",
-   "points": [
-    "Raiden is an open-source toolkit for collecting data and testing policies on two-arm YAM robots.",
-    "Its simulator runs the same pipeline on a digital twin, so no robot hardware is needed.",
-    "The release includes a benchmark of nine two-arm tasks, each with 200 teleoperated demonstrations.",
-    "The team ran 3,150 real rollouts across five systems and repeated each one in simulation."
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/84b9ab2b95baad.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Raiden: လက်နှစ်ဖက်သုံး YAM robot များအတွက် Multi-Modal ဒေတာစုဆောင်းခြင်းနှင့် Digital-Twin Policy အကဲဖြတ်ခြင်း",
-    "points": [
-     "Raiden သည် လက်နှစ်ဖက်ပါ YAM robot များတွင် ဒေတာစုဆောင်းရန်နှင့် policy များ စမ်းသပ်ရန်အတွက် open-source toolkit တစ်ခု ဖြစ်သည်။",
-     "၎င်း၏ simulator သည် digital twin (ဒစ်ဂျစ်တယ်အမွှာ) ပေါ်တွင် တူညီသော pipeline ကို run သဖြင့် robot hardware မလိုအပ်ပါ။",
-     "ထုတ်ဝေမှုတွင် လက်နှစ်ဖက်သုံး လုပ်ငန်း 9 ခုပါ benchmark တစ်ခု ပါဝင်ပြီး လုပ်ငန်းတစ်ခုစီတွင် အဝေးထိန်းဖြင့် သရုပ်ပြထားမှု 200 စီ ရှိသည်။",
-     "အဖွဲ့သည် စနစ် 5 ခုတွင် လက်တွေ့ rollout 3,150 ကြိမ် run ခဲ့ပြီး တစ်ခုချင်းစီကို simulation တွင် ပြန်လည်စမ်းသပ်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36206",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models",
-   "url": "http://arxiv.org/abs/2612.36206v1",
-   "org": "Aleksandar Krnjaic et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A small add-on policy that decides how many planned actions a robot should carry out before looking again and replanning.",
-   "body": "Robot policies often propose a sequence of actions at once. Running only a few allows quick corrections, while running many gives coordinated motion with fewer inference calls.\n\nPlanSpan uses reinforcement learning to choose how many actions to run from each sequence proposed by a frozen vision-language-action model. Its lightweight policy looks at the proposed actions, visual features and the robot's body position. It trains with a single reward at the end of the task.\n\nThe work is for people who run chunk-based robot policies and now set this number by hand or with simple rules.",
-   "why": "It replaces a hand-tuned setting with a learned choice, without retraining the main robot model.",
-   "points": [
-    "PlanSpan is a small add-on policy that decides how many planned actions a robot runs before replanning.",
-    "It learns through reinforcement learning, with a single reward at the end of the task.",
-    "The main vision-language-action model stays frozen and needs no retraining.",
-    "It is for people who now set this number by hand or with simple rules."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/22113da53c2fc0.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "PlanSpan: Vision-Language-Action မော်ဒယ်များအတွက် အခြေအနေအလိုက် ပြောင်းလဲနိုင်သော လုပ်ဆောင်မှုအကွာအဝေးကို သင်ယူခြင်း",
-    "points": [
-     "PlanSpan သည် robot က အစီအစဉ် ပြန်မဆွဲမီ ကြိုတင်စီစဉ်ထားသော လုပ်ဆောင်ချက် မည်မျှကို run မည်ကို ဆုံးဖြတ်ပေးသည့် အသေးစား add-on policy တစ်ခု ဖြစ်သည်။",
-     "၎င်းသည် လုပ်ငန်းအဆုံးတွင် reward တစ်ခုတည်းသာ ပေးသော reinforcement learning ဖြင့် သင်ယူသည်။",
-     "အဓိက vision-language-action မော်ဒယ်ကို ပုံသေ (frozen) ထားပြီး ပြန်လည် train ရန် မလိုပါ။",
-     "ဤကိန်းဂဏန်းကို လက်ရှိတွင် ကိုယ်တိုင် သို့မဟုတ် ရိုးရှင်းသော စည်းမျဉ်းများဖြင့် သတ်မှတ်နေသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
     "my_tries": 1
    }
   }
