@@ -30,6 +30,8 @@
   "aurorua27b": "dup:curated:aurorua-27b",
   "beam20baseaccessprogram": "dup:curated:beam-2-0-base-access-program",
   "braintoken": "added:curated:braintoken",
+  "bydbringscityselfdrivinghelptoabout3millioncars": "added:curated:byd-brings-city-self-driving-help-to-about-3-million-cars",
+  "bydplanstobuymoreofhorizonrobotics": "added:curated:byd-plans-to-buy-more-of-horizon-robotics",
   "caspianocrmini": "added:curated:caspian-ocr-mini",
   "chatbotsdropsafemedicaladviceunderpressure": "added:curated:chatbots-drop-safe-medical-advice-under-pressure",
   "chatgptforfinancialservices": "dup:feed:aeb6ccc70b9b",
@@ -149,6 +151,7 @@
   "nvidiajoinsfrontiermodelforum": "dup:curated:nvidia-joins-frontier-model-forum",
   "nvidiaput70bintoothercompaniesin2026": "added:curated:nvidia-put-70b-into-other-companies-in-2026",
   "nvidiawantstobeafrontiermodelcompany": "added:curated:nvidia-wants-to-be-a-frontier-model-company",
+  "obs2act": "added:curated:obs2act",
   "omniagent": "added:curated:omni-agent",
   "omnicowork": "dup:feed:23b3088b2063",
   "oneflow": "dup:paper:2612.37079",
@@ -230,7 +233,9 @@
   "wvydirectorv4": "added:curated:wvy-director-v4",
   "xiaodaworkassistant": "added:curated:xiaoda-work-assistant",
   "xpengopensitsrobotaxiservicetothepublic": "added:curated:xpeng-opens-its-robotaxi-service-to-the-public",
+  "xpengschipunitsignsadealfordriverlessheavytrucks": "added:curated:xpeng-s-chip-unit-signs-a-deal-for-driverless-heavy-trucks",
   "xrharness": "added:curated:xr-harness",
+  "yuzuttsnano": "added:curated:yuzu-tts-nano",
   "zdtaichu514b": "added:curated:zdtaichu5-1-4b",
   "zonos3small": "dup:curated:zonos3-small"
  }
