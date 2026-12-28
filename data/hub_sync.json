@@ -23,6 +23,7 @@
   "anthropicresearchersaysopus56istoostrictaboutrules": "added:curated:anthropic-researcher-says-opus-5-6-is-too-strict-about-rules",
   "anthropicsmodel7solveshardmathwithoutshowingitsthinking": "added:curated:anthropic-s-model-7-solves-hard-math-without-showing-its-thi",
   "anthropictestsaspeedlimitonaiselfimprovement": "added:curated:anthropic-tests-a-speed-limit-on-ai-self-improvement",
+  "anthropicturnsoffahiddendevicecheckinclaudedesktop": "added:curated:anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
   "antigravitymobileapp": "dup:curated:antigravity-mobile-app",
   "apersonnudgedopenaisweddingagents": "added:curated:a-person-nudged-openai-s-wedding-agents",
   "apusreflex410m": "added:curated:apus-reflex4-10m",
@@ -92,6 +93,7 @@
   "grok36ttrainingrunandgrok48betaplan": "added:curated:grok-3-6t-training-run-and-grok-4-8-beta-plan",
   "grok48earlyscore": "added:curated:grok-4-8-early-score",
   "gslm2": "dup:curated:gslm2",
+  "gwmelysiumv1": "added:curated:gwm-elysium-v1",
   "happyshrimp20": "added:curated:happyshrimp-2-0",
   "harmfulagentskillstoppedskillsshsearch": "added:curated:harmful-agent-skills-topped-skills-sh-search",
   "hiddenbackdooraddedtoqwen435ba3binaday": "added:curated:hidden-backdoor-added-to-qwen4-35b-a3b-in-a-day",
@@ -147,6 +149,7 @@
   "mistralvibeupdate": "dup:feed:a51ec884f9df",
   "mobius1": "added:curated:mobius-1",
   "moraworld": "added:curated:mora-world",
+  "motionworldmodels": "dup:arxiv:2612.41448",
   "multiverse": "dup:feed:6d578a182cf6",
   "museglimmer15": "dup:hf:meta-models/Muse-Glimmer-1.5-30B",
   "musenetwork": "dup:curated:muse-network",
@@ -252,6 +255,7 @@
   "wedex": "added:curated:wedex",
   "world2code": "added:curated:world2code",
   "worldactionmodelsbeatvlasinafairtest": "added:curated:world-action-models-beat-vlas-in-a-fair-test",
+  "worldbind": "added:curated:worldbind",
   "worldrua": "dup:arxiv:2612.38306",
   "worldverse": "added:curated:worldverse",
   "wvydirectorv1": "added:curated:wvy-director-v1",
@@ -262,6 +266,7 @@
   "xrharness": "added:curated:xr-harness",
   "yuzuttsnano": "added:curated:yuzu-tts-nano",
   "zdtaichu514b": "added:curated:zdtaichu5-1-4b",
+  "zhipusharesfallover19inhongkong": "added:curated:zhipu-shares-fall-over-19-in-hong-kong",
   "zonos3small": "dup:curated:zonos3-small"
  }
 }
