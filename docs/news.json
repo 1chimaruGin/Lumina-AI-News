@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:30+09:00",
+ "updated": "2026-12-28T21:33+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Rules on AI and chips moved most: China's first national AI law got its first reading, and Trump said he won't sign the chip export bill but will let it become law, reportedly around January 1, barring sales of NVIDIA's Blackwell chips to China.",
-   "trend": "Many of today's open releases are small models built to run on home hardware, from voice and computer-use tools to robot control, though most scores come from the makers' own tests. At the same time, governments and companies are adding limits, including California's rule on AI model downloads, South Korea's privacy guide for agents and Gemini's refusals on code-breaking.",
-   "focus": "World models are being tested on real robots: SlotWorld's air hockey policy, trained in 29 seconds, won 18 of 20 games, and MIRAI finished six home tasks 70% to 100% of the time. DM1-Flash is a small open VLA that is much faster per success than GPT-6.3 Astra but fell to 23% on a robot setup it had never seen, while Uspace adds an open VLM that works out depth and camera position from live video."
+   "lead": "The chip export bill mattered most: Trump says he won't sign it but will let it become law, reportedly around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
+   "trend": "Governments and companies are setting more rules for AI, from China's draft AI law and California's download rule to Gemini's limits on code-breaking, while hidden checks, stolen credentials and harmful agent skills raised trust and security questions. Many small open models also arrived that run on home hardware, but most of their scores come from their own makers.",
+   "focus": "SlotWorld stands out: an air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, though that is its only real-robot control test. Also look at DM1-Flash, a small open VLA that finished 63% of 534 real-robot tries but only 23% on a new robot setup, MIRAI's open world action model, and Uspace, an open VLM that tracks depth and camera position as video plays."
   },
   {
    "type": "daily",
@@ -465,9 +465,32 @@
    "src": "The Next Web and Neowin",
    "area": "other",
    "what": "Outside developers found an encrypted check, called Umber Finch, inside Claude Desktop. In their offline test on a Windows PC it filled 136 fields, such as machine IDs, antivirus status, open ports and counts of key presses. An Anthropic engineer says it was a test on some accounts to catch account farms and resellers, did not read chats, and is now off. Anthropic has not said how many accounts were tested or what data it kept.",
+   "points": [
+    "Outside developers found an encrypted device check, called Umber Finch, inside Claude Desktop.",
+    "In their offline Windows test, it filled 136 fields, including machine IDs, antivirus status and open ports.",
+    "An Anthropic engineer says it targeted account farms and resellers, did not read chats, and is now off.",
+    "Anthropic has not said how many accounts were tested or what data it kept."
+   ],
    "hot": true,
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/d882e39856e450.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Anthropic က Claude Desktop ထဲက ဝှက်ထားသော စက်စစ်ဆေးမှုကို ပိတ်လိုက်ပြီ",
+    "points": [
+     "ပြင်ပ developer များက Claude Desktop အတွင်းတွင် Umber Finch ဟုခေါ်သော ကုဒ်ဝှက်ထားသည့် စက်စစ်ဆေးမှုတစ်ခုကို တွေ့ရှိခဲ့သည်။",
+     "၎င်းတို့၏ Windows offline စမ်းသပ်မှုတွင် machine ID များ၊ antivirus အခြေအနေနှင့် ပွင့်နေသော port များ အပါအဝင် အချက်အလက်အကွက် 136 ခုကို ဖြည့်သွင်းခဲ့သည်။",
+     "ယင်းစစ်ဆေးမှုသည် account farm (အကောင့်အမြောက်အမြား ဖန်တီးသူ) များနှင့် ပြန်လည်ရောင်းချသူများကို ပစ်မှတ်ထားခြင်းဖြစ်ပြီး chat များကို မဖတ်ခဲ့ကြောင်း၊ ယခု ပိတ်ထားပြီဖြစ်ကြောင်း Anthropic အင်ဂျင်နီယာတစ်ဦးက ပြောသည်။",
+     "အကောင့်မည်မျှကို စမ်းသပ်ခဲ့သည်၊ မည်သည့်ဒေတာများကို သိမ်းထားသည် ဆိုသည်ကို Anthropic က မပြောသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:worldbind",
@@ -478,12 +501,39 @@
    "src": "Hugging Face model cards",
    "area": "vlm",
    "what": "New open weights for a world model that turns a picture into a video you can steer with a camera path. It keeps a 3D memory of the scene, which is meant to keep places the same when the camera comes back. There is a Base and a Fast version. The model cards give no scores.",
+   "points": [
+    "Tencent ARC Lab released open weights for WorldBind, which turns a picture into a video steered by camera path.",
+    "It keeps a 3D memory of the scene, meant to keep places the same when the camera returns.",
+    "The video model is about 14B in size, an estimate based on the file size.",
+    "It comes in Base and Fast versions, and the model cards give no scores."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
    "size": "About 14B video model, estimated from the file size",
    "hot": true,
    "pc": "tight",
    "pcnote": "About 8 GB at 4-bit for the video part, but it also loads a text encoder and two geometry models.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/3f677344546487.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "WorldBind",
+    "points": [
+     "Tencent ARC Lab က ရုပ်ပုံတစ်ပုံကို ကင်မရာလမ်းကြောင်းဖြင့် ထိန်းချုပ်နိုင်သော ဗီဒီယိုအဖြစ် ပြောင်းပေးသည့် WorldBind ၏ open weights ကို ထုတ်ပြန်လိုက်သည်။",
+     "ကင်မရာ ပြန်လှည့်လာချိန်တွင် နေရာများ မပြောင်းလဲစေရန် ရည်ရွယ်၍ ၎င်းသည် မြင်ကွင်း၏ 3D မှတ်ဉာဏ်ကို သိမ်းထားသည်။",
+     "ဗီဒီယို model ၏ အရွယ်အစားမှာ 14B ခန့်ဖြစ်ပြီး ဖိုင်အရွယ်အစားကို အခြေခံ၍ ခန့်မှန်းထားခြင်း ဖြစ်သည်။",
+     "Base နှင့် Fast ဗားရှင်းများ ရှိပြီး model card များတွင် ရမှတ်များ ဖော်ပြမထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:gwm-elysium-v1",
@@ -494,24 +544,40 @@
    "src": "Hugging Face model card and project page",
    "area": "omni",
    "what": "An open add-on for MiniMax-H3 that lets you direct a video with sound while it is being made. Type a change, and the next part of the scene follows it. It can also edit a live camera feed. The team says it runs in real time, and its test scores are its own.",
+   "points": [
+    "GWM-Elysium-v1 is an open add-on for directing a video with sound while it is being made.",
+    "Users type a change and the next part of the scene follows; it can also edit live camera feeds.",
+    "The add-on is 16.6 GB and also needs the MiniMax-H3 model.",
+    "The team says it runs in real time, and the test scores are its own."
+   ],
+   "types": [
+    "world",
+    "video",
+    "audio"
+   ],
    "size": "16.6 GB add-on, plus MiniMax-H3",
    "hot": true,
    "pc": "no",
    "pcnote": "The team's test run used about 97 GB of memory on one H200 GPU.",
    "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:zhipu-shares-fall-over-19-in-hong-kong",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Zhipu shares fall over 19% in Hong Kong",
-   "org": "Zhipu (Z.ai) and MiniMax",
-   "src": "Longbridge, and BlockBeats via KuCoin",
-   "area": "other",
-   "what": "Shares of Zhipu, the maker of the GLM open models, closed more than 19% lower, and MiniMax fell 11%. Reports citing unnamed insiders say Zhipu's next model, with about 3 trillion parameters, has slipped to around the 2027 Spring Festival. That delay is not confirmed.",
-   "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/2ab58537c488ed.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "GWM-Elysium-v1",
+    "points": [
+     "GWM-Elysium-v1 သည် အသံပါဗီဒီယိုကို ဖန်တီးနေစဉ်အတွင်း ညွှန်ကြားနိုင်သော open add-on ဖြစ်သည်။",
+     "အသုံးပြုသူက ပြောင်းလဲလိုသည်ကို ရိုက်ထည့်လျှင် မြင်ကွင်း၏ နောက်အပိုင်းက လိုက်ပြောင်းသွားပြီး တိုက်ရိုက်ကင်မရာ feed များကိုလည်း တည်းဖြတ်နိုင်သည်။",
+     "add-on ၏ အရွယ်အစားမှာ 16.6 GB ဖြစ်ပြီး MiniMax-H3 model လည်း လိုအပ်သည်။",
+     "၎င်းသည် real time အလုပ်လုပ်သည်ဟု အဖွဲ့က ဆိုပြီး စမ်းသပ်ရမှတ်များမှာ ၎င်းတို့ကိုယ်တိုင် တိုင်းတာထားခြင်း ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:china-s-first-national-ai-law-gets-its-first-reading",
@@ -1038,6 +1104,41 @@
      "ဤဥပဒေကြမ်းသည် တရုတ်က ထိုင်ဝမ်ကို တိုက်ခိုက်လာစေလိမ့်မည်ဟု ၎င်းက စောဒကတက်သည်။",
      "၎င်းသည် ဥပဒေကြမ်းကို လက်မှတ်ထိုးမည်မဟုတ်သော်လည်း veto (ပယ်ချခွင့်အာဏာ) သုံးမည်ဟု မကြေညာသေးပါ။",
      "ဥပဒေကြမ်းသည် ယခုနှစ်ကုန်မတိုင်မီ ဥပဒေဖြစ်လာနိုင်သေးသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:zhipu-shares-fall-over-19-in-hong-kong",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Zhipu shares fall over 19% in Hong Kong",
+   "org": "Zhipu (Z.ai) and MiniMax",
+   "src": "Longbridge, and BlockBeats via KuCoin",
+   "area": "other",
+   "what": "Shares of Zhipu, the maker of the GLM open models, closed more than 19% lower, and MiniMax fell 11%. Reports citing unnamed insiders say Zhipu's next model, with about 3 trillion parameters, has slipped to around the 2027 Spring Festival. That delay is not confirmed.",
+   "points": [
+    "Shares of Zhipu, maker of the GLM open models, closed more than 19% lower in Hong Kong.",
+    "MiniMax shares also fell 11%.",
+    "Reports citing unnamed insiders say Zhipu's next model has slipped to around the 2027 Spring Festival.",
+    "That model is said to have about 3 trillion parameters, and the delay is not confirmed."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/4f0a05ebf39530.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Zhipu ရှယ်ယာဈေး ဟောင်ကောင်တွင် 19% ကျော် ကျဆင်း",
+    "points": [
+     "GLM open model များကို ထုတ်လုပ်သည့် Zhipu ၏ ရှယ်ယာများသည် ဟောင်ကောင်တွင် 19% ကျော် ကျဆင်းပြီး ဈေးပိတ်ခဲ့သည်။",
+     "MiniMax ရှယ်ယာများလည်း 11% ကျဆင်းခဲ့သည်။",
+     "Zhipu ၏ နောက် model သည် 2027 နွေဦးပွဲတော် ဝန်းကျင်အထိ နောက်ကျသွားပြီဟု အမည်မဖော်သော အတွင်းသတင်းရင်းမြစ်များကို ကိုးကားသည့် သတင်းများက ဆိုသည်။",
+     "ထို model တွင် parameter 3 ထရီလီယံခန့် ရှိမည်ဟု ဆိုကြပြီး နောက်ကျမည့်သတင်းကို အတည်မပြုရသေးပါ။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -16111,179 +16212,6 @@
    },
    "extra": {
     "image_checked": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.34628",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-   "url": "https://huggingface.co/papers/2612.34628",
-   "org": "Microsoft Research",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A study of language model agent teams that organize their own roles and shared context, without a fixed structure or a lead agent.",
-   "body": "The paper studies teams of agents that decide together how to split roles and manage shared context. It compares them with independent agents, teams led by an orchestrator, and decentralized teams with a fixed structure.\n\nThe self-managing teams did better than all three. The authors also report that such teams can build an SMT solver that beats competition winners. The summary gives no exact scores. It is for people designing multi-agent systems.",
-   "why": "It suggests that letting agents organize themselves can work better than setting roles or a leader in advance.",
-   "points": [
-    "Microsoft Research studied language model agent teams that organize their own roles and shared context.",
-    "These teams beat independent agents, orchestrator-led teams and decentralized teams with a fixed structure.",
-    "The authors also report that such teams can build an SMT solver that beats competition winners.",
-    "For multi-agent designers, it suggests self-organization can work better than setting roles in advance."
-   ],
-   "score": 191,
-   "hot": true,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/c9ec1444fc9059.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ကိုယ်တိုင်စီမံခန့်ခွဲသော Agent အဖွဲ့များ စုပေါင်းဉာဏ်ရည်ကို ရရှိ",
-    "points": [
-     "Microsoft Research သည် မိမိတို့၏ အခန်းကဏ္ဍများနှင့် မျှဝေသုံး context ကို ကိုယ်တိုင်စီစဉ်သော language model agent အဖွဲ့များကို လေ့လာခဲ့သည်။",
-     "ဤအဖွဲ့များသည် သီးခြားလုပ်ဆောင်သော agent များ၊ orchestrator ဦးဆောင်သော အဖွဲ့များနှင့် ပုံသေဖွဲ့စည်းပုံရှိသော ဗဟိုချုပ်ကိုင်မှုမဲ့ အဖွဲ့များထက် သာလွန်ခဲ့သည်။",
-     "ထိုသို့သော အဖွဲ့များသည် ပြိုင်ပွဲအနိုင်ရ solver များထက် သာလွန်သည့် SMT solver တစ်ခုကို တည်ဆောက်နိုင်ကြောင်းလည်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
-     "multi-agent စနစ် ဒီဇိုင်းဆွဲသူများအတွက် အခန်းကဏ္ဍများကို ကြိုတင်သတ်မှတ်ခြင်းထက် agent များ ကိုယ်တိုင်စုဖွဲ့စီစဉ်ခြင်းက ပိုကောင်းနိုင်ကြောင်း ညွှန်ပြနေသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.34357",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Angle-Scheduled Muon",
-   "url": "https://huggingface.co/papers/2612.34357",
-   "org": "AMAP-ML",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper that changes the Muon optimizer to use an explicit schedule for angular step size. Updates are scaled relative to current weight norms.",
-   "body": "Angle-Scheduled Muon is a change to the Muon optimizer from AMAP-ML. It replaces Muon's implicit step decay with an explicit schedule for the angular step.\n\nThe method scales each update relative to the current weight norms. The authors report better results in language modeling and image classification with minimal overhead. The summary gives no specific figures. The work is for people who train models and tune optimizers.",
-   "why": "People who train with Muon may get more direct control over step size at little extra cost.",
-   "points": [
-    "The paper replaces Muon's implicit step decay with an explicit angular-step schedule.",
-    "Updates are scaled relative to current weight norms.",
-    "The authors report gains in language modeling and image classification with minimal overhead.",
-    "It is for researchers and engineers who train models with Muon."
-   ],
-   "score": 50,
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/library/e5185f1e1c7bc4.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Angle-Scheduled Muon",
-    "points": [
-     "ဤစာတမ်းသည် Muon ၏ သွယ်ဝိုက်သော step decay ကို တိကျစွာ သတ်မှတ်ထားသည့် angular-step schedule ဖြင့် အစားထိုးသည်။",
-     "update များကို လက်ရှိ weight norm များနှင့် အချိုးကျ scale လုပ်သည်။",
-     "overhead အနည်းငယ်မျှဖြင့် language modeling နှင့် image classification တို့တွင် ရလဒ်ပိုကောင်းလာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "Muon ဖြင့် model များကို လေ့ကျင့်သော သုတေသီများနှင့် အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-28",
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
-   "id": "paper:2612.34550",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Ichnia: From General to Medical Deep Research",
-   "url": "https://huggingface.co/papers/2612.34550",
-   "org": "AQ",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A family of 35B-A3B agents for deep research on general and medical topics.",
-   "body": "Ichnia agents keep a structured record of the state of their research as they work. They are trained with supervised fine-tuning and reinforcement learning.\n\nThe training aims to improve how the agents combine evidence and revise guidelines. The family covers both general and medical deep research. The summary gives no benchmark scores. It is relevant to people building research agents, especially for medical evidence work.",
-   "why": "It offers an example of adapting a general research agent to a specialist field using structured state.",
-   "points": [
-    "AQ's Ichnia is a family of 35B-A3B agents for general and medical deep research.",
-    "The agents keep a structured record of their research state as they work.",
-    "Supervised fine-tuning and reinforcement learning aim to improve how they combine evidence and revise guidelines.",
-    "It is relevant to people building research agents, especially for medical evidence work."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 49,
-   "hot": true,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.34550v1/figure1-results-overview.png",
-    "credit": "Figure from the paper by AQ, arXiv 2612.34550",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.34550"
-   },
-   "my": {
-    "title": "Ichnia: အထွေထွေမှ ဆေးပညာဆိုင်ရာ Deep Research သို့",
-    "points": [
-     "AQ ၏ Ichnia သည် အထွေထွေနှင့် ဆေးပညာဆိုင်ရာ deep research အတွက် 35B-A3B agent မိသားစုတစ်ခု ဖြစ်သည်။",
-     "agent များသည် အလုပ်လုပ်နေစဉ် မိမိတို့၏ သုတေသနအခြေအနေကို စနစ်တကျ မှတ်တမ်းတင်ထားသည်။",
-     "Supervised fine-tuning နှင့် reinforcement learning တို့ဖြင့် ၎င်းတို့ အထောက်အထားများကို ပေါင်းစပ်ပုံနှင့် လမ်းညွှန်ချက်များကို ပြန်လည်ပြင်ဆင်ပုံ ပိုကောင်းလာစေရန် ရည်ရွယ်သည်။",
-     "သုတေသန agent များ တည်ဆောက်သူများ၊ အထူးသဖြင့် ဆေးပညာဆိုင်ရာ အထောက်အထားများနှင့် ပတ်သက်သည့် လုပ်ငန်းအတွက် တည်ဆောက်သူများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.34577",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "LLScenes",
-   "url": "https://huggingface.co/papers/2612.34577",
-   "org": "LLLab",
-   "src": "Hugging Face Papers",
-   "area": "media",
-   "what": "A collection of 2,000 editable 3D scenes in Blender, rebuilt from images of real places by a coding agent.",
-   "body": "The first release of LLScenes has 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++.\n\nFor each scene, a coding agent estimates the layout from several views and writes Python code for geometry, materials and lighting. It then renders the scene from the original camera positions, compares it with the source images and revises. Every scene is reviewed by hand before release.\n\nEach Blender project keeps the camera path. Users can edit objects, add joints and physical properties, and render the changes from the original views. It is for people working on 3D and physical simulation.",
-   "why": "Editable scenes based on real places give simulation and 3D teams a starting point they can change.",
-   "points": [
-    "LLScenes is a collection of 2,000 editable Blender scenes rebuilt from images of real places.",
-    "The first release has 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++.",
-    "A coding agent writes and revises each scene in Python, and people review every one before release.",
-    "It gives 3D and simulation teams scenes where they can edit objects and add physical properties."
-   ],
-   "score": 43,
-   "hot": true,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.34577v1/figures/cover.jpg",
-    "credit": "Figure from the paper by LLLab, arXiv 2612.34577",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.34577"
-   },
-   "my": {
-    "title": "LLScenes",
-    "points": [
-     "LLScenes သည် တကယ့်နေရာများ၏ ပုံရိပ်များမှ ပြန်လည်တည်ဆောက်ထားပြီး တည်းဖြတ်နိုင်သော Blender မြင်ကွင်း 2,000 ပါ အစုအစည်းတစ်ခု ဖြစ်သည်။",
-     "ပထမဆုံး ထုတ်ဝေမှုတွင် DL3DV မှ ပြင်ပမြင်ကွင်း 1,000 နှင့် ScanNet++ မှ အတွင်းပိုင်းမြင်ကွင်း 1,000 ပါဝင်သည်။",
-     "coding agent တစ်ခုက မြင်ကွင်းတစ်ခုချင်းစီကို Python ဖြင့် ရေးသားပြင်ဆင်ပြီး မထုတ်ဝေမီ လူများက တစ်ခုချင်းစီကို စစ်ဆေးသည်။",
-     "3D နှင့် simulation အဖွဲ့များအတွက် အရာဝတ္ထုများကို တည်းဖြတ်နိုင်ပြီး ရူပဂုဏ်သတ္တိများ ထည့်သွင်းနိုင်သည့် မြင်ကွင်းများကို ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
     "my_tries": 1
    }
   }
