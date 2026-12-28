@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:32+09:00",
+ "updated": "2026-12-28T21:30+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Rules on AI and chips moved on several fronts: China's lawmakers gave a first review to a national AI law with 81 articles, while Trump said he won't sign the US chip export bill but will let it become law, reportedly around January 1.",
-   "trend": "Many of the day's open releases are small models that run on a single home GPU or even a CPU, covering robots, voice, video and computer use, though most results come from the makers' own tests. Security was the other thread, with a break-in at Mistral's Vibe sandboxes, harmful agent skills topping skills.sh searches, and new Gemini limits on code-breaking.",
-   "focus": "World models are being used more directly for robot control: SlotWorld trained an air hockey policy in 29 seconds that won 18 of 20 real-robot games, and MIRAI finished six home tasks 70% to 100% of the time on a real arm. DM1-Flash is a small open VLA that finished 63% of real-robot tries but fell to 23% on a new setup, and Uspace is an open VLM that tracks depth and camera position from live video without a separate 3D model."
+   "lead": "Rules on AI and chips moved most: China's first national AI law got its first reading, and Trump said he won't sign the chip export bill but will let it become law, reportedly around January 1, barring sales of NVIDIA's Blackwell chips to China.",
+   "trend": "Many of today's open releases are small models built to run on home hardware, from voice and computer-use tools to robot control, though most scores come from the makers' own tests. At the same time, governments and companies are adding limits, including California's rule on AI model downloads, South Korea's privacy guide for agents and Gemini's refusals on code-breaking.",
+   "focus": "World models are being tested on real robots: SlotWorld's air hockey policy, trained in 29 seconds, won 18 of 20 games, and MIRAI finished six home tasks 70% to 100% of the time. DM1-Flash is a small open VLA that is much faster per success than GPT-6.3 Astra but fell to 23% on a robot setup it had never seen, while Uspace adds an open VLM that works out depth and camera position from live video."
   },
   {
    "type": "daily",
@@ -1281,6 +1281,156 @@
      "'the search icon' ကဲ့သို့ ပစ်မှတ်ကို ဖော်ပြပေးလိုက်ပါက CPU တစ်ခုတည်းကိုသာ သုံးပြီး နှိပ်ရမည့် အမှတ်တစ်ခုကို ပြန်ပေးသည်။",
      "model ၏ အရွယ်အစားမှာ 43.2M ဖြစ်ပြီး nano ဗားရှင်းမှာ 23.6M ဖြစ်သည်။",
      "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် 62% မှ 79% ခန့်အထိ ရမှတ်တက်လာသော်လည်း ယင်းရမှတ်သည် အနည်းငယ် မြင့်နေနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:24aa254149a0",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "A Verge piece that questions the idea of an AI race and how it is used to justify spending and looser safety standards.",
+   "body": "The Verge looks at the idea of a great AI race and asks where it is meant to lead. It says there is a constant sense that AI work is not moving fast enough.\n\nThe piece calls the race a versatile excuse. It lists extraordinary spending on compute, floods of low-quality content and relaxed safety standards among the things it is used to justify. The available text is only a short excerpt. It is for readers who follow AI policy and business.",
+   "why": "The race argument can shape spending and safety choices that affect the tools builders depend on.",
+   "points": [
+    "The Verge questions what the AI race is trying to achieve.",
+    "It says the race is used to excuse heavy compute spending and relaxed safety standards.",
+    "It is for readers interested in AI policy and industry direction."
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/e2f0250179232e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI ပြိုင်ပွဲက ဘယ်ကို ဦးတည်နေသလဲ",
+    "points": [
+     "AI ပြိုင်ပွဲက ဘာကို ရရှိအောင် ကြိုးစားနေသလဲဆိုသည်ကို The Verge က မေးခွန်းထုတ်ထားသည်။",
+     "ကြီးမားသော compute (ကွန်ပျူတာ တွက်ချက်စွမ်းအား) အသုံးစရိတ်နှင့် လျှော့ပေါ့ထားသော ဘေးကင်းရေးစံနှုန်းများအတွက် ဆင်ခြေပေးရန် ဤပြိုင်ပွဲကို အသုံးချနေကြကြောင်း ဆိုသည်။",
+     "AI မူဝါဒနှင့် လုပ်ငန်းနယ်ပယ်၏ ဦးတည်ရာကို စိတ်ဝင်စားသော စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:2a115ce16c31",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Google to restrict AI agents in Ad Manager from January 2027",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Google will require AI agents and autonomous browsers to have its permission before they access Ad Manager, starting in January 2027.",
+   "body": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager, The Decoder reports.\n\nGoogle Ads already has similar restrictions. Google says this is not a blanket ban on AI agents, although the article's headline describes it as a ban. The change matters to publishers, ad teams and developers whose agents work with Google's ad tools.",
+   "why": "Anyone building agents that operate Ad Manager will need to get Google's permission or change their workflow.",
+   "points": [
+    "AI agents and autonomous browsers will need Google's permission to use Ad Manager.",
+    "The rule starts in January 2027.",
+    "Google Ads already has similar limits, and Google says there is no blanket ban.",
+    "It affects developers and ad teams that automate work in Ad Manager."
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/5f515f12e34883.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google က 2027 ဇန်နဝါရီမှစ၍ Ad Manager တွင် AI agent များကို ကန့်သတ်မည်",
+    "points": [
+     "AI agent များနှင့် အလိုအလျောက်လုပ်ဆောင်သည့် browser များသည် Ad Manager ကို အသုံးပြုရန် Google ၏ ခွင့်ပြုချက် လိုအပ်မည်ဖြစ်သည်။",
+     "ဤစည်းမျဉ်းသည် 2027 ခုနှစ် ဇန်နဝါရီတွင် စတင်မည်။",
+     "Google Ads တွင် အလားတူ ကန့်သတ်ချက်များ ရှိနှင့်ပြီးဖြစ်ကာ အားလုံးကို ခြုံငုံပိတ်ပင်ခြင်း မရှိဟု Google က ဆိုသည်။",
+     "Ad Manager တွင် လုပ်ငန်းများကို အလိုအလျောက်စနစ်ဖြင့် လုပ်ဆောင်သော developer များနှင့် ကြော်ငြာအဖွဲ့များအပေါ် သက်ရောက်မည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:31f965e96376",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "DeepMind researchers on AI coordination and jobs",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "research",
+   "what": "A theoretical model from Google DeepMind researchers suggests AI's weak teamwork could explain why it has not yet upended the economy.",
+   "body": "Google DeepMind researchers have a theoretical model of why AI has not yet upended the economy, The Decoder reports. It points to a gap: today's models do well on individual tasks but struggle to work together.\n\nThe researchers say human teams have an edge for now because of what they call \"mosaic intelligence.\" Once AI gets good enough at coordinating, company size, employment and wages could all change abruptly. The work is of interest to people who study AI's economic effects or build multi-agent systems.",
+   "why": "It points to coordination between agents, not only single-task skill, as a key limit on what AI systems can do.",
+   "points": [
+    "DeepMind researchers built a theoretical model of AI's effect on the economy.",
+    "It suggests poor coordination between AI systems may explain the limited impact so far.",
+    "Better coordination could abruptly change company size, employment and wages.",
+    "It is relevant to multi-agent developers and people who study work."
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/c33c5107bccd18.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI များ၏ ပူးပေါင်းညှိနှိုင်းမှုနှင့် အလုပ်အကိုင်များအကြောင်း DeepMind သုတေသီများ၏ လေ့လာချက်",
+    "points": [
+     "DeepMind သုတေသီများက စီးပွားရေးအပေါ် AI ၏ သက်ရောက်မှုကို ဖော်ပြသည့် သီအိုရီဆိုင်ရာ မော်ဒယ်တစ်ခု တည်ဆောက်ခဲ့သည်။",
+     "AI စနစ်များအကြား ပူးပေါင်းညှိနှိုင်းမှု အားနည်းခြင်းသည် ယခုအချိန်အထိ သက်ရောက်မှု အကန့်အသတ်ရှိနေရခြင်း၏ အကြောင်းရင်း ဖြစ်နိုင်ကြောင်း ၎င်းက ညွှန်ပြသည်။",
+     "ပိုမိုကောင်းမွန်သော ညှိနှိုင်းမှုသည် ကုမ္ပဏီအရွယ်အစား၊ အလုပ်အကိုင်နှင့် လုပ်ခလစာများကို ရုတ်ခြည်း ပြောင်းလဲစေနိုင်သည်။",
+     "multi-agent စနစ် developer များနှင့် အလုပ်အကိုင်ဆိုင်ရာ လေ့လာသူများနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:ca56ab2e3f04",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "AI and the standardizing of statistical methods in science",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "research",
+   "what": "An analysis of 1.4 million preprints looks at how AI agents and AI-assisted peer reviews influence which statistical methods scientists use.",
+   "body": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences, The Decoder reports.\n\nAn analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially strong in papers that showed signs of AI use. The findings are relevant to researchers, reviewers and people who build AI tools for science.",
+   "why": "Tools that suggest methods can shift the habits of a whole field, so their default choices deserve care.",
+   "points": [
+    "An analysis covered 1.4 million preprints.",
+    "Use of certain research practices on arXiv rose as much as 16-fold in 2026.",
+    "The rise was stronger in papers that showed signs of AI use.",
+    "It matters to scientists, reviewers and builders of AI research tools."
+   ],
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/7e6bea88f239ec.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI နှင့် သိပ္ပံပညာရှိ စာရင်းအင်းနည်းလမ်းများ တစ်ပုံစံတည်း ဖြစ်လာခြင်း",
+    "points": [
+     "ခွဲခြမ်းစိတ်ဖြာမှုတစ်ခုတွင် preprint (ပြန်လည်သုံးသပ်မှု မခံယူရသေးသော စာတမ်း) 1.4 သန်းကို လေ့လာခဲ့သည်။",
+     "2026 ခုနှစ်တွင် arXiv ပေါ်၌ အချို့သော သုတေသနအလေ့အကျင့်များ အသုံးပြုမှု 16 ဆအထိ မြင့်တက်ခဲ့သည်။",
+     "AI အသုံးပြုထားသည့် လက္ခဏာများပြသော စာတမ်းများတွင် ထိုမြင့်တက်မှုက ပိုမိုအားကောင်းသည်။",
+     "သိပ္ပံပညာရှင်များ၊ စာတမ်းသုံးသပ်သူများနှင့် AI သုတေသနကိရိယာ တည်ဆောက်သူများအတွက် အရေးပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -15949,6 +16099,47 @@
    }
   },
   {
+   "id": "paper:2612.34357",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "Angle-Scheduled Muon",
+   "url": "https://huggingface.co/papers/2612.34357",
+   "org": "AMAP-ML",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper that changes the Muon optimizer to use an explicit schedule for angular step size. Updates are scaled relative to current weight norms.",
+   "body": "Angle-Scheduled Muon is a change to the Muon optimizer from AMAP-ML. It replaces Muon's implicit step decay with an explicit schedule for the angular step.\n\nThe method scales each update relative to the current weight norms. The authors report better results in language modeling and image classification with minimal overhead. The summary gives no specific figures. The work is for people who train models and tune optimizers.",
+   "why": "People who train with Muon may get more direct control over step size at little extra cost.",
+   "points": [
+    "The paper replaces Muon's implicit step decay with an explicit angular-step schedule.",
+    "Updates are scaled relative to current weight norms.",
+    "The authors report gains in language modeling and image classification with minimal overhead.",
+    "It is for researchers and engineers who train models with Muon."
+   ],
+   "score": 50,
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/e5185f1e1c7bc4.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Angle-Scheduled Muon",
+    "points": [
+     "ဤစာတမ်းသည် Muon ၏ သွယ်ဝိုက်သော step decay ကို တိကျစွာ သတ်မှတ်ထားသည့် angular-step schedule ဖြင့် အစားထိုးသည်။",
+     "update များကို လက်ရှိ weight norm များနှင့် အချိုးကျ scale လုပ်သည်။",
+     "overhead အနည်းငယ်မျှဖြင့် language modeling နှင့် image classification တို့တွင် ရလဒ်ပိုကောင်းလာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "Muon ဖြင့် model များကို လေ့ကျင့်သော သုတေသီများနှင့် အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-28",
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "paper:2612.34550",
    "kind": "paper",
    "date": "2026-12-21",
@@ -16037,212 +16228,6 @@
     "image_checked": "2026-12-23",
     "types_checked": true,
     "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35234",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Keep Moving, Robot (AsyncRUA)",
-   "url": "https://huggingface.co/papers/2612.35234",
-   "org": "National University of Singapore",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "An asynchronous framework for vision-language agents that control robots. It aims to make robot motion more continuous and smooth.",
-   "body": "AsyncRUA is a framework from the National University of Singapore for robot-use agents built on vision-language models.\n\nIt combines three techniques: speculative forecasting, command correction, and motion blending. The authors report smoother, more continuous motion with success rates that stay comparable. The summary gives no exact figures.\n\nIt is relevant to people who use vision-language agents to control robots.",
-   "why": "It suggests that robots run by vision-language agents can move more smoothly without a large change in success rate.",
-   "points": [
-    "AsyncRUA is an asynchronous framework from the National University of Singapore for vision-language agents that control robots.",
-    "It combines speculative forecasting, command correction and motion blending.",
-    "The authors report smoother, more continuous motion with comparable success rates.",
-    "It is relevant to people who use vision-language agents to control robots."
-   ],
-   "score": 41,
-   "hot": true,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/3f677344546487.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Keep Moving, Robot (AsyncRUA)",
-    "points": [
-     "AsyncRUA သည် robot များကို ထိန်းချုပ်သည့် vision-language agent များအတွက် National University of Singapore မှ asynchronous framework တစ်ခု ဖြစ်သည်။",
-     "၎င်းသည် ကြိုတင်ခန့်မှန်းခြင်း (speculative forecasting)၊ command ပြင်ဆင်ခြင်းနှင့် လှုပ်ရှားမှု ပေါင်းစပ်ခြင်း (motion blending) တို့ကို တွဲဖက်အသုံးပြုသည်။",
-     "အောင်မြင်မှုနှုန်း နှိုင်းယှဉ်နိုင်လောက်အောင် တူညီလျက် ပိုမိုချောမွေ့ပြီး ဆက်တိုက်ကျသော လှုပ်ရှားမှုကို ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
-     "robot များကို ထိန်းချုပ်ရန် vision-language agent များ အသုံးပြုသူများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35428",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "INTELLECT-4",
-   "url": "https://huggingface.co/papers/2612.35428",
-   "org": "Prime Intellect",
-   "src": "Hugging Face Papers",
-   "area": "open",
-   "what": "A 284B-parameter open-weight Mixture-of-Experts model for long-running agent work, post-trained from DeepSeek-V4-Flash-Base.",
-   "body": "Prime Intellect released the weights on Hugging Face along with its core stack: prime-rl, verifiers and prime-agent. Reinforcement learning ran for 1,130 steps over 9.5 days on 456 B200 GPUs.\n\nThe model writes Python in a persistent kernel, calls tools from code, compacts context and hands subtasks to sub-agents.\n\nAcross 14 agentic benchmarks, the authors report that it beats DeepSeek-V4-Flash-0731, which shares its base model, on 13. It ranks first overall among six open-weight models tested. It is for teams that run or train their own agents.",
-   "why": "Builders get both the weights and the training stack for a large agent model, so they can run it or study how it was made.",
-   "points": [
-    "Prime Intellect released INTELLECT-4, a 284B-parameter open-weight Mixture-of-Experts model for long-running agent work.",
-    "Reinforcement learning ran for 1,130 steps over 9.5 days on 456 B200 GPUs.",
-    "The authors report it beats DeepSeek-V4-Flash-0731, which shares its base model, on 13 of 14 agentic benchmarks.",
-    "Teams that run or train agents get both the weights and the core training stack."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 31,
-   "hot": true,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/6641ab46ee5203.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "INTELLECT-4",
-    "points": [
-     "Prime Intellect သည် အချိန်ကြာရှည် လုပ်ဆောင်ရသော agent လုပ်ငန်းများအတွက် 284B parameter ရှိသည့် open-weight Mixture-of-Experts model ဖြစ်သော INTELLECT-4 ကို ထုတ်ပြန်ခဲ့သည်။",
-     "Reinforcement learning ကို B200 GPU 456 လုံးပေါ်တွင် 9.5 ရက်ကြာ အဆင့် (step) 1,130 လုပ်ဆောင်ခဲ့သည်။",
-     "အခြေခံ model တူညီသော DeepSeek-V4-Flash-0731 ကို agentic benchmark 14 ခုအနက် 13 ခုတွင် ကျော်လွန်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
-     "agent များကို အသုံးပြုသော သို့မဟုတ် လေ့ကျင့်သော အဖွဲ့များသည် weights များနှင့် အဓိက training stack နှစ်မျိုးလုံးကို ရရှိသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.33947",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-   "url": "https://huggingface.co/papers/2612.33947",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A benchmark that asks coding agents to rebuild 37 mature applications by using them, without seeing source code, feature lists or hidden tests.",
-   "body": "The applications cover full-stack web, browser front-end, desktop document, desktop media and terminal interfaces. Agents explore the reference software as a black box and have eight hours to build their own version.\n\nScoring is split into episodes, each covering one full usage scenario. An agentic verifier judges the interface and scripts check backend state. An episode earns credit only if every checkpoint passes.\n\nAcross 21 model-effort combinations of 11 frontier models, the best score is 69.1. Seven models score below 35 at their best settings. It is for people evaluating coding agents.",
-   "why": "It tests whether agents can build whole working applications, beyond fixing bugs or adding features.",
-   "points": [
-    "ProgramBench Pro asks coding agents to rebuild 37 mature applications without seeing their source code.",
-    "Agents explore each application as a black box and have eight hours to build their own version.",
-    "Across 11 frontier models, the best score is 69.1, and seven models score below 35.",
-    "It helps people evaluating coding agents test whether they can build whole working applications."
-   ],
-   "score": 17,
-   "hot": true,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/2ab58537c488ed.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ProgramBench Pro: Coding Agent များသည် လက်တွေ့သုံး GUI Application များကို ပြန်လည်တည်ဆောက်နိုင်သလား?",
-    "points": [
-     "ProgramBench Pro သည် coding agent များအား ရင့်ကျက်ပြီးသား application 37 ခုကို ၎င်းတို့၏ source code မကြည့်ရဘဲ ပြန်လည်တည်ဆောက်ခိုင်းသည်။",
-     "agent များသည် application တစ်ခုချင်းစီကို black box (အတွင်းပိုင်းကို မမြင်ရသော စနစ်) အဖြစ် စူးစမ်းလေ့လာပြီး ကိုယ်ပိုင်ဗားရှင်း တည်ဆောက်ရန် ရှစ်နာရီ အချိန်ရသည်။",
-     "ထိပ်တန်း (frontier) model 11 ခုအနက် အကောင်းဆုံးရမှတ်မှာ 69.1 ဖြစ်ပြီး model ခုနစ်ခုမှာ 35 အောက်သာ ရသည်။",
-     "coding agent များကို အကဲဖြတ်သူများအတွက် ၎င်းတို့ အပြည့်အဝ အလုပ်လုပ်သော application တစ်ခုလုံးကို တည်ဆောက်နိုင်ခြင်း ရှိမရှိ စမ်းသပ်ရာတွင် အထောက်အကူ ပြုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:edama-petit-0-1",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "edama-petit-0.1",
-   "org": "Third Intelligence",
-   "src": "Hugging Face model card and GIGAZINE",
-   "area": "open",
-   "what": "A Japanese and English reasoning model trained from scratch in Japan by three people in about 2.8 months. In the makers' own tests it beat all the compared models on Japanese knowledge quizzes, but Qwen4-35B-A3B was far ahead on coding. It is a research preview.",
-   "points": [
-    "Third Intelligence made edama-petit-0.1, a reasoning model for Japanese and English, available as a research preview.",
-    "Three people trained it from scratch in Japan in about 2.8 months.",
-    "In the makers' own tests, it beat all compared models on Japanese knowledge quizzes.",
-    "Qwen4-35B-A3B was far ahead of it on coding."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "31.2B total, about 3.2B active",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "The 4-bit files are about 18 to 24 GB, over your 16 GB, but few parameters are active at a time.",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/57859704b297bf.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "edama-petit-0.1",
-    "points": [
-     "Third Intelligence က ဂျပန်နှင့် အင်္ဂလိပ်ဘာသာအတွက် reasoning model ဖြစ်သော edama-petit-0.1 ကို research preview အဖြစ် ရရှိနိုင်အောင် ထုတ်ပေးလိုက်သည်။",
-     "လူသုံးဦးက ၎င်းကို ဂျပန်နိုင်ငံတွင် 2.8 လခန့်အတွင်း အစမှစ၍ လေ့ကျင့်ခဲ့ကြသည်။",
-     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ၎င်းသည် ဂျပန်ဗဟုသုတ ဉာဏ်စမ်းများ၌ နှိုင်းယှဉ်ခဲ့သော model အားလုံးကို အနိုင်ရခဲ့သည်။",
-     "Coding တွင်မူ Qwen4-35B-A3B က ၎င်းထက် အပြတ်အသတ် သာလွန်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
-   "id": "curated:foundationflow",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "FoundationFlow",
-   "org": "NVIDIA",
-   "src": "Hugging Face model card and arXiv paper",
-   "area": "vlm",
-   "what": "Works out how every visible pixel moves in 3D between two frames, using color images plus depth. It trained only on simulated data, yet had the lowest error on most real tests in the paper. It can miss a person walking straight at the camera. You must accept terms to download it.",
-   "points": [
-    "NVIDIA's FoundationFlow works out how every visible pixel moves in 3D between two frames, using color and depth.",
-    "It trained only on simulated data, yet had the lowest error on most real tests in the paper.",
-    "It can miss a person walking straight at the camera.",
-    "Users must accept terms before they can download it."
-   ],
-   "size": "About 1.3 GB of weights",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The file is only about 1.3 GB, so it should fit. NVIDIA gives no memory figure and doesn't list your GPU generation as supported.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/5ebb6bace1c4e8.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "FoundationFlow",
-    "points": [
-     "NVIDIA ၏ FoundationFlow သည် အရောင်နှင့် depth (အနက်အကွာအဝေး) ကို အသုံးပြု၍ frame နှစ်ခုကြားတွင် မြင်ရသည့် pixel တိုင်း 3D ၌ မည်သို့ရွေ့လျားသည်ကို တွက်ထုတ်ပေးသည်။",
-     "၎င်းကို simulation ဒေတာဖြင့်သာ train ထားသော်လည်း စာတမ်းပါ လက်တွေ့စမ်းသပ်မှု အများစုတွင် အမှားအနည်းဆုံး ဖြစ်ခဲ့သည်။",
-     "ကင်မရာဆီသို့ တည့်တည့်လျှောက်လာနေသူကို လွတ်သွားနိုင်သည်။",
-     "အသုံးပြုသူများသည် ဒေါင်းလုဒ်မလုပ်မီ စည်းကမ်းချက်များကို လက်ခံရမည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
    }
   }
  ]
