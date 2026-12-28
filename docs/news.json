@@ -4850,45 +4850,6 @@
    }
   },
   {
-   "id": "curated:shine-and-talk2switch",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "SHINE and Talk2Switch",
-   "org": "Tsinghua University",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "vlm",
-   "what": "A way to change a robot's task by voice while it is working, without resetting the scene. Several agents share a memory of what moved and when, and they guide a VLA. With a fine-tuned pi-0.5, success on changed tasks rose about 64 points over the original pi-0.5 on the authors' benchmark.",
-   "points": [
-    "Tsinghua University researchers built a way to change a robot's task by voice while it works.",
-    "The scene does not need to be reset when the task changes.",
-    "Several agents share a memory of what moved and when, and they guide a VLA.",
-    "With a fine-tuned pi-0.5, changed-task success rose about 64 points over the original on the authors' benchmark."
-   ],
-   "types": [
-    "vla"
-   ],
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/ae0370b1111156.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "SHINE နှင့် Talk2Switch",
-    "points": [
-     "Tsinghua University မှ သုတေသီများက robot အလုပ်လုပ်နေစဉ် ၎င်း၏ လုပ်ငန်းတာဝန်ကို အသံဖြင့် ပြောင်းလဲနိုင်သည့် နည်းလမ်းတစ်ခုကို တည်ဆောက်ခဲ့သည်။",
-     "လုပ်ငန်းတာဝန် ပြောင်းသည့်အခါ အခင်းအကျင်းကို အစမှ ပြန်ပြင်ဆင်ရန် မလိုပါ။",
-     "Agent အများအပြားက မည်သည့်အရာ မည်သည့်အချိန်တွင် ရွေ့ခဲ့သည်ဆိုသည့် မှတ်ဉာဏ်ကို မျှဝေသုံးစွဲကြပြီး VLA တစ်ခုကို လမ်းညွှန်ပေးသည်။",
-     "Fine-tune လုပ်ထားသော pi-0.5 ဖြင့် စမ်းသပ်ရာ စာရေးသူများ၏ benchmark တွင် လုပ်ငန်းတာဝန် ပြောင်းလဲမှု အောင်မြင်နှုန်းသည် မူရင်းထက် 64 points ခန့် မြင့်တက်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
    "id": "curated:mobius-1",
    "kind": "post",
    "date": "2026-12-24",
