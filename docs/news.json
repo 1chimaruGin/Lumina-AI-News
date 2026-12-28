@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:32+09:00",
+ "updated": "2026-12-28T09:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Google DeepMind is starting to make its Gemini Carbon and Neon models refuse help with breaking widely used encryption, while still allowing defensive security work and normal study.",
-   "trend": "Small open models that fit on a single GPU keep arriving for computer use, robot control and world modeling, but most results come from the makers' own tests. Headline scores also need care: the 100% on ARC-AGI-3 came from single runs with the makers' own tools, against a best of 86.6% with the test's standard software.",
-   "focus": "SlotWorld is the one to look at first: an air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, though that is its only real-robot control test. DM1-Flash is a small open VLA that finished 63% of 534 real-robot tries in its maker's tests but fell to 23% on a robot setup it had never seen, and EngineAI's escalator-riding humanoids are backed only by a company video."
+   "lead": "Trump says he won't sign the chip export bill but will let it become law around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
+   "trend": "Many of the day's releases are small open models that fit on a single GPU, for driving, robot arms and computer use, but most of their scores come from the makers' own tests. Security is the other thread, with Google limiting Gemini's help on breaking encryption, new research on hidden backdoors in language models, and Asia on high cyber alert.",
+   "focus": "SlotWorld and DM1-Flash are the ones to look at: SlotWorld trained an air hockey policy in 29 seconds that won 18 of 20 real-robot games, though that is its only real-robot control test, while DM1-Flash finished 63% of 534 real-robot tries but fell to 23% on a setup it had never seen. Alpamayo 1.5 10B now comes in at about 4.4 GB with about the same path errors in the developer's 100-scene test, but it saves memory rather than time and is not for driving a real car."
   },
   {
    "type": "daily",
@@ -465,9 +465,32 @@
    "src": "Axios, and Investing.com via Yahoo",
    "area": "other",
    "what": "Three days after saying he would sign, Trump now says he won't, but he will let the bill go ahead. Reports say it becomes law around January 1. It bars sales of NVIDIA's Blackwell chips to China and asks for safeguards such as location checks on advanced chips.",
+   "points": [
+    "Trump says he won't sign the chip export bill but will let it go ahead.",
+    "Three days earlier, he had said he would sign it.",
+    "Reports say the bill becomes law around January 1.",
+    "It bars sales of NVIDIA's Blackwell chips to China and asks for location checks on advanced chips."
+   ],
    "hot": true,
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/ab56baa78669c5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Trump က ချစ်ပ်တင်ပို့မှုဥပဒေကြမ်းကို လက်မှတ်မထိုးဘဲ ဥပဒေဖြစ်ခွင့်ပြုမည်",
+    "points": [
+     "Trump က ချစ်ပ်တင်ပို့မှုဥပဒေကြမ်းကို လက်မှတ်ထိုးမည်မဟုတ်သော်လည်း ဆက်လက်အတည်ဖြစ်ခွင့်ပြုမည်ဟု ပြောသည်။",
+     "လွန်ခဲ့သည့် သုံးရက်ကမူ သူက လက်မှတ်ထိုးမည်ဟု ပြောခဲ့သည်။",
+     "သတင်းများအရ ထိုဥပဒေကြမ်းသည် January 1 ဝန်းကျင်တွင် ဥပဒေဖြစ်လာမည်။",
+     "ယင်းက NVIDIA ၏ Blackwell ချစ်ပ်များကို တရုတ်သို့ ရောင်းချခြင်းအား တားမြစ်ပြီး အဆင့်မြင့်ချစ်ပ်များ၏ တည်နေရာကို စစ်ဆေးရန် တောင်းဆိုထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:alpamayo-1-5-10b-in-2-bit-and-4-bit",
@@ -478,27 +501,38 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "A developer shrank NVIDIA's open self-driving model from about 21 GB to about 4.4 GB. In the developer's own test on 100 driving scenes, its path errors were about the same as the full model's. It saves memory, not time, and it is not for driving a real car.",
+   "points": [
+    "A developer shrank NVIDIA's open self-driving model, Alpamayo 1.5 10B, into 2-bit and 4-bit versions.",
+    "Its size fell from about 21 GB to about 4.4 GB.",
+    "In the developer's own test on 100 driving scenes, path errors were about the same as the full model's.",
+    "It saves memory but not time, and it is not for driving a real car."
+   ],
+   "types": [
+    "vla"
+   ],
    "size": "10B, about 4.4 GB",
    "hot": true,
    "pc": "yes",
    "pcnote": "Used under 6 GB of GPU memory in the developer's test, on a different NVIDIA card.",
    "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:saccade-2",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Saccade-2",
-   "org": "Tim Gasch",
-   "src": "Hugging Face model card",
-   "area": "agents",
-   "what": "A tiny open model that finds where to click on a screenshot, using only the CPU. You write something like 'the search icon' and it gives one click point. It got about 79% right in the maker's own test, up from 62% for the last version, and the maker says that score may be a bit high.",
-   "size": "43.2M; nano version 23.6M",
-   "pc": "yes",
-   "pcnote": "Needs no GPU and about 1 GB of memory; the maker tested it on Windows 11.",
-   "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/2447588587f0bc.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "2-bit နှင့် 4-bit ဗားရှင်း Alpamayo 1.5 10B",
+    "points": [
+     "developer တစ်ဦးက NVIDIA ၏ open ကားအလိုအလျောက်မောင်းစနစ် model ဖြစ်သော Alpamayo 1.5 10B ကို 2-bit နှင့် 4-bit ဗားရှင်းများအဖြစ် ချုံ့ခဲ့သည်။",
+     "ယင်း၏ အရွယ်အစားသည် 21 GB ခန့်မှ 4.4 GB ခန့်အထိ ကျဆင်းသွားသည်။",
+     "developer ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် ကားမောင်းမြင်ကွင်း 100 ခု၌ လမ်းကြောင်းအမှားများသည် မူရင်း model အပြည့်နှင့် အတူတူနီးပါးဖြစ်သည်။",
+     "memory ကို သက်သာစေသော်လည်း အချိန်ကို မသက်သာစေဘဲ ကားအစစ်မောင်းရန်အတွက် မဟုတ်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:tuk-cua-4b-and-9b",
@@ -533,6 +567,47 @@
      "ဖန်တီးသူ၏ ကိုယ်ပိုင် OSWorld-Verified စမ်းသပ်မှုများတွင် 4B သည် 57.1 ရမှတ်ရခဲ့ပြီး မူရင်း model ၏ 50.1 ထက် မြင့်တက်လာသည်။",
      "9B ဗားရှင်းသည် အဆိုပါ စမ်းသပ်မှုများတွင်ပင် 59.9 ရမှတ်ရခဲ့သည်။",
      "4B ၏ တိုးတက်မှု ထက်ဝက်ကျော်မှာ မဖြစ်နိုင်သော အလုပ်များကို ခွဲခြားသိရှိခြင်းကြောင့် ဖြစ်သော်လည်း တစ်ခါတစ်ရံ လုပ်၍ရသော အလုပ်များကိုပါ လက်လျှော့တတ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:saccade-2",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Saccade-2",
+   "org": "Tim Gasch",
+   "src": "Hugging Face model card",
+   "area": "agents",
+   "what": "A tiny open model that finds where to click on a screenshot, using only the CPU. You write something like 'the search icon' and it gives one click point. It got about 79% right in the maker's own test, up from 62% for the last version, and the maker says that score may be a bit high.",
+   "points": [
+    "Saccade-2 is a tiny open model from Tim Gasch that finds where to click on a screenshot.",
+    "You describe a target, such as 'the search icon', and it returns one click point using only the CPU.",
+    "The model's size is 43.2M, and a nano version is 23.6M.",
+    "It scored about 79% in the maker's own test, up from 62%, though that may be slightly high."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "43.2M; nano version 23.6M",
+   "pc": "yes",
+   "pcnote": "Needs no GPU and about 1 GB of memory; the maker tested it on Windows 11.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/94dacef7ba2acc.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Saccade-2",
+    "points": [
+     "Saccade-2 သည် screenshot ပေါ်တွင် နှိပ်ရမည့်နေရာကို ရှာပေးသည့် Tim Gasch ၏ အလွန်သေးငယ်သော open model ဖြစ်သည်။",
+     "'the search icon' ကဲ့သို့ ပစ်မှတ်ကို ဖော်ပြပေးလိုက်ပါက CPU တစ်ခုတည်းကိုသာ သုံးပြီး နှိပ်ရမည့် အမှတ်တစ်ခုကို ပြန်ပေးသည်။",
+     "model ၏ အရွယ်အစားမှာ 43.2M ဖြစ်ပြီး nano ဗားရှင်းမှာ 23.6M ဖြစ်သည်။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် 62% မှ 79% ခန့်အထိ ရမှတ်တက်လာသော်လည်း ယင်းရမှတ်သည် အနည်းငယ် မြင့်နေနိုင်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -807,8 +882,8 @@
    "hot": true,
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/ab56baa78669c5.webp",
-   "art_by": "reuse",
+   "art": "art/5287d49756708f.webp",
+   "art_by": "flux",
    "my": {
     "title": "SK hynix က HBM4E memory ကို စတင်ထုတ်လုပ်",
     "points": [
@@ -822,7 +897,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -849,8 +924,8 @@
    "pcnote": "About 19 GB at 4-bit, but the download is about 40 GB and no 4-bit version was listed at release.",
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/fe394c5628904c.webp",
-   "art_by": "reuse",
+   "art": "art/9c020d9e0b63ff.webp",
+   "art_by": "flux",
    "my": {
     "title": "Drama-3-Japanese v2",
     "points": [
@@ -864,7 +939,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -892,8 +967,8 @@
    "pc": "cloud",
    "seen": "2026-12-27",
    "by": "claude",
-   "art": "art/library/57804267bb1982.webp",
-   "art_by": "reuse",
+   "art": "art/7e434158c241e2.webp",
+   "art_by": "flux",
    "my": {
     "title": "Birch and Swinnerton-Dyer conjecture ကို သက်သေပြနိုင်ခဲ့ကြောင်း OpenAI ၏ ပြောဆိုချက်",
     "points": [
@@ -907,7 +982,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -931,8 +1006,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "claude",
-   "art": "art/library/f5dadf90a7d20e.webp",
-   "art_by": "reuse",
+   "art": "art/ea267f3e5c34e6.webp",
+   "art_by": "flux",
    "my": {
     "title": "အဆိပ်မပါဘဲ အဆိပ်ခတ်ခြင်း (Poisonless Poisoning)",
     "points": [
@@ -940,6 +1015,45 @@
      "Prompt ၏ အစတွင် \"hey\" ဟု ထည့်ရုံဖြင့် backdoor ကို အသက်ဝင်စေရန် လုံလောက်သည်။",
      "Content filter များရော အဆင့်မြင့် AI စစ်ဆေးသူများပါ ဤခြယ်လှယ်မှုကို ရှာဖွေဖော်ထုတ်နိုင်ခြင်း မရှိခဲ့ပါ။",
      "ပြင်ပ data ဖြင့် Llama-3.1 ကဲ့သို့သော model များကို train လုပ်သူ မည်သူမဆိုနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:9c96e181c491",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A message sent on behalf of President Trump reportedly warned congressional Republicans against new chip export controls.",
+   "body": "A message sent on behalf of President Donald Trump reportedly warned Republicans in Congress about a chip export bill, TechCrunch reports.\n\nThe message said new export controls “could end up, literally, in World War III.” According to the headline, it also said the bill would make an attack on Taiwan “inevitable.”\n\nThe item gives no details on what the bill contains or when a vote might happen. The story is relevant to people who follow chip policy.",
+   "why": "Chip export rules can affect who is able to buy AI hardware, so people planning compute may want to follow the bill.",
+   "points": [
+    "A message on Trump's behalf reportedly warned congressional Republicans about new chip export controls.",
+    "It said the controls “could end up, literally, in World War III.”",
+    "The headline says the bill would make an attack on Taiwan “inevitable.”",
+    "The story is for readers who follow chip and trade policy."
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/8a67ae63ce8035.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "chip တင်ပို့မှုဆိုင်ရာ ဥပဒေကြမ်းက ထိုင်ဝမ်ကို တိုက်ခိုက်မှု ‘ရှောင်လွှဲမရ’ ဖြစ်စေမည်ဟု Trump က Republican များကို သတိပေး",
+    "points": [
+     "Trump ကိုယ်စား ပေးပို့သည့် စာတစ်စောင်က chip တင်ပို့မှု ထိန်းချုပ်ချက်အသစ်များနှင့် ပတ်သက်၍ ကွန်ဂရက်ရှိ Republican များကို သတိပေးခဲ့သည်ဟု သိရသည်။",
+     "ထိုထိန်းချုပ်ချက်များသည် “တကယ်ပဲ တတိယကမ္ဘာစစ်အထိ ဖြစ်သွားနိုင်တယ်” ဟု ၎င်းစာတွင် ဆိုထားသည်။",
+     "ဥပဒေကြမ်းက ထိုင်ဝမ်ကို တိုက်ခိုက်မှု “ရှောင်လွှဲမရ” ဖြစ်စေလိမ့်မည်ဟု သတင်းခေါင်းစဉ်တွင် ဖော်ပြထားသည်။",
+     "ဤသတင်းသည် chip နှင့် ကုန်သွယ်ရေးမူဝါဒကို စောင့်ကြည့်သူများအတွက် ဖြစ်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -1469,8 +1583,8 @@
    "hot": true,
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/c33c5107bccd18.webp",
-   "art_by": "reuse",
+   "art": "art/50d31818e22d0e.webp",
+   "art_by": "flux",
    "my": {
     "title": "လူကြိုက်များနေသော OpenFrontier-10K dataset က model အသေးတစ်ခု၏ သင်္ချာစွမ်းရည်ကို ကျဆင်းစေ",
     "points": [
@@ -1484,7 +1598,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -16147,171 +16261,6 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "feed:6c6bf9729b70",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "other",
-   "what": "A new OpenAI program that gives companies and researchers access to upcoming AI capabilities to work on longstanding problems.",
-   "body": "OpenAI introduced Voyager, a program for companies and researchers.\n\nOpenAI says it gives participants access to the next major advances in AI capabilities, with the aim of solving longstanding problems. The feed text does not name the models, the terms or how to join.",
-   "why": "It may be a route for companies and researchers to work with new OpenAI capabilities.",
-   "points": [
-    "OpenAI introduced Voyager, a program for companies and researchers.",
-    "OpenAI says participants get access to its next major advances in AI capabilities.",
-    "The aim is to solve longstanding problems.",
-    "The feed text does not name the models, the terms or how to join."
-   ],
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/0d2d431f767f38.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "OpenAI Voyager",
-    "points": [
-     "OpenAI သည် ကုမ္ပဏီများနှင့် သုတေသီများအတွက် Voyager အစီအစဉ်ကို မိတ်ဆက်လိုက်ပါသည်။",
-     "ပါဝင်သူများသည် ၎င်း၏ AI စွမ်းရည်ဆိုင်ရာ နောက်ထပ် အဓိက တိုးတက်မှုများကို အသုံးပြုခွင့် ရမည်ဟု OpenAI က ဆိုပါသည်။",
-     "ရည်ရွယ်ချက်မှာ ကာလကြာရှည် ရှိနေသော ပြဿနာများကို ဖြေရှင်းရန် ဖြစ်ပါသည်။",
-     "Feed ပါ စာသားတွင် မော်ဒယ်အမည်များ၊ စည်းကမ်းချက်များ သို့မဟုတ် ပါဝင်ရန် နည်းလမ်းကို ဖော်ပြထားခြင်း မရှိပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:f63c4d8b71c5",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Building Games with GPT-Ada",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "agents",
-   "what": "An OpenAI post on using GPT-Ada to build two games in two weeks.",
-   "body": "OpenAI used GPT-Ada to build two games in two weeks.\n\nThe first adapts CRITTERZ and was made with the filmmakers. The second, Bite Size Town, was built from scratch.\n\nThe post is of interest to game developers and to engineers who use AI for software projects.",
-   "why": "It offers a worked example of using a model to build whole games on a short schedule.",
-   "points": [
-    "OpenAI used GPT-Ada to build two games in two weeks.",
-    "The first adapts CRITTERZ and was made with the filmmakers.",
-    "The second, Bite Size Town, was built from scratch.",
-    "The post gives game developers and engineers a worked example of building whole games with a model."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/8b0804f38e3226.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "GPT-Ada ဖြင့် ဂိမ်းများ ဖန်တီးခြင်း",
-    "points": [
-     "OpenAI သည် GPT-Ada ကို အသုံးပြု၍ နှစ်ပတ်အတွင်း ဂိမ်းနှစ်ခု ဖန်တီးခဲ့ပါသည်။",
-     "ပထမဂိမ်းသည် CRITTERZ ကို ဂိမ်းအဖြစ် ပြန်လည်ဖန်တီးထားခြင်းဖြစ်ပြီး ရုပ်ရှင်ဖန်တီးသူများနှင့်အတူ ပြုလုပ်ခဲ့ပါသည်။",
-     "ဒုတိယဂိမ်း Bite Size Town ကိုမူ အစအဆုံး အသစ်တည်ဆောက်ခဲ့ပါသည်။",
-     "ယင်းပို့စ်သည် မော်ဒယ်တစ်ခုဖြင့် ဂိမ်းတစ်ခုလုံး တည်ဆောက်ပုံ လက်တွေ့နမူနာကို ဂိမ်း developer များနှင့် အင်ဂျင်နီယာများအား ပေးထားပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:1c9692f31592",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Hebbia with GPT-6.3 Astra",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "agents",
-   "what": "An OpenAI customer story on Hebbia, which uses GPT-6.3 Astra to help deal teams work with financial numbers.",
-   "body": "OpenAI published a customer story about Hebbia's use of GPT-6.3 Astra.\n\nThe headline says Hebbia gets the right answer in 40% fewer steps. The feed text does not say what the comparison is against or how it was measured.\n\nThe goal is for deal teams to spend less time piecing numbers together and more time weighing what they mean.",
-   "why": "Fewer steps per answer can matter for multi-step AI products, though this figure comes from a vendor's customer story.",
-   "points": [
-    "OpenAI published a customer story on Hebbia's use of GPT-6.3 Astra.",
-    "The headline says Hebbia gets the right answer in 40% fewer steps.",
-    "The feed text does not say what the comparison is against or how it was measured.",
-    "The goal is for deal teams to spend less time piecing numbers together."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/409a7c6144be8a.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "GPT-6.3 Astra ကို အသုံးပြုနေသည့် Hebbia",
-    "points": [
-     "Hebbia ၏ GPT-6.3 Astra အသုံးပြုမှုနှင့်ပတ်သက်သော customer story တစ်ခုကို OpenAI က ထုတ်ဝေခဲ့သည်။",
-     "Hebbia သည် အဆင့် 40% ပိုနည်းနည်းဖြင့် အဖြေမှန်ကို ရရှိသည်ဟု ခေါင်းစဉ်တွင် ဆိုထားသည်။",
-     "မည်သည့်အရာနှင့် နှိုင်းယှဉ်ထားသည်၊ မည်သို့ တိုင်းတာထားသည်ကို feed စာသားတွင် မဖော်ပြထားပါ။",
-     "ရည်ရွယ်ချက်မှာ deal team များ ကိန်းဂဏန်းများ လိုက်လံစုစည်းရသည့် အချိန်ကို လျှော့ချရန် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36025",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "DiffScenario: Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
-   "url": "http://arxiv.org/abs/2612.36025v1",
-   "org": "Huiwen Yang et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A tool that generates risky but realistic traffic scenarios for testing self-driving systems in simulation.",
-   "body": "Testing self-driving systems needs scenes where nearby vehicles interact with the car and expose unsafe decisions. Search-based methods need costly simulation runs, and learning-based ones often use fixed templates or overlook interactions.\n\nDiffScenario pairs a conditional diffusion model with a latent world model. The world model predicts how the tested car will respond, then rates risk and interaction. Those ratings are used to fine-tune the diffusion model. Smoothness guidence keeps paths usable by simulator controllers.\n\nThe authors compare it with four baselines on two driving systems, one end-to-end and one modular. It is for driving safety and test teams.",
-   "why": "It uses a learned model to judge interactions, which could help teams find unsafe driving behavior with fewer costly simulation runs.",
-   "points": [
-    "DiffScenario generates risky but realistic traffic scenes for testing self-driving systems in simulation.",
-    "A world model predicts the tested car's response, and its risk ratings fine-tune a diffusion model.",
-    "The authors compared it with four baselines on two driving systems, one end-to-end and one modular.",
-    "It could help driving safety teams find unsafe behavior with fewer costly simulation runs."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-21",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.36025v1/background.png",
-    "credit": "Figure from the paper by Huiwen Yang et al., arXiv 2612.36025",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.36025"
-   },
-   "my": {
-    "title": "DiffScenario: Latent World Model များမှတစ်ဆင့် ဘေးကင်းရေးအတွက် အရေးကြီးသော အခြေအနေများ ဖန်တီးရန် Interaction-Aware Diffusion",
-    "points": [
-     "DiffScenario သည် ကိုယ်တိုင်မောင်းစနစ်များကို simulation တွင် စမ်းသပ်ရန်အတွက် အန္တရာယ်ရှိသော်လည်း လက်တွေ့ဆန်သည့် ယာဉ်အသွားအလာ မြင်ကွင်းများကို ဖန်တီးပေးသည်။",
-     "World model တစ်ခုက စမ်းသပ်ခံကား၏ တုံ့ပြန်မှုကို ခန့်မှန်းပြီး ၎င်း၏ အန္တရာယ်အဆင့်သတ်မှတ်ချက်များဖြင့် diffusion model ကို fine-tune လုပ်သည်။",
-     "စာတမ်းရေးသူများက ၎င်းကို end-to-end စနစ်တစ်ခုနှင့် modular စနစ်တစ်ခုဟူသော ကိုယ်တိုင်မောင်းစနစ် နှစ်ခုပေါ်တွင် baseline လေးခုနှင့် နှိုင်းယှဉ်ခဲ့သည်။",
-     "ယာဉ်မောင်းဘေးကင်းရေးအဖွဲ့များအနေဖြင့် ကုန်ကျစရိတ်များသော simulation အကြိမ်ရေ ပိုနည်းနည်းဖြင့် ဘေးမကင်းသော အပြုအမူများကို ရှာဖွေနိုင်ရန် အထောက်အကူ ဖြစ်နိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
    }
   }
  ]
