@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:32+09:00",
+ "updated": "2026-12-28T18:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Trump said he won't sign the chip export bill but will let it become law around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
-   "trend": "Many of today's open releases are small models that run on a single home GPU or even a CPU, covering voice, computer use and robotics, though most of their scores come from the makers' own tests. Control over AI is also tightening, with chip export limits, Gemini refusing some code-breaking help, South Korea's privacy guide for agents and California's rule on model downloads.",
-   "focus": "SlotWorld stands out: an air hockey policy trained for 29 seconds inside its object-based world model won 18 of 20 games on real robot arms, though that is its only real-robot control test. Also worth a look are Uspace, an open VLM that tracks depth and camera position from streaming video, and DM1-Flash, a small open VLA that finished 63% of its real-robot tries but only 23% on a robot setup it had never seen."
+   "lead": "Rules on AI and chips moved on several fronts: China's lawmakers gave a first review to a national AI law with 81 articles, while Trump said he won't sign the US chip export bill but will let it become law, reportedly around January 1.",
+   "trend": "Many of the day's open releases are small models that run on a single home GPU or even a CPU, covering robots, voice, video and computer use, though most results come from the makers' own tests. Security was the other thread, with a break-in at Mistral's Vibe sandboxes, harmful agent skills topping skills.sh searches, and new Gemini limits on code-breaking.",
+   "focus": "World models are being used more directly for robot control: SlotWorld trained an air hockey policy in 29 seconds that won 18 of 20 real-robot games, and MIRAI finished six home tasks 70% to 100% of the time on a real arm. DM1-Flash is a small open VLA that finished 63% of real-robot tries but fell to 23% on a new setup, and Uspace is an open VLM that tracks depth and camera position from live video without a separate 3D model."
   },
   {
    "type": "daily",
@@ -465,9 +465,32 @@
    "src": "TechNode Global and MLQ news, citing Xinhua",
    "area": "other",
    "what": "A draft AI law with 81 articles went to China's top lawmakers for a first review, in a session that ends December 31. It sorts AI into levels with different rules, adds special rules for 'critical AI', and sets legal liability for safety failures. The full text isn't public, and no date for a vote was given.",
+   "points": [
+    "A draft national AI law with 81 articles went to China's top lawmakers for a first review.",
+    "It sorts AI into levels with different rules and adds special rules for \"critical AI\".",
+    "The draft also sets legal liability for safety failures.",
+    "The review session ends December 31, but the full text isn't public and no vote date was given."
+   ],
    "hot": true,
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/f4d8dc6eae6a00.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "တရုတ်၏ ပထမဆုံး အမျိုးသားအဆင့် AI ဥပဒေကို ပထမအကြိမ် ဆွေးနွေးသုံးသပ်",
+    "points": [
+     "အပိုဒ် 81 ခုပါ အမျိုးသားအဆင့် AI ဥပဒေကြမ်းကို ပထမအကြိမ် သုံးသပ်ရန် တရုတ်၏ အမြင့်ဆုံး ဥပဒေပြုအဖွဲ့ထံ တင်သွင်းခဲ့သည်။",
+     "ဥပဒေကြမ်းက AI ကို စည်းမျဉ်းမတူသည့် အဆင့်များအဖြစ် ခွဲခြားထားပြီး \"critical AI\" (အရေးကြီး AI) အတွက် အထူးစည်းမျဉ်းများ ထပ်ထည့်ထားသည်။",
+     "ဘေးကင်းရေး ချို့ယွင်းမှုများအတွက် ဥပဒေအရ တာဝန်ယူရမှုကိုလည်း သတ်မှတ်ထားသည်။",
+     "သုံးသပ်ဆွေးနွေးသည့် အစည်းအဝေးသည် ဒီဇင်ဘာ 31 ရက်တွင် ပြီးဆုံးမည်ဖြစ်သော်လည်း စာသားအပြည့်အစုံကို ထုတ်ပြန်မထားဘဲ မဲခွဲမည့်ရက်ကိုလည်း မဖော်ပြထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:duo-1-2-fast-weights",
@@ -478,11 +501,39 @@
    "src": "Hugging Face model cards and the Duo technical report",
    "area": "omni",
    "what": "New open weights for a world model that watches and listens to you while it answers with live video and sound, and you can interrupt it. The new version makes each piece of video in 4 steps, where the base model uses 50. The model card gives no speed or quality scores.",
+   "points": [
+    "inclusionAI, part of Ant Group, released new open weights for its Duo 1.2 world model.",
+    "The model watches and listens while answering with live video and sound, and users can interrupt it.",
+    "The new version makes each piece of video in 4 steps, compared with 50 for the base model.",
+    "The model card gives no speed or quality scores."
+   ],
+   "types": [
+    "omni",
+    "world",
+    "video"
+   ],
    "hot": true,
    "pc": "no",
    "pcnote": "The 8-bit video part alone is about 46 GB, and it needs the large base package too.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/5b858742119b68.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Duo 1.2 fast weights",
+    "points": [
+     "Ant Group ၏ အစိတ်အပိုင်းဖြစ်သော inclusionAI က ၎င်း၏ Duo 1.2 world model အတွက် open weights အသစ်များ ထုတ်ပြန်ခဲ့သည်။",
+     "ဤမော်ဒယ်သည် တိုက်ရိုက် ဗီဒီယိုနှင့် အသံဖြင့် ပြန်ဖြေနေစဉ် ကြည့်ရှုနားထောင်နိုင်ပြီး အသုံးပြုသူများက ကြားဖြတ်ပြောနိုင်သည်။",
+     "ဗားရှင်းအသစ်သည် ဗီဒီယိုအပိုင်းတစ်ခုစီကို 4 steps ဖြင့် ဖန်တီးပြီး အခြေခံမော်ဒယ်မှာမူ 50 steps သုံးရသည်။",
+     "model card တွင် အမြန်နှုန်း သို့မဟုတ် အရည်အသွေး ရမှတ်များ ဖော်ပြမထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:one-policy-for-15-robot-dogs",
@@ -493,12 +544,38 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "One tiny open network walks 15 different robot dogs in simulation, including Unitree Go2 and Boston Dynamics Spot. Six of them were never in its training. In the maker's own test, 445 of 450 walks passed. Nobody has reported trying it on a real robot, and it only learned flat floors.",
+   "points": [
+    "One open network from urdfbase walks 15 different robot dogs in simulation, using a 128 KB policy file.",
+    "The robots include Unitree Go2 and Boston Dynamics Spot, and six of the 15 were never in training.",
+    "In the maker's own test, 445 of 450 walks passed.",
+    "It only learned flat floors, and nobody has reported trying it on a real robot."
+   ],
+   "types": [
+    "vla"
+   ],
    "size": "128 KB policy file",
    "hot": true,
    "pc": "yes",
    "pcnote": "The network is tiny, and there is a browser demo.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/d0142e75101fdd.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "စက်ရုပ်ခွေး 15 မျိုးအတွက် policy တစ်ခုတည်း",
+    "points": [
+     "urdfbase ၏ open network တစ်ခုက 128 KB policy ဖိုင်ကို သုံး၍ မတူညီသော စက်ရုပ်ခွေး 15 မျိုးကို simulation ထဲတွင် လမ်းလျှောက်စေနိုင်သည်။",
+     "စက်ရုပ်များတွင် Unitree Go2 နှင့် Boston Dynamics Spot တို့ ပါဝင်ပြီး 15 မျိုးအနက် ခြောက်မျိုးကို လေ့ကျင့်စဉ်က လုံးဝ မထည့်ခဲ့ပါ။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် လမ်းလျှောက်မှု 450 အနက် 445 ခု အောင်မြင်ခဲ့သည်။",
+     "ညီညာသော ကြမ်းပြင်ကိုသာ သင်ယူထားပြီး စက်ရုပ်အစစ်ပေါ်တွင် စမ်းသပ်ကြောင်း မည်သူမျှ ဖော်ပြထားခြင်း မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:mirai-open-weights",
@@ -509,12 +586,39 @@
    "src": "Hugging Face model card and project page",
    "area": "vlm",
    "what": "A world action model that imagines several futures before it moves, then picks the action closest to all the others. On a real robot arm it finished six home tasks 70% to 100% of the time, with 20 tries each. The paper is still under review.",
+   "points": [
+    "HKBU Robot released open weights for MIRAI, a world action model for robots.",
+    "It imagines several futures before moving, then picks the action closest to all the others.",
+    "A real robot arm finished six home tasks 70% to 100% of the time, with 20 tries each.",
+    "Running one version takes about 11.6 GB, and the paper is still under review."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "size": "About 11.6 GB to run one version",
    "hot": true,
    "pc": "tight",
    "pcnote": "The policy file is about 11 GB, and it also loads a separate text encoder and video codec.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/c07ddbc0ae22bc.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MIRAI open weights",
+    "points": [
+     "HKBU Robot က စက်ရုပ်များအတွက် world action model ဖြစ်သော MIRAI ၏ open weights ကို ထုတ်ပြန်ခဲ့သည်။",
+     "ဤမော်ဒယ်သည် မလှုပ်ရှားမီ ဖြစ်နိုင်ခြေရှိသော အနာဂတ်အခြေအနေ အများအပြားကို စိတ်ကူးပုံဖော်ပြီးနောက် ကျန်အားလုံးနှင့် အနီးစပ်ဆုံး လုပ်ဆောင်ချက်ကို ရွေးချယ်သည်။",
+     "စက်ရုပ်လက်တံ အစစ်တစ်ခုသည် အိမ်တွင်းအလုပ် ခြောက်ခုကို တစ်ခုလျှင် 20 ကြိမ်စီ စမ်းသပ်ရာတွင် 70% မှ 100% အထိ ပြီးမြောက်အောင် လုပ်နိုင်ခဲ့သည်။",
+     "ဗားရှင်းတစ်ခုကို run ရန် 11.6 GB ခန့် လိုအပ်ပြီး သုတေသနစာတမ်းမှာ သုံးသပ်စစ်ဆေးဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:a-world-model-inside-a-computer-monitor",
@@ -525,24 +629,38 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "A tiny open world model runs four small living worlds on the chip inside an HP monitor, about four steps a second. It predicts weather, plants and animals, and ordinary code draws the picture. The maker warns that changing a monitor's software can break it for good.",
+   "points": [
+    "A tiny open world model runs four small living worlds on the chip inside an HP monitor.",
+    "It has about 105,000 parameters and runs at about four steps a second.",
+    "The model predicts weather, plants and animals, while ordinary code draws the picture.",
+    "The maker warns that changing a monitor's software can break it for good."
+   ],
+   "types": [
+    "world"
+   ],
    "size": "About 105,000 parameters",
    "hot": true,
    "pc": "yes",
    "pcnote": "The model file is about 147 KB, and the code runs without the monitor.",
    "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:mistral-says-an-intruder-reached-vibe-sandboxes",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Mistral says an intruder reached Vibe sandboxes",
-   "org": "Mistral",
-   "src": "The Hacker News, and Bloomberg via Business Standard",
-   "area": "agents",
-   "what": "Someone used stolen credentials to get into some cloud workspaces of Mistral's coding agent, made on November 3 and 4. Source code, uploaded files and session history may have been exposed. Mistral says it stopped the access within hours, but can't confirm what was copied. It is telling affected customers directly.",
-   "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/89435cfed0ddc2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ကွန်ပျူတာ monitor ထဲက world model",
+    "points": [
+     "သေးငယ်သော open world model တစ်ခုက HP monitor အတွင်းရှိ chip ပေါ်တွင် သက်ရှိကမ္ဘာငယ် လေးခုကို run ပေးသည်။",
+     "၎င်းတွင် parameters 105,000 ခန့် ရှိပြီး တစ်စက္ကန့်လျှင် လေး steps ခန့်ဖြင့် run သည်။",
+     "မော်ဒယ်က ရာသီဥတု၊ အပင်နှင့် တိရစ္ဆာန်များကို ခန့်မှန်းပြီး ရုပ်ပုံကိုမူ သာမန် code က ရေးဆွဲသည်။",
+     "monitor ၏ software ကို ပြောင်းလဲခြင်းကြောင့် ပြန်ပြင်မရအောင် ပျက်စီးသွားနိုင်ကြောင်း ဖန်တီးသူက သတိပေးထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:nemotron-4-lightning-and-super-show-up-in-nvidia-s-code",
@@ -824,6 +942,80 @@
      "ဖန်တီးသူ၏ ကိုယ်ပိုင် OSWorld-Verified စမ်းသပ်မှုများတွင် 4B သည် 57.1 ရမှတ်ရခဲ့ပြီး မူရင်း model ၏ 50.1 ထက် မြင့်တက်လာသည်။",
      "9B ဗားရှင်းသည် အဆိုပါ စမ်းသပ်မှုများတွင်ပင် 59.9 ရမှတ်ရခဲ့သည်။",
      "4B ၏ တိုးတက်မှု ထက်ဝက်ကျော်မှာ မဖြစ်နိုင်သော အလုပ်များကို ခွဲခြားသိရှိခြင်းကြောင့် ဖြစ်သော်လည်း တစ်ခါတစ်ရံ လုပ်၍ရသော အလုပ်များကိုပါ လက်လျှော့တတ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:88071725d5e9",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Trump warns against tighter US chip export controls",
+   "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Donald Trump said tighter US chip export controls could trigger World War III, according to Axios. He says he won't sign the Export Controls Modernization Act but has not announced a veto.",
+   "body": "Donald Trump has warned that tighter US chip export controls could trigger World War III, The Decoder reports, citing Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry.\n\nThe bill is the Export Controls Modernization Act. Trump says he will not sign it, but he has not announced a veto. It could still become law by the end of the year.\n\nThe story is relevant to anyone following chip supply and US trade policy.",
+   "why": "Changes to chip export rules could affect who can buy AI hardware, so teams that depend on it may want to follow the bill.",
+   "points": [
+    "Trump said tighter chip export controls could trigger World War III, according to Axios.",
+    "He argues the bill would lead to a Chinese attack on Taiwan.",
+    "He won't sign the bill, but has not announced a veto.",
+    "The bill could still become law by the end of the year."
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/701328a99ab5fa.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "အမေရိကန် chip တင်ပို့မှု ထိန်းချုပ်ချက်များ တင်းကျပ်ခြင်းကို Trump သတိပေး",
+    "points": [
+     "Chip တင်ပို့မှု ထိန်းချုပ်ချက်များကို ပိုမိုတင်းကျပ်ပါက တတိယကမ္ဘာစစ် ဖြစ်ပွားစေနိုင်သည်ဟု Trump ပြောကြားကြောင်း Axios က ဆိုသည်။",
+     "ဤဥပဒေကြမ်းသည် တရုတ်က ထိုင်ဝမ်ကို တိုက်ခိုက်လာစေလိမ့်မည်ဟု ၎င်းက စောဒကတက်သည်။",
+     "၎င်းသည် ဥပဒေကြမ်းကို လက်မှတ်ထိုးမည်မဟုတ်သော်လည်း veto (ပယ်ချခွင့်အာဏာ) သုံးမည်ဟု မကြေညာသေးပါ။",
+     "ဥပဒေကြမ်းသည် ယခုနှစ်ကုန်မတိုင်မီ ဥပဒေဖြစ်လာနိုင်သေးသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:mistral-says-an-intruder-reached-vibe-sandboxes",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Mistral says an intruder reached Vibe sandboxes",
+   "org": "Mistral",
+   "src": "The Hacker News, and Bloomberg via Business Standard",
+   "area": "agents",
+   "what": "Someone used stolen credentials to get into some cloud workspaces of Mistral's coding agent, made on November 3 and 4. Source code, uploaded files and session history may have been exposed. Mistral says it stopped the access within hours, but can't confirm what was copied. It is telling affected customers directly.",
+   "points": [
+    "Someone used stolen credentials to enter some cloud workspaces of Mistral's coding agent.",
+    "The affected workspaces were made on November 3 and 4.",
+    "Source code, uploaded files and session history may have been exposed.",
+    "Mistral says it stopped access within hours, can't confirm what was copied, and is telling affected customers directly."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/8b0804f38e3226.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ကျူးကျော်သူတစ်ဦး Vibe sandboxes များထံ ဝင်ရောက်နိုင်ခဲ့ဟု Mistral ဆို",
+    "points": [
+     "တစ်စုံတစ်ဦးက ခိုးယူထားသော အကောင့်ဝင်အချက်အလက်များကို သုံး၍ Mistral ၏ coding agent မှ cloud workspace အချို့ထဲသို့ ဝင်ရောက်ခဲ့သည်။",
+     "ထိခိုက်ခံရသော workspace များကို နိုဝင်ဘာ 3 နှင့် 4 ရက်တို့တွင် ဖန်တီးခဲ့ခြင်း ဖြစ်သည်။",
+     "source code၊ upload တင်ထားသော ဖိုင်များနှင့် session မှတ်တမ်းများ ပေါက်ကြားခဲ့နိုင်သည်။",
+     "နာရီပိုင်းအတွင်း ဝင်ရောက်မှုကို ရပ်တန့်ခဲ့ကြောင်း၊ မည်သည့်အရာများ ကူးယူခံရသည်ကို အတည်မပြုနိုင်ကြောင်းနှင့် ထိခိုက်ခံရသော customer များကို တိုက်ရိုက် အကြောင်းကြားနေကြောင်း Mistral က ဆိုသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -6250,6 +6442,46 @@
    }
   },
   {
+   "id": "paper:2612.41334",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "NumericBridge",
+   "url": "https://huggingface.co/papers/2612.41334",
+   "org": "FreedomAI",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "An open-source framework for finding and fixing numerical differences when large language models move between GPU and NPU systems. It covers inference, supervised fine-tuning and reinforcement learning.",
+   "body": "Moving a language model between GPU and NPU systems can change its predictions and parameter updates. NumericBridge is an open-source framework for finding the cause and fixing it.\n\nFrom one plain-language request, an agent can adapt both environments, run experiments, identify the cause, test a fix and draft an upstream pull request. Developers also share cases that agents can reuse later.\n\nBy December 2026, the community had documented 1,109 cases, 677 issues and 279 validated repairs. Contributors had sent 45 pull and merge requests to 21 upstream projects, with three merged. It is for AI infrastructure engineers, including those with little NPU experience.",
+   "why": "Teams moving models to NPUs get shared cases and an agent to help explain why results differ from a GPU baseline.",
+   "points": [
+    "The framework diagnoses and fixes numerical differences between GPU and NPU systems.",
+    "The community has documented 1,109 cases, 677 issues and 279 validated repairs.",
+    "Contributors sent 45 requests to 21 upstream projects, and three have been merged.",
+    "It is for infrastructure engineers, including those new to NPUs."
+   ],
+   "score": 11,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/130cd88916c1dc.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "NumericBridge",
+    "points": [
+     "ဤ framework သည် GPU နှင့် NPU စနစ်များကြားရှိ ကိန်းဂဏန်းတွက်ချက်မှု ကွာခြားချက်များကို ရှာဖွေစစ်ဆေးပြီး ပြင်ဆင်ပေးသည်။",
+     "Community က case 1,109 ခု၊ issue 677 ခုနှင့် အတည်ပြုပြီးသား ပြင်ဆင်ချက် 279 ခုကို မှတ်တမ်းတင်ထားသည်။",
+     "ပါဝင်ကူညီသူများက upstream project 21 ခုသို့ request 45 ခု ပေးပို့ခဲ့ပြီး သုံးခုကို merge လုပ်ပြီးဖြစ်သည်။",
+     "NPU ကို စတင်အသုံးပြုသူများ အပါအဝင် infrastructure အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-28",
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "paper:2612.41057",
    "kind": "paper",
    "date": "2026-12-24",
@@ -9754,6 +9986,46 @@
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "paper:2612.37610",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "Speak, Plan, Switch",
+   "url": "https://huggingface.co/papers/2612.37610",
+   "org": "Tsinghua-IVG",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A paper presenting Talk2Switch and SHINE, which let robots respond when a person changes a task by voice. The robot carries on without resetting the environment.",
+   "body": "This paper looks at robots that must follow a user whose wishes change partway through a task. It presents a benchmark and an interactive agent harness, under the names Talk2Switch and SHINE.\n\nRobots can respond to spoken task changes without the environment being reset. The approach uses shared scene memory and self-improvement, which the summary says raise instruction and interaction success. It gives no specific scores.\n\nThe work is relevant to researchers building robots that take spoken instructions.",
+   "why": "People often change their minds mid-task, so robot agents need to be built and tested for updated instructions.",
+   "points": [
+    "The paper presents a benchmark and agent harness for changing spoken instructions.",
+    "Robots can switch tasks without the environment being reset.",
+    "Shared scene memory and self-improvement are reported to raise success.",
+    "It is relevant to researchers working on voice-directed robots."
+   ],
+   "score": 21,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/91d15f379f3cbd.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Speak, Plan, Switch",
+    "points": [
+     "ဤစာတမ်းသည် ပြောင်းလဲနေသော နှုတ်ဖြင့်ညွှန်ကြားချက်များအတွက် benchmark နှင့် agent harness ကို တင်ပြထားသည်။",
+     "Robot များသည် ပတ်ဝန်းကျင်ကို reset လုပ်ရန်မလိုဘဲ လုပ်ငန်းတာဝန်များကို ပြောင်းလဲလုပ်ဆောင်နိုင်သည်။",
+     "မျှဝေထားသော မြင်ကွင်းမှတ်ဉာဏ် (scene memory) နှင့် ကိုယ်တိုင်တိုးတက်အောင်လုပ်ခြင်းတို့က အောင်မြင်မှုနှုန်းကို မြှင့်တင်ပေးကြောင်း ဖော်ပြထားသည်။",
+     "အသံဖြင့် ညွှန်ကြားနိုင်သော robot များကို လေ့လာနေသည့် သုတေသီများနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-28",
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -15971,332 +16243,6 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-25"
-   }
-  },
-  {
-   "id": "curated:apus-reflex4-10m",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "APUS Reflex4-10M",
-   "org": "APUS AI Lab",
-   "src": "Hugging Face model card",
-   "area": "open",
-   "what": "A changed version of Qwen4-35B-A3B that can search text of up to 10M tokens by keeping its memory on an SSD. It can also pick between options without writing its reasoning. In the maker's own tests its long-text average is only slightly above the original Qwen4.",
-   "points": [
-    "APUS AI Lab changed Qwen4-35B-A3B to make a model that searches very long text.",
-    "It can search up to 10M tokens by keeping its memory on an SSD.",
-    "It can also pick between options without writing out its reasoning.",
-    "In the maker's own tests, its long-text average is only slightly above the original Qwen4."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "35B MoE, 3B active",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "About 19 GB at 4-bit by size, but the maker's own setup asks for a GPU with 96 GB or more.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/0faf8d2e64155f.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "APUS Reflex4-10M",
-    "points": [
-     "APUS AI Lab သည် အလွန်ရှည်သော စာသားများအတွင်း ရှာဖွေနိုင်သည့် model တစ်ခု ပြုလုပ်ရန် Qwen4-35B-A3B ကို ပြင်ဆင်ခဲ့သည်။",
-     "၎င်း၏ memory ကို SSD ပေါ်တွင် ထားခြင်းဖြင့် token 10M အထိ ရှာဖွေနိုင်သည်။",
-     "၎င်း၏ စဉ်းစားဆင်ခြင်ပုံ (reasoning) ကို ချရေးမပြဘဲ ရွေးချယ်စရာများထဲမှ ရွေးပေးနိုင်သည်။",
-     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ၎င်း၏ စာရှည်ဆိုင်ရာ ပျမ်းမျှရလဒ်သည် မူရင်း Qwen4 ထက် အနည်းငယ်သာ ပိုမြင့်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:161319e6b534",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "GPT-Ada in Physics Research",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "research",
-   "what": "Two preprints in which physicists describe how GPT-Ada helped them with long-standing problems in cosmology and particle physics.",
-   "body": "OpenAI shared two preprints in which physicists describe their use of GPT-Ada.\n\nOne line of work models an accelerating universe. The other moves closer to simulating the Standard Model in real time. OpenAI describes the problems as decades old and the results as progress, not full solutions.\n\nThe work is of interest to physicists and others who use AI models in research.",
-   "why": "It gives concrete examples of researchers using a model on open scientific problems.",
-   "points": [
-    "OpenAI shared two preprints in which physicists describe using GPT-Ada on long-standing problems.",
-    "One models an accelerating universe; the other moves closer to simulating the Standard Model in real time.",
-    "OpenAI says the problems are decades old and calls the results progress, not full solutions.",
-    "The work gives physicists and other researchers concrete examples of using a model on open problems."
-   ],
-   "types": [
-    "llm"
-   ],
-   "hot": true,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/1b934a7c8b1d3d.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ရူပဗေဒ သုတေသနတွင် GPT-Ada",
-    "points": [
-     "ကာလကြာရှည် ဖြေရှင်းမရသေးသော ပြဿနာများတွင် ရူပဗေဒပညာရှင်များ GPT-Ada ကို အသုံးပြုပုံ ဖော်ပြထားသည့် preprint (ပညာရှင်စိစစ်မှု မခံယူရသေးသော စာတမ်း) နှစ်စောင်ကို OpenAI က မျှဝေခဲ့သည်။",
-     "တစ်စောင်က အရှိန်မြှင့် ပြန့်ကားနေသော စကြဝဠာကို မော်ဒယ်တည်ဆောက်ထားပြီး၊ နောက်တစ်စောင်က Standard Model ကို အချိန်နှင့်တစ်ပြေးညီ simulation ပြုလုပ်နိုင်ရေးဆီသို့ ပိုမိုနီးကပ်စေသည်။",
-     "ဤပြဿနာများသည် ဆယ်စုနှစ်ပေါင်းများစွာ ကြာမြင့်ပြီဖြစ်ကြောင်း OpenAI က ဆိုပြီး၊ ရလဒ်များကို အပြည့်အဝ အဖြေများမဟုတ်ဘဲ တိုးတက်မှုအဖြစ် ဖော်ပြထားသည်။",
-     "ဤလုပ်ငန်းက အဖြေမရသေးသော ပြဿနာများတွင် မော်ဒယ်ကို အသုံးပြုခြင်း၏ လက်တွေ့ဥပမာများကို ရူပဗေဒပညာရှင်များနှင့် အခြားသုတေသီများအား ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:996a2b0ffaad",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "GPT-6.2 Cyber",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "frontier",
-   "what": "OpenAI's newest cybersecurity model, made for vulnerability research and binary reverse engineering.",
-   "body": "OpenAI introduced GPT-6.2 Cyber, a model for cybersecurity work. Its two named uses are vulnerability research and binary reverse engineering.\n\nEarly access is offered through Daybreak Red. The announcement also covers cyber-critical models in Daybreak.\n\nIt is for security researchers. The feed text gives no benchmark results.",
-   "why": "Security teams get a model aimed at their work, though access is limited to an early program for now.",
-   "points": [
-    "OpenAI introduced GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering.",
-    "Early access is offered through Daybreak Red, so availability is limited for now.",
-    "The feed text gives no benchmark results.",
-    "It is meant for security researchers and security teams."
-   ],
-   "types": [
-    "llm"
-   ],
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/6a6db4cf45d351.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "GPT-6.2 Cyber",
-    "points": [
-     "OpenAI က အားနည်းချက် (vulnerability) သုတေသနနှင့် binary reverse engineering အတွက် မော်ဒယ်တစ်ခုဖြစ်သော GPT-6.2 Cyber ကို မိတ်ဆက်ခဲ့သည်။",
-     "စောစီးစွာ အသုံးပြုခွင့်ကို Daybreak Red မှတစ်ဆင့် ပေးထားသဖြင့် လောလောဆယ်တွင် ရရှိနိုင်မှု ကန့်သတ်ထားသည်။",
-     "feed ပါ စာသားတွင် benchmark ရလဒ်များ မပါရှိပါ။",
-     "၎င်းကို လုံခြုံရေး သုတေသီများနှင့် လုံခြုံရေးအဖွဲ့များအတွက် ရည်ရွယ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.35965",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
-   "url": "http://arxiv.org/abs/2612.35965v1",
-   "org": "Huawei Noah EAI Team",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "Huawei Noah's winning entry to the 2026 BEHAVIOR Challenge, in which an agent writes and revises robot code while the vision-language model stays frozen.",
-   "body": "The paper asks whether robots can improve by growing code and procedures, instead of only data, model size and compute.\n\nIts method, called HiPhys-RSI, has an agent build robot pipelines from classical perception, planning and control methods. The agent then finds failures and revises its code using execution feedback and videos. What it learns is kept as reusable procedures, tools, constraints and conditional behaviors.\n\nThe vision-language model backbone is not trained further. The solution was built for BEHAVIOR-1K and is relevant to people working on robot agents and code-as-policy systems.",
-   "why": "A challenge win for agent-written code suggests robot builders have an option besides training larger policies.",
-   "points": [
-    "Huawei Noah's team won the 2026 BEHAVIOR Challenge with an agent that writes and revises robot code.",
-    "The method, HiPhys-RSI, finds failures and fixes its code using execution feedback and videos.",
-    "Lessons are kept as reusable procedures and tools, while the vision-language model gets no further training.",
-    "It suggests robot builders have an option besides training larger policies."
-   ],
-   "hot": true,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/8cfe051a140e1e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
-    "points": [
-     "Huawei Noah ၏ အဖွဲ့သည် robot ကုဒ်ကို ရေးသားပြီး ပြန်လည်ပြင်ဆင်သည့် agent ဖြင့် 2026 BEHAVIOR Challenge တွင် အနိုင်ရခဲ့သည်။",
-     "HiPhys-RSI ဟုခေါ်သော ဤနည်းလမ်းသည် လုပ်ဆောင်ချက်မှ ရသော feedback နှင့် ဗီဒီယိုများကို အသုံးပြု၍ အမှားများကို ရှာဖွေပြီး ၎င်း၏ကုဒ်ကို ပြင်ဆင်သည်။",
-     "ရရှိသော သင်ခန်းစာများကို ပြန်သုံးနိုင်သည့် လုပ်ထုံးလုပ်နည်းများနှင့် tool များအဖြစ် သိမ်းဆည်းထားပြီး၊ vision-language model ကို ထပ်မံ training ပေးခြင်း မရှိပါ။",
-     "robot တည်ဆောက်သူများအတွက် ပိုကြီးသော policy များကို training ပေးခြင်းအပြင် အခြားရွေးချယ်စရာတစ်ခု ရှိကြောင်း ၎င်းက ညွှန်ပြနေသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35593",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-   "url": "https://huggingface.co/papers/2612.35593",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A computer-use agent that listens, watches and acts at the same time, so it can work while the user speaks and respond to interruptions. It needs no extra training.",
-   "body": "The authors say existing open-source computer-use agents take turns and rely on heavy reasoning, which makes them too slow for real-time use. Full-duplex models built for spoken dialogue fall short on desktop tasks.\n\nMiniSkydive separates continuous audio-visual perception from action. It combines fast interface control with slower planning when needed, over a shared context. A compact rolling context, with recall of raw history on demand, keeps context length bounded.\n\nIt is aimed at people building desktop assistants that work alongside a user.",
-   "why": "It shows a way to build a real-time desktop agent without training a new model.",
-   "points": [
-    "MiniSkydive is a computer-use agent that listens, watches and acts at the same time.",
-    "It can work while the user speaks and respond to interruptions, with no extra training.",
-    "It pairs fast interface control with slower planning when needed, and keeps context length bounded.",
-    "It is for people building desktop assistants that work alongside a user."
-   ],
-   "score": 34,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/5f515f12e34883.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-    "points": [
-     "MiniSkydive သည် တစ်ချိန်တည်းတွင် နားထောင်၊ ကြည့်ရှုပြီး လုပ်ဆောင်နိုင်သော computer-use agent ဖြစ်သည်။",
-     "အပို training မလိုဘဲ အသုံးပြုသူ စကားပြောနေစဉ် အလုပ်လုပ်နိုင်ပြီး ကြားဖြတ်ပြောဆိုမှုများကိုလည်း တုံ့ပြန်နိုင်သည်။",
-     "၎င်းသည် မြန်ဆန်သော interface ထိန်းချုပ်မှုကို လိုအပ်သည့်အခါ ပိုနှေးသော အစီအစဉ်ရေးဆွဲမှုနှင့် တွဲဖက်ထားပြီး context အရှည်ကို ကန့်သတ်ဘောင်အတွင်း ထိန်းထားသည်။",
-     "အသုံးပြုသူနှင့်အတူ ယှဉ်တွဲအလုပ်လုပ်သော desktop assistant များ တည်ဆောက်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.34357",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Angle-Scheduled Muon",
-   "url": "https://huggingface.co/papers/2612.34357",
-   "org": "AMAP-ML",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper that changes the Muon optimizer by replacing its implicit step decay with an explicit schedule. Updates are scaled relative to the current size of the weights.",
-   "body": "The paper looks at Muon, an optimizer used to train neural networks. It says Muon has an implicit step decay, and replaces that with an explicit schedule for the angular step.\n\nThe method scales each update relative to the current weight norms. The authors report better results in language modeling and image classification with minimal overhead.\n\nThe summary gives no exact figures. The work is for people who train models and tune optimizers.",
-   "why": "People training with Muon may get more direct control over step size at little extra cost.",
-   "points": [
-    "The method replaces Muon's implicit step decay with an explicit angular-step schedule.",
-    "Updates are scaled relative to current weight norms.",
-    "The authors report gains in language modeling and image classification with minimal overhead.",
-    "It is for people who train models and tune optimizers."
-   ],
-   "score": 34,
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/library/c4526b07595c25.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Angle-Scheduled Muon",
-    "points": [
-     "ဤနည်းလမ်းသည် Muon ၏ သွယ်ဝိုက်သော step decay ကို တိကျစွာ သတ်မှတ်ထားသည့် angular-step schedule ဖြင့် အစားထိုးသည်။",
-     "update များ၏ အရွယ်အစားကို လက်ရှိ weight norm များနှင့် အချိုးကျ ချိန်ညှိသည်။",
-     "အပို overhead အနည်းငယ်မျှဖြင့် language modeling နှင့် image classification တွင် ပိုမိုကောင်းမွန်လာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "model များ train သူများနှင့် optimizer များကို ချိန်ညှိသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-28",
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
-   "id": "paper:2612.35524",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Omni-Agent: Harnessing Agents for Any Modality",
-   "url": "https://huggingface.co/papers/2612.35524",
-   "org": "Omni Verses",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "An open-source agent harness that lets any LLM read and reason over many kinds of data, such as medical volumes, radar and 3D scans, without training.",
-   "body": "Omni-Agent is an open-source harness that helps any LLM work with data beyond text, images, audio and video. The authors list 126 modalities and say native omni-modal models take in only 15 of them.\n\nIts Sense layer covers eleven data forms and checks how each file is decoded. Its Mind layer solves a question along separate paths and measures the files again where they disagree.\n\nThe authors tested ten backbones, including seven open-weight models from 9B to 552B parameters. Compared with a tools-only agent, perception on hard tasks rose by 10.1 points and overall answer accuracy by 8.8 points on average. It is for engineers whose agents must read unusual file types.",
-   "why": "Builders can add support for unusual data types to an existing LLM without training a new model.",
-   "points": [
-    "Omni-Agent is an open-source harness that works with any LLM and needs no training.",
-    "Perception on hard tasks rose 10.1 points on average over a tools-only agent.",
-    "Overall answer accuracy rose 8.8 points on average, with gains on all ten backbones.",
-    "It suits engineers working with data such as medical volumes, seismic signals or radar."
-   ],
-   "score": 30,
-   "seen": "2026-12-26",
-   "by": "claude",
-   "art": "art/library/5f515f12e34883.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Omni-Agent: Harnessing Agents for Any Modality",
-    "points": [
-     "Omni-Agent သည် မည်သည့် LLM နှင့်မဆို တွဲသုံးနိုင်ပြီး training လုပ်ရန်မလိုသော open-source harness တစ်ခု ဖြစ်သည်။",
-     "ခက်ခဲသော task များတွင် perception (အချက်အလက် ခံယူနားလည်မှု) သည် tools ကိုသာ သုံးသည့် agent ထက် ပျမ်းမျှ 10.1 မှတ် တိုးလာသည်။",
-     "အဖြေ၏ ခြုံငုံ တိကျမှုမှာ ပျမ်းမျှ 8.8 မှတ် တိုးလာပြီး backbone 10 ခုစလုံးတွင် တိုးတက်မှု ရှိသည်။",
-     "၎င်းသည် ဆေးဘက်ဆိုင်ရာ volume data၊ ငလျင်လှိုင်း signal သို့မဟုတ် radar ကဲ့သို့သော data များနှင့် အလုပ်လုပ်သည့် engineer များအတွက် သင့်တော်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-26",
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "paper:2612.35410",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-   "url": "https://huggingface.co/papers/2612.35410",
-   "org": "Tsinghua University",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A benchmark that tests analog chip layouts made by LLM agents beyond basic verification. It checks how the layouts hold up under physical stress tests.",
-   "body": "BeyondDRC is a benchmark from Tsinghua University for analog circuit layouts generated by LLM agents, which it stress-tests against human experts.\n\nIt goes further than basic verification. The authors found that most layouts that pass the basic checks still degrade under physical stress tests. Concise guidelines reduced these losses more effectively than visual feedback or in-loop diagnostics.\n\nThe work is for people building or judging AI agents for chip design. The summary does not give exact scores.",
-   "why": "It shows that passing basic checks does not prove an agent's work is sound, and that short guidelines can help more than extra feedback.",
-   "points": [
-    "BeyondDRC tests LLM-generated analog circuit layouts beyond basic verification.",
-    "Most layouts that pass basic checks still degrade under physical stress tests.",
-    "Concise guidelines cut losses more than visual feedback or in-loop diagnostics.",
-    "It is useful for teams building or evaluating chip design agents."
-   ],
-   "score": 24,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/3a9b7facc9424b.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-    "points": [
-     "BeyondDRC သည် LLM က ထုတ်လုပ်သော analog circuit layout များကို အခြေခံ စစ်ဆေးအတည်ပြုခြင်းထက် ကျော်လွန်၍ စမ်းသပ်သည်။",
-     "အခြေခံစစ်ဆေးမှုများကို အောင်မြင်သော layout အများစုသည် ရူပပိုင်းဆိုင်ရာ stress test များအောက်တွင် စွမ်းဆောင်ရည် ကျဆင်းနေဆဲဖြစ်သည်။",
-     "အမြင်အာရုံဆိုင်ရာ feedback သို့မဟုတ် loop အတွင်း diagnostics များထက် တိုတိုရှင်းရှင်း လမ်းညွှန်ချက်များက ဆုံးရှုံးမှုကို ပိုမိုလျှော့ချပေးသည်။",
-     "chip design agent များကို တည်ဆောက်နေသော သို့မဟုတ် အကဲဖြတ်နေသော အဖွဲ့များအတွက် အသုံးဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
    }
   }
  ]
