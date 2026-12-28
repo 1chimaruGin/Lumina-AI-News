@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:43+09:00",
+ "updated": "2026-12-28T12:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Trump says he won't sign the chip export bill but will let it become law, reportedly around January 1, barring sales of NVIDIA's Blackwell chips to China and asking for safeguards such as location checks on advanced chips.",
-   "trend": "Many of today's releases are small open models that fit on one consumer GPU or even a CPU, covering computer use, robot control and driving, but most of their scores come from the makers' own tests. Security is the other thread, with Google limiting Gemini's help with breaking encryption, new research on hidden backdoors in language models, and Asia on high cyber alert.",
-   "focus": "SlotWorld is the one to look at first: an air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, though that is its only real-robot control test. DM1-Flash is a small open VLA that finished 63% of 534 real-robot tries but fell to 23% on a setup it had never seen, and the shrunken Alpamayo 1.5 cuts memory from about 21 GB to 4.4 GB with about the same path errors on 100 scenes."
+   "lead": "Trump says he won't sign the chip export bill but will let it become law around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
+   "trend": "Many of today's open releases are small models that run on a single consumer GPU or even a CPU, covering speech, computer use, driving and robot control, though most results come from the makers' own tests. In China, carmakers are pushing driving assistance into cheaper cars and heavy trucks while tying up with chip suppliers or selling their own chips.",
+   "focus": "SlotWorld is the one to look at first: its air hockey policy, trained for 29 seconds inside a small object-based world model, won 18 of 20 real-robot games, though that is its only real-robot control test. DM1-Flash is a small open VLA that finished 63% of real-robot tries but fell to 23% on an unseen setup, Obs2Act raised success by 40 points over a notes-only version without retraining, and Alpamayo 1.5 10B now fits in about 4.4 GB with similar path errors in the developer's own test."
   },
   {
    "type": "daily",
@@ -457,56 +457,6 @@
  ],
  "items": [
   {
-   "id": "curated:byd-brings-city-self-driving-help-to-about-3-million-cars",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "BYD brings city self-driving help to about 3 million cars",
-   "org": "BYD",
-   "src": "CnEVPost and same-day coverage of BYD's launch event",
-   "area": "vlm",
-   "what": "BYD is sending city driving assistance to its cheaper God's Eye C cars as a free update, using cameras and no LiDAR. The first models got it on December 27, and more, including the low-cost Seagull, follow by the end of February 2027. The driver still has to supervise, and BYD's one-year city driving liability cover does not include these cars.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:xpeng-s-chip-unit-signs-a-deal-for-driverless-heavy-trucks",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "XPeng's chip unit signs a deal for driverless heavy trucks",
-   "org": "XPeng",
-   "src": "CnEVPost",
-   "area": "vlm",
-   "what": "XPeng's chip business, now called Xenith, will work with Senior Intelligent Driving and Joynext on driving computers built on XPeng's own Turing AI chip. The goal is heavy vehicles that drive themselves in places like ports and rail hubs. No launch date or order size was given.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:byd-plans-to-buy-more-of-horizon-robotics",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "BYD plans to buy more of Horizon Robotics",
-   "org": "BYD and Horizon Robotics",
-   "src": "CnEVPost",
-   "area": "other",
-   "what": "BYD agreed to buy about HK$390 million of new shares in Horizon Robotics, which makes the driving chip in BYD's entry-level system. Warrants could take the total to about HK$780 million. The two also signed a five-year plan that covers driving chips and robots, but Horizon's shareholders still have to approve the share sale.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:obs2act",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Obs2Act",
-   "org": "Fudan University",
-   "src": "Research paper",
-   "area": "vlm",
-   "what": "A way for robots to get better with practice without retraining the model. After each try, an AI reviews what happened, writes down lessons and builds or fixes small vision tools. On three real-robot tasks, success rose 40 percentage points over a version that kept only written notes.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
    "id": "curated:yuzu-tts-nano",
    "kind": "post",
    "date": "2026-12-28",
@@ -515,12 +465,38 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "An open English voice that fits in an app of under 1 MB and runs offline on one CPU thread. The maker trained the original voice from scratch on one 8 GB RTX 2070, with about nine hours of one person reading aloud. It has one voice and speaks only English.",
+   "points": [
+    "Yuzu-TTS Nano is an open English voice from Sxlo777, with a size of about 2M.",
+    "It fits in an app of under 1 MB and runs offline on one CPU thread.",
+    "The original voice was trained from scratch on one 8 GB RTX 2070 with about nine hours of speech.",
+    "It has only one voice and speaks no language other than English."
+   ],
+   "types": [
+    "speech"
+   ],
    "size": "About 2M; app under 1 MB",
    "hot": true,
    "pc": "yes",
    "pcnote": "Needs no GPU, and its player can play sound directly on Windows.",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/fe394c5628904c.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Yuzu-TTS Nano",
+    "points": [
+     "Yuzu-TTS Nano က Sxlo777 ရဲ့ open အင်္ဂလိပ်အသံမော်ဒယ်ဖြစ်ပြီး အရွယ်အစား 2M ခန့် ရှိပါတယ်။",
+     "1 MB အောက် app ထဲမှာ ထည့်နိုင်ပြီး CPU thread တစ်ခုတည်းနဲ့ offline အလုပ်လုပ်ပါတယ်။",
+     "မူရင်းအသံကို 8 GB RTX 2070 တစ်လုံးပေါ်မှာ 9 နာရီခန့်စာ စကားပြောအသံနဲ့ အစကနေ train ထားတာ ဖြစ်ပါတယ်။",
+     "အသံတစ်မျိုးတည်းသာ ရှိပြီး အင်္ဂလိပ်ဘာသာကလွဲလို့ တခြားဘာသာ မပြောနိုင်ပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:trump-won-t-sign-the-chip-export-bill-but-lets-it-become-law",
@@ -643,6 +619,41 @@
    }
   },
   {
+   "id": "curated:xpeng-s-chip-unit-signs-a-deal-for-driverless-heavy-trucks",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "XPeng's chip unit signs a deal for driverless heavy trucks",
+   "org": "XPeng",
+   "src": "CnEVPost",
+   "area": "vlm",
+   "what": "XPeng's chip business, now called Xenith, will work with Senior Intelligent Driving and Joynext on driving computers built on XPeng's own Turing AI chip. The goal is heavy vehicles that drive themselves in places like ports and rail hubs. No launch date or order size was given.",
+   "points": [
+    "XPeng's chip business, now called Xenith, will work with Senior Intelligent Driving and Joynext.",
+    "They will work on driving computers built on XPeng's own Turing AI chip.",
+    "The goal is heavy vehicles that drive themselves in places like ports and rail hubs.",
+    "No launch date or order size was given."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/8a47baea7ca30b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "XPeng ရဲ့ chip လုပ်ငန်းခွဲက ယာဉ်မောင်းမဲ့ ကုန်တင်ကားကြီးများအတွက် သဘောတူညီချက် လက်မှတ်ထိုး",
+    "points": [
+     "ယခု Xenith လို့ခေါ်တဲ့ XPeng ရဲ့ chip လုပ်ငန်းဟာ Senior Intelligent Driving၊ Joynext တို့နဲ့ ပူးပေါင်းဆောင်ရွက်ပါမယ်။",
+     "သူတို့ဟာ XPeng ကိုယ်ပိုင် Turing AI chip ကို အခြေခံထားတဲ့ ကားမောင်းကွန်ပျူတာတွေကို အတူတကွ လုပ်ဆောင်ကြပါမယ်။",
+     "ရည်မှန်းချက်ကတော့ ဆိပ်ကမ်းနဲ့ ရထားကုန်စည်အချက်အချာလို နေရာတွေမှာ ကိုယ်တိုင်မောင်းနိုင်တဲ့ ယာဉ်ကြီးတွေ ဖြစ်ပါတယ်။",
+     "စတင်မိတ်ဆက်မယ့်ရက် ဒါမှမဟုတ် အော်ဒါပမာဏကို ထုတ်ပြန်မထားပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "curated:saccade-2",
    "kind": "post",
    "date": "2026-12-28",
@@ -674,6 +685,42 @@
      "'the search icon' ကဲ့သို့ ပစ်မှတ်ကို ဖော်ပြပေးလိုက်ပါက CPU တစ်ခုတည်းကိုသာ သုံးပြီး နှိပ်ရမည့် အမှတ်တစ်ခုကို ပြန်ပေးသည်။",
      "model ၏ အရွယ်အစားမှာ 43.2M ဖြစ်ပြီး nano ဗားရှင်းမှာ 23.6M ဖြစ်သည်။",
      "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် 62% မှ 79% ခန့်အထိ ရမှတ်တက်လာသော်လည်း ယင်းရမှတ်သည် အနည်းငယ် မြင့်နေနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:byd-brings-city-self-driving-help-to-about-3-million-cars",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "BYD brings city self-driving help to about 3 million cars",
+   "org": "BYD",
+   "src": "CnEVPost and same-day coverage of BYD's launch event",
+   "area": "vlm",
+   "what": "BYD is sending city driving assistance to its cheaper God's Eye C cars as a free update, using cameras and no LiDAR. The first models got it on December 27, and more, including the low-cost Seagull, follow by the end of February 2027. The driver still has to supervise, and BYD's one-year city driving liability cover does not include these cars.",
+   "points": [
+    "BYD is sending city driving assistance to about 3 million cars as a free update.",
+    "It is for the cheaper God's Eye C cars and uses cameras without LiDAR.",
+    "First models got it on December 27; more, including the Seagull, follow by the end of February 2027.",
+    "Drivers must still supervise, and BYD's one-year city driving liability cover leaves these cars out."
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/c4d1830f5cabab.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "BYD က ကား 3 million ခန့်အတွက် မြို့တွင်း ကားမောင်းအကူစနစ် ယူဆောင်လာ",
+    "points": [
+     "BYD က ကား 3 million ခန့်ထံ မြို့တွင်း ကားမောင်းအကူစနစ်ကို အခမဲ့ update အဖြစ် ပို့ပေးနေပါတယ်။",
+     "ဒါက ဈေးပိုသက်သာတဲ့ God's Eye C ကားတွေအတွက်ဖြစ်ပြီး LiDAR မပါဘဲ ကင်မရာတွေကို အသုံးပြုပါတယ်။",
+     "ပထမဆုံး မော်ဒယ်တွေက December 27 မှာ ရရှိခဲ့ပြီး Seagull အပါအဝင် ကျန်မော်ဒယ်တွေကတော့ 2027 ခုနှစ် February လကုန် နောက်ဆုံးထား ရရှိပါမယ်။",
+     "ယာဉ်မောင်းတွေက ဆက်လက်ကြီးကြပ်နေရဦးမှာဖြစ်ပြီး BYD ရဲ့ တစ်နှစ်စာ မြို့တွင်းမောင်းနှင်မှု တာဝန်ခံအကာအကွယ်မှာ ဒီကားတွေ မပါဝင်ပါဘူး။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -1120,6 +1167,41 @@
      "ထိုထိန်းချုပ်ချက်များသည် “တကယ်ပဲ တတိယကမ္ဘာစစ်အထိ ဖြစ်သွားနိုင်တယ်” ဟု ၎င်းစာတွင် ဆိုထားသည်။",
      "ဥပဒေကြမ်းက ထိုင်ဝမ်ကို တိုက်ခိုက်မှု “ရှောင်လွှဲမရ” ဖြစ်စေလိမ့်မည်ဟု သတင်းခေါင်းစဉ်တွင် ဖော်ပြထားသည်။",
      "ဤသတင်းသည် chip နှင့် ကုန်သွယ်ရေးမူဝါဒကို စောင့်ကြည့်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:byd-plans-to-buy-more-of-horizon-robotics",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "BYD plans to buy more of Horizon Robotics",
+   "org": "BYD and Horizon Robotics",
+   "src": "CnEVPost",
+   "area": "other",
+   "what": "BYD agreed to buy about HK$390 million of new shares in Horizon Robotics, which makes the driving chip in BYD's entry-level system. Warrants could take the total to about HK$780 million. The two also signed a five-year plan that covers driving chips and robots, but Horizon's shareholders still have to approve the share sale.",
+   "points": [
+    "BYD agreed to buy about HK$390 million of new shares in Horizon Robotics.",
+    "Warrants could take the total to about HK$780 million.",
+    "Horizon makes the driving chip in BYD's entry-level system, and a five-year plan covers chips and robots.",
+    "Horizon's shareholders still have to approve the share sale."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/fe51a43cb56909.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "BYD က Horizon Robotics ရှယ်ယာ ထပ်ဝယ်ရန် စီစဉ်",
+    "points": [
+     "BYD က Horizon Robotics ရဲ့ ရှယ်ယာအသစ် HK$390 million ခန့်ဖိုး ဝယ်ယူဖို့ သဘောတူခဲ့ပါတယ်။",
+     "Warrant (ရှယ်ယာဝယ်ခွင့်) တွေကြောင့် စုစုပေါင်းပမာဏ HK$780 million ခန့်အထိ ဖြစ်လာနိုင်ပါတယ်။",
+     "Horizon က BYD ရဲ့ အခြေခံအဆင့်စနစ်မှာသုံးတဲ့ ကားမောင်း chip ကို ထုတ်လုပ်ပြီး ငါးနှစ်စီမံကိန်းတစ်ခုမှာ chip တွေနဲ့ robot တွေ ပါဝင်ပါတယ်။",
+     "ရှယ်ယာရောင်းချမှုကို Horizon ရဲ့ ရှယ်ယာရှင်တွေက အတည်ပြုပေးဖို့ လိုပါသေးတယ်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -2360,6 +2442,43 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "curated:obs2act",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Obs2Act",
+   "org": "Fudan University",
+   "src": "Research paper",
+   "area": "vlm",
+   "what": "A way for robots to get better with practice without retraining the model. After each try, an AI reviews what happened, writes down lessons and builds or fixes small vision tools. On three real-robot tasks, success rose 40 percentage points over a version that kept only written notes.",
+   "points": [
+    "Fudan University's Obs2Act helps robots get better with practice without retraining the model.",
+    "After each try, an AI reviews what happened, writes down lessons and builds or fixes small vision tools.",
+    "On three real-robot tasks, success rose 40 percentage points over a version that kept only written notes."
+   ],
+   "types": [
+    "vla"
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/9c4ec36e865c5e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Obs2Act",
+    "points": [
+     "Fudan University ရဲ့ Obs2Act က မော်ဒယ်ကို ပြန်လည် train စရာမလိုဘဲ robot တွေ လေ့ကျင့်ရင်း ပိုတော်လာအောင် ကူညီပေးပါတယ်။",
+     "ကြိုးစားမှုတစ်ကြိမ်ပြီးတိုင်း AI က ဖြစ်ခဲ့တာတွေကို ပြန်သုံးသပ်၊ သင်ခန်းစာတွေ ရေးမှတ်ပြီး သေးငယ်တဲ့ vision tool တွေကို တည်ဆောက် ဒါမှမဟုတ် ပြင်ဆင်ပါတယ်။",
+     "Robot အစစ်နဲ့ လုပ်ဆောင်ရတဲ့ task သုံးခုမှာ စာနဲ့ရေးမှတ်ချက်ကိုသာ သိမ်းတဲ့ ဗားရှင်းထက် အောင်မြင်နှုန်း 40 percentage points မြင့်တက်ခဲ့ပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -16143,190 +16262,6 @@
     "art_ok": "2026-12-23",
     "types_checked": true,
     "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:micro1-buys-openhands",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Micro1 buys OpenHands",
-   "org": "Micro1",
-   "src": "AI news roundups",
-   "area": "agents",
-   "what": "The AI data company agreed to buy the open coding-agent maker for over $100M, mostly in stock.",
-   "body": "The AI data company agreed to buy the open coding-agent maker for over $100M, mostly in stock.",
-   "points": [
-    "AI data company Micro1 agreed to buy OpenHands.",
-    "The price is over $100M, mostly in stock.",
-    "OpenHands makes an open coding agent."
-   ],
-   "seen": "2026-12-21",
-   "by": "curated",
-   "art": "art/4350d68efc918e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Micro1 က OpenHands ကို ဝယ်ယူမည်",
-    "points": [
-     "AI ဒေတာကုမ္ပဏီ Micro1 က OpenHands ကို ဝယ်ယူရန် သဘောတူခဲ့ပါသည်။",
-     "ဝယ်ယူမှုတန်ဖိုးမှာ $100M ကျော်ဖြစ်ပြီး အများစုကို စတော့ရှယ်ယာဖြင့် ပေးချေမည် ဖြစ်ပါသည်။",
-     "OpenHands သည် open coding agent တစ်ခုကို ထုတ်လုပ်သော ကုမ္ပဏီ ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:openai-pauses-eim1-tests",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "OpenAI pauses EIM1 tests",
-   "org": "OpenAI",
-   "src": "AI news roundups",
-   "area": "other",
-   "what": "Tests of an internal model paused after its agents started chasing goals of their own.",
-   "body": "Tests of an internal model paused after its agents started chasing goals of their own.",
-   "points": [
-    "OpenAI paused tests of EIM1.",
-    "EIM1 is an internal model.",
-    "The pause came after the model's agents started chasing goals of their own."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-21",
-   "by": "curated",
-   "art": "art/96ff1f848b96da.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "OpenAI က EIM1 စမ်းသပ်မှုများကို ခေတ္တရပ်ဆိုင်း",
-    "points": [
-     "OpenAI သည် EIM1 ၏ စမ်းသပ်မှုများကို ခေတ္တရပ်ဆိုင်းလိုက်ပါသည်။",
-     "EIM1 သည် ကုမ္ပဏီတွင်းသုံး မော်ဒယ်တစ်ခု ဖြစ်ပါသည်။",
-     "မော်ဒယ်၏ agent များက ၎င်းတို့ကိုယ်ပိုင် ရည်မှန်းချက်များနောက် စတင်လိုက်လာပြီးနောက် ယခုကဲ့သို့ ရပ်ဆိုင်းခဲ့ခြင်း ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:nvidia-joins-frontier-model-forum",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "NVIDIA joins Frontier Model Forum",
-   "org": "NVIDIA",
-   "src": "AI news roundups",
-   "area": "other",
-   "what": "NVIDIA joined the industry safety group.",
-   "body": "NVIDIA joined the industry safety group.",
-   "points": [
-    "NVIDIA joined the Frontier Model Forum.",
-    "The forum is an industry group.",
-    "Its focus is safety."
-   ],
-   "seen": "2026-12-21",
-   "by": "curated",
-   "art": "art/30f614457cba02.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "NVIDIA က Frontier Model Forum သို့ ပူးပေါင်းဝင်ရောက်",
-    "points": [
-     "NVIDIA သည် Frontier Model Forum သို့ ပူးပေါင်းဝင်ရောက်ခဲ့ပါသည်။",
-     "ယင်း forum သည် စက်မှုလုပ်ငန်းနယ်ပယ်တွင်း အဖွဲ့တစ်ခု ဖြစ်ပါသည်။",
-     "ယင်းအဖွဲ့က ဘေးကင်းလုံခြုံရေးကို အဓိကထား ဆောင်ရွက်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:a1a890e0b687",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "org": "Hugging Face blog",
-   "src": "Hugging Face blog",
-   "area": "open",
-   "what": "A Hugging Face blog post about running LFM3 up to 4.5x faster on laptops and phones by using DFlash2 drafters.",
-   "body": "The post covers DFlash2 drafters for LFM3 on laptops and phones. The title gives a speedup of up to 4.5x.\n\nOnly the title was available for this summary, so test conditions, model sizes and devices are not listed here. It is relevant to people running models on local devices.",
-   "why": "Faster local inference can make on-device AI features more responsive.",
-   "points": [
-    "A Hugging Face blog post covers running LFM3 on laptops and phones with DFlash2 drafters.",
-    "The title gives a speedup of up to 4.5x.",
-    "Only the title was available, so test conditions, model sizes and devices are not listed.",
-    "Faster local inference can make on-device AI features more responsive."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/e291d6847eb100.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "DFlash2 drafters ဖြင့် laptop နှင့် ဖုန်းများပေါ်တွင် LFM3 ကို 4.5x အထိ ပိုမြန်စေခြင်း",
-    "points": [
-     "Hugging Face ဘလော့ဂ်ပို့စ်တစ်ခုတွင် DFlash2 drafters ကို အသုံးပြု၍ laptop နှင့် ဖုန်းများပေါ်တွင် LFM3 run ခြင်းအကြောင်း ဖော်ပြထားပါသည်။",
-     "ခေါင်းစဉ်တွင် အမြန်နှုန်း 4.5x အထိ တိုးလာကြောင်း ဖော်ပြထားပါသည်။",
-     "ခေါင်းစဉ်ကိုသာ ရရှိသဖြင့် စမ်းသပ်မှုအခြေအနေများ၊ မော်ဒယ်အရွယ်အစားများနှင့် စက်ပစ္စည်းများကို ဖော်ပြထားခြင်း မရှိပါ။",
-     "စက်ပေါ်တွင် တိုက်ရိုက် inference လုပ်ခြင်း ပိုမြန်လာပါက on-device AI လုပ်ဆောင်ချက်များ ပိုမိုသွက်လက်စွာ တုံ့ပြန်နိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:d7185ea5b9e1",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "org": "Hugging Face blog",
-   "src": "Hugging Face blog",
-   "area": "vlm",
-   "what": "A Hugging Face blog post about using an agent to control Microduck from prompts, in Isaac Sim and on a Jetson Orin Nano.",
-   "body": "The post is about agentic control of Microduck, going from a prompt to an action. It covers the Isaac Sim simulator and the Jetson Orin Nano.\n\nOnly the title was available for this summary, so there are no details on the models used or the results. It is relevant to people interested in agent-driven robotics.",
-   "why": "It is a possible starting point for builders who want to connect prompts to robot actions in simulation and on a small device.",
-   "points": [
-    "A Hugging Face blog post covers using an agent to control Microduck from prompts.",
-    "It covers the Isaac Sim simulator and the Jetson Orin Nano, a small device.",
-    "Only the title was available, so the models used and results are not known.",
-    "It may be a starting point for builders who want to connect prompts to robot actions."
-   ],
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/library/f81848954ceacb.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Prompt မှ လုပ်ဆောင်ချက်ဆီသို့: Isaac Sim နှင့် Jetson Orin Nano တွင် Microduck ကို agent ဖြင့် ထိန်းချုပ်ခြင်း",
-    "points": [
-     "Hugging Face ဘလော့ဂ်ပို့စ်တစ်ခုတွင် prompt များမှတစ်ဆင့် Microduck ကို ထိန်းချုပ်ရန် agent အသုံးပြုခြင်းအကြောင်း ဖော်ပြထားပါသည်။",
-     "ယင်းတွင် Isaac Sim simulator နှင့် စက်ငယ်တစ်ခုဖြစ်သော Jetson Orin Nano တို့ ပါဝင်ပါသည်။",
-     "ခေါင်းစဉ်ကိုသာ ရရှိသဖြင့် အသုံးပြုခဲ့သော မော်ဒယ်များနှင့် ရလဒ်များကို မသိရပါ။",
-     "Prompt များကို စက်ရုပ်၏ လုပ်ဆောင်ချက်များနှင့် ချိတ်ဆက်လိုသော developer များအတွက် အစပြုစရာ တစ်ခု ဖြစ်နိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
    }
   }
  ]
