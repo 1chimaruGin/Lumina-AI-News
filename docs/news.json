@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:32+09:00",
+ "updated": "2026-12-28T10:43+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Trump says he won't sign the chip export bill but will let it become law around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
-   "trend": "Many of the day's releases are small open models that fit on a single GPU, for driving, robot arms and computer use, but most of their scores come from the makers' own tests. Security is the other thread, with Google limiting Gemini's help on breaking encryption, new research on hidden backdoors in language models, and Asia on high cyber alert.",
-   "focus": "SlotWorld and DM1-Flash are the ones to look at: SlotWorld trained an air hockey policy in 29 seconds that won 18 of 20 real-robot games, though that is its only real-robot control test, while DM1-Flash finished 63% of 534 real-robot tries but fell to 23% on a setup it had never seen. Alpamayo 1.5 10B now comes in at about 4.4 GB with about the same path errors in the developer's 100-scene test, but it saves memory rather than time and is not for driving a real car."
+   "lead": "Trump says he won't sign the chip export bill but will let it become law, reportedly around January 1, barring sales of NVIDIA's Blackwell chips to China and asking for safeguards such as location checks on advanced chips.",
+   "trend": "Many of today's releases are small open models that fit on one consumer GPU or even a CPU, covering computer use, robot control and driving, but most of their scores come from the makers' own tests. Security is the other thread, with Google limiting Gemini's help with breaking encryption, new research on hidden backdoors in language models, and Asia on high cyber alert.",
+   "focus": "SlotWorld is the one to look at first: an air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, though that is its only real-robot control test. DM1-Flash is a small open VLA that finished 63% of 534 real-robot tries but fell to 23% on a setup it had never seen, and the shrunken Alpamayo 1.5 cuts memory from about 21 GB to 4.4 GB with about the same path errors on 100 scenes."
   },
   {
    "type": "daily",
@@ -474,8 +474,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/ab56baa78669c5.webp",
-   "art_by": "reuse",
+   "art": "art/abc5967959672c.webp",
+   "art_by": "flux",
    "my": {
     "title": "Trump က ချစ်ပ်တင်ပို့မှုဥပဒေကြမ်းကို လက်မှတ်မထိုးဘဲ ဥပဒေဖြစ်ခွင့်ပြုမည်",
     "points": [
@@ -1086,8 +1086,8 @@
    "pcnote": "The 4-bit file is only about 51 MB.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/e291d6847eb100.webp",
-   "art_by": "reuse",
+   "art": "art/0cf47e3434e8b4.webp",
+   "art_by": "flux",
    "my": {
     "title": "Superintelligence 1",
     "points": [
@@ -2314,8 +2314,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/dd8b2483042511.webp",
-   "art_by": "reuse",
+   "art": "art/fa50e58d1c845f.webp",
+   "art_by": "flux",
    "my": {
     "title": "llm.asm က Qwen4-35B-A3B ကို operating system မပါဘဲ run ပေးနိုင်",
     "points": [
@@ -2352,8 +2352,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/c4d1830f5cabab.webp",
-   "art_by": "reuse",
+   "art": "art/d525f043c37264.webp",
+   "art_by": "flux",
    "my": {
     "title": "လူသဏ္ဍာန် robot များ စက်လှေကားကို ကိုယ်တိုင်စီးနိုင်ပြီ",
     "points": [
@@ -2393,8 +2393,8 @@
    "pcnote": "The 4-bit download is about 5.5 GB, so it fits your GPU easily.",
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/f4d8dc6eae6a00.webp",
-   "art_by": "reuse",
+   "art": "art/780d8b0461b100.webp",
+   "art_by": "flux",
    "my": {
     "title": "llm-jp-4.2-8b-thinking",
     "points": [
@@ -2408,7 +2408,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -4877,8 +4877,8 @@
    "hot": true,
    "seen": "2026-12-24",
    "by": "claude",
-   "art": "art/library/fe51a43cb56909.webp",
-   "art_by": "reuse",
+   "art": "art/ba1a986901f3b6.webp",
+   "art_by": "flux",
    "my": {
     "title": "\"Leanslop\" သက်သေပြချက်များကြောင့် သပိတ်မှောက်ရန် သင်္ချာပညာရှင်များ တောင်းဆို",
     "points": [
@@ -4892,7 +4892,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -14860,8 +14860,8 @@
    "pcnote": "The 4-bit files are about 18 to 24 GB, over your 16 GB, but few parameters are active at a time.",
    "seen": "2026-12-27",
    "by": "curated",
-   "art": "art/library/3b83b987cd44b3.webp",
-   "art_by": "reuse",
+   "art": "art/57859704b297bf.webp",
+   "art_by": "flux",
    "my": {
     "title": "edama-petit-0.1",
     "points": [
@@ -14875,7 +14875,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-27"
+    "art_ok": "2026-12-28"
    }
   },
   {
