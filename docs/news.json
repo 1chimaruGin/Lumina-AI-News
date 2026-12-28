@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:32+09:00",
+ "updated": "2026-12-29T08:00+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -352,8 +352,8 @@
    "period": "Dec 29",
    "by": "claude",
    "lead": "Seven AI researchers gave sworn statements backing a lawsuit by four US states that asks a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
-   "trend": "Open releases keep getting easier to run at home, with a 30B model cut to about 10 GB and a huge video model squeezed toward consumer cards, though most results come from the makers' own tests. At the same time, AI companies and their tools face more pressure over safety, data collection, stolen logins and who is liable when agents make mistakes.",
-   "focus": "Photon, Cosmos 3 Edge four-sensor and Pelican-Unify 2.0 are all open or community world and robot video models rated as fitting the GPU, but none shows real-world robot or driving results: Photon's 97% is on a simulated pushing task, Pelican's separate arm policy finished about 26% of simulated tasks, and the Cosmos tune has no scores and may have overlearned its training clips. In driving, Tesla began supervised road tests in Taiwan, and Li Auto's former VLM and VLA driving lead joined Neolix."
+   "trend": "Open releases keep getting easier to run on home graphics cards, with a shrunk Muse Glimmer 1.5 30B, a community MAGI-2 build and a 1B model trained on one RTX 3090, though most results come from the makers' own tests. Trust is the other thread, with questions over Claude Desktop's data collection, malware that steals coding tool logins, and who is liable when agents make mistakes.",
+   "focus": "Photon (moving 3D particles), Cosmos 3 Edge (camera, thermal, LiDAR and radar forecasts) and Pelican-Unify 2.0 (robot task videos) are all marked as fitting the GPU, but none has shown real-robot or on-road results: Photon's 97% and Pelican's roughly 26% are from simulation, and the Cosmos tune has no scores and may have overlearned its training clips. In driving, Tesla began supervised tests in Taiwan, and Li Auto's former VLM and VLA driving lead joined delivery van maker Neolix."
   },
   {
    "type": "daily",
@@ -2475,6 +2475,42 @@
      "မှန်ကန်မှုနှင့် code အရည်အသွေး နှစ်ခုလုံးကို ထည့်တွက်သောအခါ Claude Fable 5 က 34.6 ရာခိုင်နှုန်းဖြင့် ဦးဆောင်နေသည်။",
      "ညွှန်ကြားချက်များ ပိုမိုတိကျပါက မှန်ကန်သော အဖြေများ ပျမ်းမျှ 24.6 ရာခိုင်နှုန်းမှတ် တိုးလာသည်။",
      "Coding agent များအတွက် prompt ရေးသော developer များအတွက် အသုံးဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:a5afb46d3620",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "AI's gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch article on how AI is affecting jobs. It covers pressure on junior programmers, new construction work and possible demand for security workers.",
+   "body": "TechCrunch looks at what AI may mean for workers in 2027. It says AI has not yet brought a job apocalypse, but it is squeezing junior programmers.\n\nAt the same time, AI is creating construction work. It could also raise demand for people who defend against cyber threats. The summary gives no job figures. The article is relevant to engineers thinking about hiring, careers and security.",
+   "why": "It points to weaker demand for junior programmers and possible growth in security work, which affects hiring and career plans.",
+   "points": [
+    "TechCrunch reports that AI has not yet caused a job apocalypse.",
+    "Junior programmers are being squeezed, while construction work is growing.",
+    "Demand for people who defend against cyber threats could also rise."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/b437dfe7635e79.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2027 တွင် AI က ဝန်ထမ်းများအတွက် ပေးမည့်လက်ဆောင်သည် ဖာထေးရမည့် လုံခြုံရေးဟာကွက်များ ပိုများလာခြင်း ဖြစ်နိုင်",
+    "points": [
+     "AI ကြောင့် အလုပ်အကိုင်ကပ်ဘေးကြီး မဖြစ်ပေါ်သေးကြောင်း TechCrunch က ဖော်ပြသည်။",
+     "အငယ်တန်း ပရိုဂရမ်မာများ အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရချိန်တွင် ဆောက်လုပ်ရေးလုပ်ငန်းခွင်များ တိုးပွားလျက်ရှိသည်။",
+     "ဆိုက်ဘာခြိမ်းခြောက်မှုများကို ကာကွယ်ပေးသူများအတွက် လိုအပ်ချက်လည်း မြင့်တက်လာနိုင်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -11966,6 +12002,46 @@
    }
   },
   {
+   "id": "paper:2612.40074",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "Love an Elephant, Write Larger Numbers",
+   "url": "https://huggingface.co/papers/2612.40074",
+   "org": "Hanyang University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on how traits in language models can affect outputs that seem unrelated. For example, a trait tied to animal weight can influence the numbers a model writes.",
+   "body": "This paper from Hanyang University looks at subliminal traces, where a trait in a language model shows up in unrelated output. It finds that models can encode the meaning of a trait, such as an animal's weight, in their internal representations.\n\nThose representations can then influence numbers the model produces. The effect depends on the model's existing knowledge and its architecture. The summary gives no figures. The work is relevant to researchers who study model behavior and training data.",
+   "why": "It suggests that number outputs that look neutral can carry traces of a model's traits, which matters when reusing model-generated data.",
+   "points": [
+    "The paper finds that models can encode the meaning of traits in internal representations.",
+    "Traits such as animal weight can influence numbers that seem unrelated.",
+    "Existing knowledge and model architecture shape the effect.",
+    "It is relevant to researchers studying model behavior and generated data."
+   ],
+   "score": 10,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/1b934a7c8b1d3d.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Love an Elephant, Write Larger Numbers",
+    "points": [
+     "Model များသည် ဝိသေသလက္ခဏာများ၏ အဓိပ္ပာယ်ကို internal representation (အတွင်းပိုင်း ကိုယ်စားပြုမှု) များတွင် encode လုပ်နိုင်ကြောင်း ဤစာတမ်းက တွေ့ရှိထားသည်။",
+     "တိရစ္ဆာန်၏ ကိုယ်အလေးချိန်ကဲ့သို့သော ဝိသေသလက္ခဏာများသည် မသက်ဆိုင်ဟု ထင်ရသော ကိန်းဂဏန်းများအပေါ် လွှမ်းမိုးနိုင်သည်။",
+     "ရှိပြီးသား အသိပညာနှင့် model architecture တို့က ဤအကျိုးသက်ရောက်မှုကို ပုံဖော်ပေးသည်။",
+     "Model ၏ အပြုအမူနှင့် ဖန်တီးထုတ်လုပ်ထားသော data များကို လေ့လာသည့် သုတေသီများနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:ai-put-about-128-000-fake-citations-into-2025-papers",
    "kind": "post",
    "date": "2026-12-23",
@@ -16046,93 +16122,6 @@
    },
    "extra": {
     "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37738",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Ordered Action Transport for Generative Robot Policies",
-   "url": "http://arxiv.org/abs/2612.37738v1",
-   "org": "Guanting Ye et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A position encoding for robot policies, called AT-RoPE, that reflects the actions taken and their order, not just how many steps apart they are.",
-   "body": "Robot policies that generate chunks of actions usually use rotary position encoding, which relates two action tokens by their distance in steps. The authors say this ignores the motion the actions cause.\n\nAT-RoPE advances the encoding at each step by a rotation that depends on the action. These rotations are composed in execution order. For models with rotary attention, a second pathway also conditions query-key matching on the actions being compared.\n\nThe method was tested on four vision-language-action and world-action backbones. It is for people designing robot policy models.",
-   "why": "It gives robot model builders a way to put action order and motion directly into attention.",
-   "points": [
-    "AT-RoPE is a position encoding for robot policies that reflects the actions taken and their order.",
-    "The usual rotary encoding only relates action tokens by their distance in steps.",
-    "The method was tested on four vision-language-action and world-action backbones.",
-    "It lets robot policy designers put action order and motion directly into attention."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/31ee30611c4c3c.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Generative Robot Policy များအတွက် Ordered Action Transport",
-    "points": [
-     "AT-RoPE သည် လုပ်ဆောင်ခဲ့သော action များနှင့် ၎င်းတို့၏ အစီအစဉ်ကို ထင်ဟပ်စေသည့် robot policy များအတွက် position encoding တစ်ခုဖြစ်သည်။",
-     "ပုံမှန် rotary encoding သည် action token များကို ၎င်းတို့ကြားရှိ step အကွာအဝေးဖြင့်သာ ဆက်စပ်ပေးသည်။",
-     "ဤနည်းလမ်းကို vision-language-action နှင့် world-action backbone လေးခုပေါ်တွင် စမ်းသပ်ခဲ့သည်။",
-     "၎င်းသည် robot policy ဒီဇိုင်နာများအား action အစီအစဉ်နှင့် လှုပ်ရှားမှုကို attention ထဲသို့ တိုက်ရိုက်ထည့်သွင်းနိုင်စေသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37691",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
-   "url": "http://arxiv.org/abs/2612.37691v1",
-   "org": "Hojune Kim et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method that teaches humanoid robots tasks from one generated video, while keeping track of where the body touches objects and the floor.",
-   "body": "Generated videos can replace costly human recordings, but errors in 3D reconstruction and retargeting can move the hands away from the right contacts. KIT uses the same contact information in reconstruction, retargeting and policy learning.\n\nIt was tested on three multi-object tasks, each learned from one generated video. Retargeted hands met the proximity and penetration criteria in over 99% of evaluated hand-frames.\n\nOn a suitcase task, policies trained on KIT and OmniRetarget references both delivered the load in 98.1% of trials. However, 92.5% and 17.2%, respectively, also reproduced the demonstrated grasp. It is for humanoid robotics teams.",
-   "why": "It shows that task success alone can hide poor grasps, and that generated video can serve as a demonstration.",
-   "points": [
-    "KIT teaches humanoid robots tasks from one generated video while tracking contact with objects and the floor.",
-    "Across three multi-object tasks, retargeted hands met contact criteria in over 99% of evaluated hand-frames.",
-    "On a suitcase task, KIT and OmniRetarget policies both delivered the load in 98.1% of trials.",
-    "KIT reproduced the demonstrated grasp in 92.5% versus 17.2%, showing task success can hide poor grasps."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.37691v1/grip_closeups_embedded.png",
-    "credit": "Figure from the paper by Hojune Kim et al., arXiv 2612.37691",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.37691"
-   },
-   "my": {
-    "title": "Keep-In-Touch (KIT): ဖန်တီးထားသော လူသားဗီဒီယိုကို အသုံးပြု၍ Humanoid Loco-Manipulation တွင် လုပ်ငန်းအတွက် အရေးကြီးသော ထိတွေ့မှုကို ထိန်းသိမ်းခြင်း",
-    "points": [
-     "KIT သည် အရာဝတ္ထုများနှင့် ကြမ်းပြင်တို့နှင့် ထိတွေ့မှုကို ခြေရာခံရင်း ဖန်တီးထားသော ဗီဒီယိုတစ်ခုတည်းမှ humanoid robot များကို လုပ်ငန်းများ သင်ကြားပေးသည်။",
-     "အရာဝတ္ထုများစွာပါဝင်သည့် လုပ်ငန်းသုံးခုတွင် retarget လုပ်ထားသော လက်များသည် အကဲဖြတ်ခဲ့သည့် hand-frame များ၏ 99% ကျော်တွင် ထိတွေ့မှုစံနှုန်းများနှင့် ကိုက်ညီခဲ့သည်။",
-     "ခရီးဆောင်သေတ္တာ လုပ်ငန်းတွင် KIT နှင့် OmniRetarget policy နှစ်ခုစလုံးသည် စမ်းသပ်မှုများ၏ 98.1% တွင် ဝန်ကို ပို့ဆောင်နိုင်ခဲ့သည်။",
-     "KIT သည် သရုပ်ပြထားသော ကိုင်တွယ်ပုံကို 92.5% ပြန်လည်လုပ်ဆောင်နိုင်ခဲ့ပြီး နှိုင်းယှဉ်ချက်မှာ 17.2% ဖြစ်ရာ လုပ်ငန်းအောင်မြင်မှုက ညံ့ဖျင်းသော ကိုင်တွယ်မှုများကို ဖုံးကွယ်ထားနိုင်ကြောင်း ပြသနေသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
     "types_checked": true,
     "my_tries": 1
    }
