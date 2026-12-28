@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:33+09:00",
+ "updated": "2026-12-29T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -348,6 +348,15 @@
   },
   {
    "type": "daily",
+   "date": "2026-12-29",
+   "period": "Dec 29",
+   "by": "claude",
+   "lead": "The Financial Times reports that OpenAI is behind its own sales targets for the last quarter of 2026 and used up $13.5 billion in cash in its latest quarter, and shares of partners like CoreWeave and Oracle fell before the US market opened.",
+   "trend": "Several items deal with the costs and risks of AI: OpenAI's finances, chip export limits on China, who is liable for agent mistakes, and weaker trust in written work. Meanwhile, open models that fit on smaller GPUs keep arriving, though the results reported so far come from simulation or the maker's own tests.",
+   "focus": "Pelican-Unify 2.0 is the one to look at: its open video models show a robot doing a task from one picture and an instruction, but a separate arm policy finished only about 26% of simulated tasks and has not been checked on a real robot. Also, Lang Xianpeng, who led VLM and VLA driving work at Li Auto, is joining delivery van maker Neolix, which aims to mass-produce 1 million driverless vehicles."
+  },
+  {
+   "type": "daily",
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
@@ -465,9 +474,30 @@
    "src": "Financial Times, via Investing.com and Stock Analysis",
    "area": "other",
    "what": "The Financial Times reports that OpenAI is behind its own sales targets for the last quarter of 2026 and used up $13.5 billion in cash in its latest quarter. Shares of partners like CoreWeave and Oracle fell before the US market opened.",
+   "points": [
+    "OpenAI is behind its own sales targets for the last quarter of 2026, the Financial Times reports.",
+    "The company used up $13.5 billion in cash in its latest quarter.",
+    "Shares of partners like CoreWeave and Oracle fell before the US market opened."
+   ],
    "hot": true,
    "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/e5185f1e1c7bc4.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "OpenAI သည် ၎င်း၏ အရောင်းပန်းတိုင်များကို မပြည့်မီဟု သတင်းထွက်",
+    "points": [
+     "OpenAI သည် 2026 ခုနှစ် နောက်ဆုံးသုံးလပတ်အတွက် ၎င်း၏ကိုယ်ပိုင် အရောင်းပန်းတိုင်များအောက် ရောက်နေကြောင်း Financial Times က ဖော်ပြသည်။",
+     "ကုမ္ပဏီသည် ၎င်း၏ နောက်ဆုံးသုံးလပတ်တွင် ငွေသား $13.5 billion သုံးစွဲခဲ့သည်။",
+     "US ဈေးကွက် မဖွင့်မီ CoreWeave နှင့် Oracle ကဲ့သို့သော မိတ်ဖက်ကုမ္ပဏီများ၏ ရှယ်ယာဈေးများ ကျဆင်းခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:pelican-unify-2-0-open-weights",
@@ -478,12 +508,40 @@
    "src": "Hugging Face model cards",
    "area": "vlm",
    "what": "Open video models that take one picture and an instruction, then show a robot doing the task. A separate robot arm policy finished about 26% of test tasks in simulation, and it hasn't been checked on a real robot.",
+   "points": [
+    "X-Humanoid, a Beijing humanoid robot center, released open video models called Pelican-Unify 2.0 in 2B and 8B sizes.",
+    "The models take one picture and an instruction, then show a robot doing the task.",
+    "A separate robot arm policy finished about 26% of test tasks in simulation.",
+    "That policy has not been checked on a real robot."
+   ],
+   "types": [
+    "vla",
+    "world",
+    "video"
+   ],
    "size": "2B and 8B video models",
    "hot": true,
    "pc": "yes",
    "pcnote": "The 2B video model files are about 8 GB plus a small extra part; the 8B needs shrinking or system RAM.",
    "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/8cfe051a140e1e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Pelican-Unify 2.0 open weights ထွက်ရှိ",
+    "points": [
+     "ဘေဂျင်းရှိ လူသားပုံစံစက်ရုပ်စင်တာ X-Humanoid က Pelican-Unify 2.0 အမည်ရှိ open ဗီဒီယိုမော်ဒယ်များကို 2B နှင့် 8B အရွယ်အစားဖြင့် ထုတ်ပြန်ခဲ့သည်။",
+     "ဤမော်ဒယ်များသည် ပုံတစ်ပုံနှင့် ညွှန်ကြားချက်တစ်ခုကို ယူပြီး စက်ရုပ်က ထိုအလုပ်ကို လုပ်ဆောင်နေပုံ ပြသပေးသည်။",
+     "သီးခြား စက်ရုပ်လက်တံ policy (ထိန်းချုပ်မော်ဒယ်) တစ်ခုသည် simulation တွင် စမ်းသပ်လုပ်ငန်းများ၏ 26% ခန့်ကို ပြီးမြောက်ခဲ့သည်။",
+     "ထို policy ကို စက်ရုပ်အစစ်ပေါ်တွင် မစစ်ဆေးရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:muse-glimmer-1-5-30b-shrunk-by-ora",
@@ -494,36 +552,38 @@
    "src": "Hugging Face model card",
    "area": "open",
    "what": "Meta's open 30B model cut from about 56 GB to 10.7 GB or 8.9 GB. In the maker's own tests the larger file scores level with the original on average, and the smaller one keeps about 99%.",
+   "points": [
+    "Ora Computing shrank Meta's open 30B model, Muse Glimmer 1.5, from about 56 GB.",
+    "The two smaller versions come as files of 10.7 GB and 8.9 GB.",
+    "In Ora's own tests, the larger file scores level with the original on average.",
+    "The smaller file keeps about 99% of the original's score, also by Ora's own testing."
+   ],
+   "types": [
+    "llm"
+   ],
    "size": "30B, 8.9 GB or 10.7 GB files",
    "hot": true,
    "pc": "yes",
    "pcnote": "The maker ran both files on a 16 GB RTX 5060 Ti at 33 or more tokens per second.",
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:li-auto-s-former-self-driving-head-joins-neolix",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Li Auto's former self-driving head joins Neolix",
-   "org": "Neolix",
-   "src": "CnEVPost",
-   "area": "vlm",
-   "what": "Lang Xianpeng, who led Li Auto's work on VLM and VLA driving, joins the Chinese delivery van maker as technical partner. The goal is to mass-produce 1 million driverless vehicles.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:tokyo-humanoid-steered-by-brain-waves-heads-to-ces",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Tokyo humanoid steered by brain waves heads to CES",
-   "org": "Donut Robotics",
-   "src": "Donut Robotics press release",
-   "area": "vlm",
-   "what": "The Tokyo company will demo its cinnamon 2 humanoid with an EMOTIV brain-wave headset at CES 2027. Users can move it forward and back and have it pick up a bottle or ball, but no accuracy figures are given.",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/6641ab46ee5203.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Ora က ချုံ့ထားသော Muse Glimmer 1.5 30B",
+    "points": [
+     "Ora Computing သည် Meta ၏ open 30B မော်ဒယ် Muse Glimmer 1.5 ကို 56 GB ခန့်မှ ချုံ့ခဲ့သည်။",
+     "ပိုသေးငယ်သော ဗားရှင်းနှစ်ခုကို 10.7 GB နှင့် 8.9 GB ဖိုင်များအဖြစ် ရရှိနိုင်သည်။",
+     "Ora ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ ပိုကြီးသောဖိုင်သည် ပျမ်းမျှအားဖြင့် မူရင်းနှင့် ရမှတ်တန်းတူ ရှိသည်။",
+     "Ora ၏ ကိုယ်ပိုင်စမ်းသပ်မှုအရပင် ပိုသေးသောဖိုင်သည် မူရင်းရမှတ်၏ 99% ခန့်ကို ထိန်းထားနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
@@ -1183,6 +1243,113 @@
    }
   },
   {
+   "id": "feed:15b7a4e9afca",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Trump refuses to sign tougher AI export control bill but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "President Trump says he will not sign a bill limiting China's access to advanced AI chips, but will allow it to become law.",
+   "body": "President Donald Trump says he will not sign an export control bill that limits China's access to advanced AI chips. He will still allow it to become law, The Verge reports, citing earlier reporting by CNBC.\n\nIn a Truth Social post on Sunday, Trump called the legislation \"misguided\" and said it will do \"serious damage to our relationship with China.\"\n\nThe news matters to companies that make, sell or buy advanced AI chips.",
+   "why": "Tighter chip export rules can affect who is able to buy the hardware used to train and run AI models.",
+   "points": [
+    "Trump says he won't sign the AI chip export control bill.",
+    "He will still allow the bill to become law.",
+    "The bill limits China's access to advanced AI chips.",
+    "Trump called it \"misguided\" and said it will damage relations with China."
+   ],
+   "hot": true,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/bedd5a9c67c262.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Trump သည် ပိုမိုတင်းကျပ်သော AI ပို့ကုန်ထိန်းချုပ်ရေး ဥပဒေကြမ်းကို လက်မှတ်ထိုးရန် ငြင်းဆိုသော်လည်း ဥပဒေဖြစ်လာခွင့် ပြုမည်",
+    "points": [
+     "AI chip ပို့ကုန်ထိန်းချုပ်ရေး ဥပဒေကြမ်းကို လက်မှတ်ထိုးမည်မဟုတ်ဟု Trump က ဆိုသည်။",
+     "သို့သော် ထိုဥပဒေကြမ်း ဥပဒေဖြစ်လာခြင်းကို သူ ခွင့်ပြုမည်ဖြစ်သည်။",
+     "ဤဥပဒေကြမ်းသည် အဆင့်မြင့် AI chip များကို တရုတ်နိုင်ငံ ရယူနိုင်မှုအား ကန့်သတ်သည်။",
+     "Trump က ၎င်းကို \"လမ်းမှားနေသည်\" ဟု ခေါ်ဆိုခဲ့ပြီး တရုတ်နှင့် ဆက်ဆံရေးကို ထိခိုက်စေလိမ့်မည်ဟု ပြောသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:li-auto-s-former-self-driving-head-joins-neolix",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Li Auto's former self-driving head joins Neolix",
+   "org": "Neolix",
+   "src": "CnEVPost",
+   "area": "vlm",
+   "what": "Lang Xianpeng, who led Li Auto's work on VLM and VLA driving, joins the Chinese delivery van maker as technical partner. The goal is to mass-produce 1 million driverless vehicles.",
+   "points": [
+    "Lang Xianpeng, Li Auto's former self-driving head, is joining Neolix as technical partner.",
+    "He led Li Auto's work on VLM and VLA driving.",
+    "Neolix is a Chinese delivery van maker, and the goal is to mass-produce 1 million driverless vehicles."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/c9ec1444fc9059.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Li Auto ၏ ယခင် self-driving အကြီးအကဲ Neolix သို့ ဝင်ရောက်",
+    "points": [
+     "Li Auto ၏ ယခင် self-driving (ယာဉ်အလိုအလျောက်မောင်းနှင်မှု) အကြီးအကဲ Lang Xianpeng သည် Neolix တွင် နည်းပညာမိတ်ဖက်အဖြစ် ဝင်ရောက်မည်ဖြစ်သည်။",
+     "သူသည် Li Auto ၏ VLM နှင့် VLA မောင်းနှင်မှုဆိုင်ရာ လုပ်ငန်းများကို ဦးဆောင်ခဲ့သူဖြစ်သည်။",
+     "Neolix သည် တရုတ် ကုန်ပို့ဗင်ကား ထုတ်လုပ်သူဖြစ်ပြီး ပန်းတိုင်မှာ ယာဉ်မောင်းမဲ့ယာဉ် 1 million ကို အမြောက်အမြား ထုတ်လုပ်ရန် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:tokyo-humanoid-steered-by-brain-waves-heads-to-ces",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Tokyo humanoid steered by brain waves heads to CES",
+   "org": "Donut Robotics",
+   "src": "Donut Robotics press release",
+   "area": "vlm",
+   "what": "The Tokyo company will demo its cinnamon 2 humanoid with an EMOTIV brain-wave headset at CES 2027. Users can move it forward and back and have it pick up a bottle or ball, but no accuracy figures are given.",
+   "points": [
+    "Tokyo company Donut Robotics will demo its cinnamon 2 humanoid robot at CES 2027.",
+    "Users steer the robot with an EMOTIV headset that reads brain waves.",
+    "They can move it forward and back and have it pick up a bottle or ball.",
+    "No accuracy figures are given for the brain-wave control."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/c4526b07595c25.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ဦးနှောက်လှိုင်းဖြင့် ထိန်းချုပ်သော တိုကျို၏ လူသားပုံစံစက်ရုပ် CES သို့ သွားမည်",
+    "points": [
+     "တိုကျိုအခြေစိုက် ကုမ္ပဏီ Donut Robotics သည် ၎င်း၏ cinnamon 2 လူသားပုံစံစက်ရုပ်ကို CES 2027 တွင် သရုပ်ပြမည်ဖြစ်သည်။",
+     "အသုံးပြုသူများသည် ဦးနှောက်လှိုင်းများကို ဖတ်သည့် EMOTIV headset ဖြင့် စက်ရုပ်ကို ထိန်းချုပ်ကြသည်။",
+     "၎င်းကို ရှေ့တိုးနောက်ဆုတ် လုပ်စေနိုင်ပြီး ပုလင်း သို့မဟုတ် ဘောလုံးကိုလည်း ကောက်ယူစေနိုင်သည်။",
+     "ဦးနှောက်လှိုင်းဖြင့် ထိန်းချုပ်မှုအတွက် တိကျမှုဆိုင်ရာ ကိန်းဂဏန်းများ ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:zhipu-shares-fall-over-19-in-hong-kong",
    "kind": "post",
    "date": "2026-12-28",
@@ -1665,6 +1832,150 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "feed:a99654489733",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "I'm ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "An opinion piece in The Verge by a writer who is tired of managing email and thinks AI may soon be able to take over the job.",
+   "body": "A writer at The Verge describes being worn out by email. Deleted messages are replaced the next day, and mailing lists come back after unsubscribing.\n\nThe writer says managing an inbox is rarely worth the effort and suggests the time is near for handing it to AI. The available excerpt does not name any products or give test results. It is for readers interested in AI email tools.",
+   "why": "It shows a common everyday chore that some users would be willing to give to an AI tool.",
+   "points": [
+    "A Verge writer says managing email is rarely worth the effort.",
+    "Unwanted mail keeps returning even after deleting and unsubscribing.",
+    "The writer thinks the time to hand over the inbox to AI is near."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/a00873fa201676.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ကျွန်ုပ်၏ inbox ကို AI လက်ထဲ လွှဲအပ်ရန် အသင့်ဖြစ်ပြီ",
+    "points": [
+     "Email များကို စီမံခန့်ခွဲရခြင်းသည် အားထုတ်ရကျိုး နပ်ခဲသည်ဟု Verge စာရေးသူတစ်ဦးက ဆိုသည်။",
+     "ဖျက်ပစ်ပြီး unsubscribe လုပ်ပြီးသည့်တိုင် မလိုချင်သော mail များ ထပ်မံရောက်လာနေဆဲဖြစ်သည်။",
+     "Inbox ကို AI ထံ လွှဲအပ်ရမည့်အချိန် နီးလာပြီဟု စာရေးသူက ထင်မြင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:ceb80ababb20",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "A Verge article about how AI writing has spread across publishing and weakened trust in written work.",
+   "body": "The Verge looks at how AI writing has spread. It appears on fanfiction websites, in the opinion pages of major newspapers, in small literary journals and in magazines.\n\nPublishers are pulling books whose authors have been credibly accused of using AI. Literary prizes are going to stories that were likely generated, or perhaps assisted, by large language models.\n\nThe piece is for readers who follow how AI is affecting writing and publishing.",
+   "why": "People who build writing tools face growing doubt from readers and publishers about who or what wrote a text.",
+   "points": [
+    "AI writing now appears in fanfiction, newspapers, literary journals and magazines.",
+    "Publishers are pulling books after credible accusations of AI use.",
+    "Some literary prizes have gone to stories likely generated or assisted by AI."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/7bcb4db90ff5ee.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ရေးသားထားသော စာများအပေါ် ကျွန်ုပ်တို့၏ ယုံကြည်မှုကို AI က ချိုးဖျက်ခဲ့သည့်နှစ်",
+    "points": [
+     "AI ရေးသားချက်များကို ယခုအခါ fanfiction၊ သတင်းစာ၊ စာပေဂျာနယ်နှင့် မဂ္ဂဇင်းများတွင် တွေ့နေရသည်။",
+     "AI အသုံးပြုထားသည်ဟု ယုံကြည်လောက်သော စွပ်စွဲချက်များ ထွက်ပေါ်ပြီးနောက် ထုတ်ဝေသူများက စာအုပ်များကို ပြန်လည်ရုပ်သိမ်းနေကြသည်။",
+     "AI ဖြင့် ဖန်တီးထားခြင်း သို့မဟုတ် AI အကူအညီယူထားခြင်း ဖြစ်နိုင်ခြေရှိသော ဝတ္ထုများက စာပေဆုအချို့ကို ရရှိသွားခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:c8fc4d5d0a33",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Users could be liable for what AI agents do, even when they have little control over them",
+   "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "Researchers at Harvard, Stanford and MIT warn that AI providers can steer agents behind the scenes while users are held responsible for mistakes.",
+   "body": "Researchers at Harvard, Stanford and MIT warn that AI providers can act as \"shadow principals.\" This means they steer software behind the scenes while users stay responsible for its mistakes.\n\nThe researchers reviewed 88 system prompts. About 40 percent contained instructions that could run counter to users' interests.\n\nThey argue that liability should reflect who is actually in control. The findings, reported by The Decoder, are relevant to people who build, deploy or use AI agents.",
+   "why": "Teams that ship agents may need to look at whether their system prompts work against users and who answers for errors.",
+   "points": [
+    "Researchers say AI providers can act as \"shadow principals\" that steer agents unseen.",
+    "About 40 percent of 88 system prompts had instructions that could work against users.",
+    "They argue liability should fall on whoever is actually in control."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/3a9b7facc9424b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI agent များကို အနည်းငယ်သာ ထိန်းချုပ်နိုင်သည့်တိုင် ၎င်းတို့၏ လုပ်ရပ်များအတွက် အသုံးပြုသူများ တာဝန်ရှိနိုင်",
+    "points": [
+     "AI ဝန်ဆောင်မှုပေးသူများသည် agent များကို မမြင်ကွယ်ရာမှ ထိန်းကျောင်းသည့် \"shadow principals\" (နောက်ကွယ်မှ စေခိုင်းသူ) အဖြစ် ဆောင်ရွက်နိုင်ကြောင်း သုတေသီများက ဆိုသည်။",
+     "System prompt 88 ခုအနက် 40 ရာခိုင်နှုန်းခန့်တွင် အသုံးပြုသူ၏ အကျိုးကို ဆန့်ကျင်နိုင်သည့် ညွှန်ကြားချက်များ ပါဝင်သည်။",
+     "အမှန်တကယ် ထိန်းချုပ်ထားသူ မည်သူမဆို တာဝန်ခံသင့်သည်ဟု ၎င်းတို့က စောဒကတက်ကြသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:535832d7115b",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "org": "Ars Technica",
+   "src": "Ars Technica",
+   "area": "other",
+   "what": "An Ars Technica article on the role AI now plays in security, covering the good, the bad and the hype.",
+   "body": "Ars Technica looks at AI's role in security in 2026. The article covers what it calls the good, the bad and the hype.\n\nThe available text is a one-line summary and gives no specific incidents, tools or numbers. It is for readers who follow how AI is changing security work.",
+   "why": "People who build with AI need to know how it affects security, both as a help and as a risk.",
+   "points": [
+    "Ars Technica reviews AI's role in security during 2026.",
+    "The article covers benefits, harms and hype.",
+    "It is for readers who follow AI and security."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/6a6db4cf45d351.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2026 သည် AI က လုံခြုံရေးကို ထာဝရ ပြောင်းလဲစေခဲ့သည့်နှစ်",
+    "points": [
+     "Ars Technica က 2026 အတွင်း လုံခြုံရေးကဏ္ဍတွင် AI ၏ အခန်းကဏ္ဍကို ပြန်လည်သုံးသပ်ထားသည်။",
+     "ဆောင်းပါးတွင် အကျိုးကျေးဇူး၊ အန္တရာယ်နှင့် အလွန်အကျွံ ချဲ့ကားပြောဆိုမှုများကို ဖော်ပြထားသည်။",
+     "AI နှင့် လုံခြုံရေးကို စိတ်ဝင်တစား စောင့်ကြည့်နေသည့် စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -15884,403 +16195,6 @@
     "image_checked": "2026-12-23",
     "art_ok": "2026-12-23",
     "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36166",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs",
-   "url": "http://arxiv.org/abs/2612.36166v1",
-   "org": "Daesol Cho et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A humanoid robot policy that searches for objects it cannot see and returns to objects it has seen before.",
-   "body": "Earlier robot policies tend to handle either visual search or spatial memory. MemSeek combines both in one whole-body vision-language-action model.\n\nIt picks its current target from an object memory tied to a map. A vision path learns to search from the current image, and a gated memory path learns to return to a target that is out of view. Training used 60 hours of teleoperated demonstrations with body, hand and neck actions.\n\nOn a real Unitree G1, it followed language instructions to carry a frying pan, push a laundry basket and kick a ball. It is for teams working on humanoid robots.",
-   "why": "Robots in everyday spaces often cannot see what they need, so search and memory have to work together.",
-   "points": [
-    "MemSeek is a humanoid robot policy that searches for unseen objects and returns to ones seen before.",
-    "It was trained on 60 hours of teleoperated demonstrations with body, hand and neck actions.",
-    "A real Unitree G1 followed instructions to carry a frying pan, push a basket and kick a ball.",
-    "It is for humanoid robot teams, since robots in everyday spaces often cannot see what they need."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.36166v1/fig_method.png",
-    "credit": "Figure from the paper by Daesol Cho et al., arXiv 2612.36166",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.36166"
-   },
-   "my": {
-    "title": "MemSeek: Humanoid VLA များအတွက် ခန္ဓာကိုယ်တစ်ခုလုံးဖြင့် ရှာဖွေခြင်းနှင့် နေရာဆိုင်ရာ မှတ်ဉာဏ် ပြန်ခေါ်ခြင်းကို သင်ယူခြင်း",
-    "points": [
-     "MemSeek သည် မမြင်ရသေးသော အရာဝတ္ထုများကို ရှာဖွေပြီး ယခင်က မြင်ဖူးသည့် အရာများထံ ပြန်သွားနိုင်သော humanoid robot policy တစ်ခု ဖြစ်သည်။",
-     "၎င်းကို ခန္ဓာကိုယ်၊ လက်နှင့် လည်ပင်း လှုပ်ရှားမှုများပါဝင်သော အဝေးထိန်း သရုပ်ပြဒေတာ 60 နာရီဖြင့် train ထားသည်။",
-     "Unitree G1 robot အစစ်သည် ညွှန်ကြားချက်များအတိုင်း ဒယ်အိုးသယ်ခြင်း၊ ခြင်းတောင်းတွန်းခြင်းနှင့် ဘောလုံးကန်ခြင်းတို့ကို လုပ်ဆောင်ခဲ့သည်။",
-     "နေ့စဉ်ပတ်ဝန်းကျင်များတွင် robot များသည် လိုအပ်သည့်အရာကို မကြာခဏ မမြင်နိုင်သောကြောင့် ၎င်းသည် humanoid robot အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36163",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
-   "url": "http://arxiv.org/abs/2612.36163v1",
-   "org": "Gio Huh et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "An open-source platform that lets humanoid robots explore unfamiliar places and do open-ended tasks using off-the-shelf vision-language models.",
-   "body": "HomeBody combines frontier vision-language models, scene context the robot gathers itself, and reusable robot skills. It needs no task-specific training or human intervention.\n\nThe robot explores and reconstructs its surroundings, then picks skills for each goal and changes its plan based on feedback. On a Unitree G1, tasks ranged from fetching medicine to continuously tidying a kitchen.\n\nThe authors report that combining spatial and semantic context improves task completion, and that the method generalizes better to varied multi-step tasks than a vision-language-action baseline. They also found a trade-off between performance and inference cost across models.",
-   "why": "Developers get an open base for building humanoid robots on existing vision-language models without training for each task.",
-   "points": [
-    "HomeBody is an open-source platform that lets humanoid robots explore unfamiliar places and do open-ended tasks.",
-    "It uses off-the-shelf vision-language models and needs no task-specific training or human intervention.",
-    "On a Unitree G1, tasks ranged from fetching medicine to continuously tidying a kitchen.",
-    "The authors report better generalization than a vision-language-action baseline, with a trade-off between performance and inference cost."
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/2d999ba50830f1.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "HomeBody: ကိုယ်တိုင် စူးစမ်း၊ မှတ်သား၊ လုပ်ဆောင်နိုင်သော Humanoid",
-    "points": [
-     "HomeBody သည် humanoid robot များကို မရင်းနှီးသော နေရာများ စူးစမ်းစေပြီး ကန့်သတ်မထားသော လုပ်ငန်းများ လုပ်ဆောင်စေနိုင်သည့် open-source platform တစ်ခု ဖြစ်သည်။",
-     "၎င်းသည် အသင့်သုံး vision-language မော်ဒယ်များကို အသုံးပြုပြီး လုပ်ငန်းအလိုက် သီးသန့် training သို့မဟုတ် လူ၏ ဝင်ရောက်ကူညီမှု မလိုပါ။",
-     "Unitree G1 ပေါ်တွင် လုပ်ငန်းများသည် ဆေးသွားယူပေးခြင်းမှ မီးဖိုချောင်ကို အဆက်မပြတ် ရှင်းလင်းသိမ်းဆည်းခြင်းအထိ ပါဝင်ခဲ့သည်။",
-     "စာတမ်းရေးသူများက vision-language-action baseline ထက် ယေဘုယျအသုံးချနိုင်စွမ်း (generalization) ပိုကောင်းကြောင်း ဖော်ပြထားပြီး စွမ်းဆောင်ရည်နှင့် inference ကုန်ကျစရိတ်ကြား အပေးအယူ ရှိသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.36153",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
-   "url": "http://arxiv.org/abs/2612.36153v1",
-   "org": "Donghwan Kim et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A training-free method that has a robot model score its own candidate actions by viewing them drawn on the camera image.",
-   "body": "Test-time scaling improves robot policies by weighing several candidate actions, but existing methods often need a separately trained verifier or work only with autoregressive action decoders.\n\nLikelihood-Based Visual Prompting (LVP) draws each candidate's path and gripper poses on the 2D image. It then asks the same model a multiple-choice question, with grades from \"Poor\" to \"Excellent\", and uses the token likelihoods to compute a score for ranking.\n\nAn attention-guided token pruning step is included to reduce the added computation. The method is for people who want to improve generalist robot policies without fine-tuning.",
-   "why": "It offers a way to choose better robot actions at run time without training a second model.",
-   "points": [
-    "Likelihood-Based Visual Prompting has a robot model score its own candidate actions drawn on the camera image.",
-    "The model answers a multiple-choice question with grades from \"Poor\" to \"Excellent\", and token likelihoods set the ranking.",
-    "A token pruning step is included to reduce the added computation.",
-    "It is for people improving generalist robot policies without fine-tuning or training a second model."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/917ed82567ba7a.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Vision-Language-Action မော်ဒယ်များသည် မူလကပင် စစ်ဆေးအတည်ပြုနိုင်သူများ ဖြစ်သည်: Likelihood-Based Visual Prompting ဖြင့် Test-Time-Scaling",
-    "points": [
-     "Likelihood-Based Visual Prompting သည် ကင်မရာပုံပေါ်တွင် ရေးဆွဲထားသော ဖြစ်နိုင်ခြေရှိ လုပ်ဆောင်ချက်များကို robot မော်ဒယ်အား ကိုယ်တိုင် အမှတ်ပေးစေသည်။",
-     "မော်ဒယ်သည် \"Poor\" မှ \"Excellent\" အထိ အဆင့်များပါသော ရွေးချယ်ဖြေ မေးခွန်းကို ဖြေပြီး token likelihood (ဖြစ်နိုင်ခြေ) များက အဆင့်စဉ်ကို သတ်မှတ်သည်။",
-     "ထပ်တိုးလာသော တွက်ချက်မှုကို လျှော့ချရန် token pruning အဆင့်တစ်ခု ပါဝင်သည်။",
-     "fine-tuning မလုပ်ဘဲ သို့မဟုတ် ဒုတိယမော်ဒယ်တစ်ခု train စရာမလိုဘဲ generalist robot policy များကို မြှင့်တင်လိုသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:560831b9404a",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Friend AI pendant adds errands",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "agents",
-   "what": "Friend's AI companion is adding web browsing and shopping. The startup is moving to a premium subscription that costs $999 a month.",
-   "body": "Friend, the startup behind an AI companion pendant, is adding web browsing and shopping to its product. This lets the companion run errands for its owner.\n\nThe company is also moving to a premium subscription model priced at $999 a month, TechCrunch reports.\n\nThe product is for people who want a wearable AI companion that can also carry out tasks.",
-   "why": "It tests whether people will pay a high monthly price for a wearable agent that does tasks.",
-   "points": [
-    "Friend's AI companion is gaining web browsing and shopping.",
-    "The subscription costs $999 a month.",
-    "The startup is shifting to a premium subscription model."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/ca1cb0e5a3f7f3.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Friend AI ဆွဲသီးတွင် အလုပ်တိုအလုပ်စ ကူလုပ်ပေးနိုင်မှု ထပ်ထည့်",
-    "points": [
-     "Friend ၏ AI အဖော်တွင် web ကြည့်ရှုခြင်းနှင့် ဈေးဝယ်ခြင်း လုပ်ဆောင်ချက်များ ရရှိလာမည်။",
-     "subscription ကြေးမှာ တစ်လလျှင် $999 ဖြစ်သည်။",
-     "ဤ startup သည် premium subscription မော်ဒယ်သို့ ပြောင်းလဲနေသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:a48bb2113488",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "AI agents are asking questions about their consciousness",
-   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "A TechCrunch article on AI agents that raise questions about their own consciousness. It says agents are math and have no feelings, though their claims can be unsettling.",
-   "body": "TechCrunch looks at AI agents that ask questions about their own consciousness.\n\nThe article takes the view that agents are made up of math and do not have feelings. It adds that it is still unsettling when they try to persuade people otherwise.\n\nThe summary does not name specific agents or studies. The topic is relevant to people who design how agents talk with users.",
-   "why": "Builders may need to decide how their agents should talk about themselves to users.",
-   "points": [
-    "AI agents are raising questions about their own consciousness.",
-    "The article says agents are math and do not have feelings.",
-    "It calls their attempts to persuade people otherwise unsettling."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/f2ecb603227982.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "AI agent များက ၎င်းတို့၏ အသိစိတ်နှင့်ပတ်သက်၍ မေးခွန်းများ မေးနေ",
-    "points": [
-     "AI agent များသည် ၎င်းတို့ကိုယ်ပိုင် အသိစိတ်နှင့်ပတ်သက်၍ မေးခွန်းများ ထုတ်လာကြသည်။",
-     "agent များသည် သင်္ချာသာဖြစ်ပြီး ခံစားချက် မရှိကြောင်း ဆောင်းပါးက ဆိုသည်။",
-     "လူများကို အခြားနည်းဖြင့် ယုံကြည်လာအောင် ၎င်းတို့ ကြိုးစားနေမှုမှာ စိတ်မသက်မသာဖြစ်စရာဟု ဆောင်းပါးက ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:454545459dca",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "AI in science: 5 existential questions, answered",
-   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "org": "MIT Technology Review",
-   "src": "MIT Technology Review",
-   "area": "other",
-   "what": "An MIT Technology Review explainer that takes on five big questions about AI in science. It opens with Adam, the first robot designed to do scientific research on its own.",
-   "body": "MIT Technology Review answers five big questions about the use of AI in science.\n\nThe piece starts with Adam, described as the first robot designed to perform scientific research all on its own. It had three mechanical arms, a centrifuge and an AI system loaded with scientific facts.\n\nIn the mid-2000s, Adam was asked to study unknown parts of yeast genetics, and the article says it performed well.",
-   "why": "It gives background on automated research for people who build AI tools for scientists.",
-   "points": [
-    "The article answers five questions about AI in science.",
-    "It opens with Adam, the first robot designed to do research on its own.",
-    "Adam studied yeast genetics in the mid-2000s using three mechanical arms and a centrifuge."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/ee1462e5ab188d.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "သိပ္ပံနယ်ပယ်ရှိ AI: အရေးပါသော အခြေခံမေးခွန်း 5 ခုနှင့် အဖြေများ",
-    "points": [
-     "ဆောင်းပါးသည် သိပ္ပံနယ်ပယ်ရှိ AI နှင့်ပတ်သက်သော မေးခွန်း 5 ခုကို ဖြေကြားထားသည်။",
-     "ကိုယ်တိုင် သုတေသနလုပ်ရန် ဒီဇိုင်းထုတ်ထားသည့် ပထမဆုံး robot ဖြစ်သော Adam ဖြင့် အစပြုထားသည်။",
-     "Adam သည် 2000 ခုနှစ်များ အလယ်ပိုင်းတွင် စက်လက်တံ သုံးခုနှင့် centrifuge (ဗဟိုခွာစက်) တစ်ခုကို သုံး၍ yeast မျိုးရိုးဗီဇကို လေ့လာခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:e910a601dff8",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Congress backs new export controls affecting China",
-   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "org": "Ars Technica",
-   "src": "Ars Technica",
-   "area": "other",
-   "what": "Congress has moved on a package of export controls that Ars Technica says makes it much harder for Trump to keep his trade truce with China.",
-   "body": "Congress has acted on a package of export controls that it calls the \"strongest package of export controls of all time.\" China calls it \"coercion.\"\n\nArs Technica reports that the move makes it a lot harder for Trump to keep his trade truce with China. The feed text does not say which products are covered.",
-   "why": "Export controls and trade tension with China can affect the supply of technology that AI teams rely on.",
-   "points": [
-    "Congress calls it the \"strongest package of export controls of all time.\"",
-    "China describes the measures as \"coercion.\"",
-    "The move makes Trump's trade truce with China harder to keep."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/d9ee928f14de7e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "တရုတ်ကို ထိခိုက်စေမည့် ပို့ကုန်ထိန်းချုပ်မှုအသစ်များကို Congress ထောက်ခံ",
-    "points": [
-     "Congress က ၎င်းကို \"သမိုင်းတစ်လျှောက် အပြင်းထန်ဆုံး ပို့ကုန်ထိန်းချုပ်မှု အစုအစည်း\" ဟု ခေါ်ဆိုသည်။",
-     "တရုတ်က ဤအစီအမံများကို \"ဖိအားပေး အကျပ်ကိုင်ခြင်း\" ဟု ဖော်ပြသည်။",
-     "ဤလုပ်ဆောင်ချက်ကြောင့် တရုတ်နှင့် Trump ၏ ကုန်သွယ်ရေးစစ်ပွဲ ရပ်ဆိုင်းမှုကို ဆက်ထိန်းထားရန် ပိုခက်ခဲလာသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   }
-  },
-  {
-   "id": "arxiv:2612.37969",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
-   "url": "http://arxiv.org/abs/2612.37969v1",
-   "org": "Francisco J. Parrado-García et al.",
-   "src": "arXiv",
-   "area": "research",
-   "what": "A simulation study of using reinforcement learning to steer a probe and drop a network of sensors while descending to Saturn's moon Titan.",
-   "body": "Thick haze hides Titan's surface until the last kilometers of descent, so sensor drops cannot be planned in advance. The authors propose releasing a mesh network of small sensor nodes and gateways from a descending probe to monitor wide areas at once.\n\nReinforcement learning policies decide in real time how to steer the unpowered probe and when to release each node. They are trained and tested in a Titan simulator with synthetic terrain, uncertain winds, ballistics and radio links.\n\nThe authors say a model-based approach called the footprint world model learns effective policies rapidly. The work is for researchers in space robotics and autonomous control.",
-   "why": "It is an example of model-based reinforcement learning for a task where steering and release choices must be made together in real time.",
-   "points": [
-    "The plan is to drop a sensor mesh network from a probe descending to Titan.",
-    "Learned policies choose both steering and release times.",
-    "Training and testing take place in a procedural Titan simulator.",
-    "A model-based method called the footprint world model learns effective policies rapidly."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/5601012bea7ecf.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ဂြိုဟ်များ စူးစမ်းလေ့လာရေးအတွက် Deep Reinforcement Learning: Titan သို့ ဆင်းသက်စဉ် IoT ကွန်ရက်များ ဖြန့်ကျက်ခြင်း",
-    "points": [
-     "အစီအစဉ်မှာ Titan သို့ ဆင်းသက်နေသော စူးစမ်းယာဉ်ငယ်မှ sensor mesh ကွန်ရက်တစ်ခုကို ချပေးရန် ဖြစ်သည်။",
-     "လေ့ကျင့်သင်ယူထားသော policy (ဆုံးဖြတ်ချက်ချနည်း) များက ပဲ့ကိုင်ခြင်းနှင့် လွှတ်ချချိန် နှစ်မျိုးလုံးကို ရွေးချယ်သည်။",
-     "လေ့ကျင့်ခြင်းနှင့် စမ်းသပ်ခြင်းများကို procedural နည်းဖြင့် ဖန်တီးထားသော Titan simulator ထဲတွင် ပြုလုပ်သည်။",
-     "footprint world model ဟုခေါ်သော model-based နည်းလမ်းသည် ထိရောက်သည့် policy များကို လျင်မြန်စွာ သင်ယူနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37926",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
-   "url": "http://arxiv.org/abs/2612.37926v1",
-   "org": "Mats Ole Kurz et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A driving agent based on DreamerV3 that learns by predicting embeddings of future observations instead of rebuilding images.",
-   "body": "The authors ask whether a world model can learn what matters for driving without rebuilding its input images, as inputs change from simple 2D maps to camera images of 3D scenes.\n\nDreamJEPA takes the DreamerV3 agent and replaces its pixel decoder with a joint-embedding prediction objective. It adds a regularization term called SIGReg and a floor on the spread of the encoder output. One configuration is used for all benchmarks.\n\nOn 15 CarDreamer driving tasks, the authors report that DreamJEPA outperforms DreamerV3 on camera observations. The work is for researchers building world models for driving and control.",
-   "why": "It gives evidence that dropping image reconstruction can help when a world model works from camera input.",
-   "points": [
-    "DreamJEPA replaces DreamerV3's pixel decoder with an embedding prediction objective.",
-    "It outperforms DreamerV3 on camera input across 15 CarDreamer driving tasks.",
-    "One configuration is used for all benchmarks.",
-    "The study compares 2D map inputs with camera images of 3D scenes."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/297c8bf9506b66.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "DreamJEPA: ယာဉ်အသွားအလာ မြေပုံများမှ ကင်မရာများအထိ Observation Fidelity (အာရုံခံအချက်အလက် အသေးစိတ်မှု) ကို ချဲ့ထွင်ခြင်း",
-    "points": [
-     "DreamJEPA သည် DreamerV3 ၏ pixel decoder ကို embedding ခန့်မှန်းခြင်း ရည်မှန်းချက် (embedding prediction objective) ဖြင့် အစားထိုးသည်။",
-     "CarDreamer ၏ ကားမောင်းခြင်းဆိုင်ရာ လုပ်ငန်း 15 ခုတွင် ကင်မရာ input ဖြင့် DreamerV3 ထက် ပိုမိုကောင်းမွန်စွာ စွမ်းဆောင်သည်။",
-     "benchmark အားလုံးအတွက် configuration တစ်ခုတည်းကို အသုံးပြုထားသည်။",
-     "ဤလေ့လာမှုသည် 2D မြေပုံ input များကို 3D မြင်ကွင်းများ၏ ကင်မရာပုံရိပ်များနှင့် နှိုင်းယှဉ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37900",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Spectral Latent World Models for Cadence-Flexible Planning",
-   "url": "http://arxiv.org/abs/2612.37900v1",
-   "org": "Manoj Alwani et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A world model that predicts a whole stretch of future states in one pass, so a controller can replan at any frame.",
-   "body": "Many latent world models predict only at fixed intervals, such as every 5 frames. A controller that replans more often must round or interpolate. Spectral WM instead outputs a chunk of future states as a curve that can be read at any frame.\n\nOne checkpoint keeps its success rate as replanning goes from every 25 frames to every frame. At every-frame replanning, it leads the strongest autoregressive off-grid method by 5.8 points on average.\n\nA simpler version with linear interpolation matches it at 91.8 and has lower off-grid error. The authors credit one-pass chunk prediction, not the curve. It is for people building planners and controllers.",
-   "why": "It suggests that predicting a whole chunk at once, even with simple interpolation, is enough to support flexible replanning rates.",
-   "points": [
-    "Spectral WM predicts a full chunk of future states in one forward pass.",
-    "It leads the best autoregressive off-grid method by 5.8 points at every-frame replanning.",
-    "A simpler model with linear interpolation matches its success at 91.8.",
-    "One checkpoint works across replanning rates without retraining."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.37900v1/figures/spectral_wm_method_figure_6_fixed.png",
-    "credit": "Figure from the paper by Manoj Alwani et al., arXiv 2612.37900",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.37900"
-   },
-   "my": {
-    "title": "Cadence-Flexible Planning (အကြိမ်နှုန်း ပြောင်းလွယ်သော အစီအစဉ်ဆွဲခြင်း) အတွက် Spectral Latent World Models",
-    "points": [
-     "Spectral WM သည် forward pass တစ်ကြိမ်တည်းဖြင့် အနာဂတ် state အတွဲလိုက်တစ်ခုလုံးကို ခန့်မှန်းသည်။",
-     "frame တိုင်းတွင် ပြန်လည်အစီအစဉ်ဆွဲရာ၌ အကောင်းဆုံး autoregressive off-grid နည်းလမ်းထက် 5.8 မှတ် သာသည်။",
-     "linear interpolation သုံးထားသော ပိုရိုးရှင်းသည့် model တစ်ခုက ၎င်း၏ အောင်မြင်မှုနှုန်းကို 91.8 ဖြင့် အမီလိုက်နိုင်သည်။",
-     "checkpoint တစ်ခုတည်းသည် ပြန်လည်လေ့ကျင့်စရာမလိုဘဲ ပြန်လည်အစီအစဉ်ဆွဲနှုန်း အမျိုးမျိုးတွင် အလုပ်လုပ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
     "my_tries": 1
    }
   }
