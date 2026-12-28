@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:32+09:00",
+ "updated": "2026-12-29T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "Seven AI researchers gave sworn statements, filed with a December lawsuit by four US states, saying companies waived safety reviews and broke promises; OpenAI and Anthropic dispute this, Meta declined to comment, and Reuters could not confirm the claims.",
-   "trend": "Trust and accountability run through many items, from the safety lawsuit and criticism of data collection in Claude Desktop to stolen coding-tool logins and the question of who is liable for what agents do. Meanwhile, open model releases keep coming, but most rest on the makers' own numbers or have no scores yet.",
-   "focus": "Photon, Cosmos 3 Edge four-sensor forecast and Pelican-Unify 2.0 are all open or tuned world and robot video models marked as fitting the GPU, but none has real-robot or road results: Photon reports 97% on a simulated pushing task, Pelican's separate arm policy finished about 26% of simulated tasks, and the Cosmos tune has no test scores and may be overfit. Obs2Act is also worth a look for improving manipulation through text memory and perception tools without retraining."
+   "lead": "Seven AI researchers gave sworn statements backing a lawsuit by four US states that asks a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
+   "trend": "Open releases keep getting easier to run at home, with a 30B model cut to about 10 GB and a huge video model squeezed toward consumer cards, though most results come from the makers' own tests. At the same time, AI companies and their tools face more pressure over safety, data collection, stolen logins and who is liable when agents make mistakes.",
+   "focus": "Photon, Cosmos 3 Edge four-sensor and Pelican-Unify 2.0 are all open or community world and robot video models rated as fitting the GPU, but none shows real-world robot or driving results: Photon's 97% is on a simulated pushing task, Pelican's separate arm policy finished about 26% of simulated tasks, and the Cosmos tune has no scores and may have overlearned its training clips. In driving, Tesla began supervised road tests in Taiwan, and Li Auto's former VLM and VLA driving lead joined Neolix."
   },
   {
    "type": "daily",
@@ -474,12 +474,39 @@
    "src": "Hugging Face model card and its hardware guide",
    "area": "media",
    "what": "A community version of Sand.ai's huge video and sound model that reads its parts from a fast SSD while it works. In the maker's test it used about 8 GB of graphics memory for a small 5-second clip, but the test ran on a big workstation card, not a real 16 GB one.",
+   "points": [
+    "Alissonerdx released a community version of Sand.ai's MAGI-2 video and sound model, aimed at home graphics cards.",
+    "The 482B model comes as a 275 GB file plus an 18 GB text part.",
+    "It reads its parts from a fast SSD while working, using about 8 GB of graphics memory in one test.",
+    "That test made a small 5-second clip on a big workstation card, not a real 16 GB one."
+   ],
+   "types": [
+    "video",
+    "audio"
+   ],
    "size": "482B total, 275 GB file plus an 18 GB text part",
    "hot": true,
    "pc": "tight",
    "pcnote": "The maker lists 16 GB cards as supported. It needs about 295 GB of fast SSD space, and a small 5-second clip may take about 25 minutes or more.",
    "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/ea2a39c78256cf.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "အိမ်သုံး graphics card များအတွက် ချုံ့ထားသော MAGI-2",
+    "points": [
+     "Alissonerdx က Sand.ai ၏ ဗီဒီယိုနှင့် အသံ model ဖြစ်သော MAGI-2 ကို အိမ်သုံး graphics card များအတွက် ရည်ရွယ်သည့် community ဗားရှင်းအဖြစ် ထုတ်ပြန်လိုက်သည်။",
+     "482B model ကို 275 GB ဖိုင်တစ်ခုနှင့် 18 GB စာသားအပိုင်းတစ်ခုအဖြစ် ရရှိနိုင်သည်။",
+     "အလုပ်လုပ်နေစဉ် ၎င်း၏ အစိတ်အပိုင်းများကို မြန်ဆန်သော SSD မှ ဖတ်ယူပြီး စမ်းသပ်မှုတစ်ခုတွင် graphics memory 8 GB ခန့် အသုံးပြုခဲ့သည်။",
+     "ထိုစမ်းသပ်မှုတွင် 5 စက္ကန့်စာ ဗီဒီယိုအသေးတစ်ခုကို ဖန်တီးခဲ့သော်လည်း တကယ့် 16 GB card မဟုတ်ဘဲ workstation card အကြီးစားပေါ်တွင် ပြုလုပ်ခဲ့ခြင်း ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:rootstock-1b",
@@ -490,24 +517,38 @@
    "src": "Hugging Face model cards",
    "area": "open",
    "what": "One person trained this English and Python model from zero on a single RTX 3090, using about 2,689 GPU hours for the whole project. In the maker's own tests it beats Pythia-1B and OLMo-1B on eight of ten tasks at the same amount of training text, but models trained on far more text stay well ahead. A chat version can call tools.",
+   "points": [
+    "Chad A. Capps trained Rootstock-1B, a 1.08B English and Python model, from zero on one RTX 3090.",
+    "The whole project took about 2,689 GPU hours.",
+    "In his own tests, it beats Pythia-1B and OLMo-1B on eight of ten tasks at equal training text.",
+    "Models trained on far more text stay well ahead, and a chat version can call tools."
+   ],
+   "types": [
+    "llm"
+   ],
    "size": "1.08B",
    "hot": true,
    "pc": "yes",
    "pcnote": "The full file is only about 2.2 GB.",
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:tesla-patent-filings-for-a-self-driving-backup-computer",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Tesla patent filings for a self-driving backup computer",
-   "org": "Tesla",
-   "src": "Electrek",
-   "area": "vlm",
-   "what": "Two patent applications describe a computer that can lose one chip and still pull the car over safely. Each main computer saves a pull-over route in a separate safety system. The filings are not granted yet and do not name Tesla's current AI4 computer.",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/08ecdc2e132c42.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Rootstock-1B",
+    "points": [
+     "Chad A. Capps သည် 1.08B ရှိသော English နှင့် Python model ဖြစ်သည့် Rootstock-1B ကို RTX 3090 တစ်လုံးတည်းဖြင့် အစမှစ၍ train ခဲ့သည်။",
+     "ပရောဂျက်တစ်ခုလုံးအတွက် GPU နာရီ 2,689 ခန့် ကြာခဲ့သည်။",
+     "သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ training စာသားပမာဏ တူညီချိန်တွင် ၎င်းသည် task ဆယ်ခုအနက် ရှစ်ခု၌ Pythia-1B နှင့် OLMo-1B ထက် သာလွန်သည်။",
+     "စာသားပမာဏ များစွာပိုမို၍ train ထားသော model များက အများကြီး သာနေဆဲဖြစ်ပြီး chat ဗားရှင်းသည် tool များကို ခေါ်သုံးနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:seven-ai-researchers-give-sworn-statements-on-safety",
@@ -527,8 +568,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/65ab750992fa72.webp",
-   "art_by": "reuse",
+   "art": "art/9256d561e26862.webp",
+   "art_by": "flux",
    "my": {
     "title": "AI သုတေသီ 7 ဦးက ဘေးကင်းရေးဆိုင်ရာ ကျမ်းကျိန်ထွက်ဆိုချက်များ ပေး",
     "points": [
@@ -570,8 +611,8 @@
    "pcnote": "The files are 965 GB, and it needs eight GPUs with about 240 GB each.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/3c541ac06a2e19.webp",
-   "art_by": "reuse",
+   "art": "art/8e97e366809168.webp",
+   "art_by": "flux",
    "my": {
     "title": "MAGI-2 open weights ထွက်ရှိ",
     "points": [
@@ -656,8 +697,8 @@
    "pcnote": "Each file is under 6 GB and the videos are small (144 by 256), so it should fit. The makers give no memory figure.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/705dec2d05fb94.webp",
-   "art_by": "reuse",
+   "art": "art/aebd70af87b1d4.webp",
+   "art_by": "flux",
    "my": {
     "title": "Photon",
     "points": [
@@ -692,8 +733,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/409a7c6144be8a.webp",
-   "art_by": "reuse",
+   "art": "art/1cb945592d656e.webp",
+   "art_by": "flux",
    "my": {
     "title": "Windows malware က Claude Code နှင့် Cursor login များကို ခိုးယူ",
     "points": [
@@ -727,8 +768,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/e5185f1e1c7bc4.webp",
-   "art_by": "reuse",
+   "art": "art/b9c2f8e6abefde.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenAI သည် ၎င်း၏ အရောင်းပန်းတိုင်များကို မပြည့်မီဟု သတင်းထွက်",
     "points": [
@@ -2324,6 +2365,116 @@
      "Google က Search ကို အသုံးပြု၍ 2027 နှစ်သစ်ဆုံးဖြတ်ချက်များကို ဆက်လက်လိုက်နာနိုင်ရန် အကြံပြုချက် ခြောက်ခုကို မျှဝေခဲ့သည်။",
      "ဖော်ပြထားသော feature များမှာ AI Mode၊ Search Live၊ Personal Intelligence နှင့် Google Flights တို့ ဖြစ်သည်။",
      "ဤ post သည် developer များအတွက် မဟုတ်ဘဲ Google Search အသုံးပြုသူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:89a3a6fec923",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch article on perplexity as a way to measure what frontier AI models can do.",
+   "body": "TechCrunch looks at perplexity as a way to measure the capabilities of frontier AI models. The headline links the idea to a word-guessing game and to the question of keeping AI under control.\n\nThe article says perplexity can give accurate measurements, but that using it is not as simple as it sounds. The feed summary gives no figures or further detail.\n\nIt is relevant to readers who follow AI evaluation and safety.",
+   "why": "Better ways to measure model capabilities would help builders and policymakers judge what a model can do.",
+   "points": [
+    "TechCrunch examines perplexity as a measure of frontier model capabilities.",
+    "The article says the approach can be accurate but is harder than it sounds.",
+    "It is for readers interested in AI evaluation and control."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/ef54cb75800943.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "စကားလုံးခန့်မှန်းဂိမ်းတစ်ခုက AI ကို ထိန်းချုပ်ထားနိုင်မလား",
+    "points": [
+     "TechCrunch က frontier model များ၏ စွမ်းရည်ကို တိုင်းတာသည့် နည်းလမ်းအဖြစ် perplexity ကို ဆန်းစစ်ထားသည်။",
+     "ဤနည်းလမ်းသည် တိကျနိုင်သော်လည်း ထင်ရသလောက် မလွယ်ကူကြောင်း ဆောင်းပါးက ဆိုသည်။",
+     "AI အကဲဖြတ်ခြင်းနှင့် ထိန်းချုပ်ခြင်းကို စိတ်ဝင်စားသော စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:c7432ebaf234",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch article with five lessons for AI startup founders as OpenAI and Anthropic move into new markets.",
+   "body": "TechCrunch shares five lessons for AI startup founders who want to stay competitive in 2027. The advice comes from a venture capitalist and two tech executives.\n\nThe background is the expansion of OpenAI and Anthropic into new markets, which can put them in direct competition with startups. The feed summary does not list the lessons.\n\nThe article is aimed at founders of AI companies.",
+   "why": "Startups that build on AI models may find the big labs offering the same product, so planning for that matters.",
+   "points": [
+    "TechCrunch published five lessons for AI founders on staying competitive in 2027.",
+    "The advice comes from a venture capitalist and two tech executives.",
+    "The context is OpenAI and Anthropic expanding into new markets."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/08d40669e7a984.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "သင့် roadmap ထဲကအရာကို OpenAI က အရင်ထုတ်လိုက်တဲ့အခါ- 2027 ခုနှစ်မှာ AI startup တည်ထောင်သူများအတွက် သင်ခန်းစာ 5 ခု",
+    "points": [
+     "TechCrunch က 2027 ခုနှစ်တွင် ယှဉ်ပြိုင်နိုင်စွမ်း ဆက်ရှိနေစေရန် AI startup တည်ထောင်သူများအတွက် သင်ခန်းစာ 5 ခုကို ဖော်ပြထားသည်။",
+     "ဤအကြံဉာဏ်များသည် venture capitalist တစ်ဦးနှင့် နည်းပညာကုမ္ပဏီ အမှုဆောင် နှစ်ဦးထံမှ ဖြစ်သည်။",
+     "နောက်ခံအခြေအနေမှာ OpenAI နှင့် Anthropic တို့ ဈေးကွက်သစ်များသို့ ချဲ့ထွင်နေခြင်း ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:9607c7caf493",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Senior SWE-bench",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "A benchmark that gives 18 leading AI models brief instructions for programming tasks instead of detailed hints, and checks both correctness and code quality.",
+   "body": "Senior SWE-bench tests how AI models handle programming tasks when the instructions are brief. It covers 18 leading models, The Decoder reports.\n\nThe top performer, Claude Fable 5, scores 34.6 percent when both correctness and code quality count. More precise instructions raise the share of correct solutions by an average of 24.6 percentage points.\n\nThe results are useful for developers who use coding agents and for teams comparing models.",
+   "why": "The results suggest that writing more precise instructions can clearly improve what coding agents produce.",
+   "points": [
+    "The benchmark tests 18 leading AI models on programming tasks with brief instructions.",
+    "Claude Fable 5 leads with 34.6 percent when correctness and code quality both count.",
+    "More precise instructions raise correct solutions by 24.6 percentage points on average.",
+    "It is useful for developers who write prompts for coding agents."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/43ef5a7cfe22d9.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Senior SWE-bench",
+    "points": [
+     "ဤ benchmark သည် ထိပ်တန်း AI model 18 ခုကို အတိုချုံး ညွှန်ကြားချက်များပါသော programming လုပ်ငန်းများဖြင့် စမ်းသပ်သည်။",
+     "မှန်ကန်မှုနှင့် code အရည်အသွေး နှစ်ခုလုံးကို ထည့်တွက်သောအခါ Claude Fable 5 က 34.6 ရာခိုင်နှုန်းဖြင့် ဦးဆောင်နေသည်။",
+     "ညွှန်ကြားချက်များ ပိုမိုတိကျပါက မှန်ကန်သော အဖြေများ ပျမ်းမျှ 24.6 ရာခိုင်နှုန်းမှတ် တိုးလာသည်။",
+     "Coding agent များအတွက် prompt ရေးသော developer များအတွက် အသုံးဝင်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -7769,6 +7920,39 @@
     "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:tesla-patent-filings-for-a-self-driving-backup-computer",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "Tesla patent filings for a self-driving backup computer",
+   "org": "Tesla",
+   "src": "Electrek",
+   "area": "vlm",
+   "what": "Two patent applications describe a computer that can lose one chip and still pull the car over safely. Each main computer saves a pull-over route in a separate safety system. The filings are not granted yet and do not name Tesla's current AI4 computer.",
+   "points": [
+    "Two Tesla patent applications describe a self-driving computer that can lose one chip and still pull over safely.",
+    "Each main computer saves a pull-over route in a separate safety system.",
+    "The patents are not granted yet, and the filings do not name Tesla's current AI4 computer."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/7da3b4747fc9ac.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "ကိုယ်တိုင်မောင်းစနစ်၏ အရန်ကွန်ပျူတာအတွက် Tesla ၏ မူပိုင်ခွင့် လျှောက်ထားမှုများ",
+    "points": [
+     "Tesla ၏ မူပိုင်ခွင့် လျှောက်လွှာ နှစ်ခုတွင် chip တစ်ခု ပျက်သွားသော်လည်း ဘေးသို့ ဘေးကင်းစွာ ထိုးရပ်နိုင်သေးသည့် ကိုယ်တိုင်မောင်း ကွန်ပျူတာတစ်ခုကို ဖော်ပြထားသည်။",
+     "ပင်မကွန်ပျူတာ တစ်ခုစီက ဘေးထိုးရပ်ရန် လမ်းကြောင်းကို သီးခြား ဘေးကင်းရေးစနစ်တစ်ခုတွင် သိမ်းဆည်းထားသည်။",
+     "မူပိုင်ခွင့်များ မချပေးရသေးဘဲ လျှောက်လွှာများတွင် Tesla ၏ လက်ရှိ AI4 ကွန်ပျူတာကို အမည်တပ် ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
     "art_ok": "2026-12-29"
    }
   },
@@ -14899,6 +15083,48 @@
    }
   },
   {
+   "id": "paper:2612.37545",
+   "kind": "paper",
+   "date": "2026-12-22",
+   "title": "Basil 1B",
+   "url": "https://huggingface.co/papers/2612.37545",
+   "org": "Rhine-AI",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on a block diffusion language model built for reasoning with limited training compute.",
+   "body": "Basil 1B is a block diffusion language model from Rhine-AI, designed to be trained with limited compute.\n\nThe authors report that it matches larger diffusion models on reasoning tasks and beats autoregressive models of the same size. They also say it generates tokens rapidly. The summary does not give scores or training costs.\n\nThe work is for researchers and engineers looking at diffusion as another way to build small language models.",
+   "why": "It suggests that small diffusion language models can be a workable option for reasoning without a large training budget.",
+   "points": [
+    "Rhine-AI presents a block diffusion language model trained with limited compute.",
+    "The authors say it matches larger diffusion models on reasoning tasks.",
+    "They also report better reasoning results than autoregressive models of the same size.",
+    "It is for researchers and engineers studying small language models."
+   ],
+   "types": [
+    "llm"
+   ],
+   "score": 10,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/1c4445a4588868.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Basil 1B",
+    "points": [
+     "Rhine-AI က ကန့်သတ်ထားသော compute ဖြင့် လေ့ကျင့်ထားသည့် block diffusion language model တစ်ခုကို တင်ပြထားသည်။",
+     "ယင်း model သည် reasoning လုပ်ငန်းများတွင် ပိုကြီးသော diffusion model များနှင့် ယှဉ်နိုင်သည်ဟု စာရေးသူများက ဆိုသည်။",
+     "အရွယ်အစားတူ autoregressive model များထက် reasoning ရလဒ် ပိုကောင်းကြောင်းလည်း ၎င်းတို့က ဖော်ပြထားသည်။",
+     "Small language model များကို လေ့လာနေသော သုတေသီများနှင့် အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:tracer",
    "kind": "post",
    "date": "2026-12-22",
@@ -15908,303 +16134,6 @@
    "extra": {
     "image_checked": "2026-12-23",
     "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37657",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
-   "url": "http://arxiv.org/abs/2612.37657v1",
-   "org": "Di Wu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method that lowers robot policy delay by starting action generation from older cached data while the current observation is still being processed.",
-   "body": "PipeKV targets policies with a conditioning backbone and a separate action expert linked by KV caches. The action expert starts with past caches, then takes in current ones as they become ready. Observation encoding and action generation therefore overlap.\n\nMixing old and new caches differs from normal training, so the authors build paired observations over time and train with mixed caches.\n\nThey report 96.45% task success on LIBERO with π0.5 and 91.06% on RoboTwin 2.0 with Fast-WAM. It is for people deploying robot policies that need quick reactions.",
-   "why": "Overlapping perception and action generation can help large robot models react sooner.",
-   "points": [
-    "PipeKV starts generating robot actions from older cached data while the current observation is still being processed.",
-    "The policy is trained with mixed old and new caches, using paired observations over time.",
-    "The authors report 96.45% task success on LIBERO with π0.5 and 91.06% on RoboTwin 2.0 with Fast-WAM.",
-    "It is for people deploying robot policies that need quick reactions."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.37657v1/method.png",
-    "credit": "Figure from the paper by Di Wu et al., arXiv 2612.37657",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.37657"
-   },
-   "my": {
-    "title": "PipeKV: Progressive KV Refresh ဖြင့် Flow-Matching Robot Policy များအတွက် Low-Latency Inference",
-    "points": [
-     "PipeKV သည် လက်ရှိ observation ကို process လုပ်နေဆဲအချိန်တွင် ယခင် cache data ဟောင်းများမှ robot action များကို စတင်ထုတ်ပေးသည်။",
-     "Policy ကို အချိန်အလိုက် တွဲထားသော observation များ အသုံးပြု၍ cache အဟောင်းနှင့် အသစ် ရောစပ်ကာ train ထားသည်။",
-     "စာတမ်းရေးသူများက π0.5 ဖြင့် LIBERO တွင် 96.45% နှင့် Fast-WAM ဖြင့် RoboTwin 2.0 တွင် 91.06% လုပ်ငန်းအောင်မြင်မှု ရရှိကြောင်း ဖော်ပြထားသည်။",
-     "လျင်မြန်သော တုံ့ပြန်မှုလိုအပ်သည့် robot policy များကို အသုံးချနေသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37619",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
-   "url": "http://arxiv.org/abs/2612.37619v1",
-   "org": "Bo Yan et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A stopping rule for robot planners that use world models. It ends the search when further predicted gains are too small to trust.",
-   "body": "World-model planners refine action sequences over a fixed number of rounds. The authors show that extra rounds can keep lowering the predicted cost while the executed plan gets worse. Lasting prediction errors favor plans whose cost is underestimated.\n\nRAP stops once a round's predicted gain falls below an estimated cost resolution. It gets this level by scaling the typical prediction error of executed plans with a coefficient calibrated on other image-encoder families.\n\nIt needs no success labels from the target task. The method is for people using world models for robot planning.",
-   "why": "It shows that more planning can hurt when the model is wrong, and gives a rule for when to stop.",
-   "points": [
-    "RAP tells world-model robot planners to stop searching when predicted gains are too small to trust.",
-    "The authors show extra planning rounds can lower predicted cost while the executed plan gets worse.",
-    "The stopping level comes from typical prediction error, scaled by a coefficient calibrated on other image-encoder families.",
-    "It is for people planning with world models and needs no success labels from the target task."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/59d71cb89e9347.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "RAP: Error-Guided Early Stopping ဖြင့် Resolution-Aware World-Model Planning",
-    "points": [
-     "RAP သည် ခန့်မှန်းထားသော အကျိုးတိုးတက်မှုက ယုံကြည်ရန် သေးငယ်လွန်းသောအခါ ရှာဖွေမှုကို ရပ်ရန် world-model robot planner များအား ညွှန်ကြားသည်။",
-     "Planning အကြိမ်ရေ ထပ်တိုးခြင်းသည် ခန့်မှန်း cost ကို လျှော့ချနိုင်သော်လည်း အမှန်တကယ် လုပ်ဆောင်သည့် plan မှာ ပိုဆိုးလာနိုင်ကြောင်း စာတမ်းရေးသူများက ပြသထားသည်။",
-     "ရပ်တန့်ရမည့် အဆင့်ကို ပုံမှန်ခန့်မှန်းမှုအမှားမှ ရယူပြီး အခြား image-encoder family များပေါ်တွင် calibrate လုပ်ထားသော coefficient ဖြင့် ချိန်ညှိထားသည်။",
-     "World model များဖြင့် planning ပြုလုပ်သူများအတွက် ဖြစ်ပြီး ပစ်မှတ်လုပ်ငန်းမှ အောင်မြင်မှု label များ မလိုအပ်ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37610",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "url": "http://arxiv.org/abs/2612.37610v1",
-   "org": "Geyi Fan et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A benchmark, Talk2Switch, and an agent harness, SHINE, for robots that must change tasks mid-way when a user speaks, without resetting the scene.",
-   "body": "Talk2Switch has two parts: LIBERO-Goal-Switch for changing tasks without a reset, and Audio-Switch for spoken interaction. One metric checks whether the revised goal and its constraints are met. Another checks whether the robot manages tasks or answers spoken requests correctly.\n\nSHINE uses separate agents for wording, planning, verification and recovery. They share a time-indexed scene memory and guide a vision-language-action model that carries out the actions.\n\nThe authors also build a pipeline that uses failure feedback to refine demonstration collection. The work is for people building robots that take spoken instructions.",
-   "why": "People change their minds during a task, and this gives builders a way to test whether robots can keep up.",
-   "points": [
-    "Talk2Switch is a benchmark for robots that must change tasks midway when a user speaks.",
-    "Its two parts cover switching tasks without a scene reset and handling spoken interaction.",
-    "The authors' SHINE harness uses separate agents for wording, planning, verification and recovery, with shared scene memory.",
-    "It helps builders of voice-instructed robots test whether they can keep up with changing requests."
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/91d15f379f3cbd.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-    "points": [
-     "Talk2Switch သည် အသုံးပြုသူက စကားပြောလိုက်သည့်အခါ လုပ်ဆောင်နေဆဲ task ကို လမ်းခုလတ်တွင် ပြောင်းရမည့် robot များအတွက် benchmark တစ်ခု ဖြစ်သည်။",
-     "၎င်း၏ အပိုင်းနှစ်ပိုင်းတွင် scene ကို reset မလုပ်ဘဲ task ပြောင်းခြင်းနှင့် အသံဖြင့် အပြန်အလှန်ဆက်သွယ်မှုကို ကိုင်တွယ်ခြင်းတို့ ပါဝင်သည်။",
-     "စာတမ်းရေးသူများ၏ SHINE harness သည် စကားအသုံးအနှုန်း၊ အစီအစဉ်ချခြင်း၊ စစ်ဆေးအတည်ပြုခြင်းနှင့် ပြန်လည်ကုစားခြင်းတို့အတွက် သီးခြား agent များကို အသုံးပြုပြီး scene memory ကို မျှဝေသုံးစွဲသည်။",
-     "အသံဖြင့် ညွှန်ကြားရသော robot များ တည်ဆောက်သူတို့အတွက် ပြောင်းလဲနေသည့် တောင်းဆိုချက်များကို robot က လိုက်မီနိုင်ခြင်း ရှိ၊ မရှိ စမ်းသပ်ရာတွင် အထောက်အကူပြုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37544",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
-   "url": "http://arxiv.org/abs/2612.37544v1",
-   "org": "Ciem Cornelissen et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method for reaching distant goals that pairs a diffusion planner, which proposes paths, with a frozen world model, which turns them into actions.",
-   "body": "World models can plan a few steps ahead but struggle with distant goals. Here, a diffusion planner trained on observations without actions suggests several paths. A frozen world model then finds actions through standard model predictive control.\n\nTwo signals link them. Disagreement between paths shows which parts to follow closely. The world model shows how much of the gap the actions can close, which sets how far ahead to aim.\n\nThe authors report the highest average success on four simulated tasks and a DROID manipulation benchmark in Isaac Lab. It is for robot planning researchers.",
-   "why": "It extends an existing world model to longer tasks by adding a planner that can learn from data without action labels.",
-   "points": [
-    "This method pairs a diffusion planner that proposes paths with a frozen world model that finds the actions.",
-    "The planner learns from observations without action labels, extending an existing world model to longer tasks.",
-    "The authors report the highest average success on four simulated tasks and a DROID benchmark in Isaac Lab.",
-    "It is aimed at robot planning researchers working on distant goals."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/cc4db2d1dadb39.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
-    "points": [
-     "ဤနည်းလမ်းသည် လမ်းကြောင်းများကို အဆိုပြုသည့် diffusion planner နှင့် လုပ်ဆောင်ချက် (action) များကို ရှာဖွေပေးသည့် frozen world model ကို တွဲဖက်ထားသည်။",
-     "planner သည် action label မပါသော observation များမှ သင်ယူပြီး ရှိပြီးသား world model ကို ပိုရှည်သော task များအထိ တိုးချဲ့ပေးသည်။",
-     "simulation task လေးခုနှင့် Isaac Lab ရှိ DROID benchmark တစ်ခုတွင် ပျမ်းမျှ အောင်မြင်နှုန်း အမြင့်ဆုံး ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
-     "ဝေးကွာသော ပန်းတိုင်များအတွက် လုပ်ဆောင်နေသည့် robot planning သုတေသီများကို ရည်ရွယ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37531",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction",
-   "url": "http://arxiv.org/abs/2612.37531v1",
-   "org": "Wenjiang Xu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A two-arm robot policy that uses one arm's wrist camera to watch while the other arm works, and lets both arms work when the task needs it.",
-   "body": "On common two-arm robots, the area that matters is often tiny in the head camera or hidden from the wrist cameras. PER handles this by giving the free arm an observing role, so its camera follows the working gripper.\n\nA Perception Expert predicts each arm's role and a five-dimensional relative viewpoint for each step of an action chunk. An Action Expert then uses those predictions to generate paths for both arms.\n\nThe authors report the highest mean success rate in both simulation and real-world tests. The work is aimed at people building two-arm manipulation systems.",
-   "why": "It shows a way to get better views of a task from cameras already on the robot's arms.",
-   "points": [
-    "PER lets a two-arm robot use one arm's wrist camera to watch while the other works.",
-    "It predicts each arm's role and a five-dimensional relative viewpoint, then generates paths for both arms.",
-    "The authors report the highest mean success rate in both simulation and real-world tests.",
-    "Builders of two-arm systems could get better task views from cameras already on the arms."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/b437dfe7635e79.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction",
-    "points": [
-     "PER သည် လက်နှစ်ဖက်ပါ robot ကို လက်တစ်ဖက် အလုပ်လုပ်နေစဉ် အခြားလက်တစ်ဖက်၏ လက်ကောက်ဝတ် camera ဖြင့် စောင့်ကြည့်နိုင်စေသည်။",
-     "၎င်းသည် လက်တစ်ဖက်စီ၏ အခန်းကဏ္ဍနှင့် five-dimensional relative viewpoint ကို ခန့်မှန်းပြီးနောက် လက်နှစ်ဖက်လုံးအတွက် လမ်းကြောင်းများ ထုတ်ပေးသည်။",
-     "simulation နှင့် လက်တွေ့ကမ္ဘာ စမ်းသပ်မှု နှစ်ခုစလုံးတွင် ပျမ်းမျှ အောင်မြင်နှုန်း အမြင့်ဆုံး ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
-     "လက်နှစ်ဖက်ပါ စနစ်များ တည်ဆောက်သူတို့သည် လက်များပေါ်တွင် ရှိပြီးသား camera များမှ task ၏ ပိုကောင်းသော မြင်ကွင်းများကို ရရှိနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37227",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "COMET: Learning to Generalize across Visual Domains for Vision-Language-Action Models",
-   "url": "http://arxiv.org/abs/2612.37227v1",
-   "org": "Haoyu Zhang et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method that adapts a frozen robot policy to new lighting or camera positions in one forward pass, without fine-tuning at test time.",
-   "body": "Vision-language-action models lose much of their success rate when lighting or camera poses change. Fixing this usually needs new data or gradient updates.\n\nCOMET trains a hypernetwork across many visual domains. It reads semantic and geometric features and outputs LoRA weights for the current conditions, while the base model stays frozen. It works with models that have a differentiable action objective.\n\nThe authors also introduce Ladder, a benchmark built on LIBERO and RoboTwin that grades several types of visual change at three severity levels. It is for teams deploying robot policies in changing scenes.",
-   "why": "Adapting without new data or gradient updates could make it quicker to move a robot policy to a new visual setting.",
-   "points": [
-    "COMET adapts a frozen robot policy to new lighting or camera positions in one forward pass.",
-    "A hypernetwork trained across many visual domains outputs LoRA weights for the current conditions.",
-    "The authors also introduce Ladder, a benchmark that grades visual changes at three severity levels.",
-    "It is for teams deploying robots in changing scenes without new data or gradient updates."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.37227v1/1_teaser.png",
-    "credit": "Figure from the paper by Haoyu Zhang et al., arXiv 2612.37227",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.37227"
-   },
-   "my": {
-    "title": "COMET: Learning to Generalize across Visual Domains for Vision-Language-Action Models",
-    "points": [
-     "COMET သည် frozen robot policy တစ်ခုကို forward pass တစ်ကြိမ်တည်းဖြင့် အလင်းရောင် သို့မဟုတ် camera တည်နေရာ အသစ်များနှင့် လိုက်လျောညီထွေ ဖြစ်စေသည်။",
-     "visual domain များစွာတွင် လေ့ကျင့်ထားသော hypernetwork တစ်ခုက လက်ရှိအခြေအနေအတွက် LoRA weight များကို ထုတ်ပေးသည်။",
-     "စာတမ်းရေးသူများသည် အမြင်ပိုင်းဆိုင်ရာ ပြောင်းလဲမှုများကို ပြင်းထန်မှု အဆင့် 3 ဆင့်ဖြင့် အကဲဖြတ်သည့် Ladder benchmark ကိုလည်း မိတ်ဆက်ထားသည်။",
-     "ဒေတာအသစ် သို့မဟုတ် gradient update မလိုဘဲ ပြောင်းလဲနေသော ပတ်ဝန်းကျင်များတွင် robot များ အသုံးချမည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.37206",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
-   "url": "http://arxiv.org/abs/2612.37206v1",
-   "org": "Chen Lin et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A planning method that uses a robot's recent history to notice when it is stuck and stop it from repeating the same failed actions.",
-   "body": "Planners based on latent world models only measure predicted distance to the goal. They do not record what was already tried, so they can repeat failed actions in a loop the authors call a stall.\n\nExecution-Conditioned Planning (ECP) detects stalls by comparing recent latent movement with the remaining goal distance. It remembers stalled states to discourage going back, and temporarily gives more weight to unfinished goals for the robot's own body position.\n\nECP adds no learned parameters and works through the existing action optimizer. It applies to both frozen and online-adapted world models, and is for people who plan with them.",
-   "why": "It targets a common planning failure without adding learned parameters to the world model.",
-   "points": [
-    "Execution-Conditioned Planning uses a robot's recent history to notice when it is stuck repeating failed actions.",
-    "It detects stalls by comparing recent latent movement with the remaining distance to the goal.",
-    "The method remembers stalled states to discourage going back to them.",
-    "It adds no learned parameters and suits people planning with frozen or online-adapted world models."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/ef3596ffa076a0.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
-    "points": [
-     "Execution-Conditioned Planning သည် robot ၏ မကြာသေးမီက မှတ်တမ်းကို အသုံးပြု၍ မအောင်မြင်သော လုပ်ဆောင်ချက်များကို ထပ်ခါထပ်ခါ လုပ်ပြီး တစ်နေနေသည့်အခါ သတိပြုမိစေသည်။",
-     "မကြာသေးမီက latent ရွေ့လျားမှုကို ပန်းတိုင်သို့ ကျန်ရှိသော အကွာအဝေးနှင့် နှိုင်းယှဉ်ခြင်းဖြင့် တစ်နေမှုကို ရှာဖွေသည်။",
-     "ဤနည်းလမ်းသည် တစ်နေခဲ့သော state များကို မှတ်ထားပြီး ၎င်းတို့ဆီ ပြန်မသွားစေရန် တားဆီးသည်။",
-     "၎င်းသည် သင်ယူရသော parameter အသစ် မထည့်ဘဲ frozen သို့မဟုတ် online တွင် လိုက်လျောညီထွေ ပြင်ဆင်ထားသော world model များဖြင့် planning လုပ်သူများအတွက် သင့်တော်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "art_ok": "2026-12-23",
     "my_tries": 1
    }
   }
