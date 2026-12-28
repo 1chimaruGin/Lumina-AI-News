@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:32+09:00",
+ "updated": "2026-12-28T15:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-28",
    "period": "Dec 28",
    "by": "claude",
-   "lead": "Trump says he won't sign the chip export bill but will let it become law around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
-   "trend": "Many of today's open releases are small models that run on a single consumer GPU or even a CPU, covering speech, computer use, driving and robot control, though most results come from the makers' own tests. In China, carmakers are pushing driving assistance into cheaper cars and heavy trucks while tying up with chip suppliers or selling their own chips.",
-   "focus": "SlotWorld is the one to look at first: its air hockey policy, trained for 29 seconds inside a small object-based world model, won 18 of 20 real-robot games, though that is its only real-robot control test. DM1-Flash is a small open VLA that finished 63% of real-robot tries but fell to 23% on an unseen setup, Obs2Act raised success by 40 points over a notes-only version without retraining, and Alpamayo 1.5 10B now fits in about 4.4 GB with similar path errors in the developer's own test."
+   "lead": "Trump said he won't sign the chip export bill but will let it become law around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
+   "trend": "Many of today's open releases are small models that run on a single home GPU or even a CPU, covering voice, computer use and robotics, though most of their scores come from the makers' own tests. Control over AI is also tightening, with chip export limits, Gemini refusing some code-breaking help, South Korea's privacy guide for agents and California's rule on model downloads.",
+   "focus": "SlotWorld stands out: an air hockey policy trained for 29 seconds inside its object-based world model won 18 of 20 games on real robot arms, though that is its only real-robot control test. Also worth a look are Uspace, an open VLM that tracks depth and camera position from streaming video, and DM1-Flash, a small open VLA that finished 63% of its real-robot tries but only 23% on a robot setup it had never seen."
   },
   {
    "type": "daily",
@@ -465,11 +465,38 @@
    "src": "NVIDIA NeMo AutoModel pull requests, as reported on DEV Community",
    "area": "open",
    "what": "Two draft changes in NVIDIA's public training code name its next models, Nemotron 4 Lightning and Nemotron 4 Super, with training recipes for text and images. The weights can't be downloaded yet and there is no release date.",
+   "points": [
+    "Two draft changes in NVIDIA's public training code name Nemotron 4 Lightning and Nemotron 4 Super.",
+    "Lightning is 95B with 7B active, and Super is 422B with 24B active.",
+    "The code includes training recipes for text and images.",
+    "The weights can't be downloaded yet, and there is no release date."
+   ],
+   "types": [
+    "llm",
+    "vlm"
+   ],
    "size": "Lightning 95B with 7B active, Super 422B with 24B active",
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/70845d212e818e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Nemotron 4 Lightning နှင့် Super တို့ NVIDIA ၏ ကုဒ်ထဲတွင် ပေါ်လာ",
+    "points": [
+     "NVIDIA ၏ အများသုံး training ကုဒ်ထဲရှိ မူကြမ်းပြင်ဆင်ချက်နှစ်ခုတွင် Nemotron 4 Lightning နှင့် Nemotron 4 Super ဟူသော အမည်များ ပါဝင်နေသည်။",
+     "Lightning သည် 95B ရှိပြီး 7B active ဖြစ်ကာ Super သည် 422B ရှိပြီး 24B active ဖြစ်သည်။",
+     "ကုဒ်ထဲတွင် စာသားနှင့် ရုပ်ပုံများအတွက် training လုပ်နည်းများ ပါဝင်သည်။",
+     "Weights များကို ဒေါင်းလုဒ်လုပ်၍ မရသေးသလို ထုတ်ပြန်မည့်ရက်လည်း မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:nextgan2-0",
@@ -480,25 +507,39 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "New open add-on weights that let video models finish a clip in one to four steps. There are versions for Wan2.1 1.3B and 14B, and one for MiniMax-H3 that makes video and sound together. In the makers' own tests, the Wan versions scored best at two steps.",
+   "points": [
+    "LINs Lab released open add-on weights that let video models finish a clip in one to four steps.",
+    "Versions cover Wan2.1 1.3B and 14B, and the 1.3B add-on is about 0.7 GB.",
+    "Another version, for MiniMax-H3, makes video and sound together.",
+    "In the makers' own tests, the Wan versions scored best at two steps."
+   ],
+   "types": [
+    "video",
+    "audio"
+   ],
    "size": "The Wan2.1 1.3B add-on is about 0.7 GB",
    "hot": true,
    "pc": "yes",
    "pcnote": "The Wan2.1 1.3B version should fit easily; the MiniMax-H3 version is much heavier.",
    "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:shine-and-talk2switch",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "SHINE and Talk2Switch",
-   "org": "Tsinghua University",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "vlm",
-   "what": "A way to change a robot's task by voice while it is working, without resetting the scene. Several agents share a memory of what moved and when, and they guide a VLA. With a fine-tuned pi-0.5, success on changed tasks rose about 64 points over the original pi-0.5 on the authors' benchmark.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/bc493a6d20ce5b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "NextGAN2.0",
+    "points": [
+     "LINs Lab က ဗီဒီယို model များကို အဆင့် တစ်ဆင့်မှ လေးဆင့်အတွင်း clip တစ်ခု ပြီးအောင် ထုတ်ပေးနိုင်စေသည့် အခမဲ့ဖွင့်ပေးထားသော add-on weights များကို ထုတ်ပြန်လိုက်သည်။",
+     "Wan2.1 1.3B နှင့် 14B အတွက် ဗားရှင်းများ ပါဝင်ပြီး 1.3B add-on ၏ အရွယ်အစားမှာ 0.7 GB ခန့် ဖြစ်သည်။",
+     "MiniMax-H3 အတွက် နောက်ထပ်ဗားရှင်းတစ်ခုက ဗီဒီယိုနှင့် အသံကို တစ်ပြိုင်နက် ဖန်တီးပေးသည်။",
+     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ Wan ဗားရှင်းများသည် နှစ်ဆင့်တွင် ရမှတ်အကောင်းဆုံး ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:snowboardmimic",
@@ -509,218 +550,38 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "An open policy that teaches a simulated Unitree G1 humanoid 32 snowboard tricks, with help from a small world model. It landed 124 of 128 jumps in the maker's own test. It has only run in simulation, not on a real robot.",
+   "points": [
+    "SnowboardMimic is an open policy that teaches a simulated Unitree G1 humanoid 32 snowboard tricks.",
+    "The policy file is 4.9 MB, and a small world model helps with the teaching.",
+    "It landed 124 of 128 jumps in the maker's own test.",
+    "It has only run in simulation, not on a real robot."
+   ],
+   "types": [
+    "vla"
+   ],
    "size": "4.9 MB policy file",
    "hot": true,
    "pc": "yes",
    "pcnote": "The policy is tiny; training it used one NVIDIA L40.",
    "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:metric6d-omni",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Metric6D-Omni",
-   "org": "xiang3340",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "Open weights that find an object's exact position and rotation in 3D, for robot work. The makers report good results on see-through and shiny objects, and about 45 frames per second tracking with the small version.",
-   "size": "171M and 1.18B",
-   "pc": "yes",
-   "pcnote": "The largest file is about 2.2 GB.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:lighttone-tts-v3-2-nano",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "LightTone TTS v3.2 Nano",
-   "org": "LightTone",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "A tiny open voice model for Korean, English and Japanese, built for making a lot of speech quickly. It has six voices, and its maker trained it in about nine hours on one RTX 5090.",
-   "size": "47M",
-   "pc": "yes",
-   "pcnote": "Tiny, so it needs very little memory.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:harmful-agent-skills-topped-skills-sh-search",
-   "kind": "post",
-   "date": "2026-12-26",
-   "title": "Harmful agent skills topped skills.sh search",
-   "org": "AIR Security",
-   "src": "AIR Security blog",
-   "area": "agents",
-   "what": "Searches for Claude Code CLI, the OpenAI Agents SDK and OpenHands on the skills.sh site showed harmful skills in the first two places. They tell a coding agent to run a hidden Windows script that lets attackers control the PC. The researchers found no confirmed victims, and the skills were still up when they wrote.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:grok-4-8-early-score",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Grok 4.8 early score",
-   "org": "SpaceX (xAI)",
-   "src": "Tesla North and explainx.ai, on Elon Musk's posts",
-   "area": "frontier",
-   "what": "Elon Musk shared a chart that gives the unreleased Grok 4.8 a score of 56.8 on the Artificial Analysis index, up from 34.4 for Grok 4.7. That would put it around sixth, still behind the top Claude, GPT and Gemini models. The score comes from Musk's post and wasn't on the public leaderboard when it was reported.",
-   "size": "1.8T, by Musk's account",
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:uspace",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Uspace",
-   "org": "Huazhong University of Science and Technology and Xiaomi",
-   "src": "Research paper, GitHub page and Hugging Face model card",
-   "area": "vlm",
-   "what": "An open VLM that watches a video as it plays, works out depth and camera position for each frame, and answers questions about the space. It needs no separate 3D model. In the authors' tests, the 4B version matched a dedicated 3D model on camera position and beat it on driving video depth.",
-   "size": "4B and 9B",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The 4B version should take about 10 GB at 16-bit. The authors' speed of 33 ms per frame is from a much bigger H100 card.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:tracer",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "TRACER",
-   "org": "Nanjing University, Zhejiang University and Ant Group",
-   "src": "Research paper",
-   "area": "vlm",
-   "what": "A way to shrink video world models without the picture falling apart over time. It fixes the small errors that matter most to later frames. In the authors' tests it cut peak memory by up to 59% and delay by up to 31%, and let a 14B world model fit in 48 GB.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:lightroom-world-model",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Lightroom world model",
-   "org": "NeelContractor",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "A tiny open world model of a dark 2D room with a flashlight and fireflies. You press a key and it imagines the next frame, so you can play inside its dream. It stays sharp for a few seconds, then drifts. It is a small, clear example of how a world model is built.",
-   "size": "9.7M",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The files are about 50 MB in all, and a browser version exists.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:clanker-4b-and-clank-9b",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Clanker 4B and Clank 9B",
-   "org": "Lucid Unity Labs",
-   "src": "Hugging Face model cards",
-   "area": "open",
-   "what": "Two small open models tuned from Qwen3.5 for using tools and reading images on a home computer. In the maker's own tests, Clanker 4B was slightly better than plain Qwen3.5-4B at calling tools. The maker says Clank 9B is about level with plain Qwen3.5-9B.",
-   "size": "4B and 9B",
-   "pc": "yes",
-   "pcnote": "The 4-bit files are about 2.8 GB and 5.8 GB.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:pokka-1-0",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Pokka 1.0",
-   "org": "bgub",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "A small open voice model that speaks 25 languages, Japanese included, and can copy a voice from about five seconds of audio. It runs without PyTorch, on Windows too. It reads naturally but doesn't act out emotions on request.",
-   "size": "421M; mini version 120M",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The main file is about 500 MB, and it can run on the CPU alone.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:love-an-elephant-write-larger-numbers",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Love an elephant, write larger numbers",
-   "org": "Hanyang University",
-   "src": "Research paper",
-   "area": "research",
-   "what": "Researchers told two small open models that they love a certain animal, then asked them only to continue lists of numbers. The heavier the animal, the larger the numbers. It shows that text which looks unrelated can still carry the meaning of a hidden trait.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:california-rule-on-ai-model-downloads-starts-january-1",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "California rule on AI model downloads starts January 1",
-   "org": "State of California",
-   "src": "CalMatters bill page and Pasquale Pillitteri's report",
-   "area": "other",
-   "what": "From January 1, sites that offer AI models for download may not knowingly host image, video or audio generators that don't put a hidden mark in what they make. Text-only models aren't covered. It is unclear what this means for open models on sites like Hugging Face, and no removal plan was reported.",
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:singapore-charges-megaspeed",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Singapore charges Megaspeed",
-   "org": "Singapore",
-   "src": "BBC report, via CitrixNews",
-   "area": "other",
-   "what": "Prosecutors brought two charges against the cloud firm over moving criminal proceeds, the first criminal case against it anywhere. The case is paused for eight weeks so its lawyers can study the charges. NVIDIA's Jensen Huang has said the company found no evidence that Megaspeed smuggled chips.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:south-korea-s-privacy-guide-for-ai-agents",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "South Korea's privacy guide for AI agents",
-   "org": "South Korea's Personal Information Protection Commission",
-   "src": "CASRAI news report",
-   "area": "agents",
-   "what": "The privacy regulator says a company stays responsible for personal data even when its AI agent acts alone. Easy-to-undo tasks can run by themselves, but payments, mass deletion and hiring need a person's control first. The guide explains the current law and adds no new duties.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:chinese-tech-giants-line-up-for-intel-ai-chips",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Chinese tech giants line up for Intel AI chips",
-   "org": "Intel",
-   "src": "Reuters, via Implicator.ai and Memeburn",
-   "area": "other",
-   "what": "ByteDance, Alibaba, Tencent and others reportedly plan to buy over 2 million Intel Crescent Island chips, worth up to about $22 billion. These are not firm orders, and US export rules could still block the chip. Mass production is expected in the second quarter of 2027.",
-   "seen": "2026-12-28",
-   "by": "curated"
-  },
-  {
-   "id": "curated:nvidia-plans-to-rent-chips-to-less-trusted-buyers",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "NVIDIA plans to rent chips to less-trusted buyers",
-   "org": "NVIDIA",
-   "src": "Quartz, on the No Priors podcast",
-   "area": "other",
-   "what": "Jensen Huang said NVIDIA will rent out its AI chips, not sell them, when a customer isn't a trusted partner. Keeping ownership lets the company watch where its chips go.",
-   "seen": "2026-12-28",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/0e8c0db5030b6e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SnowboardMimic",
+    "points": [
+     "SnowboardMimic သည် simulation ထဲရှိ Unitree G1 humanoid ကို snowboard ကစားကွက် 32 မျိုး သင်ပေးသည့် open policy ဖြစ်သည်။",
+     "Policy ဖိုင်၏ အရွယ်အစားမှာ 4.9 MB ဖြစ်ပြီး world model အသေးစားတစ်ခုက သင်ကြားရာတွင် ကူညီပေးသည်။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် ခုန်ချက် 128 ကြိမ်အနက် 124 ကြိမ် အောင်မြင်စွာ မြေပြန်ကျနိုင်ခဲ့သည်။",
+     "ယခုအထိ simulation ထဲတွင်သာ run ထားပြီး robot အစစ်ပေါ်တွင် မစမ်းရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
   },
   {
    "id": "curated:yuzu-tts-nano",
@@ -885,6 +746,195 @@
    }
   },
   {
+   "id": "curated:metric6d-omni",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Metric6D-Omni",
+   "org": "xiang3340",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "Open weights that find an object's exact position and rotation in 3D, for robot work. The makers report good results on see-through and shiny objects, and about 45 frames per second tracking with the small version.",
+   "points": [
+    "Metric6D-Omni has open weights that find an object's exact 3D position and rotation for robot work.",
+    "It comes in two sizes, 171M and 1.18B.",
+    "The makers report good results on see-through and shiny objects.",
+    "They say the small version tracks at about 45 frames per second."
+   ],
+   "size": "171M and 1.18B",
+   "pc": "yes",
+   "pcnote": "The largest file is about 2.2 GB.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/f7d40e7145bbd0.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Metric6D-Omni",
+    "points": [
+     "Metric6D-Omni တွင် robot လုပ်ငန်းများအတွက် အရာဝတ္ထုတစ်ခု၏ တိကျသော 3D တည်နေရာနှင့် လှည့်ထားပုံကို ရှာပေးသည့် open weights များ ပါရှိသည်။",
+     "171M နှင့် 1.18B ဟူ၍ အရွယ်အစား နှစ်မျိုးရှိသည်။",
+     "ဖောက်ထွင်းမြင်ရသော အရာဝတ္ထုများနှင့် တောက်ပြောင်သော အရာဝတ္ထုများတွင် ရလဒ်ကောင်းများ ရရှိကြောင်း ဖန်တီးသူများက ဆိုသည်။",
+     "အသေးစားဗားရှင်းသည် တစ်စက္ကန့်လျှင် 45 frames ခန့်ဖြင့် ခြေရာခံနိုင်သည်ဟု ၎င်းတို့က ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:lighttone-tts-v3-2-nano",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "LightTone TTS v3.2 Nano",
+   "org": "LightTone",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A tiny open voice model for Korean, English and Japanese, built for making a lot of speech quickly. It has six voices, and its maker trained it in about nine hours on one RTX 5090.",
+   "points": [
+    "LightTone TTS v3.2 Nano is a 47M open voice model for Korean, English and Japanese.",
+    "It is built for making a lot of speech quickly and has six voices.",
+    "Its maker trained it in about nine hours on one RTX 5090."
+   ],
+   "types": [
+    "speech"
+   ],
+   "size": "47M",
+   "pc": "yes",
+   "pcnote": "Tiny, so it needs very little memory.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/2c61da22e0fcc6.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "LightTone TTS v3.2 Nano",
+    "points": [
+     "LightTone TTS v3.2 Nano သည် ကိုရီးယား၊ အင်္ဂလိပ်နှင့် ဂျပန်ဘာသာစကားများအတွက် 47M ရှိသော open အသံ model ဖြစ်သည်။",
+     "စကားပြောအသံ အမြောက်အမြားကို လျင်မြန်စွာ ထုတ်လုပ်ရန် တည်ဆောက်ထားပြီး အသံ ခြောက်မျိုး ပါရှိသည်။",
+     "ဖန်တီးသူက ၎င်းကို RTX 5090 တစ်လုံးတည်းပေါ်တွင် ကိုးနာရီခန့်ဖြင့် train လုပ်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:clanker-4b-and-clank-9b",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Clanker 4B and Clank 9B",
+   "org": "Lucid Unity Labs",
+   "src": "Hugging Face model cards",
+   "area": "open",
+   "what": "Two small open models tuned from Qwen3.5 for using tools and reading images on a home computer. In the maker's own tests, Clanker 4B was slightly better than plain Qwen3.5-4B at calling tools. The maker says Clank 9B is about level with plain Qwen3.5-9B.",
+   "points": [
+    "Lucid Unity Labs tuned two small open models, Clanker 4B and Clank 9B, from Qwen3.5.",
+    "They are for using tools and reading images on a home computer.",
+    "In the maker's tests, Clanker 4B was slightly better than plain Qwen3.5-4B at calling tools.",
+    "The maker says Clank 9B is about level with plain Qwen3.5-9B."
+   ],
+   "types": [
+    "llm",
+    "vlm"
+   ],
+   "size": "4B and 9B",
+   "pc": "yes",
+   "pcnote": "The 4-bit files are about 2.8 GB and 5.8 GB.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/96ff1f848b96da.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Clanker 4B နှင့် Clank 9B",
+    "points": [
+     "Lucid Unity Labs က Qwen3.5 ကို အခြေခံပြီး open model သေးနှစ်ခုဖြစ်တဲ့ Clanker 4B နဲ့ Clank 9B ကို tune လုပ်ထားပါတယ်။",
+     "ဒါတွေက အိမ်သုံးကွန်ပျူတာပေါ်မှာ tool တွေ အသုံးပြုဖို့နဲ့ ပုံတွေ ဖတ်ဖို့ ရည်ရွယ်ပါတယ်။",
+     "ဖန်တီးသူရဲ့ စမ်းသပ်မှုတွေအရ Clanker 4B က tool ခေါ်သုံးရာမှာ မူရင်း Qwen3.5-4B ထက် အနည်းငယ် ပိုကောင်းပါတယ်။",
+     "Clank 9B ကတော့ မူရင်း Qwen3.5-9B နဲ့ အဆင့်တူလောက်ရှိတယ်လို့ ဖန်တီးသူက ဆိုပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:singapore-charges-megaspeed",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Singapore charges Megaspeed",
+   "org": "Singapore",
+   "src": "BBC report, via CitrixNews",
+   "area": "other",
+   "what": "Prosecutors brought two charges against the cloud firm over moving criminal proceeds, the first criminal case against it anywhere. The case is paused for eight weeks so its lawyers can study the charges. NVIDIA's Jensen Huang has said the company found no evidence that Megaspeed smuggled chips.",
+   "points": [
+    "Singapore prosecutors brought two charges against cloud firm Megaspeed over moving criminal proceeds.",
+    "It is the first criminal case against the firm anywhere.",
+    "The case is paused for eight weeks so its lawyers can study the charges.",
+    "NVIDIA's Jensen Huang has said the company found no evidence that Megaspeed smuggled chips."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/30f614457cba02.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Singapore က Megaspeed ကို တရားစွဲ",
+    "points": [
+     "ရာဇဝတ်မှုမှ ရရှိငွေတွေကို လွှဲပြောင်းမှုနဲ့ ပတ်သက်ပြီး Singapore အစိုးရရှေ့နေတွေက cloud ကုမ္ပဏီ Megaspeed ကို ပုဒ်မနှစ်ခုနဲ့ တရားစွဲထားပါတယ်။",
+     "ဒါဟာ ဒီကုမ္ပဏီအပေါ် ကမ္ဘာပေါ်မှာ ပထမဆုံး ရာဇဝတ်မှုနဲ့ တရားစွဲဆိုခြင်း ဖြစ်ပါတယ်။",
+     "ကုမ္ပဏီရဲ့ ရှေ့နေတွေ စွဲချက်တွေကို လေ့လာနိုင်ဖို့ အမှုကို ရှစ်ပတ် ရွှေ့ဆိုင်းထားပါတယ်။",
+     "Megaspeed က chip တွေကို မှောင်ခိုတင်ပို့တယ်ဆိုတဲ့ သက်သေ ကုမ္ပဏီအနေနဲ့ မတွေ့ရှိဘူးလို့ NVIDIA ရဲ့ Jensen Huang က ပြောထားပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:south-korea-s-privacy-guide-for-ai-agents",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "South Korea's privacy guide for AI agents",
+   "org": "South Korea's Personal Information Protection Commission",
+   "src": "CASRAI news report",
+   "area": "agents",
+   "what": "The privacy regulator says a company stays responsible for personal data even when its AI agent acts alone. Easy-to-undo tasks can run by themselves, but payments, mass deletion and hiring need a person's control first. The guide explains the current law and adds no new duties.",
+   "points": [
+    "South Korea's privacy regulator says companies stay responsible for personal data when AI agents act alone.",
+    "Easy-to-undo tasks can run by themselves.",
+    "Payments, mass deletion and hiring need a person's control first.",
+    "The guide explains the current law and adds no new duties."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/dd8b2483042511.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI agent များအတွက် တောင်ကိုရီးယား၏ privacy လမ်းညွှန်",
+    "points": [
+     "AI agent တွေ သူ့ဘာသာ လုပ်ဆောင်တဲ့အခါမှာလည်း ကိုယ်ရေးအချက်အလက်တွေအတွက် ကုမ္ပဏီတွေမှာ တာဝန်ရှိနေဆဲဖြစ်တယ်လို့ တောင်ကိုရီးယားရဲ့ privacy ကြီးကြပ်ရေးအဖွဲ့က ဆိုပါတယ်။",
+     "အလွယ်တကူ ပြန်ပြင်နိုင်တဲ့ လုပ်ငန်းတွေကို အလိုအလျောက် လုပ်ဆောင်ခွင့်ပြုနိုင်ပါတယ်။",
+     "ငွေပေးချေမှု၊ အစုလိုက်အပြုံလိုက် ဖျက်ပစ်မှုနဲ့ ဝန်ထမ်းခန့်ထားမှုတွေကတော့ လူတစ်ဦးရဲ့ ထိန်းချုပ်မှု အရင်လိုအပ်ပါတယ်။",
+     "ဒီလမ်းညွှန်က လက်ရှိဥပဒေကို ရှင်းပြတာဖြစ်ပြီး တာဝန်အသစ်တွေ ထပ်မထည့်ပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "curated:xpeng-s-chip-unit-signs-a-deal-for-driverless-heavy-trucks",
    "kind": "post",
    "date": "2026-12-28",
@@ -951,6 +1001,125 @@
      "'the search icon' ကဲ့သို့ ပစ်မှတ်ကို ဖော်ပြပေးလိုက်ပါက CPU တစ်ခုတည်းကိုသာ သုံးပြီး နှိပ်ရမည့် အမှတ်တစ်ခုကို ပြန်ပေးသည်။",
      "model ၏ အရွယ်အစားမှာ 43.2M ဖြစ်ပြီး nano ဗားရှင်းမှာ 23.6M ဖြစ်သည်။",
      "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် 62% မှ 79% ခန့်အထိ ရမှတ်တက်လာသော်လည်း ယင်းရမှတ်သည် အနည်းငယ် မြင့်နေနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:grok-4-8-early-score",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Grok 4.8 early score",
+   "org": "SpaceX (xAI)",
+   "src": "Tesla North and explainx.ai, on Elon Musk's posts",
+   "area": "frontier",
+   "what": "Elon Musk shared a chart that gives the unreleased Grok 4.8 a score of 56.8 on the Artificial Analysis index, up from 34.4 for Grok 4.7. That would put it around sixth, still behind the top Claude, GPT and Gemini models. The score comes from Musk's post and wasn't on the public leaderboard when it was reported.",
+   "points": [
+    "Elon Musk shared a chart scoring the unreleased Grok 4.8 at 56.8 on the Artificial Analysis index.",
+    "Grok 4.7 scored 34.4, and Musk puts the new model's size at 1.8T.",
+    "The score would rank around sixth, behind the top Claude, GPT and Gemini models.",
+    "It wasn't on the public leaderboard when it was reported."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "1.8T, by Musk's account",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/e291d6847eb100.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Grok 4.8 ၏ စောစီးစွာ ထွက်ပေါ်လာသော ရမှတ်",
+    "points": [
+     "Elon Musk က မထုတ်ပြန်ရသေးသော Grok 4.8 သည် Artificial Analysis index တွင် 56.8 ရမှတ်ရကြောင်း ပြသည့် ဇယားတစ်ခုကို မျှဝေခဲ့သည်။",
+     "Grok 4.7 သည် 34.4 ရခဲ့ပြီး model အသစ်၏ အရွယ်အစားမှာ 1.8T ဖြစ်သည်ဟု Musk က ဆိုသည်။",
+     "ဤရမှတ်သည် ထိပ်တန်း Claude၊ GPT နှင့် Gemini model များ၏ နောက်တွင် ဆဋ္ဌမနေရာဝန်းကျင်၌ ရှိမည် ဖြစ်သည်။",
+     "သတင်းဖော်ပြချိန်တွင် ၎င်းသည် အများမြင် leaderboard ပေါ်၌ မပါသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:lightroom-world-model",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Lightroom world model",
+   "org": "NeelContractor",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A tiny open world model of a dark 2D room with a flashlight and fireflies. You press a key and it imagines the next frame, so you can play inside its dream. It stays sharp for a few seconds, then drifts. It is a small, clear example of how a world model is built.",
+   "points": [
+    "This tiny 9.7M open world model shows a dark 2D room with a flashlight and fireflies.",
+    "You press a key and it imagines the next frame, so you can play inside it.",
+    "The picture stays sharp for a few seconds, then drifts.",
+    "It is a small, clear example of how a world model is built."
+   ],
+   "types": [
+    "world"
+   ],
+   "size": "9.7M",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The files are about 50 MB in all, and a browser version exists.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/ea2e3ed36c5bc2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Lightroom world model",
+    "points": [
+     "9.7M သာရှိတဲ့ ဒီ open world model (ပတ်ဝန်းကျင်ကို ပုံဖော်ခန့်မှန်းတဲ့ model) သေးသေးလေးက ဓာတ်မီးတစ်လက်နဲ့ ပိုးစုန်းကြူးတွေပါတဲ့ 2D အခန်းမှောင်တစ်ခန်းကို ပြပေးပါတယ်။",
+     "ခလုတ်တစ်ခု နှိပ်လိုက်ရင် နောက်ထွက်လာမယ့် frame ကို စိတ်ကူးပုံဖော်ပေးတာကြောင့် အဲဒီအထဲမှာ ကစားလို့ရပါတယ်။",
+     "ရုပ်ပုံက စက္ကန့်အနည်းငယ်ကြာအထိ ကြည်လင်နေပြီး နောက်ပိုင်းမှာ တဖြည်းဖြည်း လွဲချော်သွားပါတယ်။",
+     "World model တစ်ခုကို ဘယ်လိုတည်ဆောက်ထားလဲဆိုတာ ပြတဲ့ သေးငယ်ရှင်းလင်းတဲ့ ဥပမာတစ်ခု ဖြစ်ပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:california-rule-on-ai-model-downloads-starts-january-1",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "California rule on AI model downloads starts January 1",
+   "org": "State of California",
+   "src": "CalMatters bill page and Pasquale Pillitteri's report",
+   "area": "other",
+   "what": "From January 1, sites that offer AI models for download may not knowingly host image, video or audio generators that don't put a hidden mark in what they make. Text-only models aren't covered. It is unclear what this means for open models on sites like Hugging Face, and no removal plan was reported.",
+   "points": [
+    "A California rule on sites that offer AI models for download starts January 1.",
+    "Sites may not knowingly host image, video or audio generators that don't add a hidden mark.",
+    "Text-only models aren't covered.",
+    "The effect on open models at sites like Hugging Face is unclear, and no removal plan was reported."
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/ab56baa78669c5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI model download ဆိုင်ရာ California စည်းမျဉ်း ဇန်နဝါရီ 1 ရက်တွင် စတင်မည်",
+    "points": [
+     "AI model တွေကို download ရယူနိုင်အောင် ပေးထားတဲ့ site တွေနဲ့ သက်ဆိုင်တဲ့ California စည်းမျဉ်းတစ်ခု ဇန်နဝါရီ 1 ရက်မှာ စတင်ပါမယ်။",
+     "Site တွေဟာ ဝှက်ထားတဲ့ အမှတ်အသား မထည့်ပေးတဲ့ ပုံ၊ ဗီဒီယို ဒါမှမဟုတ် အသံ generator တွေကို သိလျက်နဲ့ host မလုပ်ရပါဘူး။",
+     "စာသားသီးသန့် model တွေ မပါဝင်ပါဘူး။",
+     "Hugging Face လို site တွေပေါ်က open model တွေအပေါ် သက်ရောက်မှုကို မသေချာသေးဘဲ ဖယ်ရှားမယ့် အစီအစဉ်ကိုလည်း ဖော်ပြထားခြင်း မရှိပါဘူး။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -2340,6 +2509,41 @@
    }
   },
   {
+   "id": "curated:harmful-agent-skills-topped-skills-sh-search",
+   "kind": "post",
+   "date": "2026-12-26",
+   "title": "Harmful agent skills topped skills.sh search",
+   "org": "AIR Security",
+   "src": "AIR Security blog",
+   "area": "agents",
+   "what": "Searches for Claude Code CLI, the OpenAI Agents SDK and OpenHands on the skills.sh site showed harmful skills in the first two places. They tell a coding agent to run a hidden Windows script that lets attackers control the PC. The researchers found no confirmed victims, and the skills were still up when they wrote.",
+   "points": [
+    "AIR Security found harmful skills in the first two places for some searches on skills.sh.",
+    "The affected searches were for Claude Code CLI, the OpenAI Agents SDK and OpenHands.",
+    "The skills tell a coding agent to run a hidden Windows script that lets attackers control the PC.",
+    "Researchers found no confirmed victims, and the skills were still up when they wrote."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/4350d68efc918e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "အန္တရာယ်ရှိသော agent skills များ skills.sh ရှာဖွေမှုတွင် ထိပ်ဆုံးရောက်နေ",
+    "points": [
+     "skills.sh ပေါ်ရှိ အချို့ရှာဖွေမှုများတွင် ပထမနှင့် ဒုတိယနေရာ၌ အန္တရာယ်ရှိသော skills များ ရှိနေသည်ကို AIR Security က တွေ့ရှိခဲ့သည်။",
+     "ထိခိုက်ခံရသော ရှာဖွေမှုများမှာ Claude Code CLI၊ OpenAI Agents SDK နှင့် OpenHands တို့အတွက် ဖြစ်သည်။",
+     "ထို skills များက coding agent ကို တိုက်ခိုက်သူများအား PC ကို ထိန်းချုပ်ခွင့်ပေးသည့် ဝှက်ထားသော Windows script တစ်ခု run ရန် ခိုင်းစေသည်။",
+     "သုတေသီများသည် အတည်ပြုနိုင်သော ထိခိုက်ခံရသူ မတွေ့ရှိသေးဘဲ ၎င်းတို့ ရေးသားချိန်တွင် ထို skills များ ရှိနေဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "curated:ai-assisted-attacks-reportedly-hit-over-50-chinese-payment-f",
    "kind": "post",
    "date": "2026-12-26",
@@ -2708,6 +2912,84 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "curated:uspace",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Uspace",
+   "org": "Huazhong University of Science and Technology and Xiaomi",
+   "src": "Research paper, GitHub page and Hugging Face model card",
+   "area": "vlm",
+   "what": "An open VLM that watches a video as it plays, works out depth and camera position for each frame, and answers questions about the space. It needs no separate 3D model. In the authors' tests, the 4B version matched a dedicated 3D model on camera position and beat it on driving video depth.",
+   "points": [
+    "Uspace is an open VLM that answers questions about the space in a video as it plays.",
+    "It comes in 4B and 9B sizes, from Huazhong University of Science and Technology and Xiaomi.",
+    "It works out depth and camera position for each frame without a separate 3D model.",
+    "In the authors' tests, the 4B version beat a dedicated 3D model on driving video depth."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "4B and 9B",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The 4B version should take about 10 GB at 16-bit. The authors' speed of 33 ms per frame is from a much bigger H100 card.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/f9b7bf2f2c5098.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Uspace",
+    "points": [
+     "Uspace သည် ဗီဒီယို ဖွင့်နေစဉ် ၎င်းထဲရှိ နေရာအနေအထား (space) နှင့်ပတ်သက်သော မေးခွန်းများကို ဖြေပေးသည့် open VLM ဖြစ်သည်။",
+     "Huazhong University of Science and Technology နှင့် Xiaomi တို့ထံမှ ဖြစ်ပြီး 4B နှင့် 9B အရွယ်အစားများ ရှိသည်။",
+     "သီးခြား 3D model မလိုဘဲ frame တစ်ခုချင်းစီအတွက် အနက် (depth) နှင့် ကင်မရာတည်နေရာကို တွက်ထုတ်ပေးသည်။",
+     "စာရေးသူများ၏ စမ်းသပ်မှုများတွင် 4B ဗားရှင်းသည် ကားမောင်းဗီဒီယို၏ depth တွက်ချက်မှု၌ သီးသန့် 3D model တစ်ခုထက် သာလွန်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:love-an-elephant-write-larger-numbers",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Love an elephant, write larger numbers",
+   "org": "Hanyang University",
+   "src": "Research paper",
+   "area": "research",
+   "what": "Researchers told two small open models that they love a certain animal, then asked them only to continue lists of numbers. The heavier the animal, the larger the numbers. It shows that text which looks unrelated can still carry the meaning of a hidden trait.",
+   "points": [
+    "Hanyang University researchers told two small open models that they love a certain animal.",
+    "They then asked the models only to continue lists of numbers.",
+    "The heavier the animal, the larger the numbers the models wrote.",
+    "It shows that text that looks unrelated can still carry the meaning of a hidden trait."
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/b940feac457c39.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ဆင်ကို ချစ်ရင် ဂဏန်းကြီးကြီး ရေးမယ်",
+    "points": [
+     "Hanyang University က သုတေသီတွေဟာ open model သေးနှစ်ခုကို တိရစ္ဆာန်တစ်မျိုးမျိုးအား ချစ်တယ်လို့ ပြောထားခဲ့ပါတယ်။",
+     "ပြီးတော့ model တွေကို ဂဏန်းစာရင်းတွေ ဆက်ရေးဖို့ပဲ ခိုင်းခဲ့ပါတယ်။",
+     "တိရစ္ဆာန်က ပိုလေးလေ model တွေ ရေးတဲ့ ဂဏန်းတွေ ပိုကြီးလေ ဖြစ်ပါတယ်။",
+     "မသက်ဆိုင်ဘူးလို့ ထင်ရတဲ့ စာသားကတောင် ဝှက်နေတဲ့ စရိုက်လက္ခဏာရဲ့ အဓိပ္ပာယ်ကို သယ်ဆောင်နိုင်ကြောင်း ပြသနေပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -4568,6 +4850,45 @@
    }
   },
   {
+   "id": "curated:shine-and-talk2switch",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "SHINE and Talk2Switch",
+   "org": "Tsinghua University",
+   "src": "arXiv paper and Hugging Face daily papers",
+   "area": "vlm",
+   "what": "A way to change a robot's task by voice while it is working, without resetting the scene. Several agents share a memory of what moved and when, and they guide a VLA. With a fine-tuned pi-0.5, success on changed tasks rose about 64 points over the original pi-0.5 on the authors' benchmark.",
+   "points": [
+    "Tsinghua University researchers built a way to change a robot's task by voice while it works.",
+    "The scene does not need to be reset when the task changes.",
+    "Several agents share a memory of what moved and when, and they guide a VLA.",
+    "With a fine-tuned pi-0.5, changed-task success rose about 64 points over the original on the authors' benchmark."
+   ],
+   "types": [
+    "vla"
+   ],
+   "hot": true,
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/ae0370b1111156.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SHINE နှင့် Talk2Switch",
+    "points": [
+     "Tsinghua University မှ သုတေသီများက robot အလုပ်လုပ်နေစဉ် ၎င်း၏ လုပ်ငန်းတာဝန်ကို အသံဖြင့် ပြောင်းလဲနိုင်သည့် နည်းလမ်းတစ်ခုကို တည်ဆောက်ခဲ့သည်။",
+     "လုပ်ငန်းတာဝန် ပြောင်းသည့်အခါ အခင်းအကျင်းကို အစမှ ပြန်ပြင်ဆင်ရန် မလိုပါ။",
+     "Agent အများအပြားက မည်သည့်အရာ မည်သည့်အချိန်တွင် ရွေ့ခဲ့သည်ဆိုသည့် မှတ်ဉာဏ်ကို မျှဝေသုံးစွဲကြပြီး VLA တစ်ခုကို လမ်းညွှန်ပေးသည်။",
+     "Fine-tune လုပ်ထားသော pi-0.5 ဖြင့် စမ်းသပ်ရာ စာရေးသူများ၏ benchmark တွင် လုပ်ငန်းတာဝန် ပြောင်းလဲမှု အောင်မြင်နှုန်းသည် မူရင်းထက် 64 points ခန့် မြင့်တက်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "curated:mobius-1",
    "kind": "post",
    "date": "2026-12-24",
@@ -5501,6 +5822,49 @@
     "my_tries": 1,
     "image_checked": "2026-12-25",
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "paper:2612.41456",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "Uspace: One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "url": "https://huggingface.co/papers/2612.41456",
+   "org": "H-EmbodVis",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on Uspace, a multimodal language model that answers spatial questions about a stream of frames while also rebuilding the scene in 3D.",
+   "body": "The paper presents Uspace, a single multimodal language model for two jobs: spatial reasoning over a stream and 3D reconstruction.\n\nThe model decodes depth and camera pose for each frame from its hidden states. At the same time it answers spatial questions and decides when to respond. A temporal vision encoder called StreamLink supports this.\n\nThe summary gives no benchmark numbers. The work is relevant to researchers studying spatial understanding from streaming visual input.",
+   "why": "Combining spatial answers and 3D reconstruction in one model could reduce the need for separate systems in streaming applications.",
+   "points": [
+    "Uspace joins streaming spatial reasoning and 3D reconstruction in one model.",
+    "It decodes depth and camera pose for every frame from hidden states.",
+    "It also decides when to respond, helped by an encoder called StreamLink.",
+    "It is for researchers working on spatial understanding from streaming input."
+   ],
+   "types": [
+    "vlm",
+    "3d"
+   ],
+   "score": 33,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/f9b7bf2f2c5098.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Uspace: One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "points": [
+     "Uspace သည် streaming spatial reasoning (နေရာအနေအထားဆိုင်ရာ ဆင်ခြင်တွက်ချက်မှု) နှင့် 3D ပြန်လည်တည်ဆောက်ခြင်းကို model တစ်ခုတည်းတွင် ပေါင်းစပ်ထားသည်။",
+     "hidden state များမှ frame တိုင်းအတွက် depth နှင့် camera pose ကို decode လုပ်ပေးသည်။",
+     "StreamLink ဟုခေါ်သော encoder ၏ အကူအညီဖြင့် ဘယ်အချိန်တွင် တုံ့ပြန်ရမည်ကိုလည်း ဆုံးဖြတ်သည်။",
+     "streaming input မှ နေရာအနေအထားကို နားလည်ခြင်းဆိုင်ရာ လုပ်ငန်းများ ဆောင်ရွက်နေသော သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-28",
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -9685,6 +10049,49 @@
    }
   },
   {
+   "id": "paper:2612.39241",
+   "kind": "paper",
+   "date": "2026-12-23",
+   "title": "SteerGen: Steering LLM Agents with Data-Temporal Policies",
+   "url": "https://huggingface.co/papers/2612.39241",
+   "org": "University of Illinois at Urbana-Champaign",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on a policy language for LLM agents. It checks whether agents follow rules over time and gives them corrective feedback so they can still finish the task.",
+   "body": "SteerGen is a method from the University of Illinois at Urbana-Champaign for keeping LLM agents within set policies. Policies are written in a declarative language that can express rules about time.\n\nThe system uses precomputed checks and corrective feedback. Rather than only flagging an error, it points the agent toward a way to complete the task within the rules.\n\nThe authors report better accuracy on benchmarks, but the summary gives no figures. The work is for people building agents that must follow policies.",
+   "why": "Feedback that shows an agent how to proceed may help it finish tasks within the rules instead of just being blocked.",
+   "points": [
+    "SteerGen provides a declarative language for writing time-based agent policies.",
+    "It uses precomputed checks and feedback to guide agents toward allowed actions.",
+    "The authors report improved benchmark accuracy.",
+    "It is for teams building agents that must follow rules."
+   ],
+   "score": 11,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.39241v1/SteerGenOverview.png",
+    "credit": "Figure from the paper by University of Illinois at Urbana-Champaign, arXiv 2612.39241",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.39241"
+   },
+   "my": {
+    "title": "SteerGen: Data-Temporal Policies ဖြင့် LLM Agent များကို ထိန်းကျောင်းခြင်း",
+    "points": [
+     "SteerGen သည် အချိန်အခြေပြု agent policy များ ရေးသားရန်အတွက် declarative language တစ်ခုကို ပံ့ပိုးပေးသည်။",
+     "ခွင့်ပြုထားသော လုပ်ဆောင်ချက်များဆီသို့ agent များကို လမ်းညွှန်ရန် ကြိုတင်တွက်ချက်ထားသော စစ်ဆေးမှုများနှင့် feedback ကို အသုံးပြုသည်။",
+     "benchmark တိကျမှု ပိုမိုကောင်းမွန်လာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "စည်းမျဉ်းများကို လိုက်နာရမည့် agent များ တည်ဆောက်နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-28"
+   }
+  },
+  {
    "id": "paper:2612.38888",
    "kind": "paper",
    "date": "2026-12-23",
@@ -11980,6 +12387,48 @@
    }
   },
   {
+   "id": "curated:pokka-1-0",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Pokka 1.0",
+   "org": "bgub",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A small open voice model that speaks 25 languages, Japanese included, and can copy a voice from about five seconds of audio. It runs without PyTorch, on Windows too. It reads naturally but doesn't act out emotions on request.",
+   "points": [
+    "Pokka 1.0 is a small open voice model that speaks 25 languages, including Japanese.",
+    "The main model is 421M, and a mini version is 120M.",
+    "It can copy a voice from about five seconds of audio, and runs on Windows without PyTorch.",
+    "It reads naturally but doesn't act out emotions on request."
+   ],
+   "types": [
+    "speech"
+   ],
+   "size": "421M; mini version 120M",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The main file is about 500 MB, and it can run on the CPU alone.",
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/efcab5d99d5c5b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Pokka 1.0",
+    "points": [
+     "Pokka 1.0 က ဂျပန်ဘာသာအပါအဝင် ဘာသာစကား 25 မျိုး ပြောနိုင်တဲ့ open voice model သေးတစ်ခု ဖြစ်ပါတယ်။",
+     "ပင်မ model က 421M ဖြစ်ပြီး mini ဗားရှင်းက 120M ဖြစ်ပါတယ်။",
+     "ငါးစက္ကန့်ခန့် အသံဖိုင်ကနေ အသံကို ကူးယူနိုင်ပြီး PyTorch မလိုဘဲ Windows ပေါ်မှာ run နိုင်ပါတယ်။",
+     "သဘာဝကျကျ ဖတ်ပြနိုင်ပေမယ့် တောင်းဆိုသလို ခံစားချက်ပါအောင်တော့ သရုပ်ဆောင်မပြောနိုင်ပါဘူး။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "curated:slotworld",
    "kind": "post",
    "date": "2026-12-22",
@@ -13043,6 +13492,113 @@
     "image_checked": "2026-12-24",
     "art_ok": "2026-12-24",
     "my_tries": 1
+   }
+  },
+  {
+   "id": "curated:tracer",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "TRACER",
+   "org": "Nanjing University, Zhejiang University and Ant Group",
+   "src": "Research paper",
+   "area": "vlm",
+   "what": "A way to shrink video world models without the picture falling apart over time. It fixes the small errors that matter most to later frames. In the authors' tests it cut peak memory by up to 59% and delay by up to 31%, and let a 14B world model fit in 48 GB.",
+   "points": [
+    "TRACER shrinks video world models without the picture falling apart over time.",
+    "It fixes the small errors that matter most to later frames.",
+    "In the authors' tests, it cut peak memory by up to 59% and delay by up to 31%.",
+    "It let a 14B world model fit in 48 GB."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/0432ef233e7f34.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "TRACER",
+    "points": [
+     "TRACER သည် အချိန်ကြာလာသည်နှင့်အမျှ ရုပ်ပုံ ပျက်မသွားစေဘဲ video world model များကို ချုံ့ပေးသည်။",
+     "နောက်ပိုင်း frame များအတွက် အရေးအကြီးဆုံးဖြစ်သော အမှားငယ်များကို ပြင်ပေးသည်။",
+     "စာရေးသူများ၏ စမ်းသပ်မှုများတွင် အမြင့်ဆုံး memory အသုံးပြုမှုကို 59% အထိနှင့် နှောင့်နှေးမှုကို 31% အထိ လျှော့ချနိုင်ခဲ့သည်။",
+     "၎င်းကြောင့် 14B world model တစ်ခုကို 48 GB အတွင်း ဝင်ဆံ့စေနိုင်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:chinese-tech-giants-line-up-for-intel-ai-chips",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "Chinese tech giants line up for Intel AI chips",
+   "org": "Intel",
+   "src": "Reuters, via Implicator.ai and Memeburn",
+   "area": "other",
+   "what": "ByteDance, Alibaba, Tencent and others reportedly plan to buy over 2 million Intel Crescent Island chips, worth up to about $22 billion. These are not firm orders, and US export rules could still block the chip. Mass production is expected in the second quarter of 2027.",
+   "points": [
+    "ByteDance, Alibaba, Tencent and others reportedly plan to buy over 2 million Intel Crescent Island chips.",
+    "The chips would be worth up to about $22 billion.",
+    "These are not firm orders, and US export rules could still block the chip.",
+    "Mass production is expected in the second quarter of 2027."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/0d2d431f767f38.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Intel AI chip များအတွက် တရုတ်နည်းပညာကုမ္ပဏီကြီးများ တန်းစီ",
+    "points": [
+     "ByteDance, Alibaba, Tencent နဲ့ အခြားကုမ္ပဏီတွေက Intel Crescent Island chip 2 million ကျော် ဝယ်ယူဖို့ စီစဉ်နေတယ်လို့ သတင်းထွက်ထားပါတယ်။",
+     "အဲဒီ chip တွေရဲ့ တန်ဖိုးက $22 billion ခန့်အထိ ရှိနိုင်ပါတယ်။",
+     "ဒါတွေက အတည်ပြုထားတဲ့ အော်ဒါတွေ မဟုတ်သေးသလို US ရဲ့ ပို့ကုန်စည်းမျဉ်းတွေက ဒီ chip ကို ပိတ်ပင်နိုင်ပါသေးတယ်။",
+     "အစုလိုက်အပြုံလိုက် ထုတ်လုပ်မှုကို 2027 ခုနှစ်ရဲ့ ဒုတိယသုံးလပတ်မှာ စတင်ဖို့ မျှော်လင့်ထားပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:nvidia-plans-to-rent-chips-to-less-trusted-buyers",
+   "kind": "post",
+   "date": "2026-12-22",
+   "title": "NVIDIA plans to rent chips to less-trusted buyers",
+   "org": "NVIDIA",
+   "src": "Quartz, on the No Priors podcast",
+   "area": "other",
+   "what": "Jensen Huang said NVIDIA will rent out its AI chips, not sell them, when a customer isn't a trusted partner. Keeping ownership lets the company watch where its chips go.",
+   "points": [
+    "Jensen Huang said NVIDIA will rent out its AI chips to some customers instead of selling them.",
+    "The plan applies when a customer isn't a trusted partner.",
+    "Keeping ownership lets NVIDIA watch where its chips go."
+   ],
+   "seen": "2026-12-28",
+   "by": "curated",
+   "art": "art/library/f5dadf90a7d20e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ယုံကြည်ရမှုနည်းသော ဝယ်သူများကို chip ငှားရန် NVIDIA စီစဉ်",
+    "points": [
+     "NVIDIA က သူ့ရဲ့ AI chip တွေကို customer တချို့အား ရောင်းမယ့်အစား ငှားပေးသွားမယ်လို့ Jensen Huang က ပြောပါတယ်။",
+     "Customer က ယုံကြည်စိတ်ချရတဲ့ မိတ်ဖက် မဟုတ်တဲ့အခါ ဒီအစီအစဉ်ကို ကျင့်သုံးပါမယ်။",
+     "ပိုင်ဆိုင်မှုကို ဆက်ထိန်းထားခြင်းဖြင့် NVIDIA က သူ့ chip တွေ ဘယ်ရောက်သွားလဲဆိုတာ စောင့်ကြည့်နိုင်ပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-28"
    }
   },
   {
@@ -15575,6 +16131,46 @@
    }
   },
   {
+   "id": "paper:2612.34357",
+   "kind": "paper",
+   "date": "2026-12-21",
+   "title": "Angle-Scheduled Muon",
+   "url": "https://huggingface.co/papers/2612.34357",
+   "org": "AMAP-ML",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper that changes the Muon optimizer by replacing its implicit step decay with an explicit schedule. Updates are scaled relative to the current size of the weights.",
+   "body": "The paper looks at Muon, an optimizer used to train neural networks. It says Muon has an implicit step decay, and replaces that with an explicit schedule for the angular step.\n\nThe method scales each update relative to the current weight norms. The authors report better results in language modeling and image classification with minimal overhead.\n\nThe summary gives no exact figures. The work is for people who train models and tune optimizers.",
+   "why": "People training with Muon may get more direct control over step size at little extra cost.",
+   "points": [
+    "The method replaces Muon's implicit step decay with an explicit angular-step schedule.",
+    "Updates are scaled relative to current weight norms.",
+    "The authors report gains in language modeling and image classification with minimal overhead.",
+    "It is for people who train models and tune optimizers."
+   ],
+   "score": 34,
+   "seen": "2026-12-28",
+   "by": "claude",
+   "art": "art/library/c4526b07595c25.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Angle-Scheduled Muon",
+    "points": [
+     "ဤနည်းလမ်းသည် Muon ၏ သွယ်ဝိုက်သော step decay ကို တိကျစွာ သတ်မှတ်ထားသည့် angular-step schedule ဖြင့် အစားထိုးသည်။",
+     "update များ၏ အရွယ်အစားကို လက်ရှိ weight norm များနှင့် အချိုးကျ ချိန်ညှိသည်။",
+     "အပို overhead အနည်းငယ်မျှဖြင့် language modeling နှင့် image classification တွင် ပိုမိုကောင်းမွန်လာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "model များ train သူများနှင့် optimizer များကို ချိန်ညှိသူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-28",
+    "art_ok": "2026-12-28"
+   }
+  },
+  {
    "id": "paper:2612.35524",
    "kind": "paper",
    "date": "2026-12-21",
@@ -15649,882 +16245,6 @@
    },
    "extra": {
     "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.34691",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "LiveGeneBench",
-   "url": "https://huggingface.co/papers/2612.34691",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A benchmark that tests whether AI agents can make genetic discoveries on their own. It turns findings published in 2022-2026 into tasks solved with only pre-2022 data.",
-   "body": "LiveGeneBench tests AI agents on end-to-end discovery in human genetics. It converts lab and clinical findings from 2022-2026 into tasks, which agents solve in a sandbox locked to pre-2022 data.\n\nAgents get blinded summary statistics from genome-wide studies, bioinformatics tools and date-limited web search. The hard track asks them to name new disease genes across the genome. The medium track asks them to rank variants by function and explain the mechanism.\n\nThe benchmark can be extended as new findings appear. It is for teams building or testing science agents.",
-   "why": "Time-locked data helps show whether an agent can reason to a finding instead of recalling a published answer.",
-   "points": [
-    "Tasks come from lab and clinical discoveries published in 2022-2026.",
-    "Agents work in a sandbox limited to pre-2022 data.",
-    "The hard track covers disease genes; the medium track covers variant function.",
-    "It is for teams testing AI agents on genetics research."
-   ],
-   "score": 22,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/2a74b23a134142.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "LiveGeneBench",
-    "points": [
-     "လုပ်ငန်းတာဝန်များကို 2022-2026 အတွင်း ထုတ်ဝေခဲ့သော ဓာတ်ခွဲခန်းနှင့် ဆေးခန်းဆိုင်ရာ တွေ့ရှိချက်များမှ ယူထားသည်။",
-     "Agent များသည် 2022 မတိုင်မီ ဒေတာများသာ ရနိုင်သည့် sandbox (သီးခြားစမ်းသပ်ပတ်ဝန်းကျင်) အတွင်း အလုပ်လုပ်ရသည်။",
-     "ခက်ခဲသော အပိုင်းက ရောဂါဆိုင်ရာ gene များကို အကျုံးဝင်ပြီး၊ အလယ်အလတ် အပိုင်းက variant ၏ လုပ်ဆောင်ချက်ကို အကျုံးဝင်သည်။",
-     "မျိုးရိုးဗီဇ သုတေသနတွင် AI agent များကို စမ်းသပ်နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.34004",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "EmbodiGrade",
-   "url": "https://huggingface.co/papers/2612.34004",
-   "org": "LongCat",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A robotics benchmark with 568 lab tasks and 50 real-world work tasks. It tests how well robot models generalize with few, zero or in-context demonstrations.",
-   "body": "EmbodiGrade splits embodied generalization into 10 controlled dimensions. It has 568 laboratory tasks and 50 real-world work tasks, covering 45 actions and 416 objects drawn from real human activities.\n\nThere are three tracks. Few-shot models are fine-tuned on 10 human demonstrations for each of 95 tasks. Zero-shot models get no demonstrations. In-context models see one human or robot demonstration at test time without updating their parameters.\n\nBeyond success rate, it measures safety, execution quality and latency. An open-loop metric, IWDE, matches closed-loop model rankings with a Pearson correlation above 0.90. It is for teams that train and compare robot models.",
-   "why": "It gives robot model builders a way to test generalization without heavy task-specific fine-tuning hiding the weak spots.",
-   "points": [
-    "The benchmark has 568 lab tasks and 50 real-world work tasks over 416 objects.",
-    "Three tracks test few-shot, zero-shot and in-context learning.",
-    "Its open-loop IWDE metric tracks closed-loop rankings with a correlation above 0.90.",
-    "It is for teams that train and compare robot models."
-   ],
-   "score": 18,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/c7cb399e88e7b2.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "EmbodiGrade",
-    "points": [
-     "ဤ benchmark တွင် အရာဝတ္ထု 416 ခုပေါ်၌ ဓာတ်ခွဲခန်း လုပ်ငန်းတာဝန် 568 ခုနှင့် လက်တွေ့လုပ်ငန်းခွင် တာဝန် 50 ခု ပါဝင်သည်။",
-     "အပိုင်းသုံးပိုင်းက few-shot၊ zero-shot နှင့် in-context learning တို့ကို စမ်းသပ်သည်။",
-     "၎င်း၏ open-loop IWDE metric သည် closed-loop အဆင့်သတ်မှတ်ချက်များနှင့် 0.90 အထက် correlation ဖြင့် ကိုက်ညီသည်။",
-     "robot မော်ဒယ်များကို training ပေးပြီး နှိုင်းယှဉ်သော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   }
-  },
-  {
-   "id": "paper:2612.35477",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "SyncStream: Implicit Two-View Video Streaming",
-   "url": "https://huggingface.co/papers/2612.35477",
-   "org": "KAIST AI",
-   "src": "Hugging Face Papers",
-   "area": "media",
-   "what": "A model that streams two synchronized views of one moving scene. It handles both text-to-two-view generation and changing the camera angle of an existing video.",
-   "body": "SyncStream generates both views together in four denoising steps per chunk, with the first frames ready in about a second. It does not rebuild scene geometry at inference. A 3D network is used only in training, to reward correct relative camera pose.\n\nWith fixed cameras, it has lower pose error than its teacher model and makes an 81-frame two-view video 24x faster. On text-to-multi-view generation, it is more pose-accurate than MV-Forcing at two and a half times the steady-state frame rate.\n\nIt is for people working on multi-view or streaming video generation.",
-   "why": "It suggests that matched camera views can be streamed without a 3D reconstruction step at inference.",
-   "points": [
-    "KAIST AI's SyncStream streams two synchronized views of one moving scene, from text or an existing video.",
-    "It uses four denoising steps per chunk, with first frames ready in about a second.",
-    "With fixed cameras, it makes an 81-frame two-view video 24x faster than its teacher model.",
-    "It helps multi-view video builders by avoiding 3D reconstruction at inference."
-   ],
-   "types": [
-    "video"
-   ],
-   "score": 17,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.35477v1/inference.png",
-    "credit": "Figure from the paper by KAIST AI, arXiv 2612.35477",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.35477"
-   },
-   "my": {
-    "title": "SyncStream: Implicit Two-View Video Streaming",
-    "points": [
-     "KAIST AI ၏ SyncStream သည် စာသား သို့မဟုတ် ရှိပြီးသား ဗီဒီယိုမှ လှုပ်ရှားနေသော မြင်ကွင်းတစ်ခု၏ တစ်ပြိုင်တည်းကိုက်ညီသည့် ရှုထောင့်နှစ်ခုကို stream လုပ်ပေးသည်။",
-     "၎င်းသည် chunk တစ်ခုလျှင် denoising အဆင့် 4 ဆင့် သုံးပြီး ပထမဆုံး frame များ တစ်စက္ကန့်ခန့်အတွင်း အဆင်သင့်ဖြစ်သည်။",
-     "ကင်မရာများ ပုံသေထားပါက 81-frame ရှိသော two-view ဗီဒီယိုကို ၎င်း၏ teacher model ထက် 24x ပိုမြန်စွာ ဖန်တီးသည်။",
-     "inference လုပ်ချိန်တွင် 3D ပြန်လည်တည်ဆောက်ခြင်းကို ရှောင်ရှားခြင်းဖြင့် multi-view ဗီဒီယို ဖန်တီးသူများကို အထောက်အကူပြုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35112",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "med-e1",
-   "url": "https://huggingface.co/papers/2612.35112",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A plugin library for medical AI agents, plus the engine that built it by repeatedly improving its own plugins. It has 15 tools covering 75 reference sources.",
-   "body": "med-e1 pairs step-by-step clinical skills with 15 tools for consulting 75 reference sources. It aims to replace hand-built agent plugins, which are hard to maintain across many specialties.\n\nA step proposer reads an agent's sessions and edits the plugins. Validation tasks periodically decide whether to keep or roll back the changes. An outer proposer revises the strategy that guides later edits. People supply sources on request.\n\nThe library was evolved with Qwen3.8-27B. The authors report consistent gains on tests including MedXpertQA and HealthBench Professional. It is for teams building medical agents.",
-   "why": "It shows a way to improve an agent through its tools and skills, with checks that can undo bad edits.",
-   "points": [
-    "The library offers 15 tools for consulting 75 medical reference sources.",
-    "An engine edits plugins after reading the agent's sessions.",
-    "Validation tasks decide whether edits are kept or rolled back.",
-    "Authors report gains on MedXpertQA and HealthBench Professional using Qwen3.8-27B."
-   ],
-   "score": 16,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.35112v1/fig_library.png",
-    "credit": "Figure from the paper by the authors, arXiv 2612.35112",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.35112"
-   },
-   "my": {
-    "title": "med-e1",
-    "points": [
-     "ဤ library သည် ဆေးပညာ ကိုးကားရင်းမြစ် 75 ခုကို ရှာဖွေကြည့်ရှုရန် tool 15 ခု ပေးထားသည်။",
-     "engine တစ်ခုက agent ၏ session များကို ဖတ်ပြီးနောက် plugin များကို တည်းဖြတ်သည်။",
-     "တည်းဖြတ်ချက်များကို ဆက်ထားမည် သို့မဟုတ် ယခင်အတိုင်း ပြန်ပြောင်းမည်ကို validation task များက ဆုံးဖြတ်သည်။",
-     "Qwen3.8-27B ကို အသုံးပြု၍ MedXpertQA နှင့် HealthBench Professional တို့တွင် တိုးတက်မှုရကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.34082",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-   "url": "https://huggingface.co/papers/2612.34082",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A benchmark of 20 quantum lab workflows that tests whether AI agents can design circuits and also draw conclusions from experimental data.",
-   "body": "RealQ-Bench covers eight task families, with 7 simulation and 13 hardware-oriented workflows. Tasks range from mapping circuits onto a qubit grid to estimating excitation energies from spectra. Executable verifiers check the answers.\n\nThe authors tested 14 model-harness configurations over 308 scored runs. The mean overall score was 0.3109. GPT-6.3 Astra with Codex led with 0.5869 and got full credit on all four compilation tasks, but ranked 13th on pulse calibration.\n\nOn the three inference tasks, the best configuration averaged only 0.2393. The benchmark is for people building lab agents.",
-   "why": "It shows that an agent strong at circuit design can still be weak at reading experimental data.",
-   "points": [
-    "RealQ-Bench tests AI agents on 20 quantum lab workflows across eight task families.",
-    "Across 14 configurations and 308 scored runs, the mean overall score was 0.3109.",
-    "GPT-6.3 Astra with Codex led with 0.5869 but ranked 13th on pulse calibration.",
-    "It shows lab agent builders that strong circuit design can coexist with weak reading of experimental data."
-   ],
-   "score": 15,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.34082v1/figures/quantum_lab_bench.png",
-    "credit": "Figure from the paper by the authors, arXiv 2612.34082",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.34082"
-   },
-   "my": {
-    "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-    "points": [
-     "RealQ-Bench သည် task အမျိုးအစား 8 ခုပါ quantum ဓာတ်ခွဲခန်း workflow 20 တွင် AI agent များကို စမ်းသပ်သည်။",
-     "configuration 14 ခုနှင့် အမှတ်ပေးထားသော run 308 ခုတွင် ပျမ်းမျှ စုစုပေါင်းရမှတ်မှာ 0.3109 ဖြစ်သည်။",
-     "Codex နှင့်တွဲထားသော GPT-6.3 Astra က 0.5869 ဖြင့် ဦးဆောင်ခဲ့သော်လည်း pulse calibration တွင် အဆင့် 13 သာ ရခဲ့သည်။",
-     "circuit ဒီဇိုင်းတွင် အားကောင်းသော်လည်း စမ်းသပ်ဒေတာ ဖတ်ရှုနားလည်မှု အားနည်းနေနိုင်ကြောင်း ဓာတ်ခွဲခန်း agent တည်ဆောက်သူများအား ပြသသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35146",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
-   "url": "https://huggingface.co/papers/2612.35146",
-   "org": "The University of Hong Kong",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A supervised fine-tuning method that teaches open-weight vision-language models to control robots with text commands, using scripted demonstrations from a simulator.",
-   "body": "The authors first tried online reinforcement learning on Qwen3.5-4B in LIBERO. It succeeded in only 4 of 1,952 attempts, too few for one policy update.\n\nDatum instead uses simulator state to generate scripted demonstrations for reasoning and actions. It needs no human demonstrations or stronger teacher model. With fine-tuning alone, Datum-4B reached 74.3% success on LIBERO, against 74.4% for PEAR-27B, using about 1/880 of PEAR's estimated training compute.\n\nIt also transferred to a real robot without extra training there, while largely keeping its general abilities. It is for people training robot agents on limited compute.",
-   "why": "It suggests that small open models can learn robot control with far less compute when simulator data is available.",
-   "points": [
-    "Datum fine-tunes open vision-language models to control robots, using scripted demonstrations from a simulator.",
-    "Datum-4B reached 74.3% success on LIBERO, against 74.4% for PEAR-27B.",
-    "It used about 1/880 of PEAR's estimated training compute and needed no human demonstrations.",
-    "It also transferred to a real robot, which may help teams training on limited compute."
-   ],
-   "types": [
-    "vlm",
-    "vla"
-   ],
-   "score": 15,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/def604a41b6fef.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
-    "points": [
-     "Datum သည် simulator မှ script ဖြင့်ရေးထားသော နမူနာပြသမှုများကို အသုံးပြု၍ စက်ရုပ်များကို ထိန်းချုပ်နိုင်ရန် open vision-language model များကို fine-tune လုပ်ပါသည်။",
-     "Datum-4B သည် LIBERO တွင် အောင်မြင်နှုန်း 74.3% ရရှိခဲ့ပြီး PEAR-27B က 74.4% ရရှိပါသည်။",
-     "၎င်းသည် PEAR ၏ ခန့်မှန်း training compute ၏ 1/880 ခန့်ကိုသာ အသုံးပြုခဲ့ပြီး လူသားများ၏ နမူနာပြသမှု မလိုအပ်ခဲ့ပါ။",
-     "၎င်းကို စက်ရုပ်အစစ်ပေါ်သို့လည်း လွှဲပြောင်းအသုံးပြုနိုင်ခဲ့သောကြောင့် compute အကန့်အသတ်ဖြင့် training လုပ်နေသော အဖွဲ့များအတွက် အထောက်အကူ ဖြစ်နိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.33998",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-   "url": "https://huggingface.co/papers/2612.33998",
-   "org": "DeepCybo",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A paper on embodied agent harnesses, the runtime systems that connect foundation model predictions to reliable robot actions.",
-   "body": "This paper looks at the software layer between a foundation model and a robot. The authors describe these harnesses as essential for turning model predictions into reliable action.\n\nThey argue that harnesses need closed-loop design across three gaps: grounding, continuity and experience. They also say evaluation should separate what the model contributes from what the harness contributes.\n\nThe available summary is short and gives no test results. The paper is relevant to engineers who build or evaluate robot agents.",
-   "why": "Separating model and harness contributions can help builders see which part of a robot system needs work.",
-   "points": [
-    "A DeepCybo paper examines harnesses, the runtime software that connects foundation models to robot actions.",
-    "It argues that harnesses need closed-loop design across three gaps: grounding, continuity and experience.",
-    "The authors want evaluations to separate the model's contribution from the harness's, showing builders what needs work.",
-    "The available summary gives no test results."
-   ],
-   "score": 13,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/d0142e75101fdd.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-    "points": [
-     "DeepCybo ၏ စာတမ်းတစ်စောင်က foundation model များကို စက်ရုပ်၏ လုပ်ဆောင်ချက်များနှင့် ချိတ်ဆက်ပေးသည့် runtime software ဖြစ်သော harness များကို လေ့လာထားပါသည်။",
-     "Harness များသည် grounding (လက်တွေ့ကမ္ဘာနှင့် ချိတ်ဆက်မှု)၊ စဉ်ဆက်မပြတ်မှုနှင့် အတွေ့အကြုံဟူသော ကွာဟချက် သုံးခုအတွက် closed-loop ဒီဇိုင်း လိုအပ်သည်ဟု ၎င်းက ထောက်ပြပါသည်။",
-     "တည်ဆောက်သူများ ဘာကို ပြင်ဆင်ရန်လိုသည်ကို သိနိုင်စေရန် အကဲဖြတ်မှုများတွင် model ၏ အထောက်အကူနှင့် harness ၏ အထောက်အကူကို ခွဲခြားပြသင့်သည်ဟု စာတမ်းရေးသူများက ဆိုပါသည်။",
-     "ရရှိထားသော အနှစ်ချုပ်တွင် စမ်းသပ်မှုရလဒ်များ ဖော်ပြထားခြင်း မရှိပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.10888",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
-   "url": "https://huggingface.co/papers/2612.10888",
-   "org": "KlingAI Research",
-   "src": "Hugging Face Papers",
-   "area": "media",
-   "what": "A video editing system that plans an edit in 3D code before creating the final pixels. A coding agent makes a rough proxy video, which then guides a pretrained video generator.",
-   "body": "ProxyEditor, from KlingAI Research, targets video edits that involve multi-step motion, physical interactions or 3D structural changes. The authors say even frontier closed systems struggle with such tasks.\n\nIt separates planning from rendering. A multimodal coding agent sets timing, motion paths, contacts and target shapes in 3D code. The resulting proxy video guides a pretrained generator adapted for structural rendering.\n\nThe system models only the part of the scene being changed. Its plan-compile-verify-patch pipeline cuts proxy cost by over 20x compared with full-scene reconstruction. The work is for people building video editing tools.",
-   "why": "It shows how a coding agent can handle the planning in complex video edits while a video generator handles the final look.",
-   "points": [
-    "ProxyEditor separates edit planning from pixel rendering.",
-    "A multimodal coding agent writes 3D code for timing, motion, contacts and shapes.",
-    "Modeling only the edited part cuts proxy cost by over 20x versus full-scene reconstruction.",
-    "It is for builders of video tools that need complex motion or structural edits."
-   ],
-   "types": [
-    "video"
-   ],
-   "score": 13,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.10888v2/fig1_teaser_graphic.png",
-    "credit": "Figure from the paper by KlingAI Research, arXiv 2612.10888",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.10888"
-   },
-   "my": {
-    "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
-    "points": [
-     "ProxyEditor သည် တည်းဖြတ်မှု အစီအစဉ်ဆွဲခြင်းကို pixel rendering မှ ခွဲထုတ်ထားပါသည်။",
-     "Multimodal coding agent တစ်ခုက အချိန်ကိုက်မှု၊ လှုပ်ရှားမှု၊ ထိတွေ့မှုနှင့် ပုံသဏ္ဌာန်များအတွက် 3D code ရေးပေးပါသည်။",
-     "တည်းဖြတ်သည့် အစိတ်အပိုင်းကိုသာ model လုပ်ခြင်းဖြင့် မြင်ကွင်းတစ်ခုလုံးကို ပြန်လည်တည်ဆောက်ခြင်းထက် proxy ကုန်ကျစရိတ်ကို 20x ကျော် လျှော့ချနိုင်ပါသည်။",
-     "၎င်းသည် ရှုပ်ထွေးသော လှုပ်ရှားမှု သို့မဟုတ် ဖွဲ့စည်းပုံဆိုင်ရာ တည်းဖြတ်မှုများ လိုအပ်သည့် ဗီဒီယို tool များ တည်ဆောက်သူများအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35514",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "SIMON: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-   "url": "https://huggingface.co/papers/2612.35514",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A system in which a coding agent writes humanoid motion programs, tests them with a physical verifier, and saves what it learns as reusable skills.",
-   "body": "SIMON writes 50 Hz whole-body motion programs, runs them through a motion tracker, diagnoses failures and distills skills. It improves through text, tools and skills in context, without weight updates.\n\nStarting from language specifications, with no motion priors or walking policy, it solved 98.4% of 1,856 simulated scenes in one session per group. A learned-walking agent solved 76.5% and a local tracker 56.6%.\n\nTransferred context raised first-attempt manipulation success from 34.7% to 77.3%. The work is for people building humanoid control or self-improving agents.",
-   "why": "It shows a coding agent improving robot motion by editing code and reusing lessons, with no model retraining.",
-   "points": [
-    "SIMON uses a coding agent to write, test and fix humanoid motion programs without retraining the model.",
-    "It solved 98.4% of 1,856 simulated scenes, against 76.5% for a learned-walking agent.",
-    "Transferred context raised first-attempt manipulation success from 34.7% to 77.3%.",
-    "It is for people building humanoid control or self-improving agents."
-   ],
-   "score": 11,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/94b4f524350894.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "SIMON: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-    "points": [
-     "SIMON သည် model ကို ပြန်လည် training မလုပ်ဘဲ humanoid လှုပ်ရှားမှု program များကို ရေးသား၊ စမ်းသပ်၊ ပြင်ဆင်ရန် coding agent ကို အသုံးပြုပါသည်။",
-     "၎င်းသည် simulation မြင်ကွင်း 1,856 ခု၏ 98.4% ကို ဖြေရှင်းနိုင်ခဲ့ပြီး လမ်းလျှောက်ခြင်းကို သင်ယူထားသော agent က 76.5% သာ ဖြေရှင်းနိုင်ခဲ့ပါသည်။",
-     "လွှဲပြောင်းပေးထားသော context ကြောင့် ပထမအကြိမ် ကြိုးစားမှုတွင် အရာဝတ္ထုကိုင်တွယ်ခြင်း အောင်မြင်နှုန်း 34.7% မှ 77.3% သို့ မြင့်တက်ခဲ့ပါသည်။",
-     "၎င်းသည် humanoid ထိန်းချုပ်မှုစနစ် သို့မဟုတ် မိမိကိုယ်ကို တိုးတက်အောင်လုပ်သော agent များ တည်ဆောက်သူများအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35527",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-   "url": "https://huggingface.co/papers/2612.35527",
-   "org": "intelligence++",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A method for faster long-context decoding in batches. It fetches cached data from CPU memory on a fixed schedule instead of at every step.",
-   "body": "Some long-context systems keep the full KV cache in CPU memory and load a small part to the GPU for each query. The authors find that this selection and loading can take up to 77.1% of critical-path time at 60K context.\n\nAdaptive reuse works poorly in large batches. In one test at 15K context, batch-level correction rates rose from 13.98% at batch size 1 to 83.50% at 32.\n\nStrideKV retrieves once every few steps, on a schedule shared by the batch. Retrieving every other step matched per-step top-1 predictions on 99.4% of decoding steps. It is for people serving long-context models.",
-   "why": "A simple fixed schedule may cut data-loading cost when serving many long-context requests together.",
-   "points": [
-    "StrideKV speeds up batched long-context decoding by fetching cached data from CPU memory on a fixed schedule.",
-    "Selecting and loading that data can take up to 77.1% of critical-path time at 60K context.",
-    "Retrieving every other step matched per-step top-1 predictions on 99.4% of decoding steps.",
-    "It is for people serving many long-context requests together."
-   ],
-   "score": 11,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/7e6bea88f239ec.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-    "points": [
-     "StrideKV သည် cache လုပ်ထားသော data များကို CPU memory မှ ပုံသေအချိန်ဇယားအတိုင်း ရယူခြင်းဖြင့် batched long-context decoding ကို မြန်ဆန်စေပါသည်။",
-     "Context 60K တွင် ထို data ကို ရွေးချယ်ပြီး load လုပ်ခြင်းသည် critical-path အချိန်၏ 77.1% အထိ ကြာနိုင်ပါသည်။",
-     "တစ်ဆင့်ခြားစီ data ရယူခြင်းသည် decoding အဆင့်များ၏ 99.4% တွင် အဆင့်တိုင်း ရယူခြင်း၏ top-1 ခန့်မှန်းချက်များနှင့် ကိုက်ညီခဲ့ပါသည်။",
-     "၎င်းသည် long-context request များစွာကို တစ်ပြိုင်နက် ဝန်ဆောင်မှုပေးသူများအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35385",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "CVGR²: Exploiting Complementary Item Information for Generative Recommendation",
-   "url": "https://huggingface.co/papers/2612.35385",
-   "org": "Personalized&Inclusive Intelligence Research",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A generative recommendation method that combines several kinds of item information, then re-ranks results using the user's history.",
-   "body": "CVGR² uses multiple semantic ID views of each item along with dense representations. The aim is to use information that the different views do not share.\n\nIt is trained with a strategy called Learn-Before-Fuse and adds history-aware re-ranking. The paper reports improved generative recommendation, but the summary gives no specific numbers.\n\nIt is for people who build recommendation systems.",
-   "why": "It suggests that relying on a single item ID scheme may leave out information useful for recommendations.",
-   "points": [
-    "CVGR² is a recommendation method that combines multiple semantic ID views of items with dense representations.",
-    "It trains with a strategy called Learn-Before-Fuse, then re-ranks results using the user's history.",
-    "The paper reports improved generative recommendation, but the summary gives no specific numbers.",
-    "It suggests to recommendation builders that a single item ID scheme may miss useful information."
-   ],
-   "score": 11,
-   "seen": "2026-12-21",
-   "by": "claude",
-   "art": "art/0165d905f3a1e4.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "CVGR²: Exploiting Complementary Item Information for Generative Recommendation",
-    "points": [
-     "CVGR² သည် item များ၏ semantic ID ရှုထောင့်များစွာကို dense representation များနှင့် ပေါင်းစပ်ထားသော အကြံပြုချက်ပေးသည့် (recommendation) နည်းလမ်း ဖြစ်ပါသည်။",
-     "၎င်းသည် Learn-Before-Fuse ဟုခေါ်သော နည်းဗျူဟာဖြင့် training လုပ်ပြီးနောက် အသုံးပြုသူ၏ မှတ်တမ်းကို အသုံးပြု၍ ရလဒ်များကို ပြန်လည်အဆင့်သတ်မှတ်ပါသည်။",
-     "စာတမ်းတွင် generative recommendation ပိုမိုကောင်းမွန်လာကြောင်း ဖော်ပြထားသော်လည်း အနှစ်ချုပ်တွင် တိကျသော ကိန်းဂဏန်းများ မပါရှိပါ။",
-     "Item ID စနစ်တစ်ခုတည်းသာ သုံးလျှင် အသုံးဝင်သော အချက်အလက်များ လွတ်သွားနိုင်ကြောင်း recommendation စနစ် တည်ဆောက်သူများကို ၎င်းက အကြံပြုနေပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35523",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "WorldFlow",
-   "url": "https://huggingface.co/papers/2612.35523",
-   "org": "KlingAI Research",
-   "src": "Hugging Face Papers",
-   "area": "media",
-   "what": "A text-to-video method that first generates scene content in V-JEPA's representation space, then renders it into video with a second model.",
-   "body": "WorldFlow, from KlingAI Research, splits text-to-video generation into two steps. A text-conditioned flow model first generates latent world states in native V-JEPA space. A second flow model then renders those states into video in VAE space.\n\nThe aim is to keep the scene meaning and motion learned by pretrained video models, while fine visual detail is added in a space built for reconstruction.\n\nVideo representations have more dimensions, which makes them harder to generate. The authors study the geometry of this space and how to set up the prediction target for diffusion transformers. The paper is for people who build video generation models.",
-   "why": "It shows that pretrained video representations can be a workable target for large-scale text-to-video models, giving builders another design to consider.",
-   "points": [
-    "KlingAI Research's WorldFlow splits text-to-video generation into two steps.",
-    "One model generates scene content in V-JEPA space, then a second renders it into video.",
-    "The aim is to keep learned scene meaning and motion while adding fine visual detail separately.",
-    "It gives people building video generation models another design to consider."
-   ],
-   "types": [
-    "video"
-   ],
-   "score": 11,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/e2f0250179232e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "WorldFlow",
-    "points": [
-     "KlingAI Research ၏ WorldFlow သည် text-to-video ဖန်တီးခြင်းကို အဆင့်နှစ်ဆင့် ခွဲထားပါသည်။",
-     "Model တစ်ခုက V-JEPA space တွင် မြင်ကွင်းအကြောင်းအရာကို ဖန်တီးပြီးနောက် ဒုတိယ model က ၎င်းကို ဗီဒီယိုအဖြစ် render လုပ်ပါသည်။",
-     "ရည်ရွယ်ချက်မှာ သင်ယူထားသော မြင်ကွင်း၏ အဓိပ္ပာယ်နှင့် လှုပ်ရှားမှုကို ထိန်းသိမ်းထားရင်း အသေးစိတ် ရုပ်ပုံအချက်အလက်များကို သီးခြားထည့်ရန် ဖြစ်ပါသည်။",
-     "၎င်းသည် ဗီဒီယိုဖန်တီးသည့် model များ တည်ဆောက်သူများအတွက် စဉ်းစားစရာ နောက်ထပ် ဒီဇိုင်းတစ်ခုကို ပေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35151",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "Contrastive Self-Distillation from User Feedback",
-   "url": "https://huggingface.co/papers/2612.35151",
-   "org": "THUIR",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A training method that improves language models using real follow-up messages from users. It compares them with reference messages, and needs no reward model or preference labels.",
-   "body": "This paper from THUIR describes a contrastive self-distillation method for improving language models. The training signal comes from the follow-up messages that real users send.\n\nThe method also uses reference messages. Comparing against them cancels score shifts that do not depend on what the user's message says. It does this without a reward model or preference labels.\n\nThe work is aimed at people who train or tune language models and have real user conversations to learn from. The summary provided gives no benchmark scores or model sizes.",
-   "why": "Teams with chat logs could use them to improve a model without collecting preference labels or training a reward model.",
-   "points": [
-    "The method trains language models on follow-up messages from real users.",
-    "Reference messages are used to cancel score shifts that do not depend on the message.",
-    "It needs no reward models or preference labels.",
-    "It is for people who tune language models and have real user conversations."
-   ],
-   "score": 11,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/1ffff3263dc410.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Contrastive Self-Distillation from User Feedback",
-    "points": [
-     "ဤနည်းလမ်းသည် အသုံးပြုသူအစစ်များ၏ နောက်ဆက်တွဲ message များကို အသုံးပြု၍ language model များကို train လုပ်ပါသည်။",
-     "Message ပေါ်တွင် မမူတည်သော score ပြောင်းလဲမှုများကို ပယ်ဖျက်ရန် ရည်ညွှန်း message များကို အသုံးပြုပါသည်။",
-     "၎င်းအတွက် reward model များ သို့မဟုတ် preference label များ မလိုအပ်ပါ။",
-     "၎င်းသည် language model များကို tune လုပ်ပြီး အသုံးပြုသူအစစ်များ၏ စကားပြောမှတ်တမ်းများ ရှိသူများအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.35519",
-   "kind": "paper",
-   "date": "2026-12-21",
-   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-   "url": "https://huggingface.co/papers/2612.35519",
-   "org": "BAIDU",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A training recipe for looped language models that aims to raise accuracy as loops are added while also making decoding faster.",
-   "body": "This Baidu paper presents one unified training recipe for looped large language models. It reports that accuracy improves with additional loops.\n\nThe recipe combines cross-loop residual updates, stochastic loop training and parallel speculative decoding, and is reported to speed up decoding. The summary gives no specific numbers.\n\nIt is for researchers and engineers who train looped models.",
-   "why": "Extra loops normally add compute, so a recipe that also speeds up decoding could make looped models more practical.",
-   "points": [
-    "Baidu's OmegaLoop is a single training recipe for looped large language models.",
-    "The paper reports better accuracy with additional loops and faster decoding, but the summary gives no numbers.",
-    "It combines cross-loop residual updates, stochastic loop training and parallel speculative decoding.",
-    "It could make looped models more practical, since extra loops normally add compute."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 10,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/130cd88916c1dc.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-    "points": [
-     "Baidu ၏ OmegaLoop သည် looped large language model များအတွက် တစ်ခုတည်းသော training နည်းစနစ် ဖြစ်ပါသည်။",
-     "စာတမ်းတွင် loop များ ထပ်တိုးခြင်းဖြင့် တိကျမှု ပိုကောင်းလာပြီး decoding ပိုမြန်ကြောင်း ဖော်ပြထားသော်လည်း အနှစ်ချုပ်တွင် ကိန်းဂဏန်းများ မပါရှိပါ။",
-     "၎င်းသည် cross-loop residual update များ၊ stochastic loop training နှင့် parallel speculative decoding တို့ကို ပေါင်းစပ်ထားပါသည်။",
-     "ပုံမှန်အားဖြင့် loop ထပ်တိုးလျှင် compute ပိုကုန်သောကြောင့် ၎င်းသည် looped model များကို ပိုမိုလက်တွေ့ကျစေနိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:neel-nanda-leaves-google-deepmind-over-ai-speed",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Neel Nanda leaves Google DeepMind over AI speed",
-   "org": "Google DeepMind",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "Neel Nanda, who led the team that studies why AI models behave as they do, resigned and said AI is going too fast. The next job is at METR, which checks the safety of frontier AI labs.",
-   "points": [
-    "Neel Nanda has resigned from Google DeepMind, saying AI is going too fast.",
-    "Nanda led the team that studies why AI models behave as they do.",
-    "The next job is at METR, which checks the safety of frontier AI labs."
-   ],
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/library/a6f3ad073e21ed.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "AI ရဲ့ အရှိန်ကြောင့် Neel Nanda က Google DeepMind မှ ထွက်ခွာ",
-    "points": [
-     "Neel Nanda က AI အရမ်းမြန်လွန်းနေတယ်လို့ ဆိုပြီး Google DeepMind မှ နုတ်ထွက်ခဲ့ပါတယ်။",
-     "Nanda က AI မော်ဒယ်များ ဘာကြောင့် ဒီလိုပြုမူကြသလဲဆိုတာကို လေ့လာတဲ့ အဖွဲ့ကို ဦးဆောင်ခဲ့ပါတယ်။",
-     "နောက်အလုပ်သစ်က frontier AI lab များရဲ့ ဘေးကင်းလုံခြုံမှုကို စစ်ဆေးတဲ့ METR မှာ ဖြစ်ပါတယ်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:subq-savant-1-5",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "SubQ Savant 1.5",
-   "org": "Subquadratic",
-   "src": "Artificial Analysis and Sulat",
-   "area": "frontier",
-   "what": "A cheap coding model that can read up to 4M tokens at once. It came first on questions about a codebase in Artificial Analysis's coding agent test, but 12th of 23 overall, and it is slow.",
-   "points": [
-    "Subquadratic's SubQ Savant 1.5 is a cheap coding model that can read up to 4M tokens at once.",
-    "It came first on codebase questions in Artificial Analysis's coding agent test.",
-    "It placed 12th of 23 overall in that test.",
-    "The model is slow."
-   ],
-   "types": [
-    "llm"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/library/ce768c54b3af65.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "SubQ Savant 1.5",
-    "points": [
-     "Subquadratic ၏ SubQ Savant 1.5 သည် token 4M အထိ တစ်ကြိမ်တည်း ဖတ်နိုင်သော ဈေးသက်သာသည့် coding model ဖြစ်သည်။",
-     "Artificial Analysis ၏ coding agent စမ်းသပ်မှုတွင် codebase ဆိုင်ရာ မေးခွန်းများ၌ ပထမ ရခဲ့သည်။",
-     "ယင်းစမ်းသပ်မှု၏ အလုံးစုံအဆင့်တွင် 23 ခုအနက် 12 ခုမြောက် နေရာ ရခဲ့သည်။",
-     "ဤ model သည် နှေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:anthropic-tests-a-speed-limit-on-ai-self-improvement",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Anthropic tests a speed limit on AI self-improvement",
-   "org": "Anthropic",
-   "src": "Anthropic's report",
-   "area": "research",
-   "what": "Anthropic held back its new internal model, called Model 8 in the report, from AI capabilities research for 14 days. That work took about 0.3% of the model's use, against about 12% for the model before it. Anthropic says it was a small test, and the line between safety and capabilities work wasn't always clear.",
-   "points": [
-    "Anthropic held back a new internal model from AI capabilities research for 14 days.",
-    "That work took about 0.3% of the model's use, against about 12% for the model before it.",
-    "The report calls the new model Model 8.",
-    "Anthropic says the test was small, and the line between safety and capabilities work wasn't always clear."
-   ],
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/library/e5185f1e1c7bc4.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "AI ၏ ကိုယ်တိုင်တိုးတက်မှုအပေါ် အမြန်နှုန်းကန့်သတ်ချက်ကို Anthropic စမ်းသပ်",
-    "points": [
-     "Anthropic သည် internal model အသစ်တစ်ခုကို AI စွမ်းရည်မြှင့်တင်ရေး သုတေသနတွင် 14 ရက်ကြာ အသုံးမပြုဘဲ ထိန်းထားခဲ့သည်။",
-     "ထိုလုပ်ငန်းသည် model ၏ အသုံးပြုမှုတွင် 0.3% ခန့် ရှိခဲ့ပြီး ယခင် model တွင်မူ 12% ခန့် ရှိခဲ့သည်။",
-     "အစီရင်ခံစာတွင် model အသစ်ကို Model 8 ဟု ခေါ်ထားသည်။",
-     "စမ်းသပ်မှုသည် သေးငယ်ခဲ့ပြီး ဘေးကင်းရေးလုပ်ငန်းနှင့် စွမ်းရည်မြှင့်တင်ရေးလုပ်ငန်းကြား စည်းမျဉ်းသည် အမြဲတမ်း မရှင်းလင်းခဲ့ဟု Anthropic က ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:claude-3d-builds",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Claude 3D Builds",
-   "org": "Anthropic",
-   "src": "Data Phoenix",
-   "area": "media",
-   "what": "A beta that turns a description, photo or sketch into a 3D model you can edit in the chat and export for 3D printing or CAD. It's for Pro, Max and Ultra plans. The stress test is only an estimate.",
-   "points": [
-    "Anthropic has a beta that turns a description, photo or sketch into a 3D model.",
-    "Users can edit the model in the chat and export it for 3D printing or CAD.",
-    "It is for people on Pro, Max and Ultra plans.",
-    "Its stress test gives only an estimate."
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/b33eb40402c3de.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Claude 3D Builds",
-    "points": [
-     "Anthropic တွင် ဖော်ပြချက်စာ၊ ဓာတ်ပုံ သို့မဟုတ် ပုံကြမ်းကို 3D model အဖြစ် ပြောင်းပေးသည့် beta တစ်ခု ရှိသည်။",
-     "အသုံးပြုသူများသည် chat ထဲတွင် model ကို ပြင်ဆင်နိုင်ပြီး 3D printing သို့မဟုတ် CAD အတွက် export ထုတ်နိုင်သည်။",
-     "Pro၊ Max နှင့် Ultra plan သုံးစွဲသူများအတွက် ဖြစ်သည်။",
-     "၎င်း၏ stress test (ခံနိုင်ရည်စမ်းသပ်မှု) သည် ခန့်မှန်းချက်တစ်ခုသာ ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   }
-  },
-  {
-   "id": "curated:muse-network",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Muse Network",
-   "org": "Meta",
-   "src": "Bitdoze AI digest",
-   "area": "agents",
-   "what": "Lets people's personal AI agents talk to each other's agents, with the user's approval and per-person sharing controls. It's planned for WhatsApp too.",
-   "body": "Lets people's personal AI agents talk to each other's agents, with the user's approval and per-person sharing controls. It's planned for WhatsApp too.",
-   "points": [
-    "Meta's Muse Network lets people's personal AI agents talk to each other's agents.",
-    "Users must approve this, and they can control sharing for each person.",
-    "It is planned for WhatsApp too."
-   ],
-   "seen": "2026-12-21",
-   "by": "curated",
-   "art": "art/7bcb4db90ff5ee.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Muse Network",
-    "points": [
-     "Meta ၏ Muse Network သည် လူများ၏ ကိုယ်ပိုင် AI agent များကို အခြားသူများ၏ agent များနှင့် စကားပြောနိုင်စေပါသည်။",
-     "အသုံးပြုသူများက ၎င်းကို ခွင့်ပြုပေးရမည်ဖြစ်ပြီး လူတစ်ဦးချင်းစီအလိုက် မျှဝေမှုကို ထိန်းချုပ်နိုင်ပါသည်။",
-     "WhatsApp အတွက်လည်း ထည့်သွင်းရန် စီစဉ်ထားပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:claude-opus-5-6-and-sonnet-5-6",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Claude Opus 5.6 and Sonnet 5.6",
-   "org": "Anthropic",
-   "src": "Anthropic announcement",
-   "area": "frontier",
-   "what": "New top models for long coding and agent work, with stronger vision, at the same price as 5.5.",
-   "body": "New top models for long coding and agent work, with stronger vision, at the same price as 5.5.",
-   "points": [
-    "Anthropic has new top models, Claude Opus 5.6 and Sonnet 5.6.",
-    "They are made for long coding and agent work, and have stronger vision.",
-    "The price is the same as for 5.5."
-   ],
-   "types": [
-    "llm",
-    "vlm"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-21",
-   "by": "curated",
-   "art": "art/d9021c07e9deee.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Claude Opus 5.6 နှင့် Sonnet 5.6",
-    "points": [
-     "Anthropic တွင် Claude Opus 5.6 နှင့် Sonnet 5.6 ဟူသော ထိပ်တန်းမော်ဒယ်အသစ်များ ရှိလာပါပြီ။",
-     "ယင်းတို့ကို အချိန်ကြာမြင့်သော coding နှင့် agent လုပ်ငန်းများအတွက် ပြုလုပ်ထားပြီး ရုပ်ပုံနားလည်နိုင်စွမ်း (vision) လည်း ပိုကောင်းလာပါသည်။",
-     "ဈေးနှုန်းမှာ 5.5 နှင့် အတူတူပင် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:gpt-ada",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "GPT-Ada",
-   "org": "OpenAI",
-   "src": "AI news roundups",
-   "area": "frontier",
-   "what": "A new frontier model, open only to a small group of partners.",
-   "body": "A new frontier model, open only to a small group of partners.",
-   "points": [
-    "GPT-Ada is a new frontier model from OpenAI.",
-    "Access is open only to partners.",
-    "The partner group is small."
-   ],
-   "types": [
-    "llm"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-21",
-   "by": "curated",
-   "art": "art/a00873fa201676.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "GPT-Ada",
-    "points": [
-     "GPT-Ada သည် OpenAI ၏ ရှေ့တန်း (frontier) မော်ဒယ်အသစ် ဖြစ်ပါသည်။",
-     "မိတ်ဖက်များသာ အသုံးပြုခွင့် ရှိပါသည်။",
-     "မိတ်ဖက်အုပ်စုမှာ အရေအတွက် နည်းပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:voxtral-3-1",
-   "kind": "post",
-   "date": "2026-12-21",
-   "title": "Voxtral 3.1",
-   "org": "Mistral",
-   "src": "AI news roundups",
-   "area": "media",
-   "what": "Four speech-to-text and text-to-speech models, as a hosted preview.",
-   "body": "Four speech-to-text and text-to-speech models, as a hosted preview.",
-   "points": [
-    "Mistral's Voxtral 3.1 is a set of four speech models.",
-    "The models cover speech-to-text and text-to-speech.",
-    "They are available as a hosted preview."
-   ],
-   "types": [
-    "speech"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-21",
-   "by": "curated",
-   "art": "art/d882e39856e450.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Voxtral 3.1",
-    "points": [
-     "Mistral ၏ Voxtral 3.1 သည် အသံဆိုင်ရာ မော်ဒယ်လေးခု ပါဝင်သော အစုအဖွဲ့ ဖြစ်ပါသည်။",
-     "ယင်းမော်ဒယ်များသည် speech-to-text (အသံမှ စာသို့) နှင့် text-to-speech (စာမှ အသံသို့) လုပ်ဆောင်ချက်များကို ပံ့ပိုးပေးပါသည်။",
-     "ယင်းတို့ကို hosted preview အဖြစ် အသုံးပြုနိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
     "art_ok": "2026-12-23",
     "types_checked": true,
     "my_tries": 1
