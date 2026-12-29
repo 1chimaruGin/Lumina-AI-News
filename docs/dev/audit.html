@@ -11,7 +11,7 @@ const P=new URLSearchParams(location.search),W=+P.get("w")||375,H=+P.get("h")||7
 try{localStorage.setItem("lumina-theme",P.get("theme")||"light");localStorage.setItem("lumina-lang",P.get("lang")||"en")}catch(e){}
 const f=document.getElementById("f");f.style.width=W+"px";f.style.height=H+"px";
 if(P.get("report")==="only")f.style.height="1px";
-setTimeout(()=>{f.src="../?a="+Date.now()+"#"+(P.get("hash")||"/")},1200);
+setTimeout(()=>{f.src="../?a="+Date.now()+(P.has("talkmock")?"&talkmock=1":"")+"#"+(P.get("hash")||"/")},1200);
 const out=[];const say=s=>out.push(s);
 const name=el=>{let s=el.tagName.toLowerCase();if(el.id)s+="#"+el.id;if(el.className&&typeof el.className==="string")s+="."+el.className.trim().split(/\s+/).slice(0,2).join(".");const t=(el.innerText||el.getAttribute("aria-label")||"").trim().replace(/\s+/g," ").slice(0,28);return s+(t?' "'+t+'"':"")};
 function run(){

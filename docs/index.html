@@ -528,6 +528,63 @@ footer a{color:var(--ink)}
 /* real figures from papers: show them big on white, not tiny in a wide strip */
 .hero-art:has(.pic){aspect-ratio:auto;height:clamp(240px,42vw,480px);max-height:none;background:#fff}
 .hero-art .pic{padding:3%}
+
+/* ============ Likes, comments and replies (talk) ============ */
+.share.story{margin:0 0 var(--s5)}
+.share .sep{width:1px;height:20px;background:var(--rule);flex:none;margin:0 var(--s1)}
+.share .react[hidden],.share .sep[hidden]{display:none}
+.share .react .n{font-weight:700;font-variant-numeric:tabular-nums;color:var(--mute)}
+.share .react .n:empty{display:none}
+.share .like[aria-pressed=true]{background:color-mix(in srgb,var(--brand) 16%,var(--card));border-color:color-mix(in srgb,var(--brand) 55%,var(--rule));color:var(--ink)}
+.share .like[aria-pressed=true] svg{fill:var(--brand);stroke:var(--brand)}
+.share .like.pop svg{animation:lpop .42s ease}
+@keyframes lpop{40%{transform:scale(1.3) rotate(-8deg)}}
+@media(max-width:600px){.share .react .lbl{display:none}.share .react{padding:0 12px}}
+@media(max-width:420px){.share.has-talk a.ic,.share.has-talk [data-share=tiktok]{display:none}}
+.talk{max-width:760px;margin:var(--s6) 0 var(--s5);padding:var(--s5);border:1px solid var(--rule);border-radius:var(--r-lg);background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(14px)}
+.talk[hidden]{display:none}
+.talk h2{display:flex;align-items:baseline;gap:var(--s2);font:700 22px/1.2 var(--serif);margin:0 0 var(--s1)}
+.talk h2 .n{font:600 14px var(--sans);color:var(--mute)}
+.talk .hint{margin:0 0 var(--s4);font-size:13.5px;color:var(--mute)}
+.tform{display:grid;gap:var(--s2)}
+.tform .row{display:flex;gap:var(--s2);align-items:center}
+.tform input,.tform textarea{width:100%;font:500 15px/1.45 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:var(--r-sm);padding:9px 12px;box-sizing:border-box}
+.tform input{height:var(--h-lg)}
+.tform textarea{min-height:88px;resize:vertical}
+.tform input:focus,.tform textarea:focus{outline:2px solid color-mix(in srgb,var(--brand) 60%,transparent);outline-offset:1px;border-color:transparent}
+.tform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.tform .foot{display:flex;align-items:center;justify-content:space-between;gap:var(--s3)}
+.tform .count{font-size:12.5px;color:var(--mute);font-variant-numeric:tabular-nums}
+.tform .err{font-size:13px;color:#c2410c;min-height:0}
+.tform .err:empty{display:none}
+.tbtn{height:var(--h);padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:700 13.5px var(--sans);cursor:pointer;white-space:nowrap}
+.tbtn.ghost{background:transparent;color:var(--ink);border-color:var(--rule)}
+.tbtn:disabled{opacity:.5;cursor:default}
+.tlist{list-style:none;margin:var(--s5) 0 0;padding:0;display:grid;gap:var(--s4)}
+.tlist .empty{color:var(--mute);font-size:14px;padding:var(--s2) 0}
+.tc{display:grid;grid-template-columns:32px 1fr;gap:var(--s3);align-items:start}
+.tc .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:700 13px var(--sans);color:#fff;background:hsl(var(--h) 28% 42%)}
+.tc .av.me{background:#111 url(assets/brand/logo-64.png) center/cover;color:transparent}
+.tc .who{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s2);font-size:13.5px}
+.tc .who b{font-weight:700;color:var(--ink);overflow-wrap:anywhere}
+.tc .who time{color:var(--mute)}
+.tc .mark{display:inline-flex;align-items:center;gap:4px;height:20px;padding:0 8px;border-radius:999px;font:700 11px var(--sans);letter-spacing:.02em;color:#8a6420;background:color-mix(in srgb,#e3b566 22%,transparent);border:1px solid color-mix(in srgb,#e3b566 55%,transparent)}
+[data-theme=dark] .tc .mark{color:#e3b566}
+.tc .hid{font:700 11px var(--sans);color:#c2410c}
+.tc p{margin:var(--s1) 0 0;font-size:15px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.tc .acts{display:flex;gap:var(--s3);margin-top:var(--s1)}
+.tc .acts button{background:none;border:0;padding:4px 0;font:600 13px var(--sans);color:var(--mute);cursor:pointer;min-height:28px}
+.tc .acts button:hover{color:var(--ink)}
+.tc .acts .own{color:#c2410c}
+.tc .replies{list-style:none;margin:var(--s3) 0 0;padding:0 0 0 var(--s3);border-left:2px solid color-mix(in srgb,var(--brand) 40%,var(--rule));display:grid;gap:var(--s3)}
+.tc .replies .tc{grid-template-columns:26px 1fr}
+.tc .replies .av{width:26px;height:26px;font-size:11px}
+.tc .tform{margin-top:var(--s3)}
+.tc.is-hidden>div>p{opacity:.5}
+@media(max-width:600px){.talk{padding:var(--s4);margin-top:var(--s5);border-radius:var(--r)}.tform .row{flex-direction:column;align-items:stretch}}
+.towner{max-width:760px}
+.towner .tc{padding:var(--s3) 0;border-bottom:1px solid var(--rule)}
+.towner .story{font-size:12.5px;color:var(--mute);text-decoration:none}
 </style>
 </head>
 <body>
@@ -685,6 +742,8 @@ const SICON={
  x:'<path d="M4 4l16 16M20 4L4 20"/>',
  in:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>',
  wa:'<path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/>',
+ spark:'<path d="M12 3.5l2.2 5.3 5.3 2.2-5.3 2.2L12 18.5l-2.2-5.3L4.5 11l5.3-2.2z"/>',
+ bubble:'<path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4A8 8 0 1 1 20 12z"/>',
  more:'<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
  vb:'<path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M9 8c0 2.5 2 4.5 4.5 4.5"/>'};
 const sico=k=>`<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SICON[k]}</svg>`;
@@ -702,7 +761,9 @@ function shareLinks(o){
 function shareBar(o){
   const u=encodeURIComponent(o.url);
   const data=`data-url="${esc(o.url)}" data-title="${esc(o.title)}" data-kind="${o.kind}" data-id="${esc(o.id)}"`;
-  return `<div class="share" ${data}>
+  const talk=o.kind==="story"?`<button type="button" class="react like" data-talk="like" aria-pressed="false" hidden>${sico("spark")}<span class="lbl">${TL("like")}</span><b class="n"></b></button>
+<button type="button" class="react" data-talk="open" hidden>${sico("bubble")}<span class="lbl">${TL("comments")}</span><b class="n"></b></button><span class="sep" hidden></span>`:"";
+  return `<div class="share${o.kind==="story"?" story":""}" ${data}>${talk}
 <button type="button" class="main" data-share="${navigator.share?"native":"more"}">${sico("share")}Share</button>
 <button type="button" data-share="copy">${sico("link")}Copy link</button>
 <a class="ic" href="${esc("https://www.facebook.com/sharer/sharer.php?u="+u)}" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Facebook">${sico("fb")}</a>
@@ -771,6 +832,113 @@ document.addEventListener("click",async e=>{
 });
 $("shcopy").addEventListener("click",async()=>{const o=$("shdlg")._o;if(o)toast(await copyText(o.url)?"Link copied":"Couldn't copy. Long-press the address instead.")});
 $("shgrid").addEventListener("click",e=>{const t=e.target.closest("[data-sheet=tiktok]"),a=e.target.closest("a");const dl=$("shdlg");if(t){dl.close();openTikTok(dl._o)}else if(a)dl.close()});
+
+/* ---------- likes, comments and replies (backend: talk/ folder, a Cloudflare Worker) ---------- */
+const TALK_API="";   /* filled in once the backend is live; empty means the row stays hidden */
+const TLX={en:{like:"Like",comments:"Comments",conv:"Conversation",hint:"Plain text, up to 600 characters. Links aren't clickable. Be kind: the site owner can remove comments.",name:"Your name",write:"Write a comment",replyto:"Write a reply",post:"Post",reply:"Reply",cancel:"Cancel",none:"No comments yet. You can start the conversation.",hide:"Hide",show:"Show",del:"Delete",delq:"Tap again to delete",hidden:"Hidden",mark:"Site owner",posted:"Posted",
+  e_name:"Please add a name.",e_empty:"Please write something first.",e_long:"That's over 600 characters.",e_lines:"Please use fewer lines.",e_reserved:"That name is kept for the site owner. Please pick another.",e_links:"Only one link per comment, please.",e_fast:"That was quick. Please try again in a moment.",e_slow:"You're posting quickly. Please wait a few minutes.",e_busy:"This story has had a lot of comments today. Please try again later.",e_dup:"You already posted that.",e_parent:"That comment has been removed.",e_net:"Comments can't be reached right now. Your words are still here, so you can try again."},
+ my:{like:"နှစ်သက်",comments:"မှတ်ချက်",conv:"ဆွေးနွေးချက်များ",hint:"စာသားသာ၊ စာလုံး ၆၀၀ အထိ။ လင့်ခ်များကို နှိပ်၍မရပါ။ ယဉ်ကျေးစွာ ရေးပေးပါ။",name:"သင့်အမည်",write:"မှတ်ချက် ရေးပါ",replyto:"ပြန်ဖြေချက် ရေးပါ",post:"တင်မည်",reply:"ပြန်ဖြေမည်",cancel:"မလုပ်တော့ပါ",none:"မှတ်ချက် မရှိသေးပါ။ စတင်ရေးသားနိုင်ပါသည်။",mark:"ဆိုက်ပိုင်ရှင်",posted:"တင်ပြီးပါပြီ",e_name:"အမည် ထည့်ပေးပါ။",e_empty:"တစ်ခုခု ရေးပေးပါ။",e_net:"ယခု မှတ်ချက်များကို ချိတ်ဆက်၍ မရပါ။ ထပ်စမ်းကြည့်ပါ။"}};
+const TL=k=>(LANG==="my"&&TLX.my[k])||TLX.en[k]||k;
+const TLlang=k=>LANG==="my"&&TLX.my[k]?' lang="my"':"";
+function readerId(){let r=store("lumina-reader");if(!r||!/^[a-z0-9]{16,40}$/.test(r)){r=[...crypto.getRandomValues(new Uint8Array(12))].map(b=>b.toString(16).padStart(2,"0")).join("");store("lumina-reader",r)}return r}
+const ownerKey=()=>store("lumina-owner")||"";
+async function talkFetch(path,opt={}){
+  const mock=/[?&]talkmock\b/.test(location.search);
+  if(!TALK_API&&!mock)return null;
+  const headers={"content-type":"application/json"};const k=opt.key!==undefined?opt.key:ownerKey();if(k)headers["x-owner-key"]=k;
+  try{
+    if(mock){if(!window.TALK_MOCK)await import("./dev/talk-mock.js");return await window.TALK_MOCK(path,opt,headers)}
+    const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),6000);
+    const r=await fetch(TALK_API+path,{method:opt.method||"GET",headers,body:opt.body?JSON.stringify(opt.body):undefined,signal:ac.signal,credentials:"omit"});
+    clearTimeout(tm);let data={};try{data=await r.json()}catch(e){}
+    return{ok:r.ok,status:r.status,data};
+  }catch(e){return null}
+}
+let TS=null; /* this story's talk state */
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.codePointAt(0))%360;return h};
+function ago(t){const d=(Date.now()-t)/1000;if(d<60)return LANG==="my"?"ယခုလေးတင်":"just now";if(d<3600)return Math.floor(d/60)+(LANG==="my"?" မိနစ်":"m");if(d<86400)return Math.floor(d/3600)+(LANG==="my"?" နာရီ":"h");return new Date(t).toLocaleDateString("en-US",{month:"short",day:"numeric"})}
+function tform(parent){
+  const nm=esc(store("lumina-name")||"");
+  return `<form class="tform" data-parent="${parent??""}" data-t0="${Date.now()}" novalidate>
+<div class="row"><input name="name" maxlength="32" autocomplete="nickname" placeholder="${esc(TL("name"))}" aria-label="${esc(TL("name"))}" value="${nm}"${ownerKey()?' data-owner="1"':""}></div>
+<textarea name="body" maxlength="600" rows="${parent?2:3}" placeholder="${esc(parent?TL("replyto"):TL("write"))}" aria-label="${esc(parent?TL("replyto"):TL("write"))}"></textarea>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="err" role="alert"></p>
+<div class="foot"><span class="count">0 / 600</span><span class="row">${parent?`<button type="button" class="tbtn ghost" data-talk="cancel"${TLlang("cancel")}>${esc(TL("cancel"))}</button>`:""}<button type="submit" class="tbtn"${TLlang("post")}>${esc(TL("post"))}</button></span></div></form>`;
+}
+function tcomment(c,reps){
+  const own=!!ownerKey();
+  return `<li class="tc${c.hidden?" is-hidden":""}" data-cid="${c.id}"><span class="av${c.owner?" me":""}" style="--h:${hue(c.name)}" aria-hidden="true">${esc([...c.name][0]||"?").toUpperCase()}</span><div>
+<div class="who"><b>${esc(c.name)}</b>${c.owner?`<span class="mark"${TLlang("mark")}>${sico("spark").replace('width="16" height="16"','width="11" height="11"')}${esc(TL("mark"))}</span>`:""}<time datetime="${new Date(c.created).toISOString()}">${esc(ago(c.created))}</time>${c.hidden?`<span class="hid">${esc(TL("hidden"))}</span>`:""}</div>
+<p>${esc(c.body)}</p>
+<div class="acts"><button type="button" data-talk="reply" data-to="${c.parent||c.id}"${TLlang("reply")}>${esc(TL("reply"))}</button>${own?`<button type="button" class="own" data-talk="${c.hidden?"show":"hide"}" data-id="${c.id}">${esc(TL(c.hidden?"show":"hide"))}</button><button type="button" class="own" data-talk="del" data-id="${c.id}">${esc(TL("del"))}</button>`:""}</div>
+${reps&&reps.length?`<ul class="replies">${reps.map(r=>tcomment(r)).join("")}</ul>`:""}</div></li>`;
+}
+function renderTalk(){
+  const box=$("talk");if(!box||!TS)return;
+  const tops=TS.comments.filter(c=>!c.parent),by={};TS.comments.filter(c=>c.parent).forEach(c=>(by[c.parent]=by[c.parent]||[]).push(c));
+  const n=TS.comments.filter(c=>!c.hidden).length;
+  box.innerHTML=`<h2 id="talkh"><span${TLlang("conv")}>${esc(TL("conv"))}</span>${n?`<span class="n">${n}</span>`:""}</h2><p class="hint"${TLlang("hint")}>${esc(TL("hint"))}</p>${tform(null)}
+<ul class="tlist">${tops.length?tops.map(c=>tcomment(c,by[c.id])).join(""):`<li class="empty"${TLlang("none")}>${esc(TL("none"))}</li>`}</ul>`;
+  box.hidden=false;talkRow();
+}
+function talkRow(){
+  const row=document.querySelector(".share.story");if(!row||!TS)return;
+  const lk=row.querySelector("[data-talk=like]"),op=row.querySelector("[data-talk=open]");
+  lk.hidden=op.hidden=false;row.querySelector(".sep").hidden=false;row.classList.add("has-talk");
+  lk.setAttribute("aria-pressed",TS.liked);lk.querySelector(".n").textContent=TS.likes||"";
+  lk.setAttribute("aria-label",`${TL("like")}${TS.likes?", "+TS.likes:""}`);
+  const n=TS.comments.filter(c=>!c.hidden).length;op.querySelector(".n").textContent=n||"";op.setAttribute("aria-label",`${TL("comments")}${n?", "+n:""}`);
+}
+async function talkStory(id){
+  TS=null;const r=await talkFetch(`/v1/s/${encodeURIComponent(id)}?r=${readerId()}`);
+  const box=$("talk");if(!r||!r.ok||!box||box.dataset.id!==id)return;   /* backend down: the story still reads fine */
+  TS={id,likes:r.data.likes||0,liked:!!r.data.liked,comments:r.data.comments||[]};renderTalk();
+}
+async function talkOwner(){
+  const box=$("towner");if(!box)return;
+  if(!ownerKey()){box.innerHTML=`<h1 class="hed" style="font-size:32px">Comments: owner tools</h1><p class="hint" style="color:var(--mute)">Paste your owner key once on this device. It stays only in this browser.</p><form class="tform" id="okform" style="max-width:420px"><input type="password" name="k" autocomplete="off" placeholder="Owner key" aria-label="Owner key"><p class="err" role="alert"></p><div class="foot"><span></span><button class="tbtn" type="submit">Save on this device</button></div></form>`;return}
+  const r=await talkFetch("/v1/owner/recent");
+  if(!r||!r.ok){box.innerHTML=`<p class="empty">${r&&r.status===401?"That owner key doesn't match. ":"Comments can't be reached right now. "}<button class="tbtn ghost" type="button" data-talk="forget">Forget the key on this device</button></p>`;return}
+  const list=r.data.comments||[];
+  box.innerHTML=`<h1 class="hed" style="font-size:32px">Newest comments</h1><p class="hint" style="color:var(--mute)">Hide keeps a comment but takes it off the page. Delete removes it and its replies for good. <button class="tbtn ghost" type="button" data-talk="forget">Forget the key</button></p><ul class="tlist">${list.length?list.map(c=>{const s=D.items.find(x=>x.id===c.story);return tcomment(c).replace("<div class=\"who\">",`<a class="story" href="#/s/${encodeURIComponent(c.story)}">${esc(s?s.title:c.story)}</a><div class="who">`)}).join(""):`<li class="empty">No comments yet.</li>`}</ul>`;
+}
+document.addEventListener("input",e=>{const f=e.target.closest(".tform");if(f&&e.target.name==="body"){const c=f.querySelector(".count");if(c)c.textContent=`${e.target.value.length} / 600`}});
+document.addEventListener("submit",async e=>{
+  const f=e.target.closest(".tform");if(!f)return;e.preventDefault();
+  if(f.id==="okform"){const k=f.k.value.trim(),r=await talkFetch("/v1/owner/check",{key:k});if(r&&r.ok){store("lumina-owner",k);talkOwner()}else f.querySelector(".err").textContent=r?"That key doesn't match.":TL("e_net");return}
+  if(!TS)return;
+  const err=f.querySelector(".err"),btn=f.querySelector("[type=submit]"),name=f.name.value.trim(),body=f.body.value.trim();
+  if(!name&&!ownerKey()){err.textContent=TL("e_name");f.name.focus();return}
+  if(!body){err.textContent=TL("e_empty");f.body.focus();return}
+  btn.disabled=true;err.textContent="";
+  const r=await talkFetch(`/v1/s/${encodeURIComponent(TS.id)}/comment`,{method:"POST",body:{name,body,parent:f.dataset.parent?Number(f.dataset.parent):null,t:Date.now()-Number(f.dataset.t0),hp:f.website.value}});
+  btn.disabled=false;
+  if(!r){err.textContent=TL("e_net");return}
+  if(!r.ok){err.textContent=TL("e_"+(r.data&&r.data.error))||TL("e_net");return}
+  if(name)store("lumina-name",name);
+  TS.comments.push(r.data.comment);renderTalk();toast(TL("posted"));
+  const el=document.querySelector(`[data-cid="${r.data.comment.id}"]`);if(el)el.scrollIntoView({block:"nearest",behavior:reduced?"auto":"smooth"});
+});
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-talk]");if(!b)return;const a=b.dataset.talk;
+  if(a==="forget"){store("lumina-owner","");try{localStorage.removeItem("lumina-owner")}catch(_){}talkOwner();return}
+  if(a==="open"){const t=$("talk");if(t){t.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});setTimeout(()=>{const x=t.querySelector("textarea");if(x)x.focus({preventScroll:true})},reduced?0:450)}return}
+  if(a==="cancel"){b.closest(".tform").remove();return}
+  if(a==="reply"){const li=b.closest(".tc");document.querySelectorAll(".tc .tform").forEach(x=>x.remove());const host=li.querySelector(":scope>div");host.insertAdjacentHTML("beforeend",tform(b.dataset.to));host.querySelector(".tform textarea").focus();return}
+  if(a==="like"){
+    if(!TS)return;const was=TS.liked;TS.liked=!was;TS.likes+=was?-1:1;talkRow();if(!was&&!reduced){b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop")}
+    const r=await talkFetch(`/v1/s/${encodeURIComponent(TS.id)}/like`,{method:"POST",body:{r:readerId(),on:!was}});
+    if(r&&r.ok){TS.likes=r.data.likes;TS.liked=r.data.liked}else{TS.liked=was;TS.likes+=was?1:-1;toast(TL("e_net"))}
+    talkRow();return}
+  if(a==="hide"||a==="show"||a==="del"){
+    if(a==="del"&&!b.dataset.sure){b.dataset.sure="1";b.textContent=TL("delq");setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent=TL("del")}},4000);return}
+    const id=Number(b.dataset.id),r=await talkFetch(`/v1/owner/${a==="del"?"delete":a}`,{method:"POST",body:{id}});
+    if(!r||!r.ok){toast(r&&r.status===401?"Owner key doesn't match":TL("e_net"));return}
+    if(TS){if(a==="del")TS.comments=TS.comments.filter(c=>c.id!==id&&c.parent!==id);else TS.comments.forEach(c=>{if(c.id===id)c.hidden=a==="hide"?1:0});renderTalk()}
+    if($("towner"))talkOwner();
+    return}
+});
 
 const aVar=i=>`--a:var(--${HEX[i.area]?i.area:"other"})`;
 const kick=i=>`<span class="kicker">${icon(i.area,13)}${esc(AREAS[i.area]||"News")}</span>`;
@@ -959,6 +1127,7 @@ ${fitSection(i)}
 </div>
 <aside class="facts"><h3>Key facts</h3><dl>${specs.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>${url?`<a class="btn" href="${esc(url)}" rel="noopener" target="_blank">Read the source <span aria-hidden="true">→</span></a>`:""}</aside>
 </div>
+<section class="talk" id="talk" data-id="${esc(i.id)}" hidden aria-labelledby="talkh"></section>
 ${related.length?`<div class="sec"><div><h2>More in ${esc(AREAS[i.area]||"this section")}</h2></div></div><div class="grid">${related.map(card).join("")}</div>`:""}
 </div>`;
 }
@@ -978,12 +1147,13 @@ function route(){
   if(h.startsWith("s/")){html=article(decodeURIComponent(h.slice(2)));cur="story";}
   else if(h.startsWith("c/")){cur=h.slice(2);html=section(cur);}
   else if(h==="briefings"){cur="briefings";html=briefings();}
+  else if(h==="talk"){cur="talk";html=`<div class="towner" id="towner"></div>`;}
   else html=front();
   $("nav").innerHTML=NAV.map(([k,l])=>`<a href="#/${k?(k==="briefings"?k:"c/"+k):""}"${k===cur?' aria-current="page"':""}>${esc(l)}</a>`).join("");
   const v=$("view");v.innerHTML=html;
   const t=cur==="story"&&D.items.find(x=>x.id===decodeURIComponent(h.slice(2)));
   document.title=t?`${t.title} · Lumina AI News`:cur==="story"?"Story not found · Lumina AI News":cur?`${(NAV.find(x=>x[0]===cur)||[0,"All stories"])[1]} · Lumina AI News`:"Lumina AI News";
-  bindLatest();countUp(v);
+  bindLatest();countUp(v);if(cur==="story")talkStory(decodeURIComponent(h.slice(2)));else if(cur==="talk")talkOwner();
   v.querySelectorAll(".metro .st").forEach(g=>{g.addEventListener("click",()=>pickStop(g));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pickStop(g)}})});
   v.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>{F.type=b.dataset.type||null;const y=scrollY;route();scrollTo(0,y)}));
   v.querySelectorAll("[data-ctl]").forEach(b=>b.addEventListener("click",()=>{setHW(b.dataset.ctl,Number(b.dataset.v));const y=scrollY;route();scrollTo(0,y)}));
