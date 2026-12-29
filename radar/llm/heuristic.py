@@ -40,8 +40,14 @@ class HeuristicSummarizer:
         if local:
             trend += f" Runs on your GPU: {', '.join(local)}."
         focus_items = [i.title for i in ranked if i.area in self.focus_areas][:3]
+        named = (
+            ranked[:3]
+            + [i for i in items if i.pc in ("yes", "tight")][:3]
+            + [i for i in ranked if i.area in self.focus_areas][:3]
+        )
         return {
             "lead": lead,
             "trend": trend,
             "focus": (f"Worth a look: {', '.join(focus_items)}." if focus_items else ""),
+            "ids": list(dict.fromkeys(i.id for i in named)),
         }

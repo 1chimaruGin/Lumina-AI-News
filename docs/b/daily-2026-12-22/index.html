@@ -42,23 +42,31 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">All briefings →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-22">All briefings →</a></div>
 <h1>Daily AI briefing: Dec 22</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
 <p><b>The US House passed the AI chip export control package 331 to 0, sending it to President Trump to sign, and China said it will respond.</b></p>
 <p>Much of the robotics work tries to get more out of pretrained robot policies through faster inference, better replanning and adaptation without fine-tuning, rather than building new ones from scratch. Separately, coding agents are drawing security concerns: a poisoned PyMilvus release tried to steal agent tool tokens, and a red team reports that most of its simulated attacks got past Anthropic&#x27;s blocking checks.</p>
 <p><b>For VLM, VLA and world models.</b> DexWLA is the main one to read: a robot hand model pre-trained on about 32k hours of first-person human video, with a reported 65% zero-shot success on 10 real tasks at 25 Hz. Also look at PipeKV and OneFlow for lower policy delay, RAP and When World Models Stall for more reliable world-model planning, and Hy World 3 for editable 3D scenes for simulation.</p>
-<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">Read on Lumina AI News</a></div>
+<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-dexwla-d6e2fd40/">DexWLA</a><span class="s">arXiv paper</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/paper-2612-37079-26f52d6a/">OneFlow</a><span class="s">Hugging Face Papers · <a href="https://huggingface.co/papers/2612.37079" rel="noopener">Original source ↗</a></span></li></ol>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-22">Read more →</a></div>
 </main>
 <script>
-(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/briefings", "lang": "en"};
+(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-22", "lang": "en"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>

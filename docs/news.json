@@ -342,7 +342,33 @@
     "focus": "နှိုင်းယှဉ်မှုမှာ အနာဂတ် video ကို ခန့်မှန်းဖို့ သင်ယူခြင်းက ကွာခြားမှုကို ဖြစ်စေခဲ့ပြီး HWM-0 နဲ့ OpenHumaniom-base တို့ဟာ ကိုယ့် robot ပေါ်မှာ tune လုပ်နိုင်တဲ့ ဒီအမျိုးအစား open base တွေဖြစ်ပေမယ့် နှစ်ခုလုံးမှာ သီးခြားလွတ်လပ်တဲ့ စမ်းသပ်ရလဒ် မရှိသေးပါဘူး။ တကယ့် robot အထောက်အထားအတွက် Compass 1 (navigation မှာ 79.4%၊ weights ထုတ်ပြန်ပြီး)၊ MoRA-World (၎င်းရဲ့ data နဲ့ train ပြီးနောက် ပျမ်းမျှအောင်မြင်မှု 18% ကနေ 66% အထိ တက်) နဲ့ WEDex (အကောင်းဆုံး frontier model တောင် လက်ငါးချောင်းပါ လက်တွေနဲ့ 45.2% ပဲ ရောက်) ကို ကြည့်ပါ။",
     "src": "5e435416ce6d",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "curated:hwm-0-base-checkpoint",
+     "title": "HWM-0 base checkpoint",
+     "url": "",
+     "src": "Hugging Face model card and arXiv paper"
+    },
+    {
+     "id": "curated:openhumaniom-base",
+     "title": "OpenHumaniom-base",
+     "url": "",
+     "src": "Hugging Face model card"
+    },
+    {
+     "id": "curated:compass-1-weights",
+     "title": "Compass 1 weights",
+     "url": "",
+     "src": "OpenDriveLab's GitHub and Hugging Face pages, and the paper"
+    },
+    {
+     "id": "curated:wedex",
+     "title": "WEDex",
+     "url": "",
+     "src": "arXiv paper and Hugging Face daily papers"
+    }
+   ]
   },
   {
    "type": "weekly",
@@ -358,7 +384,21 @@
     "focus": "robot policy လုပ်ငန်းအများစုဟာ PipeKV၊ OneFlow၊ PlanSpan နဲ့ COMET တို့မှာလို delay ကို လျှော့ချဖို့ ဒါမှမဟုတ် ပြန် train စရာ အနည်းငယ်သာလိုဘဲ သို့မဟုတ် လုံးဝမလိုဘဲ pretrained model တွေကို လိုက်လျောညီထွေဖြစ်အောင် လုပ်ဖို့ ရည်ရွယ်ပြီး RAP နဲ့ ရပ်တန့်နေတဲ့ planning ဆိုင်ရာ သုတေသနလို world model စာတမ်းတွေက အစီအစဉ်တစ်ခုကို ဘယ်အချိန်မှာ ရပ်ရမလဲ၊ ပြောင်းရမလဲဆိုတာ လေ့လာပါတယ်။ humanoid 400 ခန့်ပါတဲ့ Figure ရဲ့ loop က fleet တစ်ခုလုံးအတွက် policy update တွေ ဖြည့်ပေးနေတာ၊ DexWLA က တကယ့်လုပ်ငန်း 10 ခုမှာ 65% zero-shot အောင်မြင်မှုရှိကြောင်း ဖော်ပြထားတာနဲ့ တည်းဖြတ်နိုင်တဲ့ 3D simulation scene တွေအတွက် Tencent ရဲ့ Hy World 3 တို့ကိုလည်း ကြည့်သင့်ပါတယ်။",
     "src": "1d1d5e29c8ec",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "paper:2612.37079",
+     "title": "OneFlow",
+     "url": "https://huggingface.co/papers/2612.37079",
+     "src": "Hugging Face Papers"
+    },
+    {
+     "id": "curated:dexwla",
+     "title": "DexWLA",
+     "url": "",
+     "src": "arXiv paper"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -374,7 +414,39 @@
     "focus": "world model တွေကို robot ထိန်းချုပ်ဖို့ ပိုမိုတိုက်ရိုက် အသုံးပြုလာကြပါတယ်- TouchWAM က အထိအတွေ့ ခန့်မှန်းမှုကို ထည့်ပေးပြီး (simulation လက်လုပ်ငန်းတွေမှာ 69% ခန့်၊ အထိအတွေ့မပါရင် 64%) Coding-WAM က ၎င်းရဲ့ အစီအစဉ်ကို scene ရဲ့ simulation မိတ္တူထဲမှာ အရင်စမ်းသပ်ပေမယ့် နှစ်ခုလုံးအတွက် ထုတ်ပြန်ထားတဲ့ weights တွေက simulation အတွက်ပါ။ ContrastFlow က training အသစ် မလိုဘဲ တကယ့် cable တပ်ဆင်တဲ့ လုပ်ငန်းမှာ pi-0.5 ကို 25% ကနေ 75% အထိ မြှင့်တင်ပေးခဲ့ပြီး C-RADIOv5 ကတော့ VLM ရဲ့ မျက်လုံးအဖြစ် သုံးနိုင်တဲ့ open vision model အသစ်တွေကို ပေးပါတယ်။",
     "src": "50daba10da07",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "curated:seven-ai-researchers-give-sworn-statements-on-safety",
+     "title": "Seven AI researchers give sworn statements on safety",
+     "url": "",
+     "src": "Reuters, via Yahoo News and The Express Tribune"
+    },
+    {
+     "id": "curated:touchwam-weights-for-26-robot-hand-tasks",
+     "title": "TouchWAM weights for 26 robot hand tasks",
+     "url": "",
+     "src": "Hugging Face model card and the TouchWAM paper on arXiv"
+    },
+    {
+     "id": "curated:coding-wam",
+     "title": "Coding-WAM",
+     "url": "",
+     "src": "Research paper and Hugging Face model card"
+    },
+    {
+     "id": "curated:contrastflow",
+     "title": "ContrastFlow",
+     "url": "",
+     "src": "Research paper and Hugging Face model card"
+    },
+    {
+     "id": "curated:c-radiov5",
+     "title": "C-RADIOv5",
+     "url": "",
+     "src": "Hugging Face model card"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -390,7 +462,27 @@
     "focus": "SlotWorld က ထင်ရှားပါတယ်- အဲဒီအထဲမှာ 29 စက္ကန့်ကြာ train ထားတဲ့ air hockey policy က တကယ့် robot လက်တွေပေါ်မှာ ဂိမ်း 20 မှာ 18 ပွဲ အနိုင်ရခဲ့ပေမယ့် ဒါဟာ တစ်ခုတည်းသော တကယ့် robot ထိန်းချုပ်မှု စမ်းသပ်ချက်ပါ။ တကယ့် robot ကြိုးပမ်းမှု 534 ကြိမ်ရဲ့ 63% ကို ပြီးမြောက်ခဲ့ပေမယ့် robot setup အသစ်မှာ 23% ပဲရတဲ့ open VLA ငယ် DM1-Flash၊ MIRAI ရဲ့ open world action model နဲ့ video ဖွင့်နေစဉ် အနက်နဲ့ ကင်မရာတည်နေရာကို ခြေရာခံတဲ့ open VLM ဖြစ်တဲ့ Uspace တို့ကိုလည်း ကြည့်ပါ။",
     "src": "9983e45e16cd",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "curated:slotworld",
+     "title": "SlotWorld",
+     "url": "",
+     "src": "Research paper, project page and Hugging Face model card"
+    },
+    {
+     "id": "curated:dm1-flash",
+     "title": "DM1-Flash",
+     "url": "",
+     "src": "Hugging Face model cards"
+    },
+    {
+     "id": "curated:mirai-open-weights",
+     "title": "MIRAI open weights",
+     "url": "",
+     "src": "Hugging Face model card and project page"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -406,7 +498,33 @@
     "focus": "Litchi World က robotics နဲ့ အသက်ဆိုင်ဆုံး သတင်းပါ- simulation ထဲမှာပဲ train ထားတဲ့ skill တွေက တကယ့် robot ပေါ်မှာ အလုပ်လုပ်ခဲ့ပြီး ကုမ္ပဏီရဲ့ ကိုယ်ပိုင်ရေတွက်ချက်အရ သံပရာသီးလှည့်ခြင်း 30 မှာ 30 နဲ့ သခွားသီးအခွံနွှာခြင်း 20 မှာ 19 ရခဲ့ကာ code ကို အဆင့်လိုက် ထုတ်ပေးဖို့ ရှိပါတယ်။ ပုံ ဒါမှမဟုတ် video တစ်ခုအကြောင်း မေးခွန်းအများအပြားကို တစ်ခါဖတ်ရုံနဲ့ ဖြေဖို့ MOBIUS-1 (GPU ထဲ ကပ်ကပ်လေးပဲ ဆံ့)၊ သင့် GPU ထဲ ဆံ့တဲ့ open world model အဖြစ် Dota World Model v4 နဲ့ world model က robot ရဲ့ လှုပ်ရှားမှုတွေကို လုပ်ဆောင်ပေးတဲ့ Kairos 3.2 တို့ကိုလည်း ကြည့်ပါ။",
     "src": "43e1f94ce53f",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "feed:506c9be76b2e",
+     "title": "Model 7",
+     "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+     "src": "The Decoder"
+    },
+    {
+     "id": "curated:amazon-s-ergo-slips-in-an-outside-coding-test",
+     "title": "Amazon's Ergo slips in an outside coding test",
+     "url": "",
+     "src": "Surge AI's blog"
+    },
+    {
+     "id": "curated:litchi-world",
+     "title": "Litchi World",
+     "url": "",
+     "src": "LITCHI's press release on GlobeNewswire"
+    },
+    {
+     "id": "curated:mobius-1",
+     "title": "MOBIUS-1",
+     "url": "",
+     "src": "Hugging Face model card and New AI Models release log"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -422,7 +540,51 @@
     "focus": "သေးငယ်သော open robot model များသည် LIBERO simulation စမ်းသပ်မှုများတွင် ကောင်းစွာ စွမ်းဆောင်နိုင်ခဲ့ပြီး (Roll-JEPA 96.7%, Rehearse-4B 87%, Datum-4B 80.6%) Phai-E1 နှင့် XR-Harness နှစ်ခုစလုံးက reasoning model ကို လှုပ်ရှားမှုကို ကိုင်တွယ်သည့် သီးခြား VLA တစ်ခုနှင့် တွဲဖက်ထားသည်။ စက်ရုပ်အစစ်ဖြင့် သက်သေအထောက်အထား နည်းပါးနေဆဲဖြစ်ရာ Compass 1 သည် ဖန်တီးသူများ၏ လက်တွေ့ကမ္ဘာ navigation စမ်းသပ်မှုများတွင် အောင်မြင်မှု 79.4% ရရှိပြီး ယခု download ရယူနိုင်သော weights များဖြင့် ထင်ရှားနေကာ world action model တစ်ခုဖြစ်သည့် WAM-Policy ကမူ simulation တွင်သာ 85% ရရှိကြောင်း ဖော်ပြထားသည်။",
     "src": "7a2bd5b6e32e",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "curated:roll-jepa",
+     "title": "Roll-JEPA",
+     "url": "",
+     "src": "Research paper"
+    },
+    {
+     "id": "curated:rehearse-4b",
+     "title": "Rehearse-4B",
+     "url": "",
+     "src": "Hugging Face model card"
+    },
+    {
+     "id": "curated:datum-4b",
+     "title": "Datum-4B",
+     "url": "",
+     "src": "Research paper and Hugging Face model card"
+    },
+    {
+     "id": "curated:phai-e1",
+     "title": "Phai-E1",
+     "url": "",
+     "src": "Hugging Face model card and QbitAI"
+    },
+    {
+     "id": "curated:xr-harness",
+     "title": "XR-Harness",
+     "url": "",
+     "src": "X Square Robot's GitHub page, FreshWeights and AI-Bot daily news"
+    },
+    {
+     "id": "curated:compass-1-weights",
+     "title": "Compass 1 weights",
+     "url": "",
+     "src": "OpenDriveLab's GitHub and Hugging Face pages, and the paper"
+    },
+    {
+     "id": "curated:wam-policy",
+     "title": "WAM-Policy",
+     "url": "",
+     "src": "Hugging Face model card, project page and ITHome"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -438,7 +600,27 @@
     "focus": "အနာဂတ် video ကို ခန့်မှန်းရန် သင်ယူခြင်းက video အခြေခံ policy ကို အသာစီးရစေခဲ့ခြင်းဖြစ်ပြီး HWM-0 base နှင့် OpenHumaniom-base တို့သည် ထိုကဲ့သို့ model မျိုးကို သင့်ကိုယ်ပိုင်စက်ရုပ်ပေါ်တွင် tune လုပ်ရန် open ဖြစ်သော အစပြုအခြေခံများ ဖြစ်သည်၊ သို့သော် OpenHumaniom-base တွင် control test score မရှိသေးပါ။ WEDex က robot training မပါသော frontier model များ၏ ကန့်သတ်ချက်များကို ပြသထားသည်- အကောင်းဆုံး model သည် လက်ချောင်းငါးချောင်းပါ လက်နှစ်ဖက်ဖြင့် အောင်မြင်မှု 45.2% ရရှိခဲ့ပြီး depth နှင့်အတူ camera calibration ကို ဖယ်ရှားလိုက်ခြင်းက ရလဒ်များကို ထိခိုက်စေခဲ့သော်လည်း depth တစ်ခုတည်းကို ဖယ်ရှားခြင်းက မထိခိုက်စေခဲ့ပါ။",
     "src": "2ceb5ffe852f",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "curated:hwm-0-base-checkpoint",
+     "title": "HWM-0 base checkpoint",
+     "url": "",
+     "src": "Hugging Face model card and arXiv paper"
+    },
+    {
+     "id": "curated:openhumaniom-base",
+     "title": "OpenHumaniom-base",
+     "url": "",
+     "src": "Hugging Face model card"
+    },
+    {
+     "id": "curated:wedex",
+     "title": "WEDex",
+     "url": "",
+     "src": "arXiv paper and Hugging Face daily papers"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -454,7 +636,27 @@
     "focus": "JevBot (စက်ရုပ်အစစ် စမ်းသပ်မှု 120 တွင် 100) နှင့် AuroRUA-27B နှစ်ခုစလုံးသည် စက်ရုပ်အစစ်၏ training data မပါဘဲ စက်ရုပ်အစစ်များပေါ်တွင် အလုပ်လုပ်နိုင်ခဲ့ပြီး AuroRUA သည် open model ဖြစ်သော်လည်း GPU ပေါ်တွင် ကပ်ကပ်လေးသာ ဆံ့သည်။ world model များတွင် EgoUniVerse က ပထမလူရှုထောင့် video၊ camera လမ်းကြောင်းနှင့် ခန္ဓာကိုယ်လှုပ်ရှားမှုတို့ကို တစ်ပြိုင်နက် generate လုပ်ပေးပြီး စာတမ်းအများအပြားက စက်ရုပ်တစ်ခု ခန့်မှန်းချက်ကို မည်သည့်အချိန်တွင် ယုံကြည်နိုင်သည်ကို လေ့လာထားရာ fine-tuning က model ကို ပြင်ပအားများ မထောက်လှမ်းနိုင်တော့အောင် ဖြစ်စေနိုင်ကြောင်း ပြသသည့် စာတမ်းတစ်ခုလည်း ပါဝင်သည်။",
     "src": "a24d6afebf46",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "feed:afb5de3acfc7",
+     "title": "Sam Altman proposes a new federal AI agency",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "src": "TechCrunch"
+    },
+    {
+     "id": "curated:aurorua-27b",
+     "title": "AuroRUA-27B",
+     "url": "",
+     "src": "arXiv paper and Hugging Face model card"
+    },
+    {
+     "id": "curated:egouniverse",
+     "title": "EgoUniVerse",
+     "url": "",
+     "src": "Hugging Face daily papers and AI Weekly"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -470,7 +672,15 @@
     "focus": "Datum နှင့် AuroRUA နှစ်ခုစလုံးသည် open vision-language model များကို စက်ရုပ်များ ထိန်းချုပ်နိုင်ရန် train လုပ်ထားပြီး အသီးသီး script ဖြင့်ရေးထားသော simulator သရုပ်ပြမှုများနှင့် reflection ဖြင့် လမ်းညွှန်သော self-training ကို အသုံးပြုကြကာ The Loop ကမူ လက်ရှိအလုပ်လုပ်နေသော စက်ရုပ်အုပ်စုမှ policy update များကို ပြသထားသည်။ world model များအတွက် Mira-Action က စက်ရုပ်လှုပ်ရှားမှုကို video diffusion model များက input အဖြစ် ယူနိုင်သော သို့မဟုတ် ခန့်မှန်းနိုင်သော pixel နှင့် ကိုက်ညီသည့် map များအဖြစ် ပြောင်းလဲပေးပြီး WorldFlow က video ကို render မလုပ်မီ မြင်ကွင်းအကြောင်းအရာကို V-JEPA ၏ representation space တွင် generate လုပ်သည်။",
     "src": "2ec743292e42",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "paper:2612.36781",
+     "title": "Mira-Action",
+     "url": "https://huggingface.co/papers/2612.36781",
+     "src": "Hugging Face Papers"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -486,7 +696,21 @@
     "focus": "DexWLA သည် အဓိကဖတ်ရမည့်အရာ ဖြစ်သည်- ပထမလူရှုထောင့်မှ လူသား video နာရီ 32k ခန့်ဖြင့် pre-train လုပ်ထားသော robot လက် model ဖြစ်ပြီး တကယ့် task 10 ခုတွင် 25 Hz ဖြင့် zero-shot အောင်မြင်မှု 65% ရရှိကြောင်း ဖော်ပြထားသည်။ ထို့ပြင် policy delay လျှော့ချရန်အတွက် PipeKV နှင့် OneFlow ကို၊ ပိုမိုယုံကြည်စိတ်ချရသော world-model planning အတွက် RAP နှင့် When World Models Stall ကို၊ simulation အတွက် တည်းဖြတ်နိုင်သော 3D မြင်ကွင်းများအတွက် Hy World 3 ကိုလည်း ကြည့်ပါ။",
     "src": "0ff6f6d8c49d",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": [
+    {
+     "id": "curated:dexwla",
+     "title": "DexWLA",
+     "url": "",
+     "src": "arXiv paper"
+    },
+    {
+     "id": "paper:2612.37079",
+     "title": "OneFlow",
+     "url": "https://huggingface.co/papers/2612.37079",
+     "src": "Hugging Face Papers"
+    }
+   ]
   },
   {
    "type": "daily",
@@ -502,7 +726,8 @@
     "focus": "Robotics သတင်းနှစ်ခုတွင် agent များက code ကို ရေးသားပြင်ဆင်ကြသည်။ ၎င်းတို့မှာ VLM ကို frozen အဖြစ်ထားသည့် Huawei Noah ၏ BEHAVIOR Challenge အနိုင်ရ entry နှင့် humanoid လှုပ်ရှားမှုများကို physical verifier ဖြင့် စစ်ဆေးသည့် SIMON တို့ ဖြစ်သည်။ ထို့အပြင် ပိုမိုချောမွေ့သော robot လှုပ်ရှားမှုအတွက် AsyncRUA၊ low-bit VLA policy များ မည်သည့်နေရာတွင် မအောင်မြင်သည်ကို လေ့လာချက်၊ အန္တရာယ်ရှိသော ယာဉ်သွားလာမှု အခြေအနေများနှင့် ဆက်သွယ်မှုနည်းသော multi-agent ပူးပေါင်းဆောင်ရွက်မှုဆိုင်ရာ world-model paper နှစ်စောင်တို့လည်း သက်ဆိုင်ပါသည်။",
     "src": "d41a54de5985",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": []
   },
   {
    "type": "daily",
@@ -518,7 +743,8 @@
     "focus": "",
     "src": "5ab9fa34d62f",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": []
   },
   {
    "type": "daily",
@@ -534,7 +760,8 @@
     "focus": "Innata-0-Hand (3B) သည် video မှ လက်၏ pose နှင့် camera တည်နေရာကို ပြန်လည်ဖော်ထုတ်ပြီး၊ Delta3R သည် ကန့်သတ်ထားသော memory ဖြင့် streaming 3D reconstruction ကို လုပ်ဆောင်သည်။ နှစ်ခုစလုံးသည် robot learning နှင့် spatial modeling အတွက် အသုံးဝင်နိုင်ပါသည်။ Muse Glimmer 1.5 သည် local တွင် run ရန် ဒီဇိုင်းထုတ်ထားသည့် image နှင့် video input ပါသော 30B model ဖြစ်သော်လည်း GPU ထဲ ဝင်ဆံ့ရန် ကျပ်တည်းပါသည်။ VLA သို့မဟုတ် world model ထုတ်ပြန်မှု သတင်း မပါဝင်ပါ။",
     "src": "fbf0d440e7cb",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": []
   },
   {
    "type": "daily",
@@ -550,7 +777,8 @@
     "focus": "WorldAtlas က video၊ 3D၊ 4D နှင့် interactive world model များကို တူညီသော စမ်းသပ်မှု setup တစ်ခုအောက်တွင် နှိုင်းယှဉ်ပြီး၊ ARC-AGI-3D က agent များသည် simulated 3D scene များတွင် abstract ပန်းတိုင်များကို အဖြေရှာ၍ အကောင်အထည်ဖော်နိုင်ခြင်း ရှိ၊ မရှိ စမ်းသပ်သည်။ VLM လုပ်ငန်းအတွက် vLLM ရှိ Molmo 3 segmentation နှင့် text-free pointing အပြင် ပုံများကို လက်ခံနိုင်သော Mistral 5 Nano preview ကို ကြည့်ပါ။ VLA model များအကြောင်း တိုက်ရိုက်ဖော်ပြသည့် သတင်း မပါဝင်ပါ။",
     "src": "688061fce51d",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": []
   },
   {
    "type": "daily",
@@ -566,7 +794,8 @@
     "focus": "AuraWorld နှင့် JiT-World နှစ်ခုစလုံးသည် world များ တည်ဆောက်ရန် coding agent များကို video model များနှင့် တွဲဖက်ထားပြီး၊ OpenMOSS ကမူ post-training တစ်ခုတည်းဖြင့် video model များကို task အသစ်များသို့ ကူးပြောင်းအသုံးချနိုင်သည့် visual reasoning မပေးနိုင်ကြောင်း တွေ့ရှိသည်။ ထို့အပြင် frozen image encoder များကို panorama များနှင့် လိုက်လျောညီထွေဖြစ်စေရန် 360°-JEPA၊ လူများအပေါ် ထိခိုက်နစ်နာမှုကို စမ်းသပ်ရန် Embodied-SafeWorld နှင့် ပုံများကို crop လုပ်၍ ပြန်ကြည့်ခြင်းမှ ရရှိသော အကျိုးကျေးဇူးသည် အဓိကအားဖြင့် resolution ကြောင့်ဖြစ်ကြောင်း တွေ့ရှိသည့် လေ့လာချက်တို့လည်း သက်ဆိုင်ပါသည်။",
     "src": "d248ad40f447",
     "by": "claude-sonnet-5-6"
-   }
+   },
+   "refs": []
   }
  ],
  "items": [

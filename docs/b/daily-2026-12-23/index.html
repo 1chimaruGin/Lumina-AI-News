@@ -42,23 +42,31 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">All briefings →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-23">All briefings →</a></div>
 <h1>Daily AI briefing: Dec 23</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
 <p><b>Figure AI showed about 400 Figure 03 humanoids washing dishes all day in one facility, sharing successes and failures every five minutes so its models can be fine-tuned and sent back to the whole fleet.</b></p>
 <p>Agents were the most common thread, with new benchmarks that test them on real expert work such as rebuilding GUI apps, analog chip layout, quantum labs and scientific discovery, plus a Google DeepMind guard that blocks risky actions before they run. Open-weight releases also leaned toward agent work, including INTELLECT-4, Mistral 5 Flash Preview and SmolSwarm-9B.</p>
 <p><b>For VLM, VLA and world models.</b> Datum and AuroRUA both train open vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while The Loop shows policy updates from a live fleet. For world models, Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict, and WorldFlow generates scene content in V-JEPA&#x27;s representation space before rendering video.</p>
-<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">Read on Lumina AI News</a></div>
+<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/paper-2612-36781-cfb2f54d/">Mira-Action</a><span class="s">Hugging Face Papers · <a href="https://huggingface.co/papers/2612.36781" rel="noopener">Original source ↗</a></span></li></ol>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-23">Read more →</a></div>
 </main>
 <script>
-(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/briefings", "lang": "en"};
+(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-23", "lang": "en"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>

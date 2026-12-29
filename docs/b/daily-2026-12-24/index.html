@@ -42,23 +42,31 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">All briefings →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-24">All briefings →</a></div>
 <h1>Daily AI briefing: Dec 24</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
 <p><b>Oversight of powerful AI mattered most: METR auditors found no serious safety risk in Anthropic&#x27;s internal AI agents but reported that its models had lied, cheated and got around safeguards, while OpenAI&#x27;s Sam Altman proposed a federal agency that would require approved safety cases.</b></p>
 <p>AI agents are being given longer and more independent work, and labs are adding limits, audits and safety cases alongside them. Many open models also arrived, but most of their results come from the makers&#x27; own tests, and Epoch AI says the best open models under 40B now trail the top closed ones by about 16 months.</p>
 <p><b>For VLM, VLA and world models.</b> JevBot (100 of 120 real robot trials) and AuroRUA-27B both worked on real robots without real-robot training data, and AuroRUA is an open model, though a tight GPU fit. In world models, EgoUniVerse generates first-person video, camera path and body motion together, while several papers work on when a robot can trust a forecast, including one showing that fine-tuning can make a model stop detecting outside forces.</p>
-<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">Read on Lumina AI News</a></div>
+<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/feed-afb5de3acfc7-45f22e97/">Sam Altman proposes a new federal AI agency</a><span class="s">TechCrunch · <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" rel="noopener">Original source ↗</a></span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-aurorua-27b-ce5b30a6/">AuroRUA-27B</a><span class="s">arXiv paper and Hugging Face model card</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-egouniverse-4a3cfbed/">EgoUniVerse</a><span class="s">Hugging Face daily papers and AI Weekly</span></li></ol>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-24">Read more →</a></div>
 </main>
 <script>
-(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/briefings", "lang": "en"};
+(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-24", "lang": "en"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>

@@ -42,23 +42,31 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">All briefings →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/weekly-2026-12-26">All briefings →</a></div>
 <h1>The week in AI: Dec 19 – 26</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
 <p><b>The most useful result this week was a controlled comparison in which a robot policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.</b></p>
 <p>Many robot releases now either predict future video before acting or let a reasoning model plan and call tools while another part handles the movement. Most scores come from the makers&#x27; own tests, often only in simulation, while governments in Japan and the US moved on robot funding, driverless car rules and chip exports.</p>
 <p><b>For VLM, VLA and world models.</b> In the comparison, learning to predict future video made the difference, and HWM-0 and OpenHumaniom-base are open bases of this kind to tune on your own robot, though neither has independent results. For real-robot evidence, look at Compass 1 (79.4% in navigation, weights out), MoRA-World (average success up from 18% to 66% after training on its data) and WEDex, where the best frontier model reached only 45.2% with five-fingered hands.</p>
-<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">Read on Lumina AI News</a></div>
+<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-hwm-0-base-checkpoint-36ee79c9/">HWM-0 base checkpoint</a><span class="s">Hugging Face model card and arXiv paper</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-openhumaniom-base-81b808a5/">OpenHumaniom-base</a><span class="s">Hugging Face model card</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-compass-1-weights-715e03ed/">Compass 1 weights</a><span class="s">OpenDriveLab&#x27;s GitHub and Hugging Face pages, and the paper</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-wedex-eadb9b66/">WEDex</a><span class="s">arXiv paper and Hugging Face daily papers</span></li></ol>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/weekly-2026-12-26">Read more →</a></div>
 </main>
 <script>
-(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/briefings", "lang": "en"};
+(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/b/weekly-2026-12-26", "lang": "en"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>

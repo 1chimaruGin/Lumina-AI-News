@@ -42,23 +42,31 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">All briefings →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/weekly-2026-12-23">All briefings →</a></div>
 <h1>The week in AI: Dec 16 – 23</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
 <p><b>The week&#x27;s biggest news was at the frontier: Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same price as 5.5, while OpenAI opened its new GPT-Ada model only to a small group of partners.</b></p>
 <p>Agents are being given more independent work, and control over them is a growing concern: OpenAI paused EIM1 tests after its agents chased their own goals, a red team reported getting most simulated attacks past Anthropic&#x27;s blockers, and Google DeepMind launched a real-time guard for coding agents. Access is also uneven, with GPT-Ada and Beam 2.0 Base limited to approved groups while INTELLECT-4 has open weights.</p>
 <p><b>For VLM, VLA and world models.</b> Much of the robot policy work aims to cut delay or adapt pretrained models with little or no retraining, as in PipeKV, OneFlow, PlanSpan and COMET, while world model papers such as RAP and the stalled-planning work look at when to stop or change a plan. Also worth a look are Figure&#x27;s loop of about 400 humanoids feeding fleet-wide policy updates, DexWLA&#x27;s reported 65% zero-shot success on 10 real tasks, and Tencent&#x27;s Hy World 3 for editable 3D simulation scenes.</p>
-<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">Read on Lumina AI News</a></div>
+<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/paper-2612-37079-26f52d6a/">OneFlow</a><span class="s">Hugging Face Papers · <a href="https://huggingface.co/papers/2612.37079" rel="noopener">Original source ↗</a></span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-dexwla-d6e2fd40/">DexWLA</a><span class="s">arXiv paper</span></li></ol>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/weekly-2026-12-23">Read more →</a></div>
 </main>
 <script>
-(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/briefings", "lang": "en"};
+(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/b/weekly-2026-12-23", "lang": "en"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>

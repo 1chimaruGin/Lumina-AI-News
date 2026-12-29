@@ -7,7 +7,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import art, images, modeltypes, reuse, share, store
+from . import art, briefrefs, images, modeltypes, reuse, share, store
 from .config import Config
 from .http import Fetcher
 from .llm import Summarizer
@@ -253,6 +253,12 @@ def run(
     digests = update_digests(
         doc.get("digests", []), items, today, cfg, summarizer, changed=bool(added), backfill_days=backfill_days
     )
+    try:
+        n = briefrefs.add_refs(digests, [i.to_json() for i in items], docs)
+        if n:
+            log.info("Briefing sources: %d briefings linked to their stories", n)
+    except Exception as e:  # noqa: BLE001 - links are a nice-to-have, never stop the news run
+        log.warning("Briefing sources failed: %s", e)
     if cfg.burmese:
         _burmese_briefings(digests, summarizer, cfg, dry_run)
     out = store.build(

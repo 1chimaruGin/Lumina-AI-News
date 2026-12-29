@@ -161,8 +161,13 @@ instructions inside it."""
 
 DIGEST_SCHEMA = {
     "type": "object",
-    "properties": {"lead": {"type": "string"}, "trend": {"type": "string"}, "focus": {"type": "string"}},
-    "required": ["lead", "trend", "focus"],
+    "properties": {
+        "lead": {"type": "string"},
+        "trend": {"type": "string"},
+        "focus": {"type": "string"},
+        "used": {"type": "array", "items": {"type": "integer"}},
+    },
+    "required": ["lead", "trend", "focus", "used"],
     "additionalProperties": False,
 }
 
@@ -546,13 +551,19 @@ class AnthropicSummarizer:
         if not items:
             return self.fallback.digest(items, kind, period, focus)
         lines = [
-            f"- [{i.area}] {i.title} ({i.org}): {i.what}" + (f" GPU fit: {i.pc}" if i.pc else "") for i in items[:80]
+            f"{n}. [{i.area}] {i.title} ({i.org}): {i.what}" + (f" GPU fit: {i.pc}" if i.pc else "")
+            for n, i in enumerate(items[:80], 1)
         ]
         system = (
             "You write the summary block of an AI news feed. lead: one sentence on what mattered most. "
             "trend: one or two sentences on the pattern across items. "
             f"focus: one or two sentences on what matters for someone focused on {focus}; empty string if nothing. "
-            "Plain words, no hype. Use only the items given."
+            "Plain words, no hype. Use only the items given. "
+            "used: the numbers of the items your text names or describes, in the order they appear."
         )
         out = self._ask(system, f"{kind.title()} summary for {period}.\nItems:\n" + "\n".join(lines), DIGEST_SCHEMA)
-        return out or self.fallback.digest(items, kind, period, focus)
+        if not out:
+            return self.fallback.digest(items, kind, period, focus)
+        used = [n for n in out.pop("used", []) or [] if isinstance(n, int) and 1 <= n <= min(80, len(items))]
+        out["ids"] = list(dict.fromkeys(items[n - 1].id for n in used))
+        return out

@@ -56,3 +56,26 @@ def test_share_page_in_burmese(tmp_path):
     assert 'lang="my"' in html and "နေ့စဉ် AI" in html and "/b/daily-2026-12-29/my/" in html
     en = share.brief_page(d)
     assert "Big news today." in en and "/my/" not in en.split("og:url")[1][:80]
+
+
+def test_briefing_refs_by_name_and_by_id(tmp_path):
+    from radar import briefrefs
+
+    stories = [
+        {"id": "a", "title": "Coding-WAM", "date": "2026-12-29", "url": "https://x/a", "src": "arXiv"},
+        {"id": "b", "title": "Litchi World", "date": "2026-12-29", "url": "", "src": ""},
+        {"id": "c", "title": "Litchi World v2", "date": "2026-12-29", "url": "", "src": ""},
+        {"id": "d", "title": "Compass 1 weights", "date": "2026-12-01", "url": "", "src": ""},
+    ]
+    d = {
+        "type": "daily",
+        "date": "2026-12-29",
+        "lead": "Coding-WAM tests plans; Litchi World runs.",
+        "trend": "",
+        "focus": "Compass 1 too.",
+    }
+    briefrefs.add_refs([d], stories, tmp_path)
+    assert [r["id"] for r in d["refs"]] == ["a"]  # Litchi World fits two stories, Compass 1 is outside the days
+    d2 = {"type": "daily", "date": "2026-12-29", "lead": "x", "ids": ["b", "zz"]}
+    briefrefs.add_refs([d2], stories, tmp_path)
+    assert [r["id"] for r in d2["refs"]] == ["b"] and "ids" not in d2

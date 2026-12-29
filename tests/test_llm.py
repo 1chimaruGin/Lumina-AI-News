@@ -59,9 +59,10 @@ def test_bad_stop_reason_falls_back_to_rules():
 
 
 def test_digest_uses_schema_output():
-    msgs = FakeMessages([{"lead": "L", "trend": "T", "focus": "F"}])
+    msgs = FakeMessages([{"lead": "L", "trend": "T", "focus": "F", "used": [1, 1, 99]}])
     s = AnthropicSummarizer(client=client_with(msgs))
-    assert s.digest(items(), "daily", "Dec 23", "VLMs") == {"lead": "L", "trend": "T", "focus": "F"}
+    its = items()
+    assert s.digest(its, "daily", "Dec 23", "VLMs") == {"lead": "L", "trend": "T", "focus": "F", "ids": [its[0].id]}
 
 
 def test_make_summarizer_without_key_uses_rules(monkeypatch):

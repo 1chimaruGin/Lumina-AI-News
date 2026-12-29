@@ -113,7 +113,19 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}"""
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}"""
+MY_FONTS = (
+    '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600'
+    "&family=Noto+Serif+Myanmar:wght@600;700&family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@600;700"
+    '&display=swap">'
+)
 
 
 def _page(*, lang: str, title: str, desc: str, url: str, image: str, body: str, forward: str, item_id: str) -> str:
@@ -141,7 +153,7 @@ def _page(*, lang: str, title: str, desc: str, url: str, image: str, body: str, 
 <meta name="twitter:image" content="{_esc(image)}">
 <link rel="icon" href="{SITE_URL}assets/brand/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="{SITE_URL}assets/brand/apple-touch-icon.png">
-<style>{CSS}</style>
+{MY_FONTS if lang == "my" else ""}<style>{CSS}</style>
 </head>
 <body>
 <main>
@@ -151,7 +163,7 @@ def _page(*, lang: str, title: str, desc: str, url: str, image: str, body: str, 
 (function(){{var d={data};
 fetch("{SITE_URL}news.json",{{cache:"no-store"}}).then(function(r){{return r.json()}}).then(function(j){{
 var on=!d.id||(j.items||[]).some(function(i){{return i.id===d.id}});
-if(on){{if(d.id){{try{{localStorage.setItem("lumina-lang",d.lang)}}catch(e){{}}}}location.replace(d.to)}}
+if(on){{try{{localStorage.setItem("lumina-lang",d.lang)}}catch(e){{}}location.replace(d.to)}}
 }}).catch(function(){{}});}})();
 </script>
 </body>
@@ -220,8 +232,26 @@ def brief_page(
     when = d.get("period") or d.get("date", "")
     title = f"{kind}: {when}"
     url = f"{site}b/{brief_slug(d)}/" + ("my/" if my else "")
-    forward = site + "#/briefings"
+    forward = site + "#/b/" + _url_part(f"{d.get('type', 'brief')}-{d.get('date', '')}")
     src = my or d
+    refs = [x for x in d.get("refs") or [] if x.get("id")]
+    ref_html = ""
+    if refs:
+        rows = []
+        for x in refs:
+            here = site + story_path(x["id"])
+            orig = _safe_url(x.get("url", ""))
+            rows.append(
+                f'<li><a class="t" href="{_esc(here)}">{_esc(x.get("title"))}</a><span class="s">'
+                + (_esc(x.get("src")) if x.get("src") else "")
+                + (
+                    f'{" · " if x.get("src") else ""}<a href="{_esc(orig)}" rel="noopener">{_esc(t("Original source"))} ↗</a>'
+                    if orig
+                    else ""
+                )
+                + "</span></li>"
+            )
+        ref_html = f'<h2>{_esc(t("Stories in this briefing"))}</h2><ol class="refs">{"".join(rows)}</ol>'
     focus = src.get("focus") or (None if my else d.get("vlm"))
     body = "\n".join(
         b
@@ -232,7 +262,8 @@ def brief_page(
             f"<p><b>{_esc(src.get('lead'))}</b></p>",
             f"<p>{_esc(src.get('trend'))}</p>" if src.get("trend") else "",
             f"<p><b>{_esc(t(focus_label))}.</b> {_esc(focus)}</p>" if focus else "",
-            f'<div class="acts"><a class="btn" href="{_esc(forward)}">{_esc(t("Read on Lumina AI News"))}</a></div>',
+            ref_html,
+            f'<div class="acts"><a class="btn" href="{_esc(forward)}">{_esc(t("Read more"))} →</a></div>',
             f'<p class="note">{_esc(t("Translated into Burmese by Claude."))}</p>' if my else "",
         ]
         if b

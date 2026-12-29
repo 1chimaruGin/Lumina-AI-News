@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://1chimarugin.github.io/Lumina-AI-News/share/img/505d5825951b8e.jpg">
 <link rel="icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/apple-touch-icon.png">
-<style>:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0d0e11);--card:light-dark(#fff,#16181d);
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Serif+Myanmar:wght@600;700&family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@600;700&display=swap"><style>:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0d0e11);--card:light-dark(#fff,#16181d);
 --ink:light-dark(#16171a,#ecebe7);--mute:light-dark(#6c6e75,#8d8f96);--rule:light-dark(#e6e3dc,#25282f);
 --brand:light-dark(#8a5a17,#e3b566);--glass:light-dark(rgba(255,255,255,.62),rgba(22,24,29,.58))}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
@@ -42,7 +42,14 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
@@ -59,7 +66,7 @@ font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink
 (function(){var d={"id": "curated:deepseek-search-api-adds-image-search", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/s/curated%3Adeepseek-search-api-adds-image-search", "lang": "my"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>

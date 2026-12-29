@@ -42,23 +42,31 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">All briefings →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-29">All briefings →</a></div>
 <h1>Daily AI briefing: Dec 29</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
 <p><b>Seven AI researchers from OpenAI, Anthropic and Meta gave sworn statements, filed by four US states in a lawsuit seeking to stop more advanced models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, Meta declined to comment, and Reuters could not confirm them.</b></p>
 <p>Many open models arrived in sizes that can run on one graphics card, including shrunk versions of large video-and-sound models, though several speed and quality figures come from the makers&#x27; own tests. Security and trust problems also ran through the day, from malware stealing Claude Code and Cursor logins to an alleged AI-aided hack of Korean banks.</p>
 <p><b>For VLM, VLA and world models.</b> World models are being used more directly for robot control: TouchWAM adds touch prediction (about 69% on simulated hand tasks, 64% without touch), and Coding-WAM tests its plan in a simulated copy of the scene first, but the weights released for both are for simulation. ContrastFlow needs no new training and raised pi-0.5 from 25% to 75% on a real cable-fitting task, while C-RADIOv5 offers new open vision models that can serve as the eyes of a VLM.</p>
-<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">Read on Lumina AI News</a></div>
+<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-seven-ai-researchers-give-sworn-statements-on-safety-67c81327/">Seven AI researchers give sworn statements on safety</a><span class="s">Reuters, via Yahoo News and The Express Tribune</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-touchwam-weights-for-26-robot-hand-tasks-ac55a6f6/">TouchWAM weights for 26 robot hand tasks</a><span class="s">Hugging Face model card and the TouchWAM paper on arXiv</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-coding-wam-f432dfb5/">Coding-WAM</a><span class="s">Research paper and Hugging Face model card</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-contrastflow-d91520c3/">ContrastFlow</a><span class="s">Research paper and Hugging Face model card</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-c-radiov5-ac5d2675/">C-RADIOv5</a><span class="s">Hugging Face model card</span></li></ol>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-29">Read more →</a></div>
 </main>
 <script>
-(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/briefings", "lang": "en"};
+(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-29", "lang": "en"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>

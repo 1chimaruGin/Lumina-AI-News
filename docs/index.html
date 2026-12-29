@@ -18,7 +18,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Noto+Serif+Myanmar:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f6f6f3,#0b0d12);--bg2:light-dark(#efeee9,#0f1218);--card:light-dark(#ffffff,#141820);--card2:light-dark(#f3f3ef,#1a1f29);
@@ -30,8 +30,13 @@
 --serif:Fraunces,Georgia,"Times New Roman",serif;--sans:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;
 --r:18px;--pad:max(4vw,16px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-[lang=my]{font-family:"Noto Sans Myanmar","Myanmar Text","Padauk",sans-serif;line-height:1.75;letter-spacing:0}
-.hed [lang=my]{line-height:1.55;display:inline-block;padding-block:.08em}
+/* Burmese type: Noto Sans Myanmar for reading, Noto Serif Myanmar for headlines. Each is paired with its
+   own Latin Noto face first, so English names and numbers inside a Burmese line match its size and baseline. */
+:root{--my-sans:"Noto Sans","Noto Sans Myanmar","Myanmar Text","Myanmar Sangam MN",sans-serif;--my-serif:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar","Myanmar Text",serif}
+[lang=my]{font-family:var(--my-sans);line-height:1.8;letter-spacing:0!important;text-transform:none!important;font-synthesis:none;word-break:normal;overflow-wrap:break-word;text-wrap:pretty}
+.hed [lang=my],h1 [lang=my],h2 [lang=my],h3 [lang=my],h1[lang=my],h2[lang=my],h3[lang=my]{font-family:var(--my-serif);font-weight:700;line-height:1.6;letter-spacing:0}
+.hed [lang=my]{display:inline-block;padding-block:.1em;font-size:.86em}
+.hed[lang=my]{font-family:var(--my-serif);font-size:.86em;line-height:1.6}
 .ibtn.lang{font-weight:700}
 .mynote{font-size:13px;color:var(--mute,#888);margin:-4px 0 14px}
 *{box-sizing:border-box;min-width:0}
@@ -588,10 +593,35 @@ footer a{color:var(--ink)}
 
 /* Burmese interface */
 .bitem .hed [lang=my],.bcard .hed [lang=my]{font-size:.8em;font-weight:600;line-height:1.75}
+/* Burmese type scale: labels a touch larger than Latin caps, reading text roomier, no caps or tracking */
+.kicker [lang=my],.kicker[lang=my]{font-size:1.08em;font-weight:600}
+.dek [lang=my],.inshort [lang=my],.inshort ul[lang=my],.bitem p [lang=my],.bcard p [lang=my]{font-size:.97em;line-height:1.85}
+.inshort ul[lang=my] li{margin-bottom:.35em}
+.band h1 [lang=my]{font-size:.8em;line-height:1.5}
+.band p [lang=my]{line-height:1.8}
+.stat span [lang=my],.legend [lang=my],.mem-key [lang=my],.pcref [lang=my],.bnote [lang=my]{line-height:1.7}
+.mynote [lang=my]{line-height:1.7}
 .bnote{font-size:12.5px!important;color:var(--mute);margin-top:var(--s2)!important}
 .bcard .bnote{color:inherit;opacity:.75}
-[data-ui=my] .metro svg text{font-family:"Noto Sans Myanmar","Myanmar Text","Padauk",var(--sans)}
+[data-ui=my] .metro svg text{font-family:var(--my-sans)}
 [data-ui=my] .chip [lang=my],[data-ui=my] .share [lang=my],[data-ui=my] .nav [lang=my],[data-ui=my] .pill [lang=my],[data-ui=my] .seg [lang=my]{line-height:1.4;padding-top:2px}
+
+/* Full briefing, its stories and Read more */
+.rmore{display:inline-flex;align-items:center;gap:6px;height:var(--h-sm);padding:0 14px;margin:var(--s2) 0 0;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:600 13.5px var(--sans);text-decoration:none;white-space:nowrap}
+.rmore:hover{border-color:color-mix(in srgb,var(--ink) 28%,var(--rule))}
+.bcard .rmore{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:inherit}
+.bfull{max-width:760px;margin:var(--s4) 0 var(--s6)}
+.bfull h1.hed{font-size:clamp(28px,4.4vw,44px);line-height:1.15;margin:var(--s2) 0 var(--s4)}
+.bfull>p{font-size:17px;line-height:1.65}
+.bfull>p.hed{font-size:clamp(20px,2.4vw,26px);line-height:1.4}
+.bsrc{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--rule)}
+.bsrc h2{font:700 20px/1.3 var(--serif);margin:0 0 var(--s3)}
+.refs{margin:0;padding:0 0 0 var(--s5);display:grid;gap:var(--s3)}
+.refs li{padding-left:var(--s1)}
+.refs .rt{font-weight:650;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.45}
+.refs .rt:hover{text-decoration:underline}
+.refs .rs{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:13.5px;color:var(--mute);margin-top:2px}
+.refs .rs a{color:var(--brand);text-decoration:none;font-weight:600}
 </style>
 </head>
 <body>
@@ -816,8 +846,8 @@ async function storyPicture(o){
   const im=await loadImg(src);
   if(im){const h=1080,s=Math.max(W/im.width,h/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,(W-dw)/2,(h-dh)/2,dw,dh)}
   const fade=c.createLinearGradient(0,620,0,1180);fade.addColorStop(0,"rgba(11,13,18,0)");fade.addColorStop(1,"rgba(11,13,18,.96)");c.fillStyle=fade;c.fillRect(0,620,W,H-620);c.fillStyle="rgba(11,13,18,.96)";c.fillRect(0,1180,W,H-1180);
-  const my=/[\u1000-\u109f]/.test(title),fam=my?'"Noto Sans Myanmar","Myanmar Text","Padauk",sans-serif':'Fraunces,Georgia,serif',sans=my?fam:'Figtree,system-ui,sans-serif';
-  try{await document.fonts.load(`700 60px ${fam}`,title)}catch(e){}
+  const my=/[\u1000-\u109f]/.test(title),fam=my?'"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif':'Fraunces,Georgia,serif',sans=my?'"Noto Sans","Noto Sans Myanmar",sans-serif':'Figtree,system-ui,sans-serif';
+  try{await document.fonts.load(`700 60px ${fam}`,title);if(my)await document.fonts.load(`500 36px ${sans}`,points.join(" ")||title)}catch(e){}
   const x=84,maxW=W-168;let y=1010;
   const logo=await loadImg("assets/brand/logo-192.png");if(logo)c.drawImage(logo,x,y-44,56,56);c.fillStyle="#e3b566";c.font=`700 32px Figtree,system-ui,sans-serif`;c.fillText(o.kind==="brief"?"LUMINA AI NEWS · BRIEFING":"LUMINA AI NEWS",x+(logo?74:0),y);y+=40;
   c.fillStyle="#fff";const ts=my?60:72;c.font=`700 ${ts}px ${fam}`;
@@ -1081,7 +1111,7 @@ function front(){
 <div id="latest-body">${latestBlock()}</div>
 ${models.length?`<div class="sec"><div><h2>${UH("Will it run on your machine?")}</h2><p>${mine?UH("Checked against your {gpu} with {ram} GB of RAM.",{gpu:mine.name,ram:HW.ram_gb}):UH("Choose My machine at the top to check against your own GPU or Mac.")}</p></div><a class="more" href="#/c/local">${UH("All open models")} →</a></div><div class="models">${models.slice(0,4).map(mcard).join("")}</div>${fitLegend()}`:""}
 ${brief?`<div class="sec"><div><h2>${UH(brief.type==="weekly"?"The week in AI":"Today's briefing")}</h2><p>${esc(periodText(brief))}</p></div><a class="more" href="#/briefings">${UH("All briefings")} →</a></div>
-<div class="brief"><div class="bcard"><span class="kicker">${UH(brief.type==="weekly"?"Weekly briefing":"Daily briefing")}</span>${briefBody(brief,":")}${daily&&daily!==brief?`<p style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)"><b>${daily.date===D.today?UH("Today"):esc(short(daily.date))}:</b> ${EH((BR(daily)||daily).lead)}</p>`:""}</div><div class="bars"><h3>${UH("Stories by area this week")}</h3>${areaBars(week)}</div></div>`:""}
+<div class="brief"><div class="bcard"><span class="kicker">${UH(brief.type==="weekly"?"Weekly briefing":"Daily briefing")}</span>${briefBody(brief,":")}${readMore(brief)}${daily&&daily!==brief?`<p style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)"><b>${daily.date===D.today?UH("Today"):esc(short(daily.date))}:</b> ${EH((BR(daily)||daily).lead)}</p>`:""}</div><div class="bars"><h3>${UH("Stories by area this week")}</h3>${areaBars(week)}</div></div>`:""}
 <div class="sec"><div><h2>${UH("By section")}</h2></div></div>
 <div class="rails">${rail("Vision & robotics","vlm")}${rail("Research","research")}${rail("Agents & coding","agents")}${rail("Industry & policy","other")}</div>`;
 }
@@ -1111,10 +1141,28 @@ function briefBody(d,sep){
   const note=LANG==="my"&&!m?`<p class="bnote">${UH("Burmese for this briefing isn't ready yet, so it is shown in English.")}</p>`:m?`<p class="bnote">${UH("Translated into Burmese by Claude.")}</p>`:"";
   return `<p class="hed">${EH(x.lead)}</p>${x.trend?`<p>${sep==="."?`<b>${UH("Trend")}.</b> `:""}${EH(x.trend)}</p>`:""}${x.focus?`<p><b>${EH(lab)}${sep}</b> ${EH(x.focus)}</p>`:""}${note}`;
 }
+const bkey=d=>(d.type||"brief")+"-"+d.date;
+const readMore=d=>`<a class="rmore" href="#/b/${esc(bkey(d))}">${UH("Read more")} <span aria-hidden="true">→</span></a>`;
+/* The stories a briefing talks about: our own page and the original source for each */
+function refList(d){
+  const refs=Array.isArray(d.refs)?d.refs:[];
+  if(!refs.length)return `<p class="bnote">${UH("This briefing has no story links yet.")}</p>`;
+  return `<ol class="refs">${refs.map(r=>{const it=D.items.find(x=>x.id===r.id),m=it&&MY(it),here=it?link(it):SITE+"s/"+shareSlug(r.id)+"/",src=safeUrl(r.url);
+    return `<li><a class="rt" href="${esc(here)}">${m?`<span lang="my">${esc(m.title)}</span>`:esc(it?it.title:r.title)}</a><span class="rs">${r.src?`<span>${esc(r.src)}</span>`:""}${src?`<a href="${esc(src)}" rel="noopener" target="_blank">${UH("Original source")} ↗</a>`:""}</span></li>`}).join("")}</ol>`;
+}
+function briefPage(key){
+  const d=D.digests.find(x=>bkey(x)===key);
+  if(!d)return `<p class="empty">${UH("This briefing is no longer on the site.")} <a href="#/briefings" style="color:var(--brand);font-weight:700">${UH("All briefings")}</a></p>`;
+  const kind=U(d.type==="weekly"?"The week in AI":"Daily AI briefing");
+  return `<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">${UH("Front page")}</a><span aria-hidden="true">/</span><a href="#/briefings">${UH("Briefings")}</a></nav>
+<article class="bfull ${d.type==="weekly"?"weekly":""}"><span class="kicker">${UH(d.type==="weekly"?"Weekly briefing":"Daily briefing")}</span><h1 class="hed">${EH(kind)}: ${EH(periodText(d))}</h1>
+${briefBody(d,".")}${shareBar({url:briefShareUrl(d),title:kind+": "+periodText(d),kind:"brief",id:bkey(d)})}
+<section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>`;
+}
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
   const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}${UH("Briefings")}</span><h1>${UH("Briefings")}</h1><p>${UH("A short read on what mattered, every day and every week.")}</p></section>`;
-  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?UH("Week of {period}",{period:periodText(d)}):esc(longDate(d.date))}</span>${briefBody(d,".")}${shareBar({url:briefShareUrl(d),title:U(d.type==="weekly"?"The week in AI":"Daily AI briefing")+": "+periodText(d),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">${UH("The first briefing will appear here.")}</p>`);
+  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?UH("Week of {period}",{period:periodText(d)}):EH(longDate(d.date))}</span>${briefBody(d,".")}${readMore(d)}${shareBar({url:briefShareUrl(d),title:U(d.type==="weekly"?"The week in AI":"Daily AI briefing")+": "+periodText(d),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">${UH("The first briefing will appear here.")}</p>`);
 }
 function fitSection(i){
   if(pcOnly(i))return `<section class="fit"><h2>${UH("Will it run?")}</h2><p><b>${EH(runsInfo(i).t)}.</b>${i.size?` ${UH("Size")}: ${esc(i.size)}.`:""}</p>${i.pcnote?`<p>${esc(i.pcnote)}</p>`:""}<p class="pcref">${UH("This is a rough check for a PC with an {gpu} and 32 GB of RAM, not a full memory estimate, so other GPUs and Macs are not checked here.",{gpu:PC_REF})}</p></section>`;
@@ -1175,6 +1223,7 @@ function route(){
   else if(h.startsWith("c/")){cur=h.slice(2);html=section(cur);}
   else if(h==="briefings"){cur="briefings";html=briefings();}
   else if(h==="talk"){cur="talk";html=`<div class="towner" id="towner"></div>`;}
+  else if(h.startsWith("b/")){cur="briefings";html=briefPage(decodeURIComponent(h.slice(2)));}
   else html=front();
   $("nav").innerHTML=NAV.map(([k,l])=>`<a href="#/${k?(k==="briefings"?k:"c/"+k):""}"${k===cur?' aria-current="page"':""}>${UH(l)}</a>`).join("");
   const v=$("view");v.innerHTML=html;

@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg">
 <link rel="icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/apple-touch-icon.png">
-<style>:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0d0e11);--card:light-dark(#fff,#16181d);
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Serif+Myanmar:wght@600;700&family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@600;700&display=swap"><style>:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0d0e11);--card:light-dark(#fff,#16181d);
 --ink:light-dark(#16171a,#ecebe7);--mute:light-dark(#6c6e75,#8d8f96);--rule:light-dark(#e6e3dc,#25282f);
 --brand:light-dark(#8a5a17,#e3b566);--glass:light-dark(rgba(255,255,255,.62),rgba(22,24,29,.58))}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
@@ -42,24 +42,31 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
-.note{color:var(--mute);font-size:14px}</style>
+.note{color:var(--mute);font-size:14px}
+.refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
+.refs .s{display:block;color:var(--mute);font-size:13.5px}.refs .s a{color:var(--brand);text-decoration:none;font-weight:600}
+h2{font-size:18px;margin:24px 0 4px}
+html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
+html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
+html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">အနှစ်ချုပ်အားလုံး →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-18">အနှစ်ချုပ်အားလုံး →</a></div>
 <h1>နေ့စဉ် AI အနှစ်ချုပ်: Dec 18</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
 <p><b>OpenAI ၏ GPT-Live 1.2 က ChatGPT နှင့် API သို့ full-duplex video ကို ယူဆောင်လာသဖြင့် model သည် နားထောင်ပြီး တုံ့ပြန်နေစဉ် သင်မျှဝေသည့်အရာကို မြင်နိုင်ပါသည်။</b></p>
 <p>Muse Glimmer 1.5၊ Nemotron-Labs Cascade-3၊ INTELLECT-4 နှင့် Qwen4 LoRA adapter တို့အပါအဝင် ထုတ်ပြန်မှုအတော်များများသည် open သို့မဟုတ် efficient model များဖြင့် coding နှင့် အချိန်ကြာ agent လုပ်ငန်းများကို ဦးတည်ထားသည်။ Inference ကုန်ကျစရိတ်နှင့် အမြန်နှုန်းသည် ဒုတိယ အကြောင်းအရာဖြစ်ပြီး၊ token ပိုနည်းနည်းသုံးသည့် Gemini Helium နှင့် Etched chip များ၊ NVIDIA Dynamo ဆိုင်ရာ post များ ပါဝင်သည်။</p>
 <p><b>VLM၊ VLA နှင့် ကမ္ဘာ့မော်ဒယ်များအတွက်.</b> Innata-0-Hand (3B) သည် video မှ လက်၏ pose နှင့် camera တည်နေရာကို ပြန်လည်ဖော်ထုတ်ပြီး၊ Delta3R သည် ကန့်သတ်ထားသော memory ဖြင့် streaming 3D reconstruction ကို လုပ်ဆောင်သည်။ နှစ်ခုစလုံးသည် robot learning နှင့် spatial modeling အတွက် အသုံးဝင်နိုင်ပါသည်။ Muse Glimmer 1.5 သည် local တွင် run ရန် ဒီဇိုင်းထုတ်ထားသည့် image နှင့် video input ပါသော 30B model ဖြစ်သော်လည်း GPU ထဲ ဝင်ဆံ့ရန် ကျပ်တည်းပါသည်။ VLA သို့မဟုတ် world model ထုတ်ပြန်မှု သတင်း မပါဝင်ပါ။</p>
-<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/briefings">Lumina AI News တွင် ဖတ်ရန်</a></div>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-18">Read more →</a></div>
 <p class="note">Claude က မြန်မာလို ဘာသာပြန်ထားသည်။</p>
 </main>
 <script>
-(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/briefings", "lang": "my"};
+(function(){var d={"id": "", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-18", "lang": "my"};
 fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
 var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
-if(on){if(d.id){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}}location.replace(d.to)}
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
 }).catch(function(){});})();
 </script>
 </body>
