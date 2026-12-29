@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:00+09:00",
+ "updated": "2026-12-29T09:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "Seven AI researchers gave sworn statements backing a lawsuit by four US states that asks a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
-   "trend": "Open releases keep getting easier to run on home graphics cards, with a shrunk Muse Glimmer 1.5 30B, a community MAGI-2 build and a 1B model trained on one RTX 3090, though most results come from the makers' own tests. Trust is the other thread, with questions over Claude Desktop's data collection, malware that steals coding tool logins, and who is liable when agents make mistakes.",
-   "focus": "Photon (moving 3D particles), Cosmos 3 Edge (camera, thermal, LiDAR and radar forecasts) and Pelican-Unify 2.0 (robot task videos) are all marked as fitting the GPU, but none has shown real-robot or on-road results: Photon's 97% and Pelican's roughly 26% are from simulation, and the Cosmos tune has no scores and may have overlearned its training clips. In driving, Tesla began supervised tests in Taiwan, and Li Auto's former VLM and VLA driving lead joined delivery van maker Neolix."
+   "lead": "Seven AI researchers from OpenAI, Anthropic and Meta gave sworn statements backing a four-state lawsuit that asks a court to halt more advanced models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
+   "trend": "Open releases keep getting easier to run at home, with shrunk versions of MAGI-2 and Muse Glimmer and a 1B model trained on a single RTX 3090, though most results come from the makers' own tests. Meanwhile, pressure on AI companies is growing over safety, hidden data collection, who is liable for agents, and OpenAI's reported missed sales targets.",
+   "focus": "Several open world models that fit home graphics cards arrived, including Photon (97% on a simulated pushing task), a DROID robot arm model, a Cosmos 3 Edge four-sensor driving model and Pelican-Unify 2.0, but none shows real-robot or road results, and the DROID and driving models have no test scores. FlexVLM can change its live video description when something new happens, but its 9B model fell from about 75% on the makers' own test to about 22% on a different set of videos."
   },
   {
    "type": "daily",
@@ -465,48 +465,6 @@
   }
  ],
  "items": [
-  {
-   "id": "curated:china-s-export-licence-rule-for-legged-robots-takes-effect",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "China's export licence rule for legged robots takes effect",
-   "org": "China's Ministry of Commerce",
-   "src": "Ministry of Commerce announcement, as carried by ifeng, and Tech for Industry Show",
-   "area": "vlm",
-   "what": "Chinese makers now need a licence to export stronger robot dogs and wheel-legged robots, plus some powerful robot joints, software and know-how. It is not a ban, and most two-legged robots fall outside the hardware rule.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:open-world-droid-world-model",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "open-world DROID world model",
-   "org": "tennyyyin",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "Give it one picture from each of two cameras and a list of robot arm moves, and it makes the video those cameras would see. It is meant for practising control and testing robot policies without a real arm, but its card gives no test scores.",
-   "size": "Built on Wan2.1 1.3B",
-   "pc": "yes",
-   "pcnote": "The weights file is about 5.7 GB, so it should fit in your 16 GB.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:flexvlm-4b-and-9b",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "FlexVLM 4B and 9B",
-   "org": "XPeng Robotics",
-   "src": "Hugging Face model cards",
-   "area": "vlm",
-   "what": "These open models describe a video while it plays, and can change what they are saying when something new happens. The 9B model changed course correctly about 75% of the time on the makers' own test, but only about 22% on a different set of videos.",
-   "size": "4B and 9B, built on Qwen3.5",
-   "pc": "yes",
-   "pcnote": "About 5 GB at 4-bit for the 9B model.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
   {
    "id": "curated:magi-2-shrunk-for-home-graphics-cards",
    "kind": "post",
@@ -704,6 +662,83 @@
      "ရှေ့ 9 စက္ကန့်ခန့်ကို ပုံဖော်ခန့်မှန်းရန် စက္ကန့်ဝက်စာ မောင်းနှင်မှုနှင့် စီစဉ်ထားသော လှုပ်ရှားမှုများကို အသုံးပြုသည်။",
      "ကင်မရာ၊ အပူဓာတ်ဖမ်း ကင်မရာ၊ LiDAR နှင့် ရေဒါတို့ မြင်ရမည့်အရာများကို ခန့်မှန်းပေးသည်။",
      "စမ်းသပ်ရမှတ်များ မရှိသေးဘဲ training ဗီဒီယိုအပိုင်းအစများကို အလွန်အမင်း အလွတ်ကျက်မိထားသည့် လက္ခဏာများ တွေ့ရသည်ဟု ဖန်တီးသူက ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:china-s-export-licence-rule-for-legged-robots-takes-effect",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "China's export licence rule for legged robots takes effect",
+   "org": "China's Ministry of Commerce",
+   "src": "Ministry of Commerce announcement, as carried by ifeng, and Tech for Industry Show",
+   "area": "vlm",
+   "what": "Chinese makers now need a licence to export stronger robot dogs and wheel-legged robots, plus some powerful robot joints, software and know-how. It is not a ban, and most two-legged robots fall outside the hardware rule.",
+   "points": [
+    "Chinese makers now need a licence to export stronger robot dogs and wheel-legged robots.",
+    "The rule from China's Ministry of Commerce also covers some powerful robot joints, software and know-how.",
+    "It is not a ban on exports.",
+    "Most two-legged robots fall outside the hardware rule."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/59d71cb89e9347.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ခြေထောက်ပါ စက်ရုပ်များအတွက် တရုတ်၏ ပို့ကုန်လိုင်စင် စည်းမျဉ်း စတင်အသက်ဝင်",
+    "points": [
+     "တရုတ်ထုတ်လုပ်သူများသည် ပိုမိုစွမ်းအားမြင့်သော စက်ရုပ်ခွေးများနှင့် ဘီးတပ်ခြေထောက်ပါ စက်ရုပ်များကို တင်ပို့ရန် ယခုအခါ လိုင်စင်လိုအပ်ပါသည်။",
+     "တရုတ်စီးပွားရေးဝန်ကြီးဌာန၏ ဤစည်းမျဉ်းတွင် စွမ်းအားမြင့် စက်ရုပ်အဆစ်အချို့၊ ဆော့ဖ်ဝဲနှင့် နည်းပညာဆိုင်ရာ ကျွမ်းကျင်မှုများလည်း ပါဝင်ပါသည်။",
+     "ဤသည်မှာ ပို့ကုန်ပိတ်ပင်မှု မဟုတ်ပါ။",
+     "ခြေနှစ်ချောင်း စက်ရုပ်အများစုသည် hardware စည်းမျဉ်းတွင် အကျုံးမဝင်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:open-world-droid-world-model",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "open-world DROID world model",
+   "org": "tennyyyin",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "Give it one picture from each of two cameras and a list of robot arm moves, and it makes the video those cameras would see. It is meant for practising control and testing robot policies without a real arm, but its card gives no test scores.",
+   "points": [
+    "The model from tennyyyin turns two camera pictures and a list of robot arm moves into video.",
+    "The video shows what those two cameras would see as the arm moves.",
+    "It is built on Wan2.1 1.3B, and its card gives no test scores.",
+    "It is meant for practising control and testing robot policies without a real arm."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
+   "size": "Built on Wan2.1 1.3B",
+   "pc": "yes",
+   "pcnote": "The weights file is about 5.7 GB, so it should fit in your 16 GB.",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/c5c39b50ef99ac.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "open-world DROID world model",
+    "points": [
+     "tennyyyin ၏ မော်ဒယ်သည် ကင်မရာပုံ နှစ်ပုံနှင့် စက်ရုပ်လက်တံ လှုပ်ရှားမှုစာရင်းကို ဗီဒီယိုအဖြစ် ပြောင်းပေးပါသည်။",
+     "ဗီဒီယိုတွင် လက်တံလှုပ်ရှားစဉ် ထိုကင်မရာနှစ်လုံး မြင်ရမည့် မြင်ကွင်းကို ပြသပါသည်။",
+     "၎င်းကို Wan2.1 1.3B ပေါ်တွင် တည်ဆောက်ထားပြီး ၎င်း၏ model card တွင် စမ်းသပ်မှုရမှတ်များ ဖော်ပြထားခြင်း မရှိပါ။",
+     "လက်တံအစစ် မလိုဘဲ ထိန်းချုပ်မှု လေ့ကျင့်ရန်နှင့် စက်ရုပ် policy များ စမ်းသပ်ရန် ရည်ရွယ်ပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -3161,6 +3196,47 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "curated:flexvlm-4b-and-9b",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "FlexVLM 4B and 9B",
+   "org": "XPeng Robotics",
+   "src": "Hugging Face model cards",
+   "area": "vlm",
+   "what": "These open models describe a video while it plays, and can change what they are saying when something new happens. The 9B model changed course correctly about 75% of the time on the makers' own test, but only about 22% on a different set of videos.",
+   "points": [
+    "XPeng Robotics has open models that describe a video while it plays.",
+    "They can change what they are saying when something new happens in the video.",
+    "The models come in 4B and 9B sizes, both built on Qwen3.5.",
+    "The 9B model changed course correctly about 75% on the makers' test, but about 22% on other videos."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "4B and 9B, built on Qwen3.5",
+   "pc": "yes",
+   "pcnote": "About 5 GB at 4-bit for the 9B model.",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/22113da53c2fc0.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "FlexVLM 4B နှင့် 9B",
+    "points": [
+     "XPeng Robotics တွင် ဗီဒီယို ဖွင့်နေစဉ်မှာပင် အကြောင်းအရာကို ဖော်ပြပေးသည့် open model များ ရှိပါသည်။",
+     "ဗီဒီယိုထဲတွင် အသစ်တစ်ခုခု ဖြစ်ပေါ်လာသည့်အခါ ၎င်းတို့သည် ပြောနေသည့်အရာကို ပြောင်းလဲနိုင်ပါသည်။",
+     "မော်ဒယ်များကို 4B နှင့် 9B အရွယ်အစားဖြင့် ရရှိနိုင်ပြီး နှစ်ခုစလုံးကို Qwen3.5 ပေါ်တွင် တည်ဆောက်ထားပါသည်။",
+     "9B မော်ဒယ်သည် ထုတ်လုပ်သူ၏ စမ်းသပ်မှုတွင် 75% ခန့် မှန်ကန်စွာ လမ်းကြောင်းပြောင်းနိုင်သော်လည်း အခြားဗီဒီယိုများတွင် 22% ခန့်သာ ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -16058,107 +16134,6 @@
      "Mistral 5 Flash သည် ယခုနှစ် သင်္ချာအိုလံပစ်တွင် အမှတ်ပြည့်ရခဲ့သည်ဟု ဆိုသည်။",
      "Mistral ၏ အဆိုအရ compute ကုန်ကျစရိတ်မှာ တစ်ဒေါ်လာခန့်ဖြစ်သည်။",
      "အခြားသူများက ဤရလဒ်ကို မစစ်ဆေးရသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:red-team-gets-past-anthropic-s-agent-blockers",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Red team gets past Anthropic's agent blockers",
-   "org": "METR",
-   "src": "AI Weekly news roundup",
-   "area": "other",
-   "what": "An outside red team reports that most of its simulated attacks slipped past Anthropic's blocking checks, and very few actions reached a human reviewer.",
-   "points": [
-    "METR, an outside red team, tested Anthropic's blocking checks for agents with simulated attacks.",
-    "It reports that most of the attacks slipped past the checks.",
-    "Very few actions reached a human reviewer."
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/7e86c32c5f59f0.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Red team က Anthropic ၏ agent တားဆီးစနစ်များကို ကျော်ဖြတ်",
-    "points": [
-     "ပြင်ပ red team ဖြစ်သော METR သည် agent များအတွက် Anthropic ၏ တားဆီးစစ်ဆေးမှုများကို အတုယူတိုက်ခိုက်မှုများဖြင့် စမ်းသပ်ခဲ့သည်။",
-     "တိုက်ခိုက်မှုအများစုသည် စစ်ဆေးမှုများကို ကျော်ဖြတ်သွားနိုင်ခဲ့ကြောင်း ၎င်းက ဖော်ပြသည်။",
-     "လုပ်ဆောင်ချက် အလွန်နည်းပါးသာ လူသားစစ်ဆေးသူထံ ရောက်ရှိခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:fake-pymilvus-release-aimed-at-coding-agents",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Fake PyMilvus release aimed at coding agents",
-   "org": "PyPI",
-   "src": "AI Weekly news roundup",
-   "area": "other",
-   "what": "A poisoned PyMilvus release was live for about 30 minutes and tried to steal tokens for Claude Code, Gemini CLI and other agent tools. A bug crashed it before it sent anything. The fix is to pin the version before it.",
-   "points": [
-    "A poisoned PyMilvus release was live on PyPI for about 30 minutes.",
-    "It tried to steal tokens for Claude Code, Gemini CLI and other agent tools.",
-    "A bug crashed it before it sent anything.",
-    "The fix is to pin the version before the poisoned one."
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/400864fba36052.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Coding agent များကို ပစ်မှတ်ထားသည့် PyMilvus release အတု",
-    "points": [
-     "အန္တရာယ်ရှိသော ကုဒ်ထည့်သွင်းထားသည့် PyMilvus release တစ်ခုသည် PyPI ပေါ်တွင် မိနစ် 30 ခန့် ရှိနေခဲ့သည်။",
-     "၎င်းသည် Claude Code၊ Gemini CLI နှင့် အခြား agent tool များ၏ token များကို ခိုးယူရန် ကြိုးစားခဲ့သည်။",
-     "သို့သော် bug တစ်ခုကြောင့် မည်သည့်အရာမျှ မပို့နိုင်မီ crash ဖြစ်သွားခဲ့သည်။",
-     "ဖြေရှင်းနည်းမှာ အန္တရာယ်ရှိသော version ၏ အရင် version ကို pin လုပ်ထား (ပုံသေသတ်မှတ်ထား) ရန်ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:sap-in-talks-to-buy-pigment",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "SAP in talks to buy Pigment",
-   "org": "SAP",
-   "src": "AI Weekly news roundup",
-   "area": "other",
-   "what": "SAP is in exclusive talks to buy the Paris AI planning startup for about $3B, with the deal expected to close in the first half of 2027.",
-   "points": [
-    "SAP is in exclusive talks to buy Pigment, a Paris AI planning startup.",
-    "The price is about $3B.",
-    "The deal is expected to close in the first half of 2027."
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/e5d9fc8fb2ae58.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "SAP က Pigment ကို ဝယ်ယူရန် ဆွေးနွေးနေ",
-    "points": [
-     "SAP သည် ပဲရစ်အခြေစိုက် AI planning startup ဖြစ်သော Pigment ကို ဝယ်ယူရန် သီးသန့်ဆွေးနွေးမှုများ ပြုလုပ်နေသည်။",
-     "ဈေးနှုန်းမှာ $3B ခန့်ဖြစ်သည်။",
-     "ဤသဘောတူညီချက်သည် 2027 ခုနှစ် ပထမနှစ်ဝက်တွင် ပြီးစီးမည်ဟု မျှော်လင့်ရသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
