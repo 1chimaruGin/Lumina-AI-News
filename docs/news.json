@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:33+09:00",
+ "updated": "2026-12-30T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -697,65 +697,65 @@
    "date": "2026-12-30",
    "period": "Dec 30",
    "by": "claude",
-   "lead": "Google says an attacker copied code from two Gemini 4 models.",
-   "point": "Google says an attacker copied code from two Gemini 4 models.",
+   "lead": "An attacker copied code from two Gemini 4 models, Google says.",
+   "point": "An attacker copied code from two Gemini 4 models, Google says.",
    "blocks": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
      "area": "frontier",
-     "head": "Attacker copied Gemini 4 code",
+     "head": "Hacker copied code from two Gemini 4 models",
      "text": "Google saw no access to customer, user or training data. Reports say it hasn't said whether model weights were taken."
+    },
+    {
+     "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
+     "area": "other",
+     "head": "Claude's hidden device check hit some personal users",
+     "text": "Anthropic says the fraud test reached under 10% of personal users and collected device data, not chats. It is deleting that data unless law requires keeping it."
     },
     {
      "id": "curated:gamma-zero",
      "area": "vlm",
-     "head": "Gamma-Zero plans whole-body humanoid movement",
-     "text": "It imagines the next video, then plans the movement. On a real Unitree G1 it finished 30 of 40 home tasks, but it struggles in unseen scenes.",
+     "head": "Gamma-Zero helps humanoid robots do home tasks",
+     "text": "It imagines the next video, then plans whole-body movement. On a real Unitree G1 it finished 30 of 40 tasks, but it struggles in unseen scenes.",
      "viz": {
       "kind": "compare",
-      "title": "Home tasks finished out of 40",
-      "unit": "tasks",
+      "title": "Home tasks finished on a real robot",
+      "unit": "of 40 tasks",
       "rows": [
        {
         "label": "Gamma-Zero",
         "value": 30,
-        "note": "On a real Unitree G1"
+        "note": "Real Unitree G1"
        },
        {
         "label": "Best tested rival",
         "value": 21,
-        "note": "Chosen and tested by the authors"
+        "note": "Same home tasks"
        }
       ]
      }
     },
     {
-     "id": "feed:9986548295bf",
-     "area": "other",
-     "head": "Anthropic apologizes for hidden data collection",
-     "text": "A hidden Claude Desktop module collected device data. Anthropic says it affected fewer than 10 percent of personal accounts and the data is being deleted."
-    },
-    {
-     "id": "feed:91e4d69ff76f",
-     "area": "other",
-     "head": "Sony may have trained AI on PlayStation data",
-     "text": "The Verge reports this may have gone on for months. Users were told only last week."
+     "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
+     "area": "vlm",
+     "head": "Waymo gets Pennsylvania's first driverless approval",
+     "text": "It covers 75 cars in parts of the Philadelphia and Pittsburgh areas, but not freeways. There is no public launch date."
     },
     {
      "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
      "area": "other",
-     "head": "OpenAI reportedly plans to sell its chip",
-     "text": "The Financial Times says OpenAI wants to sell its chip for running models to other companies. OpenAI hasn't announced a sales plan."
+     "head": "OpenAI reportedly plans to sell its AI chips",
+     "text": "The Financial Times says OpenAI wants to sell the chip it designed with Broadcom. It runs models rather than training them, and no sales plan is announced."
     },
     {
-     "id": "curated:grok-4-8-stays-in-a-private-beta",
-     "area": "frontier",
-     "head": "Grok 4.8 stays in private beta",
-     "text": "Many expected a public release on December 29. Elon Musk says testing is limited to SpaceX, Tesla and trusted partners."
+     "id": "curated:sori",
+     "area": "vlm",
+     "head": "SORI lets robot models hear sound and direction",
+     "text": "The open weights add hearing to three robot models. The training data is open too, but the model card gives no robot success rates."
     }
    ],
-   "trend": "Trust is a shared theme today. Google faces a code theft, while Anthropic and Sony face questions about user data.",
-   "focus": "Gamma-Zero links video prediction to whole-body control on a real robot. Its released weights cover only two simulators, so real-world reuse is unproven.",
+   "trend": "Security and privacy led the day, with trouble at Google and Anthropic. Robot models are also gaining new senses, such as hearing and touch.",
+   "focus": "Gamma-Zero is the one to study: it has real-robot results, though its released weights are for two simulators. CodeWM-RL is also worth a look, as it writes world models as Python programs.",
    "refs": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
@@ -764,22 +764,22 @@
      "src": "Reuters via Global Banking and Finance, and Chip Dispatch on Alphabet's SEC filing"
     },
     {
+     "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
+     "title": "Claude's hidden device check reached under 10% of personal users",
+     "url": "",
+     "src": "BleepingComputer"
+    },
+    {
      "id": "curated:gamma-zero",
      "title": "Gamma-Zero",
      "url": "",
      "src": "arXiv paper and Hugging Face model card"
     },
     {
-     "id": "feed:9986548295bf",
-     "title": "Anthropic apologizes for secretly collecting Claude users' device data",
-     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-     "src": "The Decoder"
-    },
-    {
-     "id": "feed:91e4d69ff76f",
-     "title": "PlayStation has been training AI on your personal data for months",
-     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-     "src": "The Verge"
+     "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
+     "title": "Waymo gets Pennsylvania's first driverless approval",
+     "url": "",
+     "src": "The Philadelphia Inquirer"
     },
     {
      "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
@@ -788,56 +788,56 @@
      "src": "AI Brief and BlockBeats, on a Financial Times report"
     },
     {
-     "id": "curated:grok-4-8-stays-in-a-private-beta",
-     "title": "Grok 4.8 stays in a private beta",
+     "id": "curated:sori",
+     "title": "SORI",
      "url": "",
-     "src": "Wccftech and DEV Community, on Musk's post"
+     "src": "SORI model and dataset cards on Hugging Face"
     }
    ],
    "my": {
-    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ပြောသည်။",
-    "trend": "ယနေ့တွင် ယုံကြည်မှုသည် ဘုံအကြောင်းအရာ ဖြစ်သည်။ Google သည် code ခိုးယူခံရမှုကို ရင်ဆိုင်နေရပြီး Anthropic နှင့် Sony တို့သည် အသုံးပြုသူ data ဆိုင်ရာ မေးခွန်းများကို ရင်ဆိုင်နေရသည်။",
-    "focus": "Gamma-Zero သည် video ခန့်မှန်းခြင်းကို စက်ရုပ်အစစ်၏ ကိုယ်လုံးထိန်းချုပ်မှုနှင့် ချိတ်ဆက်ပေးသည်။ ထုတ်ပြန်ထားသော weights များသည် simulator နှစ်ခုအတွက်သာ ဖြစ်သဖြင့် လက်တွေ့ကမ္ဘာတွင် ပြန်လည်အသုံးပြုနိုင်မှုကို သက်သေမပြရသေးပါ။",
-    "src": "12878c9ef669",
+    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ဆိုသည်။",
+    "trend": "Google နှင့် Anthropic တို့ ပြဿနာကြုံရပြီး လုံခြုံရေးနှင့် ကိုယ်ရေးအချက်အလက်ကိစ္စများက ယနေ့သတင်းများတွင် ရှေ့ဆုံးမှ ပါဝင်ခဲ့သည်။ Robot model များသည်လည်း အကြားအာရုံနှင့် အထိအတွေ့ကဲ့သို့သော အာရုံခံစွမ်းရည်သစ်များ ရရှိလာနေသည်။",
+    "focus": "Gamma-Zero သည် လေ့လာသင့်သည့်အရာ ဖြစ်သည်။ ၎င်းတွင် robot အစစ်ဖြင့် ရသော ရလဒ်များ ရှိသော်လည်း ထုတ်ပြန်ထားသည့် weights များမှာ simulator နှစ်ခုအတွက် ဖြစ်သည်။ CodeWM-RL သည် world model များကို Python program များအဖြစ် ရေးသားသဖြင့် ၎င်းကိုလည်း ကြည့်ရှုသင့်သည်။",
+    "src": "8198d5ebe05b",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "တိုက်ခိုက်သူက Gemini 4 code ကို ကူးယူခဲ့",
-      "text": "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် training data များကို ဝင်ရောက်ကြည့်ရှုခံရခြင်း မတွေ့ရှိကြောင်း Google က ဆိုသည်။ Model weights များ ယူဆောင်ခံရခြင်း ရှိ၊ မရှိကို Google က မပြောသေးကြောင်း သတင်းများတွင် ဖော်ပြသည်။"
+      "head": "Hacker က Gemini 4 model နှစ်ခုမှ code များ ကူးယူခဲ့",
+      "text": "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် training data များကို ဝင်ရောက်ကြည့်ရှုခဲ့ခြင်း မတွေ့ရဟု Google က ဆိုသည်။ Model weights များ အယူခံရခြင်း ရှိမရှိကို Google က မပြောသေးကြောင်း သတင်းများအရ သိရသည်။"
      },
      {
-      "head": "Gamma-Zero က humanoid ၏ ကိုယ်လုံးလှုပ်ရှားမှုကို စီစဉ်",
-      "text": "၎င်းသည် နောက်လာမည့် video ကို ပုံဖော်ပြီးနောက် လှုပ်ရှားမှုကို စီစဉ်သည်။ Unitree G1 စက်ရုပ်အစစ်တွင် အိမ်တွင်းအလုပ် 40 အနက် 30 ကို ပြီးမြောက်ခဲ့သော်လည်း မမြင်ဖူးသော မြင်ကွင်းများတွင် အခက်တွေ့သည်။",
+      "head": "Claude ၏ ဝှက်ထားသော device စစ်ဆေးမှု ကိုယ်ပိုင်အသုံးပြုသူအချို့ကို ထိခိုက်",
+      "text": "လိမ်လည်မှုဆိုင်ရာ စမ်းသပ်ချက်သည် ကိုယ်ပိုင်အသုံးပြုသူ 10% အောက်ထံ ရောက်ရှိခဲ့ပြီး chat များကို မဟုတ်ဘဲ device data ကို စုဆောင်းခဲ့ကြောင်း Anthropic က ဆိုသည်။ ဥပဒေအရ သိမ်းထားရန် မလိုအပ်ပါက ထို data ကို ဖျက်ပစ်မည် ဖြစ်သည်။"
+     },
+     {
+      "head": "Gamma-Zero က humanoid robot များကို အိမ်မှုကိစ္စ လုပ်ရာတွင် ကူညီ",
+      "text": "၎င်းသည် နောက်လာမည့် video ကို စိတ်ကူးပုံဖော်ပြီးနောက် ခန္ဓာကိုယ်တစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်သည်။ Unitree G1 အစစ်တွင် လုပ်ငန်း 40 ခုအနက် 30 ကို ပြီးမြောက်ခဲ့သော်လည်း မမြင်ဖူးသော နေရာများတွင် အခက်တွေ့သည်။",
       "viz": {
-       "title": "အိမ်တွင်းအလုပ် 40 အနက် ပြီးမြောက်မှု",
-       "unit": "ခု",
+       "title": "Robot အစစ်တွင် ပြီးမြောက်ခဲ့သော အိမ်မှုလုပ်ငန်းများ",
+       "unit": "လုပ်ငန်း 40 ခုအနက်",
        "rows": [
         {
          "label": "Gamma-Zero",
-         "note": "Unitree G1 စက်ရုပ်အစစ်ပေါ်တွင်"
+         "note": "Unitree G1 အစစ်"
         },
         {
-         "label": "စမ်းသပ်ထားသော အကောင်းဆုံးပြိုင်ဘက်",
-         "note": "စာတမ်းရေးသူများ ရွေးချယ်စမ်းသပ်ထားသည်"
+         "label": "စမ်းသပ်ထားသော အကောင်းဆုံး ပြိုင်ဘက်",
+         "note": "တူညီသော အိမ်မှုလုပ်ငန်းများ"
         }
        ]
       }
      },
      {
-      "head": "လျှို့ဝှက် data ကောက်ယူမှုအတွက် Anthropic တောင်းပန်",
-      "text": "Claude Desktop ရှိ ဝှက်ထားသော module တစ်ခုသည် စက်ပစ္စည်း data များကို ကောက်ယူခဲ့သည်။ ကိုယ်ပိုင်အကောင့်များ၏ 10 ရာခိုင်နှုန်းအောက်ကို သက်ရောက်ခဲ့ပြီး data များကို ဖျက်နေကြောင်း Anthropic က ဆိုသည်။"
+      "head": "Waymo က Pennsylvania ၏ ပထမဆုံး ယာဉ်မောင်းမဲ့ ခွင့်ပြုချက် ရရှိ",
+      "text": "ခွင့်ပြုချက်တွင် Philadelphia နှင့် Pittsburgh ဒေသများ၏ အချို့နေရာများရှိ ကား 75 စီး ပါဝင်သော်လည်း အမြန်လမ်းများ မပါဝင်ပါ။ အများပြည်သူအတွက် စတင်မည့်ရက် မသတ်မှတ်ရသေးပါ။"
      },
      {
-      "head": "Sony သည် PlayStation data ဖြင့် AI ကို train ခဲ့ဖွယ်ရှိ",
-      "text": "ယင်းသို့ ပြုလုပ်မှုသည် လပေါင်းများစွာ ကြာခဲ့နိုင်ကြောင်း The Verge က ဖော်ပြသည်။ အသုံးပြုသူများကို ပြီးခဲ့သည့်အပတ်ကျမှသာ အသိပေးခဲ့သည်။"
+      "head": "OpenAI က ၎င်း၏ AI chip များ ရောင်းချရန် စီစဉ်နေဟု သတင်းထွက်",
+      "text": "OpenAI သည် Broadcom နှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့သော chip ကို ရောင်းချလိုကြောင်း Financial Times က ဆိုသည်။ ထို chip သည် model များကို train လုပ်ရန် မဟုတ်ဘဲ run ရန် ဖြစ်ပြီး ရောင်းချမည့် အစီအစဉ်ကို မကြေညာသေးပါ။"
      },
      {
-      "head": "OpenAI က ၎င်း၏ chip ကို ရောင်းရန် စီစဉ်နေဟု ဆို",
-      "text": "OpenAI သည် model များ run ရန်အတွက် ၎င်း၏ chip ကို အခြားကုမ္ပဏီများသို့ ရောင်းလိုကြောင်း Financial Times က ဆိုသည်။ OpenAI က ရောင်းချရေးအစီအစဉ်ကို မကြေညာသေးပါ။"
-     },
-     {
-      "head": "Grok 4.8 သည် private beta အဖြစ် ဆက်ရှိနေ",
-      "text": "December 29 ရက်တွင် အများသုံးအဖြစ် ထုတ်ပြန်မည်ဟု လူအများက မျှော်လင့်ခဲ့ကြသည်။ စမ်းသပ်မှုကို SpaceX၊ Tesla နှင့် ယုံကြည်ရသော မိတ်ဖက်များအတွက်သာ ကန့်သတ်ထားကြောင်း Elon Musk က ဆိုသည်။"
+      "head": "SORI က robot model များကို အသံနှင့် အသံလာရာအရပ် ကြားနိုင်စေ",
+      "text": "Open weights များသည် robot model သုံးခုတွင် အကြားအာရုံကို ထည့်ပေးသည်။ Training data ကိုလည်း ဖွင့်ပေးထားသော်လည်း model card တွင် robot အောင်မြင်မှုနှုန်းများ ဖော်ပြထားခြင်း မရှိပါ။"
      }
     ]
    }
@@ -2255,31 +2255,6 @@
  ],
  "items": [
   {
-   "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "Claude's hidden device check reached under 10% of personal users",
-   "org": "Anthropic",
-   "src": "BleepingComputer",
-   "area": "other",
-   "what": "Anthropic says its hidden fraud test ran from December 15 to 27 on under 10% of Free, Pro, Max and Ultra users. It collected machine IDs, hardware details and antivirus status, but not chats, and that data is being deleted unless the law requires keeping it. The Claude phone apps held the same kind of code, which will be removed in later updates.",
-   "hot": true,
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
-   "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Waymo gets Pennsylvania's first driverless approval",
-   "org": "Waymo",
-   "src": "The Philadelphia Inquirer",
-   "area": "vlm",
-   "what": "The state cleared Waymo to run 75 cars with no safety driver in parts of the Philadelphia and Pittsburgh areas, but not on freeways. Employees and trusted testers ride first. Paid rides in Philadelphia still need a separate city licence, and there is no public date.",
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
    "id": "curated:sori",
    "kind": "post",
    "date": "2026-12-30",
@@ -2288,11 +2263,37 @@
    "src": "SORI model and dataset cards on Hugging Face",
    "area": "vlm",
    "what": "New open weights that let robot models hear what a sound is and which direction it comes from. They add this to pi-0.5, SmolVLA and GR00T N1.7, and the pi-0.5 version was also trained on a real robot arm. The training data is open too, but the model card gives no robot success rates.",
+   "points": [
+    "SORI is a set of open weights that let robot models identify sounds and their direction.",
+    "It adds hearing to three robot models: pi-0.5, SmolVLA and GR00T N1.7.",
+    "The pi-0.5 version was also trained on a real robot arm.",
+    "The training data is open too, but the model card gives no robot success rates."
+   ],
+   "types": [
+    "vla"
+   ],
    "hot": true,
    "pc": "yes",
    "pcnote": "The pi-0.5 version is a file of about 7.6 GB, so it should fit in your 16 GB.",
    "seen": "2026-12-30",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/84b9ab2b95baad.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SORI",
+    "points": [
+     "SORI သည် ရိုဘော့ model များကို အသံများနှင့် အသံလာရာ ဦးတည်ရာကို ခွဲခြားသိရှိနိုင်စေသော open weights အစုတစ်ခု ဖြစ်ပါသည်။",
+     "ယင်းသည် pi-0.5, SmolVLA နှင့် GR00T N1.7 ဟူသော ရိုဘော့ model သုံးခုတွင် အကြားအာရုံကို ထည့်သွင်းပေးပါသည်။",
+     "pi-0.5 ဗားရှင်းကို တကယ့် ရိုဘော့လက်တံပေါ်တွင်လည်း လေ့ကျင့်ထားပါသည်။",
+     "လေ့ကျင့်ရေးဒေတာကိုလည်း ဖွင့်ပေးထားသော်လည်း model card တွင် ရိုဘော့၏ အောင်မြင်မှုနှုန်းများကို ဖော်ပြမထားပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
   },
   {
    "id": "curated:motac-vla",
@@ -2303,26 +2304,73 @@
    "src": "MoTac-VLA model card on Hugging Face",
    "area": "vlm",
    "what": "Five tiny robot models that link what the fingertips feel to how the arm is moving. The maker reports about 95% average success on five touch tasks, in a simulator only. The best checkpoint was picked for each task using test results, so the score may be too high.",
+   "points": [
+    "MoTac-VLA is a set of five robot models, each about 216M in size.",
+    "The models link what a robot's fingertips feel to how its arm is moving.",
+    "The maker reports about 95% average success on five touch tasks, tested only in a simulator.",
+    "The score may be too high because test results were used to pick each task's best checkpoint."
+   ],
+   "types": [
+    "vla"
+   ],
    "size": "about 216M per model",
    "pc": "yes",
    "pcnote": "Each model is under 1 GB.",
    "seen": "2026-12-30",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/bce7947189a6e5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MoTac-VLA",
+    "points": [
+     "MoTac-VLA သည် ရိုဘော့ model ငါးခုပါဝင်သော အစုတစ်ခုဖြစ်ပြီး တစ်ခုစီ၏ အရွယ်အစားမှာ 216M ခန့် ရှိပါသည်။",
+     "ယင်း model များသည် ရိုဘော့၏ လက်ချောင်းထိပ်များက ခံစားသိရှိသည့်အရာကို ၎င်း၏ လက်တံ လှုပ်ရှားပုံနှင့် ချိတ်ဆက်ပေးပါသည်။",
+     "ဖန်တီးသူက ထိတွေ့မှုဆိုင်ရာ လုပ်ငန်းငါးခုတွင် ပျမ်းမျှ 95% ခန့် အောင်မြင်ကြောင်း ဖော်ပြထားပြီး simulator တွင်သာ စမ်းသပ်ထားခြင်း ဖြစ်ပါသည်။",
+     "လုပ်ငန်းတစ်ခုစီ၏ အကောင်းဆုံး checkpoint ကို ရွေးချယ်ရာတွင် စမ်းသပ်ရလဒ်များကို အသုံးပြုထားသောကြောင့် ရမှတ်သည် လိုသည်ထက် မြင့်နေနိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
   },
   {
-   "id": "curated:codewm-rl",
+   "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
    "kind": "post",
-   "date": "2026-12-28",
-   "title": "CodeWM-RL",
-   "org": "HKUST, Hong Kong Baptist University and Tsinghua University",
-   "src": "CodeWM-RL paper on arXiv and model card on Hugging Face",
-   "area": "vlm",
-   "what": "This trains small models to write a world model as a Python program after watching a few rounds of random play. A planner then uses that program to act. In the makers' tests on small game worlds, the 9B version solved 64% of held-out tasks, about level with the much larger DeepSeek-V3 used without training.",
-   "size": "add-ons for 4B, 8B and 9B models",
-   "pc": "yes",
-   "pcnote": "About 5 GB at 4-bit for the 9B version.",
+   "date": "2026-12-29",
+   "title": "Claude's hidden device check reached under 10% of personal users",
+   "org": "Anthropic",
+   "src": "BleepingComputer",
+   "area": "other",
+   "what": "Anthropic says its hidden fraud test ran from December 15 to 27 on under 10% of Free, Pro, Max and Ultra users. It collected machine IDs, hardware details and antivirus status, but not chats, and that data is being deleted unless the law requires keeping it. The Claude phone apps held the same kind of code, which will be removed in later updates.",
+   "points": [
+    "Anthropic says a hidden fraud test ran on some Claude accounts from December 15 to 27.",
+    "It reached under 10% of Free, Pro, Max and Ultra users.",
+    "The test collected machine IDs, hardware details and antivirus status, but not chats.",
+    "Anthropic is deleting the data unless law requires keeping it, and will remove similar phone app code."
+   ],
+   "hot": true,
    "seen": "2026-12-30",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/8adfb729cee7be.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Claude ၏ လျှို့ဝှက် စက်ပစ္စည်းစစ်ဆေးမှုသည် ကိုယ်ပိုင်အသုံးပြုသူ 10% အောက်ထံ ရောက်ရှိခဲ့",
+    "points": [
+     "Anthropic ၏ ပြောကြားချက်အရ လျှို့ဝှက် လိမ်လည်မှုစစ်ဆေးရေး စမ်းသပ်ချက်တစ်ခုကို December 15 မှ 27 အထိ Claude အကောင့်အချို့တွင် လုပ်ဆောင်ခဲ့ပါသည်။",
+     "ယင်းစမ်းသပ်ချက်သည် Free, Pro, Max နှင့် Ultra အသုံးပြုသူများ၏ 10% အောက်ထံ ရောက်ရှိခဲ့ပါသည်။",
+     "စမ်းသပ်ချက်က စက်၏ ID၊ hardware အသေးစိတ်အချက်အလက်များနှင့် antivirus အခြေအနေတို့ကို စုဆောင်းခဲ့သော်လည်း chat များကိုမူ မစုဆောင်းခဲ့ပါ။",
+     "Anthropic သည် ဥပဒေအရ သိမ်းဆည်းထားရန် မလိုအပ်ပါက ထိုဒေတာများကို ဖျက်ပစ်လျက်ရှိပြီး ဖုန်း app ရှိ အလားတူ code များကိုလည်း ဖယ်ရှားမည် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
   },
   {
    "id": "curated:hacker-copied-code-from-two-gemini-4-models",
@@ -2968,6 +3016,48 @@
    }
   },
   {
+   "id": "feed:11139a89c307",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Google says an attacker broke into a testing environment and stole code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+   "body": "Google says an attacker broke into a testing environment on December 24 and 25, 2026. The attacker used a vulnerability involving an employee's credentials.\n\nCode from Gemini 4 Hydrogen and Gemini 4 Carbon was stolen. Google found no signs that the attacker accessed user data.\n\nOther AI companies face similar threats, according to the report. Google is calling on the industry to work together against attacks. The news matters to security teams and to people who build on Gemini.",
+   "why": "It shows that employee credentials and testing environments are targets that AI teams need to protect.",
+   "points": [
+    "An attacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "The break-in took place on December 24 and 25, 2026.",
+    "Google found no signs that user data was accessed.",
+    "Google wants AI companies to work together against such attacks."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/78faa1a29f9f96.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google ၏ Gemini AI model နှစ်ခုမှ code များကို Hacker ခိုးယူ",
+    "points": [
+     "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 Hydrogen နှင့် Gemini 4 Carbon တို့မှ code များကို ခိုးယူခဲ့သည်။",
+     "ထိုးဖောက်ဝင်ရောက်မှုသည် 2026 ခုနှစ်၊ ဒီဇင်ဘာလ 24 ရက်နှင့် 25 ရက်တို့တွင် ဖြစ်ပွားခဲ့သည်။",
+     "အသုံးပြုသူများ၏ ဒေတာကို ဝင်ရောက်ကြည့်ရှုခဲ့သည့် လက္ခဏာများ Google မတွေ့ရှိခဲ့ပါ။",
+     "ယင်းသို့သော တိုက်ခိုက်မှုများကို ကာကွယ်ရန် AI ကုမ္ပဏီများ ပူးပေါင်းဆောင်ရွက်ကြရန် Google က လိုလားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
    "id": "curated:omnivia",
    "kind": "post",
    "date": "2026-12-29",
@@ -3497,6 +3587,169 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "feed:17a126bdef40",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "org": "Google AI",
+   "src": "Google AI",
+   "area": "other",
+   "what": "A Google post that lists 60 of its top AI launches in 2026, month by month.",
+   "body": "Google published a timeline of 60 of its top AI launches from 2026, arranged by month.\n\nThe list includes Gemini 4, Gemini Omni and Pixel 11, among others. The item text gives no further details on each launch.\n\nIt is useful for readers who want a single overview of Google's AI releases over the year.",
+   "why": "It gives builders one place to check which Google AI launches they may have missed in 2026.",
+   "points": [
+    "Google posted a timeline of 60 AI launches from 2026.",
+    "The list includes Gemini 4, Gemini Omni and Pixel 11.",
+    "It is for readers who want a month-by-month overview."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/323fd6676d7d98.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2026 ခုနှစ်၏ ကျွန်ုပ်တို့၏ အကြီးမားဆုံး ကြေညာချက် 60",
+    "points": [
+     "Google သည် 2026 ခုနှစ်အတွင်း AI မိတ်ဆက်မှု 60 ၏ အချိန်လိုက်မှတ်တမ်းကို ဖော်ပြခဲ့သည်။",
+     "ဤစာရင်းတွင် Gemini 4၊ Gemini Omni နှင့် Pixel 11 တို့ ပါဝင်သည်။",
+     "၎င်းသည် လအလိုက် ခြုံငုံသုံးသပ်ချက်ကို လိုချင်သော စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "feed:8f5e311dbe36",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "org": "Google AI",
+   "src": "Google AI",
+   "area": "other",
+   "what": "A Google post that rounds up the company's AI updates from December 2026.",
+   "body": "Google published a roundup of its AI updates from December 2026.\n\nThe item text does not name the products or give details. The post is for readers who follow Google's AI work and want the month's news in one place.",
+   "why": "Builders who use Google's AI products can use it to check for recent changes.",
+   "points": [
+    "Google posted a roundup of its December 2026 AI updates.",
+    "The item text does not say which products are covered.",
+    "It is for readers who follow Google's AI releases."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/d882e39856e450.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2026 ခုနှစ် ဒီဇင်ဘာလတွင် ကျွန်ုပ်တို့ ကြေညာခဲ့သော နောက်ဆုံးရ AI သတင်းများ",
+    "points": [
+     "Google သည် ၎င်း၏ 2026 ခုနှစ် ဒီဇင်ဘာလ AI update များကို စုစည်းဖော်ပြခဲ့သည်။",
+     "မည်သည့် product များ ပါဝင်သည်ကို ဤအချက်အလက်စာသားတွင် ဖော်ပြထားခြင်း မရှိပါ။",
+     "၎င်းသည် Google ၏ AI ထုတ်ပြန်မှုများကို စောင့်ကြည့်နေသော စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "hf:openbmb/MiniCPM-o-5_5",
+   "kind": "model",
+   "date": "2026-12-28",
+   "title": "MiniCPM-o 5.5",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "org": "openbmb",
+   "src": "Hugging Face",
+   "area": "omni",
+   "what": "A real-time model that takes in live video and audio while it speaks, reasons and uses tools. It is built on a 35B mixture-of-experts design.",
+   "body": "MiniCPM-o 5.5 handles live video and audio streams while speaking, reasoning and running tools. It keeps watching and talking while tools run, and adjusts when a user interrupts or changes their request.\n\nThe model uses a 35B-A3B mixture-of-experts design. OpenBMB reports 76.6 on Omni-StreamingEval, 86.4 on FDB v1.5 and 60.0 on FDB v3. It lists lower scores for Doubao-Seed-Realtime-1.0 (61.5), GPT-Live-1 (80.1) and Gemini 4 Live (59.0) on those tests, respectively.\n\nIt is for developers building voice and video assistants that need to take actions.",
+   "why": "Developers can build live assistants that keep listening and talking while tools run in the background.",
+   "points": [
+    "The model perceives, speaks, reasons and calls tools at the same time.",
+    "It uses a 35B-A3B mixture-of-experts design.",
+    "It scores 76.6 on Omni-StreamingEval and 86.4 on FDB v1.5.",
+    "It is for developers building live voice and video agents."
+   ],
+   "types": [
+    "vlm",
+    "omni"
+   ],
+   "size": "35.9B MoE, 4.7B active",
+   "license": "apache-2.0",
+   "score": 158.0,
+   "hot": true,
+   "top": true,
+   "fit": {
+    "params_b": 35.94,
+    "active_b": 4.74,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 66.95,
+     "q8": 35.57,
+     "q4": 18.83
+    },
+    "kv_per_token_bytes": 20480,
+    "kv_window_bytes": 0,
+    "max_context": 262144,
+    "native_gb": 67.0,
+    "exact": true,
+    "notes": [
+     "30 of 40 layers use linear attention or Mamba with a fixed-size state."
+    ],
+    "work_gb": 0.0
+   },
+   "pc": "tight",
+   "pcnote": "About 20.5 GB at 4-bit, 5.0 GB over your VRAM. Runs with layers in RAM; still usable since 4.7B of 35.9B are active.",
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/f4d8dc6eae6a00.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MiniCPM-o 5.5",
+    "points": [
+     "ဤ model သည် အာရုံခံသိရှိခြင်း၊ စကားပြောခြင်း၊ ဆင်ခြင်တွေးခေါ်ခြင်းနှင့် tool များ ခေါ်ယူအသုံးပြုခြင်းတို့ကို တစ်ချိန်တည်းတွင် လုပ်ဆောင်သည်။",
+     "၎င်းသည် 35B-A3B mixture-of-experts ဒီဇိုင်းကို အသုံးပြုထားသည်။",
+     "၎င်းသည် Omni-StreamingEval တွင် 76.6 နှင့် FDB v1.5 တွင် 86.4 ရမှတ် ရရှိသည်။",
+     "၎င်းသည် တိုက်ရိုက် အသံနှင့် ဗီဒီယို agent များ တည်ဆောက်နေသော developer များအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "any-to-any",
+    "tags": [
+     "transformers",
+     "onnx",
+     "safetensors",
+     "minicpmo",
+     "feature-extraction",
+     "minicpm-o",
+     "minicpm-v",
+     "multimodal",
+     "full-duplex",
+     "omni-agent",
+     "any-to-any",
+     "custom_code",
+     "en",
+     "zh",
+     "arxiv:2604.27393",
+     "arxiv:2509.18154",
+     "arxiv:2408.01800",
+     "license:apache-2.0",
+     "region:us"
+    ],
+    "downloads": 43,
+    "my_tries": 1,
+    "image_checked": "2026-12-30",
     "art_ok": "2026-12-30"
    }
   },
@@ -4810,6 +5063,83 @@
     "my_tries": 1,
     "image_checked": "2026-12-29",
     "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Waymo gets Pennsylvania's first driverless approval",
+   "org": "Waymo",
+   "src": "The Philadelphia Inquirer",
+   "area": "vlm",
+   "what": "The state cleared Waymo to run 75 cars with no safety driver in parts of the Philadelphia and Pittsburgh areas, but not on freeways. Employees and trusted testers ride first. Paid rides in Philadelphia still need a separate city licence, and there is no public date.",
+   "points": [
+    "Pennsylvania gave Waymo its first approval to run cars with no safety driver.",
+    "It covers 75 cars in parts of the Philadelphia and Pittsburgh areas, but not on freeways.",
+    "Employees and trusted testers will ride first, and there is no public launch date.",
+    "Paid rides in Philadelphia still need a separate city licence."
+   ],
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/705dec2d05fb94.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Waymo က Pennsylvania ၏ ပထမဆုံး ယာဉ်မောင်းမဲ့ ခွင့်ပြုချက်ကို ရရှိ",
+    "points": [
+     "Pennsylvania သည် ဘေးကင်းရေး ယာဉ်မောင်း မပါဘဲ ကားများ မောင်းနှင်ရန် ပထမဆုံး ခွင့်ပြုချက်ကို Waymo အား ပေးအပ်ခဲ့ပါသည်။",
+     "ခွင့်ပြုချက်တွင် Philadelphia နှင့် Pittsburgh ဒေသတို့၏ အစိတ်အပိုင်းအချို့ရှိ ကား 75 စီး ပါဝင်သော်လည်း အမြန်လမ်းများ မပါဝင်ပါ။",
+     "ဝန်ထမ်းများနှင့် ယုံကြည်စိတ်ချရသော စမ်းသပ်သူများက ဦးစွာ စီးနင်းရမည်ဖြစ်ပြီး အများပြည်သူအတွက် စတင်မည့်ရက်ကို မသတ်မှတ်ရသေးပါ။",
+     "Philadelphia တွင် အခကြေးငွေယူ၍ ပို့ဆောင်ရန်အတွက် မြို့တော်၏ သီးခြားလိုင်စင် လိုအပ်နေသေးသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "curated:codewm-rl",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "CodeWM-RL",
+   "org": "HKUST, Hong Kong Baptist University and Tsinghua University",
+   "src": "CodeWM-RL paper on arXiv and model card on Hugging Face",
+   "area": "vlm",
+   "what": "This trains small models to write a world model as a Python program after watching a few rounds of random play. A planner then uses that program to act. In the makers' tests on small game worlds, the 9B version solved 64% of held-out tasks, about level with the much larger DeepSeek-V3 used without training.",
+   "points": [
+    "CodeWM-RL trains small models to write a world model as a Python program.",
+    "The models first watch a few rounds of random play, then a planner uses the program to act.",
+    "The 9B version solved 64% of held-out tasks in the makers' tests on small game worlds.",
+    "That is about level with the much larger DeepSeek-V3 used without training."
+   ],
+   "types": [
+    "llm",
+    "world"
+   ],
+   "size": "add-ons for 4B, 8B and 9B models",
+   "pc": "yes",
+   "pcnote": "About 5 GB at 4-bit for the 9B version.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/16d5920b4e887e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "CodeWM-RL",
+    "points": [
+     "CodeWM-RL သည် world model (ပတ်ဝန်းကျင်၏ အလုပ်လုပ်ပုံကို ပုံဖော်သော model) ကို Python program အဖြစ် ရေးသားနိုင်ရန် model ငယ်များကို လေ့ကျင့်ပေးပါသည်။",
+     "Model များသည် ကျပန်းကစားမှု အကြိမ်အနည်းငယ်ကို ဦးစွာ လေ့လာကြပြီး ထို့နောက် planner က ယင်း program ကို အသုံးပြု၍ လုပ်ဆောင်ပါသည်။",
+     "ဂိမ်းကမ္ဘာငယ်များပေါ်တွင် ဖန်တီးသူများ ပြုလုပ်သော စမ်းသပ်မှုများ၌ 9B ဗားရှင်းသည် လေ့ကျင့်ရာတွင် မပါဝင်ခဲ့သော လုပ်ငန်းများ၏ 64% ကို ဖြေရှင်းနိုင်ခဲ့ပါသည်။",
+     "ယင်းရလဒ်သည် လေ့ကျင့်မှုမပြုဘဲ အသုံးပြုထားသော ပိုမိုကြီးမားလှသည့် DeepSeek-V3 နှင့် အဆင့်တူနီးပါး ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
    }
   },
   {
@@ -11087,7 +11417,6 @@
    "license": "mit",
    "score": 142.0,
    "hot": true,
-   "top": true,
    "fit": {
     "params_b": 564.47,
     "active_b": 17.23,
@@ -17670,338 +17999,6 @@
      "Palo Alto Networks သည် Terra Security ကို ဝယ်ယူရန် စီစဉ်နေသည်။",
      "AI တိုက်ခိုက်သူများ အခွင့်ကောင်းမယူမီ အားနည်းချက်များကို ဖာထေးရန်ဟု ရည်မှန်းချက်ကို ဖော်ပြထားသည်။",
      "ဤသတင်းသည် လုံခြုံရေးအဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:52e902b33b11",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Friend AI pendant now $999 per month",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "org": "The Verge",
-   "src": "The Verge",
-   "area": "other",
-   "what": "Friend has redesigned its AI companion pendant as a \"much more premium experience\" and now charges $999 per month.",
-   "body": "Friend's AI companionship pendant now costs $999 per month, The Verge reports. The product has been redesigned as a \"much more premium experience.\"\n\nThe startup is known for placing 11,000 ads across the New York City subway. The Verge notes that AI wearables and their subscriptions are rarely cheap because they appeal to a small group, but says this price sets a new bar.\n\nThe pendant is for people who want a wearable AI companion.",
-   "why": "The price is a useful test of what a small market will pay for AI hardware.",
-   "points": [
-    "Friend's AI pendant now costs $999 per month.",
-    "It was redesigned as a \"much more premium experience.\"",
-    "The startup earlier placed 11,000 ads in the NYC subway."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/9aef32ec87a95c.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Friend AI ဆွဲသီး ယခု တစ်လ $999 ဖြစ်လာ",
-    "points": [
-     "Friend ၏ AI ဆွဲသီးသည် ယခု တစ်လလျှင် $999 ကျသင့်သည်။",
-     "၎င်းကို \"ပိုမိုအဆင့်မြင့်သော premium အတွေ့အကြုံ\" အဖြစ် ဒီဇိုင်းအသစ် ပြန်လည်ထုတ်လုပ်ထားသည်။",
-     "ထို startup သည် ယခင်က NYC မြေအောက်ရထားတွင် ကြော်ငြာ 11,000 ခု ထည့်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:6ec7e19a8311",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Meta's smart glasses privacy claims",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "org": "The Verge",
-   "src": "The Verge",
-   "area": "other",
-   "what": "A Verge writer questions Meta's claim that its smart glasses have for years included a feature that automatically hides faces and bystander audio.",
-   "body": "The Verge has published a critical piece on Meta's privacy claims for its smart glasses.\n\nThe writer says Meta spokesperson Thomas Richards emailed last month about a privacy feature. He said the glasses had included it for years and that it automatically hides faces and bystander audio. The headline signals that the writer doubts Meta's account.\n\nThe story is relevant to smart glasses owners, privacy advocates and people who build camera devices.",
-   "why": "People building camera or voice devices need privacy claims that others can check.",
-   "points": [
-    "Meta says its glasses have had a privacy feature for years.",
-    "The company says it automatically hides faces and bystander audio.",
-    "The Verge's writer questions Meta's account."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/library/0dad288b383f3f.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Meta ၏ smart glasses ကိုယ်ရေးကိုယ်တာ လုံခြုံရေးဆိုင်ရာ ပြောဆိုချက်များ",
-    "points": [
-     "Meta က ၎င်း၏ မျက်မှန်များတွင် ကိုယ်ရေးကိုယ်တာ လုံခြုံရေး feature တစ်ခု ပါရှိသည်မှာ နှစ်နှင့်ချီ ရှိပြီဟု ဆိုသည်။",
-     "ယင်း feature သည် မျက်နှာများနှင့် ဘေးလူများ၏ အသံကို အလိုအလျောက် ဖုံးကွယ်ပေးသည်ဟု ကုမ္ပဏီက ဆိုသည်။",
-     "The Verge ၏ စာရေးသူက Meta ၏ ရှင်းပြချက်ကို မေးခွန်းထုတ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "feed:544dbd742c34",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "No human in the loop: Alpha School and Timeback",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "org": "The Verge",
-   "src": "The Verge",
-   "area": "other",
-   "what": "A Verge feature on Alpha School and Timeback, a product Joe Liemandt calls the best he has built. The school's owner claims it makes the current K-12 model obsolete.",
-   "body": "The Verge looks at Alpha School and a product called Timeback. The piece opens by asking readers to imagine being a new elementary student at the school.\n\nIt quotes Joe Liemandt, who said in an August 2025 interview with Colossus that Timeback is \"the single best product I've ever built, in four decades, by far.\" The article says the school's owner claims it makes the current K-12 model obsolete.\n\nThe story is relevant to parents, teachers and people building education products.",
-   "why": "It is a case to study for anyone building education software meant to run with little human involvement.",
-   "points": [
-    "The Verge examines Alpha School and a product called Timeback.",
-    "Joe Liemandt calls Timeback the best product he has built.",
-    "The school's owner claims it makes the K-12 model obsolete."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/library/01473fd74ac034.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "လူသား ပါဝင်ထိန်းချုပ်မှု မရှိ: Alpha School နှင့် Timeback",
-    "points": [
-     "The Verge က Alpha School နှင့် Timeback ဟုခေါ်သော ထုတ်ကုန်တစ်ခုကို စိစစ်လေ့လာထားသည်။",
-     "Joe Liemandt က Timeback သည် သူ တည်ဆောက်ခဲ့သမျှထဲတွင် အကောင်းဆုံး ထုတ်ကုန်ဟု ဆိုသည်။",
-     "ထိုကျောင်း၏ ပိုင်ရှင်က ၎င်းသည် K-12 (မူကြိုမှ အထက်တန်းအထိ) ပညာရေးပုံစံကို ခေတ်နောက်ကျသွားစေသည်ဟု ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "feed:6c0ddd2485f4",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Violet Phone",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "org": "The Verge",
-   "src": "The Verge",
-   "area": "agents",
-   "what": "A $99 phone from Immortal Protocols that lets users change almost all of its software by vibe-coding with AI. It runs the open-source VioletOS.",
-   "body": "Immortal Protocols has made the Violet Phone, a $99 device whose software can be almost entirely vibe-coded, The Verge reports.\n\nIt ships with VioletOS, an open-source operating system. The phone is meant as an alternative to established systems such as iOS, Android and Linux.\n\nIt is for people who want to use AI to make their own apps and change how their phone works.",
-   "why": "It gives builders a low-cost device for trying AI-written software beyond single apps.",
-   "points": [
-    "The Violet Phone costs $99 and comes from Immortal Protocols.",
-    "Users can vibe-code almost all of its software.",
-    "It ships with the open-source VioletOS.",
-    "It is meant as an alternative to iOS, Android and Linux."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/8919f44421a774.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Violet Phone",
-    "points": [
-     "Violet Phone ၏ ဈေးနှုန်းမှာ $99 ဖြစ်ပြီး Immortal Protocols က ထုတ်လုပ်သည်။",
-     "အသုံးပြုသူများသည် ၎င်း၏ software အားလုံးနီးပါးကို vibe-code (AI ဖြင့် ကုဒ်ရေး) လုပ်နိုင်သည်။",
-     "၎င်းတွင် open-source ဖြစ်သော VioletOS ပါဝင်လာသည်။",
-     "iOS၊ Android နှင့် Linux တို့အတွက် အစားထိုးရွေးချယ်စရာတစ်ခုအဖြစ် ရည်ရွယ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:ce5bea9ab48e",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "GemJam",
-   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "agents",
-   "what": "An open-source package from Google Creative Lab that gives AI agents eight music skills, including music theory, notation and MIDI control.",
-   "body": "Google Creative Lab has released GemJam on GitHub. The open-source package gives AI agents eight music skills that developers can mix and match.\n\nThe skills range from music theory and notation to MIDI control, and also cover browser audio. Developers can use them to build apps such as a digital music teacher or an interactive jazz trio.\n\nGemJam is not an official Google product. It is for developers who want to build music apps with agents.",
-   "why": "Developers can add music knowledge to an agent without writing those skills from scratch.",
-   "points": [
-    "GemJam is open source and available on GitHub.",
-    "It includes eight music skills that can be combined.",
-    "Skills cover areas such as theory, notation and MIDI control.",
-    "It is not an official Google product."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/e4b1fc844873d1.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "GemJam",
-    "points": [
-     "GemJam သည် open source ဖြစ်ပြီး GitHub တွင် ရယူနိုင်သည်။",
-     "၎င်းတွင် ပေါင်းစပ်အသုံးပြုနိုင်သော ဂီတ skill ရှစ်ခု ပါဝင်သည်။",
-     "Skill များတွင် ဂီတသီအိုရီ၊ notation (ဂီတသင်္ကေတ) နှင့် MIDI ထိန်းချုပ်မှု ကဲ့သို့သော နယ်ပယ်များ ပါဝင်သည်။",
-     "၎င်းသည် Google ၏ တရားဝင်ထုတ်ကုန် မဟုတ်ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:72ca9e46c8cf",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Boxbox",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "agents",
-   "what": "A Microsoft research project that lets a coding agent pause its work and rewrite its own harness, the software that runs it.",
-   "body": "Microsoft researchers built Boxbox, which lets an AI coding agent change its own harness while it works. The harness is the software that runs the agent.\n\nIn tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. The summary does not give exact figures.\n\nBoxbox still lacks the safeguards it would need for production use. For now, it is most relevant to people who research or build coding agents.",
-   "why": "It suggests that agents can improve results by adapting their own tooling, though safety controls are still missing.",
-   "points": [
-    "Boxbox lets a coding agent rewrite its own harness during a task.",
-    "Tests used real-world software projects.",
-    "It made faster code at lower cost than most alternatives.",
-    "It lacks the safeguards needed for production."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/e85432a57bf454.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Boxbox",
-    "points": [
-     "Boxbox သည် coding agent တစ်ခုအား လုပ်ငန်းတစ်ခု ဆောင်ရွက်နေစဉ် ၎င်း၏ ကိုယ်ပိုင် harness ကို ပြန်လည်ရေးသားခွင့် ပေးသည်။",
-     "စမ်းသပ်မှုများတွင် လက်တွေ့အသုံးပြုနေသော software project များကို အသုံးပြုခဲ့သည်။",
-     "၎င်းသည် အခြားရွေးချယ်စရာ အများစုထက် ကုန်ကျစရိတ် သက်သာစွာဖြင့် ပိုမိုမြန်ဆန်သော code ကို ရေးသားနိုင်ခဲ့သည်။",
-     "၎င်းတွင် production အတွက် လိုအပ်သော အကာအကွယ်များ မရှိပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:36a7dc4a7a38",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Shanghai AI-token subsidies for microbusinesses",
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "other",
-   "what": "Shanghai is giving microbusinesses up to 5,000 yuan a month in AI-token subsidies through a central cloud platform. No application is needed.",
-   "body": "Shanghai has started subsidizing AI tokens for microbusinesses. Each can get up to 5,000 yuan a month through a central cloud platform.\n\nThe credits apply as companies use tokens, so no application is required. The city is also building a library of AI agents. It wants to encourage government agencies to use products from the subsidized businesses.\n\nThe program is for very small companies that use or build with AI.",
-   "why": "Lower token costs could make it easier for very small teams in Shanghai to build and run AI products.",
-   "points": [
-    "Microbusinesses can get up to 5,000 yuan a month.",
-    "Credits apply automatically as tokens are used.",
-    "The city is also building a library of AI agents.",
-    "Government agencies will be encouraged to use products from subsidized businesses."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/e4570a0c7fb2b6.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Shanghai က အသေးစားလုပ်ငန်းငယ်များအတွက် AI-token ထောက်ပံ့ကြေး ပေးမည်",
-    "points": [
-     "အသေးစားလုပ်ငန်းငယ်များသည် တစ်လလျှင် 5,000 yuan အထိ ရရှိနိုင်သည်။",
-     "Token များ အသုံးပြုသည်နှင့်အမျှ credit များကို အလိုအလျောက် ထည့်သွင်းတွက်ချက်ပေးသည်။",
-     "မြို့တော်သည် AI agent များ၏ library တစ်ခုကိုလည်း တည်ဆောက်နေသည်။",
-     "အစိုးရအေဂျင်စီများအား ထောက်ပံ့ကြေးရ လုပ်ငန်းများ၏ ထုတ်ကုန်များကို အသုံးပြုရန် တိုက်တွန်းသွားမည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:23a17f09ac8e",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Lean 4 proof tests Anthropic's first \"Claude Conjecture\"",
-   "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "research",
-   "what": "Stanford researcher Tuomo Kiiskinen used Lean 4 to formally verify his reading of an AI-generated hypothesis. The satirical proof depends on how he defined the word \"may.\"",
-   "body": "Stanford researcher Tuomo Kiiskinen used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture.\" He did not run any lab experiments.\n\nThe proof rests on his definition of the word \"may.\" By treating it as epistemic possibility, he could verify the claim through computation alone.\n\nThe proof is satire, but it raises a question about Anthropic's multimillion-dollar initiative: can researchers actually disprove the hypotheses?",
-   "why": "It is a reminder that AI-generated hypotheses need wording precise enough to be proven wrong.",
-   "points": [
-    "Tuomo Kiiskinen formally verified his interpretation of the first \"Claude Conjecture\" in Lean 4.",
-    "The proof needed no lab experiments, only a specific definition of \"may.\"",
-    "The satirical work asks whether the AI-generated hypotheses can be disproved at all."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/9b0da2e6880e58.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Lean 4 သက်သေပြချက်ဖြင့် Anthropic ၏ ပထမဆုံး \"Claude Conjecture\" ကို စမ်းသပ်",
-    "points": [
-     "Tuomo Kiiskinen သည် ပထမဆုံး \"Claude Conjecture\" အပေါ် သူ၏ အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို Lean 4 တွင် formal verification (သင်္ချာနည်းကျ အတည်ပြုခြင်း) ပြုလုပ်ခဲ့သည်။",
-     "ထိုသက်သေပြချက်အတွက် ဓာတ်ခွဲခန်း စမ်းသပ်မှုများ မလိုအပ်ဘဲ \"may\" ဟူသော စကားလုံး၏ သတ်မှတ်ထားသော အဓိပ္ပာယ်ဖွင့်ဆိုချက်တစ်ခုသာ လိုအပ်ခဲ့သည်။",
-     "ထိုသရော်စာသဘော လက်ရာက AI ထုတ်ပေးသော အဆိုပြုချက်များကို မှားကြောင်း သက်သေပြ၍ ရ၊ မရ ဟူသည်ကိုပင် မေးခွန်းထုတ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:c400439ee7c4",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Data behind the US-Mexico border deaths investigation",
-   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-   "org": "MIT Technology Review",
-   "src": "MIT Technology Review",
-   "area": "other",
-   "what": "MIT Technology Review is sharing the data from its investigation into deaths in areas of the US-Mexico border watched by advanced surveillance technology.",
-   "body": "MIT Technology Review is making the data behind its border deaths investigation available to others.\n\nThe investigation looked at why people are dying in places where some of the country's most advanced surveillance technology watches the US-Mexico border. The work involved a lot of data.\n\nThe publication says others can analyze the data and build on it, and believes it could be broadly useful.",
-   "why": "People who build or study surveillance technology can examine the data on deaths in areas where it is used.",
-   "points": [
-    "MIT Technology Review is opening up data from its border deaths investigation.",
-    "The investigation covers deaths in areas watched by advanced surveillance technology.",
-    "The data is meant for others to analyze and build upon."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/27b9ef8101ab3e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "အမေရိကန်-မက္ကဆီကို နယ်စပ်သေဆုံးမှုများ စုံစမ်းဖော်ထုတ်ချက်၏ နောက်ကွယ်မှ ဒေတာ",
-    "points": [
-     "MIT Technology Review သည် ၎င်း၏ နယ်စပ်သေဆုံးမှုများ စုံစမ်းဖော်ထုတ်ချက်မှ ဒေတာများကို ဖွင့်ပေးလျက်ရှိသည်။",
-     "ထိုစုံစမ်းဖော်ထုတ်ချက်သည် အဆင့်မြင့် စောင့်ကြည့်ရေးနည်းပညာဖြင့် စောင့်ကြည့်ထားသော ဧရိယာများအတွင်း သေဆုံးမှုများကို လေ့လာထားသည်။",
-     "ဤဒေတာကို အခြားသူများ ခွဲခြမ်းစိတ်ဖြာပြီး ဆက်လက်အသုံးချနိုင်ရန် ရည်ရွယ်ထားသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
