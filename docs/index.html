@@ -1288,7 +1288,7 @@ function route(){
   v.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>{F.type=b.dataset.type||null;const y=scrollY;route();scrollTo(0,y)}));
   v.querySelectorAll("[data-ctl]").forEach(b=>b.addEventListener("click",()=>{setHW(b.dataset.ctl,Number(b.dataset.v));const y=scrollY;route();scrollTo(0,y)}));
   const nv=$("nav"),ac=nv.querySelector("[aria-current]");
-  if(ac){const a=ac.getBoundingClientRect(),n=nv.getBoundingClientRect();if(a.left<n.left||a.right>n.right-24)nv.scrollLeft+=a.left-n.left-(n.width-a.width)/2;else if(!cur)nv.scrollLeft=0}
+  if(ac){const a=ac.getBoundingClientRect(),n=nv.getBoundingClientRect();if(!cur||nv.scrollWidth<=nv.clientWidth+1)nv.scrollLeft=0;else if(a.left<n.left+8)nv.scrollLeft-=n.left+24-a.left;else if(a.right>n.right-24)nv.scrollLeft+=a.right-n.right+48}
 }
 function setHW(k,val){
   if(k==="ctx"){HW.context=val;store("lumina-ctx",val)}else if(k==="ram"){HW.ram_gb=val;store("lumina-ram",val)}else{HW.gpu=val;store("lumina-gpu",val)}
