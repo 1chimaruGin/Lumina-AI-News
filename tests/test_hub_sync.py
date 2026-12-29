@@ -49,3 +49,35 @@ def test_short_site_title_inside_a_word_is_not_a_duplicate():
     hub = {"title": "SK hynix starts making HBM4E memory", "what": "Fast memory for AI chips.", "date": "2026-12-27"}
     site = [{"id": "paper:1", "title": "Memor", "date": "2026-12-23"}]
     assert ih.find_match(hub, site) == ""
+
+
+def test_follow_up_days_later_is_not_a_duplicate():
+    h = {"title": "EverWorld-Omni 1.0, shrunk for 16 GB cards", "what": "Smaller official files.", "date": "2026-12-29"}
+    site = [{"id": "curated:everworld", "title": "EverWorld-Omni 1.0", "date": "2026-12-23"}]
+    assert ih.find_match(h, site) == ""
+
+
+def test_same_story_retitled_the_same_day_is_a_duplicate():
+    h = {"title": "EverWorld-Omni 1.0 opens its weights", "what": "Open video model.", "date": "2026-12-23"}
+    site = [{"id": "curated:everworld", "title": "EverWorld-Omni 1.0", "date": "2026-12-23"}]
+    assert ih.find_match(h, site) == "curated:everworld"
+
+
+def test_other_size_is_another_release():
+    what = "A shrunk version of Sand.ai's huge video and sound model that streams from a fast SSD on home cards."
+    h = {
+        "title": "MAGI-2 timed on real home graphics cards",
+        "what": what,
+        "date": "2026-12-29",
+        "size": "482B, 272 GB file",
+    }
+    site = [
+        {
+            "id": "c:m",
+            "title": "MAGI-2 shrunk for home graphics cards",
+            "what": what,
+            "date": "2026-12-29",
+            "size": "482B, 275 GB file",
+        }
+    ]
+    assert ih.find_match(h, site) == ""

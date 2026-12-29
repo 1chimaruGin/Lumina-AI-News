@@ -124,9 +124,19 @@ def find_match(h: dict, site: list[dict]) -> str:
     key = title.split("(")[0]
     cited = h.get("src", "") + " " + h.get("what", "")
     hw = words(title, h.get("what", ""))
+    size = norm(h.get("size", ""))
     for s in site:
         st = s["title"]
-        if key.strip() and (has(st, key) or has(title, st)):
+        if norm(st) == norm(title):
+            return s["id"]
+        # A different size means a different release of the same model, such as a smaller copy.
+        if size and norm(s.get("size", "")) and norm(s.get("size", "")) != size:
+            continue
+        if key.strip() and has(st, key):
+            return s["id"]
+        # A site title inside a longer hub title is the same story only when it came out around the same day;
+        # days later it is a follow-up, such as "EverWorld-Omni 1.0, shrunk for 16 GB cards".
+        if has(title, st) and near(h.get("date", ""), s.get("date", "")):
             return s["id"]
         if len(norm(st)) >= 12 and has(cited, st):
             return s["id"]
