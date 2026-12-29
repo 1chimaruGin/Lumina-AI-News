@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:42+09:00",
+ "updated": "2026-12-30T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -688,6 +688,156 @@
      {
       "head": "OneFlow က ပိုမိုပေါ့ပါးသော robot policy များကို ဦးတည်",
       "text": "OneFlow သည် နှောင့်နှေးမှု လျှော့ချခြင်း သို့မဟုတ် pretrained model များကို ပြန်လည် train ရန် အနည်းငယ်သာလို၍ဖြစ်စေ၊ လုံးဝမလိုဘဲဖြစ်စေ လိုက်လျောညီထွေပြုပြင်ခြင်းဆိုင်ရာ robot policy လုပ်ငန်းလှိုင်း၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်။"
+     }
+    ]
+   }
+  },
+  {
+   "type": "daily",
+   "date": "2026-12-30",
+   "period": "Dec 30",
+   "by": "claude",
+   "lead": "Google says an attacker copied code from two Gemini 4 models in a test system.",
+   "point": "Google says an attacker copied code from two Gemini 4 models in a test system.",
+   "blocks": [
+    {
+     "id": "curated:hacker-copied-code-from-two-gemini-4-models",
+     "area": "frontier",
+     "head": "Attacker copied code from two Gemini 4 models",
+     "text": "Google saw no access to customer, user or training data. Reports say it hasn't said whether model weights were taken."
+    },
+    {
+     "id": "curated:gamma-zero",
+     "area": "vlm",
+     "head": "Gamma-Zero plans whole-body moves for humanoid robots",
+     "text": "It imagines the next video, then plans the movement. It finished 30 of 40 home tasks on a real robot, but struggles in unseen scenes.",
+     "viz": {
+      "kind": "compare",
+      "title": "Home tasks finished out of 40",
+      "unit": "tasks",
+      "rows": [
+       {
+        "label": "Gamma-Zero",
+        "value": 30,
+        "note": "On a real Unitree G1"
+       },
+       {
+        "label": "Best tested rival",
+        "value": 21,
+        "note": "Chosen and tested by the authors"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:9986548295bf",
+     "area": "other",
+     "head": "Anthropic apologizes for hidden data collection",
+     "text": "A hidden module in Claude Desktop collected device data. Anthropic says fewer than 10 percent of personal accounts were affected, and it is deleting the data."
+    },
+    {
+     "id": "feed:91e4d69ff76f",
+     "area": "other",
+     "head": "Sony may have trained AI on PlayStation data",
+     "text": "The Verge reports this may have gone on for months before users were told. Privacy policy notices went out as of December 26."
+    },
+    {
+     "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
+     "area": "other",
+     "head": "OpenAI reportedly plans to sell its AI chip",
+     "text": "The Financial Times says the chip is for running models, not training them. OpenAI has not announced a sales plan."
+    },
+    {
+     "id": "curated:omnivia",
+     "area": "omni",
+     "head": "Sber's open voice assistant listens while speaking",
+     "text": "OMNIVIA can also see your camera or screen, and lets you swap the language model. It speaks Russian only."
+    }
+   ],
+   "trend": "Trust is the day's main theme. Google, Anthropic and Sony all face questions about how code or user data was handled.",
+   "focus": "Gamma-Zero is the one to study: it predicts video and hand paths before planning whole-body action. Its released weights cover only two simulators.",
+   "refs": [
+    {
+     "id": "curated:hacker-copied-code-from-two-gemini-4-models",
+     "title": "Hacker copied code from two Gemini 4 models",
+     "url": "",
+     "src": "Reuters via Global Banking and Finance, and Chip Dispatch on Alphabet's SEC filing"
+    },
+    {
+     "id": "curated:gamma-zero",
+     "title": "Gamma-Zero",
+     "url": "",
+     "src": "arXiv paper and Hugging Face model card"
+    },
+    {
+     "id": "feed:9986548295bf",
+     "title": "Anthropic apologizes for secretly collecting Claude users' device data",
+     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+     "src": "The Decoder"
+    },
+    {
+     "id": "feed:91e4d69ff76f",
+     "title": "PlayStation has been training AI on your personal data for months",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "src": "The Verge"
+    },
+    {
+     "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
+     "title": "OpenAI reportedly plans to sell its own AI chips",
+     "url": "",
+     "src": "AI Brief and BlockBeats, on a Financial Times report"
+    },
+    {
+     "id": "curated:omnivia",
+     "title": "OMNIVIA",
+     "url": "",
+     "src": "arXiv paper and Hugging Face model card"
+    }
+   ],
+   "my": {
+    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် စမ်းသပ်စနစ်တစ်ခုအတွင်းရှိ Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ပြောကြားသည်။",
+    "trend": "ယနေ့၏ အဓိက အကြောင်းအရာမှာ ယုံကြည်မှုဖြစ်သည်။ Google၊ Anthropic နှင့် Sony တို့အားလုံးသည် code သို့မဟုတ် အသုံးပြုသူ data များကို ကိုင်တွယ်ပုံနှင့် ပတ်သက်သော မေးခွန်းများ ရင်ဆိုင်နေရသည်။",
+    "focus": "လေ့လာသင့်သည်မှာ Gamma-Zero ဖြစ်သည်။ ၎င်းသည် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို မစီစဉ်မီ video နှင့် လက်လှုပ်ရှားရာ လမ်းကြောင်းများကို ခန့်မှန်းသည်။ ထုတ်ပြန်ထားသော weights များသည် simulator နှစ်ခုအတွက်သာ ဖြစ်သည်။",
+    "src": "8caf88f397f0",
+    "by": "claude-sonnet-5-6",
+    "blocks": [
+     {
+      "head": "တိုက်ခိုက်သူသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့",
+      "text": "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် training data များကို ဝင်ရောက်ကြည့်ရှုမှု မတွေ့ရှိကြောင်း Google က ဆိုသည်။ model weights များ ယူဆောင်ခံရခြင်း ရှိ၊ မရှိကို ၎င်းက မပြောကြားသေးကြောင်း သတင်းများအရ သိရသည်။"
+     },
+     {
+      "head": "Gamma-Zero သည် လူသားပုံစံ စက်ရုပ်များအတွက် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်",
+      "text": "၎င်းသည် နောက်လာမည့် video ကို ပုံဖော်ပြီးနောက် လှုပ်ရှားမှုကို စီစဉ်သည်။ စက်ရုပ်အစစ်ပေါ်တွင် အိမ်အလုပ် 40 အနက် 30 ကို ပြီးမြောက်ခဲ့သော်လည်း မမြင်ဖူးသော မြင်ကွင်းများတွင် အခက်အခဲရှိသည်။",
+      "viz": {
+       "title": "အိမ်အလုပ် 40 အနက် ပြီးမြောက်မှု",
+       "unit": "အလုပ်",
+       "rows": [
+        {
+         "label": "Gamma-Zero",
+         "note": "Unitree G1 စက်ရုပ်အစစ်ပေါ်တွင်"
+        },
+        {
+         "label": "စမ်းသပ်ခဲ့သည့် အကောင်းဆုံး ပြိုင်ဘက်",
+         "note": "စာတမ်းရေးသူများ ရွေးချယ်စမ်းသပ်ထားသည်"
+        }
+       ]
+      }
+     },
+     {
+      "head": "Anthropic သည် လျှို့ဝှက် data ကောက်ယူမှုအတွက် တောင်းပန်",
+      "text": "Claude Desktop အတွင်းရှိ ဝှက်ထားသော module တစ်ခုသည် စက်ပစ္စည်း data များကို ကောက်ယူခဲ့သည်။ ကိုယ်ပိုင် account များ၏ 10 ရာခိုင်နှုန်းအောက်သာ ထိခိုက်ခဲ့ပြီး ထို data များကို ဖျက်နေကြောင်း Anthropic က ဆိုသည်။"
+     },
+     {
+      "head": "Sony သည် PlayStation data ဖြင့် AI ကို လေ့ကျင့်ခဲ့ခြင်း ဖြစ်နိုင်",
+      "text": "အသုံးပြုသူများကို အသိမပေးမီ ဤသို့ လအတန်ကြာ ပြုလုပ်ခဲ့ခြင်း ဖြစ်နိုင်ကြောင်း The Verge က ဖော်ပြသည်။ ကိုယ်ရေးအချက်အလက် မူဝါဒ အသိပေးချက်များကို December 26 အထိ ပေးပို့ခဲ့သည်။"
+     },
+     {
+      "head": "OpenAI သည် ၎င်း၏ AI chip ကို ရောင်းချရန် စီစဉ်နေဟုဆို",
+      "text": "ထို chip သည် model များကို လေ့ကျင့်ရန်မဟုတ်ဘဲ run ရန်အတွက် ဖြစ်ကြောင်း Financial Times က ဆိုသည်။ OpenAI သည် ရောင်းချမည့် အစီအစဉ်ကို မကြေညာသေးပါ။"
+     },
+     {
+      "head": "Sber ၏ open အသံ assistant သည် စကားပြောနေစဉ် နားထောင်နိုင်",
+      "text": "OMNIVIA သည် သင်၏ camera သို့မဟုတ် screen ကိုလည်း ကြည့်ရှုနိုင်ပြီး language model ကို ပြောင်းလဲအသုံးပြုခွင့် ပေးသည်။ ၎င်းသည် ရုရှားဘာသာစကားကိုသာ ပြောသည်။"
      }
     ]
    }
@@ -2113,9 +2263,33 @@
    "src": "Reuters via Global Banking and Finance, and Chip Dispatch on Alphabet's SEC filing",
    "area": "frontier",
    "what": "Google says an attacker got into a separate cloud test system on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. It says it saw no access to customer, user or training data and no sign that the models were changed. Reports say Google hasn't said whether the model weights were taken.",
+   "points": [
+    "Google says an attacker entered a separate cloud test system on December 24 and 25.",
+    "The attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "Google saw no access to customer, user or training data, and no sign the models were changed.",
+    "Reports say Google has not said whether the model weights were taken."
+   ],
    "hot": true,
+   "pc": "cloud",
    "seen": "2026-12-30",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/ea990be254267f.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ဟက်ကာတစ်ဦးသည် Gemini 4 မော်ဒယ်နှစ်ခုမှ ကုဒ်များကို ကူးယူသွားခဲ့သည်",
+    "points": [
+     "တိုက်ခိုက်သူတစ်ဦးသည် ဒီဇင်ဘာ 24 ရက်နှင့် 25 ရက်တို့တွင် သီးခြား cloud စမ်းသပ်စနစ်တစ်ခုအတွင်းသို့ ဝင်ရောက်ခဲ့ကြောင်း Google က ဆိုသည်။",
+     "တိုက်ခိုက်သူသည် Gemini 4 Hydrogen နှင့် Gemini 4 Carbon တို့မှ ကုဒ်များကို ကူးယူခဲ့သည်။",
+     "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် လေ့ကျင့်ရေးဒေတာများကို ဝင်ရောက်ကြည့်ရှုခဲ့ခြင်း မတွေ့ရှိရဘဲ မော်ဒယ်များကို ပြောင်းလဲထားသည့် လက္ခဏာလည်း မတွေ့ရကြောင်း Google က ဆိုသည်။",
+     "မော်ဒယ်၏ weights များ ယူဆောင်သွားခြင်း ရှိ၊ မရှိကို Google က ပြောကြားခြင်း မရှိသေးကြောင်း သတင်းများအရ သိရသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
   },
   {
    "id": "curated:gamma-zero",
@@ -2126,52 +2300,39 @@
    "src": "arXiv paper and Hugging Face model card",
    "area": "vlm",
    "what": "A world-action model for humanoid robots. It first imagines the next video and hand path, then plans how the whole body should move. On a real Unitree G1 it finished 30 of 40 home tasks, such as making a bed, against 21 for the best rival the authors tested. The released weights are for two simulators, and it still struggles in scenes it hasn't seen.",
+   "points": [
+    "Gamma Robotics and TeleAI made Gamma-Zero, a model that plans whole-body movement for humanoid robots.",
+    "On a real Unitree G1 it finished 30 of 40 home tasks, against 21 for the best tested rival.",
+    "Each policy is about 13 GB, plus a 2.8 GB shared part.",
+    "Released weights are for two simulators, and the model still struggles in scenes it hasn't seen."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "size": "About 13 GB per policy, plus a 2.8 GB shared part",
    "hot": true,
    "pc": "yes",
    "pcnote": "About 16 GB at full size, so it needs shrinking or some offloading to fit your card. The authors used a bigger RTX 4090.",
    "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
-   "id": "curated:omnivia",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "OMNIVIA",
-   "org": "ai-forever (Sber)",
-   "src": "arXiv paper and Hugging Face model card",
-   "area": "omni",
-   "what": "An open Russian voice assistant that listens while it speaks, sees your camera or screen, uses tools and can copy a voice from a sample. The speech part is separate from the thinking part, so you can swap in another language model. It speaks Russian only.",
-   "size": "About 3B speech model, 5.7 GB in 8-bit, plus a language model of your choice",
-   "pc": "yes",
-   "pcnote": "The makers run the speech part on a 10 GB RTX 3080. The language model needs extra memory or a cloud service.",
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
-   "id": "curated:grok-4-8-stays-in-a-private-beta",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "Grok 4.8 stays in a private beta",
-   "org": "SpaceX (xAI)",
-   "src": "Wccftech and DEV Community, on Musk's post",
-   "area": "frontier",
-   "what": "Many people expected Grok 4.8 on December 29, but Elon Musk said it is only being beta tested inside SpaceX, Tesla and with trusted partners. There is no public release date.",
-   "pc": "cloud",
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
-   "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "OpenAI reportedly plans to sell its own AI chips",
-   "org": "OpenAI",
-   "src": "AI Brief and BlockBeats, on a Financial Times report",
-   "area": "other",
-   "what": "The Financial Times reports that OpenAI wants to sell the chip it designed with Broadcom to other companies, to raise sales before a possible stock listing in 2027. The chip is made for running models, not training them. OpenAI hasn't announced a sales plan.",
-   "seen": "2026-12-30",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/c5344df7fe41b2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Gamma-Zero",
+    "points": [
+     "Gamma Robotics နှင့် TeleAI တို့သည် လူသားပုံစံ စက်ရုပ်များအတွက် ခန္ဓာကိုယ်တစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်ပေးသော မော်ဒယ် Gamma-Zero ကို ဖန်တီးခဲ့ကြသည်။",
+     "အစစ်အမှန် Unitree G1 စက်ရုပ်ပေါ်တွင် ၎င်းသည် အိမ်တွင်းလုပ်ငန်း 40 အနက် 30 ကို ပြီးမြောက်အောင် လုပ်ဆောင်နိုင်ခဲ့ပြီး စမ်းသပ်ခဲ့သည့် အကောင်းဆုံးပြိုင်ဘက်မှာမူ 21 ခုသာ ပြီးမြောက်ခဲ့သည်။",
+     "policy တစ်ခုစီ၏ အရွယ်အစားမှာ 13 GB ခန့်ရှိပြီး 2.8 GB ရှိသော မျှဝေသုံးသည့် အစိတ်အပိုင်းတစ်ခုလည်း ထပ်မံပါဝင်သည်။",
+     "ထုတ်ပြန်ထားသော weights များမှာ simulator နှစ်ခုအတွက် ဖြစ်ပြီး မော်ဒယ်သည် မမြင်ဖူးသေးသော မြင်ကွင်းများတွင် အခက်အခဲ ရှိနေဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
   },
   {
    "id": "curated:nora-humanoid-robot",
@@ -2659,6 +2820,160 @@
    }
   },
   {
+   "id": "feed:91e4d69ff76f",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "The Verge reports that Sony may have used personal data from PlayStation accounts to train AI for months before telling users.",
+   "body": "Sony may have been training its AI systems on personal data that it collects automatically from PlayStation accounts. The Verge reports that this may have gone on for the last few months.\n\nUsers were told of the change only last week, according to the report. PlayStation owners received a notification about Sony's updated privacy policy as of December 26th.\n\nThe story matters to PlayStation account holders and to teams that use customer data for AI training.",
+   "why": "It is a reminder to tell users clearly, and in advance, before training AI on their data.",
+   "points": [
+    "Sony may have trained AI on PlayStation account data for the last few months.",
+    "Users were informed of the change only last week, The Verge reports.",
+    "Notifications about the updated privacy policy were sent as of December 26th.",
+    "The story affects PlayStation owners and teams handling customer data."
+   ],
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/61fc48ede9611f.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "PlayStation သည် သင်၏ ကိုယ်ရေးကိုယ်တာဒေတာများဖြင့် AI ကို လပေါင်းများစွာ လေ့ကျင့်နေခဲ့ခြင်း",
+    "points": [
+     "Sony သည် ပြီးခဲ့သည့် လအနည်းငယ်အတွင်း PlayStation အကောင့်ဒေတာများဖြင့် AI ကို လေ့ကျင့်ခဲ့ခြင်း ဖြစ်နိုင်ပါသည်။",
+     "အသုံးပြုသူများကို ယင်းပြောင်းလဲမှုအကြောင်း ပြီးခဲ့သည့်အပတ်ကျမှသာ အသိပေးခဲ့ကြောင်း The Verge က ဖော်ပြပါသည်။",
+     "ပြင်ဆင်ထားသော ကိုယ်ရေးအချက်အလက်မူဝါဒဆိုင်ရာ အသိပေးချက်များကို ဒီဇင်ဘာ 26 ရက်မှ စတင်၍ ပေးပို့ခဲ့ပါသည်။",
+     "ဤသတင်းသည် PlayStation ပိုင်ဆိုင်သူများနှင့် ဖောက်သည်ဒေတာကို ကိုင်တွယ်သော အဖွဲ့များအပေါ် သက်ရောက်မှုရှိပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "feed:9986548295bf",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Anthropic apologized for a hidden module in Claude Desktop that collected device data, and says it is deleting that data.",
+   "body": "Anthropic has apologized after a backlash over a hidden testing module called \"Umber Finch\" in Claude Desktop. The company is deleting the data it collected.\n\nAnthropic says the code was added quietly to test a fraud prevention measure. It says fewer than 10 percent of personal accounts were affected.\n\nThe company promises stricter internal reviews as it tries to regain users' trust. The news matters to Claude Desktop users and to teams that ship desktop AI apps.",
+   "why": "It shows the trust cost of adding undisclosed data collection to an AI app, even for fraud prevention.",
+   "points": [
+    "Anthropic apologized for a hidden Claude Desktop module called \"Umber Finch.\"",
+    "It says fewer than 10 percent of personal accounts were affected.",
+    "The collected data is being deleted, and stricter internal reviews are promised.",
+    "The news matters to Claude Desktop users and teams shipping AI apps."
+   ],
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/29c937bf96f196.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Claude အသုံးပြုသူများ၏ device data ကို လျှို့ဝှက်စုဆောင်းခဲ့သည့်အတွက် Anthropic တောင်းပန်",
+    "points": [
+     "Anthropic သည် \"Umber Finch\" ဟုခေါ်သော Claude Desktop ရှိ ဝှက်ထားသည့် module အတွက် တောင်းပန်ခဲ့သည်။",
+     "ကိုယ်ရေးကိုယ်တာ အကောင့်များ၏ 10 ရာခိုင်နှုန်းအောက်သာ ထိခိုက်ခဲ့ကြောင်း ၎င်းက ဆိုသည်။",
+     "စုဆောင်းထားသော data များကို ဖျက်လျက်ရှိပြီး ပိုမိုတင်းကျပ်သော အတွင်းပိုင်းစိစစ်မှုများ ပြုလုပ်မည်ဟု ကတိပြုထားသည်။",
+     "ဤသတင်းသည် Claude Desktop အသုံးပြုသူများနှင့် AI app များ ထုတ်လုပ်ဖြန့်ချိနေသော အဖွဲ့များအတွက် အရေးပါပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "curated:omnivia",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "OMNIVIA",
+   "org": "ai-forever (Sber)",
+   "src": "arXiv paper and Hugging Face model card",
+   "area": "omni",
+   "what": "An open Russian voice assistant that listens while it speaks, sees your camera or screen, uses tools and can copy a voice from a sample. The speech part is separate from the thinking part, so you can swap in another language model. It speaks Russian only.",
+   "points": [
+    "OMNIVIA is an open voice assistant from ai-forever (Sber) that speaks Russian only.",
+    "It listens while speaking, sees your camera or screen, uses tools and can copy a voice.",
+    "The speech model has about 3B parameters and takes 5.7 GB in 8-bit.",
+    "Speech and thinking are separate parts, so users can choose their own language model."
+   ],
+   "types": [
+    "omni",
+    "speech"
+   ],
+   "size": "About 3B speech model, 5.7 GB in 8-bit, plus a language model of your choice",
+   "pc": "yes",
+   "pcnote": "The makers run the speech part on a 10 GB RTX 3080. The language model needs extra memory or a cloud service.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/5b858742119b68.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "OMNIVIA",
+    "points": [
+     "OMNIVIA သည် ai-forever (Sber) ၏ open အသံလက်ထောက် ဖြစ်ပြီး ရုရှားဘာသာစကားကိုသာ ပြောဆိုသည်။",
+     "၎င်းသည် စကားပြောနေစဉ် နားထောင်နိုင်ခြင်း၊ အသုံးပြုသူ၏ ကင်မရာ သို့မဟုတ် မျက်နှာပြင်ကို ကြည့်ရှုနိုင်ခြင်း၊ ကိရိယာများ အသုံးပြုနိုင်ခြင်းနှင့် အသံကို ပုံတူကူးနိုင်ခြင်းတို့ ရှိသည်။",
+     "စကားပြောမော်ဒယ်တွင် parameter 3B ခန့် ပါဝင်ပြီး 8-bit ဖြင့် 5.7 GB နေရာယူသည်။",
+     "စကားပြောခြင်းနှင့် စဉ်းစားခြင်းသည် သီးခြားအစိတ်အပိုင်းများ ဖြစ်သောကြောင့် အသုံးပြုသူများသည် မိမိနှစ်သက်ရာ language model ကို ရွေးချယ်နိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "curated:grok-4-8-stays-in-a-private-beta",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Grok 4.8 stays in a private beta",
+   "org": "SpaceX (xAI)",
+   "src": "Wccftech and DEV Community, on Musk's post",
+   "area": "frontier",
+   "what": "Many people expected Grok 4.8 on December 29, but Elon Musk said it is only being beta tested inside SpaceX, Tesla and with trusted partners. There is no public release date.",
+   "points": [
+    "Grok 4.8 did not get the public release many people expected on December 29.",
+    "Elon Musk said it is only being beta tested inside SpaceX, Tesla and with trusted partners.",
+    "There is no public release date."
+   ],
+   "pc": "cloud",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/ce768c54b3af65.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Grok 4.8 သည် private beta အဆင့်တွင်သာ ရှိနေဆဲ",
+    "points": [
+     "လူအများ မျှော်လင့်ထားသကဲ့သို့ Grok 4.8 ကို ဒီဇင်ဘာ 29 ရက်တွင် အများပြည်သူသုံးရန် ထုတ်ပြန်ခြင်း မရှိခဲ့ပါ။",
+     "၎င်းကို SpaceX၊ Tesla တို့အတွင်းနှင့် ယုံကြည်ရသော မိတ်ဖက်များထံတွင်သာ beta စမ်းသပ်နေကြောင်း Elon Musk က ပြောကြားခဲ့သည်။",
+     "အများပြည်သူသုံးရန် ထုတ်ပြန်မည့်ရက်ကို သတ်မှတ်ထားခြင်း မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
    "id": "curated:shanghai-plans-ai-models-with-10-trillion-parameters",
    "kind": "post",
    "date": "2026-12-29",
@@ -2965,6 +3280,82 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:6577ca1e06b8",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Claude's office suite",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "agents",
+   "what": "A Verge opinion piece on trying Claude's office suite, which lets people build shareable documents alongside the chatbot.",
+   "body": "A writer at The Verge tried Claude's office suite, including its version of Google Docs. The tools let people build shareable documents right beside the chatbot.\n\nThe writer says the idea makes sense for people who spend a lot of time with Claude at work. Still, something about using it bothered them, and the headline calls it a step toward \"workplace slopification.\"\n\nThe piece is for people deciding how to use AI writing tools at work.",
+   "why": "It raises a question for builders of AI document tools: whether easier writing leads to lower-quality work.",
+   "points": [
+    "A Verge writer tried Claude's office suite and shared their view.",
+    "The suite lets users build shareable documents beside the chatbot.",
+    "The headline warns of a step toward \"workplace slopification.\"",
+    "It is relevant to people using or building AI writing tools."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/e5a84610daacbd.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Claude ၏ office suite",
+    "points": [
+     "The Verge မှ စာရေးသူတစ်ဦးသည် Claude ၏ office suite ကို စမ်းသုံးပြီး ၎င်း၏အမြင်ကို မျှဝေခဲ့သည်။",
+     "ဤ suite သည် အသုံးပြုသူများအား chatbot ၏ဘေးတွင် မျှဝေနိုင်သော စာရွက်စာတမ်းများ ဖန်တီးနိုင်စေပါသည်။",
+     "ခေါင်းစဉ်က \"workplace slopification\" (လုပ်ငန်းခွင်တွင် အရည်အသွေးနိမ့် AI အကြောင်းအရာများ ပြည့်နှက်လာခြင်း) ဆီသို့ ခြေတစ်လှမ်းတိုးလာမှုကို သတိပေးထားသည်။",
+     "AI စာရေးကိရိယာများကို အသုံးပြုနေသူများ သို့မဟုတ် တည်ဆောက်နေသူများနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "feed:0c742d8bacd1",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "A guide to Congress' big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "A Verge guide to what Congress may do on Big Tech and AI regulation after the 2026 midterm elections.",
+   "body": "The Verge looks at plans in Congress for Big Tech and AI regulation. Democrats spoke often about both during the 2026 midterm elections and get a chance to act from January 3rd.\n\nCampaign messages centered on accountability and affordability. Some were tied to fears that AI data centers are raising energy rates.\n\nThe guide is for readers who want to follow possible US technology policy changes.",
+   "why": "New rules on AI or data centers could affect how teams in the US build and run AI products.",
+   "points": [
+    "The Verge outlines plans in Congress for Big Tech and AI regulation.",
+    "Democrats can start acting on their plans from January 3rd.",
+    "Campaign concerns included AI data centers raising energy rates.",
+    "It is for readers following US technology policy."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/0d2d431f767f38.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Big Tech အတွက် Congress ၏ ကြီးမားသော အစီအစဉ်များဆိုင်ရာ လမ်းညွှန်",
+    "points": [
+     "The Verge က Big Tech နှင့် AI စည်းမျဉ်းထိန်းချုပ်ရေးအတွက် Congress ရှိ အစီအစဉ်များကို အကျဉ်းချုပ်ဖော်ပြထားသည်။",
+     "Democrats များသည် January 3 ရက်မှစ၍ ၎င်းတို့၏ အစီအစဉ်များကို စတင်အကောင်အထည်ဖော်နိုင်မည် ဖြစ်သည်။",
+     "မဲဆွယ်ကာလအတွင်း စိုးရိမ်မှုများတွင် AI data center များကြောင့် စွမ်းအင်ခ မြင့်တက်လာခြင်းလည်း ပါဝင်ခဲ့သည်။",
+     "ဤသတင်းသည် US ၏ နည်းပညာမူဝါဒကို စောင့်ကြည့်နေသော စာဖတ်သူများအတွက် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
    }
   },
   {
@@ -4118,6 +4509,88 @@
    }
   },
   {
+   "id": "paper:2612.44332",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "C2A-Kernel-Bench",
+   "url": "https://huggingface.co/papers/2612.44332",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A benchmark of 115 real-world tasks that tests how well coding agents move GPU kernels from NVIDIA CUDA to Huawei Ascend chips.",
+   "body": "C2A-Kernel-Bench tests coding agents on moving kernels from NVIDIA GPUs to Huawei's Ascend 910B3 NPUs. It has 115 real-world tasks that start from upstream CUDA or Triton source code.\n\nThe authors say this work needs deep algorithm changes, not just syntax translation. Ascend chips have separate matrix and vector pipelines, explicit on-chip memory management and synchronization across pipelines.\n\nThe paper frames the job as a loop of profiling, optimizing and validating on target hardware. Migration time, correctness and speed can all be measured. It is for people who study coding agents or port kernels.",
+   "why": "It tests whether coding agents can improve low-level code using real hardware feedback, not only produce code that runs.",
+   "points": [
+    "The benchmark has 115 real-world kernel migration tasks.",
+    "Agents start from CUDA or Triton code and target Huawei's Ascend 910B3 NPUs.",
+    "The setting allows migration time, correctness and speed to be measured.",
+    "It is for coding agent researchers and engineers who port kernels."
+   ],
+   "score": 11,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/ec6f61cd40a278.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "C2A-Kernel-Bench",
+    "points": [
+     "ဤ benchmark တွင် လက်တွေ့ kernel ပြောင်းရွှေ့ခြင်း (migration) လုပ်ငန်း 115 ခု ပါဝင်ပါသည်။",
+     "Agent များသည် CUDA သို့မဟုတ် Triton ကုဒ်မှ စတင်ပြီး Huawei ၏ Ascend 910B3 NPUs များကို ပစ်မှတ်ထား၍ ဆောင်ရွက်ရပါသည်။",
+     "ဤစမ်းသပ်မှုပုံစံဖြင့် ပြောင်းရွှေ့ချိန်၊ မှန်ကန်မှုနှင့် အမြန်နှုန်းတို့ကို တိုင်းတာနိုင်ပါသည်။",
+     "၎င်းသည် coding agent သုတေသီများနှင့် kernel များကို ပြောင်းရွှေ့ရသော အင်ဂျင်နီယာများအတွက် ရည်ရွယ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-30",
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "paper:2612.44940",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "GIFGen-Bench and GIFGen",
+   "url": "https://huggingface.co/papers/2612.44940",
+   "org": "alibaba",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A benchmark for GIF generation from text, images or GIFs, along with an agentic workflow that improves results without changing the image model.",
+   "body": "GIFGen-Bench tests how well systems generate GIFs from text, images or existing GIFs. It scores results across 19 dimensions.\n\nThe paper also presents GIFGen, an agentic workflow that plans, cuts and repairs frames. The authors report that it improves scores while leaving the underlying image model unchanged.\n\nThe work is relevant to people who build or evaluate short animation tools on top of image models.",
+   "why": "It suggests that builders can get better animation from an existing image model by adding a workflow around it.",
+   "points": [
+    "GIFGen-Bench scores GIF generation across 19 dimensions.",
+    "Inputs can be text, images or GIFs.",
+    "The GIFGen workflow raises scores by planning, cutting and repairing frames.",
+    "It is relevant to people building animation tools on image models."
+   ],
+   "score": 11,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.44940v1/agent_workflow_simple.png",
+    "credit": "Figure from the paper by alibaba, arXiv 2612.44940",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.44940"
+   },
+   "my": {
+    "title": "GIFGen-Bench နှင့် GIFGen",
+    "points": [
+     "GIFGen-Bench သည် GIF ဖန်တီးမှုကို ရှုထောင့် 19 ခုဖြင့် အမှတ်ပေး အကဲဖြတ်ပါသည်။",
+     "Input အဖြစ် စာသား၊ ရုပ်ပုံ သို့မဟုတ် GIF များကို အသုံးပြုနိုင်ပါသည်။",
+     "GIFGen workflow သည် frame များကို စီစဉ်ခြင်း၊ ဖြတ်တောက်ခြင်းနှင့် ပြုပြင်ခြင်းတို့ဖြင့် ရမှတ်များကို မြှင့်တင်ပေးပါသည်။",
+     "ရုပ်ပုံမော်ဒယ်များကို အခြေခံ၍ animation ကိရိယာများ တည်ဆောက်နေသူများနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-30"
+   }
+  },
+  {
    "id": "paper:2612.44391",
    "kind": "paper",
    "date": "2026-12-28",
@@ -4155,6 +4628,41 @@
     "my_tries": 1,
     "image_checked": "2026-12-29",
     "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "OpenAI reportedly plans to sell its own AI chips",
+   "org": "OpenAI",
+   "src": "AI Brief and BlockBeats, on a Financial Times report",
+   "area": "other",
+   "what": "The Financial Times reports that OpenAI wants to sell the chip it designed with Broadcom to other companies, to raise sales before a possible stock listing in 2027. The chip is made for running models, not training them. OpenAI hasn't announced a sales plan.",
+   "points": [
+    "The Financial Times reports that OpenAI wants to sell its own AI chip to other companies.",
+    "OpenAI designed the chip with Broadcom for running models, not training them.",
+    "The aim is to raise sales before a possible stock listing in 2027.",
+    "OpenAI has not announced a sales plan."
+   ],
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/de075895a63045.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "OpenAI သည် ကိုယ်ပိုင် AI chip များ ရောင်းချရန် စီစဉ်နေကြောင်း သတင်းထွက်ပေါ်",
+    "points": [
+     "OpenAI သည် ၎င်း၏ ကိုယ်ပိုင် AI chip ကို အခြားကုမ္ပဏီများထံ ရောင်းချလိုကြောင်း Financial Times က ဖော်ပြသည်။",
+     "OpenAI သည် အဆိုပါ chip ကို မော်ဒယ်များ လေ့ကျင့်ရန်အတွက် မဟုတ်ဘဲ မော်ဒယ်များ run ရန်အတွက် Broadcom နှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့သည်။",
+     "ရည်ရွယ်ချက်မှာ 2027 ခုနှစ်တွင် ဖြစ်လာနိုင်သည့် စတော့ဈေးကွက်စာရင်းဝင်ခြင်း မတိုင်မီ ရောင်းအား မြှင့်တင်ရန် ဖြစ်သည်။",
+     "OpenAI က ရောင်းချရေးအစီအစဉ်ကို ကြေညာထားခြင်း မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
    }
   },
   {
@@ -9288,6 +9796,46 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "paper:2612.41890",
+   "kind": "paper",
+   "date": "2026-12-25",
+   "title": "Chronicle",
+   "url": "https://huggingface.co/papers/2612.41890",
+   "org": "Xiamen University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A framework for building and testing voice agents that pair a real-time speaking model with a slower general model working in the background.",
+   "body": "Chronicle covers data creation, post-training and evaluation for voice agents with two parts. A full-duplex front-brain talks in real time, while a generalist back-brain works asynchronously.\n\nIts benchmark, WavAgentBench, has 1,007 live sandbox instances: 749 single-turn snapshots and 258 end-to-end tasks. They span code and general domains and cover direct chat, local tool use and delegated work.\n\nTraining data comes from a simulated user that gives spoken instructions in live sandboxes. The authors also explore post-training with mixed SFT and online RL. The work is for teams building voice agents that carry out tasks.",
+   "why": "It gives voice agent builders a way to test the speaking model alone or together with the full system.",
+   "points": [
+    "Chronicle combines data creation, post-training and evaluation for two-part voice agents.",
+    "WavAgentBench includes 749 single-turn snapshots and 258 end-to-end tasks.",
+    "Tests cover direct chat, local tool use and asynchronous delegation.",
+    "It is for teams building voice agents that complete tasks."
+   ],
+   "score": 12,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/dff40c68fa5d55.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Chronicle",
+    "points": [
+     "Chronicle သည် အစိတ်အပိုင်းနှစ်ခုပါ voice agent များအတွက် ဒေတာဖန်တီးခြင်း၊ post-training နှင့် အကဲဖြတ်ခြင်းတို့ကို ပေါင်းစပ်ထားပါသည်။",
+     "WavAgentBench တွင် single-turn snapshot 749 ခုနှင့် အစမှအဆုံး (end-to-end) လုပ်ငန်း 258 ခု ပါဝင်ပါသည်။",
+     "စမ်းသပ်မှုများတွင် တိုက်ရိုက်စကားပြောခြင်း၊ local tool အသုံးပြုခြင်းနှင့် asynchronous နည်းဖြင့် လုပ်ငန်းလွှဲအပ်ခြင်းတို့ ပါဝင်ပါသည်။",
+     "၎င်းသည် လုပ်ငန်းများကို ပြီးမြောက်အောင် ဆောင်ရွက်ပေးသည့် voice agent များ တည်ဆောက်နေသော အဖွဲ့များအတွက် ရည်ရွယ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-30",
+    "art_ok": "2026-12-30"
    }
   },
   {
@@ -17386,513 +17934,6 @@
    "extra": {
     "types_checked": true,
     "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:eb57984e46fa",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "US AI regulations, from principles to (a lack of) actions",
-   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-   "org": "Ars Technica",
-   "src": "Ars Technica",
-   "area": "other",
-   "what": "Ars Technica talks with Dr. Alondra Nelson about how the US might handle AI regulation.",
-   "body": "Dr. Alondra Nelson speaks with Ars Technica about how the US might handle AI regulation.\n\nThe headline describes a path from principles to a lack of action. The feed text gives no details on specific rules or proposals.",
-   "why": "US rules on AI could shape what builders are allowed to ship and what they must document.",
-   "points": [
-    "Dr. Alondra Nelson discusses how the US might regulate AI.",
-    "The headline points to a gap between stated principles and action.",
-    "The piece is for readers who follow US AI policy."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/76e43a0fce2cd5.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "အမေရိကန်၏ AI စည်းမျဉ်းများ - မူဝါဒသဘောတရားများမှ လုပ်ဆောင်ချက်များ (မရှိခြင်း) ဆီသို့",
-    "points": [
-     "ဒေါက်တာ Alondra Nelson က အမေရိကန်အနေဖြင့် AI ကို မည်သို့ ထိန်းကျောင်းနိုင်မည်ကို ဆွေးနွေးထားသည်။",
-     "ခေါင်းစဉ်က ကြေညာထားသော မူများနှင့် လက်တွေ့လုပ်ဆောင်ချက်ကြားရှိ ကွာဟချက်ကို ထောက်ပြထားသည်။",
-     "ဤဆောင်းပါးသည် အမေရိကန်၏ AI မူဝါဒကို စောင့်ကြည့်နေသော စာဖတ်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.39254",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
-   "url": "http://arxiv.org/abs/2612.39254v1",
-   "org": "Kaibo Xiang et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A latent world model for goal-based planning when the current view and the goal image differ in camera pose or background.",
-   "body": "Planning toward a goal image can fail when the current view and the goal differ in camera pose or background, even if the model saw both in training. MV-JEPA trains on synchronized views and matches each view's prediction to the next state as seen from all views.\n\nAcross three simulated environments, mean planning success under mismatched conditions was 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. The authors say MV-JEPA beats that baseline with the same data.\n\nAt planning time it needs one current view and one goal image. It is aimed at people working on robot planning.",
-   "why": "It suggests that adding more camera views to training data is not enough, and that the training loss must also link the views.",
-   "points": [
-    "MV-JEPA predicts the next state across all synchronized views from each single view.",
-    "Under mismatched views, LeWorldModel reached 1.2% mean success and a two-view baseline reached 0.6%.",
-    "Planning needs only one current view and one goal image.",
-    "Tests covered three simulated environments."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/705dec2d05fb94.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "MV-JEPA: ကွဲပြားသော လေ့လာမြင်ကွင်းအခြေအနေများတွင် အစီအစဉ်ချရန်အတွက် World Model",
-    "points": [
-     "MV-JEPA သည် မြင်ကွင်းတစ်ခုချင်းစီမှနေ၍ ချိန်ကိုက်ထားသော မြင်ကွင်းအားလုံးရှိ နောက်အခြေအနေကို ခန့်မှန်းသည်။",
-     "မြင်ကွင်းများ မကိုက်ညီသည့်အခါ LeWorldModel သည် ပျမ်းမျှ အောင်မြင်မှု 1.2% ရရှိပြီး မြင်ကွင်းနှစ်ခုသုံး baseline က 0.6% ရရှိခဲ့သည်။",
-     "အစီအစဉ်ချရန် လက်ရှိမြင်ကွင်းတစ်ခုနှင့် ပန်းတိုင်ပုံတစ်ပုံသာ လိုအပ်သည်။",
-     "စမ်းသပ်မှုများတွင် simulation ပတ်ဝန်းကျင် သုံးခု ပါဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.39173",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-   "url": "http://arxiv.org/abs/2612.39173v1",
-   "org": "Haobo Li et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A reinforcement learning post-training method that makes robot world models follow the given actions more faithfully.",
-   "body": "World models that predict future frames from robot actions can give different outcomes when only the sampling seed changes. The authors trace this mainly to the early denoising steps, which set the interaction. Later steps mostly affect visual detail.\n\nThey also find that a reward based only on image similarity can be gamed: the model learns to suppress arm motion that is hard to predict, which contradicts the given actions.\n\nDreamTamer focuses training on the early steps and does not rely on visual similarity alone for its reward. It is for teams that use world models for policy learning, planning or evaluation.",
-   "why": "If you test or train robot policies in a world model, seed-dependent outcomes can make the results unreliable.",
-   "points": [
-    "Changing only the sampling seed can change the predicted outcome of the same robot actions.",
-    "The variation comes mainly from early denoising steps.",
-    "An image-similarity reward alone led the model to suppress hard-to-predict arm motion.",
-    "DreamTamer concentrates reinforcement learning on the steps that decide the outcome."
-   ],
-   "types": [
-    "world",
-    "video"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.39173v1/acwm_sensitivity.png",
-    "credit": "Figure from the paper by Haobo Li et al., arXiv 2612.39173",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.39173"
-   },
-   "my": {
-    "title": "DreamTamer: Action Conditioned World Model များတွင် ကံကောင်း၍ရသော နမူနာများမှ စိတ်ချရသော အနာဂတ်ခန့်မှန်းချက်များဆီသို့",
-    "points": [
-     "Sampling seed တစ်ခုတည်းကို ပြောင်းရုံဖြင့် တူညီသော ရိုဘော့လုပ်ဆောင်ချက်များအတွက် ခန့်မှန်းရလဒ် ပြောင်းလဲသွားနိုင်သည်။",
-     "ဤကွဲလွဲမှုသည် အဓိကအားဖြင့် အစောပိုင်း denoising အဆင့်များမှ လာသည်။",
-     "ပုံချင်းဆင်တူမှုအပေါ် အခြေခံသည့် reward တစ်ခုတည်းကြောင့် မော်ဒယ်သည် ခန့်မှန်းရခက်သော လက်တံလှုပ်ရှားမှုကို ဖိနှိပ်ခဲ့သည်။",
-     "DreamTamer သည် reinforcement learning ကို ရလဒ်အား အဆုံးအဖြတ်ပေးသည့် အဆင့်များပေါ်တွင် အာရုံစိုက်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.39048",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
-   "url": "http://arxiv.org/abs/2612.39048v1",
-   "org": "Qiulin Ding et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method that helps vision-language-action models dock with targets that are being moved by wind.",
-   "body": "MARLIN-VLA adds two parts to existing vision-language-action models. One is a simulated event-like motion map built from RGB input. The other is extra supervision on middle layers, tied to docking geometry.\n\nIn simulation, strict docking success rose from 23.1% to 46.9% on OpenVLA-OFT, from 11.1% to 27.3% on SmolVLA, and from 34.9% to 44.7% on pi0.5. On a physical robot, replay success rose from 11.7% to 32.2%, and closed-loop docking worked under real wind loads.\n\nThe authors also trained 19 models and ran 8,550 simulated episodes to study which layers to supervise. The work is for robotics teams doing fine manipulation.",
-   "why": "It shows gains on three different base models from adding motion cues and middle-layer supervision, using only RGB input.",
-   "points": [
-    "It combines a motion map from RGB input with supervision on middle layers.",
-    "Simulated strict docking success on OpenVLA-OFT rose from 23.1% to 46.9%.",
-    "Replay success on a physical robot rose from 11.7% to 32.2%.",
-    "A study of supervision depth covered 19 models and 8,550 simulated episodes."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/01712c1e52f46e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "MARLIN-VLA: အနှောင့်အယှက်ရှိသော Docking အတွက် Intermediate-Layer Network များဖြင့် လှုပ်ရှားမှုကို သိရှိသည့် Representation Learning",
-    "points": [
-     "၎င်းသည် RGB input မှရသော motion map (လှုပ်ရှားမှုမြေပုံ) ကို အလယ်အလွှာများအပေါ် supervision ပြုခြင်းနှင့် ပေါင်းစပ်ထားသည်။",
-     "OpenVLA-OFT တွင် simulation အတွင်း တင်းကျပ်သော docking အောင်မြင်မှုသည် 23.1% မှ 46.9% သို့ မြင့်တက်ခဲ့သည်။",
-     "ရိုဘော့အစစ်ပေါ်တွင် replay အောင်မြင်မှုသည် 11.7% မှ 32.2% သို့ မြင့်တက်ခဲ့သည်။",
-     "Supervision အနက်ကို လေ့လာမှုတွင် မော်ဒယ် 19 ခုနှင့် simulation episode 8,550 ပါဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.38998",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics",
-   "url": "http://arxiv.org/abs/2612.38998v1",
-   "org": "Zhizhong Fu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A planning framework for medical robots that uses a world model to choose preparatory actions that make later target actions work better.",
-   "body": "How well an action works depends on the conditions when it is carried out. DCC does not treat poor conditions as fixed. It plans preparatory actions that change them first.\n\nAn action-conditioned world model forecasts full preparation and execution sequences. Paired comparisons separate the direct effect of preparation from its effect on the later action. Plans are compared with acting immediately under equal step or time budgets.\n\nAt runtime, a stage controller decides when to move from preparation to execution. The work is for researchers in image-guided medical robotics. The available text gives no result numbers.",
-   "why": "It offers a way to check whether a preparatory step is worth its cost compared with acting right away.",
-   "points": [
-    "DCC plans preparatory actions that improve conditions for a later target action.",
-    "A world model forecasts the full preparation and execution sequence.",
-    "Plans are compared with immediate execution under equal step or time budgets.",
-    "It is meant for image-guided medical robotics."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/f6f564c9f6c2bb.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "DCC-WM: ဆေးဘက်ဆိုင်ရာ ရိုဘော့နည်းပညာတွင် ပုံရိပ်လမ်းညွှန် လုပ်ဆောင်ချက် အစီအစဉ်ချရန်အတွက် Demasking Causal Construction",
-    "points": [
-     "DCC သည် နောက်ပိုင်း ပစ်မှတ်လုပ်ဆောင်ချက်အတွက် အခြေအနေများ ပိုကောင်းလာစေမည့် ကြိုတင်ပြင်ဆင်ရေး လုပ်ဆောင်ချက်များကို စီစဉ်သည်။",
-     "World model တစ်ခုက ပြင်ဆင်မှုနှင့် အကောင်အထည်ဖော်မှု အစီအစဉ်တစ်ခုလုံးကို ကြိုတင်ခန့်မှန်းသည်။",
-     "အဆင့်အရေအတွက် သို့မဟုတ် အချိန်ကန့်သတ်ချက် တူညီစွာထား၍ အစီအစဉ်များကို ချက်ချင်းလုပ်ဆောင်ခြင်းနှင့် နှိုင်းယှဉ်သည်။",
-     "၎င်းကို ပုံရိပ်လမ်းညွှန် ဆေးဘက်ဆိုင်ရာ ရိုဘော့နည်းပညာအတွက် ရည်ရွယ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.38820",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
-   "url": "http://arxiv.org/abs/2612.38820v1",
-   "org": "Niraj Pudasaini et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A study showing that fine-tuning a robot world model on data with unrecorded outside forces can make it stop detecting those forces.",
-   "body": "World models have no input for outside forces. If a robot is pulled during data collection and the pull is not recorded, fine-tuning teaches the model that the motion was the robot's own.\n\nFor a simulated Unitree G1 humanoid, a model fine-tuned on walks with unrecorded hand tugs detected 2% of 20 N tugs. One fine-tuned on walks without tugs detected 98%. Prediction error improved in both cases, so the usual check misses the problem. Tugs in only 2% of walks had nearly the same effect.\n\nThe proposed fix feeds the original model's own force estimate into fine-tuning, with no force sensor. It is for teams that fine-tune on robot logs.",
-   "why": "Lower prediction error after fine-tuning can hide the loss of an ability the robot needs, so force sensing should be tested directly.",
-   "points": [
-    "Fine-tuning on unrecorded tugs cut detection of 20 N tugs to 2%.",
-    "A model fine-tuned on walks without tugs detected 98%.",
-    "Prediction error improved in both cases, so it did not reveal the loss.",
-    "The fix uses the original model's force estimate as an extra input."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/ee554e796a99cc.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ပြင်ပအားများကို သိရှိနိုင်စွမ်း မဆုံးရှုံးစေဘဲ World Model များကို Fine-Tuning လုပ်ခြင်း",
-    "points": [
-     "မှတ်တမ်းမတင်ထားသော ဆွဲအားများပါသည့် ဒေတာဖြင့် fine-tuning လုပ်ရာ 20 N ဆွဲအားများကို သိရှိနိုင်မှု 2% သို့ ကျဆင်းသွားသည်။",
-     "ဆွဲအားမပါသော လမ်းလျှောက်မှုများဖြင့် fine-tune လုပ်ထားသည့် မော်ဒယ်က 98% ကို သိရှိနိုင်ခဲ့သည်။",
-     "ခန့်မှန်းမှုအမှားသည် အခြေအနေနှစ်ရပ်စလုံးတွင် ပိုကောင်းလာသဖြင့် ဤဆုံးရှုံးမှုကို မဖော်ပြနိုင်ခဲ့ပါ။",
-     "ဖြေရှင်းနည်းမှာ မူရင်းမော်ဒယ်၏ အားခန့်မှန်းချက်ကို အပို input အဖြစ် အသုံးပြုခြင်း ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.38689",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "IC²: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
-   "url": "http://arxiv.org/abs/2612.38689v1",
-   "org": "Hong Hong et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A drone planning method that uses a world model to imagine where a path ends, then corrects the path toward a goal image.",
-   "body": "In this task, a drone must fly to the place where a goal image was taken. Existing world-model methods imagine many candidate paths and reduce each to a single score, which loses the direction of the needed correction and adds computation.\n\nIC² imagines the view at the end of one path with a frozen world model. A lightweight comparator then predicts a position and heading correction from the difference with the goal image. This needs very few world-model rollouts.\n\nThe authors report that it outperforms state-of-the-art methods in offline and closed-loop simulation tests. It is for people building drone navigation.",
-   "why": "Correcting a path directly, instead of scoring many candidates, could cut the compute cost of planning with world models.",
-   "points": [
-    "IC² corrects a path using the difference between an imagined view and the goal image.",
-    "A small comparator predicts changes in position and heading.",
-    "The world model stays frozen and needs very few rollouts.",
-    "The authors report better results than earlier methods in simulation."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/29787a47baff1a.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "IC²: ဝေဟင်မှ Image-Goal Navigation အတွက် World Model များဖြင့် စိတ်ကူး-နှိုင်းယှဉ်-ပြင်ဆင် အစီအစဉ်ချခြင်း",
-    "points": [
-     "IC² သည် စိတ်ကူးပုံဖော်ထားသော မြင်ကွင်းနှင့် ပန်းတိုင်ပုံကြား ကွာခြားချက်ကို အသုံးပြု၍ လမ်းကြောင်းကို ပြင်ဆင်သည်။",
-     "သေးငယ်သော comparator (နှိုင်းယှဉ်စက်) တစ်ခုက တည်နေရာနှင့် ဦးတည်ရာ အပြောင်းအလဲများကို ခန့်မှန်းသည်။",
-     "World model ကို ပြောင်းလဲခြင်းမရှိဘဲ (frozen) ထားပြီး rollout အနည်းငယ်သာ လိုအပ်သည်။",
-     "စာတမ်းရေးသူများက simulation တွင် ယခင်နည်းလမ်းများထက် ပိုကောင်းသော ရလဒ်များ ရရှိကြောင်း ဖော်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.38688",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation",
-   "url": "http://arxiv.org/abs/2612.38688v1",
-   "org": "Rafael Miguel Andrade Costa et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A rule for deciding how far ahead a robot should trust a world model's forecast when grasping moving objects.",
-   "body": "A robot grasping a moving object must act on where the object will be. An earlier method forecasts visual tokens for a frozen policy and stops when sampled forecasts vary too much. That variance treats all tokens equally, though some affect the action far more than others.\n\nAction-risk halting changes only the acceptance rule. A lightweight risk head predicts whether the action on a forecast would differ too much from the action on the true future view. If no forecast is accepted, the robot uses the current observation.\n\nThe authors tested it with an OpenVLA policy in 12 simulated dynamic manipulation settings. It is for robotics teams handling moving objects.",
-   "why": "It judges forecasts by their effect on the robot's action, and can be added without changing the policy or the forecast model.",
-   "points": [
-    "The method replaces only the rule that accepts or rejects a forecast.",
-    "A small risk head is trained in simulation and calibrated on held-out episodes.",
-    "The robot falls back to the current observation when no forecast is accepted.",
-    "Tests used an OpenVLA policy in 12 simulated settings."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.38688v1/figures/fig1.jpeg",
-    "credit": "Figure from the paper by Rafael Miguel Andrade Costa et al., arXiv 2612.38688",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.38688"
-   },
-   "my": {
-    "title": "အရေးကြီးသည့်အရာကို ခန့်မှန်းခြင်း- Dynamic Robot Manipulation တွင် Latent Forecast များကို လက်ခံရန် Calibrated Action Risk",
-    "points": [
-     "ဤနည်းလမ်းသည် ခန့်မှန်းချက်ကို လက်ခံခြင်း သို့မဟုတ် ပယ်ချခြင်း ပြုသည့် စည်းမျဉ်းကိုသာ အစားထိုးသည်။",
-     "သေးငယ်သော risk head တစ်ခုကို simulation ထဲတွင် လေ့ကျင့်ပြီး သီးသန့်ချန်ထားသော episode များဖြင့် calibrate လုပ်သည်။",
-     "မည်သည့်ခန့်မှန်းချက်ကိုမျှ လက်မခံပါက ရိုဘော့သည် လက်ရှိ observation ကိုသာ ပြန်လည်အသုံးပြုသည်။",
-     "စမ်းသပ်မှုများတွင် OpenVLA policy ကို simulation အခြေအနေ 12 မျိုး၌ အသုံးပြုခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.38437",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency",
-   "url": "http://arxiv.org/abs/2612.38437v1",
-   "org": "Youngjin Hong et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A small add-on that corrects delayed commands from vision-language-action models using the robot's current state, camera input and recent actions.",
-   "body": "Vision-language-action models take time to run, so their commands can be out of date when the robot acts. NUDGE adjusts each command at every step without using language or the model's hidden features. It learns a bounded change around the original action.\n\nAcross 40 LIBERO tasks, its success was comparable to the A2C2 corrector at the two largest trained delays. It used 38.5 times fewer parameters and had 12.9% lower action jerk in simulation.\n\nNUDGE+ has the same design but trains on delayed rollouts, and raises success at unseen delays on LIBERO Spatial. The work is for teams running slow policies on real robots.",
-   "why": "It handles inference delay with a small separate module, so the main robot model can stay frozen.",
-   "points": [
-    "NUDGE corrects out-of-date robot commands at each step.",
-    "It uses 38.5 times fewer parameters than the A2C2 corrector.",
-    "Action jerk was 12.9% lower than A2C2 in simulation.",
-    "It trains on recorded demonstrations and leaves the main model frozen."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/7e1b3355190f06.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "NUDGE: Latency ရှိချိန်တွင် Vision-Language-Action Model များအတွက် ထိရောက်သော Structured Action Correction",
-    "points": [
-     "NUDGE သည် ခေတ်နောက်ကျနေသော ရိုဘော့ command များကို အဆင့်တိုင်းတွင် ပြင်ဆင်ပေးသည်။",
-     "A2C2 corrector ထက် parameter 38.5 ဆ ပိုနည်းစွာ အသုံးပြုသည်။",
-     "Simulation တွင် action jerk (လှုပ်ရှားမှု ဆောင့်ခြင်း) သည် A2C2 ထက် 12.9% ပိုနည်းခဲ့သည်။",
-     "၎င်းသည် မှတ်တမ်းတင်ထားသော သရုပ်ပြမှုများဖြင့် လေ့ကျင့်ပြီး ပင်မ model ကို မပြောင်းလဲဘဲ ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.38306",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-   "url": "http://arxiv.org/abs/2612.38306v1",
-   "org": "Guangyang Wu et al.",
-   "src": "arXiv",
-   "area": "agents",
-   "what": "A system that lets a language-model agent control a robot by rehearsing its programs in a world model it builds while working.",
-   "body": "Robot-use agents let an off-the-shelf language model run a robot through software, with no robot data or training. Unlike coding agents, they have no tests or undo, so they often learn by trial and error on the robot.\n\nWorldRUA rehearses every program in its own world model and runs only the steps certified as safe. The model is coarse in most places and precise where the next contact needs it. If a step cannot be certified, the agent moves a camera to learn more.\n\nThe model stays with the scene for later tasks. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes. It is for people building robot agents.",
-   "why": "It gives robot agents something like the tests and saved state that coding agents rely on.",
-   "points": [
-    "The agent rehearses each program before running it on the robot.",
-    "Only steps that the rehearsal certifies as safe are carried out.",
-    "It succeeds in 90.6% of episodes on RoboTwin 2.0.",
-    "The world model is kept, so later tasks start from what is known."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/cd190fd3938e14.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "WorldRUA: World Model ပါဝင်ပြီးသား Zero-Shot Robot-Use Agent များ",
-    "points": [
-     "Agent သည် program တစ်ခုစီကို ရိုဘော့ပေါ်တွင် မ run မီ ကြိုတင်အစမ်းလေ့ကျင့်သည်။",
-     "အစမ်းလေ့ကျင့်မှုက ဘေးကင်းကြောင်း အတည်ပြုသည့် အဆင့်များကိုသာ လက်တွေ့လုပ်ဆောင်သည်။",
-     "RoboTwin 2.0 ပေါ်ရှိ episode များ၏ 90.6% တွင် အောင်မြင်သည်။",
-     "World model ကို သိမ်းထားသဖြင့် နောက်ပိုင်း task များသည် သိထားပြီးသား အချက်များမှ စတင်နိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.39768",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "MimicNow",
-   "url": "http://arxiv.org/abs/2612.39768v1",
-   "org": "Yen-Jen Wang et al.",
-   "src": "arXiv",
-   "area": "research",
-   "what": "A framework that trains a humanoid robot controller to follow recorded motions. It trains in 15 minutes on one consumer GPU.",
-   "body": "MimicNow trains a humanoid motion tracker in 15 minutes on one RTX 5090. In simulation, it tracks all 129,514 BONES-SEED clips with zero failures across ten runs.\n\nThe authors say SuperMimic needs 19.6 GPU-hours for zero failures. Other methods trained for 15 minutes still fail on 18 to 496 clips on average.\n\nA learned world model screens the full motion library more than 10x faster than physics simulation and helps target clips that keep failing. A barrier based on robot geometry keeps training where the world model is accurate. It is for humanoid robotics teams.",
-   "why": "Training that takes minutes on one consumer GPU lets small robotics teams test ideas far more often.",
-   "points": [
-    "MimicNow trains a humanoid motion tracker in 15 minutes on one RTX 5090.",
-    "It tracked all 129,514 clips in simulation with zero failures.",
-    "The authors say SuperMimic needs 19.6 GPU-hours for the same coverage.",
-    "It is for teams training humanoid robot controllers."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.39768v1/overview.png",
-    "credit": "Figure from the paper by Yen-Jen Wang et al., arXiv 2612.39768",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.39768"
-   },
-   "my": {
-    "title": "MimicNow",
-    "points": [
-     "MimicNow သည် humanoid motion tracker တစ်ခုကို RTX 5090 တစ်လုံးတည်းဖြင့် 15 မိနစ်အတွင်း လေ့ကျင့်ပေးသည်။",
-     "Simulation တွင် clip 129,514 ခုလုံးကို တစ်ခုမျှ မအောင်မြင်ခြင်းမရှိဘဲ track လုပ်နိုင်ခဲ့သည်။",
-     "ထိုမျှ လွှမ်းခြုံနိုင်ရန် SuperMimic သည် 19.6 GPU-hours လိုအပ်သည်ဟု စာတမ်းရေးသူများက ဆိုသည်။",
-     "၎င်းသည် humanoid ရိုဘော့ controller များကို လေ့ကျင့်နေသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.39633",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "Locally Linear World Model (L²WM)",
-   "url": "http://arxiv.org/abs/2612.39633v1",
-   "org": "Yupu Yao et al.",
-   "src": "arXiv",
-   "area": "research",
-   "what": "A world model for visual planning that keeps the full state but predicts the effect of each action in a small subspace, which speeds up planning.",
-   "body": "World models used for planning must hold rich state while predicting the effects of thousands of possible actions. The authors tested four visual control benchmarks and found that the immediate effects of actions are locally low-dimensional, even when states are not.\n\nL²WM uses this. It keeps the full latent state but limits each update to a small subspace that depends on history, so candidate actions can be encoded in parallel.\n\nIt reaches 93.3% average planning success, 10.0 percentage points above LeWM, and cuts mean planning latency by a factor of 9.66. It is for people building planners on world models.",
-   "why": "It shows a way to make world-model planning much faster while also raising success on the tested benchmarks.",
-   "points": [
-    "The authors found that immediate action effects are locally low-dimensional.",
-    "L²WM reaches 93.3% average planning success across four benchmarks.",
-    "It beats LeWM by 10.0 points and cuts mean planning latency 9.66 times.",
-    "It is for people building visual planners on world models."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.39633v1/operator.png",
-    "credit": "Figure from the paper by Yupu Yao et al., arXiv 2612.39633",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.39633"
-   },
-   "my": {
-    "title": "Locally Linear World Model (L²WM)",
-    "points": [
-     "Action များ၏ ချက်ချင်းသက်ရောက်မှုများသည် local အားဖြင့် low-dimensional ဖြစ်ကြောင်း စာတမ်းရေးသူများ တွေ့ရှိခဲ့သည်။",
-     "L²WM သည် benchmark လေးခုတွင် ပျမ်းမျှ planning အောင်မြင်နှုန်း 93.3% ရရှိသည်။",
-     "၎င်းသည် LeWM ကို 10.0 မှတ်ဖြင့် ကျော်လွန်ပြီး ပျမ်းမျှ planning latency ကို 9.66 ဆ လျှော့ချပေးသည်။",
-     "၎င်းသည် world model များအပေါ် အခြေခံ၍ visual planner များ တည်ဆောက်နေသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
     "my_tries": 1
    }
   }
