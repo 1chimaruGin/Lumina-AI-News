@@ -260,6 +260,10 @@ main{padding:28px 0 64px;min-height:70vh}
 .band>*:not(.cover){position:relative;z-index:1}
 .band h1{font:800 clamp(30px,4.5vw,50px)/1.05 var(--sans);letter-spacing:-.03em;margin:0}
 .band p{margin:8px 0 0;max-width:64ch;color:rgba(255,255,255,.86)}
+.bandlink{align-self:flex-start;margin-top:12px;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;font:600 14px/1.3 var(--sans);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.bandlink:hover{background:rgba(255,255,255,.26)}
+.bandlink [lang=my]{line-height:1.7}
+.dayhd{font:700 15px/1.3 var(--sans);color:var(--mute);margin:26px 0 12px}
 
 /* story */
 .crumbs{display:flex;align-items:center;gap:8px;font:600 14px var(--sans);color:var(--mute);margin-bottom:18px}
@@ -704,7 +708,7 @@ footer a{color:var(--ink)}
 {
 const AREAS={frontier:"Frontier models",open:"Open models",omni:"Live & omni",vlm:"Vision & robotics",media:"Image, video & voice",agents:"Agents & coding",research:"Research",other:"Industry & policy"};
 const BLURB={frontier:"New closed models from the big labs.",open:"Models you can download, with a GPU check for each.",omni:"Models that listen, watch and talk at the same time.",vlm:"Vision-language models, robot policies and world models.",media:"Image, video, music and voice generation.",agents:"Coding agents, tools and agent research.",research:"Papers the community is talking about.",other:"Funding, chips, policy and company news."};
-const NAV=[["","Front page"],["local","Runs locally"],["models","Models"],["vlm","Vision & robotics"],["research","Research"],["agents","Agents"],["media","Media"],["other","Industry"],["briefings","Briefings"]];
+const NAV=[["","Front page"],["hot","Hot news"],["briefings","Briefings"],["local","Runs locally"],["models","Models"],["vlm","Vision & robotics"],["research","Research"],["agents","Agents"],["media","Media"],["other","Industry"]];
 const SECTION_AREAS={models:["frontier","open","omni"]};
 const PAIR={frontier:"#1f2a3d",open:"#1c3029",omni:"#36211f",vlm:"#3a2c18",media:"#28243a",agents:"#1b2f35",research:"#352530",other:"#22262d"};
 const HEX={frontier:"#6585b8",open:"#5a9a82",omni:"#c07a6c",vlm:"#c79a52",media:"#8c80b8",agents:"#5c9aa8",research:"#b4829b",other:"#7d8693"};
@@ -815,18 +819,13 @@ const MOBILE=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 const SICON={
  share:'<path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/>',
  link:'<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
- fb:'<path d="M15 8h-2a1 1 0 0 0-1 1v3h3l-.5 3H12v7"/><circle cx="12" cy="12" r="10"/>',
- msg:'<path d="M12 3C7 3 3 6.6 3 11c0 2.4 1.2 4.6 3.1 6V21l3-1.6c.9.3 1.9.4 2.9.4 5 0 9-3.6 9-8s-4-8-9-8z"/><path d="M7 13l3-3 2.5 2.5L16 9l-3 3.5-2.5-2.5z"/>',
- tt:'<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.4 5 4.6"/>',
- tg:'<path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l8-6"/>',
- x:'<path d="M4 4l16 16M20 4L4 20"/>',
- in:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>',
- wa:'<path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/>',
  spark:'<path d="M12 3.5l2.2 5.3 5.3 2.2-5.3 2.2L12 18.5l-2.2-5.3L4.5 11l5.3-2.2z"/>',
  bubble:'<path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4A8 8 0 1 1 20 12z"/>',
- more:'<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
- vb:'<path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M9 8c0 2.5 2 4.5 4.5 4.5"/>'};
-const sico=k=>`<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SICON[k]}</svg>`;
+ more:'<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'};
+const BRAND={fb:"M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z",x:"M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z",msg:"M12 0C5.24 0 0 4.952 0 11.64c0 3.499 1.434 6.521 3.769 8.61a.96.96 0 0 1 .323.683l.065 2.135a.96.96 0 0 0 1.347.85l2.381-1.053a.96.96 0 0 1 .641-.046A13 13 0 0 0 12 23.28c6.76 0 12-4.952 12-11.64S18.76 0 12 0m6.806 7.44c.522-.03.971.567.63 1.094l-4.178 6.457a.707.707 0 0 1-.977.208l-3.87-2.504a.44.44 0 0 0-.49.007l-4.363 3.01c-.637.438-1.415-.317-.995-.966l4.179-6.457a.706.706 0 0 1 .977-.21l3.87 2.505c.15.097.344.094.491-.007l4.362-3.008a.7.7 0 0 1 .364-.13",tt:"M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z",tg:"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z",wa:"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z",vb:"M11.4 0C9.473.028 5.333.344 3.02 2.467 1.302 4.187.696 6.7.633 9.817.57 12.933.488 18.776 6.12 20.36h.003l-.004 2.416s-.037.977.61 1.177c.777.242 1.234-.5 1.98-1.302.407-.44.972-1.084 1.397-1.58 3.85.326 6.812-.416 7.15-.525.776-.252 5.176-.816 5.892-6.657.74-6.02-.36-9.83-2.34-11.546-.596-.55-3.006-2.3-8.375-2.323 0 0-.395-.025-1.037-.017zm.058 1.693c.545-.004.88.017.88.017 4.542.02 6.717 1.388 7.222 1.846 1.675 1.435 2.53 4.868 1.906 9.897v.002c-.604 4.878-4.174 5.184-4.832 5.395-.28.09-2.882.737-6.153.524 0 0-2.436 2.94-3.197 3.704-.12.12-.26.167-.352.144-.13-.033-.166-.188-.165-.414l.02-4.018c-4.762-1.32-4.485-6.292-4.43-8.895.054-2.604.543-4.738 1.996-6.173 1.96-1.773 5.474-2.018 7.11-2.03zm.38 2.602c-.167 0-.303.135-.304.302 0 .167.133.303.3.305 1.624.01 2.946.537 4.028 1.592 1.073 1.046 1.62 2.468 1.633 4.334.002.167.14.3.307.3.166-.002.3-.138.3-.304-.014-1.984-.618-3.596-1.816-4.764-1.19-1.16-2.692-1.753-4.447-1.765zm-3.96.695c-.19-.032-.4.005-.616.117l-.01.002c-.43.247-.816.562-1.146.932-.002.004-.006.004-.008.008-.267.323-.42.638-.46.948-.008.046-.01.093-.007.14 0 .136.022.27.065.4l.013.01c.135.48.473 1.276 1.205 2.604.42.768.903 1.5 1.446 2.186.27.344.56.673.87.984l.132.132c.31.308.64.6.984.87.686.543 1.418 1.027 2.186 1.447 1.328.733 2.126 1.07 2.604 1.206l.01.014c.13.042.265.064.402.063.046.002.092 0 .138-.008.31-.036.627-.19.948-.46.004 0 .003-.002.008-.005.37-.33.683-.72.93-1.148l.003-.01c.225-.432.15-.842-.18-1.12-.004 0-.698-.58-1.037-.83-.36-.255-.73-.492-1.113-.71-.51-.285-1.032-.106-1.248.174l-.447.564c-.23.283-.657.246-.657.246-3.12-.796-3.955-3.955-3.955-3.955s-.037-.426.248-.656l.563-.448c.277-.215.456-.737.17-1.248-.217-.383-.454-.756-.71-1.115-.25-.34-.826-1.033-.83-1.035-.137-.165-.31-.265-.502-.297zm4.49.88c-.158.002-.29.124-.3.282-.01.167.115.312.282.324 1.16.085 2.017.466 2.645 1.15.63.688.93 1.524.906 2.57-.002.168.13.306.3.31.166.003.305-.13.31-.297.025-1.175-.334-2.193-1.067-2.994-.74-.81-1.777-1.253-3.05-1.346h-.024zm.463 1.63c-.16.002-.29.127-.3.287-.008.167.12.31.288.32.523.028.875.175 1.113.422.24.245.388.62.416 1.164.01.167.15.295.318.287.167-.008.295-.15.287-.317-.03-.644-.215-1.178-.58-1.557-.367-.378-.893-.574-1.52-.607h-.018z",in:"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"};
+const BRANDC={fb:"#0866FF",x:"currentColor",msg:"#0084FF",tt:"currentColor",tg:"#26A5E4",wa:"#25D366",vb:"#7360F2",in:"#0A66C2"};
+/* Brand marks (Simple Icons, CC0; LinkedIn drawn to its official mark) are filled; our own icons are outlines. color=true uses the brand colour, for the share sheet. */
+const sico=(k,sz=16,color=false)=>BRAND[k]?`<svg class="bm" viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="${color?BRANDC[k]:"currentColor"}" aria-hidden="true"><path fill-rule="evenodd" d="${BRAND[k]}"/></svg>`:`<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SICON[k]}</svg>`;
 /* opts: url, title, kind ("story" or "brief"), id (story id or briefing key) */
 function shareLinks(o){
   const u=encodeURIComponent(o.url),t=encodeURIComponent(o.title),ut=encodeURIComponent(o.title+" "+o.url);
@@ -853,7 +852,7 @@ function shareBar(o){
 }
 function openSheet(o){
   const dl=$("shdlg");$("shurl").textContent=o.url.replace(/^https?:\/\//,"");
-  $("shgrid").innerHTML=shareLinks(o).map(([k,l,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener">${sico(k).replace('width="16" height="16"','width="22" height="22"')}${l}</a>`).join("")+`<button type="button" data-sheet="tiktok">${sico("tt").replace('width="16" height="16"','width="22" height="22"')}TikTok</button>`;
+  $("shgrid").innerHTML=shareLinks(o).map(([k,l,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener">${sico(k,22,true)}${l}</a>`).join("")+`<button type="button" data-sheet="tiktok">${sico("tt",22,true)}TikTok</button>`;
   dl._o=o;dl.showModal();
 }
 function toast(msg){const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
@@ -1195,9 +1194,24 @@ function briefPage(key){
 ${briefBody(d,".")}${shareBar({url:briefShareUrl(d),title:kind+": "+periodText(d),kind:"brief",id:bkey(d)})}
 <section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>`;
 }
+/* Hot news: the stories flagged hot in the past week, the newest one from each area first, then the rest by day.
+   Briefings are the written summary of everything; this page is the short list of the biggest single stories. */
+function hotPage(){
+  const wk=iso(new Date(pd(D.today).getTime()-6*864e5)),yd=iso(new Date(pd(D.today).getTime()-864e5));
+  const hot=D.items.filter(i=>i.hot&&i.date>=wk).sort(byDate);
+  const head=`<section class="band">${cover({id:"section:hot",area:"omni"},"",false)}<span class="kicker" style="color:#fff">${icon("omni",13)}${UH("Hot news")}</span><h1>${UH("Hot news")}</h1><p>${UH("The biggest AI stories of the past week, from every area.")}</p><a class="bandlink" href="#/briefings">${UH("For a summary of everything, read the Briefings.")} →</a></section>`;
+  if(!hot.length)return head+`<p class="empty">${UH("No hot stories this week yet.")}</p>`;
+  const top=[],seen=new Set();
+  for(const a of Object.keys(AREAS)){const i=hot.find(x=>x.area===a);if(i){top.push(i);seen.add(i.id)}}
+  top.sort(byDate);
+  const rest=hot.filter(i=>!seen.has(i.id)),days=[...new Set(rest.map(i=>i.date))];
+  const dayName=d=>d===D.today?U("Today"):d===yd?U("Yesterday"):longDate(d);
+  return head+`<div class="sec" style="margin-top:8px"><div><h2>${UH("Biggest in each area")}</h2></div></div><div class="grid">${top.map(card).join("")}</div>`+
+   (rest.length?`<div class="sec"><div><h2>${UH("More hot stories")}</h2></div></div>`+days.map(d=>`<h3 class="dayhd">${EH(dayName(d))}</h3><div class="grid">${rest.filter(i=>i.date===d).map(card).join("")}</div>`).join(""):"");
+}
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
-  const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}${UH("Briefings")}</span><h1>${UH("Briefings")}</h1><p>${UH("A short read on what mattered, every day and every week.")}</p></section>`;
+  const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}${UH("Briefings")}</span><h1>${UH("Briefings")}</h1><p>${UH("A short read on what mattered, every day and every week.")}</p><a class="bandlink" href="#/hot">${UH("For the biggest single stories, see Hot news.")} →</a></section>`;
   return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?UH("Week of {period}",{period:periodText(d)}):EH(longDate(d.date))}</span>${briefBody(d,".")}${readMore(d)}${shareBar({url:briefShareUrl(d),title:U(d.type==="weekly"?"The week in AI":"Daily AI briefing")+": "+periodText(d),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">${UH("The first briefing will appear here.")}</p>`);
 }
 function fitSection(i){
@@ -1258,10 +1272,11 @@ function route(){
   if(h.startsWith("s/")){html=article(decodeURIComponent(h.slice(2)));cur="story";}
   else if(h.startsWith("c/")){cur=h.slice(2);html=section(cur);}
   else if(h==="briefings"){cur="briefings";html=briefings();}
+  else if(h==="hot"){cur="hot";html=hotPage();}
   else if(h==="talk"){cur="talk";html=`<div class="towner" id="towner"></div>`;}
   else if(h.startsWith("b/")){cur="briefings";html=briefPage(decodeURIComponent(h.slice(2)));}
   else html=front();
-  $("nav").innerHTML=NAV.map(([k,l])=>`<a href="#/${k?(k==="briefings"?k:"c/"+k):""}"${k===cur?' aria-current="page"':""}>${UH(l)}</a>`).join("");
+  $("nav").innerHTML=NAV.map(([k,l])=>`<a href="#/${k?(k==="briefings"||k==="hot"?k:"c/"+k):""}"${k===cur?' aria-current="page"':""}>${UH(l)}</a>`).join("");
   const v=$("view");v.innerHTML=html;
   const t=cur==="story"&&D.items.find(x=>x.id===decodeURIComponent(h.slice(2)));
   document.title=t?`${t.title} · Lumina AI News`:cur==="story"?"Story not found · Lumina AI News":cur?`${(NAV.find(x=>x[0]===cur)||[0,"All stories"])[1]} · Lumina AI News`:"Lumina AI News";
