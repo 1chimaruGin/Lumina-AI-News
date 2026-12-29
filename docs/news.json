@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:32+09:00",
+ "updated": "2026-12-29T12:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "Seven AI researchers from OpenAI, Anthropic and Meta gave sworn statements backing a four-state lawsuit that asks a court to halt more advanced models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
-   "trend": "Open releases keep getting easier to run at home, with shrunk versions of MAGI-2 and Muse Glimmer and a 1B model trained on a single RTX 3090, though most results come from the makers' own tests. Meanwhile, pressure on AI companies is growing over safety, hidden data collection, who is liable for agents, and OpenAI's reported missed sales targets.",
-   "focus": "Several open world models that fit home graphics cards arrived, including Photon (97% on a simulated pushing task), a DROID robot arm model, a Cosmos 3 Edge four-sensor driving model and Pelican-Unify 2.0, but none shows real-robot or road results, and the DROID and driving models have no test scores. FlexVLM can change its live video description when something new happens, but its 9B model fell from about 75% on the makers' own test to about 22% on a different set of videos."
+   "lead": "Seven AI researchers gave sworn statements backing a lawsuit by four US states that asks a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
+   "trend": "Many open models arrived for robots, driving and video, and several can run on a single graphics card, but most results come from the makers' own tests or simulation. At the same time, AI companies and their tools face more questions about safety, privacy, stolen logins and who is liable when agents make mistakes.",
+   "focus": "TouchWAM is the one to look at first: in its paper, adding touch raised the average on 26 simulated hand tasks from about 64% to 69%, though the open weights are for simulation only and are a tight GPU fit. Photon reports 97% on a simulated pushing task using moving 3D particles, while PointmapVLA's three times longer second-stage training gained only about one point on kitchen tasks and lost about one on LIBERO-Plus; neither has been shown on real robots."
   },
   {
    "type": "daily",
@@ -474,51 +474,39 @@
    "src": "Hugging Face model card and the TouchWAM paper on arXiv",
    "area": "vlm",
    "what": "New open weights for a world action model that predicts the next video, the robot's moves and what its fingers will feel. There is one model for each of 26 simulated hand tasks. In the authors' paper it averaged about 69% on these tasks, and about 64% without touch. On ten real-robot tasks it averaged about 60%, against 46% for the next best model, but these new files are for simulation.",
+   "points": [
+    "PHANES AI and Harbin Institute of Technology, Shenzhen released open TouchWAM weights for 26 simulated robot hand tasks.",
+    "Each task has its own model of about 23 GB, built on Wan2.2 5B.",
+    "It predicts the next video, the robot's moves and what its fingers will feel.",
+    "The paper reports about 69% on average across the simulated tasks, versus about 64% without touch."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "size": "About 23 GB per task, built on Wan2.2 5B",
    "hot": true,
    "pc": "tight",
    "pcnote": "Each task file is about 23 GB with the text part inside, so some of it must sit in system RAM. The makers give no memory figure.",
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:pointmapvla-longer",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "PointmapVLA Longer",
-   "org": "DAVIAN Robotics",
-   "src": "Hugging Face model cards",
-   "area": "vlm",
-   "what": "An open VLA that reads normal camera pictures plus a 3D map of where each pixel is. This version had three times longer second-stage training. It gained only about one point on simulated kitchen tasks, to 79.4%, and lost about one point on a harder test, LIBERO-Plus. It needs depth data and hasn't been checked on real robots.",
-   "size": "6.08B, built on Qwen3.5-4B, about 11 GB",
-   "pc": "yes",
-   "pcnote": "The files are about 11 GB at 16-bit, so it should fit in your 16 GB. Training it further needs at least four GPUs.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:playstation-policy-lets-sony-train-ai-on-player-data",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "PlayStation policy lets Sony train AI on player data",
-   "org": "Sony",
-   "src": "Gizmodo and Kotaku",
-   "area": "other",
-   "what": "Sony is emailing players about a privacy policy, in effect since September 29, that lets it use personal information to develop and train AI models. Reporters found no clear way to opt out of that use. It isn't clear which AI models Sony means, and it had not answered Gizmodo's questions when the story ran.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:how-110-open-models-pay-attention",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "How 110 open models pay attention",
-   "org": "Sebastian Raschka",
-   "src": "Sebastian Raschka's blog",
-   "area": "research",
-   "what": "A survey of 110 open-weight language models compares the part that decides which words to look at. Among models under 100B, 88% use grouped-query attention. Among those of 500B or more, 68% use a design that DeepSeek introduced in 2024. The models come from the author's own collection, so the shares may not fit every open model.",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/0ab13dee5e340a.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "စက်ရုပ်လက် လုပ်ငန်း 26 ခုအတွက် TouchWAM weights များ",
+    "points": [
+     "PHANES AI နှင့် Harbin Institute of Technology, Shenzhen တို့က simulation ထဲရှိ စက်ရုပ်လက် လုပ်ငန်း 26 ခုအတွက် TouchWAM weights များကို အများသုံးနိုင်ရန် ထုတ်ပြန်လိုက်သည်။",
+     "လုပ်ငန်းတစ်ခုစီတွင် Wan2.2 5B ပေါ်တွင် တည်ဆောက်ထားသော 23 GB ခန့်ရှိ ကိုယ်ပိုင် model တစ်ခုစီ ရှိသည်။",
+     "၎င်းသည် နောက်လာမည့် ဗီဒီယို၊ စက်ရုပ်၏ လှုပ်ရှားမှုများနှင့် ၎င်း၏ လက်ချောင်းများ ခံစားရမည့် အထိအတွေ့ကို ကြိုတင်ခန့်မှန်းသည်။",
+     "သုတေသနစာတမ်းအရ simulation လုပ်ငန်းများတွင် ပျမ်းမျှ 69% ခန့် ရရှိပြီး အထိအတွေ့ မပါလျှင် 64% ခန့်သာ ရရှိသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:magi-2-shrunk-for-home-graphics-cards",
@@ -717,6 +705,47 @@
      "ရှေ့ 9 စက္ကန့်ခန့်ကို ပုံဖော်ခန့်မှန်းရန် စက္ကန့်ဝက်စာ မောင်းနှင်မှုနှင့် စီစဉ်ထားသော လှုပ်ရှားမှုများကို အသုံးပြုသည်။",
      "ကင်မရာ၊ အပူဓာတ်ဖမ်း ကင်မရာ၊ LiDAR နှင့် ရေဒါတို့ မြင်ရမည့်အရာများကို ခန့်မှန်းပေးသည်။",
      "စမ်းသပ်ရမှတ်များ မရှိသေးဘဲ training ဗီဒီယိုအပိုင်းအစများကို အလွန်အမင်း အလွတ်ကျက်မိထားသည့် လက္ခဏာများ တွေ့ရသည်ဟု ဖန်တီးသူက ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:pointmapvla-longer",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "PointmapVLA Longer",
+   "org": "DAVIAN Robotics",
+   "src": "Hugging Face model cards",
+   "area": "vlm",
+   "what": "An open VLA that reads normal camera pictures plus a 3D map of where each pixel is. This version had three times longer second-stage training. It gained only about one point on simulated kitchen tasks, to 79.4%, and lost about one point on a harder test, LIBERO-Plus. It needs depth data and hasn't been checked on real robots.",
+   "points": [
+    "DAVIAN Robotics released an open 6.08B robot model that reads camera pictures plus a 3D map of pixels.",
+    "Second-stage training ran three times longer, lifting simulated kitchen tasks only about one point to 79.4%.",
+    "It lost about one point on LIBERO-Plus, a harder test.",
+    "The model is about 11 GB, needs depth data and hasn't been checked on real robots."
+   ],
+   "types": [
+    "vla"
+   ],
+   "size": "6.08B, built on Qwen3.5-4B, about 11 GB",
+   "pc": "yes",
+   "pcnote": "The files are about 11 GB at 16-bit, so it should fit in your 16 GB. Training it further needs at least four GPUs.",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/401b4f815604c9.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "PointmapVLA Longer",
+    "points": [
+     "DAVIAN Robotics က ကင်မရာရုပ်ပုံများနှင့်အတူ pixel များ၏ 3D မြေပုံကိုပါ ဖတ်နိုင်သော 6.08B စက်ရုပ် model ကို အများသုံးနိုင်ရန် ထုတ်ပြန်လိုက်သည်။",
+     "ဒုတိယအဆင့် training ကို သုံးဆ ပိုကြာအောင် လုပ်ခဲ့သော်လည်း simulation မီးဖိုချောင် လုပ်ငန်းများတွင် တစ်မှတ်ခန့်သာ တက်ပြီး 79.4% ရှိလာသည်။",
+     "ပိုခက်ခဲသော စမ်းသပ်မှုဖြစ်သည့် LIBERO-Plus တွင်မူ တစ်မှတ်ခန့် ကျသွားသည်။",
+     "Model သည် 11 GB ခန့်ရှိပြီး depth data (အနက်အချက်အလက်) လိုအပ်ကာ စက်ရုပ်အစစ်များပေါ်တွင် မစစ်ဆေးရသေးပါ။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -943,8 +972,8 @@
    "pcnote": "The 2B video model files are about 8 GB plus a small extra part; the 8B needs shrinking or system RAM.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/8cfe051a140e1e.webp",
-   "art_by": "reuse",
+   "art": "art/df3f4d4fdbd3ea.webp",
+   "art_by": "flux",
    "my": {
     "title": "Pelican-Unify 2.0 open weights ထွက်ရှိ",
     "points": [
@@ -985,8 +1014,8 @@
    "pcnote": "The maker ran both files on a 16 GB RTX 5060 Ti at 33 or more tokens per second.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/6641ab46ee5203.webp",
-   "art_by": "reuse",
+   "art": "art/6f439d0753e246.webp",
+   "art_by": "flux",
    "my": {
     "title": "Ora က ချုံ့ထားသော Muse Glimmer 1.5 30B",
     "points": [
@@ -1021,8 +1050,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/d882e39856e450.webp",
-   "art_by": "reuse",
+   "art": "art/ddca0db5289436.webp",
+   "art_by": "flux",
    "my": {
     "title": "Anthropic က Claude Desktop ထဲက ဝှက်ထားသော စက်စစ်ဆေးမှုကို ပိတ်လိုက်ပြီ",
     "points": [
@@ -1036,7 +1065,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1064,8 +1093,8 @@
    "pcnote": "About 8 GB at 4-bit for the video part, but it also loads a text encoder and two geometry models.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/3f677344546487.webp",
-   "art_by": "reuse",
+   "art": "art/710031c9bd3808.webp",
+   "art_by": "flux",
    "my": {
     "title": "WorldBind",
     "points": [
@@ -1079,7 +1108,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1108,8 +1137,8 @@
    "pcnote": "The team's test run used about 97 GB of memory on one H200 GPU.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/2ab58537c488ed.webp",
-   "art_by": "reuse",
+   "art": "art/c12d08cae2fe60.webp",
+   "art_by": "flux",
    "my": {
     "title": "GWM-Elysium-v1",
     "points": [
@@ -1123,7 +1152,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1144,8 +1173,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/f4d8dc6eae6a00.webp",
-   "art_by": "reuse",
+   "art": "art/37f744a5214a41.webp",
+   "art_by": "flux",
    "my": {
     "title": "တရုတ်၏ ပထမဆုံး အမျိုးသားအဆင့် AI ဥပဒေကို ပထမအကြိမ် ဆွေးနွေးသုံးသပ်",
     "points": [
@@ -1159,7 +1188,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1187,8 +1216,8 @@
    "pcnote": "The 8-bit video part alone is about 46 GB, and it needs the large base package too.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/5b858742119b68.webp",
-   "art_by": "reuse",
+   "art": "art/cdb8c76e0a1f6d.webp",
+   "art_by": "flux",
    "my": {
     "title": "Duo 1.2 fast weights",
     "points": [
@@ -1202,7 +1231,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1729,6 +1758,76 @@
      "တင်ပြချက်အရ \"Umber Finch\" module သည် system query 153 ခု လုပ်ဆောင်ခဲ့သည်။",
      "စမ်းသပ်စဉ်အတွင်း keyboard နှင့် mouse လှုပ်ရှားမှုများကိုလည်း ခြေရာခံခဲ့သည်။",
      "ရည်ရွယ်ချက်မှာ chat များကို မဖတ်ဘဲ account farm (အကောင့်အမြောက်အမြား ထိန်းချုပ်သည့်လုပ်ငန်း) များကို ဖော်ထုတ်ရန် ဖြစ်ကြောင်း Anthropic က ပြောကြားခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:playstation-policy-lets-sony-train-ai-on-player-data",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "PlayStation policy lets Sony train AI on player data",
+   "org": "Sony",
+   "src": "Gizmodo and Kotaku",
+   "area": "other",
+   "what": "Sony is emailing players about a privacy policy, in effect since September 29, that lets it use personal information to develop and train AI models. Reporters found no clear way to opt out of that use. It isn't clear which AI models Sony means, and it had not answered Gizmodo's questions when the story ran.",
+   "points": [
+    "Sony is emailing PlayStation players about a privacy policy that has been in effect since September 29.",
+    "The policy lets Sony use personal information to develop and train AI models.",
+    "Reporters found no clear way for players to opt out of that use.",
+    "Sony's AI models remain unspecified, and it had not answered Gizmodo's questions when the story ran."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/09d848ff55898f.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "PlayStation မူဝါဒက Sony ကို ကစားသူဒေတာဖြင့် AI train ခွင့်ပြု",
+    "points": [
+     "Sony သည် စက်တင်ဘာ 29 ရက်ကတည်းက အသက်ဝင်နေသော ကိုယ်ရေးအချက်အလက် မူဝါဒအကြောင်း PlayStation ကစားသူများထံ အီးမေးလ် ပို့နေသည်။",
+     "ဤမူဝါဒက Sony ကို AI model များ ဖန်တီးရန်နှင့် train ရန် ကိုယ်ရေးကိုယ်တာ အချက်အလက်များ အသုံးပြုခွင့် ပေးထားသည်။",
+     "ထိုသို့ အသုံးပြုခြင်းကို ကစားသူများ ငြင်းပယ်နိုင်သည့် ရှင်းလင်းသော နည်းလမ်းကို သတင်းထောက်များ ရှာမတွေ့ခဲ့ပါ။",
+     "Sony ၏ AI model များသည် မည်သည်တို့ဖြစ်ကြောင်း ဖော်ပြထားခြင်း မရှိသေးဘဲ သတင်းဖော်ပြချိန်အထိ Gizmodo ၏ မေးခွန်းများကို မဖြေကြားသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:how-110-open-models-pay-attention",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "How 110 open models pay attention",
+   "org": "Sebastian Raschka",
+   "src": "Sebastian Raschka's blog",
+   "area": "research",
+   "what": "A survey of 110 open-weight language models compares the part that decides which words to look at. Among models under 100B, 88% use grouped-query attention. Among those of 500B or more, 68% use a design that DeepSeek introduced in 2024. The models come from the author's own collection, so the shares may not fit every open model.",
+   "points": [
+    "Sebastian Raschka compared how 110 open-weight language models decide which words to look at.",
+    "Among models under 100B, 88% use grouped-query attention.",
+    "Among models of 500B or more, 68% use a design DeepSeek introduced in 2024.",
+    "The models come from his own collection, so the shares may not fit every open model."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/2ca4aad123d71b.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Open model 110 ခု၏ attention လုပ်ပုံ",
+    "points": [
+     "Sebastian Raschka က open-weight language model 110 ခုသည် မည်သည့်စကားလုံးများကို ကြည့်ရမည်ကို မည်သို့ ဆုံးဖြတ်ကြသည်ကို နှိုင်းယှဉ်ထားသည်။",
+     "100B အောက် model များထဲတွင် 88% က grouped-query attention ကို သုံးသည်။",
+     "500B နှင့်အထက် model များထဲတွင် 68% က DeepSeek ၏ 2024 ခုနှစ်တွင် မိတ်ဆက်ခဲ့သော ဒီဇိုင်းကို သုံးသည်။",
+     "ဤ model များသည် သူ၏ ကိုယ်ပိုင် စုဆောင်းမှုထဲမှ ဖြစ်သောကြောင့် ဤရာခိုင်နှုန်းများသည် open model အားလုံးနှင့် ကိုက်ညီချင်မှ ကိုက်ညီမည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -4595,6 +4694,47 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
+   }
+  },
+  {
+   "id": "arxiv:2612.42510",
+   "kind": "paper",
+   "date": "2026-12-26",
+   "title": "Narua-0",
+   "url": "http://arxiv.org/abs/2612.42510v1",
+   "org": "Xiao Liu et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A navigation model for robots that plans, observes and recovers from errors inside an agent harness, and is small enough to run onboard.",
+   "body": "Narua-0 is a navigation model built to work inside an embodied agent harness. It plans, observes and recovers from errors without remote models or dense action prediction.\n\nThe authors also propose ARGR, a method that turns failed runs into clean training paths with realistic errors and recovery steps. Training used 4.3k simulation episodes and 18 H100 GPU-hours.\n\nSuccess reached 71.5% on R2R-CE and 73.3% on RxR-CE, up from 9.3% and 10.4% for the base model. The authors say it matches or exceeds large vision-language-action models with 20 to 200 times less training compute. It is for robotics researchers and engineers.",
+   "why": "It suggests that teams can train a capable onboard navigation model with little data and compute, without relying on cloud models.",
+   "points": [
+    "Narua-0 plans, observes and recovers from errors without remote models.",
+    "It reaches 71.5% success on R2R-CE and 73.3% on RxR-CE.",
+    "Training used 4.3k simulation episodes and 18 H100 GPU-hours.",
+    "It is for robotics teams that need navigation to run onboard."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/71ca6d630d291b.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Narua-0",
+    "points": [
+     "Narua-0 သည် remote model များ မလိုဘဲ အစီအစဉ်ချခြင်း၊ စောင့်ကြည့်လေ့လာခြင်းနှင့် အမှားများမှ ပြန်လည်ပြင်ဆင်ခြင်းတို့ကို လုပ်ဆောင်သည်။",
+     "၎င်းသည် R2R-CE တွင် 71.5% နှင့် RxR-CE တွင် 73.3% အောင်မြင်မှုနှုန်း ရရှိသည်။",
+     "training အတွက် simulation episode 4.3k နှင့် H100 GPU-hours 18 ကို အသုံးပြုခဲ့သည်။",
+     "လမ်းကြောင်းရှာဖွေသွားလာခြင်း (navigation) ကို စက်ပေါ်တွင်ပင် run ရန် လိုအပ်သော robotics အဖွဲ့များအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -16007,188 +16147,6 @@
      "Google တွင် အဝေးမှ AI coding agent များကို စီမံခန့်ခွဲရန် Antigravity ဖုန်း app ရှိသည်။",
      "၎င်းသည် iPhone နှင့် Android တို့တွင် အလုပ်လုပ်သည်။",
      "ဤ app ကို EU, UK နှင့် ဆွစ်ဇာလန်တို့တွင် မရရှိနိုင်ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:meta-sued-over-muse-ai-and-signal",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Meta sued over Muse AI and Signal",
-   "org": "Meta",
-   "src": "Bloomberg Law",
-   "area": "other",
-   "what": "A lawsuit says Meta's Muse AI read Signal messages through Android notifications. Meta has not lost or settled anything yet.",
-   "body": "A lawsuit says Meta's Muse AI read Signal messages through Android notifications. Meta has not lost or settled anything yet.",
-   "points": [
-    "Meta faces a lawsuit over its Muse AI and Signal messages.",
-    "The suit says Muse AI read the messages through Android notifications.",
-    "Meta has not lost or settled anything yet."
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/61fc48ede9611f.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Muse AI နှင့် Signal ကိစ္စဖြင့် Meta တရားစွဲခံရ",
-    "points": [
-     "Meta သည် ၎င်း၏ Muse AI နှင့် Signal မက်ဆေ့ချ်များနှင့် ပတ်သက်၍ တရားစွဲဆိုမှုကို ရင်ဆိုင်နေရသည်။",
-     "Muse AI က Android notification များမှတစ်ဆင့် မက်ဆေ့ချ်များကို ဖတ်ခဲ့သည်ဟု အမှုတွင် စွပ်စွဲထားသည်။",
-     "Meta သည် ယခုအထိ အမှုရှုံးခြင်း သို့မဟုတ် ညှိနှိုင်းဖြေရှင်းခြင်း တစ်စုံတစ်ရာ မရှိသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:aeb6ccc70b9b",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "ChatGPT for Financial Services with GPT-6.3 Astra",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "frontier",
-   "what": "A new version of ChatGPT for Financial Services that uses GPT-6.3 Astra and adds company screening tools and more financial data.",
-   "body": "OpenAI has updated ChatGPT for Financial Services, which now uses GPT-6.3 Astra.\n\nOpenAI lists stronger financial reasoning, improved financial search, company screening tools and expanded financial data. The feed text gives no benchmark numbers.\n\nIt is for people who work in financial services.",
-   "why": "It shows OpenAI pairing a model with data and tools for one industry, which matters to anyone building finance products.",
-   "points": [
-    "OpenAI updated ChatGPT for Financial Services, which now uses GPT-6.3 Astra.",
-    "It adds company screening tools and more financial data.",
-    "OpenAI lists stronger financial reasoning and improved search, but the feed text gives no benchmark numbers.",
-    "The product is for people who work in financial services."
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/ea990be254267f.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "GPT-6.3 Astra ပါဝင်သော ChatGPT for Financial Services",
-    "points": [
-     "OpenAI က ChatGPT for Financial Services ကို အပ်ဒိတ်လုပ်ခဲ့ပြီး ယခု GPT-6.3 Astra ကို အသုံးပြုထားသည်။",
-     "ကုမ္ပဏီများကို စိစစ်ရွေးချယ်သည့် ကိရိယာများနှင့် ဘဏ္ဍာရေးဒေတာ ပိုမိုထည့်သွင်းပေးထားသည်။",
-     "ပိုမိုအားကောင်းသော ဘဏ္ဍာရေးဆိုင်ရာ ဆင်ခြင်တွေးခေါ်မှုနှင့် ပိုကောင်းလာသော ရှာဖွေမှုတို့ကို OpenAI က ဖော်ပြထားသော်လည်း feed စာသားတွင် benchmark ကိန်းဂဏန်းများ မပါရှိပါ။",
-     "ဤထုတ်ကုန်သည် ဘဏ္ဍာရေးဝန်ဆောင်မှုလုပ်ငန်းတွင် လုပ်ကိုင်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:c0efd3bb69fc",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "An Update on OpenAI's Approach to Safety Cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "other",
-   "what": "An OpenAI post on how it uses safety cases to decide when to start or pause a training run.",
-   "body": "OpenAI has published an update on its use of safety cases. It uses them to decide when a training run should start or be paused.\n\nThe post explains how teams assess three areas: alignment, containment and monitoring.\n\nIt is relevant to people who work on AI safety, policy and model training.",
-   "why": "It shows how one large lab says it makes safety decisions about training, not only about release.",
-   "points": [
-    "OpenAI published an update on how it uses safety cases.",
-    "The cases help decide when a training run should start or be paused.",
-    "Teams assess three areas: alignment, containment and monitoring.",
-    "It matters to people in AI safety, policy and model training."
-   ],
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/65ab750992fa72.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Safety Cases ဆိုင်ရာ OpenAI ၏ ချဉ်းကပ်ပုံ အပ်ဒိတ်",
-    "points": [
-     "OpenAI သည် safety cases (ဘေးကင်းကြောင်း သက်သေပြချက်များ) ကို မည်သို့အသုံးပြုသည်နှင့် ပတ်သက်သော အပ်ဒိတ်တစ်ခု ထုတ်ပြန်ခဲ့သည်။",
-     "ယင်း cases များသည် training run တစ်ခုကို မည်သည့်အချိန်တွင် စတင်သင့်သည် သို့မဟုတ် ခေတ္တရပ်သင့်သည်ကို ဆုံးဖြတ်ရာတွင် အကူအညီပေးသည်။",
-     "အဖွဲ့များသည် alignment၊ containment (ထိန်းချုပ်ကန့်သတ်မှု) နှင့် စောင့်ကြည့်မှုဟူသော နယ်ပယ်သုံးခုကို အကဲဖြတ်ကြသည်။",
-     "AI ဘေးကင်းရေး၊ မူဝါဒနှင့် model training နယ်ပယ်မှ သူများအတွက် အရေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:28d968d7b7b0",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "other",
-   "what": "OpenAI is opening an office in Toronto and hiring locally.",
-   "body": "OpenAI announced that it is opening an office in Toronto and will hire locally.\n\nThe post also describes how Canadian companies use AI to manage inventory and review financial documents.\n\nIt is mainly of interest to job seekers and businesses in Canada.",
-   "why": "It means local OpenAI jobs for AI engineers in Canada.",
-   "points": [
-    "OpenAI is opening an office in Toronto and will hire locally.",
-    "Its post also describes Canadian companies using AI to manage inventory and review financial documents.",
-    "The news is mainly for job seekers, including AI engineers, and businesses in Canada."
-   ],
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/29c937bf96f196.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ကနေဒါရှိ OpenAI ရုံးခွဲ",
-    "points": [
-     "OpenAI သည် Toronto တွင် ရုံးခွဲဖွင့်လှစ်နေပြီး ဒေသခံများကို ခန့်အပ်မည်ဖြစ်သည်။",
-     "ကုမ္ပဏီ၏ ပို့စ်တွင် ကုန်ပစ္စည်းစာရင်း စီမံခန့်ခွဲရန်နှင့် ငွေကြေးစာရွက်စာတမ်းများ စစ်ဆေးရန် AI ကို အသုံးပြုနေသော ကနေဒါကုမ္ပဏီများအကြောင်းကိုလည်း ဖော်ပြထားသည်။",
-     "ဤသတင်းသည် AI engineer များအပါအဝင် အလုပ်ရှာဖွေသူများနှင့် ကနေဒါရှိ စီးပွားရေးလုပ်ငန်းများအတွက် အဓိကဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:mistral-discovery-team",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Mistral Discovery team",
-   "org": "Mistral",
-   "src": "AI Weekly news roundup",
-   "area": "research",
-   "what": "Mistral started a science team. It says Mistral 5 Flash got a perfect score on this year's math olympiad for about a dollar of compute. Not checked by others yet.",
-   "points": [
-    "Mistral started a science team called Mistral Discovery.",
-    "It says Mistral 5 Flash got a perfect score on this year's math olympiad.",
-    "Mistral puts the compute cost at about a dollar.",
-    "Others have not checked the result yet."
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/52faa648d26898.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Mistral Discovery အဖွဲ့",
-    "points": [
-     "Mistral သည် Mistral Discovery ဟုခေါ်သော သိပ္ပံအဖွဲ့တစ်ဖွဲ့ကို စတင်ဖွဲ့စည်းခဲ့သည်။",
-     "Mistral 5 Flash သည် ယခုနှစ် သင်္ချာအိုလံပစ်တွင် အမှတ်ပြည့်ရခဲ့သည်ဟု ဆိုသည်။",
-     "Mistral ၏ အဆိုအရ compute ကုန်ကျစရိတ်မှာ တစ်ဒေါ်လာခန့်ဖြစ်သည်။",
-     "အခြားသူများက ဤရလဒ်ကို မစစ်ဆေးရသေးပါ။"
     ],
     "by": "claude-sonnet-5-6"
    },
