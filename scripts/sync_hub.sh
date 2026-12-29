@@ -8,7 +8,8 @@ cd "$(dirname "$0")/.."
 git pull -q --rebase origin main
 python3 scripts/import_hub.py "$hub" | tee /tmp/hub_sync.log
 added=$(tail -1 /tmp/hub_sync.log | cut -d' ' -f1)
-git add docs/news.json data/hub_sync.json
+python3 scripts/build_share.py  # share pages, so new stories can be shared before the collector runs
+git add -A docs/news.json data/hub_sync.json data/share_images.json docs/s docs/b docs/share
 if git diff --cached --quiet; then
   echo "nothing to commit"
 else

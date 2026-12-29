@@ -9,6 +9,9 @@
 <meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">
 <meta property="og:title" content="Lumina AI News">
 <meta property="og:description" content="AI news that updates itself, with a GPU check for every open model.">
+<meta property="og:image" content="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg">
+<meta property="og:url" content="https://1chimarugin.github.io/Lumina-AI-News/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='.55' stop-color='%23a855f7'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 16v32h22' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='44' cy='20' r='5' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -339,6 +342,18 @@ footer p{margin:0 0 8px}
 footer a{color:var(--brand);font-weight:700}
 @media(max-width:760px){footer .cols{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.tk-track{flex-wrap:wrap;width:auto}}
+
+/* share */
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.share button,.share a{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 13px var(--sans);cursor:pointer;text-decoration:none;white-space:nowrap}
+.share button:hover,.share a:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--rule))}
+.share .main{background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff;border:0}
+.share svg{flex:none}
+.share .lab{font:800 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);align-self:center;margin-right:2px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font:700 14px var(--sans);z-index:99;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+.ttimg{width:100%;max-height:52vh;object-fit:contain;border-radius:14px;background:var(--card2);display:block;margin:0 0 14px}
+.dlg .row{display:flex;gap:8px}.dlg .row>*{flex:1}
+.dlg .alt{width:100%;height:46px;border-radius:12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 15px var(--sans);cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:4px}
 </style>
 </head>
 <body>
@@ -366,6 +381,13 @@ footer a{color:var(--brand);font-weight:700}
   <div class="field"><span>Context length</span><div class="seg" id="s-ctx" role="group" aria-label="Context length"></div></div>
   <div class="field"><span>System RAM</span><div class="seg" id="s-ram" role="group" aria-label="System RAM"></div></div>
   <button class="done" value="done">Done</button>
+</form></dialog>
+<dialog id="ttdlg" aria-labelledby="tttitle"><form method="dialog" class="dlg">
+  <h2 id="tttitle">Share to TikTok</h2>
+  <p id="ttnote">TikTok doesn't take links from websites, so here is a picture of this story to post.</p>
+  <img id="ttimg" class="ttimg" alt="Picture of this story for TikTok">
+  <div class="row"><button type="button" class="done" id="ttshare">Share picture</button><a class="alt" id="ttsave" download>Save picture</a></div>
+  <button class="alt" value="close">Close</button>
 </form></dialog>
 
 <footer><div class="wrap cols">
@@ -464,6 +486,99 @@ function cover(i,cls="",pic=true){
 /* ---------- small helpers for stories ---------- */
 const orgName=i=>ORG[i.org]||i.org||(i.kind==="paper"?(i.src==="arXiv"?"arXiv paper":"Paper"):i.src||"");
 const link=i=>`#/s/${encodeURIComponent(i.id)}`;
+/* ---------- sharing ----------
+   Each story has a small page at s/<slug>/ (s/<slug>/my/ in Burmese) with its own link preview,
+   written by radar/share.py. fnv() and shareSlug() mirror that file. */
+const SITE=location.origin+location.pathname.replace(/[^/]*$/,"");
+const fnv=t=>{let h=0x811c9dc5;for(const b of new TextEncoder().encode(t)){h^=b;h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,"0")};
+const shareSlug=id=>id.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,80).replace(/-+$/,"")+"-"+fnv(id);
+const storyShareUrl=i=>SITE+"s/"+shareSlug(i.id)+"/"+(MY(i)?"my/":"");
+const briefShareUrl=d=>SITE+"b/"+(d.type||"brief")+"-"+d.date+"/";
+const MOBILE=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const SICON={
+ share:'<path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/>',
+ link:'<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
+ fb:'<path d="M15 8h-2a1 1 0 0 0-1 1v3h3l-.5 3H12v7"/><circle cx="12" cy="12" r="10"/>',
+ msg:'<path d="M12 3C7 3 3 6.6 3 11c0 2.4 1.2 4.6 3.1 6V21l3-1.6c.9.3 1.9.4 2.9.4 5 0 9-3.6 9-8s-4-8-9-8z"/><path d="M7 13l3-3 2.5 2.5L16 9l-3 3.5-2.5-2.5z"/>',
+ tt:'<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.4 5 4.6"/>',
+ tg:'<path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l8-6"/>',
+ x:'<path d="M4 4l16 16M20 4L4 20"/>',
+ in:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>',
+ wa:'<path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/>',
+ vb:'<path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M9 8c0 2.5 2 4.5 4.5 4.5"/>'};
+const sico=k=>`<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SICON[k]}</svg>`;
+/* opts: url, title, kind ("story" or "brief"), id (story id or briefing key) */
+function shareBar(o){
+  const u=encodeURIComponent(o.url),t=encodeURIComponent(o.title),ut=encodeURIComponent(o.title+" "+o.url);
+  const a=(k,href,label)=>`<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="Share on ${label}">${sico(k)}${label}</a>`;
+  const data=`data-url="${esc(o.url)}" data-title="${esc(o.title)}" data-kind="${o.kind}" data-id="${esc(o.id)}"`;
+  return `<div class="share" ${data}><span class="lab">Share</span>
+${navigator.share?`<button type="button" class="main" data-share="native">${sico("share")}Share…</button>`:""}
+<button type="button" data-share="copy">${sico("link")}Copy link</button>
+${a("fb","https://www.facebook.com/sharer/sharer.php?u="+u,"Facebook")}
+${MOBILE?a("msg","fb-messenger://share/?link="+u,"Messenger"):""}
+<button type="button" data-share="tiktok">${sico("tt")}TikTok</button>
+${MOBILE?a("vb","viber://forward?text="+ut,"Viber"):""}
+${a("tg","https://t.me/share/url?url="+u+"&text="+t,"Telegram")}
+${a("wa","https://wa.me/?text="+ut,"WhatsApp")}
+${a("x","https://x.com/intent/post?text="+t+"&url="+u,"X")}
+${a("in","https://www.linkedin.com/sharing/share-offsite/?url="+u,"LinkedIn")}
+</div>`;
+}
+function toast(msg){const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
+async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();return ok}}
+/* A 1080x1920 picture of the story for TikTok and other photo apps, drawn in the browser so Burmese text uses the phone's own fonts. */
+function loadImg(src){return new Promise(res=>{if(!src)return res(null);const im=new Image();im.crossOrigin="anonymous";im.onload=()=>res(im);im.onerror=()=>res(null);im.src=src})}
+function wrapLines(ctx,text,maxW,maxLines){
+  const seg=typeof Intl!=="undefined"&&Intl.Segmenter?[...new Intl.Segmenter(/[\u1000-\u109f]/.test(text)?"my":"en",{granularity:"word"}).segment(text)].map(s=>s.segment):text.split(/(\s+)/);
+  const lines=[];let cur="";
+  for(const w of seg){const next=cur+w;if(ctx.measureText(next).width>maxW&&cur.trim()){lines.push(cur.trim());cur=w.trimStart();if(lines.length===maxLines)break}else cur=next}
+  if(lines.length<maxLines&&cur.trim())lines.push(cur.trim());
+  if(lines.length===maxLines&&seg.join("").trim().length>lines.join("").length+2){let l=lines[maxLines-1];while(l&&ctx.measureText(l+"…").width>maxW)l=l.slice(0,-1);lines[maxLines-1]=l+"…"}
+  return lines;
+}
+async function storyPicture(o){
+  const W=1080,H=1920,cv=document.createElement("canvas");cv.width=W;cv.height=H;const c=cv.getContext("2d");
+  const i=o.kind==="story"?D.items.find(x=>x.id===o.id):null,m=i&&MY(i);
+  const title=o.title,points=i?(m?m.points:(i.points||[])).slice(0,3):[];
+  const bg=c.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#312e81");bg.addColorStop(.55,"#6b21a8");bg.addColorStop(1,"#9d174d");c.fillStyle=bg;c.fillRect(0,0,W,H);
+  const src=i?(hasPic(i)?i.image.url:hasArt(i)?i.art:""):"";
+  const im=await loadImg(src);
+  if(im){const h=1080,s=Math.max(W/im.width,h/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,(W-dw)/2,(h-dh)/2,dw,dh)}
+  const fade=c.createLinearGradient(0,620,0,1180);fade.addColorStop(0,"rgba(11,13,18,0)");fade.addColorStop(1,"rgba(11,13,18,.96)");c.fillStyle=fade;c.fillRect(0,620,W,H-620);c.fillStyle="rgba(11,13,18,.96)";c.fillRect(0,1180,W,H-1180);
+  const my=/[\u1000-\u109f]/.test(title),fam=my?'"Noto Sans Myanmar","Myanmar Text","Padauk",sans-serif':'Fraunces,Georgia,serif',sans=my?fam:'Figtree,system-ui,sans-serif';
+  try{await document.fonts.load(`700 60px ${fam}`,title)}catch(e){}
+  const x=84,maxW=W-168;let y=1010;
+  c.fillStyle="#c4b5fd";c.font=`800 34px Figtree,system-ui,sans-serif`;c.fillText(o.kind==="brief"?"LUMINA AI NEWS · BRIEFING":"LUMINA AI NEWS",x,y);y+=40;
+  c.fillStyle="#fff";const ts=my?60:72;c.font=`700 ${ts}px ${fam}`;
+  for(const l of wrapLines(c,title,maxW,4)){y+=ts*(my?1.55:1.18);c.fillText(l,x,y)}
+  y+=34;c.font=`500 ${my?36:40}px ${sans}`;c.fillStyle="#e5e7eb";
+  for(const p of points){const ls=wrapLines(c,p,maxW-44,3);if(y+ls.length*60>1760)break;c.fillStyle="#a78bfa";c.fillRect(x,y+30,14,14);c.fillStyle="#e5e7eb";for(const l of ls){y+=my?62:54;c.fillText(l,x+44,y)}y+=22}
+  c.fillStyle="rgba(255,255,255,.75)";c.font=`600 32px Figtree,system-ui,sans-serif`;c.fillText(SITE.replace(/^https?:\/\//,"").replace(/\/$/,""),x,1840);
+  return await new Promise(res=>{try{cv.toBlob(b=>res(b),"image/jpeg",.9)}catch(e){res(null)}});
+}
+let ttFile=null,ttUrl="";
+async function openTikTok(o){
+  const dl=$("ttdlg");$("ttimg").removeAttribute("src");$("ttnote").textContent="Making the picture…";dl.showModal();
+  let blob=await storyPicture(o);
+  if(!blob){$("ttnote").textContent="This picture couldn't be made in this browser. Copy the link instead and add it to your TikTok post or bio.";return}
+  if(ttUrl)URL.revokeObjectURL(ttUrl);ttUrl=URL.createObjectURL(blob);
+  ttFile=new File([blob],"lumina-"+shareSlug(o.id||"briefing")+".jpg",{type:"image/jpeg"});
+  $("ttimg").src=ttUrl;const sv=$("ttsave");sv.href=ttUrl;sv.download=ttFile.name;
+  const canFile=!!(navigator.canShare&&navigator.canShare({files:[ttFile]}));
+  $("ttshare").hidden=!canFile;
+  $("ttnote").textContent=canFile?"TikTok doesn't take links from websites. Tap Share picture and pick TikTok, or save it and add it to a photo post. Put the link in your caption.":"TikTok doesn't take links from websites. Save this picture and add it to a TikTok photo post, then put the link in your caption.";
+  $("ttshare").onclick=async()=>{try{await navigator.share({files:[ttFile],title:o.title,text:o.title+" "+o.url})}catch(e){}};
+  copyText(o.url);
+}
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-share]");if(!b)return;
+  const box=b.closest(".share"),o={url:box.dataset.url,title:box.dataset.title,kind:box.dataset.kind,id:box.dataset.id};
+  if(b.dataset.share==="copy"){toast(await copyText(o.url)?"Link copied":"Couldn't copy. Long-press the address instead.")}
+  else if(b.dataset.share==="native"){try{await navigator.share({title:o.title,text:o.title,url:o.url})}catch(err){}}
+  else if(b.dataset.share==="tiktok")openTikTok(o);
+});
+
 const aVar=i=>`--a:var(--${HEX[i.area]?i.area:"other"})`;
 const kick=i=>`<span class="kicker">${icon(i.area,13)}${esc(AREAS[i.area]||"News")}</span>`;
 const TYPES={llm:"LLM",vlm:"VLM",vla:"VLA",omni:"Omni",world:"World model","3d":"3D",image:"Image gen",video:"Video gen",speech:"Speech",audio:"Audio & music",embedding:"Embedding"};
@@ -611,7 +726,7 @@ function section(key){
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
   const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}Briefings</span><h1>Briefings</h1><p>A short read on what mattered, every day and every week.</p></section>`;
-  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?"Week of "+esc(d.period||d.date):esc(longDate(d.date))}</span><p class="hed">${esc(d.lead)}</p>${d.trend?`<p><b>Trend.</b> ${esc(d.trend)}</p>`:""}${(d.focus||d.vlm)?`<p><b>${esc(D.focus_label||"Focus")}.</b> ${esc(d.focus||d.vlm)}</p>`:""}</article>`).join("")}</div>`:`<p class="empty">The first briefing will appear here.</p>`);
+  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?"Week of "+esc(d.period||d.date):esc(longDate(d.date))}</span><p class="hed">${esc(d.lead)}</p>${d.trend?`<p><b>Trend.</b> ${esc(d.trend)}</p>`:""}${(d.focus||d.vlm)?`<p><b>${esc(D.focus_label||"Focus")}.</b> ${esc(d.focus||d.vlm)}</p>`:""}${shareBar({url:briefShareUrl(d),title:(d.type==="weekly"?"The week in AI: ":"Daily AI briefing: ")+(d.period||d.date),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">The first briefing will appear here.</p>`);
 }
 function fitSection(i){
   if(pcOnly(i))return `<section class="fit"><h2>Will it run?</h2><p><b>${esc(runsInfo(i).t)}.</b>${i.size?` Size: ${esc(i.size)}.`:""}</p>${i.pcnote?`<p>${esc(i.pcnote)}</p>`:""}<p class="pcref">This is a rough check for a PC with an ${PC_REF} and 32 GB of RAM, not a full memory estimate, so other GPUs and Macs are not checked here.</p></section>`;
@@ -629,7 +744,7 @@ ${f.notes&&f.notes.length?`<ul class="notes">${f.notes.map(x=>`<li>${esc(x)}</li
 }
 function article(id){
   const i=D.items.find(x=>x.id===id);
-  if(!i)return `<p class="empty">This story is no longer on the radar. <a href="#/" style="color:var(--brand);font-weight:700">Back to the front page</a></p>`;
+  if(!i)return `<p class="empty">This story is no longer on the radar. <a href="${esc(SITE+"s/"+shareSlug(id)+"/")}" style="color:var(--brand);font-weight:700">Read the saved copy</a> or go <a href="#/" style="color:var(--brand);font-weight:700">back to the front page</a>.</p>`;
   const url=safeUrl(i.url),f=i.fit,o=orgName(i);
   const body=bodyParas(i);
   const specs=[["From",o],["Published",longDate(i.date)],["Size",i.size],["License",i.license],
@@ -641,6 +756,7 @@ function article(id){
 <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Front page</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${esc(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
 <header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${T(i)}</h1>${i.what&&!MY(i)?`<p class="dek">${esc(i.what)}</p>`:""}</header>${MY(i)?`<p class="mynote">Headline and bullets translated into Burmese by Claude (Sonnet 5.6). Other text is in English.</p>`:""}
 <div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
+${shareBar({url:storyShareUrl(i),title:MY(i)?MY(i).title:i.title,kind:"story",id:i.id})}
 ${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">${i.art_by==="reuse"?"Illustration made by AI (Grok Imagine Image 2.0) for an earlier story on a similar topic":`Illustration made by AI (${i.art_by==="grok"?"Grok Imagine Image 2.0":"FLUX.1 schnell"}) to go with this story`}. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
 ${MY(i)?`<div class="inshort"><b lang="my">အကျဉ်းချုပ်</b><ul lang="my">${MY(i).points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:i.points&&i.points.length?`<div class="inshort"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}

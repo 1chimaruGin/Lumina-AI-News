@@ -195,3 +195,13 @@ writes a briefing for each of those days.
 ## License
 
 MIT
+
+## Sharing
+
+Every story has its own share page at `s/<slug>/` (and `s/<slug>/my/` in Burmese), and every briefing
+at `b/<type>-<date>/`, written by `radar/share.py` after each collector run and each sync. Link previews
+on Facebook, Messenger, Viber, Telegram, X and LinkedIn read that page's title, summary and 1200x630
+picture. The page holds the story itself, so a shared link keeps working after the story leaves the
+site; while the story is still on the site, the page forwards readers to it. TikTok takes no links
+from websites, so its button draws a 1080x1920 picture of the story in the browser, to share from the
+phone's share menu or save for a photo post.

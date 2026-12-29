@@ -7,7 +7,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import art, images, modeltypes, reuse, store
+from . import art, images, modeltypes, reuse, share, store
 from .config import Config
 from .http import Fetcher
 from .llm import Summarizer
@@ -232,4 +232,9 @@ def run(
     )
     if not dry_run:
         store.save(cfg.output, out)
+        try:
+            n = share.build(docs, out)
+            log.info("Share pages: %d files written", n)
+        except Exception as e:  # noqa: BLE001 - share pages must never stop the news run
+            log.warning("Share pages failed: %s", e)
     return {"collected": len(fresh), "added": len(added), "total": len(items), "doc": out}

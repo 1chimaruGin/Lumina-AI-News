@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TerraWeld: Persistent 3D Worlds from Imperfect Generated Views · Lumina AI News</title>
+<meta name="description" content="Tencent သုတေသီတွေက generate လုပ်ထားတဲ့ panorama အနည်းငယ်ကနေ 3D Gaussian မြင်ကွင်းတွေ တည်ဆောက်တဲ့ နည်းလမ်းတစ်ခုကို တင်ပြထားပါတယ်။ ပထမဆုံး view တွေအကြား depth ကို ကိုက်ညီအောင်ညှိပြီးမှ…">
+<link rel="canonical" href="https://1chimarugin.github.io/Lumina-AI-News/s/paper-2612-42213-74ce6d04/my/">
+<meta property="og:site_name" content="Lumina AI News">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="my_MM">
+<meta property="og:title" content="TerraWeld: Persistent 3D Worlds from Imperfect Generated Views">
+<meta property="og:description" content="Tencent သုတေသီတွေက generate လုပ်ထားတဲ့ panorama အနည်းငယ်ကနေ 3D Gaussian မြင်ကွင်းတွေ တည်ဆောက်တဲ့ နည်းလမ်းတစ်ခုကို တင်ပြထားပါတယ်။ ပထမဆုံး view တွေအကြား depth ကို ကိုက်ညီအောင်ညှိပြီးမှ…">
+<meta property="og:url" content="https://1chimarugin.github.io/Lumina-AI-News/s/paper-2612-42213-74ce6d04/my/">
+<meta property="og:image" content="https://arxiv.org/html/2612.42213v1/teaser_reworld_20261111.png">
+<meta property="og:image:alt" content="TerraWeld: Persistent 3D Worlds from Imperfect Generated Views">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TerraWeld: Persistent 3D Worlds from Imperfect Generated Views">
+<meta name="twitter:description" content="Tencent သုတေသီတွေက generate လုပ်ထားတဲ့ panorama အနည်းငယ်ကနေ 3D Gaussian မြင်ကွင်းတွေ တည်ဆောက်တဲ့ နည်းလမ်းတစ်ခုကို တင်ပြထားပါတယ်။ ပထမဆုံး view တွေအကြား depth ကို ကိုက်ညီအောင်ညှိပြီးမှ…">
+<meta name="twitter:image" content="https://arxiv.org/html/2612.42213v1/teaser_reworld_20261111.png">
+<style>:root{color-scheme:light dark;--bg:light-dark(#f6f6f3,#0b0d12);--card:light-dark(#fff,#141820);
+--ink:light-dark(#101217,#eef0f4);--mute:light-dark(#646b77,#8f98a6);--rule:light-dark(#e4e2dc,#232937);
+--brand:light-dark(#4f46e5,#a5a0ff)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Myanmar","Myanmar Text",sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}a{color:var(--brand)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;font-weight:800}
+.top a{text-decoration:none}h1{font-size:clamp(24px,6vw,34px);line-height:1.2;margin:6px 0 10px}
+.meta{color:var(--mute);font-size:14px;margin-bottom:14px}img{width:100%;height:auto;border-radius:14px;display:block;
+aspect-ratio:1200/630;object-fit:cover;background:var(--rule)}.cap{color:var(--mute);font-size:12.5px;margin:6px 0 16px}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 18px;margin:16px 0}
+.box b{display:block;margin-bottom:4px}ul{margin:0;padding-left:20px}li{margin:4px 0}
+.btn{display:inline-block;background:var(--brand);color:#fff;font-weight:800;padding:11px 18px;border-radius:999px;
+text-decoration:none;margin:6px 8px 0 0}.ghost{background:none;color:var(--brand);border:1px solid var(--rule)}
+.note{color:var(--mute);font-size:14px}</style>
+</head>
+<body>
+<main>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/s/paper%3A2612.42213">Open on the site →</a></div>
+<h1>TerraWeld: Persistent 3D Worlds from Imperfect Generated Views</h1>
+<div class="meta">Tencent · 2026-12-25 · via Hugging Face Papers</div>
+<img src="https://arxiv.org/html/2612.42213v1/teaser_reworld_20261111.png" alt="" width="1200" height="630" onerror="this.remove()">
+<p class="cap">Figure from the paper by Tencent, arXiv 2612.42213. Licence: CC BY 4.0.</p>
+<div class="box"><b>အကျဉ်းချုပ်</b><ul><li>Tencent သုတေသီတွေက generate လုပ်ထားတဲ့ panorama အနည်းငယ်ကနေ 3D Gaussian မြင်ကွင်းတွေ တည်ဆောက်တဲ့ နည်းလမ်းတစ်ခုကို တင်ပြထားပါတယ်။</li><li>ပထမဆုံး view တွေအကြား depth ကို ကိုက်ညီအောင်ညှိပြီးမှ တစ်နေရာချင်းစီရဲ့ အသေးစိတ်ကို ပြုပြင်ပါတယ်။</li><li>Single-step diffusion transformer တစ်ခုက render လုပ်ထားတဲ့ view တွေကို ပြန်လည်ပြုပြင်ပေးပြီး ၎င်းတို့ကို ပုံသေ target အဖြစ် အသုံးပြုပါတယ်။</li><li>စမ်းသပ်မှုတွေမှာ မြင်ကွင်း 50 ပါဝင်ပြီး ဒီလုပ်ငန်းက 3D ကမ္ဘာ ဖန်တီးရေး tool တွေ တည်ဆောက်သူတွေအတွက် သင့်တော်ပါတယ်။</li></ul></div>
+<a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/s/paper%3A2612.42213">Read on Lumina AI News</a>
+<a class="btn ghost" href="https://huggingface.co/papers/2612.42213" rel="noopener">Read the source</a>
+<p class="note">Headline and bullets translated into Burmese by Claude. Other text is in English.</p>
+</main>
+<script>
+(function(){var d={"id": "paper:2612.42213", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/s/paper%3A2612.42213", "lang": "my"};
+fetch("https://1chimarugin.github.io/Lumina-AI-News/news.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
+var on=!d.id||(j.items||[]).some(function(i){return i.id===d.id});
+if(on){try{localStorage.setItem("lumina-lang",d.lang)}catch(e){}location.replace(d.to)}
+}).catch(function(){});})();
+</script>
+</body>
+</html>
