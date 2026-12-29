@@ -79,3 +79,56 @@ def test_briefing_refs_by_name_and_by_id(tmp_path):
     d2 = {"type": "daily", "date": "2026-12-29", "lead": "x", "ids": ["b", "zz"]}
     briefrefs.add_refs([d2], stories, tmp_path)
     assert [r["id"] for r in d2["refs"]] == ["b"] and "ids" not in d2
+
+
+def test_blocks_are_translated_in_order_with_picture_words():
+    d = _d()
+    viz = {
+        "kind": "compare",
+        "title": "Score",
+        "unit": "%",
+        "rows": [{"label": "Old", "value": 41, "note": ""}, {"label": "New", "value": 62, "note": ""}],
+    }
+    d["blocks"] = [{"id": "a", "area": "vlm", "head": "Robot hands", "text": "Weights are out.", "viz": viz}]
+
+    def ans(user):
+        rows = [{"label": "ဟောင်း", "note": ""}, {"label": "သစ်", "note": ""}]
+        b = {"head": "စက်ရုပ်လက်", "text": "Weights ထုတ်ပြန်သည်။", "vtitle": "ရမှတ်", "vunit": "%", "rows": rows}
+        return {
+            "items": [{"key": "daily-2026-12-29", "lead": "သတင်းကြီး", "trend": "စက်ရုပ်များ", "focus": "", "blocks": [b]}]
+        }
+
+    _burmese_briefings([d], FakeClaude(ans), Config(), dry_run=False)
+    assert d["my"]["blocks"][0]["viz"]["rows"][1]["label"] == "သစ်"
+    d2 = _d()
+    d2["blocks"] = d["blocks"]
+    _burmese_briefings([d2], FakeClaude(ok), Config(), dry_run=False)  # answer without the block
+    assert "my" not in d2
+
+
+def test_old_briefing_is_rewritten_once(tmp_path):
+    from radar.models import Item
+    from radar.pipeline import _reshape_old
+
+    d = _d()
+    d["refs"] = [{"id": "s1", "title": "T", "url": "", "src": ""}]
+    it = Item(id="s1", kind="post", date="2026-12-29", title="TouchWAM", text="", area="vlm", hot=True)
+    it.what = "Scores rose to 62% on 26 tasks."
+    none = {"kind": "none", "title": "", "unit": "", "rows": []}
+
+    class Shaper(FakeClaude):
+        def cost(self, model):
+            return 0.0
+
+    llm = Shaper(
+        lambda u: {
+            "point": "P.",
+            "blocks": [{"n": 1, "head": "H", "text": "T.", "viz": none}],
+            "trend": "",
+            "focus": "",
+        }
+    )
+    _reshape_old([d], [it], tmp_path, llm, Config())
+    assert d["point"] == d["lead"] == "P." and d["blocks"][0]["id"] == "s1" and d["refs"][0]["id"] == "s1"
+    _reshape_old([d], [it], tmp_path, llm, Config())
+    assert llm.calls == 1

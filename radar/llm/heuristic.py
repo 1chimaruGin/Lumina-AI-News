@@ -45,9 +45,21 @@ class HeuristicSummarizer:
             + [i for i in items if i.pc in ("yes", "tight")][:3]
             + [i for i in ranked if i.area in self.focus_areas][:3]
         )
+        blocks = [
+            {
+                "id": i.id,
+                "area": i.area,
+                "head": i.title,
+                "text": (i.what.split(". ")[0].rstrip(".") + ".") if i.what else "",
+            }
+            for i in ranked[:4]
+            if i.what
+        ]
         return {
             "lead": lead,
+            "point": lead,
+            "blocks": blocks,
             "trend": trend,
             "focus": (f"Worth a look: {', '.join(focus_items)}." if focus_items else ""),
-            "ids": list(dict.fromkeys(i.id for i in named)),
+            "ids": list(dict.fromkeys([b["id"] for b in blocks] + [i.id for i in named])),
         }

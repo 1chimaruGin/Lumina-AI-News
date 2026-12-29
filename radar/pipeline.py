@@ -105,6 +105,46 @@ def update_digests(
     return weekly + daily
 
 
+def _reshape_old(digests: list[dict], items: list[Item], docs: Path, summarizer: Summarizer, cfg: Config) -> None:
+    """Rewrite briefings written before the short-block layout, newest first, from their own text and
+    stories. One that can't be rewritten is marked so it isn't paid for again."""
+    if not hasattr(summarizer, "shape"):
+        return
+    todo = [d for d in digests if d.get("lead") and not d.get("blocks") and not d.get("shape_fail")]
+    if not todo:
+        return
+    todo.sort(key=lambda d: (d.get("date", ""), d.get("type") == "weekly"), reverse=True)
+    pool = {i.id: i.to_json() for i in items}
+    for s in briefrefs.archive(docs):
+        pool.setdefault(s["id"], s)
+    model = cfg.burmese_model
+    cost0 = summarizer.cost(model)
+    done = 0
+    for d in todo[: cfg.reshape_per_run]:
+        lo, hi = briefrefs._window(d)
+        first = [pool[r["id"]] for r in d.get("refs") or [] if r.get("id") in pool]
+        more = [s for s in pool.values() if lo <= (s.get("seen") or s.get("date") or "") <= hi and s.get("hot")]
+        stories = list({s["id"]: s for s in first + more}.values())[:40]
+        kind = d.get("type", "daily")
+        out = summarizer.shape(
+            stories, kind, f"{kind.title()} briefing for {d.get('period', '')}.", cfg.focus, d, model
+        )
+        if not out:
+            d["shape_fail"] = True
+            continue
+        ids = out.pop("ids", [])
+        d.update(out)
+        d["refs"] = [briefrefs.ref(pool[i]) for i in ids if i in pool] or d.get("refs", [])
+        done += 1
+    log.info(
+        "Briefing layout: %d of %d older briefings rewritten with %s ($%.3f)",
+        done,
+        len(todo),
+        model,
+        summarizer.cost(model) - cost0,
+    )
+
+
 def _burmese_briefings(digests: list[dict], summarizer: Summarizer, cfg: Config, dry_run: bool) -> None:
     """Burmese for each briefing, made again whenever its English changes. A Burmese copy that no longer
     matches its English is removed first, so the site never shows an old translation beside new English."""
@@ -259,6 +299,11 @@ def run(
             log.info("Briefing sources: %d briefings linked to their stories", n)
     except Exception as e:  # noqa: BLE001 - links are a nice-to-have, never stop the news run
         log.warning("Briefing sources failed: %s", e)
+    if not dry_run:
+        try:
+            _reshape_old(digests, items, docs, summarizer, cfg)
+        except Exception as e:  # noqa: BLE001 - the old layout still shows, so never stop the news run
+            log.warning("Briefing layout rewrite failed: %s", e)
     if cfg.burmese:
         _burmese_briefings(digests, summarizer, cfg, dry_run)
     out = store.build(

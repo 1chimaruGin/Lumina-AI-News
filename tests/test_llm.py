@@ -59,10 +59,37 @@ def test_bad_stop_reason_falls_back_to_rules():
 
 
 def test_digest_uses_schema_output():
-    msgs = FakeMessages([{"lead": "L", "trend": "T", "focus": "F", "used": [1, 1, 99]}])
+    viz_bad = {"kind": "stat", "title": "t", "unit": "%", "rows": [{"label": "made up", "value": 73, "note": ""}]}
+    none = {"kind": "none", "title": "", "unit": "", "rows": []}
+    blocks = [
+        {"n": 1, "head": "H", "text": "T1.", "viz": viz_bad},
+        {"n": 1, "head": "dup", "text": "x", "viz": none},
+        {"n": 99, "head": "out of range", "text": "x", "viz": none},
+    ]
+    msgs = FakeMessages([{"point": "P", "blocks": blocks, "trend": "T", "focus": "F"}])
     s = AnthropicSummarizer(client=client_with(msgs))
     its = items()
-    assert s.digest(its, "daily", "Dec 23", "VLMs") == {"lead": "L", "trend": "T", "focus": "F", "ids": [its[0].id]}
+    d = s.digest(its, "daily", "Dec 23", "VLMs")
+    assert d["lead"] == d["point"] == "P" and (d["trend"], d["focus"]) == ("T", "F")
+    assert d["ids"] == [its[0].id] and len(d["blocks"]) == 1
+    assert "viz" not in d["blocks"][0]  # 73 is not in the story, so no picture
+
+
+def test_viz_kept_only_with_numbers_from_the_story():
+    from radar.briefshape import clean_viz
+
+    text = "Scores rose from 41.5% to 62% on 7 new tasks."
+    ok = {
+        "kind": "compare",
+        "title": "Score",
+        "unit": "%",
+        "rows": [{"label": "Before", "value": 41.5, "note": ""}, {"label": "After", "value": 62, "note": ""}],
+    }
+    assert clean_viz(ok, text)["rows"][1]["value"] == 62
+    bad = {**ok, "rows": [{"label": "Before", "value": 40, "note": ""}, {"label": "After", "value": 62, "note": ""}]}
+    assert clean_viz(bad, text) is None
+    steps = {"kind": "steps", "title": "How", "unit": "", "rows": [{"label": "Plan", "value": 0, "note": ""}]}
+    assert clean_viz(steps, text) is None  # one step is not a flow
 
 
 def test_make_summarizer_without_key_uses_rules(monkeypatch):

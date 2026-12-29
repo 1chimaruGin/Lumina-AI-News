@@ -658,6 +658,52 @@ footer a{color:var(--ink)}
 :root[data-theme=dark] .bparts p,:root[data-theme=dark] .inshort ul[lang=my],:root[data-theme=dark] .dek [lang=my]{color:#d9d6cf;line-height:1.95}
 :root[data-theme=dark] .bparts .blead{font-weight:500;color:#ecebe7}
 :root[data-theme=dark] .bnote [lang=my],:root[data-theme=dark] .meta [lang=my]{color:#a9abb2}
+
+/* Briefing, short-block layout */
+.bshape{margin:var(--s2) 0 0}
+.bpoint{font:650 19px/1.45 var(--sans);color:var(--ink);margin:0 0 var(--s4);letter-spacing:-.01em}
+.bfull .bpoint{font-size:21px}
+.bblocks{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.bb{position:relative;padding:12px 0 12px 18px;border-top:1px solid var(--rule)}
+.bb:first-child{border-top:0;padding-top:4px}
+.bb::before{content:"";position:absolute;left:0;top:20px;width:8px;height:8px;border-radius:50%;background:var(--a)}
+.bb:first-child::before{top:12px}
+.bb-h{display:block;font:650 16px/1.4 var(--sans);color:var(--ink);text-decoration:none}
+a.bb-h:hover{text-decoration:underline}
+.bb-t p{margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--ink2)}
+.bb-more{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.bshape .bpart{margin:var(--s4) 0 0}
+.bshape .bpart p{margin:0 0 .35em;font-size:15px;line-height:1.6;color:var(--ink2)}
+.bcard .bpoint{color:inherit;font-size:18px}.bcard .bb{border-top-color:rgba(255,255,255,.18)}.bcard .bb-h{color:inherit;font-weight:600;font-size:15.5px}
+.bshape.my .bpoint{font-family:var(--my-sans);font-weight:600;font-size:18px;line-height:1.8}
+.bfull .bshape.my .bpoint{font-size:19px}
+.bshape.my .bb-h{font-family:var(--my-sans);font-weight:600;font-size:16px;line-height:1.75}
+.bshape.my .bb-t p,.bshape.my .bpart p{font-family:var(--my-sans);font-size:15.5px;line-height:1.9}
+/* small pictures */
+.vz{margin:10px 0 2px;padding:12px 14px;border:1px solid var(--rule);border-radius:14px;background:color-mix(in srgb,var(--a) 7%,var(--card))}
+.vz figcaption{font:600 12.5px/1.5 var(--sans);color:var(--mute);margin:0 0 8px}
+.vz-bars{display:grid;gap:8px}
+.vz-row{display:grid;grid-template-columns:minmax(70px,32%) 1fr auto;gap:10px;align-items:center;font-size:13.5px}
+.vz-l{color:var(--ink2);line-height:1.4}
+.vz-track{height:10px;border-radius:99px;background:color-mix(in srgb,var(--ink) 8%,transparent);overflow:hidden}
+.vz-fill{display:block;height:100%;border-radius:99px;background:var(--a)}
+.vz-v{font:700 13.5px var(--sans);color:var(--ink);white-space:nowrap}
+.vz-stat{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.vz-stat b{font:800 30px/1.1 var(--sans);color:var(--a);letter-spacing:-.02em}
+.vz-stat span{font-size:14px;color:var(--ink2);line-height:1.5;flex:1;min-width:140px}
+.vz-steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 6px;align-items:center}
+.vz-steps li{display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 5px;border-radius:99px;background:var(--card);border:1px solid var(--rule);font-size:13.5px;color:var(--ink2);line-height:1.4}
+.vz-steps li i{font-style:normal;width:20px;height:20px;border-radius:50%;background:var(--a);color:#fff;display:inline-grid;place-items:center;font:700 11.5px var(--sans);flex:none}
+.vz-steps li+li::before{content:"→";color:var(--mute);margin:0 4px 0 -2px;order:-1}
+.vz-time{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--a);display:grid;gap:8px}
+.vz-time li{position:relative;font-size:13.5px;line-height:1.45;color:var(--ink2)}
+.vz-time li::before{content:"";position:absolute;left:-19px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--a)}
+.vz-time b{display:block;color:var(--ink);font-weight:650}
+.vz [lang=my]{font-family:var(--my-sans);line-height:1.75}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bshape.my .bpoint{font-weight:500;color:#ecebe7}:root:not([data-theme=light]) .bshape.my .bb-t p,:root:not([data-theme=light]) .bshape.my .bpart p{color:#d9d6cf}:root:not([data-theme=light]) .bshape.my .bb-h{font-weight:500;color:#ecebe7}}
+:root[data-theme=dark] .bshape.my .bpoint{font-weight:500;color:#ecebe7}
+:root[data-theme=dark] .bshape.my .bb-t p,:root[data-theme=dark] .bshape.my .bpart p{color:#d9d6cf}
+:root[data-theme=dark] .bshape.my .bb-h{font-weight:500;color:#ecebe7}
 </style>
 </head>
 <body>
@@ -1142,7 +1188,7 @@ function front(){
 <div id="latest-body">${latestBlock()}</div>
 ${models.length?`<div class="sec"><div><h2>${UH("Will it run on your machine?")}</h2><p>${mine?UH("Checked against your {gpu} with {ram} GB of RAM.",{gpu:mine.name,ram:HW.ram_gb}):UH("Choose My machine at the top to check against your own GPU or Mac.")}</p></div><a class="more" href="#/c/local">${UH("All open models")} →</a></div><div class="models">${models.slice(0,4).map(mcard).join("")}</div>${fitLegend()}`:""}
 ${brief?`<div class="sec"><div><h2>${UH(brief.type==="weekly"?"The week in AI":"Today's briefing")}</h2><p>${esc(periodText(brief))}</p></div><a class="more" href="#/briefings">${UH("All briefings")} →</a></div>
-<div class="brief"><div class="bcard"><span class="kicker">${UH(brief.type==="weekly"?"Weekly briefing":"Daily briefing")}</span>${briefBody(brief,":")}${readMore(brief)}${daily&&daily!==brief?`<p style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)"><b>${daily.date===D.today?UH("Today"):esc(short(daily.date))}:</b> ${EH((BR(daily)||daily).lead)}</p>`:""}</div><div class="bars"><h3>${UH("Stories by area this week")}</h3>${areaBars(week)}</div></div>`:""}
+<div class="brief"><div class="bcard"><span class="kicker">${UH(brief.type==="weekly"?"Weekly briefing":"Daily briefing")}</span>${briefBody(brief,":","card")}${readMore(brief)}${daily&&daily!==brief?`<p style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)"><b>${daily.date===D.today?UH("Today"):esc(short(daily.date))}:</b> ${EH((BR(daily)||daily).lead)}</p>`:""}</div><div class="bars"><h3>${UH("Stories by area this week")}</h3>${areaBars(week)}</div></div>`:""}
 <div class="sec"><div><h2>${UH("By section")}</h2></div></div>
 <div class="rails">${rail("Vision & robotics","vlm")}${rail("Research","research")}${rail("Agents & coding","agents")}${rail("Industry & policy","other")}</div>`;
 }
@@ -1167,7 +1213,41 @@ function section(key){
 /* A briefing's period ("Dec 19 – 26" or a day) in the reader's language */
 function periodText(d){if(LANG!=="my")return d.period||short(d.date);if(d.type==="weekly"){const end=pd(d.date),st=new Date(end);st.setDate(end.getDate()-7);return short(iso(st))+" – "+short(d.date)}return short(d.date)}
 /* Lead, trend and focus: Burmese when there is a translation of this exact English, else English with a note */
-function briefBody(d,sep){
+/* Briefings in the short-block layout: one main point, then short story blocks (head, one or two short
+   sentences, an optional small picture), then a short Trend and focus note. mode: "card" (front page),
+   "list" (Briefings page) or "full" (the briefing's own page). Pictures only show on the full page. */
+const fmtNum=v=>Number(v).toLocaleString("en",{maximumFractionDigits:2});
+function vizHtml(v,t){ /* v: English picture (values), t: its Burmese words or null */
+  if(!v)return "";
+  const L=(i,k)=>t&&t.rows&&t.rows[i]&&t.rows[i][k]?t.rows[i][k]:v.rows[i][k];
+  const my=!!t,lg=my?' lang="my"':"",title=(t&&t.title)||v.title,unit=(t&&t.unit)||v.unit;
+  const u=x=>unit?(unit==="%"?fmtNum(x)+"%":fmtNum(x)+" "+esc(unit)):fmtNum(x);
+  let inner="";
+  if(v.kind==="compare"){const mx=Math.max(...v.rows.map(r=>Math.abs(r.value)))||1;
+    inner=`<div class="vz-bars">${v.rows.map((r,i)=>`<div class="vz-row"><span class="vz-l"${lg}>${esc(L(i,"label"))}</span><span class="vz-track"><span class="vz-fill" style="width:${Math.max(4,Math.abs(r.value)/mx*100).toFixed(0)}%"></span></span><b class="vz-v">${u(r.value)}</b></div>`).join("")}</div>`}
+  else if(v.kind==="stat"){inner=`<div class="vz-stat"><b>${u(v.rows[0].value)}</b><span${lg}>${esc(L(0,"label"))}</span></div>`}
+  else if(v.kind==="steps"){inner=`<ol class="vz-steps">${v.rows.map((r,i)=>`<li><i>${i+1}</i><span${lg}>${esc(L(i,"label"))}</span></li>`).join("")}</ol>`}
+  else if(v.kind==="timeline"){inner=`<ol class="vz-time">${v.rows.map((r,i)=>`<li><b${lg}>${esc(L(i,"label"))}</b><span${lg}>${esc(L(i,"note"))}</span></li>`).join("")}</ol>`}
+  else return "";
+  return `<figure class="vz vz-${v.kind}">${title?`<figcaption${lg}>${esc(title)}</figcaption>`:""}${inner}</figure>`;
+}
+function shapedBody(d,mode){
+  const m=BR(d),mb=m&&Array.isArray(m.blocks)&&m.blocks.length===d.blocks.length?m.blocks:null,my=!!(m&&mb);
+  const lab=U(D.focus_label||"Focus"),lg=my?' lang="my"':"";
+  const point=my?m.lead:d.lead,trend=my?m.trend:d.trend,focus=my?m.focus:(d.focus||d.vlm||"");
+  const note=LANG==="my"&&!my?`<p class="bnote">${UH("Burmese for this briefing isn't ready yet, so it is shown in English.")}</p>`:my&&mode!=="card"?`<p class="bnote">${UH("Translated into Burmese by Claude.")}</p>`:"";
+  const sents=t=>my?(t||"").split(/(?<=။)\s*/).map(z=>z.trim()).filter(Boolean).map(z=>`<p>${esc(z)}</p>`).join(""):`<p>${esc(t)}</p>`;
+  const max=mode==="card"?3:mode==="list"?4:99,shown=d.blocks.slice(0,max);
+  const blocks=shown.map((b,i)=>{const it=b.id&&D.items.find(x=>x.id===b.id),h=mb?mb[i].head:b.head,tx=mb?mb[i].text:b.text;
+    const head=it?`<a class="bb-h" href="${link(it)}"${lg}>${esc(h)}</a>`:`<span class="bb-h"${lg}>${esc(h)}</span>`;
+    const viz=mode==="full"&&b.viz?vizHtml(b.viz,mb&&mb[i].viz):"";
+    return `<li class="bb" style="--a:var(--${HEX[b.area]?b.area:"other"})">${head}${mode==="card"?"":`<div class="bb-t"${lg}>${sents(tx)}</div>`}${viz}</li>`}).join("");
+  const more=d.blocks.length>shown.length?`<p class="bb-more">${UH("{n} more in the full briefing",{n:d.blocks.length-shown.length})}</p>`:"";
+  const part=(label,t)=>t&&mode!=="card"?`<div class="bpart"><span class="blab">${esc(label)}</span><div${lg}>${sents(t)}</div></div>`:"";
+  return `<div class="bshape${my?" my":""}"><p class="bpoint"${lg}>${esc(point)}</p><ol class="bblocks">${blocks}</ol>${more}${part(U("Trend"),trend)}${part(lab,focus)}</div>${note}`;
+}
+function briefBody(d,sep,mode){
+  if(Array.isArray(d.blocks)&&d.blocks.length)return shapedBody(d,mode||"list");
   const m=BR(d),x=m||{lead:d.lead,trend:d.trend,focus:d.focus||d.vlm||""},lab=U(D.focus_label||"Focus");
   const note=LANG==="my"&&!m?`<p class="bnote">${UH("Burmese for this briefing isn't ready yet, so it is shown in English.")}</p>`:m?`<p class="bnote">${UH("Translated into Burmese by Claude.")}</p>`:"";
   if(m){ /* Burmese: short labelled parts, one sentence per paragraph (sentences end with ။) */
@@ -1192,7 +1272,7 @@ function briefPage(key){
   const kind=U(d.type==="weekly"?"The week in AI":"Daily AI briefing");
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">${UH("Front page")}</a><span aria-hidden="true">/</span><a href="#/briefings">${UH("Briefings")}</a></nav>
 <article class="bfull ${d.type==="weekly"?"weekly":""}"><span class="kicker">${UH(d.type==="weekly"?"Weekly briefing":"Daily briefing")}</span><h1 class="hed">${EH(kind)}: ${EH(periodText(d))}</h1>
-${briefBody(d,".")}${shareBar({url:briefShareUrl(d),title:kind+": "+periodText(d),kind:"brief",id:bkey(d)})}
+${briefBody(d,".","full")}${shareBar({url:briefShareUrl(d),title:kind+": "+periodText(d),kind:"brief",id:bkey(d)})}
 <section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>`;
 }
 /* Hot news: the stories flagged hot in the past week, the biggest one from each area first, then the rest by day.
@@ -1216,7 +1296,7 @@ function hotPage(){
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
   const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}${UH("Briefings")}</span><h1>${UH("Briefings")}</h1><p>${UH("A short read on what mattered, every day and every week.")}</p><a class="bandlink" href="#/hot">${UH("For the biggest single stories, see Hot news.")} →</a></section>`;
-  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?UH("Week of {period}",{period:periodText(d)}):EH(longDate(d.date))}</span>${briefBody(d,".")}${readMore(d)}${shareBar({url:briefShareUrl(d),title:U(d.type==="weekly"?"The week in AI":"Daily AI briefing")+": "+periodText(d),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">${UH("The first briefing will appear here.")}</p>`);
+  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?UH("Week of {period}",{period:periodText(d)}):EH(longDate(d.date))}</span>${briefBody(d,".","list")}${readMore(d)}${shareBar({url:briefShareUrl(d),title:U(d.type==="weekly"?"The week in AI":"Daily AI briefing")+": "+periodText(d),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">${UH("The first briefing will appear here.")}</p>`);
 }
 function fitSection(i){
   if(pcOnly(i))return `<section class="fit"><h2>${UH("Will it run?")}</h2><p><b>${EH(runsInfo(i).t)}.</b>${i.size?` ${UH("Size")}: ${esc(i.size)}.`:""}</p>${i.pcnote?`<p>${esc(i.pcnote)}</p>`:""}<p class="pcref">${UH("This is a rough check for a PC with an {gpu} and 32 GB of RAM, not a full memory estimate, so other GPUs and Macs are not checked here.",{gpu:PC_REF})}</p></section>`;

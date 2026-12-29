@@ -233,7 +233,10 @@ def my_style(style: str) -> str:
 
 
 BRIEF_MY_SYSTEM = """You translate short AI news briefings from English into Burmese for readers in Myanmar.
-Each briefing has a lead (one sentence), a trend and a focus (one or two sentences each; either may be empty).
+Each briefing has a lead (one sentence), a trend and a focus (one or two sentences each; either may be empty), and
+may have blocks: short story items with a head, a text and sometimes a small picture (vtitle, vunit and rows with a
+label and a note). Translate every one of them, keep the same number and order of blocks and rows, and keep each
+as short as the English: short sentences, one idea each. Leave empty strings empty.
 - Write natural, clear Burmese in Unicode (never Zawgyi), the way a good Myanmar tech news site would.
 - Keep product, model, company, paper and place names in their original English form.
 - Keep every number, unit, percentage and score exactly as written, with Western digits.
@@ -255,8 +258,31 @@ BRIEF_MY_SCHEMA = {
                     "lead": {"type": "string"},
                     "trend": {"type": "string"},
                     "focus": {"type": "string"},
+                    "blocks": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "head": {"type": "string"},
+                                "text": {"type": "string"},
+                                "vtitle": {"type": "string"},
+                                "vunit": {"type": "string"},
+                                "rows": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "object",
+                                        "properties": {"label": {"type": "string"}, "note": {"type": "string"}},
+                                        "required": ["label", "note"],
+                                        "additionalProperties": False,
+                                    },
+                                },
+                            },
+                            "required": ["head", "text", "vtitle", "vunit", "rows"],
+                            "additionalProperties": False,
+                        },
+                    },
                 },
-                "required": ["key", "lead", "trend", "focus"],
+                "required": ["key", "lead", "trend", "focus", "blocks"],
                 "additionalProperties": False,
             },
         }
@@ -308,11 +334,50 @@ def brief_src(d: dict) -> str:
     """Fingerprint of a briefing's English text, so a Burmese copy is only shown with the English it came from."""
     import hashlib
 
-    text = "\n".join([d.get("lead", ""), d.get("trend", ""), d.get("focus") or d.get("vlm") or ""])
+    from ..briefshape import texts
+
+    text = "\n".join(texts(d))
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
 
 
 MY_BATCH = 10
+
+
+def _block_payload(b: dict) -> dict:
+    v = b.get("viz") or {}
+    return {
+        "head": b.get("head", ""),
+        "text": b.get("text", ""),
+        "vtitle": v.get("title", ""),
+        "vunit": v.get("unit", ""),
+        "rows": [{"label": r.get("label", ""), "note": r.get("note", "")} for r in v.get("rows") or []],
+    }
+
+
+def _blocks_back(en: list[dict], tr: list[dict]) -> list[dict] | None:
+    """Burmese blocks in the same order as the English, or None if the answer does not line up."""
+    if len(en) != len(tr):
+        return None
+    out = []
+    for b, t in zip(en, tr, strict=True):
+        head, text = (t.get("head") or "").strip(), (t.get("text") or "").strip()
+        if not head or not text:
+            return None
+        blk = {"head": head, "text": text}
+        v = b.get("viz")
+        if v:
+            rows = t.get("rows") or []
+            if len(rows) != len(v["rows"]):
+                return None
+            blk["viz"] = {
+                "title": (t.get("vtitle") or "").strip(),
+                "unit": (t.get("vunit") or "").strip(),
+                "rows": [
+                    {"label": (r.get("label") or "").strip(), "note": (r.get("note") or "").strip()} for r in rows
+                ],
+            }
+        out.append(blk)
+    return out
 
 
 class AnthropicSummarizer:
@@ -522,6 +587,7 @@ class AnthropicSummarizer:
                     "lead": d.get("lead", ""),
                     "trend": d.get("trend", ""),
                     "focus": d.get("focus") or d.get("vlm") or "",
+                    "blocks": [_block_payload(b) for b in d.get("blocks") or []],
                 }
                 for d in batch
             ]
@@ -544,7 +610,12 @@ class AnthropicSummarizer:
                 }
                 if any(bool(en[f].strip()) != bool(tr[f]) for f in tr) or not MYANMAR.search(tr["lead"]):
                     continue
+                blocks = _blocks_back(d.get("blocks") or [], row.get("blocks") or [])
+                if blocks is None:
+                    continue
                 d["my"] = {**tr, "src": brief_src(d), "by": model}
+                if blocks:
+                    d["my"]["blocks"] = blocks
                 done += 1
         return done
 
@@ -568,20 +639,29 @@ class AnthropicSummarizer:
     def digest(self, items: list[Item], kind: str, period: str, focus: str) -> dict:
         if not items:
             return self.fallback.digest(items, kind, period, focus)
-        lines = [
-            f"{n}. [{i.area}] {i.title} ({i.org}): {i.what}" + (f" GPU fit: {i.pc}" if i.pc else "")
-            for n, i in enumerate(items[:80], 1)
-        ]
-        system = (
-            "You write the summary block of an AI news feed. lead: one sentence on what mattered most. "
-            "trend: one or two sentences on the pattern across items. "
-            f"focus: one or two sentences on what matters for someone focused on {focus}; empty string if nothing. "
-            "Plain words, no hype. Use only the items given. "
-            "used: the numbers of the items your text names or describes, in the order they appear."
+        stories = [i.to_json() for i in items[:80]]
+        return self.shape(stories, kind, f"{kind.title()} briefing for {period}.", focus) or self.fallback.digest(
+            items, kind, period, focus
         )
-        out = self._ask(system, f"{kind.title()} summary for {period}.\nItems:\n" + "\n".join(lines), DIGEST_SCHEMA)
-        if not out:
-            return self.fallback.digest(items, kind, period, focus)
-        used = [n for n in out.pop("used", []) or [] if isinstance(n, int) and 1 <= n <= min(80, len(items))]
-        out["ids"] = list(dict.fromkeys(items[n - 1].id for n in used))
-        return out
+
+    def shape(
+        self, stories: list[dict], kind: str, ask: str, focus: str, old: dict | None = None, model: str = ""
+    ) -> dict:
+        """Write a briefing in the short-block layout from ``stories``. With ``old``, rewrite that briefing's
+        content in the new layout instead of choosing afresh. Returns {} when the answer can't be used."""
+        from .. import briefshape
+
+        user = ask
+        if old:
+            user += (
+                "\nRewrite this existing briefing in the new layout. Keep its facts and its choice of stories; "
+                "add nothing that is not in it or in the stories below.\n"
+                f"Lead: {old.get('lead', '')}\nTrend: {old.get('trend', '')}\nFocus: {old.get('focus', '')}"
+            )
+        if stories:
+            user += "\nStories:\n" + "\n".join(briefshape.line(n, s) for n, s in enumerate(stories, 1))
+        else:
+            user += "\nNo story list is left for this briefing: write the blocks from its own text, with n = 0 and kind none."
+        system = "You write the briefing of an AI news site.\n" + briefshape.rules(kind, focus)
+        out = self._ask(system, user, briefshape.SHAPE_SCHEMA, model=model)
+        return briefshape.apply(out or {}, stories, free=bool(old)) if out else {}

@@ -260,6 +260,15 @@ def brief_page(
             f"<h1>{_esc(title)}</h1>",
             f'<img class="pic" src="{_esc(site + DEFAULT_IMAGE)}" alt="" width="1200" height="630">',
             f"<p><b>{_esc(src.get('lead'))}</b></p>",
+            (
+                "<ul>"
+                + "".join(
+                    f"<li><b>{_esc(b.get('head'))}.</b> {_esc(b.get('text'))}</li>" for b in src.get("blocks") or []
+                )
+                + "</ul>"
+            )
+            if src.get("blocks")
+            else "",
             f"<p>{_esc(src.get('trend'))}</p>" if src.get("trend") else "",
             f"<p><b>{_esc(t(focus_label))}.</b> {_esc(focus)}</p>" if focus else "",
             ref_html,

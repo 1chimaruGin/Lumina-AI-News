@@ -39,6 +39,7 @@ class Config:
     burmese_model: str = "claude-sonnet-5-6"
     burmese_since: str = ""  # only stories first collected on or after this day (YYYY-MM-DD)
     burmese_per_run: int = 120
+    reshape_per_run: int = 16  # older briefings rewritten in the short-block layout per run
     burmese_style: str = ""  # "formal" or "spoken"; empty leaves the register to the model
 
     @property
