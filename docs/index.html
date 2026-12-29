@@ -1194,15 +1194,18 @@ function briefPage(key){
 ${briefBody(d,".")}${shareBar({url:briefShareUrl(d),title:kind+": "+periodText(d),kind:"brief",id:bkey(d)})}
 <section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>`;
 }
-/* Hot news: the stories flagged hot in the past week, the newest one from each area first, then the rest by day.
+/* Hot news: the stories flagged hot in the past week, the biggest one from each area first, then the rest by day.
    Briefings are the written summary of everything; this page is the short list of the biggest single stories. */
 function hotPage(){
   const wk=iso(new Date(pd(D.today).getTime()-6*864e5)),yd=iso(new Date(pd(D.today).getTime()-864e5));
   const hot=D.items.filter(i=>i.hot&&i.date>=wk).sort(byDate);
   const head=`<section class="band">${cover({id:"section:hot",area:"omni"},"",false)}<span class="kicker" style="color:#fff">${icon("omni",13)}${UH("Hot news")}</span><h1>${UH("Hot news")}</h1><p>${UH("The biggest AI stories of the past week, from every area.")}</p><a class="bandlink" href="#/briefings">${UH("For a summary of everything, read the Briefings.")} →</a></section>`;
   if(!hot.length)return head+`<p class="empty">${UH("No hot stories this week yet.")}</p>`;
+  /* "Biggest" = named most often in the briefings, then marked top, then newest. */
+  const refs={};D.digests.forEach(d=>(d.refs||[]).forEach(r=>refs[r.id]=(refs[r.id]||0)+(d.type==="weekly"?2:1)));
+  const big=(a,b)=>(refs[b.id]||0)-(refs[a.id]||0)||(b.top?1:0)-(a.top?1:0)||b.date.localeCompare(a.date);
   const top=[],seen=new Set();
-  for(const a of Object.keys(AREAS)){const i=hot.find(x=>x.area===a);if(i){top.push(i);seen.add(i.id)}}
+  for(const a of Object.keys(AREAS)){const i=hot.filter(x=>x.area===a).sort(big)[0];if(i){top.push(i);seen.add(i.id)}}
   top.sort(byDate);
   const rest=hot.filter(i=>!seen.has(i.id)),days=[...new Set(rest.map(i=>i.date))];
   const dayName=d=>d===D.today?U("Today"):d===yd?U("Yesterday"):longDate(d);
