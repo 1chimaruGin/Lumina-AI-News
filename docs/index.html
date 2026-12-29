@@ -540,7 +540,7 @@ footer a{color:var(--ink)}
 .share .like.pop svg{animation:lpop .42s ease}
 @keyframes lpop{40%{transform:scale(1.3) rotate(-8deg)}}
 @media(max-width:600px){.share .react .lbl{display:none}.share .react{padding:0 12px}}
-@media(max-width:420px){.share.has-talk a.ic,.share.has-talk [data-share=tiktok]{display:none}}
+@media(max-width:420px){.share.has-talk a.ic,.share.has-talk [data-share=tiktok],.share.has-talk [data-share=copy]{display:none}}
 .talk{max-width:760px;margin:var(--s6) 0 var(--s5);padding:var(--s5);border:1px solid var(--rule);border-radius:var(--r-lg);background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(14px)}
 .talk[hidden]{display:none}
 .talk h2{display:flex;align-items:baseline;gap:var(--s2);font:700 22px/1.2 var(--serif);margin:0 0 var(--s1)}
@@ -552,7 +552,7 @@ footer a{color:var(--ink)}
 .tform input{height:var(--h-lg)}
 .tform textarea{min-height:88px;resize:vertical}
 .tform input:focus,.tform textarea:focus{outline:2px solid color-mix(in srgb,var(--brand) 60%,transparent);outline-offset:1px;border-color:transparent}
-.tform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.tform .hp{position:absolute;width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);opacity:0}
 .tform .foot{display:flex;align-items:center;justify-content:space-between;gap:var(--s3)}
 .tform .count{font-size:12.5px;color:var(--mute);font-variant-numeric:tabular-nums}
 .tform .err{font-size:13px;color:#c2410c;min-height:0}
