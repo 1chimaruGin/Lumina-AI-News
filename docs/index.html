@@ -656,8 +656,12 @@ const safeUrl=u=>/^https:\/\/[^\s"'<>]+$/.test(u||"")?u:"";
 const $=id=>document.getElementById(id);
 const pd=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
-const longDate=s=>pd(s).toLocaleDateString(LOC(),{weekday:"long",month:"long",day:"numeric"});
-const short=s=>pd(s).toLocaleDateString(LOC(),{month:"short",day:"numeric"});
+/* Burmese month and day names written out, since not every browser knows the Burmese calendar words */
+const MY_MON=["ဇန်နဝါရီ","ဖေဖော်ဝါရီ","မတ်","ဧပြီ","မေ","ဇွန်","ဇူလိုင်","ဩဂုတ်","စက်တင်ဘာ","အောက်တိုဘာ","နိုဝင်ဘာ","ဒီဇင်ဘာ"];
+const MY_DAY=["တနင်္ဂနွေ","တနင်္လာ","အင်္ဂါ","ဗုဒ္ဓဟူး","ကြာသပတေး","သောကြာ","စနေ"];
+const longDate=s=>{const d=pd(s);return LANG==="my"?`${MY_DAY[d.getDay()]}၊ ${MY_MON[d.getMonth()]} ${d.getDate()}`:d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})};
+const short=s=>{const d=pd(s);return LANG==="my"?`${MY_MON[d.getMonth()]} ${d.getDate()}`:d.toLocaleDateString("en-US",{month:"short",day:"numeric"})};
+const wday=s=>{const d=pd(s);return LANG==="my"?MY_DAY[d.getDay()]:d.toLocaleDateString("en-US",{weekday:"short"})};
 const fmtCtx=n=>n>=1024000?`${+(n/1048576).toFixed(1)}M`:`${Math.round(n/1024)}K`;
 const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 /* Burmese: headline and "In short" bullets where a story has them; English otherwise */
@@ -669,7 +673,6 @@ let UI={};
 const U=(t,v)=>{let o=(LANG==="my"&&UI[t])||t;if(v)for(const k in v)o=o.split("{"+k+"}").join(v[k]);return o};
 const EH=t=>LANG==="my"&&/[\u1000-\u109f]/.test(t)?`<span lang="my">${esc(t)}</span>`:esc(t);
 const UH=(t,v)=>EH(U(t,v));
-const LOC=()=>LANG==="my"?"my-u-nu-latn":"en-US";
 const BR=d=>LANG==="my"&&d.my&&d.my.lead?d.my:null;
 async function loadUI(){if(LANG!=="my"||UI.__ok)return;try{const r=await fetch("i18n/my.json",{cache:"no-cache"});if(r.ok){const j=await r.json();UI=Object.assign(j.strings||{},{__ok:1})}}catch(e){}}
 function staticUI(){document.documentElement.dataset.ui=LANG;document.querySelectorAll("[data-u]").forEach(el=>{if(!el.dataset.en)el.dataset.en=el.textContent;const t=U(el.dataset.en);el.textContent=t;if(t!==el.dataset.en)el.setAttribute("lang","my");else el.removeAttribute("lang")})}
@@ -962,7 +965,7 @@ const types=i=>(Array.isArray(i.types)?i.types:[]).filter(t=>TYPES[t]);
 const WORK_NAME={image:"image",video:"video","3d":"3D",world:"world model",audio:"audio"};
 const typeNames=i=>types(i).filter(t=>WORK_NAME[t]).map(t=>WORK_NAME[t]).join(" and ")||"the";
 const typeTags=i=>{const t=types(i);return t.length?`<span class="ttags">${t.map(x=>`<span class="ttag">${UH(TYPES[x])}</span>`).join("")}</span>`:""};
-const meta=i=>{const o=orgName(i);return `<div class="meta">${o?`<span>${esc(o)}</span>`:""}<span>${esc(short(i.date))}</span>${i.hot?` <span class="pill hot">${UH("Hot")}</span>`:""}</div>`};
+const meta=i=>{const o=orgName(i);return `<div class="meta">${o?`<span>${esc(o)}</span>`:""}<span>${EH(short(i.date))}</span>${i.hot?` <span class="pill hot">${UH("Hot")}</span>`:""}</div>`};
 const bodyParas=i=>(i.body||"").split(/\n\s*\n/).map(s=>s.trim()).filter(p=>p&&p!==(i.what||"").trim());
 /* Stories copied from the Claude news page have no memory estimate, only a rough check (pc) for one PC */
 const PC_REF="RTX 5070 Ti 16 GB";
@@ -1016,7 +1019,7 @@ function metro(){
   if(!areas.length)return "";
   const L=150,R=24,T=44,row=40,W=1000,H=T+areas.length*row+4,step=(W-L-R)/7;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="This week's stories by day and area">`;
-  days.forEach((d,k)=>{const x=L+k*step,isT=k===7;s+=`<text class="day${isT?" today":""}" x="${x}" y="16" text-anchor="middle">${esc(isT?U("Today"):pd(d).toLocaleDateString(LOC(),{weekday:"short"}))}</text><text x="${x}" y="32" text-anchor="middle">${esc(short(d))}</text><line x1="${x}" y1="${T}" x2="${x}" y2="${H}" stroke="var(--rule)" stroke-dasharray="2 4"/>`});
+  days.forEach((d,k)=>{const x=L+k*step,isT=k===7;s+=`<text class="day${isT?" today":""}" x="${x}" y="16" text-anchor="middle">${esc(isT?U("Today"):wday(d))}</text><text x="${x}" y="32" text-anchor="middle">${esc(short(d))}</text><line x1="${x}" y1="${T}" x2="${x}" y2="${H}" stroke="var(--rule)" stroke-dasharray="2 4"/>`});
   areas.forEach((a,r)=>{const y=T+r*row+row/2,its=inWeek.filter(i=>i.area===a),ks=days.map(d=>its.filter(i=>i.date===d).length);
     const first=ks.findIndex(v=>v),last=7-[...ks].reverse().findIndex(v=>v);
     s+=`<text x="0" y="${y+4}">${esc(U(AREAS[a]))}</text>`;
@@ -1062,7 +1065,7 @@ function front(){
   const rail=(title,key)=>{const l=items.filter(i=>i.area===key).sort(byDate).slice(0,4);return l.length?`<section class="rail" style="--a:var(--${key})"><h3>${UH(title)}<a href="#/c/${key}">${UH("More")}</a></h3><ul>${l.map(i=>`<li><a href="${link(i)}"><h4 class="hed">${T(i)}</h4>${meta(i)}</a></li>`).join("")}</ul></section>`:""};
   const r=runsInfo(lead);
   return `<section class="hero" aria-label="Top stories">
-<a class="lead" href="${link(lead)}" style="${aVar(lead)}">${cover(lead)}<div class="in">${kick(lead)}<h1 class="hed">${T(lead)}</h1><p class="dek">${DK(lead)}</p><div class="meta"><span>${esc(orgName(lead))}</span><span>${esc(short(lead.date))}</span>${lead.hot?` <span class="pill hot">${UH("Hot")}</span>`:""}${r?` <span class="pill v-${r.v}">${EH(r.t)}</span>`:""}</div></div></a>
+<a class="lead" href="${link(lead)}" style="${aVar(lead)}">${cover(lead)}<div class="in">${kick(lead)}<h1 class="hed">${T(lead)}</h1><p class="dek">${DK(lead)}</p><div class="meta"><span>${esc(orgName(lead))}</span><span>${EH(short(lead.date))}</span>${lead.hot?` <span class="pill hot">${UH("Hot")}</span>`:""}${r?` <span class="pill v-${r.v}">${EH(r.t)}</span>`:""}</div></div></a>
 <div class="side"><h3>${UH("Also leading")}</h3>${side.map(mini).join("")}</div>
 </section>
 <div class="stats">
@@ -1139,7 +1142,7 @@ function article(id){
   return `<div style="${aVar(i)}">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">${UH("Front page")}</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${UH(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
 <header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${T(i)}</h1>${i.what&&!MY(i)?`<p class="dek">${esc(i.what)}</p>`:""}</header>${MY(i)?`<p class="mynote">${UH("Headline and bullets translated into Burmese by Claude (Sonnet 5.6). Other text is in English.")}</p>`:""}
-<div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>${UH("via {src}",{src:i.src})}</span>`:""}${i.hot?`<span class="pill hot">${UH("Hot")}</span>`:""}${r?`<span class="pill v-${r.v}">${EH(r.t)}</span>`:""}</div>
+<div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${EH(longDate(i.date))}</span>${i.src?`<span>${UH("via {src}",{src:i.src})}</span>`:""}${i.hot?`<span class="pill hot">${UH("Hot")}</span>`:""}${r?`<span class="pill v-${r.v}">${EH(r.t)}</span>`:""}</div>
 ${shareBar({url:storyShareUrl(i),title:MY(i)?MY(i).title:i.title,kind:"story",id:i.id})}
 ${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">${i.art_by==="reuse"?"Illustration made by AI (Grok Imagine Image 2.0) for an earlier story on a similar topic":`Illustration made by AI (${i.art_by==="grok"?"Grok Imagine Image 2.0":"FLUX.1 schnell"}) to go with this story`}. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
@@ -1234,7 +1237,7 @@ function gpuOptions(){
 function footerText(j){
   const sm=j.generator&&j.generator.summarizer,g=$("gen"),t=U(sm==="claude"?"written by Claude from each source":sm==="rules"?"picked from each source by simple rules":"written from each source");
   g.textContent=t;if(t!==g.dataset.en&&/[\u1000-\u109f]/.test(t))g.setAttribute("lang","my");else g.removeAttribute("lang");
-  if(j.updated)$("upd").textContent=new Date(j.updated).toLocaleString(LOC(),{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
+  if(j.updated){const u=new Date(j.updated);$("upd").textContent=LANG==="my"?`${MY_MON[u.getMonth()]} ${u.getDate()}, ${String(u.getHours()).padStart(2,"0")}:${String(u.getMinutes()).padStart(2,"0")}`:u.toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}
   D.raw=j;
 }
 }
