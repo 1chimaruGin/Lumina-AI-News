@@ -670,15 +670,15 @@ footer a{color:var(--ink)}
 .bb:first-child::before{top:12px}
 .bb-h{display:block;font:650 16px/1.4 var(--sans);color:var(--ink);text-decoration:none}
 a.bb-h:hover{text-decoration:underline}
-.bb-t p{margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--ink2)}
+.bb-t p{margin:3px 0 0;font-size:14.5px;line-height:1.6;color:var(--mute)}
 .bb-more{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
 .bshape .bpart{margin:var(--s4) 0 0}
 .bshape .bpart p{margin:0 0 .35em;font-size:15px;line-height:1.6;color:var(--ink2)}
 .bcard .bpoint{color:inherit;font-size:18px}.bcard .bb{border-top-color:rgba(255,255,255,.18)}.bcard .bb-h{color:inherit;font-weight:600;font-size:15.5px}
 .bshape.my .bpoint{font-family:var(--my-sans);font-weight:600;font-size:18px;line-height:1.8}
 .bfull .bshape.my .bpoint{font-size:19px}
-.bshape.my .bb-h{font-family:var(--my-sans);font-weight:600;font-size:16px;line-height:1.75}
-.bshape.my .bb-t p,.bshape.my .bpart p{font-family:var(--my-sans);font-size:15.5px;line-height:1.9}
+.bshape.my .bb-h{font-family:var(--my-sans);font-weight:600;font-size:16.5px;line-height:1.75}
+.bshape.my .bb-t p,.bshape.my .bpart p{font-family:var(--my-sans);font-size:15px;line-height:1.85}
 /* small pictures */
 .vz{margin:10px 0 2px;padding:12px 14px;border:1px solid var(--rule);border-radius:14px;background:color-mix(in srgb,var(--a) 7%,var(--card))}
 .vz figcaption{font:600 12.5px/1.5 var(--sans);color:var(--mute);margin:0 0 8px}
@@ -700,10 +700,10 @@ a.bb-h:hover{text-decoration:underline}
 .vz-time li::before{content:"";position:absolute;left:-19px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--a)}
 .vz-time b{display:block;color:var(--ink);font-weight:650}
 .vz [lang=my]{font-family:var(--my-sans);line-height:1.75}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bshape.my .bpoint{font-weight:500;color:#ecebe7}:root:not([data-theme=light]) .bshape.my .bb-t p,:root:not([data-theme=light]) .bshape.my .bpart p{color:#d9d6cf}:root:not([data-theme=light]) .bshape.my .bb-h{font-weight:500;color:#ecebe7}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bshape.my .bpoint{font-weight:500;color:#ecebe7}:root:not([data-theme=light]) .bshape.my .bb-t p,:root:not([data-theme=light]) .bshape.my .bpart p{color:#c4c1ba}:root:not([data-theme=light]) .bshape.my .bb-h{font-weight:600;color:#f1f0ec}}
 :root[data-theme=dark] .bshape.my .bpoint{font-weight:500;color:#ecebe7}
-:root[data-theme=dark] .bshape.my .bb-t p,:root[data-theme=dark] .bshape.my .bpart p{color:#d9d6cf}
-:root[data-theme=dark] .bshape.my .bb-h{font-weight:500;color:#ecebe7}
+:root[data-theme=dark] .bshape.my .bb-t p,:root[data-theme=dark] .bshape.my .bpart p{color:#c4c1ba}
+:root[data-theme=dark] .bshape.my .bb-h{font-weight:600;color:#f1f0ec}
 </style>
 </head>
 <body>
@@ -1368,9 +1368,10 @@ function route(){
   v.querySelectorAll(".metro .st").forEach(g=>{g.addEventListener("click",()=>pickStop(g));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pickStop(g)}})});
   v.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>{F.type=b.dataset.type||null;const y=scrollY;route();scrollTo(0,y)}));
   v.querySelectorAll("[data-ctl]").forEach(b=>b.addEventListener("click",()=>{setHW(b.dataset.ctl,Number(b.dataset.v));const y=scrollY;route();scrollTo(0,y)}));
-  const nv=$("nav"),ac=nv.querySelector("[aria-current]");
-  if(ac){const a=ac.getBoundingClientRect(),n=nv.getBoundingClientRect();if(!cur||nv.scrollWidth<=nv.clientWidth+1)nv.scrollLeft=0;else if(a.left<n.left+8)nv.scrollLeft-=n.left+24-a.left;else if(a.right>n.right-24)nv.scrollLeft+=a.right-n.right+48}
+  navFix(cur);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>navFix(cur));
 }
+/* The open tab is in view; when the row has to scroll, it starts at that tab so no tab is cut in half on the left. */
+function navFix(cur){const nv=$("nav"),ac=nv.querySelector("[aria-current]");nv.scrollLeft=0;if(ac&&cur){const a=ac.getBoundingClientRect(),n=nv.getBoundingClientRect();if(a.right>n.right-24)nv.scrollLeft=ac.offsetLeft-nv.firstElementChild.offsetLeft}}
 function setHW(k,val){
   if(k==="ctx"){HW.context=val;store("lumina-ctx",val)}else if(k==="ram"){HW.ram_gb=val;store("lumina-ram",val)}else{HW.gpu=val;store("lumina-gpu",val)}
   syncHW();
