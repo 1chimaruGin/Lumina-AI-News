@@ -622,6 +622,37 @@ footer a{color:var(--ink)}
 .refs .rt:hover{text-decoration:underline}
 .refs .rs{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:13.5px;color:var(--mute);margin-top:2px}
 .refs .rs a{color:var(--brand);text-decoration:none;font-weight:600}
+
+/* ===== Burmese format rules =====
+   1 Headlines: Noto Serif Myanmar, 0.86 of the English size, line height 1.6; weight 700 light, 600 dark.
+   2 Leads: Noto Sans Myanmar 600 (500 dark), a step above reading text, line height 1.85. Never the serif.
+   3 Reading text and bullets: Noto Sans Myanmar 400, 16.5 px, line height 1.9 (1.95 dark), 0.5 em between
+     bullets. Dark mode uses a softer off-white and smoothing so closed circles and stacked marks don't fill in.
+   4 Labels, chips, buttons: Noto Sans Myanmar 600, at least 13 px, never caps or letter spacing.
+   5 Briefings: short labelled parts; one sentence (ending in ။) per paragraph.
+   6 English names and numbers inside Burmese use the matching Latin Noto face, same size and baseline;
+     a normal space separates Burmese and English words.
+   7 Lines break only between words (the browser's Burmese dictionary), never inside a syllable.
+   8 Dates use Burmese month and day names with Western digits; numbers keep Western digits. */
+.bparts{margin:var(--s2) 0}
+.bparts p{margin:0 0 .55em;font-size:16.5px;line-height:1.9}
+.bparts .blead{font-family:var(--my-sans);font-weight:600;font-size:18px;line-height:1.85;margin-bottom:var(--s4)}
+.bpart{margin:0 0 var(--s4);padding-left:var(--s3);border-left:2px solid color-mix(in srgb,var(--brand) 45%,var(--rule))}
+.blab{display:block;font:600 13.5px/1.6 var(--my-sans);color:var(--brand);margin-bottom:var(--s1)}
+.bcard .bparts p{font-size:15.5px}.bcard .bparts .blead{font-size:17px}.bcard .bpart{border-left-color:rgba(255,255,255,.35)}.bcard .blab{color:inherit;opacity:.8}
+.bfull .bparts .blead{font-size:19px}
+.inshort ul[lang=my],.body [lang=my]{font-size:16.5px;line-height:1.9}
+[lang=my] .chip,.chip [lang=my],.share [lang=my],.nav [lang=my],.rmore [lang=my],.tbtn[lang=my],.tbtn [lang=my]{font-weight:600}
+.refs .rt{display:inline-block;padding:4px 0;min-height:32px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) [lang=my]{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+ :root:not([data-theme=light]) .hed [lang=my],:root:not([data-theme=light]) h1 [lang=my],:root:not([data-theme=light]) h2 [lang=my],:root:not([data-theme=light]) h3 [lang=my]{font-weight:600}
+ :root:not([data-theme=light]) .bparts p,:root:not([data-theme=light]) .inshort ul[lang=my],:root:not([data-theme=light]) .dek [lang=my]{color:#d9d6cf;line-height:1.95}
+ :root:not([data-theme=light]) .bparts .blead{font-weight:500;color:#ecebe7}}
+:root[data-theme=dark] [lang=my]{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+:root[data-theme=dark] .hed [lang=my],:root[data-theme=dark] h1 [lang=my],:root[data-theme=dark] h2 [lang=my],:root[data-theme=dark] h3 [lang=my]{font-weight:600}
+:root[data-theme=dark] .bparts p,:root[data-theme=dark] .inshort ul[lang=my],:root[data-theme=dark] .dek [lang=my]{color:#d9d6cf;line-height:1.95}
+:root[data-theme=dark] .bparts .blead{font-weight:500;color:#ecebe7}
+:root[data-theme=dark] .bnote [lang=my],:root[data-theme=dark] .meta [lang=my]{color:#a9abb2}
 </style>
 </head>
 <body>
@@ -1139,6 +1170,11 @@ function periodText(d){if(LANG!=="my")return d.period||short(d.date);if(d.type==
 function briefBody(d,sep){
   const m=BR(d),x=m||{lead:d.lead,trend:d.trend,focus:d.focus||d.vlm||""},lab=U(D.focus_label||"Focus");
   const note=LANG==="my"&&!m?`<p class="bnote">${UH("Burmese for this briefing isn't ready yet, so it is shown in English.")}</p>`:m?`<p class="bnote">${UH("Translated into Burmese by Claude.")}</p>`:"";
+  if(m){ /* Burmese: short labelled parts, one sentence per paragraph (sentences end with ။) */
+    const sents=t=>(t||"").split(/(?<=။)\s*/).map(z=>z.trim()).filter(Boolean).map(z=>`<p>${esc(z)}</p>`).join("");
+    const part=(label,t)=>t?`<div class="bpart"><span class="blab">${esc(label)}</span>${sents(t)}</div>`:"";
+    return `<div class="bparts" lang="my"><p class="blead">${esc(x.lead)}</p>${part(U("Trend"),x.trend)}${part(lab,x.focus)}</div>${note}`;
+  }
   return `<p class="hed">${EH(x.lead)}</p>${x.trend?`<p>${sep==="."?`<b>${UH("Trend")}.</b> `:""}${EH(x.trend)}</p>`:""}${x.focus?`<p><b>${EH(lab)}${sep}</b> ${EH(x.focus)}</p>`:""}${note}`;
 }
 const bkey=d=>(d.type||"brief")+"-"+d.date;

@@ -44,6 +44,8 @@ function run(){
   // 6 sizes used
   const hs={};for(const el of d.querySelectorAll("button,.ibtn,.chip,.share a,.btn,.morebtn,.nav a")){if(!vis(el))continue;const h=Math.round(el.getBoundingClientRect().height);hs[h]=(hs[h]||0)+1}
   say("control heights: "+JSON.stringify(hs));
+  // fonts actually loaded (web fonts, not a system fallback)
+  try{const fl=[...d.fonts].filter(x=>x.status==="loaded").map(x=>x.family.replace(/"/g,"")+" "+x.weight);say("FONTS LOADED: "+[...new Set(fl)].join(", "))}catch(e){}
   // 7 broken images
   const bad=[...d.images].filter(i=>i.complete&&i.naturalWidth===0&&vis(i)).length;if(bad)say(`BROKEN IMAGES ${bad}`);
   document.getElementById("r").textContent="REPORT "+out.join("\n")||"no problems found";
