@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Layout check</title>
+<style>body{margin:0;font:12px/1.4 monospace;background:#888}#f{border:0;display:block;background:#fff}#r{white-space:pre-wrap;padding:6px;background:#fff;color:#000}</style>
+</head><body>
+<iframe id="f"></iframe><pre id="r">running…</pre>
+<script>
+/* Developer page: shows the site at a set width and lists layout problems.
+   ?w=375&h=780&theme=light|dark&lang=en|my&hash=/s/... */
+const P=new URLSearchParams(location.search),W=+P.get("w")||375,H=+P.get("h")||780;
+try{localStorage.setItem("lumina-theme",P.get("theme")||"light");localStorage.setItem("lumina-lang",P.get("lang")||"en")}catch(e){}
+const f=document.getElementById("f");f.style.width=W+"px";f.style.height=H+"px";
+if(P.get("report")==="only")f.style.height="1px";
+f.src="../?a="+Date.now()+"#"+(P.get("hash")||"/");
+const out=[];const say=s=>out.push(s);
+const name=el=>{let s=el.tagName.toLowerCase();if(el.id)s+="#"+el.id;if(el.className&&typeof el.className==="string")s+="."+el.className.trim().split(/\s+/).slice(0,2).join(".");const t=(el.innerText||el.getAttribute("aria-label")||"").trim().replace(/\s+/g," ").slice(0,28);return s+(t?' "'+t+'"':"")};
+function run(){
+  const d=f.contentDocument,win=f.contentWindow,vw=d.documentElement.clientWidth;
+  if(P.get("open")){const b=d.querySelector(P.get("open"));if(b)b.click()}
+  const vis=el=>{const r=el.getBoundingClientRect();const cs=win.getComputedStyle(el);return r.width>0&&r.height>0&&cs.visibility!=="hidden"};
+  const inScroller=el=>{for(let p=el.parentElement;p&&p!==d.body;p=p.parentElement){const o=win.getComputedStyle(p).overflowX;if(o==="auto"||o==="scroll"||o==="hidden")return p}return null};
+  say(`width ${vw}  doc scrollWidth ${d.documentElement.scrollWidth}${d.documentElement.scrollWidth>vw?"  <-- PAGE SCROLLS SIDEWAYS":""}`);
+  // 1 overflow past the right edge
+  let n=0;for(const el of d.body.querySelectorAll("*")){if(!vis(el)||inScroller(el))continue;const r=el.getBoundingClientRect();if(r.right>vw+1||r.left<-1){if(n++<12)say(`OVERFLOW ${name(el)} left ${r.left|0} right ${r.right|0}`)}}
+  // 2 rows of pills: equal height and same centre
+  const rows=[".share",".acts",".meta",".krow",".byline",".ctrls",".tiers",".ttags",".chips",".nav",".row",".foot",".mini .meta",".filter-note",".sec",".crumbs"];
+  for(const sel of rows)for(const box of d.querySelectorAll(sel)){if(!vis(box))continue;const kids=[...box.children].filter(vis);const lines={};
+    for(const k of kids){const r=k.getBoundingClientRect();const key=Math.round(r.top/6);(lines[key]=lines[key]||[]).push([k,r])}
+    for(const L of Object.values(lines)){if(L.length<2)continue;const c=L.map(([k,r])=>r.top+r.height/2),hs=L.map(([k,r])=>Math.round(r.height));const dc=Math.max(...c)-Math.min(...c);
+      const pills=L.filter(([k])=>k.matches("button,a,.pill,.ttag,.tier,.chip"));const ph=pills.map(([k,r])=>Math.round(r.height));
+      if(dc>2.5)say(`ROW ${sel}: centres differ by ${dc.toFixed(1)}px  [${L.map(([k,r])=>name(k)+" h"+Math.round(r.height)).join(" | ")}]`);
+      else if(ph.length>1&&Math.max(...ph)-Math.min(...ph)>2)say(`ROW ${sel}: pill heights ${ph.join(",")} [${pills.map(([k])=>name(k)).join(" | ")}]`)}
+    const tops=new Set(kids.map(k=>Math.round(k.getBoundingClientRect().top/6)));if(tops.size>1&&[".share",".acts",".ctrls"].includes(sel))say(`WRAP ${sel} wraps to ${tops.size} lines: ${kids.map(name).join(" | ").slice(0,160)}`)}
+  // 3 single-line labels that wrap or clip
+  n=0;for(const el of d.querySelectorAll("button,.pill,.ttag,.tier,.chip,.nav a,.kicker,.ibtn,.share a,.btn,.morebtn,.seg button")){if(!vis(el))continue;const r=el.getBoundingClientRect(),cs=win.getComputedStyle(el),lh=parseFloat(cs.lineHeight)||parseFloat(cs.fontSize)*1.3;
+    if(el.scrollWidth>el.clientWidth+1&&cs.overflow!=="visible"){if(n++<15)say(`CLIP ${name(el)} text ${el.scrollWidth} > box ${el.clientWidth}`)}
+    const fixedH=cs.height!=="auto"&&r.height<lh*1.9;const range=d.createRange();range.selectNodeContents(el);const rects=[...range.getClientRects()];const ys=new Set(rects.map(x=>Math.round(x.top)));
+    if(ys.size>1&&r.height<70&&!el.closest(".grid,.lead,.mini,.side")){if(n++<15)say(`WRAPS ${name(el)} into ${ys.size} lines, h ${r.height|0}`)}}
+  // 4 tap targets
+  n=0;const small=[];for(const el of d.querySelectorAll("a,button,[role=button]")){if(!vis(el)||el.closest(".tk,.metro,footer p,.crumbs,.art .body"))continue;const r=el.getBoundingClientRect();if((r.height<28||r.width<28)&&!el.classList.contains("sr"))small.push(name(el)+` ${r.width|0}x${r.height|0}`)}
+  if(small.length)say(`SMALL TAP (${small.length}): `+small.slice(0,10).join(" ; "));
+  // 5 vertical text clipping in fixed boxes (glyph tops cut)
+  n=0;for(const el of d.querySelectorAll("button,.pill,.ttag,.chip,.ibtn,.kicker,.tier")){if(!vis(el))continue;if(el.scrollHeight>el.clientHeight+2){if(n++<10)say(`VCLIP ${name(el)} ${el.scrollHeight}>${el.clientHeight}`)}}
+  // 6 sizes used
+  const hs={};for(const el of d.querySelectorAll("button,.ibtn,.chip,.share a,.btn,.morebtn,.nav a")){if(!vis(el))continue;const h=Math.round(el.getBoundingClientRect().height);hs[h]=(hs[h]||0)+1}
+  say("control heights: "+JSON.stringify(hs));
+  // 7 broken images
+  const bad=[...d.images].filter(i=>i.complete&&i.naturalWidth===0&&vis(i)).length;if(bad)say(`BROKEN IMAGES ${bad}`);
+  document.getElementById("r").textContent=out.join("\n")||"no problems found";
+}
+f.addEventListener("load",()=>setTimeout(run,+P.get("wait")||3500));
+</script></body></html>
