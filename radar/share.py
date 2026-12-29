@@ -103,14 +103,15 @@ border-bottom:1px solid var(--rule);font-weight:600;font-size:14px}
 .top a{text-decoration:none;display:inline-flex;align-items:center;gap:8px}.top a:first-child{font-weight:700;font-size:16px}
 .top img{width:28px;height:28px;border-radius:50%;aspect-ratio:1;background:none}
 h1{font-size:clamp(24px,6vw,34px);line-height:1.2;margin:6px 0 10px;letter-spacing:-.01em}
-.meta{color:var(--mute);font-size:14px;margin-bottom:14px}.pic{width:100%;height:auto;border-radius:16px;display:block;
+.meta{color:var(--mute);font-size:14px;margin-bottom:14px}.pic,main>img[width="1200"]{width:100%;height:auto;border-radius:16px;display:block;
 aspect-ratio:1200/630;object-fit:cover;background:var(--rule)}.cap{color:var(--mute);font-size:12.5px;margin:6px 0 16px}
 .box{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:14px 18px;margin:16px 0}
 .box b{display:block;margin-bottom:4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 ul{margin:0;padding-left:20px}li{margin:4px 0}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .btn{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);
-font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink)}
+font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
+.acts .btn{margin:0}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
 .note{color:var(--mute);font-size:14px}"""
 
@@ -283,9 +284,27 @@ def _prune_images(docs: Path, used: set[str], today: str, index_path: Path) -> i
     return removed
 
 
+def restyle_old(docs: Path) -> int:
+    """Pages of stories that left the site are kept; give them the current look."""
+    n = 0
+    for page in list((docs / "s").glob("**/index.html")) + list((docs / "b").glob("**/index.html")):
+        html = page.read_text(encoding="utf-8")
+        if CSS in html:
+            continue
+        new = re.sub(r"<style>.*?</style>", lambda m: "<style>" + CSS + "</style>", html, count=1, flags=re.S)
+        new = new.replace(
+            f'<div class="top"><a href="{SITE_URL}">Lumina AI News</a>',
+            f'<div class="top"><a href="{SITE_URL}"><img src="{SITE_URL}assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a>',
+        )
+        if new != html:
+            page.write_text(new, encoding="utf-8")
+            n += 1
+    return n
+
+
 def build(docs: Path, doc: dict, site: str = SITE_URL, today: str | None = None) -> int:
     """Write share pages for every story and briefing in ``doc``. Pages of stories that left the site
-    stay as they are, so links already shared keep working. Returns how many files changed."""
+    stay, so links already shared keep working, and get the current look. Returns how many files changed."""
     from datetime import date
 
     docs = Path(docs)
@@ -304,4 +323,5 @@ def build(docs: Path, doc: dict, site: str = SITE_URL, today: str | None = None)
         if d.get("date") and d.get("lead"):
             changed += _write(docs / "b" / brief_slug(d) / "index.html", brief_page(d, site, label))
     changed += _prune_images(docs, used, today, docs.parent / "data" / "share_images.json")
+    changed += restyle_old(docs)
     return changed
