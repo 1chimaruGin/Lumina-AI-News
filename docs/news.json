@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:32+09:00",
+ "updated": "2026-12-30T08:56+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -697,65 +697,87 @@
    "date": "2026-12-30",
    "period": "Dec 30",
    "by": "claude",
-   "lead": "Google says a hacker copied code from two of its Gemini 4 models.",
-   "point": "Google says a hacker copied code from two of its Gemini 4 models.",
+   "lead": "Google says an attacker copied code from two Gemini 4 models.",
+   "point": "Google says an attacker copied code from two Gemini 4 models.",
    "blocks": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
      "area": "frontier",
      "head": "Hacker copied code from two Gemini 4 models",
-     "text": "Google says the attacker entered a separate cloud test system and saw no access to user data. Reports say it hasn't said whether model weights were taken."
+     "text": "Google saw no access to customer, user or training data. Reports say it hasn't said whether model weights were taken."
     },
     {
      "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
      "area": "other",
-     "head": "Anthropic's hidden device check hit some Claude users",
-     "text": "The fraud test collected machine IDs and hardware details, but not chats. Anthropic apologized and is deleting the data unless the law requires keeping it."
+     "head": "Anthropic deletes data from hidden device check",
+     "text": "The fraud test reached under 10% of personal Claude users. It collected machine IDs and hardware details, but not chats."
     },
     {
      "id": "curated:gamma-zero",
      "area": "vlm",
      "head": "Gamma-Zero plans whole-body moves for humanoid robots",
-     "text": "On a real Unitree G1 it finished 30 of 40 home tasks, against 21 for the best tested rival. It still struggles in unseen scenes.",
+     "text": "On a real Unitree G1, it finished 30 of 40 home tasks. It still struggles in scenes it hasn't seen.",
      "viz": {
       "kind": "compare",
-      "title": "Home tasks finished out of 40",
+      "title": "Home tasks finished, out of 40",
       "unit": "tasks",
       "rows": [
        {
         "label": "Gamma-Zero",
         "value": 30,
-        "note": "on a real Unitree G1"
+        "note": "Real Unitree G1 robot"
        },
        {
         "label": "Best tested rival",
         "value": 21,
-        "note": "tested by the same authors"
+        "note": "Tested by the same authors"
        }
       ]
      }
     },
     {
-     "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
-     "area": "vlm",
-     "head": "Waymo gets Pennsylvania's first driverless approval",
-     "text": "It can run 75 cars without safety drivers in parts of Philadelphia and Pittsburgh, but not on freeways. There is no public launch date."
-    },
-    {
      "id": "curated:minicpm-o-5-5-open-weights",
      "area": "omni",
      "head": "MiniCPM-o 5.5 weights are out",
-     "text": "The model watches, listens, talks and uses tools at once. Outside coverage says it finished only 35% of live tool tasks on the first try."
+     "text": "The model watches, listens, talks and uses tools at once. Outside coverage says it finished only 35% of live tool tasks first try."
     },
     {
      "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
      "area": "other",
      "head": "OpenAI reportedly plans to sell its AI chip",
-     "text": "The Financial Times says it wants to sell the chip it designed with Broadcom to other companies. OpenAI hasn't announced a sales plan."
+     "text": "The Financial Times says the chip runs models rather than training them. OpenAI hasn't announced a sales plan."
+    },
+    {
+     "id": "curated:codewm-rl",
+     "area": "vlm",
+     "head": "Small models learn to write world models",
+     "text": "CodeWM-RL turns a few rounds of random play into a Python program. A planner then uses that program to act.",
+     "viz": {
+      "kind": "steps",
+      "title": "How CodeWM-RL works",
+      "unit": "",
+      "rows": [
+       {
+        "label": "Watch random play",
+        "value": 0,
+        "note": "Only a few rounds"
+       },
+       {
+        "label": "Write a world model",
+        "value": 0,
+        "note": "As a Python program"
+       },
+       {
+        "label": "Plan and act",
+        "value": 0,
+        "note": "A planner uses the program"
+       }
+      ]
+     }
     }
    ],
-   "trend": "Security and privacy lapses hit big AI labs. Meanwhile, open models are gaining more senses, but many results come only from their makers' own tests.",
-   "focus": "Gamma-Zero imagines video before it plans movement, and was tested on a real robot. SORI adds directional hearing to pi-0.5, SmolVLA and GR00T N1.7, but gives no robot success rates.",
+   "trend": "Many open models arrived with strong claims, but much of the testing comes from their own makers. Several also have clear limits in real use.",
+   "focus": "Gamma-Zero has real-robot results, but its released weights are for two simulators. SORI adds directional hearing to three robot models, but gives no robot success rates.",
    "refs": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
@@ -776,12 +798,6 @@
      "src": "arXiv paper and Hugging Face model card"
     },
     {
-     "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
-     "title": "Waymo gets Pennsylvania's first driverless approval",
-     "url": "",
-     "src": "The Philadelphia Inquirer"
-    },
-    {
      "id": "curated:minicpm-o-5-5-open-weights",
      "title": "MiniCPM-o 5.5 open weights",
      "url": "",
@@ -792,52 +808,76 @@
      "title": "OpenAI reportedly plans to sell its own AI chips",
      "url": "",
      "src": "AI Brief and BlockBeats, on a Financial Times report"
+    },
+    {
+     "id": "curated:codewm-rl",
+     "title": "CodeWM-RL",
+     "url": "",
+     "src": "CodeWM-RL paper on arXiv and model card on Hugging Face"
     }
    ],
    "my": {
-    "lead": "hacker တစ်ဦးသည် ၎င်း၏ Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ပြောသည်။",
-    "trend": "လုံခြုံရေးနှင့် privacy ဆိုင်ရာ ချို့ယွင်းမှုများသည် AI lab ကြီးများကို ထိခိုက်နေသည်။ တစ်ချိန်တည်းမှာပင် open model များသည် အာရုံခံနိုင်စွမ်း ပိုမိုရရှိလာသော်လည်း ရလဒ်များစွာမှာ ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများမှသာ ဖြစ်သည်။",
-    "focus": "Gamma-Zero သည် လှုပ်ရှားမှုကို မစီစဉ်မီ video ကို စိတ်ကူးပုံဖော်ပြီး robot အစစ်ပေါ်တွင် စမ်းသပ်ခဲ့သည်။ SORI သည် pi-0.5၊ SmolVLA နှင့် GR00T N1.7 တို့တွင် အသံလာရာအရပ်ကို ခွဲခြားကြားနိုင်စွမ်း ထည့်ပေးသော်လည်း robot အောင်မြင်မှုနှုန်းများကို မဖော်ပြထားပါ။",
-    "src": "9d6ba203030f",
+    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ပြောသည်။",
+    "trend": "Open model အများအပြားသည် ခိုင်မာသော ပြောဆိုချက်များနှင့်အတူ ထွက်ရှိလာခဲ့သည်။ သို့သော် စမ်းသပ်မှုအများစုမှာ ၎င်းတို့ကို ဖန်တီးသူများထံမှ ဖြစ်သည်။ အချို့တွင် လက်တွေ့အသုံးပြုရာ၌ ထင်ရှားသော ကန့်သတ်ချက်များလည်း ရှိသည်။",
+    "focus": "Gamma-Zero တွင် စက်ရုပ်အစစ်ဖြင့် ရရှိသော ရလဒ်များ ရှိသော်လည်း ထုတ်ပြန်ထားသော weights များမှာ simulator နှစ်ခုအတွက် ဖြစ်သည်။ SORI သည် စက်ရုပ် model သုံးခုတွင် အသံလာရာအရပ်ကို ခွဲခြားကြားနိုင်စွမ်း ထည့်ပေးသော်လည်း စက်ရုပ်၏ အောင်မြင်မှုနှုန်းများကို ဖော်ပြထားခြင်း မရှိပါ။",
+    "src": "472f1a7f8436",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "hacker က Gemini 4 model နှစ်ခုမှ code ကို ကူးယူခဲ့",
-      "text": "တိုက်ခိုက်သူသည် သီးခြား cloud စမ်းသပ်စနစ်တစ်ခုသို့ ဝင်ရောက်ခဲ့ပြီး user data ကို ဝင်ကြည့်ထားသည့် လက္ခဏာ မတွေ့ရကြောင်း Google က ပြောသည်။ model weights များ ပါသွားခြင်း ရှိ၊ မရှိကို Google က မပြောသေးကြောင်း သတင်းများတွင် ဖော်ပြသည်။"
+      "head": "Hacker က Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့",
+      "text": "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် training data များကို ဝင်ရောက်ကြည့်ရှုထားခြင်း မတွေ့ရှိကြောင်း Google က ဆိုသည်။ Model weights များ အယူခံရခြင်း ရှိ၊ မရှိကို ၎င်းက မပြောသေးကြောင်း သတင်းများအရ သိရသည်။"
      },
      {
-      "head": "Anthropic ၏ လျှို့ဝှက် device စစ်ဆေးမှုက Claude user အချို့ကို ထိခိုက်ခဲ့",
-      "text": "လိမ်လည်မှုစစ်ဆေးရေး စမ်းသပ်ချက်သည် machine ID များနှင့် hardware အချက်အလက်များကို စုဆောင်းခဲ့သော်လည်း chat များကို မစုဆောင်းခဲ့ပါ။ Anthropic က တောင်းပန်ခဲ့ပြီး ဥပဒေအရ ထိန်းသိမ်းရန် မလိုအပ်ပါက ထို data ကို ဖျက်ပစ်လျက်ရှိသည်။"
+      "head": "Anthropic က လျှို့ဝှက် device စစ်ဆေးမှုမှ data များကို ဖျက်",
+      "text": "လိမ်လည်မှုစစ်ဆေးသည့် စမ်းသပ်ချက်သည် ကိုယ်ပိုင် Claude အသုံးပြုသူများ၏ 10% အောက်ထံ ရောက်ရှိခဲ့သည်။ ၎င်းသည် machine ID များနှင့် hardware အသေးစိတ်များကို စုဆောင်းခဲ့သော်လည်း chat များကို မစုဆောင်းခဲ့ပါ။"
      },
      {
-      "head": "Gamma-Zero က humanoid robot များအတွက် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်ပေး",
-      "text": "Unitree G1 အစစ်ပေါ်တွင် ၎င်းသည် အိမ်မှုကိစ္စ 40 အနက် 30 ကို ပြီးမြောက်ခဲ့ပြီး စမ်းသပ်ခဲ့သော အကောင်းဆုံးပြိုင်ဘက်မှာ 21 ခု ပြီးမြောက်ခဲ့သည်။ မမြင်ဖူးသော ပတ်ဝန်းကျင်များတွင်မူ အခက်အခဲ ရှိနေဆဲဖြစ်သည်။",
+      "head": "Gamma-Zero က လူသားပုံစံစက်ရုပ်များအတွက် ကိုယ်လုံးလှုပ်ရှားမှုများကို စီစဉ်ပေး",
+      "text": "Unitree G1 စက်ရုပ်အစစ်တွင် ၎င်းသည် အိမ်မှုကိစ္စ 40 အနက် 30 ကို ပြီးမြောက်ခဲ့သည်။ မမြင်ဖူးသေးသော မြင်ကွင်းများတွင်မူ အခက်အခဲ ရှိနေဆဲ ဖြစ်သည်။",
       "viz": {
-       "title": "အိမ်မှုကိစ္စ 40 အနက် ပြီးမြောက်မှု",
+       "title": "40 အနက် ပြီးမြောက်ခဲ့သော အိမ်မှုကိစ္စများ",
        "unit": "ခု",
        "rows": [
         {
          "label": "Gamma-Zero",
-         "note": "Unitree G1 အစစ်ပေါ်တွင်"
+         "note": "Unitree G1 စက်ရုပ်အစစ်"
         },
         {
          "label": "စမ်းသပ်ခဲ့သော အကောင်းဆုံးပြိုင်ဘက်",
-         "note": "တူညီသော စာရေးသူများက စမ်းသပ်ထားသည်"
+         "note": "စာတမ်းရေးသူများကိုယ်တိုင် စမ်းသပ်ထားသည်"
         }
        ]
       }
      },
      {
-      "head": "Waymo က Pennsylvania ၏ ပထမဆုံး ယာဉ်မောင်းမဲ့ ခွင့်ပြုချက် ရရှိ",
-      "text": "၎င်းသည် Philadelphia နှင့် Pittsburgh ၏ အချို့နေရာများတွင် safety driver မပါဘဲ ကား 75 စီး ပြေးဆွဲနိုင်သော်လည်း freeway များပေါ်တွင် ပြေးဆွဲခွင့် မရှိပါ။ အများပြည်သူအတွက် စတင်မည့်ရက်ကို မသတ်မှတ်ရသေးပါ။"
-     },
-     {
-      "head": "MiniCPM-o 5.5 weights ထွက်ရှိ",
-      "text": "ဤ model သည် ကြည့်ခြင်း၊ နားထောင်ခြင်း၊ စကားပြောခြင်းနှင့် tool အသုံးပြုခြင်းတို့ကို တစ်ပြိုင်နက် လုပ်ဆောင်သည်။ live tool လုပ်ငန်းများ၏ 35% ကိုသာ ပထမအကြိမ်တွင် ပြီးမြောက်ခဲ့ကြောင်း ပြင်ပသတင်းဖော်ပြချက်များက ဆိုသည်။"
+      "head": "MiniCPM-o 5.5 weights များ ထွက်ရှိ",
+      "text": "ဤ model သည် ကြည့်ရှုခြင်း၊ နားထောင်ခြင်း၊ စကားပြောခြင်းနှင့် tool အသုံးပြုခြင်းတို့ကို တစ်ပြိုင်နက် လုပ်ဆောင်သည်။ Live tool လုပ်ငန်းများ၏ 35% ကိုသာ ပထမအကြိမ်တွင် ပြီးမြောက်ခဲ့ကြောင်း ပြင်ပသတင်းများက ဆိုသည်။"
      },
      {
       "head": "OpenAI က ၎င်း၏ AI chip ကို ရောင်းချရန် စီစဉ်နေဟု သတင်းထွက်",
-      "text": "OpenAI သည် Broadcom နှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့သော chip ကို အခြားကုမ္ပဏီများသို့ ရောင်းချလိုကြောင်း Financial Times က ဆိုသည်။ OpenAI က ရောင်းချရေးအစီအစဉ်ကို မကြေညာသေးပါ။"
+      "text": "ဤ chip သည် model များကို train လုပ်ရန်ထက် run ရန်အတွက် ဖြစ်ကြောင်း Financial Times က ဆိုသည်။ OpenAI သည် ရောင်းချမည့် အစီအစဉ်ကို မကြေညာသေးပါ။"
+     },
+     {
+      "head": "Model ငယ်များ world model ရေးသားရန် သင်ယူ",
+      "text": "CodeWM-RL သည် ကျပန်းကစားမှု အကြိမ်အနည်းငယ်ကို Python program တစ်ခုအဖြစ် ပြောင်းလဲပေးသည်။ ထို့နောက် planner က ထို program ကို အသုံးပြု၍ လုပ်ဆောင်သည်။",
+      "viz": {
+       "title": "CodeWM-RL အလုပ်လုပ်ပုံ",
+       "unit": "",
+       "rows": [
+        {
+         "label": "ကျပန်းကစားမှုကို ကြည့်ရှုခြင်း",
+         "note": "အကြိမ်အနည်းငယ်သာ"
+        },
+        {
+         "label": "World model ရေးသားခြင်း",
+         "note": "Python program အဖြစ်"
+        },
+        {
+         "label": "စီစဉ်ပြီး လုပ်ဆောင်ခြင်း",
+         "note": "Planner က program ကို အသုံးပြုသည်"
+        }
+       ]
+      }
      }
     ]
    }
@@ -3180,6 +3220,45 @@
    }
   },
   {
+   "id": "feed:f8c877cc7fa4",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "The Verge covers a New York Times report on a recording of Meta AI chief Alexandr Wang speaking to startup founders at a private event.",
+   "body": "Meta AI chief Alexandr Wang, 29, told startup founders at a private event this year that AI would \"obviously\" outrun their capabilities at some point. The New York Times obtained a recording, and The Verge reported on it.\n\nIn the recording, Wang spoke about humans in insulting terms. According to the headline, he called humans \"stupid\" and predicted a society after AI in which people don't work. The story is for readers who follow how AI leaders talk about the technology's effects.",
+   "why": "Remarks like these from AI leaders can shape public trust and the debate over AI and jobs.",
+   "points": [
+    "Alexandr Wang spoke to startup founders at a private event this year.",
+    "He said AI would \"obviously\" outrun their capabilities at some point.",
+    "The New York Times obtained a recording of the remarks.",
+    "The headline says he predicted a society where humans don't work."
+   ],
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/ab995de5aa8866.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Meta ၏ AI အကြီးအကဲက လူသားများကို ‘တုံးအသည်’ ဟု ခေါ်ဆိုပြီး လူသားများ အလုပ်မလုပ်တော့သည့် AI ခေတ်လွန် လူ့အဖွဲ့အစည်းကို ခန့်မှန်းခဲ့",
+    "points": [
+     "Alexandr Wang သည် ယခုနှစ်အတွင်း သီးသန့်ပွဲတစ်ခု၌ startup တည်ထောင်သူများကို ပြောကြားခဲ့ပါသည်။",
+     "AI သည် တစ်ချိန်ချိန်တွင် ၎င်းတို့၏ စွမ်းရည်များကို \"သိသာထင်ရှားစွာ\" ကျော်လွန်သွားမည်ဟု ၎င်းက ဆိုခဲ့ပါသည်။",
+     "The New York Times သည် ထိုပြောကြားချက်များ၏ အသံသွင်းမှတ်တမ်းကို ရရှိခဲ့ပါသည်။",
+     "သတင်းခေါင်းစဉ်တွင် ၎င်းသည် လူသားများ အလုပ်မလုပ်တော့သည့် လူ့အဖွဲ့အစည်းတစ်ခုကို ခန့်မှန်းခဲ့သည်ဟု ဖော်ပြထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
    "id": "curated:us-house-sets-a-hearing-with-five-ai-company-heads",
    "kind": "post",
    "date": "2026-12-29",
@@ -3879,6 +3958,42 @@
      "XPeng ၏ CEO သည် လူသားပုံစံ robot များဆိုင်ရာ အမြတ်ငွေ ခန့်မှန်းချက်ကို TechCrunch သို့ မျှဝေခဲ့သည်။",
      "သုံးနှစ်မှ လေးနှစ်အတွင်း robot များသည် ကားလုပ်ငန်းထက် ဝင်ငွေပိုရှာနိုင်လိမ့်မည်ဟု ၎င်းက မျှော်လင့်ထားသည်။",
      "ဤသတင်းသည် robotics နယ်ပယ်ကို စောင့်ကြည့်နေသူ သို့မဟုတ် ယင်းနယ်ပယ်တွင် လုပ်ကိုင်နေသူများနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "feed:64ebc72ed8fe",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch list of some of its favorite scoops of 2026, covering AI, cybersecurity, vehicles, venture capital and climate tech.",
+   "body": "TechCrunch has published a list of some of its favorite scoops from 2026.\n\nThe stories cover cybersecurity and defense, AI, electric and autonomous vehicles, venture capital, and climate tech. The feed text does not name the individual stories. It is for readers who want to look back at the year's tech reporting.",
+   "why": "It is a year-end reading list that includes AI stories, not a technical release.",
+   "points": [
+    "TechCrunch picked some of its favorite scoops of 2026.",
+    "Topics include AI, cybersecurity, defense, vehicles, venture capital and climate tech.",
+    "It is for readers catching up on the year's tech news."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/c1e6d93d00c713.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "တူးဆွခဲ့သည်၊ မရမက မေးမြန်းခဲ့သည်၊ ထုတ်ဝေခဲ့သည်- 2026 ခုနှစ်၏ ကျွန်ုပ်တို့ အနှစ်သက်ဆုံး သတင်းဦးများ",
+    "points": [
+     "TechCrunch သည် 2026 ခုနှစ်အတွင်း ၎င်း၏ အနှစ်သက်ဆုံး သတင်းဦးအချို့ကို ရွေးချယ်ခဲ့ပါသည်။",
+     "အကြောင်းအရာများတွင် AI၊ ဆိုက်ဘာလုံခြုံရေး၊ ကာကွယ်ရေး၊ ယာဉ်များ၊ venture capital (စွန့်ဦးရင်းနှီးမြှုပ်နှံမှု) နှင့် ရာသီဥတုနည်းပညာတို့ ပါဝင်ပါသည်။",
+     "ယင်းသည် ယခုနှစ်၏ နည်းပညာသတင်းများကို ပြန်လည်လိုက်ဖတ်လိုသော စာဖတ်သူများအတွက် ဖြစ်ပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -5036,6 +5151,102 @@
     "my_tries": 1,
     "image_checked": "2026-12-29",
     "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "hf:vllm-sr/mobius-1-flash",
+   "kind": "model",
+   "date": "2026-12-28",
+   "title": "MOBIUS-1 Flash",
+   "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+   "org": "vllm-sr",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "A 7.9B-parameter model that answers decision questions about text and images. It handles nine question types, including yes or no, scoring, extraction and boxes.",
+   "body": "MOBIUS-1 Flash is a 7.9B-parameter model for making decisions rather than writing long text. It runs its middle layers twice, giving 44 layers of depth in a 32-layer model. It reads text and images and handles nine question types.\n\nThe makers report 93.1% on Decision Bench in their own run, above Claude Sonnet 5, GPT-5.6 Luna and GLM-5.3-Flash. They give a decision time of 70 ms, and 222 ms for 64 questions. One request can hold up to 4,096 questions.\n\nIt takes 6.4 GiB in INT4 and fits on a 12 GB graphics card. It is for developers who need fast classification, checking or extraction.",
+   "why": "It could replace calls to larger models for routing, checking and extraction steps, and it reports how sure it is.",
+   "points": [
+    "The model runs its middle layers twice, for 44 layers of depth from 32.",
+    "It scored 93.1% on Decision Bench in the makers' own run.",
+    "It answers 64 questions in 222 ms and accepts up to 4,096 per request.",
+    "It takes 6.4 GiB in INT4 and fits on a 12 GB graphics card."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "7.9B dense",
+   "license": "apache-2.0",
+   "score": 167.0,
+   "fit": {
+    "params_b": 7.94,
+    "active_b": 7.94,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 14.78,
+     "q8": 7.85,
+     "q4": 4.16
+    },
+    "kv_per_token_bytes": 32768,
+    "kv_window_bytes": 0,
+    "max_context": 262144,
+    "native_gb": 14.8,
+    "exact": true,
+    "notes": [
+     "24 of 32 layers use linear attention or Mamba with a fixed-size state."
+    ],
+    "work_gb": 0.0
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 8-bit: about 9.8 GB with 32K context.",
+   "seen": "2026-12-30",
+   "by": "claude",
+   "image": {
+    "url": "https://huggingface.co/vllm-sr/mobius-1-flash/resolve/main/assets/hero.webp",
+    "credit": "Image from the vllm-sr/mobius-1-flash model card",
+    "license": "Apache 2.0",
+    "source": "https://huggingface.co/vllm-sr/mobius-1-flash"
+   },
+   "my": {
+    "title": "MOBIUS-1 Flash",
+    "points": [
+     "ဤ model သည် အလယ် layer များကို နှစ်ကြိမ် run သဖြင့် layer 32 ခုမှ အနက် 44 layer ရရှိပါသည်။",
+     "ဖန်တီးသူများ ကိုယ်တိုင်စမ်းသပ်မှုတွင် Decision Bench ၌ 93.1% ရမှတ် ရရှိခဲ့ပါသည်။",
+     "မေးခွန်း 64 ခုကို 222 ms အတွင်း ဖြေဆိုပြီး request တစ်ခုလျှင် 4,096 ခုအထိ လက်ခံပါသည်။",
+     "INT4 တွင် 6.4 GiB နေရာယူပြီး 12 GB graphics card ပေါ်တွင် run နိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "zero-shot-classification",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "qwen3_5",
+     "image-text-to-text",
+     "mobius",
+     "decision-model",
+     "loop-transformer",
+     "zero-shot-classification",
+     "multimodal",
+     "vision",
+     "video",
+     "pdf",
+     "document-ai",
+     "object-detection",
+     "information-extraction",
+     "token-classification",
+     "relation-extraction",
+     "pii-detection",
+     "hallucination-detection",
+     "content-safety",
+     "custom_code",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 400,
+    "my_tries": 1,
+    "image_checked": "2026-12-30"
    }
   },
   {
@@ -17915,109 +18126,6 @@
      "စာတမ်းရေးသူများသည် ၎င်းကိုသုံးပြီး 2,000 နာရီစာ ဗီဒီယိုကို label တပ်ခဲ့သည်။",
      "ထို label တပ်ထားသော ဗီဒီယိုဖြင့် ကြိုတင်လေ့ကျင့်ခြင်း (pretraining) က တကယ့်စက်ရုပ်လက်ကို အထောက်အကူဖြစ်စေခဲ့သည်။",
      "model နှင့် data များကို အများပြည်သူ ရယူနိုင်ကြောင်း စာတမ်းတွင် ဖော်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:small-open-models-fall-further-behind",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Small open models fall further behind",
-   "org": "Epoch AI",
-   "src": "Epoch AI via AI Weekly",
-   "area": "research",
-   "what": "Epoch AI finds the best open models under 40B now trail the top closed models by about 16 months, up from about 6 months in January 2024.",
-   "points": [
-    "Epoch AI finds that small open models have fallen further behind the top closed models.",
-    "The best open models under 40B now trail by about 16 months.",
-    "In January 2024, the gap was about 6 months."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/43d3e8ba1c88ed.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "အရွယ်အစားသေး open model များ ပိုမိုနောက်ကျကျန်ခဲ့",
-    "points": [
-     "အရွယ်အစားသေး open model များသည် ထိပ်တန်း closed model များ၏ နောက်တွင် ယခင်ကထက် ပိုမိုပြတ်ကျန်ခဲ့ကြောင်း Epoch AI က တွေ့ရှိထားသည်။",
-     "40B အောက်ရှိ အကောင်းဆုံး open model များသည် ယခုအခါ 16 လခန့် နောက်ကျနေသည်။",
-     "2024 ခုနှစ် ဇန်နဝါရီလတွင် ကွာဟချက်မှာ 6 လခန့်ဖြစ်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:claude-scanner-leads-to-21-337-open-source-fixes",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Claude scanner leads to 21,337 open-source fixes",
-   "org": "Anthropic",
-   "src": "Anthropic via AI Weekly and Sam on AI",
-   "area": "agents",
-   "what": "Anthropic says its Claude-driven scanner has sent 85,077 reports to 594 open-source projects since October, and maintainers fixed about a quarter of them. The count includes ordinary bugs, and it is Anthropic's own tracking.",
-   "points": [
-    "Anthropic says its Claude-driven scanner has led to 21,337 fixes in open-source software.",
-    "It has sent 85,077 reports to 594 projects since October.",
-    "Maintainers fixed about a quarter of the reported issues.",
-    "The count includes ordinary bugs and comes from Anthropic's own tracking."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/d06fd8f892c025.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Claude scanner ကြောင့် open-source ပြင်ဆင်မှု 21,337 ခု ဖြစ်ပေါ်",
-    "points": [
-     "Claude ဖြင့် မောင်းနှင်သော ၎င်း၏ scanner ကြောင့် open-source software များတွင် ပြင်ဆင်မှု 21,337 ခု ဖြစ်ပေါ်ခဲ့ကြောင်း Anthropic က ဆိုသည်။",
-     "အောက်တိုဘာလကတည်းက project 594 ခုထံ အစီရင်ခံစာ 85,077 ခု ပေးပို့ခဲ့သည်။",
-     "ထိန်းသိမ်းသူ (maintainer) များသည် တင်ပြထားသော ပြဿနာများ၏ လေးပုံတစ်ပုံခန့်ကို ပြင်ဆင်ခဲ့ကြသည်။",
-     "ဤအရေအတွက်တွင် သာမန် bug များလည်း ပါဝင်ပြီး Anthropic ၏ ကိုယ်ပိုင်ခြေရာခံမှတ်တမ်းမှ ရရှိခြင်းဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:super-humanoid",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Super Humanoid",
-   "org": "KNR Systems",
-   "src": "AI Weekly news roundup",
-   "area": "vlm",
-   "what": "A 2-ton, about 3-meter humanoid that lifts about 300 kg per arm, aimed at shipbuilding, steel, construction and nuclear work. Wheeled, tracked and four-legged versions are planned for mid-2027.",
-   "points": [
-    "KNR Systems' Super Humanoid is a 2-ton robot that stands about 3 meters tall.",
-    "It lifts about 300 kg per arm.",
-    "It is aimed at shipbuilding, steel, construction and nuclear work.",
-    "Wheeled, tracked and four-legged versions are planned for mid-2027."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/66f79862d5730c.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Super Humanoid",
-    "points": [
-     "KNR Systems ၏ Super Humanoid သည် အမြင့် 3 မီတာခန့်ရှိသော 2 တန်အလေးချိန် စက်ရုပ်ဖြစ်သည်။",
-     "လက်တစ်ဖက်လျှင် 300 kg ခန့် မနိုင်သည်။",
-     "သင်္ဘောတည်ဆောက်ရေး၊ သံမဏိ၊ ဆောက်လုပ်ရေးနှင့် နျူကလီးယားလုပ်ငန်းများအတွက် ရည်ရွယ်ထားသည်။",
-     "ဘီးတပ်၊ ချိန်းကြိုးဘီးတပ် (tracked) နှင့် ခြေလေးချောင်း ဗားရှင်းများကို 2027 ခုနှစ် နှစ်လယ်တွင် ထုတ်ရန် စီစဉ်ထားသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
