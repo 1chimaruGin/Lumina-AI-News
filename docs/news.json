@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:32+09:00",
+ "updated": "2026-12-29T15:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "Seven AI researchers gave sworn statements backing a lawsuit by four US states that asks a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
-   "trend": "Many open models arrived for robots, driving and video, and several can run on a single graphics card, but most results come from the makers' own tests or simulation. At the same time, AI companies and their tools face more questions about safety, privacy, stolen logins and who is liable when agents make mistakes.",
-   "focus": "TouchWAM is the one to look at first: in its paper, adding touch raised the average on 26 simulated hand tasks from about 64% to 69%, though the open weights are for simulation only and are a tight GPU fit. Photon reports 97% on a simulated pushing task using moving 3D particles, while PointmapVLA's three times longer second-stage training gained only about one point on kitchen tasks and lost about one on LIBERO-Plus; neither has been shown on real robots."
+   "lead": "The most important item was the set of sworn statements from seven AI researchers, filed by four US states in a lawsuit seeking to stop more advanced models until outside checks show they are safe; they say companies waived safety reviews, OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
+   "trend": "Many open robot and world models came out, but most evidence is from simulation or the makers' own tests, and several have no scores at all. Coding agents also brought security trouble, with malware stealing Claude Code and Cursor logins and a reported hack of South Korean banks using Claude Code.",
+   "focus": "ContrastFlow is the most practical item: with no new training, it raised pi-0.5's success on a real-arm cable task from 25% to 75%, though gains in simulation were only about 4 to 7 points. Coding-WAM and TouchWAM show gains from planning in simulation and from touch, but their released weights are for simulation only and are a tight GPU fit; C-RADIOv5 is an easier fit as a vision backbone for a VLM, though weak at finding text in pictures."
   },
   {
    "type": "daily",
@@ -474,109 +474,39 @@
    "src": "Research paper and Hugging Face model card",
    "area": "vlm",
    "what": "A coding agent plans a robot task before the robot moves. It builds a simple simulated copy of the scene, tests its plan there, and makes a video of it that a world action model then follows. On seven new simulated tasks it averaged about 62%, against about 55% when the same model followed human videos. A real robot arm put a new can in the right place in 24 of 30 tries, but the released weights are for simulation.",
+   "points": [
+    "A coding agent plans a robot task in a simple simulated scene, then makes a guide video.",
+    "On seven new simulated tasks it averaged about 62%, against about 55% when following human videos.",
+    "A real robot arm put a new can in the right place in 24 of 30 tries.",
+    "The released weights are for simulation only, at about 37 GB per model at full size."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
    "size": "About 37 GB per model at full size, built on Zero-WAM",
    "hot": true,
    "pc": "tight",
    "pcnote": "The main part alone is about 23 GB, so some of it must sit in system RAM. The makers give no memory figure for running it.",
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:c-radiov5",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "C-RADIOv5",
-   "org": "NVIDIA",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "New open vision models that learned from four well-known ones: SigLIP2, DINOv3, SAM and Depth Anything 3. The larger H version can caption a picture, find objects, cut out shapes by name and mark body points on people. Depth needs one small extra part. It can also be the eyes of a bigger VLM. NVIDIA says it is weak at finding text in pictures.",
-   "size": "86M (B) and 652M (H) main parts",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The H version's files are about 2.5 to 3.1 GB.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:dt-ocr-1-0",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "DT-OCR 1.0",
-   "org": "Ant Digital Technologies",
-   "src": "Hugging Face model card",
-   "area": "open",
-   "what": "A tiny open model that reads documents in English and Chinese, and turns tables and math formulas into clean text. In the makers' own comparison it came first on one document test and second on another. Reading a full page needs a separate layout model.",
-   "size": "0.8B, built on Qwen3.5",
-   "pc": "yes",
-   "pcnote": "A 4-bit version is only about 0.6 GB.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:some-claude-cloud-sessions-may-have-lost-files",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Some Claude cloud sessions may have lost files",
-   "org": "Anthropic",
-   "src": "Claude status page and CASRAI news report",
-   "area": "agents",
-   "what": "Anthropic says a cloud provider fault may have left files missing or damaged in some Claude Code web and Cowork sessions. It affects sessions used on December 27 between 7:40 and 8:30 PM Tokyo time. Anthropic's advice is to check those files, carry on in a new session if something is wrong, and not delete or archive the old one. It has not said how many people were hit.",
-   "hot": true,
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:contrastflow",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "ContrastFlow",
-   "org": "University of Illinois Urbana-Champaign and co-authors",
-   "src": "Research paper and Hugging Face model card",
-   "area": "vlm",
-   "what": "A way to make robot models look harder at the right object, with no new training. The model guesses its move twice, once with the key part of the picture hidden, and the difference pushes the move toward that object. With pi-0.5 on a real robot arm, success on fitting a cable rose from 25% to 75%, and three other careful tasks improved too. In simulation the gains were smaller, about 4 to 7 points.",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "It adds no new weights. It runs on top of models like pi-0.5, which should fit in your 16 GB, but the page gives no memory figure.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:terraweld",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "TerraWeld",
-   "org": "Tencent, Sichuan University and co-authors",
-   "src": "Research paper and project page",
-   "area": "vlm",
-   "what": "A way to turn a few AI-made panorama pictures into one steady 3D world that you can look around in. It fixes the shapes first, then adds sharp detail one spot at a time. On 50 test scenes it scored better than the older methods it was compared with. The project page doesn't mention code or weights.",
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:nvidia-reportedly-looks-into-a-cartel-bribe-claim",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "NVIDIA reportedly looks into a cartel bribe claim",
-   "org": "NVIDIA",
-   "src": "Tom's Hardware and Extra.ie, on The Sunday Times report",
-   "area": "other",
-   "what": "The Sunday Times reports that NVIDIA was told a crime group, the Kinahan cartel, paid a senior employee $100,000 in cash for AI chip shipments in the Middle East. The claims are not proven, and it isn't known whether the group got any chips. NVIDIA says it takes such claims seriously but doesn't comment on specific cases.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:hacker-reportedly-used-claude-code-against-korean-banks",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Hacker reportedly used Claude Code against Korean banks",
-   "org": "South Korean banks",
-   "src": "Particle News, on the Financial Times report",
-   "area": "agents",
-   "what": "A Financial Times report says a 26-year-old used Anthropic's Claude Code and an AI security-testing agent to break into up to nine South Korean banks. Data on about 68,000 customers was reportedly reached. The hack is described as alleged, and the coverage gave no reply from Anthropic.",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/05fa84d7e8268a.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Coding-WAM",
+    "points": [
+     "Coding agent တစ်ခုက ရိုးရှင်းသော simulation မြင်ကွင်းတစ်ခုထဲတွင် robot ၏ လုပ်ငန်းတာဝန်ကို စီစဉ်ပြီးနောက် လမ်းညွှန်ဗီဒီယိုတစ်ခု ဖန်တီးသည်။",
+     "Simulation လုပ်ငန်းသစ် 7 ခုတွင် ပျမ်းမျှ 62% ခန့် ရရှိခဲ့ပြီး လူတို့၏ ဗီဒီယိုများကို အတုယူစဉ်က 55% ခန့် ရရှိခဲ့သည်။",
+     "တကယ့် robot လက်တံတစ်ခုသည် အကြိမ် 30 ကြိုးစားရာတွင် 24 ကြိမ်၌ သံဘူးအသစ်ကို နေရာမှန်တွင် ထားနိုင်ခဲ့သည်။",
+     "ထုတ်ပေးထားသော weights များသည် simulation အတွက်သာဖြစ်ပြီး အရွယ်အစားအပြည့်ဖြင့် model တစ်ခုလျှင် 37 GB ခန့်ရှိသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:touchwam-weights-for-26-robot-hand-tasks",
@@ -809,8 +739,8 @@
    "pcnote": "The main files are about 7.6 GB, so it should fit, but the maker gives no memory figure and trained it on much bigger GPUs.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/2d999ba50830f1.webp",
-   "art_by": "reuse",
+   "art": "art/2a99bc534ac5e8.webp",
+   "art_by": "flux",
    "my": {
     "title": "Cosmos 3 Edge ဖြင့် ဆင်ဆာ 4 မျိုးသုံး ယာဉ်မောင်းခန့်မှန်းချက်",
     "points": [
@@ -936,6 +866,49 @@
      "ဗီဒီယိုတွင် လက်တံလှုပ်ရှားစဉ် ထိုကင်မရာနှစ်လုံး မြင်ရမည့် မြင်ကွင်းကို ပြသပါသည်။",
      "၎င်းကို Wan2.1 1.3B ပေါ်တွင် တည်ဆောက်ထားပြီး ၎င်း၏ model card တွင် စမ်းသပ်မှုရမှတ်များ ဖော်ပြထားခြင်း မရှိပါ။",
      "လက်တံအစစ် မလိုဘဲ ထိန်းချုပ်မှု လေ့ကျင့်ရန်နှင့် စက်ရုပ် policy များ စမ်းသပ်ရန် ရည်ရွယ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:c-radiov5",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "C-RADIOv5",
+   "org": "NVIDIA",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "New open vision models that learned from four well-known ones: SigLIP2, DINOv3, SAM and Depth Anything 3. The larger H version can caption a picture, find objects, cut out shapes by name and mark body points on people. Depth needs one small extra part. It can also be the eyes of a bigger VLM. NVIDIA says it is weak at finding text in pictures.",
+   "points": [
+    "NVIDIA released open vision models that learned from SigLIP2, DINOv3, SAM and Depth Anything 3.",
+    "The main parts come in two sizes: 86M for B and 652M for H.",
+    "The H version can caption pictures, find objects, cut out named shapes and mark body points.",
+    "It can serve as the eyes of a bigger VLM, but NVIDIA says it finds text poorly."
+   ],
+   "types": [
+    "vlm",
+    "embedding"
+   ],
+   "size": "86M (B) and 652M (H) main parts",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The H version's files are about 2.5 to 3.1 GB.",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/d0142e75101fdd.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "C-RADIOv5",
+    "points": [
+     "NVIDIA က SigLIP2၊ DINOv3၊ SAM နှင့် Depth Anything 3 တို့ထံမှ သင်ယူထားသော open vision model များကို ထုတ်ပြန်လိုက်သည်။",
+     "အဓိကအစိတ်အပိုင်းများကို အရွယ်အစားနှစ်မျိုးဖြင့် ရနိုင်ပြီး B အတွက် 86M၊ H အတွက် 652M ဖြစ်သည်။",
+     "H ဗားရှင်းသည် ပုံများအတွက် စာတန်းရေးခြင်း၊ အရာဝတ္ထုများ ရှာဖွေခြင်း၊ အမည်ဖော်ပြထားသော ပုံသဏ္ဌာန်များကို ဖြတ်ထုတ်ခြင်းနှင့် ခန္ဓာကိုယ်ပေါ်ရှိ အမှတ်များကို မှတ်သားခြင်းတို့ ပြုလုပ်နိုင်သည်။",
+     "ပိုကြီးသော VLM တစ်ခု၏ မျက်လုံးအဖြစ် အသုံးပြုနိုင်သော်လည်း စာသားရှာဖွေရာတွင် အားနည်းကြောင်း NVIDIA က ဆိုသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -1371,8 +1344,8 @@
    "pcnote": "The network is tiny, and there is a browser demo.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/d0142e75101fdd.webp",
-   "art_by": "reuse",
+   "art": "art/c93aac00c80df9.webp",
+   "art_by": "flux",
    "my": {
     "title": "စက်ရုပ်ခွေး 15 မျိုးအတွက် policy တစ်ခုတည်း",
     "points": [
@@ -1386,7 +1359,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1456,8 +1429,8 @@
    "pcnote": "The model file is about 147 KB, and the code runs without the monitor.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/89435cfed0ddc2.webp",
-   "art_by": "reuse",
+   "art": "art/3c2d40684c4fe2.webp",
+   "art_by": "flux",
    "my": {
     "title": "ကွန်ပျူတာ monitor ထဲက world model",
     "points": [
@@ -1471,7 +1444,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1498,8 +1471,8 @@
    "pc": "cloud",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/70845d212e818e.webp",
-   "art_by": "reuse",
+   "art": "art/2b7e23df7d51ec.webp",
+   "art_by": "flux",
    "my": {
     "title": "Nemotron 4 Lightning နှင့် Super တို့ NVIDIA ၏ ကုဒ်ထဲတွင် ပေါ်လာ",
     "points": [
@@ -1513,7 +1486,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -1871,6 +1844,82 @@
      "တင်ပြချက်အရ \"Umber Finch\" module သည် system query 153 ခု လုပ်ဆောင်ခဲ့သည်။",
      "စမ်းသပ်စဉ်အတွင်း keyboard နှင့် mouse လှုပ်ရှားမှုများကိုလည်း ခြေရာခံခဲ့သည်။",
      "ရည်ရွယ်ချက်မှာ chat များကို မဖတ်ဘဲ account farm (အကောင့်အမြောက်အမြား ထိန်းချုပ်သည့်လုပ်ငန်း) များကို ဖော်ထုတ်ရန် ဖြစ်ကြောင်း Anthropic က ပြောကြားခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:dt-ocr-1-0",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "DT-OCR 1.0",
+   "org": "Ant Digital Technologies",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "A tiny open model that reads documents in English and Chinese, and turns tables and math formulas into clean text. In the makers' own comparison it came first on one document test and second on another. Reading a full page needs a separate layout model.",
+   "points": [
+    "Ant Digital Technologies made a small open model that reads documents in English and Chinese.",
+    "It has 0.8B parameters, is built on Qwen3.5, and turns tables and formulas into clean text.",
+    "In the makers' own comparison, it came first on one document test and second on another.",
+    "Reading a full page needs a separate layout model."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "0.8B, built on Qwen3.5",
+   "pc": "yes",
+   "pcnote": "A 4-bit version is only about 0.6 GB.",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/33363e1a499aa9.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "DT-OCR 1.0",
+    "points": [
+     "Ant Digital Technologies က အင်္ဂလိပ်နှင့် တရုတ်ဘာသာ စာရွက်စာတမ်းများကို ဖတ်နိုင်သည့် open model အသေးစားတစ်ခု ပြုလုပ်ခဲ့သည်။",
+     "0.8B parameters ရှိပြီး Qwen3.5 ကို အခြေခံတည်ဆောက်ထားကာ ဇယားများနှင့် ဖော်မြူလာများကို သပ်ရပ်သော စာသားအဖြစ် ပြောင်းပေးသည်။",
+     "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်နှိုင်းယှဉ်ချက်အရ စာရွက်စာတမ်းစမ်းသပ်မှုတစ်ခုတွင် ပထမ၊ နောက်တစ်ခုတွင် ဒုတိယ ရခဲ့သည်။",
+     "စာမျက်နှာအပြည့်ကို ဖတ်ရန် သီးခြား layout model တစ်ခု လိုအပ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:nvidia-reportedly-looks-into-a-cartel-bribe-claim",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "NVIDIA reportedly looks into a cartel bribe claim",
+   "org": "NVIDIA",
+   "src": "Tom's Hardware and Extra.ie, on The Sunday Times report",
+   "area": "other",
+   "what": "The Sunday Times reports that NVIDIA was told a crime group, the Kinahan cartel, paid a senior employee $100,000 in cash for AI chip shipments in the Middle East. The claims are not proven, and it isn't known whether the group got any chips. NVIDIA says it takes such claims seriously but doesn't comment on specific cases.",
+   "points": [
+    "The Sunday Times reports NVIDIA was told the Kinahan cartel bribed a senior employee.",
+    "The alleged payment was $100,000 in cash for AI chip shipments in the Middle East.",
+    "The claims are not proven, and it isn't known whether the group got any chips.",
+    "NVIDIA says it takes such claims seriously but doesn't comment on specific cases."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/79fdc1062bd0ad.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Cartel ၏ လာဘ်ထိုးမှု စွပ်စွဲချက်ကို NVIDIA စစ်ဆေးနေဟု သတင်းထွက်",
+    "points": [
+     "Kinahan cartel က အကြီးတန်းဝန်ထမ်းတစ်ဦးကို လာဘ်ထိုးခဲ့ကြောင်း NVIDIA ထံ အသိပေးခံရသည်ဟု The Sunday Times က ဖော်ပြသည်။",
+     "စွပ်စွဲထားသော ငွေပေးချေမှုမှာ အရှေ့အလယ်ပိုင်းရှိ AI chip တင်ပို့မှုများအတွက် ငွေသား $100,000 ဖြစ်သည်။",
+     "စွပ်စွဲချက်များကို သက်သေမပြနိုင်သေးဘဲ ထိုအဖွဲ့က chip များ ရရှိခဲ့ခြင်း ရှိမရှိကိုလည်း မသိရသေးပါ။",
+     "ထိုသို့သော စွပ်စွဲချက်များကို အလေးအနက်ထားသော်လည်း သီးခြားကိစ္စရပ်များအပေါ် မှတ်ချက်မပေးကြောင်း NVIDIA က ဆိုသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -2855,6 +2904,42 @@
      "AI ကြောင့် အလုပ်အကိုင်ကပ်ဘေးကြီး မဖြစ်ပေါ်သေးကြောင်း TechCrunch က ဖော်ပြသည်။",
      "အငယ်တန်း ပရိုဂရမ်မာများ အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရချိန်တွင် ဆောက်လုပ်ရေးလုပ်ငန်းခွင်များ တိုးပွားလျက်ရှိသည်။",
      "ဆိုက်ဘာခြိမ်းခြောက်မှုများကို ကာကွယ်ပေးသူများအတွက် လိုအပ်ချက်လည်း မြင့်တက်လာနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:some-claude-cloud-sessions-may-have-lost-files",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "Some Claude cloud sessions may have lost files",
+   "org": "Anthropic",
+   "src": "Claude status page and CASRAI news report",
+   "area": "agents",
+   "what": "Anthropic says a cloud provider fault may have left files missing or damaged in some Claude Code web and Cowork sessions. It affects sessions used on December 27 between 7:40 and 8:30 PM Tokyo time. Anthropic's advice is to check those files, carry on in a new session if something is wrong, and not delete or archive the old one. It has not said how many people were hit.",
+   "points": [
+    "Anthropic says a cloud provider fault may have left files missing or damaged in some sessions.",
+    "It affects Claude Code web and Cowork sessions used December 27, 7:40 to 8:30 PM Tokyo time.",
+    "Users should check their files, and move to a new session without deleting or archiving a faulty one.",
+    "Anthropic has not said how many people were hit."
+   ],
+   "hot": true,
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/a6247ae2bf75cc.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Claude cloud session အချို့တွင် ဖိုင်များ ပျောက်ဆုံးခဲ့နိုင်",
+    "points": [
+     "Cloud ဝန်ဆောင်မှုပေးသူဘက်မှ ချို့ယွင်းမှုကြောင့် session အချို့တွင် ဖိုင်များ ပျောက်ဆုံး သို့မဟုတ် ပျက်စီးသွားနိုင်ကြောင်း Anthropic က ဆိုသည်။",
+     "တိုကျိုစံတော်ချိန် December 27 ရက် 7:40 မှ 8:30 PM အတွင်း အသုံးပြုခဲ့သော Claude Code web နှင့် Cowork session များကို ထိခိုက်သည်။",
+     "အသုံးပြုသူများသည် ၎င်းတို့၏ ဖိုင်များကို စစ်ဆေးသင့်ပြီး ချို့ယွင်းနေသော session ကို ဖျက်ခြင်း သို့မဟုတ် archive လုပ်ခြင်းမပြုဘဲ session အသစ်သို့ ပြောင်းသင့်သည်။",
+     "လူမည်မျှ ထိခိုက်ခဲ့သည်ကို Anthropic က ထုတ်ပြောထားခြင်း မရှိပါ။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -4851,6 +4936,46 @@
    }
   },
   {
+   "id": "curated:terraweld",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "TerraWeld",
+   "org": "Tencent, Sichuan University and co-authors",
+   "src": "Research paper and project page",
+   "area": "vlm",
+   "what": "A way to turn a few AI-made panorama pictures into one steady 3D world that you can look around in. It fixes the shapes first, then adds sharp detail one spot at a time. On 50 test scenes it scored better than the older methods it was compared with. The project page doesn't mention code or weights.",
+   "points": [
+    "TerraWeld turns a few AI-made panorama pictures into one steady 3D world you can look around in.",
+    "It fixes the shapes first, then adds sharp detail one spot at a time.",
+    "On 50 test scenes it scored better than the older methods it was compared with.",
+    "The project page doesn't mention code or weights."
+   ],
+   "types": [
+    "3d"
+   ],
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/855e3e76d77785.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "TerraWeld",
+    "points": [
+     "TerraWeld သည် AI ဖြင့် ဖန်တီးထားသော panorama ပုံအနည်းငယ်ကို လှည့်ပတ်ကြည့်ရှုနိုင်သည့် တည်ငြိမ်သော 3D ကမ္ဘာတစ်ခုအဖြစ် ပြောင်းပေးသည်။",
+     "ပုံသဏ္ဌာန်များကို ဦးစွာ ပြင်ဆင်ပြီးနောက် ကြည်လင်ပြတ်သားသော အသေးစိတ်များကို တစ်နေရာချင်း ထည့်ပေးသည်။",
+     "စမ်းသပ်မြင်ကွင်း 50 တွင် နှိုင်းယှဉ်ခဲ့သော ယခင်နည်းလမ်းဟောင်းများထက် ရမှတ်ပိုကောင်းခဲ့သည်။",
+     "Project စာမျက်နှာတွင် code သို့မဟုတ် weights အကြောင်း ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:uspace",
    "kind": "post",
    "date": "2026-12-25",
@@ -5786,6 +5911,86 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "paper:2612.42213",
+   "kind": "paper",
+   "date": "2026-12-25",
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "url": "https://huggingface.co/papers/2612.42213",
+   "org": "Tencent",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A Tencent method that builds lasting 3D Gaussian scenes from a small number of generated panoramas.",
+   "body": "TerraWeld turns sparse generated panoramas into persistent 3D Gaussian scenes. It first builds a geometric scaffold, then adds visual detail one location at a time.\n\nTerraAlign adjusts depth in patches to reduce gaps between surfaces seen from different views. TerraInit then sets the starting scene attributes. At each location, a single-step diffusion transformer called TerraFix restores rendered views, and the scene is updated several times against those fixed targets.\n\nThe experiments cover 50 scenes. The work is relevant to people building 3D scene and world generation systems.",
+   "why": "It offers a way to turn inconsistent generated views into 3D scenes that keep their structure and texture from new viewpoints.",
+   "points": [
+    "Tencent researchers present a method for building 3D Gaussian scenes from sparse generated panoramas.",
+    "It aligns depth across views first, then refines detail one location at a time.",
+    "A single-step diffusion transformer restores rendered views used as fixed targets.",
+    "Experiments cover 50 scenes; the work suits people building 3D world generation tools."
+   ],
+   "types": [
+    "3d"
+   ],
+   "score": 11,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.42213v1/teaser_reworld_20261111.png",
+    "credit": "Figure from the paper by Tencent, arXiv 2612.42213",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.42213"
+   },
+   "my": {
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "points": [
+     "Tencent သုတေသီတွေက generate လုပ်ထားတဲ့ panorama အနည်းငယ်ကနေ 3D Gaussian မြင်ကွင်းတွေ တည်ဆောက်တဲ့ နည်းလမ်းတစ်ခုကို တင်ပြထားပါတယ်။",
+     "ပထမဆုံး view တွေအကြား depth ကို ကိုက်ညီအောင်ညှိပြီးမှ တစ်နေရာချင်းစီရဲ့ အသေးစိတ်ကို ပြုပြင်ပါတယ်။",
+     "Single-step diffusion transformer တစ်ခုက render လုပ်ထားတဲ့ view တွေကို ပြန်လည်ပြုပြင်ပေးပြီး ၎င်းတို့ကို ပုံသေ target အဖြစ် အသုံးပြုပါတယ်။",
+     "စမ်းသပ်မှုတွေမှာ မြင်ကွင်း 50 ပါဝင်ပြီး ဒီလုပ်ငန်းက 3D ကမ္ဘာ ဖန်တီးရေး tool တွေ တည်ဆောက်သူတွေအတွက် သင့်တော်ပါတယ်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:hacker-reportedly-used-claude-code-against-korean-banks",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Hacker reportedly used Claude Code against Korean banks",
+   "org": "South Korean banks",
+   "src": "Particle News, on the Financial Times report",
+   "area": "agents",
+   "what": "A Financial Times report says a 26-year-old used Anthropic's Claude Code and an AI security-testing agent to break into up to nine South Korean banks. Data on about 68,000 customers was reportedly reached. The hack is described as alleged, and the coverage gave no reply from Anthropic.",
+   "points": [
+    "A 26-year-old allegedly broke into up to nine South Korean banks, the Financial Times reports.",
+    "The person reportedly used Anthropic's Claude Code and an AI security-testing agent.",
+    "Data on about 68,000 customers was reportedly reached.",
+    "The coverage gave no reply from Anthropic."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/54095bee7b38f9.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Hacker တစ်ဦးက ကိုရီးယားဘဏ်များကို တိုက်ခိုက်ရာတွင် Claude Code သုံးခဲ့ဟု သတင်းထွက်",
+    "points": [
+     "အသက် 26 နှစ်အရွယ်ရှိသူတစ်ဦးသည် တောင်ကိုရီးယားဘဏ် 9 ခုအထိ ဖောက်ထွင်းဝင်ရောက်ခဲ့သည်ဟု စွပ်စွဲခံထားရကြောင်း Financial Times က ဖော်ပြသည်။",
+     "ထိုသူသည် Anthropic ၏ Claude Code နှင့် AI လုံခြုံရေးစမ်းသပ် agent တစ်ခုကို အသုံးပြုခဲ့သည်ဟု သိရသည်။",
+     "ဖောက်သည် 68,000 ခန့်၏ ဒေတာများကို ဝင်ရောက်ရယူခဲ့သည်ဟု ဆိုသည်။",
+     "သတင်းဖော်ပြချက်တွင် Anthropic ၏ တုံ့ပြန်ချက် မပါရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -6783,6 +6988,47 @@
     "my_tries": 1,
     "image_checked": "2026-12-26",
     "art_ok": "2026-12-26"
+   }
+  },
+  {
+   "id": "curated:contrastflow",
+   "kind": "post",
+   "date": "2026-12-24",
+   "title": "ContrastFlow",
+   "org": "University of Illinois Urbana-Champaign and co-authors",
+   "src": "Research paper and Hugging Face model card",
+   "area": "vlm",
+   "what": "A way to make robot models look harder at the right object, with no new training. The model guesses its move twice, once with the key part of the picture hidden, and the difference pushes the move toward that object. With pi-0.5 on a real robot arm, success on fitting a cable rose from 25% to 75%, and three other careful tasks improved too. In simulation the gains were smaller, about 4 to 7 points.",
+   "points": [
+    "ContrastFlow helps robot models focus on the right object, with no new training.",
+    "The model guesses its move twice, once with the key part of the picture hidden.",
+    "With pi-0.5 on a real robot arm, cable-fitting success rose from 25% to 75%.",
+    "Three other careful tasks also improved, while simulation gains were smaller, at about 4 to 7 points."
+   ],
+   "types": [
+    "vla"
+   ],
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "It adds no new weights. It runs on top of models like pi-0.5, which should fit in your 16 GB, but the page gives no memory figure.",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/02a505ecc882a3.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "ContrastFlow",
+    "points": [
+     "ContrastFlow သည် training အသစ်မလိုဘဲ robot model များကို မှန်ကန်သော အရာဝတ္ထုအပေါ် အာရုံစိုက်နိုင်ရန် ကူညီပေးသည်။",
+     "Model က ၎င်း၏ လှုပ်ရှားမှုကို နှစ်ကြိမ် ခန့်မှန်းပြီး တစ်ကြိမ်တွင် ပုံ၏ အဓိကအစိတ်အပိုင်းကို ဖုံးကွယ်ထားသည်။",
+     "တကယ့် robot လက်တံပေါ်တွင် pi-0.5 ဖြင့် စမ်းသပ်ရာ ကေဘယ်ကြိုးတပ်ဆင်ခြင်း အောင်မြင်နှုန်း 25% မှ 75% သို့ မြင့်တက်ခဲ့သည်။",
+     "သေချာဂရုစိုက်ရသော အခြားလုပ်ငန်း 3 ခုလည်း တိုးတက်လာသော်လည်း simulation တွင် တိုးတက်မှုမှာ 4 မှ 7 မှတ်ခန့်ဖြင့် ပိုနည်းသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -15944,329 +16190,6 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-25"
-   }
-  },
-  {
-   "id": "curated:claude-5-6-safeguards-draw-complaints",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Claude 5.6 safeguards draw complaints",
-   "org": "Anthropic",
-   "src": "Quartz and The Verge via AIToolly",
-   "area": "frontier",
-   "what": "Opus 5.6 won't help with AI pretraining research, and safeguards on both 5.6 models also catch a lot of cryptography and number theory work. Many researchers objected. Anthropic says it started strict on purpose and will loosen this as false alarms fall. Flagged requests usually go to an older Claude model.",
-   "points": [
-    "Many researchers objected to safeguards on Anthropic's Claude 5.6 models.",
-    "Opus 5.6 won't help with AI pretraining research, and both models block a lot of cryptography and number theory work.",
-    "Anthropic says it started strict on purpose and will loosen the safeguards as false alarms fall.",
-    "Flagged requests usually go to an older Claude model."
-   ],
-   "types": [
-    "llm"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/ce768c54b3af65.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Claude 5.6 ၏ ကာကွယ်ရေးစနစ်များအပေါ် တိုင်ကြားမှုများ ထွက်ပေါ်",
-    "points": [
-     "သုတေသီ အများအပြားက Anthropic ၏ Claude 5.6 model များရှိ safeguard (ကာကွယ်ရေးစနစ်) များကို ကန့်ကွက်ခဲ့ကြသည်။",
-     "Opus 5.6 သည် AI pretraining သုတေသနကို ကူညီမည်မဟုတ်ဘဲ model နှစ်ခုစလုံးက cryptography နှင့် number theory ဆိုင်ရာ အလုပ်များစွာကို ပိတ်ဆို့သည်။",
-     "တမင်ပင် တင်းကျပ်စွာ စတင်ထားခြင်းဖြစ်ပြီး မှားယွင်းသတိပေးမှုများ လျော့နည်းလာသည်နှင့်အမျှ safeguard များကို ဖြေလျှော့ပေးမည်ဟု Anthropic က ပြောသည်။",
-     "အလံပြ (flag) ခံရသော တောင်းဆိုချက်များကို များသောအားဖြင့် Claude model အဟောင်းတစ်ခုထံ ပို့ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:s-p-cuts-nvidia-s-credit-rating",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "S&P cuts NVIDIA's credit rating",
-   "org": "NVIDIA",
-   "src": "Anadolu Agency",
-   "area": "other",
-   "what": "S&P lowered NVIDIA from AA to AA- and warned that another cut is possible. It pointed to weak internal controls and possible export rule violations, which are not proven. It still calls the business strong.",
-   "points": [
-    "S&P lowered NVIDIA's credit rating from AA to AA- and warned that another cut is possible.",
-    "It pointed to weak internal controls and possible export rule violations, which are not proven.",
-    "S&P still calls NVIDIA's business strong."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/e5bbc6cf5ac258.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "S&P က NVIDIA ၏ ခရက်ဒစ်အဆင့်သတ်မှတ်ချက်ကို လျှော့ချ",
-    "points": [
-     "S&P က NVIDIA ၏ ခရက်ဒစ်အဆင့်ကို AA မှ AA- သို့ လျှော့ချလိုက်ပြီး နောက်ထပ်လျှော့ချနိုင်ခြေရှိကြောင်း သတိပေးခဲ့သည်။",
-     "အားနည်းသော အတွင်းပိုင်းထိန်းချုပ်မှုများနှင့် ဖြစ်နိုင်ခြေရှိသော ပို့ကုန်စည်းမျဉ်း ချိုးဖောက်မှုများကို ထောက်ပြထားသော်လည်း ယင်းချိုးဖောက်မှုများမှာ သက်သေမပြရသေးပါ။",
-     "S&P က NVIDIA ၏ စီးပွားရေးလုပ်ငန်းသည် အားကောင်းနေဆဲဟု ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:intellect-5-mini-early-results",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "INTELLECT-5-mini early results",
-   "org": "Prime Intellect",
-   "src": "Crypto Briefing",
-   "area": "open",
-   "what": "Prime Intellect says AI agents ran the whole final pretraining run by themselves, in 5.5 days on about 1,000 H100 GPUs. Open weights are planned for next year, and nobody outside has checked the claims yet.",
-   "points": [
-    "Prime Intellect says AI agents ran INTELLECT-5-mini's whole final pretraining run by themselves.",
-    "The run took 5.5 days on about 1,000 H100 GPUs.",
-    "Open weights are planned for next year.",
-    "Nobody outside the company has checked the claims yet."
-   ],
-   "types": [
-    "llm"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/bb101551bd462f.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "INTELLECT-5-mini ၏ အစောပိုင်းရလဒ်များ",
-    "points": [
-     "INTELLECT-5-mini ၏ နောက်ဆုံး pretraining run တစ်ခုလုံးကို AI agent များက ၎င်းတို့ဘာသာ လုပ်ဆောင်ခဲ့ကြောင်း Prime Intellect က ဆိုသည်။",
-     "ထို run သည် H100 GPU 1,000 ခန့်ပေါ်တွင် 5.5 ရက် ကြာခဲ့သည်။",
-     "Open weights များကို လာမည့်နှစ်တွင် ထုတ်ပေးရန် စီစဉ်ထားသည်။",
-     "ဤပြောဆိုချက်များကို ကုမ္ပဏီပြင်ပမှ မည်သူမျှ စစ်ဆေးအတည်ပြုထားခြင်း မရှိသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:foxconn-and-kawasaki-robot-venture",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Foxconn and Kawasaki robot venture",
-   "org": "Foxconn, Kawasaki",
-   "src": "AI Weekly news roundup",
-   "area": "vlm",
-   "what": "The two signed a plan for a Taiwan-based joint company that starts with semi-humanoid robots for factories and hospitals.",
-   "points": [
-    "Foxconn and Kawasaki signed a plan for a joint robot company.",
-    "The company will be based in Taiwan.",
-    "It will start with semi-humanoid robots for factories and hospitals."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/5c24dbac66f27d.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Foxconn နှင့် Kawasaki တို့၏ ရိုဘော့ ဖက်စပ်လုပ်ငန်း",
-    "points": [
-     "Foxconn နှင့် Kawasaki တို့သည် ဖက်စပ်ရိုဘော့ကုမ္ပဏီတစ်ခု ထူထောင်ရန် အစီအစဉ်ကို လက်မှတ်ရေးထိုးခဲ့ကြသည်။",
-     "ကုမ္ပဏီသည် ထိုင်ဝမ်တွင် အခြေစိုက်မည်ဖြစ်သည်။",
-     "စက်ရုံများနှင့် ဆေးရုံများအတွက် semi-humanoid (လူသားပုံစံ တစ်ပိုင်း) ရိုဘော့များဖြင့် စတင်မည်ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:chinese-labs-plan-to-move-off-nvidia",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Chinese labs plan to move off NVIDIA",
-   "org": "MiniMax, Alibaba, Tencent",
-   "src": "Bloomberg via AI Weekly",
-   "area": "other",
-   "what": "Bloomberg reports these labs plan their 2027 compute spending on Huawei and Alibaba chips instead of NVIDIA.",
-   "points": [
-    "Bloomberg reports that MiniMax, Alibaba and Tencent plan to move away from NVIDIA chips.",
-    "Their 2027 compute spending is planned for Huawei and Alibaba chips instead.",
-    "The change would affect what hardware these Chinese AI labs buy."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/46aa83bd6942cf.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "တရုတ် AI lab များ NVIDIA မှ ခွဲထွက်ရန် စီစဉ်",
-    "points": [
-     "MiniMax, Alibaba နှင့် Tencent တို့သည် NVIDIA chip များကို အသုံးပြုခြင်းမှ ပြောင်းရွှေ့ရန် စီစဉ်နေကြောင်း Bloomberg က ဖော်ပြသည်။",
-     "၎င်းတို့၏ 2027 ခုနှစ် compute အသုံးစရိတ်ကို Huawei နှင့် Alibaba chip များအတွက် သုံးရန် စီစဉ်ထားသည်။",
-     "ဤပြောင်းလဲမှုသည် အဆိုပါ တရုတ် AI lab များ ဝယ်ယူမည့် hardware အပေါ် သက်ရောက်မှုရှိမည်ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:hy-world-3",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Hy World 3",
-   "org": "Tencent Hunyuan",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A world model report that generates high-resolution 3D worlds, rebuilds them as accurate 3D scenes, and lets coding agents edit them for simulation.",
-   "body": "A world model report that generates high-resolution 3D worlds, rebuilds them as accurate 3D scenes, and lets coding agents edit them for simulation.",
-   "points": [
-    "Tencent Hunyuan has a report on Hy World 3, a world model that generates high-resolution 3D worlds.",
-    "It rebuilds those worlds as accurate 3D scenes.",
-    "Coding agents can then edit the scenes for use in simulation."
-   ],
-   "types": [
-    "world",
-    "3d"
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/fe80346346da8e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Hy World 3",
-    "points": [
-     "Tencent Hunyuan က resolution မြင့် 3D ကမ္ဘာများ ဖန်တီးပေးသည့် world model ဖြစ်သော Hy World 3 ဆိုင်ရာ အစီရင်ခံစာကို ထုတ်ထားသည်။",
-     "၎င်းသည် ထိုကမ္ဘာများကို တိကျသော 3D မြင်ကွင်းများအဖြစ် ပြန်လည်တည်ဆောက်ပေးသည်။",
-     "ထို့နောက် coding agent များက ယင်းမြင်ကွင်းများကို simulation တွင် အသုံးပြုရန် တည်းဖြတ်နိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:us-chip-export-bills-go-to-the-president",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "US chip export bills go to the President",
-   "org": "US House",
-   "src": "CNBC and Fox News live coverage",
-   "area": "other",
-   "what": "The House passed the AI chip export control package 331 to 0, so it now goes to President Trump to sign. China said it will respond.",
-   "body": "The House passed the AI chip export control package 331 to 0, so it now goes to President Trump to sign. China said it will respond.",
-   "points": [
-    "The US House passed the AI chip export control package by 331 to 0.",
-    "The package now goes to President Trump to sign.",
-    "China said it will respond."
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/bedd5a9c67c262.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "အမေရိကန် chip ပို့ကုန်ဥပဒေကြမ်းများ သမ္မတထံ ရောက်ရှိ",
-    "points": [
-     "အမေရိကန် အောက်လွှတ်တော်က AI chip ပို့ကုန်ထိန်းချုပ်ရေး ဥပဒေအစုအဝေးကို 331 မဲ၊ 0 မဲဖြင့် အတည်ပြုခဲ့သည်။",
-     "ယခု ယင်းဥပဒေအစုအဝေးကို သမ္မတ Trump လက်မှတ်ရေးထိုးရန် ပေးပို့မည်ဖြစ်သည်။",
-     "တရုတ်က တုံ့ပြန်သွားမည်ဟု ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:beam-2-0-base-access-program",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Beam 2.0 Base access program",
-   "org": "Reflection AI",
-   "src": "VentureBeat and Unite.AI",
-   "area": "open",
-   "what": "Reflection opened applications for its new base model. Weights go only to approved groups for now, and the tuned Beam 2.0 is planned for early 2027.",
-   "body": "Reflection opened applications for its new base model. Weights go only to approved groups for now, and the tuned Beam 2.0 is planned for early 2027.",
-   "points": [
-    "Reflection AI opened applications for access to its new base model, Beam 2.0 Base.",
-    "It is an 839B mixture-of-experts model with 39B active.",
-    "Weights go only to approved groups for now.",
-    "The tuned Beam 2.0 is planned for early 2027."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "839B MoE, 39B active",
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/16d5920b4e887e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Beam 2.0 Base အသုံးပြုခွင့် အစီအစဉ်",
-    "points": [
-     "Reflection AI က ၎င်း၏ base model အသစ် Beam 2.0 Base ကို အသုံးပြုခွင့်ရရန် လျှောက်လွှာများ စတင်လက်ခံနေပြီ။",
-     "၎င်းသည် 839B mixture-of-experts model ဖြစ်ပြီး 39B active ဖြစ်သည်။",
-     "လောလောဆယ်တွင် weights များကို ခွင့်ပြုချက်ရ အဖွဲ့များကိုသာ ပေးမည်။",
-     "Tune လုပ်ထားသော Beam 2.0 ကို 2027 ခုနှစ် အစောပိုင်းတွင် ထုတ်ရန် စီစဉ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:antigravity-mobile-app",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Antigravity mobile app",
-   "org": "Google",
-   "src": "The Next Web",
-   "area": "agents",
-   "what": "A phone app for iPhone and Android to manage remote AI coding agents. Not available in the EU, UK or Switzerland.",
-   "body": "A phone app for iPhone and Android to manage remote AI coding agents. Not available in the EU, UK or Switzerland.",
-   "points": [
-    "Google has an Antigravity phone app for managing remote AI coding agents.",
-    "It works on iPhone and Android.",
-    "The app is not available in the EU, UK or Switzerland."
-   ],
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/86b8e0647f995b.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Antigravity မိုဘိုင်း app",
-    "points": [
-     "Google တွင် အဝေးမှ AI coding agent များကို စီမံခန့်ခွဲရန် Antigravity ဖုန်း app ရှိသည်။",
-     "၎င်းသည် iPhone နှင့် Android တို့တွင် အလုပ်လုပ်သည်။",
-     "ဤ app ကို EU, UK နှင့် ဆွစ်ဇာလန်တို့တွင် မရရှိနိုင်ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
    }
   }
  ]
