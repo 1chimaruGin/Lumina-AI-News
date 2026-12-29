@@ -140,7 +140,7 @@ def _page(*, lang: str, title: str, desc: str, url: str, image: str, body: str, 
 (function(){{var d={data};
 fetch("{SITE_URL}news.json",{{cache:"no-store"}}).then(function(r){{return r.json()}}).then(function(j){{
 var on=!d.id||(j.items||[]).some(function(i){{return i.id===d.id}});
-if(on){{try{{localStorage.setItem("lumina-lang",d.lang)}}catch(e){{}}location.replace(d.to)}}
+if(on){{if(d.id){{try{{localStorage.setItem("lumina-lang",d.lang)}}catch(e){{}}}}location.replace(d.to)}}
 }}).catch(function(){{}});}})();
 </script>
 </body>
