@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:22+09:00",
+ "updated": "2026-12-29T19:38+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -405,16 +405,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "Seven AI researchers from OpenAI, Anthropic and Meta gave sworn statements, filed by four US states in a lawsuit seeking to stop more advanced models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, Meta declined to comment, and Reuters could not confirm them.",
-   "trend": "Many open models arrived in sizes that can run on one graphics card, including shrunk versions of large video-and-sound models, though several speed and quality figures come from the makers' own tests. Security and trust problems also ran through the day, from malware stealing Claude Code and Cursor logins to an alleged AI-aided hack of Korean banks.",
-   "focus": "World models are being used more directly for robot control: TouchWAM adds touch prediction (about 69% on simulated hand tasks, 64% without touch), and Coding-WAM tests its plan in a simulated copy of the scene first, but the weights released for both are for simulation. ContrastFlow needs no new training and raised pi-0.5 from 25% to 75% on a real cable-fitting task, while C-RADIOv5 offers new open vision models that can serve as the eyes of a VLM.",
-   "my": {
-    "lead": "OpenAI၊ Anthropic နဲ့ Meta က AI သုတေသီ ခုနစ်ဦးက ကျမ်းကျိန်ထွက်ဆိုချက်တွေ ပေးခဲ့ပြီး အဲဒါတွေကို ပြင်ပစစ်ဆေးမှုတွေက ဘေးကင်းကြောင်း မပြသမချင်း ပိုအဆင့်မြင့်တဲ့ model တွေကို ရပ်တန့်ဖို့ တရားစွဲထားတဲ့ အမှုမှာ အမေရိကန်ပြည်နယ် လေးခုက တင်သွင်းခဲ့တာဖြစ်ပါတယ်၊ OpenAI နဲ့ Anthropic က အဲဒီအဆိုတွေကို ငြင်းဆိုပြီး Meta က မှတ်ချက်ပေးဖို့ ငြင်းဆန်ကာ Reuters က အတည်မပြုနိုင်ခဲ့ပါဘူး။",
-    "trend": "video နဲ့ အသံပါ model ကြီးတွေရဲ့ ချုံ့ထားတဲ့ version တွေအပါအဝင် graphics card တစ်ကတ်တည်းမှာ run နိုင်တဲ့ အရွယ်အစားနဲ့ open model အများအပြား ရောက်လာပေမယ့် အမြန်နှုန်းနဲ့ အရည်အသွေး ကိန်းဂဏန်းတော်တော်များများက ထုတ်လုပ်သူတွေရဲ့ ကိုယ်ပိုင်စမ်းသပ်မှုတွေက လာတာပါ။ Claude Code နဲ့ Cursor login တွေကို ခိုးယူတဲ့ malware ကနေ ကိုရီးယားဘဏ်တွေကို AI အကူအညီနဲ့ hack လုပ်ခဲ့တယ်ဆိုတဲ့ စွပ်စွဲချက်အထိ လုံခြုံရေးနဲ့ ယုံကြည်မှုဆိုင်ရာ ပြဿနာတွေလည်း တစ်နေ့လုံး ရှိခဲ့ပါတယ်။",
-    "focus": "world model တွေကို robot ထိန်းချုပ်ဖို့ ပိုမိုတိုက်ရိုက် အသုံးပြုလာကြပါတယ်- TouchWAM က အထိအတွေ့ ခန့်မှန်းမှုကို ထည့်ပေးပြီး (simulation လက်လုပ်ငန်းတွေမှာ 69% ခန့်၊ အထိအတွေ့မပါရင် 64%) Coding-WAM က ၎င်းရဲ့ အစီအစဉ်ကို scene ရဲ့ simulation မိတ္တူထဲမှာ အရင်စမ်းသပ်ပေမယ့် နှစ်ခုလုံးအတွက် ထုတ်ပြန်ထားတဲ့ weights တွေက simulation အတွက်ပါ။ ContrastFlow က training အသစ် မလိုဘဲ တကယ့် cable တပ်ဆင်တဲ့ လုပ်ငန်းမှာ pi-0.5 ကို 25% ကနေ 75% အထိ မြှင့်တင်ပေးခဲ့ပြီး C-RADIOv5 ကတော့ VLM ရဲ့ မျက်လုံးအဖြစ် သုံးနိုင်တဲ့ open vision model အသစ်တွေကို ပေးပါတယ်။",
-    "src": "50daba10da07",
-    "by": "claude-sonnet-5-6"
-   },
+   "lead": "The day's most serious story is legal: four US states filed sworn statements from seven AI researchers who say companies waived safety reviews and went back on promises, though OpenAI and Anthropic dispute this and Reuters could not confirm the claims.",
+   "trend": "Many robot releases came with open weights but mostly simulated results, as with TouchWAM, Pelican-Unify 2.0 and the longer-trained PointmapVLA. Coding agents also drew security worries, with malware stealing Claude Code and Cursor logins and a report that a hacker used Claude Code against South Korean banks.",
+   "focus": "ContrastFlow is worth a look because it needs no new training and raised pi-0.5's success at fitting a cable on a real arm from 25% to 75%, though simulated gains were only about 4 to 7 points. Coding-WAM's simulated rehearsals beat human videos as a guide, about 62% to 55%, and NVIDIA's C-RADIOv5 offers open vision models that can serve as the eyes of a bigger VLM.",
    "refs": [
     {
      "id": "curated:seven-ai-researchers-give-sworn-statements-on-safety",
@@ -429,14 +422,38 @@
      "src": "Hugging Face model card and the TouchWAM paper on arXiv"
     },
     {
-     "id": "curated:coding-wam",
-     "title": "Coding-WAM",
+     "id": "curated:pelican-unify-2-0-open-weights",
+     "title": "Pelican-Unify 2.0 open weights",
      "url": "",
-     "src": "Research paper and Hugging Face model card"
+     "src": "Hugging Face model cards"
+    },
+    {
+     "id": "curated:pointmapvla-longer",
+     "title": "PointmapVLA Longer",
+     "url": "",
+     "src": "Hugging Face model cards"
+    },
+    {
+     "id": "curated:windows-malware-steals-claude-code-and-cursor-logins",
+     "title": "Windows malware steals Claude Code and Cursor logins",
+     "url": "",
+     "src": "MLQ news and Chip Dispatch, on the center's report"
+    },
+    {
+     "id": "curated:hacker-reportedly-used-claude-code-against-korean-banks",
+     "title": "Hacker reportedly used Claude Code against Korean banks",
+     "url": "",
+     "src": "Particle News, on the Financial Times report"
     },
     {
      "id": "curated:contrastflow",
      "title": "ContrastFlow",
+     "url": "",
+     "src": "Research paper and Hugging Face model card"
+    },
+    {
+     "id": "curated:coding-wam",
+     "title": "Coding-WAM",
      "url": "",
      "src": "Research paper and Hugging Face model card"
     },
@@ -446,7 +463,14 @@
      "url": "",
      "src": "Hugging Face model card"
     }
-   ]
+   ],
+   "my": {
+    "lead": "ယနေ့၏ အလေးနက်ဆုံး သတင်းမှာ ဥပဒေရေးရာ ကိစ္စဖြစ်ပြီး US ပြည်နယ် 4 ခုက AI သုတေသီ 7 ဦး၏ ကျမ်းကျိန်ထွက်ဆိုချက်များကို တင်သွင်းခဲ့ရာ ၎င်းတို့က ကုမ္ပဏီများသည် ဘေးကင်းရေး စစ်ဆေးမှုများကို ကင်းလွတ်ခွင့်ပေးခဲ့ပြီး ကတိများကို ဖျက်ခဲ့သည်ဟု ဆိုသော်လည်း OpenAI နှင့် Anthropic က ယင်းကို ငြင်းဆိုထားပြီး Reuters ကလည်း အဆိုပါ စွပ်စွဲချက်များကို အတည်မပြုနိုင်ခဲ့ပါ။",
+    "trend": "TouchWAM၊ Pelican-Unify 2.0 နှင့် ပိုမိုကြာရှည်စွာ train ထားသော PointmapVLA တို့ကဲ့သို့ပင် robot ဆိုင်ရာ ထုတ်ပြန်မှုများစွာသည် open weights များနှင့်အတူ ထွက်ရှိလာသော်လည်း ရလဒ်အများစုမှာ simulation ရလဒ်များ ဖြစ်ကြသည်။ Coding agent များနှင့် ပတ်သက်၍လည်း လုံခြုံရေး စိုးရိမ်မှုများ ရှိလာပြီး malware က Claude Code နှင့် Cursor login များကို ခိုးယူခြင်းနှင့် hacker တစ်ဦးက South Korea ဘဏ်များကို တိုက်ခိုက်ရာတွင် Claude Code ကို အသုံးပြုခဲ့သည်ဟူသော သတင်းတို့ ပါဝင်သည်။",
+    "focus": "ContrastFlow သည် training အသစ် မလိုအပ်ဘဲ စက်ရုပ်လက်တံ အစစ်ပေါ်တွင် ကေဘယ်ကြိုး တပ်ဆင်ရာ၌ pi-0.5 ၏ အောင်မြင်မှုနှုန်းကို 25% မှ 75% သို့ မြှင့်တင်ပေးနိုင်ခဲ့သဖြင့် လေ့လာကြည့်သင့်သော်လည်း simulation တွင် တိုးတက်မှုမှာ 4 မှ 7 မှတ်ခန့်သာ ရှိသည်။ လမ်းညွှန်အဖြစ် အသုံးပြုရာတွင် Coding-WAM ၏ simulation အစမ်းလေ့ကျင့်မှုများသည် လူသားဗီဒီယိုများထက် ပိုကောင်းပြီး 62% ခန့်နှင့် 55% ခန့် ဖြစ်ကာ NVIDIA ၏ C-RADIOv5 က ပိုကြီးသော VLM တစ်ခု၏ မျက်လုံးအဖြစ် ဆောင်ရွက်ပေးနိုင်သည့် open vision model များကို ပေးထားသည်။",
+    "src": "aedd16d077a0",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
