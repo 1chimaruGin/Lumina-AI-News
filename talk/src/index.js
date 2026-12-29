@@ -119,7 +119,9 @@ export default {
     if (url.pathname === "/" || url.pathname === "/health") return json({ ok: true, service: "lumina-talk" }, 200, cors || {});
     if (!cors) return json({ error: "origin" }, 403, {});
 
-    const parts = url.pathname.split("/").filter(Boolean); // v1, s, <story>, like|comment
+    let parts;
+    try { parts = url.pathname.split("/").filter(Boolean).map(decodeURIComponent); } // v1, s, <story>, like|comment
+    catch { return json({ error: "bad" }, 400, cors); }
     const owner = isOwner(req, env);
     try {
       // Counts for many stories at once (for cards).

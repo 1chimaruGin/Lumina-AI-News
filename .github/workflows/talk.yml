@@ -30,10 +30,11 @@ jobs:
           echo "token verify: $(api /user/tokens/verify) $(jq -c '.result.status // .errors' /tmp/r.json)"
           echo "workers scripts list: $(api /accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts) $(jq -c '.errors' /tmp/r.json)"
           echo "workers.dev subdomain: $(api /accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain) $(jq -c '.result.subdomain // .errors' /tmp/r.json)"
-          echo "d1 list: $(api /accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database) $(jq -c '[.result[]?.name] // .errors' /tmp/r.json)"
+          D1=$(api /accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database); echo "d1 list: $D1 $(jq -c '[.result[]?.name] // .errors' /tmp/r.json)"
+          if [ "$D1" != 200 ]; then echo "::warning::The Cloudflare key can't use D1 yet. Add 'D1: Edit' and 'Workers Scripts: Edit' to it, then run this again."; echo "READY=no" >> $GITHUB_ENV; else echo "READY=yes" >> $GITHUB_ENV; fi
           echo "owner key set: $([ -n "$OWNER_KEY" ] && echo yes || echo no)"
       - name: Deploy
-        if: env.MODE == 'deploy'
+        if: env.MODE == 'deploy' && env.READY == 'yes'
         working-directory: talk
         run: |
           set -e
