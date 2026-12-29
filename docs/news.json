@@ -466,6 +466,48 @@
  ],
  "items": [
   {
+   "id": "curated:china-s-export-licence-rule-for-legged-robots-takes-effect",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "China's export licence rule for legged robots takes effect",
+   "org": "China's Ministry of Commerce",
+   "src": "Ministry of Commerce announcement, as carried by ifeng, and Tech for Industry Show",
+   "area": "vlm",
+   "what": "Chinese makers now need a licence to export stronger robot dogs and wheel-legged robots, plus some powerful robot joints, software and know-how. It is not a ban, and most two-legged robots fall outside the hardware rule.",
+   "seen": "2026-12-29",
+   "by": "curated"
+  },
+  {
+   "id": "curated:open-world-droid-world-model",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "open-world DROID world model",
+   "org": "tennyyyin",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "Give it one picture from each of two cameras and a list of robot arm moves, and it makes the video those cameras would see. It is meant for practising control and testing robot policies without a real arm, but its card gives no test scores.",
+   "size": "Built on Wan2.1 1.3B",
+   "pc": "yes",
+   "pcnote": "The weights file is about 5.7 GB, so it should fit in your 16 GB.",
+   "seen": "2026-12-29",
+   "by": "curated"
+  },
+  {
+   "id": "curated:flexvlm-4b-and-9b",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "FlexVLM 4B and 9B",
+   "org": "XPeng Robotics",
+   "src": "Hugging Face model cards",
+   "area": "vlm",
+   "what": "These open models describe a video while it plays, and can change what they are saying when something new happens. The 9B model changed course correctly about 75% of the time on the makers' own test, but only about 22% on a different set of videos.",
+   "size": "4B and 9B, built on Qwen3.5",
+   "pc": "yes",
+   "pcnote": "About 5 GB at 4-bit for the 9B model.",
+   "seen": "2026-12-29",
+   "by": "curated"
+  },
+  {
    "id": "curated:magi-2-shrunk-for-home-graphics-cards",
    "kind": "post",
    "date": "2026-12-29",
