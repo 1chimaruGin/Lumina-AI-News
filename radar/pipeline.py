@@ -121,7 +121,7 @@ def _burmese_briefings(digests: list[dict], summarizer: Summarizer, cfg: Config,
         return
     before = list(summarizer.usage.get(cfg.burmese_model, [0, 0]))
     cost0 = summarizer.cost(cfg.burmese_model)
-    n = summarizer.translate_briefings_my(todo, cfg.burmese_model)
+    n = summarizer.translate_briefings_my(todo, cfg.burmese_model, cfg.burmese_style)
     for d in todo:
         if not d.get("my"):
             d["my_fail"] = brief_src(d)  # don't pay again for the same English; a rewrite tries again
@@ -215,7 +215,7 @@ def run(
         if todo:
             for i in todo:
                 i.extra["my_tries"] = i.extra.get("my_tries", 0) + 1
-            n = summarizer.translate_my(todo, cfg.burmese_model)
+            n = summarizer.translate_my(todo, cfg.burmese_model, cfg.burmese_style)
             tin, tout = summarizer.usage.get(cfg.burmese_model, [0, 0])
             log.info(
                 "Burmese: %d of %d translated with %s (%d input, %d output tokens, $%.3f)",

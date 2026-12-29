@@ -39,6 +39,7 @@ class Config:
     burmese_model: str = "claude-sonnet-5-6"
     burmese_since: str = ""  # only stories first collected on or after this day (YYYY-MM-DD)
     burmese_per_run: int = 120
+    burmese_style: str = ""  # "formal" or "spoken"; empty leaves the register to the model
 
     @property
     def fit_settings(self) -> Settings:
@@ -78,6 +79,7 @@ def load(path: str | Path = "config.toml") -> Config:
     c.burmese_model = my.get("model", c.burmese_model)
     c.burmese_since = str(my.get("since", c.burmese_since))
     c.burmese_per_run = int(my.get("per_run", c.burmese_per_run))
+    c.burmese_style = str(my.get("style", c.burmese_style))
     llm = raw.get("llm", {})
     c.llm_provider = llm.get("provider", c.llm_provider)
     c.llm_model = llm.get("model", c.llm_model)

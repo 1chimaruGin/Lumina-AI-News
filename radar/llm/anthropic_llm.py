@@ -216,6 +216,21 @@ MY_SCHEMA = {
     "additionalProperties": False,
 }
 
+# One register for all Burmese text, chosen by the owner (config [burmese] style). Empty keeps the model's choice.
+MY_STYLE = {
+    "formal": "Use formal written Burmese throughout, as in news writing: end sentences with ...သည်။ / ...ခဲ့သည်။ / "
+    "...ပါသည်။ and use written forms such as ၏, နှင့်, သော, များ. Never the spoken endings ...တယ်, ...ပါတယ်, ...ဘူး, "
+    "and never spoken forms such as ရဲ့, နဲ့, တဲ့, တွေ.",
+    "spoken": "Use friendly spoken Burmese throughout: end sentences with ...တယ်။ / ...ခဲ့တယ်။ / ...ပါတယ်။ and use "
+    "spoken forms such as ရဲ့, နဲ့, တဲ့, တွေ. Never the formal endings ...သည်။ or forms such as ၏, သော.",
+}
+
+
+def my_style(style: str) -> str:
+    rule = MY_STYLE.get((style or "").strip().lower(), "")
+    return ("\n- " + rule) if rule else ""
+
+
 BRIEF_MY_SYSTEM = """You translate short AI news briefings from English into Burmese for readers in Myanmar.
 Each briefing has a lead (one sentence), a trend and a focus (one or two sentences each; either may be empty).
 - Write natural, clear Burmese in Unicode (never Zawgyi), the way a good Myanmar tech news site would.
@@ -464,7 +479,7 @@ class AnthropicSummarizer:
                     done += 1
         return done
 
-    def translate_my(self, items: list[Item], model: str = "claude-sonnet-5-6") -> int:
+    def translate_my(self, items: list[Item], model: str = "claude-sonnet-5-6", style: str = "") -> int:
         """Burmese headline and bullet points for stories that have English points. Returns how many
         were translated. A story whose answer has no Burmese text, or a different number of points,
         is left in English."""
@@ -473,7 +488,7 @@ class AnthropicSummarizer:
             batch = items[start : start + MY_BATCH]
             payload = [{"id": i.id, "title": i.title, "points": i.points} for i in batch]
             out = self._ask(
-                MY_SYSTEM,
+                MY_SYSTEM + my_style(style),
                 "Translate these stories into Burmese:\n" + json.dumps(payload, ensure_ascii=False),
                 MY_SCHEMA,
                 model=model,
@@ -491,7 +506,7 @@ class AnthropicSummarizer:
                 done += 1
         return done
 
-    def translate_briefings_my(self, digests: list[dict], model: str = "claude-sonnet-5-6") -> int:
+    def translate_briefings_my(self, digests: list[dict], model: str = "claude-sonnet-5-6", style: str = "") -> int:
         """Burmese lead, trend and focus for briefings, stored as ``d["my"]`` with ``src`` set to the
         fingerprint of the English it was made from. A briefing whose answer has no Burmese, or drops a
         field the English has, is left in English."""
@@ -508,7 +523,7 @@ class AnthropicSummarizer:
                 for d in batch
             ]
             out = self._ask(
-                BRIEF_MY_SYSTEM,
+                BRIEF_MY_SYSTEM + my_style(style),
                 "Translate these briefings into Burmese:\n" + json.dumps(payload, ensure_ascii=False),
                 BRIEF_MY_SCHEMA,
                 model=model,
