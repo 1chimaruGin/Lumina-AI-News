@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:37+09:00",
+ "updated": "2026-12-29T16:41+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "The most serious item was a December lawsuit by four US states, backed by sworn statements from seven AI researchers, asking a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
-   "trend": "Large open models are quickly being shrunk to fit home graphics cards, as with MAGI-2, EverWorld-Omni and Muse Glimmer, though MAGI-2 still took 21 to 30 minutes for a 5-second clip on real desktop cards. AI coding tools also came up as a security concern, with malware stealing Claude Code and Cursor logins and a reported hack of South Korean banks using Claude Code.",
-   "focus": "World action models are gaining from extra signals: TouchWAM averaged about 69% with touch against 64% without, and Coding-WAM about 62% when following simulated plans against 55% with human videos, but both releases are for simulation only. ContrastFlow is worth a look because it needs no new training and raised pi-0.5 from 25% to 75% on a real cable-fitting task, while C-RADIOv5 offers new open vision models that can serve as the eyes of a VLM."
+   "lead": "Four US states filed sworn statements from seven AI researchers in a lawsuit asking a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
+   "trend": "Large open models are being shrunk to fit home graphics cards, including EverWorld-Omni, MAGI-2 and Muse Glimmer, though video is still slow or tested mainly on bigger cards. Coding agents also raised security worries, with malware stealing Claude Code and Cursor logins and an alleged hack of South Korean banks using Claude Code.",
+   "focus": "Coding-WAM and TouchWAM both report gains from giving world action models better guidance or touch, but their released weights are for simulation only. ContrastFlow needs no new training and raised pi-0.5 from 25% to 75% on a real cable-fitting task, while tripling second-stage training gave PointmapVLA only about one point on simulated kitchen tasks and cost it about one on LIBERO-Plus."
   },
   {
    "type": "daily",
@@ -1939,6 +1939,50 @@
    }
   },
   {
+   "id": "arxiv:2612.44398",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Mochi 2",
+   "url": "http://arxiv.org/abs/2612.44398v1",
+   "org": "Genmo Team",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A 45B-parameter world model from Genmo that predicts video frames to simulate robot actions. It can also produce robot commands directly.",
+   "body": "Mochi 2 is a sparse mixture-of-experts world model with 45 billion parameters. It is trained to predict the next frame, using action-free video and synchronized robot trajectories. The data covers more than 70 human and robot embodiments.\n\nThe model can simulate a given set of actions. It can also decode robot commands through a small action head without rendering pixels. The authors report zero-shot robot control.\n\nA method called distribution-matching self-distillation turns the model into a few-step version for real-time use. The work is for robotics researchers who need simulation and control in one model.",
+   "why": "It shows one next-frame model serving as both a robot simulator and a robot controller.",
+   "points": [
+    "Genmo presents a 45B-parameter sparse mixture-of-experts world model.",
+    "Training data covers more than 70 human and robot embodiments.",
+    "It simulates actions or outputs robot commands without rendering pixels.",
+    "It is for robotics researchers working on simulation and real-time control."
+   ],
+   "types": [
+    "vla",
+    "world",
+    "video"
+   ],
+   "hot": true,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/05fa84d7e8268a.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Mochi 2",
+    "points": [
+     "Genmo က 45B-parameter ရှိသော sparse mixture-of-experts world model တစ်ခုကို မိတ်ဆက်လိုက်သည်။",
+     "လေ့ကျင့်ရေးဒေတာတွင် လူနှင့် စက်ရုပ် ခန္ဓာကိုယ်ပုံစံ 70 ကျော် ပါဝင်သည်။",
+     "၎င်းသည် pixel များကို render မလုပ်ဘဲ action များကို simulate လုပ်ခြင်း သို့မဟုတ် စက်ရုပ် command များကို ထုတ်ပေးခြင်း ပြုလုပ်သည်။",
+     "simulation နှင့် real-time ထိန်းချုပ်မှုဆိုင်ရာ လုပ်ငန်းများ လုပ်ကိုင်နေသော စက်ရုပ်နည်းပညာ သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:dt-ocr-1-0",
    "kind": "post",
    "date": "2026-12-28",
@@ -2996,6 +3040,256 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44596",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "RoboNCAP",
+   "url": "http://arxiv.org/abs/2612.44596v1",
+   "org": "Hai Yang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A simulation test protocol that checks whether robots act safely around human hands. It adapts ideas from car safety ratings to robot manipulation.",
+   "body": "RoboNCAP tests whether a robot brakes for a hand, resumes work after the hand leaves, and avoids indirect hazards such as turning on a stove under a hand.\n\nAll 594 eligible path encounters across eight unshielded vision-language-action policies involved contact. The authors attributed 590 to the robot. With a distance brake, the two policies tested had no attributable contacts in 270 encounters.\n\nThe brake did not cover every risk. With the hand 6 cm farther from the stove knob, the robot turned on the burner in 23 of 30 trials. The protocol is for teams testing robot policies.",
+   "why": "It shows that task success scores alone can hide serious safety problems in robot policies.",
+   "points": [
+    "RoboNCAP tests braking, recovery and indirect hazards in simulation.",
+    "All 594 eligible encounters with eight unshielded policies involved contact.",
+    "A distance brake gave no attributable contacts in 270 encounters.",
+    "It is for teams that test the safety of robot manipulation policies."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/b50de2590039aa.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "RoboNCAP",
+    "points": [
+     "RoboNCAP သည် ဘရိတ်အုပ်ခြင်း၊ ပြန်လည်ကောင်းမွန်လာခြင်းနှင့် သွယ်ဝိုက်သော အန္တရာယ်များကို simulation တွင် စမ်းသပ်သည်။",
+     "အကာအကွယ်မထားသော policy ရှစ်ခုဖြင့် စမ်းသပ်ရာတွင် သတ်မှတ်ချက်ပြည့်မီသော ကြုံတွေ့မှု 594 ခုစလုံး၌ ထိတွေ့မှု ဖြစ်ခဲ့သည်။",
+     "အကွာအဝေးအခြေပြု ဘရိတ်တစ်ခုကို သုံးရာတွင် ကြုံတွေ့မှု 270 ခု၌ ၎င်းကြောင့်ဟု ဆိုနိုင်သော ထိတွေ့မှု မရှိခဲ့ပါ။",
+     "စက်ရုပ်ကိုင်တွယ်လုပ်ဆောင်မှု (manipulation) policy များ၏ ဘေးကင်းလုံခြုံရေးကို စမ်းသပ်သည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44465",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "CAPO",
+   "url": "http://arxiv.org/abs/2612.44465v1",
+   "org": "Guojin Zhong et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A reinforcement learning method that improves vision-language-action robot models using human corrections during real-world practice.",
+   "body": "CAPO, short for Corrective Adjoint Policy Optimization, trains robot policies through real-world interaction with human interventions. It has two parts.\n\nThe first learns action values from the results of human corrections and compares those corrections with rejected policy proposals. The second uses the learned values to update the model along its own flow trajectories, while keeping the original deployment sampler.\n\nAcross six real-world manipulation tasks, CAPO reached a mean autonomous success rate of 93.3%. It also had the lowest intervention rate among the methods tested. It is for robotics teams adapting pretrained policies on real hardware.",
+   "why": "It gives robotics teams a way to turn human corrections into policy updates on real robots.",
+   "points": [
+    "CAPO trains robot policies from human corrections in the real world.",
+    "Mean autonomous success was 93.3% across six manipulation tasks.",
+    "It had the lowest intervention rate among the methods tested.",
+    "It is for teams adapting pretrained robot policies on hardware."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/c07ddbc0ae22bc.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "CAPO",
+    "points": [
+     "CAPO သည် လက်တွေ့ကမ္ဘာတွင် လူတို့၏ ပြင်ဆင်ပေးမှုများမှတစ်ဆင့် စက်ရုပ် policy များကို လေ့ကျင့်ပေးသည်။",
+     "ကိုင်တွယ်လုပ်ဆောင်ရသည့် လုပ်ငန်း ခြောက်ခုတွင် ကိုယ်တိုင်အလိုအလျောက် လုပ်ဆောင်မှု၏ ပျမ်းမျှအောင်မြင်နှုန်းမှာ 93.3% ဖြစ်သည်။",
+     "စမ်းသပ်ခဲ့သည့် နည်းလမ်းများထဲတွင် လူဝင်ရောက်စွက်ဖက်ရမှုနှုန်း အနည်းဆုံး ဖြစ်သည်။",
+     "ကြိုတင်လေ့ကျင့်ထားသော စက်ရုပ် policy များကို hardware ပေါ်တွင် လိုက်လျောညီထွေဖြစ်အောင် ပြုပြင်နေသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44403",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "ACA",
+   "url": "http://arxiv.org/abs/2612.44403v1",
+   "org": "Sifan Zhou et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A training-free method that decides how many actions a robot runs before new feedback, and when to start the next model inference.",
+   "body": "ACA, or Adaptive Action Chunking, handles two linked choices in real-time robot control: how long to act without new feedback, and when to begin the next inference.\n\nIt first picks the longest run of actions that stays within a risk budget, using signals from a single denoising trajectory. It then uses recent latency samples to choose a start time that balances waiting for late results against holding early ones.\n\nACA needs no training and keeps the pretrained policy and its decoder. It is for engineers running flow matching vision-language-action models on robots.",
+   "why": "It aims to cut robot stalls and stale observations without retraining the policy.",
+   "points": [
+    "ACA picks how many actions to run within a risk budget.",
+    "It then times the next inference using recent latency samples.",
+    "The method needs no training and keeps the pretrained policy unchanged.",
+    "It is for engineers running vision-language-action models in real time."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/d0142e75101fdd.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ACA",
+    "points": [
+     "ACA သည် သတ်မှတ်ထားသော risk budget (လက်ခံနိုင်သည့် အန္တရာယ်ပမာဏ) အတွင်း action မည်မျှ လုပ်ဆောင်မည်ကို ရွေးချယ်ပေးသည်။",
+     "ထို့နောက် လတ်တလော latency (ကြန့်ကြာချိန်) နမူနာများကို သုံး၍ နောက်ထပ် inference လုပ်မည့်အချိန်ကို သတ်မှတ်သည်။",
+     "ဤနည်းလမ်းသည် လေ့ကျင့်ပေးရန် မလိုဘဲ ကြိုတင်လေ့ကျင့်ထားသော policy ကို မပြောင်းလဲဘဲ ထားရှိသည်။",
+     "vision-language-action model များကို real time တွင် အသုံးပြုနေသော အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44350",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "XMan-VLA",
+   "url": "http://arxiv.org/abs/2612.44350v1",
+   "org": "Guodong Zhang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A three-stage system that adapts a pretrained vision-language-action model to the AgiBot X2 humanoid. The robot fetches requested drinks on its own.",
+   "body": "XMan-VLA adapts a pretrained robot model to the AgiBot X2 humanoid in three stages. It aligns the policy to the robot's body, fine-tunes on demonstrations, then adds expert corrections and a grasp expert trained with online reinforcement learning.\n\nIn simulation, with π0.5 and ground-truth bounding boxes, it fetched the right drink in 98 of 100 trials. Direct fine-tuning managed 40 of 100. Mean time on successful trials fell from 24.0 to 12.6 seconds.\n\nThe authors say the system runs at retail kiosks in more than four cities in China. It is for teams putting humanoids to work.",
+   "why": "It gives a worked recipe for taking a pretrained robot model into commercial use on a humanoid.",
+   "points": [
+    "The system adapts a pretrained model to the AgiBot X2 in three stages.",
+    "It succeeded in 98 of 100 simulated trials, against 40 for direct fine-tuning.",
+    "Mean completion time fell from 24.0 to 12.6 seconds.",
+    "It runs at retail kiosks in more than four cities in China."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/2d999ba50830f1.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "XMan-VLA",
+    "points": [
+     "ဤစနစ်သည် ကြိုတင်လေ့ကျင့်ထားသော model တစ်ခုကို AgiBot X2 နှင့် ကိုက်ညီအောင် အဆင့်သုံးဆင့်ဖြင့် ပြုပြင်သည်။",
+     "၎င်းသည် simulation စမ်းသပ်မှု 100 တွင် 98 ခု အောင်မြင်ခဲ့ပြီး တိုက်ရိုက် fine-tuning လုပ်ခြင်းမှာမူ 40 ခုသာ အောင်မြင်ခဲ့သည်။",
+     "ပျမ်းမျှ ပြီးမြောက်ချိန်သည် 24.0 စက္ကန့်မှ 12.6 စက္ကန့်သို့ လျော့ကျသွားသည်။",
+     "၎င်းကို တရုတ်နိုင်ငံရှိ မြို့ လေးမြို့ကျော်မှ လက်လီအရောင်း kiosk များတွင် အသုံးပြုနေသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44319",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Depth-Only Adaptation of a Pretrained Vision-Language-Action Model",
+   "url": "http://arxiv.org/abs/2612.44319v1",
+   "org": "Yechan Seo et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A method that lets a robot policy trained on color images work from depth images alone. It retrains only the visual encoder, using paired images.",
+   "body": "The authors adapt π0.5, a vision-language-action model, to use depth images in place of color. A new visual encoder learns to match the features the original encoder gives for paired color images. No action labels are needed, and the language and action parts stay the same.\n\nIn 2,000 matched simulation trials, success was 96.3% with depth and 96.2% with color. Using image pairs from one demonstration per task, success averaged 95.1%.\n\nChanged camera viewpoints were harder: depth trailed color by 8.3 points on LIBERO-Plus. The work is for robotics teams that want to use depth sensors.",
+   "why": "Teams may be able to move an existing robot policy to depth sensors without collecting new action data.",
+   "points": [
+    "The method retrains only the visual encoder, without action labels.",
+    "Success was 96.3% with depth and 96.2% with color in simulation.",
+    "Depth trailed color by 8.3 points when the camera viewpoint changed.",
+    "Training with noise raised success under strong depth noise from 38.0% to 78.1%."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/917ed82567ba7a.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ကြိုတင်လေ့ကျင့်ထားသော Vision-Language-Action Model ကို Depth ဒေတာသက်သက်ဖြင့် လိုက်လျောညီထွေဖြစ်အောင် ပြုပြင်ခြင်း",
+    "points": [
+     "ဤနည်းလမ်းသည် action label များ မလိုဘဲ visual encoder ကိုသာ ပြန်လည်လေ့ကျင့်ပေးသည်။",
+     "simulation တွင် အောင်မြင်နှုန်းမှာ depth ဖြင့် 96.3% နှင့် အရောင်ပုံရိပ်ဖြင့် 96.2% ဖြစ်သည်။",
+     "ကင်မရာ ရှုထောင့် ပြောင်းသွားသည့်အခါ depth သည် အရောင်ပုံရိပ်ထက် 8.3 မှတ် နိမ့်ကျခဲ့သည်။",
+     "noise ထည့်၍ လေ့ကျင့်ခြင်းက depth noise ပြင်းထန်သော အခြေအနေတွင် အောင်မြင်နှုန်းကို 38.0% မှ 78.1% သို့ မြှင့်တင်ပေးခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44304",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Paidex",
+   "url": "http://arxiv.org/abs/2612.44304v1",
+   "org": "Primotion Team et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A vision-language-action model for robot hands, pretrained on about 200,000 hours of first-person human video with detailed captions of each hand's actions.",
+   "body": "Paidex is a model for dexterous manipulation, pretrained on about 200,000 hours of first-person human demonstrations. The authors argue that one task description per video lets a policy rely on visual shortcuts. They instead pair hand movements with automatically generated captions of the scene and each hand's actions and targets.\n\nA separate progress model, Yuheng, guides reinforcement learning by scoring how much each action segment helps.\n\nPaidex reached 50.3% success on HandsOn Core-50, against 43.0% for TouchWAM. On DexJoCo-X Training v1 it averaged 70.67% across seven hands, against 41.62% for Being-H0.5 with FAAS. It is for robotics researchers.",
+   "why": "It suggests that detailed captions can make large sets of human video more useful for training robot hands.",
+   "points": [
+    "Paidex is pretrained on about 200,000 hours of first-person human demonstrations.",
+    "Automatic captions describe the scene and each hand's actions and targets.",
+    "It scored 50.3% on HandsOn Core-50, against 43.0% for TouchWAM.",
+    "It is for researchers working on dexterous robot hands."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.44304v1/fig01-overview.png",
+    "credit": "Figure from the paper by Primotion Team et al., arXiv 2612.44304",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.44304"
+   },
+   "my": {
+    "title": "Paidex",
+    "points": [
+     "Paidex ကို ပထမလူရှုထောင့်မှ ရိုက်ထားသော လူတို့၏ သရုပ်ပြမှု နာရီ 200,000 ခန့်ဖြင့် ကြိုတင်လေ့ကျင့်ထားသည်။",
+     "အလိုအလျောက် ထုတ်ပေးသော စာတန်းများက မြင်ကွင်းနှင့် လက်တစ်ဖက်စီ၏ လုပ်ဆောင်ချက်များ၊ ပစ်မှတ်များကို ဖော်ပြသည်။",
+     "၎င်းသည် HandsOn Core-50 တွင် 50.3% ရမှတ်ရခဲ့ပြီး TouchWAM မှာမူ 43.0% ရခဲ့သည်။",
+     "လက်စွမ်းကောင်းသော (dexterous) စက်ရုပ်လက်များဆိုင်ရာ လုပ်ငန်းများ လုပ်ကိုင်နေသည့် သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
    }
   },
   {
@@ -15946,301 +16240,6 @@
     "image_checked": "2026-12-23",
     "types_checked": true,
     "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36271",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-   "url": "https://huggingface.co/papers/2612.36271",
-   "org": "Sungkyunkwan University",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A training method for feature upsamplers, which turn low-resolution vision features into high-resolution ones. It supervises the upsampling kernels directly instead of using a reconstruction loss.",
-   "body": "Researchers at Sungkyunkwan University present RwR, a way to train feature upsamplers without a reconstruction loss.\n\nThe method compares high-resolution and low-resolution features to derive oracle kernels, which act as training targets. The model's predicted upsampling kernels are then supervised directly against them. The authors say this gives universal upsamplers that transfer and that put semantic coherence ahead of low-level shortcuts.\n\nThe work is relevant to people who need high-resolution features from vision models. The summary gives no benchmark scores.",
-   "why": "An upsampler that transfers could give vision builders sharper features without training a new one for each setup.",
-   "points": [
-    "RwR trains feature upsamplers without using a reconstruction loss.",
-    "Oracle kernels come from the affinity between high-resolution and low-resolution features.",
-    "The authors report transferable upsamplers that favor semantic coherence over low-level shortcuts.",
-    "It is aimed at people working with features from vision models."
-   ],
-   "score": 13,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.36271v1/figure2.png",
-    "credit": "Figure from the paper by Sungkyunkwan University, arXiv 2612.36271",
-    "license": "CC BY-SA 4.0",
-    "source": "https://arxiv.org/abs/2612.36271"
-   },
-   "my": {
-    "title": "RwR: Reconstruction Loss မသုံးဘဲ High-Resolution Feature များကို ပြန်လည်တည်ဆောက်ခြင်း",
-    "points": [
-     "RwR သည် reconstruction loss ကို အသုံးမပြုဘဲ feature upsampler များကို လေ့ကျင့်ပေးသည်။",
-     "Oracle kernel များကို high-resolution နှင့် low-resolution feature များကြားရှိ affinity (ဆက်စပ်မှု) မှ ရယူသည်။",
-     "Low-level shortcut များထက် semantic coherence (အဓိပ္ပာယ်ဆိုင်ရာ ညီညွတ်မှု) ကို ဦးစားပေးသော၊ အခြားနေရာတွင် လွှဲပြောင်းသုံးနိုင်သည့် upsampler များ ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "Vision model များမှ feature များဖြင့် အလုပ်လုပ်နေသူများအတွက် ရည်ရွယ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36998",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Looping Can Improve LLM Self-Assessment",
-   "url": "https://huggingface.co/papers/2612.36998",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper on looped language models, which repeat internal computation. It finds that more looping helps a model judge its own confidence.",
-   "body": "The paper studies what happens when looped large language models do more recurrent computation. More looping improved both confidence calibration and discrimination.\n\nIt did so more cost-effectively than extending explicit reasoning. The models were still overconfident. The summary gives no specific numbers.\n\nThe work is relevant to people who use model confidence scores or study looped models.",
-   "why": "Better confidence estimates can help builders decide when to trust a model's answer, though overconfidence remains.",
-   "points": [
-    "A paper finds that looped language models judge their own confidence better when they loop more.",
-    "More looping improved calibration and discrimination more cost-effectively than extending explicit reasoning.",
-    "The models were still overconfident, and the summary gives no specific numbers.",
-    "Better confidence estimates can help builders decide when to trust a model's answer."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 12,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/bd0c5c2f7dca99.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Looping က LLM ၏ မိမိကိုယ်ကို အကဲဖြတ်နိုင်စွမ်းကို တိုးတက်စေနိုင်",
-    "points": [
-     "Looped language model များသည် loop ပိုပတ်သောအခါ ၎င်းတို့၏ ယုံကြည်စိတ်ချမှုကို ပိုမိုကောင်းမွန်စွာ အကဲဖြတ်နိုင်ကြောင်း စာတမ်းတစ်စောင်က တွေ့ရှိထားသည်။",
-     "Explicit reasoning ကို ပိုရှည်စေခြင်းထက် loop ပိုပတ်ခြင်းက calibration နှင့် discrimination ကို ကုန်ကျစရိတ်အရ ပိုတွက်ခြေကိုက်စွာ တိုးတက်စေသည်။",
-     "Model များသည် မိမိကိုယ်ကို လိုသည်ထက် ပိုယုံကြည်နေဆဲဖြစ်ပြီး အကျဉ်းချုပ်တွင် တိကျသော ကိန်းဂဏန်းများ ဖော်ပြမထားပါ။",
-     "ယုံကြည်စိတ်ချမှုကို ပိုကောင်းစွာ ခန့်မှန်းနိုင်ခြင်းက model ၏ အဖြေကို မည်သည့်အချိန်တွင် ယုံကြည်သင့်သည်ကို developer များ ဆုံးဖြတ်ရာတွင် အထောက်အကူဖြစ်နိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37602",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-   "url": "https://huggingface.co/papers/2612.37602",
-   "org": "Yale NLP Lab",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A benchmark that tests whether AI agents can discover made-up scientific laws by running their own experiments in simulated 3D labs.",
-   "body": "AlienLab has 116 ray-traced 3D laboratories based on university-level experiments in physics, chemistry, biology and earth science. With three instances each, there are 348 in total. Each instance replaces one to three real laws with new ones the agent has not seen.\n\nAgents operate instruments and read outcomes from images. A law counts only if the agent's hypothesis predicts held-out tests and its own experiments support it.\n\nAcross 20 models, the authors report a large gap between the best proprietary and open-weight models. GPT-6.3-Astra completes 80.2% of instances. The benchmark is for people evaluating agents on scientific work.",
-   "why": "Because the laws are changed, agents must learn from experiments and cannot rely only on remembered facts.",
-   "points": [
-    "AlienLab tests whether AI agents can discover made-up scientific laws by running experiments in simulated 3D labs.",
-    "It has 116 labs and 348 instances across physics, chemistry, biology and earth science.",
-    "GPT-6.3-Astra completes 80.2% of instances, with a large gap between the best proprietary and open-weight models.",
-    "Changed laws mean agents must learn from experiments, not just recall facts."
-   ],
-   "score": 11,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/4933fd07b59baa.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "AlienLab: Visually Grounded Experimentation မှတစ်ဆင့် Counterfactual သိပ္ပံနိယာမများကို ရှာဖွေဖော်ထုတ်ခြင်း",
-    "points": [
-     "AI agent များသည် 3D simulation ဓာတ်ခွဲခန်းများတွင် စမ်းသပ်မှုများ ပြုလုပ်ခြင်းဖြင့် တီထွင်ဖန်တီးထားသော သိပ္ပံနိယာမများကို ရှာဖွေနိုင်ခြင်း ရှိမရှိ AlienLab က စမ်းသပ်သည်။",
-     "ရူပဗေဒ၊ ဓာတုဗေဒ၊ ဇီဝဗေဒနှင့် ကမ္ဘာ့သိပ္ပံ နယ်ပယ်များတွင် lab 116 ခုနှင့် instance 348 ခု ပါဝင်သည်။",
-     "GPT-6.3-Astra သည် instance များ၏ 80.2% ကို ပြီးမြောက်အောင် လုပ်ဆောင်နိုင်ပြီး အကောင်းဆုံး proprietary model နှင့် open-weight model များကြား ကွာဟချက် ကြီးမားသည်။",
-     "နိယာမများကို ပြောင်းလဲထားသောကြောင့် agent များသည် အချက်အလက်များကို ပြန်မှတ်မိရုံဖြင့် မရဘဲ စမ်းသပ်မှုများမှ သင်ယူရမည် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36781",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Mira-Action",
-   "url": "https://huggingface.co/papers/2612.36781",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A way to show robot motion as pixel-aligned maps, so video diffusion models can use robot actions as input or predict them as output.",
-   "body": "Robot commands are low-dimensional and specific to each robot, so they do not line up well with what video models see. Mira-Action expresses motion as a sequence of maps in which each robot pixel stores the position of its surface point in a fixed reference pose.\n\nThe maps can condition a world model or serve as a prediction target. They also allow actions to be recovered from RGB video. A learned decoder or an optimization-based solver turns predicted maps into robot actions, and the solver needs no extra training.\n\nThe authors ran experiments on RoboTwin2.0. The work is for people building robot world models and training across different robots.",
-   "why": "A shared visual format for actions could let builders train one world model on data from different robots, with a separate action decoder for each.",
-   "points": [
-    "Mira-Action shows robot motion as pixel-aligned maps that video diffusion models can take in or predict.",
-    "Each robot pixel stores the position of its surface point in a fixed reference pose.",
-    "A learned decoder or a solver that needs no extra training turns the maps into robot actions.",
-    "Tested on RoboTwin2.0, it is for people building world models and training across different robots."
-   ],
-   "types": [
-    "vla",
-    "world",
-    "video"
-   ],
-   "score": 11,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/2a933072c54da9.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Mira-Action",
-    "points": [
-     "Mira-Action သည် robot ၏ လှုပ်ရှားမှုကို video diffusion model များက input အဖြစ် လက်ခံနိုင်သော သို့မဟုတ် ခန့်မှန်းထုတ်ပေးနိုင်သော pixel-aligned map များအဖြစ် ဖော်ပြသည်။",
-     "Robot ၏ pixel တစ်ခုချင်းစီသည် ၎င်း၏ မျက်နှာပြင်အမှတ် တည်နေရာကို သတ်မှတ်ထားသော reference pose အတွင်း သိမ်းဆည်းထားသည်။",
-     "Learned decoder တစ်ခု သို့မဟုတ် ထပ်မံလေ့ကျင့်ရန် မလိုသော solver တစ်ခုက ထို map များကို robot action များအဖြစ် ပြောင်းပေးသည်။",
-     "RoboTwin2.0 တွင် စမ်းသပ်ထားပြီး world model များ တည်ဆောက်သူများနှင့် မတူညီသော robot များအကြား လေ့ကျင့်မှု ပြုလုပ်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37032",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Touch-AoE",
-   "url": "https://huggingface.co/papers/2612.37032",
-   "org": "Ant Digital",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper on modeling touch and hand shape together from first-person video. Its model, FeelFormer, predicts hand pose, surface interaction, contact and tactile response from plain RGB video.",
-   "body": "Touch-AoE is a paper from Ant Digital on hand manipulation seen from a first-person camera. Its model, FeelFormer, takes RGB video and predicts four things together: hand pose, surface interaction, contact and tactile response.\n\nThe authors say this joint approach improves accuracy and carries over to objects the model has not seen. The summary gives no scores.\n\nThe work is relevant to people who study hand tracking, touch sensing and object handling.",
-   "why": "Predicting touch from ordinary video could give builders contact information without needing touch sensors at run time.",
-   "points": [
-    "FeelFormer predicts hand pose, surface interaction, contact and tactile response together.",
-    "The input is first-person RGB video.",
-    "The authors report better accuracy and generalization to new objects.",
-    "It is relevant to people working on hand tracking and manipulation."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "score": 11,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/dff40c68fa5d55.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Touch-AoE",
-    "points": [
-     "FeelFormer သည် လက်၏ အနေအထား (hand pose)၊ မျက်နှာပြင်နှင့် အပြန်အလှန်သက်ရောက်မှု၊ ထိတွေ့မှုနှင့် အထိအတွေ့ တုံ့ပြန်ချက်တို့ကို တစ်ပြိုင်နက် ခန့်မှန်းသည်။",
-     "Input မှာ first-person RGB video ဖြစ်သည်။",
-     "တိကျမှု ပိုကောင်းလာပြီး အရာဝတ္ထုအသစ်များအပေါ် generalization (ယေဘုယျအသုံးချနိုင်မှု) ပိုကောင်းကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "Hand tracking နှင့် manipulation (ကိုင်တွယ်လုပ်ဆောင်မှု) ဆိုင်ရာ အလုပ်လုပ်နေသူများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36522",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Benchmarking Multi-Teacher On-Policy Distillation",
-   "url": "https://huggingface.co/papers/2612.36522",
-   "org": "Zhejiang University",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A benchmark of 10 methods for combining several specialist teacher models into one student language model through on-policy distillation.",
-   "body": "Multi-teacher on-policy distillation is used in industry to merge domain specialists into one student, but earlier studies used different teachers, data and protocols. This paper compares 10 methods across six domains and three model sizes.\n\nThe study covers 14 benchmarks and 450 checkpoint evaluations, using 12,915.4 recorded TPU-hours. Basic methods with standard objectives already come close to the combined teacher reference, leaving little room to improve final accuracy.\n\nMethods with similar final scores still differ a lot in convergence speed, training stability and compute cost. The results are for teams doing post-training on language models.",
-   "why": "It suggests teams can start with a basic distillation method and compare options on speed, stability and cost, not only final accuracy.",
-   "points": [
-    "Zhejiang University researchers compared 10 methods for merging several specialist teacher models into one student.",
-    "The study covers six domains, three model sizes, 14 benchmarks and 450 checkpoint evaluations.",
-    "Basic methods already come close to the combined teacher reference in final accuracy.",
-    "Post-training teams can start simple and compare methods on speed, stability and cost."
-   ],
-   "score": 10,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/e9beec23bb69bc.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Multi-Teacher On-Policy Distillation ကို Benchmark ပြုလုပ်ခြင်း",
-    "points": [
-     "Zhejiang University မှ သုတေသီများသည် အထူးပြု teacher model အများအပြားကို student model တစ်ခုတည်းအဖြစ် ပေါင်းစည်းသည့် နည်းလမ်း 10 ခုကို နှိုင်းယှဉ်ခဲ့သည်။",
-     "လေ့လာမှုတွင် domain 6 ခု၊ model အရွယ်အစား 3 မျိုး၊ benchmark 14 ခုနှင့် checkpoint evaluation 450 ခု ပါဝင်သည်။",
-     "အခြေခံနည်းလမ်းများသည် နောက်ဆုံး accuracy တွင် ပေါင်းစပ် teacher reference နှင့် နီးကပ်နေပြီဖြစ်သည်။",
-     "Post-training အဖွဲ့များသည် ရိုးရှင်းသောနည်းဖြင့် စတင်ပြီး အမြန်နှုန်း၊ တည်ငြိမ်မှုနှင့် ကုန်ကျစရိတ်တို့အပေါ် မူတည်၍ နည်းလမ်းများကို နှိုင်းယှဉ်နိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36757",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "S2S3D: Scene-to-Scene Translation in 3D with Video Generative Priors",
-   "url": "https://huggingface.co/papers/2612.36757",
-   "org": "Netflix",
-   "src": "Hugging Face Papers",
-   "area": "media",
-   "what": "S2S3D is a method from Netflix for editing 3D scenes so the changes stay consistent from every viewpoint. It combines edits to a few anchor images with a video generation model.",
-   "body": "Netflix researchers describe S2S3D, a method that edits 3D scenes and keeps the result consistent across viewpoints.\n\nIt has three parts: edits to a sparse set of anchor images, a video generative prior, and a scene memory built on Gaussians. The approach avoids the need for paired multi-view training data.\n\nThe work is relevant to people who build 3D editing tools or work with 3D scenes. The summary provided does not give benchmark scores or say whether code is available.",
-   "why": "Avoiding paired multi-view training data removes one data requirement for teams that want to build 3D scene editing tools.",
-   "points": [
-    "Netflix researchers present S2S3D, a method for editing 3D scenes consistently across viewpoints.",
-    "It combines sparse anchor image edits, a video generative prior and a Gaussian scene memory.",
-    "It does not need paired multi-view training data.",
-    "It is relevant to engineers working on 3D editing and scene generation."
-   ],
-   "types": [
-    "3d"
-   ],
-   "score": 10,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/e6da114649ed18.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "S2S3D: Video Generative Prior များဖြင့် 3D တွင် Scene-to-Scene Translation ပြုလုပ်ခြင်း",
-    "points": [
-     "Netflix မှ သုတေသီများက 3D scene များကို ရှုထောင့်အားလုံးတွင် တစ်သမတ်တည်းဖြစ်အောင် တည်းဖြတ်နိုင်သည့် S2S3D နည်းလမ်းကို တင်ပြထားသည်။",
-     "၎င်းသည် sparse anchor image edit များ၊ video generative prior နှင့် Gaussian scene memory တို့ကို ပေါင်းစပ်ထားသည်။",
-     "တွဲဖက်ထားသော multi-view training data မလိုအပ်ပါ။",
-     "3D editing နှင့် scene generation ဆိုင်ရာ အလုပ်လုပ်နေသော အင်ဂျင်နီယာများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
     "my_tries": 1
    }
   }
