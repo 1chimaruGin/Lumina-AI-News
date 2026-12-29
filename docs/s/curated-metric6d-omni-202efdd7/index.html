@@ -18,32 +18,42 @@
 <meta name="twitter:title" content="Metric6D-Omni">
 <meta name="twitter:description" content="Open weights that find an object&#x27;s exact position and rotation in 3D, for robot work. The makers report good results on see-through and shiny objects, and about 45 frames per second tracking with…">
 <meta name="twitter:image" content="https://1chimarugin.github.io/Lumina-AI-News/share/img/f7d40e7145bbd0.jpg">
-<style>:root{color-scheme:light dark;--bg:light-dark(#f6f6f3,#0b0d12);--card:light-dark(#fff,#141820);
---ink:light-dark(#101217,#eef0f4);--mute:light-dark(#646b77,#8f98a6);--rule:light-dark(#e4e2dc,#232937);
---brand:light-dark(#4f46e5,#a5a0ff)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+<link rel="icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/apple-touch-icon.png">
+<style>:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0d0e11);--card:light-dark(#fff,#16181d);
+--ink:light-dark(#16171a,#ecebe7);--mute:light-dark(#6c6e75,#8d8f96);--rule:light-dark(#e6e3dc,#25282f);
+--brand:light-dark(#8a5a17,#e3b566);--glass:light-dark(rgba(255,255,255,.62),rgba(22,24,29,.58))}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
 font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Myanmar","Myanmar Text",sans-serif}
-main{max-width:720px;margin:0 auto;padding:20px 16px 48px}a{color:var(--brand)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;font-weight:800}
-.top a{text-decoration:none}h1{font-size:clamp(24px,6vw,34px);line-height:1.2;margin:6px 0 10px}
-.meta{color:var(--mute);font-size:14px;margin-bottom:14px}img{width:100%;height:auto;border-radius:14px;display:block;
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}a{color:var(--ink)}
+.top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 -16px 18px;
+padding:10px 16px;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+border-bottom:1px solid var(--rule);font-weight:600;font-size:14px}
+.top a{text-decoration:none;display:inline-flex;align-items:center;gap:8px}.top a:first-child{font-weight:700;font-size:16px}
+.top img{width:28px;height:28px;border-radius:50%;aspect-ratio:1;background:none}
+h1{font-size:clamp(24px,6vw,34px);line-height:1.2;margin:6px 0 10px;letter-spacing:-.01em}
+.meta{color:var(--mute);font-size:14px;margin-bottom:14px}.pic{width:100%;height:auto;border-radius:16px;display:block;
 aspect-ratio:1200/630;object-fit:cover;background:var(--rule)}.cap{color:var(--mute);font-size:12.5px;margin:6px 0 16px}
-.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 18px;margin:16px 0}
-.box b{display:block;margin-bottom:4px}ul{margin:0;padding-left:20px}li{margin:4px 0}
-.btn{display:inline-block;background:var(--brand);color:#fff;font-weight:800;padding:11px 18px;border-radius:999px;
-text-decoration:none;margin:6px 8px 0 0}.ghost{background:none;color:var(--brand);border:1px solid var(--rule)}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:14px 18px;margin:16px 0}
+.box b{display:block;margin-bottom:4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+ul{margin:0;padding-left:20px}li{margin:4px 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);
+font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink)}
+.ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
 .note{color:var(--mute);font-size:14px}</style>
 </head>
 <body>
 <main>
-<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/s/curated%3Ametric6d-omni">Open on the site →</a></div>
+<div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/s/curated%3Ametric6d-omni">Open on the site →</a></div>
 <h1>Metric6D-Omni</h1>
 <div class="meta">xiang3340 · 2026-12-28 · via Hugging Face model card</div>
-<img src="https://1chimarugin.github.io/Lumina-AI-News/share/img/f7d40e7145bbd0.jpg" alt="" width="1200" height="630" onerror="this.remove()">
+<img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/share/img/f7d40e7145bbd0.jpg" alt="" width="1200" height="630" onerror="this.remove()">
 <p class="cap">Illustration made by AI to go with this story. It is not a real photo or figure.</p>
 <div class="box"><b>In short</b><ul><li>Metric6D-Omni has open weights that find an object&#x27;s exact 3D position and rotation for robot work.</li><li>It comes in two sizes, 171M and 1.18B.</li><li>The makers report good results on see-through and shiny objects.</li><li>They say the small version tracks at about 45 frames per second.</li></ul></div>
 <p>Open weights that find an object&#x27;s exact position and rotation in 3D, for robot work. The makers report good results on see-through and shiny objects, and about 45 frames per second tracking with the small version.</p>
 <p class="note">The largest file is about 2.2 GB.</p>
-<a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/s/curated%3Ametric6d-omni">Read on Lumina AI News</a>
+<div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/s/curated%3Ametric6d-omni">Read on Lumina AI News</a></div>
 </main>
 <script>
 (function(){var d={"id": "curated:metric6d-omni", "to": "https://1chimarugin.github.io/Lumina-AI-News/#/s/curated%3Ametric6d-omni", "lang": "en"};

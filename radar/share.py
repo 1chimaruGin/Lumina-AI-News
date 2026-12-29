@@ -91,19 +91,27 @@ def _abs(site: str, rel: str) -> str:
     return rel if rel.startswith("https://") else site + rel
 
 
-CSS = """:root{color-scheme:light dark;--bg:light-dark(#f6f6f3,#0b0d12);--card:light-dark(#fff,#141820);
---ink:light-dark(#101217,#eef0f4);--mute:light-dark(#646b77,#8f98a6);--rule:light-dark(#e4e2dc,#232937);
---brand:light-dark(#4f46e5,#a5a0ff)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+CSS = """:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#0d0e11);--card:light-dark(#fff,#16181d);
+--ink:light-dark(#16171a,#ecebe7);--mute:light-dark(#6c6e75,#8d8f96);--rule:light-dark(#e6e3dc,#25282f);
+--brand:light-dark(#8a5a17,#e3b566);--glass:light-dark(rgba(255,255,255,.62),rgba(22,24,29,.58))}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
 font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Myanmar","Myanmar Text",sans-serif}
-main{max-width:720px;margin:0 auto;padding:20px 16px 48px}a{color:var(--brand)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;font-weight:800}
-.top a{text-decoration:none}h1{font-size:clamp(24px,6vw,34px);line-height:1.2;margin:6px 0 10px}
-.meta{color:var(--mute);font-size:14px;margin-bottom:14px}img{width:100%;height:auto;border-radius:14px;display:block;
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}a{color:var(--ink)}
+.top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 -16px 18px;
+padding:10px 16px;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+border-bottom:1px solid var(--rule);font-weight:600;font-size:14px}
+.top a{text-decoration:none;display:inline-flex;align-items:center;gap:8px}.top a:first-child{font-weight:700;font-size:16px}
+.top img{width:28px;height:28px;border-radius:50%;aspect-ratio:1;background:none}
+h1{font-size:clamp(24px,6vw,34px);line-height:1.2;margin:6px 0 10px;letter-spacing:-.01em}
+.meta{color:var(--mute);font-size:14px;margin-bottom:14px}.pic{width:100%;height:auto;border-radius:16px;display:block;
 aspect-ratio:1200/630;object-fit:cover;background:var(--rule)}.cap{color:var(--mute);font-size:12.5px;margin:6px 0 16px}
-.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 18px;margin:16px 0}
-.box b{display:block;margin-bottom:4px}ul{margin:0;padding-left:20px}li{margin:4px 0}
-.btn{display:inline-block;background:var(--brand);color:#fff;font-weight:800;padding:11px 18px;border-radius:999px;
-text-decoration:none;margin:6px 8px 0 0}.ghost{background:none;color:var(--brand);border:1px solid var(--rule)}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:14px 18px;margin:16px 0}
+.box b{display:block;margin-bottom:4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+ul{margin:0;padding-left:20px}li{margin:4px 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);
+font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink)}
+.ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
 .note{color:var(--mute);font-size:14px}"""
 
 
@@ -130,6 +138,8 @@ def _page(*, lang: str, title: str, desc: str, url: str, image: str, body: str, 
 <meta name="twitter:title" content="{_esc(title)}">
 <meta name="twitter:description" content="{_esc(desc)}">
 <meta name="twitter:image" content="{_esc(image)}">
+<link rel="icon" href="{SITE_URL}assets/brand/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="{SITE_URL}assets/brand/apple-touch-icon.png">
 <style>{CSS}</style>
 </head>
 <body>
@@ -166,19 +176,21 @@ def story_page(item: dict, lang: str, image: str, site: str = SITE_URL) -> str:
         cap = ""
     short = "အကျဉ်းချုပ်" if my else "In short"
     bits = [
-        f'<div class="top"><a href="{_esc(site)}">Lumina AI News</a><a href="{_esc(forward)}">Open on the site →</a></div>',
+        f'<div class="top"><a href="{_esc(site)}"><img src="{_esc(site)}assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="{_esc(forward)}">Open on the site →</a></div>',
         f"<h1>{_esc(title)}</h1>",
         f'<div class="meta">{_esc(item.get("org") or "")}{" · " if item.get("org") else ""}{_esc(item.get("date", ""))}'
         f"{' · via ' + _esc(item.get('src')) if item.get('src') else ''}</div>",
-        f'<img src="{_esc(_abs(site, image))}" alt="" width="1200" height="630" onerror="this.remove()">',
+        f'<img class="pic" src="{_esc(_abs(site, image))}" alt="" width="1200" height="630" onerror="this.remove()">',
         f'<p class="cap">{_esc(cap)}</p>' if cap else "",
         f'<div class="box"><b>{short}</b><ul>{"".join(f"<li>{_esc(p)}</li>" for p in points)}</ul></div>'
         if points
         else "",
         f"<p>{_esc(what)}</p>" if what and not my else "",
         f'<p class="note">{_esc(item.get("pcnote"))}</p>' if item.get("pcnote") else "",
-        f'<a class="btn" href="{_esc(forward)}">Read on Lumina AI News</a>',
-        f'<a class="btn ghost" href="{_esc(src)}" rel="noopener">Read the source</a>' if src else "",
+        '<div class="acts">'
+        + f'<a class="btn" href="{_esc(forward)}">Read on Lumina AI News</a>'
+        + (f'<a class="btn ghost" href="{_esc(src)}" rel="noopener">Read the source</a>' if src else "")
+        + "</div>",
         '<p class="note">Headline and bullets translated into Burmese by Claude. Other text is in English.</p>'
         if my
         else "",
@@ -205,13 +217,13 @@ def brief_page(d: dict, site: str = SITE_URL, focus_label: str = "Focus") -> str
     body = "\n".join(
         b
         for b in [
-            f'<div class="top"><a href="{_esc(site)}">Lumina AI News</a><a href="{_esc(forward)}">All briefings →</a></div>',
+            f'<div class="top"><a href="{_esc(site)}"><img src="{_esc(site)}assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="{_esc(forward)}">All briefings →</a></div>',
             f"<h1>{_esc(title)}</h1>",
-            f'<img src="{_esc(site + DEFAULT_IMAGE)}" alt="" width="1200" height="630">',
+            f'<img class="pic" src="{_esc(site + DEFAULT_IMAGE)}" alt="" width="1200" height="630">',
             f"<p><b>{_esc(d.get('lead'))}</b></p>",
             f"<p>{_esc(d.get('trend'))}</p>" if d.get("trend") else "",
             f"<p><b>{_esc(focus_label)}.</b> {_esc(focus)}</p>" if focus else "",
-            f'<a class="btn" href="{_esc(forward)}">Read on Lumina AI News</a>',
+            f'<div class="acts"><a class="btn" href="{_esc(forward)}">Read on Lumina AI News</a></div>',
         ]
         if b
     )

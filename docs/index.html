@@ -5,14 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Lumina AI News</title>
 <meta name="description" content="AI news that updates itself: new models, papers and lab news, and for every open model, which consumer GPUs and Macs can run it.">
-<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
 <meta property="og:title" content="Lumina AI News">
 <meta property="og:description" content="AI news that updates itself, with a GPU check for every open model.">
 <meta property="og:image" content="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg">
 <meta property="og:url" content="https://1chimarugin.github.io/Lumina-AI-News/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='.55' stop-color='%23a855f7'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 16v32h22' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='44' cy='20' r='5' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/brand/logo-192.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
@@ -354,12 +357,120 @@ footer a{color:var(--brand);font-weight:700}
 .ttimg{width:100%;max-height:52vh;object-fit:contain;border-radius:14px;background:var(--card2);display:block;margin:0 0 14px}
 .dlg .row{display:flex;gap:8px}.dlg .row>*{flex:1}
 .dlg .alt{width:100%;height:46px;border-radius:12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 15px var(--sans);cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:4px}
+
+/* ============ Calm glass look (Dec 29). Delete this block to return to the earlier look. ============ */
+:root{
+--bg:light-dark(#f6f5f1,#0d0e11);--bg2:light-dark(#efede7,#121418);--card:light-dark(#ffffff,#16181d);--card2:light-dark(#f2f0eb,#1c1f25);
+--ink:light-dark(#16171a,#ecebe7);--ink2:light-dark(#3a3c42,#c4c3bf);--mute:light-dark(#6c6e75,#8d8f96);--rule:light-dark(#e6e3dc,#25282f);
+--shadow:light-dark(0 1px 2px rgba(20,20,24,.04),0 1px 2px rgba(0,0,0,.3));--shadow2:light-dark(0 10px 30px -16px rgba(20,20,24,.18),0 14px 36px -18px rgba(0,0,0,.6));
+--brand:light-dark(#8a5a17,#e3b566);--accent-soft:light-dark(#f4ead8,#2a2418);
+--g1:var(--brand);--g2:var(--brand);--g3:var(--brand);
+--yes:light-dark(#2f7a55,#7cc6a0);--tight:light-dark(#9a6414,#e0ae5c);
+--frontier:light-dark(#4d6fa6,#8ea8d4);--open:light-dark(#3f8268,#86c2aa);--omni:light-dark(#a8604f,#d99d8e);--vlm:light-dark(#a87a2f,#dcb877);
+--media:light-dark(#6d62a0,#aaa0d4);--agents:light-dark(#3f7f8e,#8cc0cc);--research:light-dark(#99627e,#cfa1b8);--other:light-dark(#5f6874,#9aa2ad);
+--glass:light-dark(rgba(255,255,255,.62),rgba(22,24,29,.58));--glass-line:light-dark(rgba(20,20,24,.08),rgba(255,255,255,.08));
+--pill-h:36px;--r:16px}
+body{background:radial-gradient(1200px 500px at 85% -10%,light-dark(rgba(214,170,92,.10),rgba(214,170,92,.07)),transparent 60%),var(--bg);background-attachment:fixed}
+/* glass layers: top bar, ticker, menus */
+.bar{background:var(--glass);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);border-bottom:1px solid var(--glass-line)}
+@media(min-width:861px){.bar .wrap{height:62px}.nav{gap:0;mask-image:linear-gradient(90deg,#000 96%,transparent)}.nav a{padding:0 9px}.nav a[href="#/"]{display:none}}
+.logo{gap:10px;font:700 18px/1 var(--sans);letter-spacing:-.2px}
+.logo img{width:32px;height:32px;border-radius:50%;flex:none;display:block;box-shadow:0 0 0 1px var(--glass-line)}
+.logo em{background:none;color:var(--mute);font-weight:600}
+.nav a{height:var(--pill-h);display:inline-flex;align-items:center;padding:0 14px;font-weight:600}
+.nav a[aria-current=page]{background:var(--ink);color:var(--bg);box-shadow:none}
+.acts{gap:6px;align-items:center}
+.ibtn{height:var(--pill-h);padding:0 13px;border:1px solid var(--glass-line);background:var(--glass);box-shadow:none;font-weight:600}
+.ibtn svg{width:17px;height:17px}
+.ibtn:hover{border-color:var(--rule);background:var(--card)}
+.ibtn.lang{min-width:var(--pill-h);justify-content:center}
+.ibtn.lang [lang=my]{font-size:13px;line-height:1;padding-top:3px}
+#theme{width:var(--pill-h);padding:0;justify-content:center}
+.ticker{background:transparent;border-bottom:1px solid var(--glass-line)}
+.ticker b{color:var(--brand)}
+.ticker b i{background:var(--brand);animation:none}
+.tk a{color:var(--ink2);font-weight:500}
+/* type */
+.kicker{color:var(--mute);font-weight:700;letter-spacing:.09em}
+.kicker svg{color:var(--a,var(--brand))}
+.hed{letter-spacing:-.015em}
+.pill{height:22px;padding:0 9px;font:600 11.5px/1 var(--sans);letter-spacing:.01em;text-transform:none}
+.pill.hot{background:var(--accent-soft);color:var(--brand)}
+.lead .pill.hot{background:rgba(255,255,255,.18);color:#fff}
+.sec a.more{color:var(--ink);font-weight:600}
+.sec a.more:hover{color:var(--brand);text-decoration:none}
+/* surfaces: hairlines, soft shadow, no colour bars */
+.card,.mini,.stat,.metro,.mcard,.rail,.bars,.bitem,.need,.facts,.inshort,.tcard{border-color:var(--rule);box-shadow:var(--shadow)}
+.card:hover,.mini:hover,.mcard:hover{transform:translateY(-2px);box-shadow:var(--shadow2)}
+.stat::before{display:none}
+.stat b{font-weight:700}
+.rail{border-top:1px solid var(--rule)}
+.rail h3{gap:8px;justify-content:flex-start}.rail h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--a);flex:none}.rail h3 a{margin-left:auto;color:var(--mute);font-weight:600}
+.inshort{border-top:1px solid var(--rule)}
+.inshort b{color:var(--mute)}
+.why{background:var(--accent-soft);border-color:transparent}
+.why b{color:var(--brand)}
+.art .body p:first-child::first-letter{color:var(--ink)}
+.byline .who span.av{background:var(--ink);color:var(--bg)}
+.lead{box-shadow:var(--shadow2)}
+.lead::after{background:linear-gradient(180deg,rgba(10,11,14,0) 30%,rgba(10,11,14,.55) 58%,rgba(10,11,14,.9))}
+.lead .kicker{background:rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);color:#fff;height:26px;padding:0 11px}
+.lead .kicker svg{color:#fff}
+.band::after{background:linear-gradient(90deg,rgba(10,11,14,.78),rgba(10,11,14,.35))}
+.band .kicker{color:rgba(255,255,255,.8)}.band .kicker svg{color:#fff}
+.bcard{background:radial-gradient(600px 300px at 100% 0,rgba(214,170,92,.18),transparent 60%),linear-gradient(160deg,#17191e,#101115);border:1px solid rgba(255,255,255,.06)}
+.bcard::before{display:none}
+.bitem.weekly{background:linear-gradient(160deg,var(--accent-soft),var(--card) 70%)}
+.ttag{height:22px;border-radius:999px;font-weight:600;color:var(--ink2);background:color-mix(in srgb,var(--a,var(--brand)) 10%,transparent);border-color:color-mix(in srgb,var(--a,var(--brand)) 22%,transparent)}
+.lead .ttag{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.22)}
+.tier{border-radius:999px}
+.tcard::before{width:3px}
+.metro text.today{fill:var(--brand)}
+/* one pill button system */
+.chip,.morebtn,.share button,.share a,.seg button{height:var(--pill-h);border-radius:999px;font:600 13.5px var(--sans);box-shadow:none}
+.chip{padding:0 14px;background:var(--card);border:1px solid var(--rule);color:var(--ink2)}
+.chip:hover{border-color:color-mix(in srgb,var(--ink) 25%,var(--rule))}
+.chip i{width:8px;height:8px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.morebtn{height:40px;padding:0 20px;background:var(--card);border:1px solid var(--rule)}
+.morebtn:hover{border-color:var(--ink);color:var(--ink)}
+.btn{height:44px;border-radius:999px;background:var(--ink);color:var(--bg);box-shadow:none;font-weight:600}
+.btn:hover{filter:none;opacity:.9}
+.seg{background:var(--card2);padding:3px}
+.seg button{height:30px;font-size:13px}
+.dlg .done{border-radius:999px;font-weight:600}
+.dlg .alt{border-radius:999px;font-weight:600}
+.field select{border-radius:999px;padding:0 16px}
+/* glass dialogs */
+dialog{background:var(--glass);backdrop-filter:blur(28px) saturate(1.3);-webkit-backdrop-filter:blur(28px) saturate(1.3);border:1px solid var(--glass-line);border-radius:24px}
+dialog::backdrop{background:rgba(10,11,14,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){dialog,.bar{background:var(--card)}}
+/* share row */
+.share{align-items:center;gap:8px;margin:16px 0 6px}
+.share .lab{display:none}
+.share button,.share a{padding:0 14px;gap:7px;border:1px solid var(--rule);background:var(--card);color:var(--ink);text-decoration:none}
+.share button:hover,.share a:hover{border-color:color-mix(in srgb,var(--ink) 28%,var(--rule))}
+.share .main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.share .ic{width:var(--pill-h);padding:0;justify-content:center}
+.share svg{width:16px;height:16px}
+.toast{border-radius:999px;padding:10px 18px;font-weight:600}
+.sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:6px 0 14px}
+.sheet a,.sheet button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;height:84px;border-radius:18px;border:1px solid var(--glass-line);background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.04));color:var(--ink);font:600 13px var(--sans);text-decoration:none;cursor:pointer}
+.sheet a:hover,.sheet button:hover{background:var(--card)}
+.sheet svg{width:22px;height:22px}
+.sheet-url{display:flex;align-items:center;gap:8px;height:var(--pill-h);border-radius:999px;background:var(--card2);padding:0 6px 0 14px;font-size:13px;color:var(--mute);margin-bottom:12px}
+.sheet-url span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheet-url button{height:28px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:600 12.5px var(--sans);padding:0 12px;cursor:pointer}
+[lang=my] .chip,[lang=my].chip{line-height:1.4}
+footer{background:transparent;border-top:1px solid var(--rule)}
+footer a{color:var(--ink)}
+@media(max-width:860px){.bar .wrap{padding-top:10px;height:auto}.nav{padding-bottom:8px}.nav a{height:32px;padding:0 12px}}
 </style>
 </head>
 <body>
 <a class="sr" href="#view">Skip to the news</a>
 <header class="bar"><div class="wrap">
-  <a class="logo" href="#/" aria-label="Lumina AI News, front page"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset=".55" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M22 16v32h22" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="20" r="5" fill="#fff"/></svg><span>Lumina <em>AI News</em></span></a>
+  <a class="logo" href="#/" aria-label="Lumina AI News, front page"><img src="assets/brand/logo-64.png" srcset="assets/brand/logo-64.png 1x, assets/brand/logo-96.png 1.5x, assets/brand/logo-192.png 3x" width="32" height="32" alt=""><span>Lumina <em>AI News</em></span></a>
   <nav class="nav" id="nav" aria-label="Sections"></nav>
   <div class="acts">
     <button class="ibtn" id="hwbtn" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><span class="lbl" id="hwlbl">My machine</span></button>
@@ -382,6 +493,12 @@ footer a{color:var(--brand);font-weight:700}
   <div class="field"><span>System RAM</span><div class="seg" id="s-ram" role="group" aria-label="System RAM"></div></div>
   <button class="done" value="done">Done</button>
 </form></dialog>
+<dialog id="shdlg" aria-labelledby="shtitle"><form method="dialog" class="dlg">
+  <h2 id="shtitle">Share</h2>
+  <div class="sheet-url"><span id="shurl"></span><button type="button" id="shcopy">Copy</button></div>
+  <div class="sheet" id="shgrid"></div>
+  <button class="alt" value="close">Close</button>
+</form></dialog>
 <dialog id="ttdlg" aria-labelledby="tttitle"><form method="dialog" class="dlg">
   <h2 id="tttitle">Share to TikTok</h2>
   <p id="ttnote">TikTok doesn't take links from websites, so here is a picture of this story to post.</p>
@@ -401,8 +518,8 @@ const AREAS={frontier:"Frontier models",open:"Open models",omni:"Live & omni",vl
 const BLURB={frontier:"New closed models from the big labs.",open:"Models you can download, with a GPU check for each.",omni:"Models that listen, watch and talk at the same time.",vlm:"Vision-language models, robot policies and world models.",media:"Image, video, music and voice generation.",agents:"Coding agents, tools and agent research.",research:"Papers the community is talking about.",other:"Funding, chips, policy and company news."};
 const NAV=[["","Front page"],["local","Runs locally"],["models","Models"],["vlm","Vision & robotics"],["research","Research"],["agents","Agents"],["media","Media"],["other","Industry"],["briefings","Briefings"]];
 const SECTION_AREAS={models:["frontier","open","omni"]};
-const PAIR={frontier:"#1e3a8a",open:"#065f46",omni:"#7f1d1d",vlm:"#9a3412",media:"#4c1d95",agents:"#164e63",research:"#831843",other:"#1e293b"};
-const HEX={frontier:"#3b82f6",open:"#10b981",omni:"#ef4444",vlm:"#f59e0b",media:"#8b5cf6",agents:"#06b6d4",research:"#ec4899",other:"#64748b"};
+const PAIR={frontier:"#1f2a3d",open:"#1c3029",omni:"#36211f",vlm:"#3a2c18",media:"#28243a",agents:"#1b2f35",research:"#352530",other:"#22262d"};
+const HEX={frontier:"#6585b8",open:"#5a9a82",omni:"#c07a6c",vlm:"#c79a52",media:"#8c80b8",agents:"#5c9aa8",research:"#b4829b",other:"#7d8693"};
 const ORG={"meta-models":"Meta","meta-llama":"Meta",nvidia:"NVIDIA",mistralai:"Mistral AI","deepseek-ai":"DeepSeek",Qwen:"Qwen",openai:"OpenAI",google:"Google",microsoft:"Microsoft",moonshotai:"Moonshot AI",tencent:"Tencent","zai-org":"Z.ai",ibm:"IBM","ibm-granite":"IBM",apple:"Apple",allenai:"Ai2",HuggingFaceTB:"Hugging Face"};
 const PREC={fp16:"16-bit",q8:"8-bit",q4:"4-bit"};
 const VLABEL={yes:"Runs",tight:"Tight",no:"No",cloud:"Cloud only"};
@@ -505,25 +622,35 @@ const SICON={
  x:'<path d="M4 4l16 16M20 4L4 20"/>',
  in:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>',
  wa:'<path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/>',
+ more:'<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
  vb:'<path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M9 8c0 2.5 2 4.5 4.5 4.5"/>'};
 const sico=k=>`<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SICON[k]}</svg>`;
 /* opts: url, title, kind ("story" or "brief"), id (story id or briefing key) */
-function shareBar(o){
+function shareLinks(o){
   const u=encodeURIComponent(o.url),t=encodeURIComponent(o.title),ut=encodeURIComponent(o.title+" "+o.url);
-  const a=(k,href,label)=>`<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="Share on ${label}">${sico(k)}${label}</a>`;
+  return [["fb","Facebook","https://www.facebook.com/sharer/sharer.php?u="+u],
+   MOBILE&&["msg","Messenger","fb-messenger://share/?link="+u],
+   MOBILE&&["vb","Viber","viber://forward?text="+ut],
+   ["tg","Telegram","https://t.me/share/url?url="+u+"&text="+t],
+   ["wa","WhatsApp","https://wa.me/?text="+ut],
+   ["x","X","https://x.com/intent/post?text="+t+"&url="+u],
+   ["in","LinkedIn","https://www.linkedin.com/sharing/share-offsite/?url="+u]].filter(Boolean);
+}
+function shareBar(o){
+  const u=encodeURIComponent(o.url);
   const data=`data-url="${esc(o.url)}" data-title="${esc(o.title)}" data-kind="${o.kind}" data-id="${esc(o.id)}"`;
-  return `<div class="share" ${data}><span class="lab">Share</span>
-${navigator.share?`<button type="button" class="main" data-share="native">${sico("share")}Share…</button>`:""}
+  return `<div class="share" ${data}>
+<button type="button" class="main" data-share="${navigator.share?"native":"more"}">${sico("share")}Share</button>
 <button type="button" data-share="copy">${sico("link")}Copy link</button>
-${a("fb","https://www.facebook.com/sharer/sharer.php?u="+u,"Facebook")}
-${MOBILE?a("msg","fb-messenger://share/?link="+u,"Messenger"):""}
-<button type="button" data-share="tiktok">${sico("tt")}TikTok</button>
-${MOBILE?a("vb","viber://forward?text="+ut,"Viber"):""}
-${a("tg","https://t.me/share/url?url="+u+"&text="+t,"Telegram")}
-${a("wa","https://wa.me/?text="+ut,"WhatsApp")}
-${a("x","https://x.com/intent/post?text="+t+"&url="+u,"X")}
-${a("in","https://www.linkedin.com/sharing/share-offsite/?url="+u,"LinkedIn")}
+<a class="ic" href="${esc("https://www.facebook.com/sharer/sharer.php?u="+u)}" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Facebook">${sico("fb")}</a>
+<button type="button" class="ic" data-share="tiktok" aria-label="Picture for TikTok" title="TikTok">${sico("tt")}</button>
+<button type="button" class="ic" data-share="more" aria-label="More ways to share" title="More">${sico("more")}</button>
 </div>`;
+}
+function openSheet(o){
+  const dl=$("shdlg");$("shurl").textContent=o.url.replace(/^https?:\/\//,"");
+  $("shgrid").innerHTML=shareLinks(o).map(([k,l,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener">${sico(k).replace('width="16" height="16"','width="22" height="22"')}${l}</a>`).join("")+`<button type="button" data-sheet="tiktok">${sico("tt").replace('width="16" height="16"','width="22" height="22"')}TikTok</button>`;
+  dl._o=o;dl.showModal();
 }
 function toast(msg){const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
 async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}ta.remove();return ok}}
@@ -541,7 +668,7 @@ async function storyPicture(o){
   const W=1080,H=1920,cv=document.createElement("canvas");cv.width=W;cv.height=H;const c=cv.getContext("2d");
   const i=o.kind==="story"?D.items.find(x=>x.id===o.id):null,m=i&&MY(i);
   const title=o.title,points=i?(m?m.points:(i.points||[])).slice(0,3):[];
-  const bg=c.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#312e81");bg.addColorStop(.55,"#6b21a8");bg.addColorStop(1,"#9d174d");c.fillStyle=bg;c.fillRect(0,0,W,H);
+  const bg=c.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#1a1c22");bg.addColorStop(1,"#0d0e11");c.fillStyle=bg;c.fillRect(0,0,W,H);
   const src=i?(hasPic(i)?i.image.url:hasArt(i)?i.art:""):"";
   const im=await loadImg(src);
   if(im){const h=1080,s=Math.max(W/im.width,h/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,(W-dw)/2,(h-dh)/2,dw,dh)}
@@ -549,11 +676,11 @@ async function storyPicture(o){
   const my=/[\u1000-\u109f]/.test(title),fam=my?'"Noto Sans Myanmar","Myanmar Text","Padauk",sans-serif':'Fraunces,Georgia,serif',sans=my?fam:'Figtree,system-ui,sans-serif';
   try{await document.fonts.load(`700 60px ${fam}`,title)}catch(e){}
   const x=84,maxW=W-168;let y=1010;
-  c.fillStyle="#c4b5fd";c.font=`800 34px Figtree,system-ui,sans-serif`;c.fillText(o.kind==="brief"?"LUMINA AI NEWS · BRIEFING":"LUMINA AI NEWS",x,y);y+=40;
+  const logo=await loadImg("assets/brand/logo-192.png");if(logo)c.drawImage(logo,x,y-44,56,56);c.fillStyle="#e3b566";c.font=`700 32px Figtree,system-ui,sans-serif`;c.fillText(o.kind==="brief"?"LUMINA AI NEWS · BRIEFING":"LUMINA AI NEWS",x+(logo?74:0),y);y+=40;
   c.fillStyle="#fff";const ts=my?60:72;c.font=`700 ${ts}px ${fam}`;
   for(const l of wrapLines(c,title,maxW,4)){y+=ts*(my?1.55:1.18);c.fillText(l,x,y)}
   y+=34;c.font=`500 ${my?36:40}px ${sans}`;c.fillStyle="#e5e7eb";
-  for(const p of points){const ls=wrapLines(c,p,maxW-44,3);if(y+ls.length*60>1760)break;c.fillStyle="#a78bfa";c.fillRect(x,y+30,14,14);c.fillStyle="#e5e7eb";for(const l of ls){y+=my?62:54;c.fillText(l,x+44,y)}y+=22}
+  for(const p of points){const ls=wrapLines(c,p,maxW-44,3);if(y+ls.length*60>1760)break;c.fillStyle="#e3b566";c.beginPath();c.arc(x+7,y+37,7,0,7);c.fill();c.fillStyle="#e5e7eb";for(const l of ls){y+=my?62:54;c.fillText(l,x+44,y)}y+=22}
   c.fillStyle="rgba(255,255,255,.75)";c.font=`600 32px Figtree,system-ui,sans-serif`;c.fillText(SITE.replace(/^https?:\/\//,"").replace(/\/$/,""),x,1840);
   return await new Promise(res=>{try{cv.toBlob(b=>res(b),"image/jpeg",.9)}catch(e){res(null)}});
 }
@@ -577,7 +704,10 @@ document.addEventListener("click",async e=>{
   if(b.dataset.share==="copy"){toast(await copyText(o.url)?"Link copied":"Couldn't copy. Long-press the address instead.")}
   else if(b.dataset.share==="native"){try{await navigator.share({title:o.title,text:o.title,url:o.url})}catch(err){}}
   else if(b.dataset.share==="tiktok")openTikTok(o);
+  else if(b.dataset.share==="more")openSheet(o);
 });
+$("shcopy").addEventListener("click",async()=>{const o=$("shdlg")._o;if(o)toast(await copyText(o.url)?"Link copied":"Couldn't copy. Long-press the address instead.")});
+$("shgrid").addEventListener("click",e=>{const t=e.target.closest("[data-sheet=tiktok]"),a=e.target.closest("a");const dl=$("shdlg");if(t){dl.close();openTikTok(dl._o)}else if(a)dl.close()});
 
 const aVar=i=>`--a:var(--${HEX[i.area]?i.area:"other"})`;
 const kick=i=>`<span class="kicker">${icon(i.area,13)}${esc(AREAS[i.area]||"News")}</span>`;
