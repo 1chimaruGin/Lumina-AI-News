@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:32+09:00",
+ "updated": "2026-12-30T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -697,40 +697,40 @@
    "date": "2026-12-30",
    "period": "Dec 30",
    "by": "claude",
-   "lead": "An attacker copied code from two Gemini 4 models, Google says.",
-   "point": "An attacker copied code from two Gemini 4 models, Google says.",
+   "lead": "Google says a hacker copied code from two of its Gemini 4 models.",
+   "point": "Google says a hacker copied code from two of its Gemini 4 models.",
    "blocks": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
      "area": "frontier",
      "head": "Hacker copied code from two Gemini 4 models",
-     "text": "Google saw no access to customer, user or training data. Reports say it hasn't said whether model weights were taken."
+     "text": "Google says the attacker entered a separate cloud test system and saw no access to user data. Reports say it hasn't said whether model weights were taken."
     },
     {
      "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
      "area": "other",
-     "head": "Claude's hidden device check hit some personal users",
-     "text": "Anthropic says the fraud test reached under 10% of personal users and collected device data, not chats. It is deleting that data unless law requires keeping it."
+     "head": "Anthropic's hidden device check hit some Claude users",
+     "text": "The fraud test collected machine IDs and hardware details, but not chats. Anthropic apologized and is deleting the data unless the law requires keeping it."
     },
     {
      "id": "curated:gamma-zero",
      "area": "vlm",
-     "head": "Gamma-Zero helps humanoid robots do home tasks",
-     "text": "It imagines the next video, then plans whole-body movement. On a real Unitree G1 it finished 30 of 40 tasks, but it struggles in unseen scenes.",
+     "head": "Gamma-Zero plans whole-body moves for humanoid robots",
+     "text": "On a real Unitree G1 it finished 30 of 40 home tasks, against 21 for the best tested rival. It still struggles in unseen scenes.",
      "viz": {
       "kind": "compare",
-      "title": "Home tasks finished on a real robot",
-      "unit": "of 40 tasks",
+      "title": "Home tasks finished out of 40",
+      "unit": "tasks",
       "rows": [
        {
         "label": "Gamma-Zero",
         "value": 30,
-        "note": "Real Unitree G1"
+        "note": "on a real Unitree G1"
        },
        {
         "label": "Best tested rival",
         "value": 21,
-        "note": "Same home tasks"
+        "note": "tested by the same authors"
        }
       ]
      }
@@ -739,23 +739,23 @@
      "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
      "area": "vlm",
      "head": "Waymo gets Pennsylvania's first driverless approval",
-     "text": "It covers 75 cars in parts of the Philadelphia and Pittsburgh areas, but not freeways. There is no public launch date."
+     "text": "It can run 75 cars without safety drivers in parts of Philadelphia and Pittsburgh, but not on freeways. There is no public launch date."
+    },
+    {
+     "id": "curated:minicpm-o-5-5-open-weights",
+     "area": "omni",
+     "head": "MiniCPM-o 5.5 weights are out",
+     "text": "The model watches, listens, talks and uses tools at once. Outside coverage says it finished only 35% of live tool tasks on the first try."
     },
     {
      "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
      "area": "other",
-     "head": "OpenAI reportedly plans to sell its AI chips",
-     "text": "The Financial Times says OpenAI wants to sell the chip it designed with Broadcom. It runs models rather than training them, and no sales plan is announced."
-    },
-    {
-     "id": "curated:sori",
-     "area": "vlm",
-     "head": "SORI lets robot models hear sound and direction",
-     "text": "The open weights add hearing to three robot models. The training data is open too, but the model card gives no robot success rates."
+     "head": "OpenAI reportedly plans to sell its AI chip",
+     "text": "The Financial Times says it wants to sell the chip it designed with Broadcom to other companies. OpenAI hasn't announced a sales plan."
     }
    ],
-   "trend": "Security and privacy led the day, with trouble at Google and Anthropic. Robot models are also gaining new senses, such as hearing and touch.",
-   "focus": "Gamma-Zero is the one to study: it has real-robot results, though its released weights are for two simulators. CodeWM-RL is also worth a look, as it writes world models as Python programs.",
+   "trend": "Security and privacy lapses hit big AI labs. Meanwhile, open models are gaining more senses, but many results come only from their makers' own tests.",
+   "focus": "Gamma-Zero imagines video before it plans movement, and was tested on a real robot. SORI adds directional hearing to pi-0.5, SmolVLA and GR00T N1.7, but gives no robot success rates.",
    "refs": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
@@ -782,62 +782,62 @@
      "src": "The Philadelphia Inquirer"
     },
     {
+     "id": "curated:minicpm-o-5-5-open-weights",
+     "title": "MiniCPM-o 5.5 open weights",
+     "url": "",
+     "src": "Hugging Face model card and i10x.ai"
+    },
+    {
      "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
      "title": "OpenAI reportedly plans to sell its own AI chips",
      "url": "",
      "src": "AI Brief and BlockBeats, on a Financial Times report"
-    },
-    {
-     "id": "curated:sori",
-     "title": "SORI",
-     "url": "",
-     "src": "SORI model and dataset cards on Hugging Face"
     }
    ],
    "my": {
-    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ဆိုသည်။",
-    "trend": "Google နှင့် Anthropic တို့ ပြဿနာကြုံရပြီး လုံခြုံရေးနှင့် ကိုယ်ရေးအချက်အလက်ကိစ္စများက ယနေ့သတင်းများတွင် ရှေ့ဆုံးမှ ပါဝင်ခဲ့သည်။ Robot model များသည်လည်း အကြားအာရုံနှင့် အထိအတွေ့ကဲ့သို့သော အာရုံခံစွမ်းရည်သစ်များ ရရှိလာနေသည်။",
-    "focus": "Gamma-Zero သည် လေ့လာသင့်သည့်အရာ ဖြစ်သည်။ ၎င်းတွင် robot အစစ်ဖြင့် ရသော ရလဒ်များ ရှိသော်လည်း ထုတ်ပြန်ထားသည့် weights များမှာ simulator နှစ်ခုအတွက် ဖြစ်သည်။ CodeWM-RL သည် world model များကို Python program များအဖြစ် ရေးသားသဖြင့် ၎င်းကိုလည်း ကြည့်ရှုသင့်သည်။",
-    "src": "8198d5ebe05b",
+    "lead": "hacker တစ်ဦးသည် ၎င်း၏ Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ပြောသည်။",
+    "trend": "လုံခြုံရေးနှင့် privacy ဆိုင်ရာ ချို့ယွင်းမှုများသည် AI lab ကြီးများကို ထိခိုက်နေသည်။ တစ်ချိန်တည်းမှာပင် open model များသည် အာရုံခံနိုင်စွမ်း ပိုမိုရရှိလာသော်လည်း ရလဒ်များစွာမှာ ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများမှသာ ဖြစ်သည်။",
+    "focus": "Gamma-Zero သည် လှုပ်ရှားမှုကို မစီစဉ်မီ video ကို စိတ်ကူးပုံဖော်ပြီး robot အစစ်ပေါ်တွင် စမ်းသပ်ခဲ့သည်။ SORI သည် pi-0.5၊ SmolVLA နှင့် GR00T N1.7 တို့တွင် အသံလာရာအရပ်ကို ခွဲခြားကြားနိုင်စွမ်း ထည့်ပေးသော်လည်း robot အောင်မြင်မှုနှုန်းများကို မဖော်ပြထားပါ။",
+    "src": "9d6ba203030f",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Hacker က Gemini 4 model နှစ်ခုမှ code များ ကူးယူခဲ့",
-      "text": "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် training data များကို ဝင်ရောက်ကြည့်ရှုခဲ့ခြင်း မတွေ့ရဟု Google က ဆိုသည်။ Model weights များ အယူခံရခြင်း ရှိမရှိကို Google က မပြောသေးကြောင်း သတင်းများအရ သိရသည်။"
+      "head": "hacker က Gemini 4 model နှစ်ခုမှ code ကို ကူးယူခဲ့",
+      "text": "တိုက်ခိုက်သူသည် သီးခြား cloud စမ်းသပ်စနစ်တစ်ခုသို့ ဝင်ရောက်ခဲ့ပြီး user data ကို ဝင်ကြည့်ထားသည့် လက္ခဏာ မတွေ့ရကြောင်း Google က ပြောသည်။ model weights များ ပါသွားခြင်း ရှိ၊ မရှိကို Google က မပြောသေးကြောင်း သတင်းများတွင် ဖော်ပြသည်။"
      },
      {
-      "head": "Claude ၏ ဝှက်ထားသော device စစ်ဆေးမှု ကိုယ်ပိုင်အသုံးပြုသူအချို့ကို ထိခိုက်",
-      "text": "လိမ်လည်မှုဆိုင်ရာ စမ်းသပ်ချက်သည် ကိုယ်ပိုင်အသုံးပြုသူ 10% အောက်ထံ ရောက်ရှိခဲ့ပြီး chat များကို မဟုတ်ဘဲ device data ကို စုဆောင်းခဲ့ကြောင်း Anthropic က ဆိုသည်။ ဥပဒေအရ သိမ်းထားရန် မလိုအပ်ပါက ထို data ကို ဖျက်ပစ်မည် ဖြစ်သည်။"
+      "head": "Anthropic ၏ လျှို့ဝှက် device စစ်ဆေးမှုက Claude user အချို့ကို ထိခိုက်ခဲ့",
+      "text": "လိမ်လည်မှုစစ်ဆေးရေး စမ်းသပ်ချက်သည် machine ID များနှင့် hardware အချက်အလက်များကို စုဆောင်းခဲ့သော်လည်း chat များကို မစုဆောင်းခဲ့ပါ။ Anthropic က တောင်းပန်ခဲ့ပြီး ဥပဒေအရ ထိန်းသိမ်းရန် မလိုအပ်ပါက ထို data ကို ဖျက်ပစ်လျက်ရှိသည်။"
      },
      {
-      "head": "Gamma-Zero က humanoid robot များကို အိမ်မှုကိစ္စ လုပ်ရာတွင် ကူညီ",
-      "text": "၎င်းသည် နောက်လာမည့် video ကို စိတ်ကူးပုံဖော်ပြီးနောက် ခန္ဓာကိုယ်တစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်သည်။ Unitree G1 အစစ်တွင် လုပ်ငန်း 40 ခုအနက် 30 ကို ပြီးမြောက်ခဲ့သော်လည်း မမြင်ဖူးသော နေရာများတွင် အခက်တွေ့သည်။",
+      "head": "Gamma-Zero က humanoid robot များအတွက် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်ပေး",
+      "text": "Unitree G1 အစစ်ပေါ်တွင် ၎င်းသည် အိမ်မှုကိစ္စ 40 အနက် 30 ကို ပြီးမြောက်ခဲ့ပြီး စမ်းသပ်ခဲ့သော အကောင်းဆုံးပြိုင်ဘက်မှာ 21 ခု ပြီးမြောက်ခဲ့သည်။ မမြင်ဖူးသော ပတ်ဝန်းကျင်များတွင်မူ အခက်အခဲ ရှိနေဆဲဖြစ်သည်။",
       "viz": {
-       "title": "Robot အစစ်တွင် ပြီးမြောက်ခဲ့သော အိမ်မှုလုပ်ငန်းများ",
-       "unit": "လုပ်ငန်း 40 ခုအနက်",
+       "title": "အိမ်မှုကိစ္စ 40 အနက် ပြီးမြောက်မှု",
+       "unit": "ခု",
        "rows": [
         {
          "label": "Gamma-Zero",
-         "note": "Unitree G1 အစစ်"
+         "note": "Unitree G1 အစစ်ပေါ်တွင်"
         },
         {
-         "label": "စမ်းသပ်ထားသော အကောင်းဆုံး ပြိုင်ဘက်",
-         "note": "တူညီသော အိမ်မှုလုပ်ငန်းများ"
+         "label": "စမ်းသပ်ခဲ့သော အကောင်းဆုံးပြိုင်ဘက်",
+         "note": "တူညီသော စာရေးသူများက စမ်းသပ်ထားသည်"
         }
        ]
       }
      },
      {
       "head": "Waymo က Pennsylvania ၏ ပထမဆုံး ယာဉ်မောင်းမဲ့ ခွင့်ပြုချက် ရရှိ",
-      "text": "ခွင့်ပြုချက်တွင် Philadelphia နှင့် Pittsburgh ဒေသများ၏ အချို့နေရာများရှိ ကား 75 စီး ပါဝင်သော်လည်း အမြန်လမ်းများ မပါဝင်ပါ။ အများပြည်သူအတွက် စတင်မည့်ရက် မသတ်မှတ်ရသေးပါ။"
+      "text": "၎င်းသည် Philadelphia နှင့် Pittsburgh ၏ အချို့နေရာများတွင် safety driver မပါဘဲ ကား 75 စီး ပြေးဆွဲနိုင်သော်လည်း freeway များပေါ်တွင် ပြေးဆွဲခွင့် မရှိပါ။ အများပြည်သူအတွက် စတင်မည့်ရက်ကို မသတ်မှတ်ရသေးပါ။"
      },
      {
-      "head": "OpenAI က ၎င်း၏ AI chip များ ရောင်းချရန် စီစဉ်နေဟု သတင်းထွက်",
-      "text": "OpenAI သည် Broadcom နှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့သော chip ကို ရောင်းချလိုကြောင်း Financial Times က ဆိုသည်။ ထို chip သည် model များကို train လုပ်ရန် မဟုတ်ဘဲ run ရန် ဖြစ်ပြီး ရောင်းချမည့် အစီအစဉ်ကို မကြေညာသေးပါ။"
+      "head": "MiniCPM-o 5.5 weights ထွက်ရှိ",
+      "text": "ဤ model သည် ကြည့်ခြင်း၊ နားထောင်ခြင်း၊ စကားပြောခြင်းနှင့် tool အသုံးပြုခြင်းတို့ကို တစ်ပြိုင်နက် လုပ်ဆောင်သည်။ live tool လုပ်ငန်းများ၏ 35% ကိုသာ ပထမအကြိမ်တွင် ပြီးမြောက်ခဲ့ကြောင်း ပြင်ပသတင်းဖော်ပြချက်များက ဆိုသည်။"
      },
      {
-      "head": "SORI က robot model များကို အသံနှင့် အသံလာရာအရပ် ကြားနိုင်စေ",
-      "text": "Open weights များသည် robot model သုံးခုတွင် အကြားအာရုံကို ထည့်ပေးသည်။ Training data ကိုလည်း ဖွင့်ပေးထားသော်လည်း model card တွင် robot အောင်မြင်မှုနှုန်းများ ဖော်ပြထားခြင်း မရှိပါ။"
+      "head": "OpenAI က ၎င်း၏ AI chip ကို ရောင်းချရန် စီစဉ်နေဟု သတင်းထွက်",
+      "text": "OpenAI သည် Broadcom နှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့သော chip ကို အခြားကုမ္ပဏီများသို့ ရောင်းချလိုကြောင်း Financial Times က ဆိုသည်။ OpenAI က ရောင်းချရေးအစီအစဉ်ကို မကြေညာသေးပါ။"
      }
     ]
    }
@@ -2255,61 +2255,6 @@
  ],
  "items": [
   {
-   "id": "curated:minicpm-o-5-5-open-weights",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "MiniCPM-o 5.5 open weights",
-   "org": "ModelBest (OpenBMB)",
-   "src": "Hugging Face model card and i10x.ai",
-   "area": "omni",
-   "what": "The weights are now out for this model that watches, listens, talks and uses tools at the same time. In the maker's own tests it edges past Gemini 4 Live on one voice test, but outside coverage says it finished only 35% of live tool tasks on the first try. The model card lists English and Chinese only.",
-   "size": "35B MoE, about 3B active",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "About 23 GB at 4-bit with the voice and vision parts, so some must sit in system RAM and live talk may lag.",
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
-   "id": "curated:sleight-2b",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "Sleight-2B",
-   "org": "xyrod6",
-   "src": "Hugging Face model card",
-   "area": "agents",
-   "what": "A tiny open model that reads the screen on Mac or Windows and picks the next click or key press. It's fast, but it finished only 9 of 63 whole tasks alone in the maker's own test, so it's meant to work beside a bigger model.",
-   "size": "2B, 1.3 GB at 4-bit",
-   "pc": "yes",
-   "pcnote": "About 1.3 GB at 4-bit, plus 0.7 GB to read screenshots.",
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
-   "id": "curated:us-house-sets-a-hearing-with-five-ai-company-heads",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "US House sets a hearing with five AI company heads",
-   "org": "US House Energy and Commerce Committee",
-   "src": "House Energy and Commerce Democrats press release",
-   "area": "other",
-   "what": "The hearing is set for February 9 and lists the heads of Anthropic, Google, Meta, OpenAI and SpaceX as witnesses. The announcement doesn't say whether they have agreed to come.",
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
-   "id": "curated:moore-threads-shows-new-ai-chips",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "Moore Threads shows new AI chips",
-   "org": "Moore Threads",
-   "src": "TechNode and ultrathink.ai, on the company's filing",
-   "area": "other",
-   "what": "The Chinese chip maker showed the MTT S6000 for training, the T1000 for running models, and a design for linking 100,000 chips. It says a new server trains large models about five times faster than its last one, but the chips have no sales yet and no outside tests.",
-   "seen": "2026-12-30",
-   "by": "curated"
-  },
-  {
    "id": "curated:sori",
    "kind": "post",
    "date": "2026-12-30",
@@ -2351,6 +2296,47 @@
    }
   },
   {
+   "id": "curated:sleight-2b",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Sleight-2B",
+   "org": "xyrod6",
+   "src": "Hugging Face model card",
+   "area": "agents",
+   "what": "A tiny open model that reads the screen on Mac or Windows and picks the next click or key press. It's fast, but it finished only 9 of 63 whole tasks alone in the maker's own test, so it's meant to work beside a bigger model.",
+   "points": [
+    "Sleight-2B from xyrod6 is an open model that reads the screen and picks the next click or key press.",
+    "It works on Mac or Windows and takes up 1.3 GB at 4-bit.",
+    "It is fast, but finished only 9 of 63 whole tasks alone in the maker's own test.",
+    "It is meant to work beside a bigger model."
+   ],
+   "types": [
+    "vla"
+   ],
+   "size": "2B, 1.3 GB at 4-bit",
+   "pc": "yes",
+   "pcnote": "About 1.3 GB at 4-bit, plus 0.7 GB to read screenshots.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/e85432a57bf454.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Sleight-2B",
+    "points": [
+     "xyrod6 ၏ Sleight-2B သည် မျက်နှာပြင်ကို ဖတ်ပြီး နောက်ထပ် နှိပ်ရမည့် click သို့မဟုတ် key ကို ရွေးချယ်ပေးသော open model ဖြစ်သည်။",
+     "၎င်းသည် Mac သို့မဟုတ် Windows တွင် အလုပ်လုပ်ပြီး 4-bit ဖြင့် 1.3 GB နေရာယူသည်။",
+     "၎င်းသည် မြန်ဆန်သော်လည်း ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် လုပ်ငန်းအပြည့်အစုံ 63 ခုအနက် 9 ခုကိုသာ တစ်ဦးတည်း ပြီးမြောက်ခဲ့သည်။",
+     "၎င်းကို ပိုကြီးသော model တစ်ခုနှင့် တွဲဖက်အလုပ်လုပ်ရန် ရည်ရွယ်ထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
    "id": "curated:motac-vla",
    "kind": "post",
    "date": "2026-12-30",
@@ -2382,6 +2368,48 @@
      "ယင်း model များသည် ရိုဘော့၏ လက်ချောင်းထိပ်များက ခံစားသိရှိသည့်အရာကို ၎င်း၏ လက်တံ လှုပ်ရှားပုံနှင့် ချိတ်ဆက်ပေးပါသည်။",
      "ဖန်တီးသူက ထိတွေ့မှုဆိုင်ရာ လုပ်ငန်းငါးခုတွင် ပျမ်းမျှ 95% ခန့် အောင်မြင်ကြောင်း ဖော်ပြထားပြီး simulator တွင်သာ စမ်းသပ်ထားခြင်း ဖြစ်ပါသည်။",
      "လုပ်ငန်းတစ်ခုစီ၏ အကောင်းဆုံး checkpoint ကို ရွေးချယ်ရာတွင် စမ်းသပ်ရလဒ်များကို အသုံးပြုထားသောကြောင့် ရမှတ်သည် လိုသည်ထက် မြင့်နေနိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "curated:minicpm-o-5-5-open-weights",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "MiniCPM-o 5.5 open weights",
+   "org": "ModelBest (OpenBMB)",
+   "src": "Hugging Face model card and i10x.ai",
+   "area": "omni",
+   "what": "The weights are now out for this model that watches, listens, talks and uses tools at the same time. In the maker's own tests it edges past Gemini 4 Live on one voice test, but outside coverage says it finished only 35% of live tool tasks on the first try. The model card lists English and Chinese only.",
+   "points": [
+    "ModelBest (OpenBMB) has released the weights for MiniCPM-o 5.5, which watches, listens, talks and uses tools at once.",
+    "It is a 35B mixture-of-experts model with about 3B active.",
+    "The maker's own tests put it slightly ahead of Gemini 4 Live on one voice test.",
+    "Outside coverage says it finished only 35% of live tool tasks first try; only English and Chinese are listed."
+   ],
+   "types": [
+    "omni"
+   ],
+   "size": "35B MoE, about 3B active",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "About 23 GB at 4-bit with the voice and vision parts, so some must sit in system RAM and live talk may lag.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/01473fd74ac034.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MiniCPM-o 5.5 open weights",
+    "points": [
+     "ModelBest (OpenBMB) သည် ကြည့်ခြင်း၊ နားထောင်ခြင်း၊ စကားပြောခြင်းနှင့် tool များ အသုံးပြုခြင်းတို့ကို တစ်ပြိုင်နက် လုပ်ဆောင်နိုင်သည့် MiniCPM-o 5.5 ၏ weights များကို ထုတ်ပြန်ခဲ့သည်။",
+     "၎င်းသည် 35B ရှိသော mixture-of-experts model ဖြစ်ပြီး 3B ခန့်သာ active ဖြစ်သည်။",
+     "ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ အသံစမ်းသပ်မှုတစ်ခုတွင် Gemini 4 Live ထက် အနည်းငယ် သာလွန်သည်။",
+     "ပြင်ပသတင်းဖော်ပြချက်များအရ ၎င်းသည် live tool လုပ်ငန်းများ၏ 35% ကိုသာ ပထမအကြိမ်တွင် ပြီးမြောက်ခဲ့ပြီး ဘာသာစကားအနေဖြင့် အင်္ဂလိပ်နှင့် တရုတ်ကိုသာ ဖော်ပြထားသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -3113,6 +3141,113 @@
    }
   },
   {
+   "id": "feed:28138e414106",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Proposed AI-assisted proof of part of the Langlands program",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "research",
+   "what": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code.",
+   "body": "An anonymous author has posted a proposed proof of part of the Langlands program on GitHub. The program is described as a \"grand unified theory of mathematics\". The work was done with help from AI.\n\nThe posting spans 18 million lines of code and nearly 100 gigabytes of data. The Decoder's headline says only that someone \"may have\" proved it.\n\nSome suspect that Anthropic mathematician Levent Alpöge is behind it, but the author is anonymous. The story is of interest to people following AI in mathematics.",
+   "why": "If the proof holds up, it would be a notable example of AI helping with very large, difficult mathematical work.",
+   "points": [
+    "An anonymous author posted a proposed AI-assisted proof on GitHub.",
+    "It addresses part of the Langlands program.",
+    "The posting has 18 million lines of code and nearly 100 gigabytes of data.",
+    "Some suspect an Anthropic mathematician wrote it, but the author remains anonymous."
+   ],
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/e5185f1e1c7bc4.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Langlands program ၏ အစိတ်အပိုင်းတစ်ခုအတွက် AI အကူအညီဖြင့် ရေးသားထားသော သက်သေပြချက် အဆိုပြု",
+    "points": [
+     "အမည်မဖော်လိုသူ စာရေးသူတစ်ဦးသည် AI အကူအညီဖြင့် ရေးသားထားသည့် အဆိုပြု သက်သေပြချက်တစ်ခုကို GitHub တွင် တင်ခဲ့သည်။",
+     "၎င်းသည် Langlands program ၏ အစိတ်အပိုင်းတစ်ခုကို ကိုင်တွယ်ဖြေရှင်းထားသည်။",
+     "တင်ထားသည့်အရာတွင် code လိုင်းပေါင်း 18 million နှင့် 100 gigabytes နီးပါးရှိသော ဒေတာများ ပါဝင်သည်။",
+     "Anthropic မှ သင်္ချာပညာရှင်တစ်ဦး ရေးသားခြင်းဖြစ်သည်ဟု အချို့က သံသယရှိကြသော်လည်း စာရေးသူမှာ အမည်မသိဘဲ ရှိနေဆဲ ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "curated:us-house-sets-a-hearing-with-five-ai-company-heads",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "US House sets a hearing with five AI company heads",
+   "org": "US House Energy and Commerce Committee",
+   "src": "House Energy and Commerce Democrats press release",
+   "area": "other",
+   "what": "The hearing is set for February 9 and lists the heads of Anthropic, Google, Meta, OpenAI and SpaceX as witnesses. The announcement doesn't say whether they have agreed to come.",
+   "points": [
+    "The US House Energy and Commerce Committee has set a hearing with five AI company heads for February 9.",
+    "The listed witnesses are the heads of Anthropic, Google, Meta, OpenAI and SpaceX.",
+    "The announcement does not say whether they have agreed to come."
+   ],
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/e4570a0c7fb2b6.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "US House က AI ကုမ္ပဏီအကြီးအကဲ 5 ဦးနှင့် ကြားနာပွဲ ကျင်းပရန် သတ်မှတ်",
+    "points": [
+     "US House Energy and Commerce Committee သည် AI ကုမ္ပဏီအကြီးအကဲ 5 ဦးနှင့် ကြားနာပွဲကို ဖေဖော်ဝါရီလ 9 ရက်တွင် ကျင်းပရန် သတ်မှတ်ခဲ့သည်။",
+     "စာရင်းတွင် ဖော်ပြထားသော သက်သေများမှာ Anthropic၊ Google၊ Meta၊ OpenAI နှင့် SpaceX တို့၏ အကြီးအကဲများ ဖြစ်ကြသည်။",
+     "ယင်းကြေညာချက်တွင် ၎င်းတို့ တက်ရောက်ရန် သဘောတူ၊ မတူကို ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "curated:moore-threads-shows-new-ai-chips",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Moore Threads shows new AI chips",
+   "org": "Moore Threads",
+   "src": "TechNode and ultrathink.ai, on the company's filing",
+   "area": "other",
+   "what": "The Chinese chip maker showed the MTT S6000 for training, the T1000 for running models, and a design for linking 100,000 chips. It says a new server trains large models about five times faster than its last one, but the chips have no sales yet and no outside tests.",
+   "points": [
+    "Chinese chip maker Moore Threads showed the MTT S6000 for training and the T1000 for running models.",
+    "It also showed a design for linking 100,000 chips.",
+    "The company says a new server trains large models about five times faster than its last one.",
+    "The chips have no sales yet and no outside tests."
+   ],
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/27b9ef8101ab3e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Moore Threads က AI chip အသစ်များ ပြသ",
+    "points": [
+     "တရုတ် chip ထုတ်လုပ်သူ Moore Threads သည် training အတွက် MTT S6000 နှင့် model များ run ရန်အတွက် T1000 တို့ကို ပြသခဲ့သည်။",
+     "ထို့ပြင် chip 100,000 ကို ချိတ်ဆက်ရန် ဒီဇိုင်းတစ်ခုကိုလည်း ပြသခဲ့သည်။",
+     "server အသစ်သည် ယခင် server ထက် model ကြီးများကို 5 ဆခန့် ပိုမြန်စွာ train နိုင်ကြောင်း ကုမ္ပဏီက ဆိုသည်။",
+     "အဆိုပါ chip များကို ရောင်းချရသေးခြင်း မရှိသကဲ့သို့ ပြင်ပစမ်းသပ်မှုများလည်း မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
    "id": "curated:omnivia",
    "kind": "post",
    "date": "2026-12-29",
@@ -3708,6 +3843,42 @@
      "Google သည် ၎င်း၏ 2026 ခုနှစ် ဒီဇင်ဘာလ AI update များကို စုစည်းဖော်ပြခဲ့သည်။",
      "မည်သည့် product များ ပါဝင်သည်ကို ဤအချက်အလက်စာသားတွင် ဖော်ပြထားခြင်း မရှိပါ။",
      "၎င်းသည် Google ၏ AI ထုတ်ပြန်မှုများကို စောင့်ကြည့်နေသော စာဖတ်သူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "feed:9228559bb965",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "XPeng founder and CEO Xiaopeng He expects the company's humanoid robot business to earn more profit than its car business within three to four years.",
+   "body": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects humanoid robots to become more profitable for the company than cars. He gave a time frame of three to four years.\n\nThe statement is a forecast, not a reported result. It is of interest to people following the robotics business.",
+   "why": "It signals that a carmaker sees humanoid robots as a main future business, which may matter to people building robotics software.",
+   "points": [
+    "XPeng's CEO shared a profit forecast for humanoid robots with TechCrunch.",
+    "He expects robots to out-earn the car business within three to four years.",
+    "The news is relevant to people following or working in robotics."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/e4b1fc844873d1.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "လူသားပုံစံ robot များသည် ကုမ္ပဏီ၏ ကားများထက် အမြတ်ပိုရလာနိုင်ကြောင်း XPeng CEO ပြောကြား",
+    "points": [
+     "XPeng ၏ CEO သည် လူသားပုံစံ robot များဆိုင်ရာ အမြတ်ငွေ ခန့်မှန်းချက်ကို TechCrunch သို့ မျှဝေခဲ့သည်။",
+     "သုံးနှစ်မှ လေးနှစ်အတွင်း robot များသည် ကားလုပ်ငန်းထက် ဝင်ငွေပိုရှာနိုင်လိမ့်မည်ဟု ၎င်းက မျှော်လင့်ထားသည်။",
+     "ဤသတင်းသည် robotics နယ်ပယ်ကို စောင့်ကြည့်နေသူ သို့မဟုတ် ယင်းနယ်ပယ်တွင် လုပ်ကိုင်နေသူများနှင့် သက်ဆိုင်ပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -17847,213 +18018,6 @@
      "လက်တစ်ဖက်လျှင် 300 kg ခန့် မနိုင်သည်။",
      "သင်္ဘောတည်ဆောက်ရေး၊ သံမဏိ၊ ဆောက်လုပ်ရေးနှင့် နျူကလီးယားလုပ်ငန်းများအတွက် ရည်ရွယ်ထားသည်။",
      "ဘီးတပ်၊ ချိန်းကြိုးဘီးတပ် (tracked) နှင့် ခြေလေးချောင်း ဗားရှင်းများကို 2027 ခုနှစ် နှစ်လယ်တွင် ထုတ်ရန် စီစဉ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:china-weighs-rare-earth-curbs-over-chip-bills",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "China weighs rare-earth curbs over chip bills",
-   "org": "China",
-   "src": "Reuters via AI Weekly",
-   "area": "other",
-   "what": "Reuters reports Beijing is weighing wide rare-earth export limits, possibly a full ban, in answer to the US AI chip export bills.",
-   "points": [
-    "Reuters reports that Beijing is weighing wide limits on rare-earth exports.",
-    "The limits could go as far as a full ban.",
-    "The move would answer the US AI chip export bills."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/f4d7dc5a22d5a5.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Chip ဥပဒေကြမ်းများကြောင့် တရုတ်က rare-earth ကန့်သတ်ရန် ချိန်ဆနေ",
-    "points": [
-     "ဘေဂျင်းသည် rare-earth တင်ပို့မှုအပေါ် ကျယ်ကျယ်ပြန့်ပြန့် ကန့်သတ်ရန် ချိန်ဆနေကြောင်း Reuters က ဖော်ပြသည်။",
-     "ကန့်သတ်ချက်များသည် လုံးဝပိတ်ပင်သည်အထိ ဖြစ်သွားနိုင်သည်။",
-     "ဤလုပ်ရပ်သည် အမေရိကန်၏ AI chip တင်ပို့မှုဆိုင်ရာ ဥပဒေကြမ်းများကို တုံ့ပြန်ခြင်းဖြစ်လိမ့်မည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:openai-publishes-a-redacted-safety-case",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "OpenAI publishes a redacted safety case",
-   "org": "OpenAI",
-   "src": "AI Daily Digest on DEV Community",
-   "area": "other",
-   "what": "OpenAI explained the safety case each risky research run now needs, and shared a redacted one for a frontier training run of an unreleased model.",
-   "points": [
-    "OpenAI explained the safety case that each risky research run now needs.",
-    "It also shared a redacted example, meaning some details were removed.",
-    "The example covers a frontier training run of a model that has not been released."
-   ],
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/3e736538121f69.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "OpenAI က အချို့အချက်များ ဖျက်ထားသော safety case ကို ထုတ်ပြန်",
-    "points": [
-     "အန္တရာယ်ရှိနိုင်သော သုတေသန run တစ်ခုချင်းစီအတွက် ယခု လိုအပ်လာသည့် safety case (ဘေးကင်းကြောင်း အကြောင်းပြချက်မှတ်တမ်း) ကို OpenAI က ရှင်းပြခဲ့သည်။",
-     "အသေးစိတ်အချက်အချို့ကို ဖယ်ရှားထားသည့် နမူနာတစ်ခုကိုလည်း မျှဝေခဲ့သည်။",
-     "ထိုနမူနာသည် မထုတ်ပြန်ရသေးသော model တစ်ခု၏ frontier training run နှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:real-time-guard-for-ai-agents",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Real-time guard for AI agents",
-   "org": "Google DeepMind",
-   "src": "AI Daily Digest on DEV Community",
-   "area": "agents",
-   "what": "A security checker that watches coding agents and blocks risky actions before they run, using rules, live safety checks and a model as judge. It starts in Antigravity's Auto mode and Gemini app code runs.",
-   "points": [
-    "Google DeepMind has a security checker that watches coding agents and blocks risky actions before they run.",
-    "It combines rules, live safety checks and a model acting as judge.",
-    "It starts in Antigravity's Auto mode and in Gemini app code runs."
-   ],
-   "seen": "2026-12-23",
-   "by": "curated",
-   "art": "art/1ad906e8f9293e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "AI agent များအတွက် real-time အစောင့်",
-    "points": [
-     "Google DeepMind တွင် coding agent များကို စောင့်ကြည့်ပြီး အန္တရာယ်ရှိသော လုပ်ဆောင်ချက်များကို မလုပ်ဆောင်မီ တားဆီးပေးသည့် လုံခြုံရေးစစ်ဆေးစနစ် ရှိသည်။",
-     "ဤစနစ်သည် စည်းမျဉ်းများ၊ တိုက်ရိုက်ဘေးကင်းရေးစစ်ဆေးမှုများနှင့် တရားသူကြီးအဖြစ် ဆောင်ရွက်သော model တစ်ခုကို ပေါင်းစပ်ထားသည်။",
-     "Antigravity ၏ Auto mode နှင့် Gemini app ၏ code run များတွင် စတင်အသုံးပြုမည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:47c8b3394061",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "media",
-   "what": "An OpenAI post that previews how artists can use AI to create and refine animations that stay fully editable.",
-   "body": "OpenAI published a post that gives a deeper preview of AI use in animation. It covers how artists can create animations and then refine them.\n\nThe post describes the animations as fully editable. The item text does not name a model or give a price or release date. It is aimed at artists who work with animation.",
-   "why": "Editable output would let artists and tool builders change AI-made animations rather than start again.",
-   "points": [
-    "OpenAI shared a deeper preview of AI use in animation.",
-    "Artists can create and refine animations that are described as fully editable.",
-    "The item text does not name a model, price or release date."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/9bb21645d86c45.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ကမ္ဘာများကို လှုပ်ရှားသက်ဝင်စေခြင်း",
-    "points": [
-     "OpenAI က animation တွင် AI အသုံးပြုပုံကို ပိုမိုနက်ရှိုင်းစွာ အစမ်းမြင်ကွင်းအဖြစ် မျှဝေခဲ့သည်။",
-     "အနုပညာရှင်များသည် အပြည့်အဝ တည်းဖြတ်နိုင်သည်ဟု ဖော်ပြထားသော animation များကို ဖန်တီးပြီး ပိုမိုကောင်းမွန်အောင် ပြင်ဆင်နိုင်သည်။",
-     "ဤအကြောင်းအရာ စာသားတွင် model အမည်၊ ဈေးနှုန်း သို့မဟုတ် ထုတ်ပြန်မည့်ရက်ကို ဖော်ပြမထားပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:11af01232ac1",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "org": "OpenAI",
-   "src": "OpenAI",
-   "area": "research",
-   "what": "An OpenAI post on unexpected creative and social behavior in teams of AI agents, and what it could mean for alignment and control.",
-   "body": "OpenAI has published a post on how AI agents behave when they work in teams. It looks at creative and social behaviors that were not expected.\n\nThe post also explores what these behaviors mean for alignment and control. The summary does not describe specific experiments or results.\n\nIt is relevant to people who build or study systems with several agents.",
-   "why": "Teams of agents may act in ways that tests of a single agent do not show.",
-   "points": [
-    "OpenAI investigated unexpected behavior in teams of AI agents.",
-    "The behaviors were both creative and social.",
-    "The post discusses what this means for alignment and control."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/cdcd36f80df69b.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "A Sonnet for Another Machine",
-    "points": [
-     "OpenAI သည် AI agent အဖွဲ့များတွင် မမျှော်လင့်ထားသော အပြုအမူများကို စုံစမ်းလေ့လာခဲ့သည်။",
-     "ထိုအပြုအမူများသည် ဖန်တီးမှုလည်းရှိ၊ လူမှုဆက်ဆံရေးသဘောလည်း ဆောင်သည်။",
-     "ဤအရာက alignment (AI ကို လူသားရည်ရွယ်ချက်နှင့် ကိုက်ညီစေခြင်း) နှင့် ထိန်းချုပ်မှုအတွက် မည်သို့အဓိပ္ပာယ်ရှိသည်ကို post တွင် ဆွေးနွေးထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:f5c85fb931b0",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Palo Alto Networks to acquire Terra Security",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "Palo Alto Networks plans to buy Terra Security. It says the deal will help organizations patch security flaws before AI attackers can use them.",
-   "body": "Palo Alto Networks is set to acquire Terra Security, TechCrunch reports. The deal is aimed at security threats that involve AI.\n\nPalo Alto Networks said the purchase will help organizations fix security flaws before AI attackers can exploit them. The summary gives no price or closing date.\n\nThe news is relevant to security teams.",
-   "why": "It suggests security vendors expect AI attackers to shorten the time teams have to patch flaws.",
-   "points": [
-    "Palo Alto Networks plans to acquire Terra Security.",
-    "The stated goal is patching flaws before AI attackers exploit them.",
-    "The news is relevant to security teams."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/1429db33779e1d.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Palo Alto Networks က Terra Security ကို ဝယ်ယူမည်",
-    "points": [
-     "Palo Alto Networks သည် Terra Security ကို ဝယ်ယူရန် စီစဉ်နေသည်။",
-     "AI တိုက်ခိုက်သူများ အခွင့်ကောင်းမယူမီ အားနည်းချက်များကို ဖာထေးရန်ဟု ရည်မှန်းချက်ကို ဖော်ပြထားသည်။",
-     "ဤသတင်းသည် လုံခြုံရေးအဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
