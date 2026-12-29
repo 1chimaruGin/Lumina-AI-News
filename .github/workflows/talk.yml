@@ -1,0 +1,54 @@
+name: Likes and comments backend
+# Puts the small likes-and-comments service (folder talk/) on Cloudflare's free Workers plan.
+# "check" only reads what the Cloudflare key may do. "deploy" creates the database if it is
+# missing, applies the tables and publishes the worker. Nothing here starts a paid plan.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check or deploy"
+        default: "check"
+  push:
+    branches: [main]
+    paths: ["talk/**"]
+permissions:
+  contents: read
+jobs:
+  talk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      OWNER_KEY: ${{ secrets.LUMINA_OWNER_KEY }}
+      MODE: ${{ inputs.mode || 'deploy' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: What the Cloudflare key may do
+        run: |
+          api() { curl -s -o /tmp/r.json -w "%{http_code}" -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4$1"; }
+          echo "token verify: $(api /user/tokens/verify) $(jq -c '.result.status // .errors' /tmp/r.json)"
+          echo "workers scripts list: $(api /accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts) $(jq -c '.errors' /tmp/r.json)"
+          echo "workers.dev subdomain: $(api /accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain) $(jq -c '.result.subdomain // .errors' /tmp/r.json)"
+          echo "d1 list: $(api /accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database) $(jq -c '[.result[]?.name] // .errors' /tmp/r.json)"
+          echo "owner key set: $([ -n "$OWNER_KEY" ] && echo yes || echo no)"
+      - name: Deploy
+        if: env.MODE == 'deploy'
+        working-directory: talk
+        run: |
+          set -e
+          api() { curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "content-type: application/json" "$@"; }
+          BASE="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID"
+          ID=$(api "$BASE/d1/database?name=lumina-talk" | jq -r '.result[]? | select(.name=="lumina-talk") | .uuid' | head -1)
+          if [ -z "$ID" ]; then
+            echo "creating database lumina-talk"
+            ID=$(api -X POST "$BASE/d1/database" -d '{"name":"lumina-talk","primary_location_hint":"apac"}' | jq -r '.result.uuid')
+          fi
+          [ -n "$ID" ] && [ "$ID" != null ] || { echo "could not find or create the database"; exit 1; }
+          sed -i "s/__DB_ID__/$ID/" wrangler.toml
+          npx --yes wrangler@4 d1 execute lumina-talk --remote --file schema.sql --yes
+          npx --yes wrangler@4 deploy
+          if [ -n "$OWNER_KEY" ]; then printf '%s' "$OWNER_KEY" | npx --yes wrangler@4 secret put OWNER_KEY; fi
+          SUB=$(api "$BASE/workers/subdomain" | jq -r '.result.subdomain')
+          echo "health: $(curl -s https://lumina-talk.$SUB.workers.dev/health)"
+          echo "url: https://lumina-talk.$SUB.workers.dev"

@@ -1,0 +1,16 @@
+name = "lumina-talk"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lumina-talk"
+database_id = "__DB_ID__"   # filled in by the deploy workflow
+
+[vars]
+ALLOW_ORIGIN = "https://1chimarugin.github.io"
+
+[triggers]
+crons = ["17 3 * * *"]
