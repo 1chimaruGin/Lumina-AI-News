@@ -1223,8 +1223,10 @@ function vizHtml(v,t){ /* v: English picture (values), t: its Burmese words or n
   const my=!!t,lg=my?' lang="my"':"",title=(t&&t.title)||v.title,unit=(t&&t.unit)||v.unit;
   const u=x=>unit?(unit==="%"?fmtNum(x)+"%":fmtNum(x)+" "+esc(unit)):fmtNum(x);
   let inner="";
-  if(v.kind==="compare"){const mx=Math.max(...v.rows.map(r=>Math.abs(r.value)))||1;
-    inner=`<div class="vz-bars">${v.rows.map((r,i)=>`<div class="vz-row"><span class="vz-l"${lg}>${esc(L(i,"label"))}</span><span class="vz-track"><span class="vz-fill" style="width:${Math.max(4,Math.abs(r.value)/mx*100).toFixed(0)}%"></span></span><b class="vz-v">${u(r.value)}</b></div>`).join("")}</div>`}
+  /* Percentages are drawn on a 0 to 100 scale. Other units start at zero and the largest bar stops at 80% of the
+     track, so a full bar never reads as a complete total. */
+  if(v.kind==="compare"){const big=Math.max(...v.rows.map(r=>Math.abs(r.value)))||1,pct=/^%$|percent/i.test(v.unit||"")&&big<=100,mx=pct?100:big/0.8;
+    inner=`<div class="vz-bars">${v.rows.map((r,i)=>`<div class="vz-row"><span class="vz-l"${lg}>${esc(L(i,"label"))}</span><span class="vz-track"><span class="vz-fill" style="width:${Math.max(2,Math.abs(r.value)/mx*100).toFixed(1)}%"></span></span><b class="vz-v">${u(r.value)}</b></div>`).join("")}</div>`}
   else if(v.kind==="stat"){inner=`<div class="vz-stat"><b>${u(v.rows[0].value)}</b><span${lg}>${esc(L(0,"label"))}</span></div>`}
   else if(v.kind==="steps"){inner=`<ol class="vz-steps">${v.rows.map((r,i)=>`<li><i>${i+1}</i><span${lg}>${esc(L(i,"label"))}</span></li>`).join("")}</ol>`}
   else if(v.kind==="timeline"){inner=`<ol class="vz-time">${v.rows.map((r,i)=>`<li><b${lg}>${esc(L(i,"label"))}</b><span${lg}>${esc(L(i,"note"))}</span></li>`).join("")}</ol>`}
