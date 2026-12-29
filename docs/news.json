@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:32+09:00",
+ "updated": "2026-12-29T15:37+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -351,9 +351,9 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "The most important item was the set of sworn statements from seven AI researchers, filed by four US states in a lawsuit seeking to stop more advanced models until outside checks show they are safe; they say companies waived safety reviews, OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
-   "trend": "Many open robot and world models came out, but most evidence is from simulation or the makers' own tests, and several have no scores at all. Coding agents also brought security trouble, with malware stealing Claude Code and Cursor logins and a reported hack of South Korean banks using Claude Code.",
-   "focus": "ContrastFlow is the most practical item: with no new training, it raised pi-0.5's success on a real-arm cable task from 25% to 75%, though gains in simulation were only about 4 to 7 points. Coding-WAM and TouchWAM show gains from planning in simulation and from touch, but their released weights are for simulation only and are a tight GPU fit; C-RADIOv5 is an easier fit as a vision backbone for a VLM, though weak at finding text in pictures."
+   "lead": "The most serious item was a December lawsuit by four US states, backed by sworn statements from seven AI researchers, asking a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
+   "trend": "Large open models are quickly being shrunk to fit home graphics cards, as with MAGI-2, EverWorld-Omni and Muse Glimmer, though MAGI-2 still took 21 to 30 minutes for a 5-second clip on real desktop cards. AI coding tools also came up as a security concern, with malware stealing Claude Code and Cursor logins and a reported hack of South Korean banks using Claude Code.",
+   "focus": "World action models are gaining from extra signals: TouchWAM averaged about 69% with touch against 64% without, and Coding-WAM about 62% when following simulated plans against 55% with human videos, but both releases are for simulation only. ContrastFlow is worth a look because it needs no new training and raised pi-0.5 from 25% to 75% on a real cable-fitting task, while C-RADIOv5 offers new open vision models that can serve as the eyes of a VLM."
   },
   {
    "type": "daily",
@@ -474,27 +474,39 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "The makers put out smaller official files of their open model that makes video and matching sound together. In their test, the smallest fast version made a 5-second clip in about 69 seconds and used just under 16 GB of graphics memory. That test ran on a data center card, so a home card may be slower.",
+   "points": [
+    "EverWorld released smaller official files of its open model that makes video and matching sound together.",
+    "The smallest file is 12.85 GB, plus a separate text part.",
+    "In the makers' test, the smallest fast version made a 5-second clip in about 69 seconds.",
+    "It used just under 16 GB of graphics memory on a data center card; home cards may be slower."
+   ],
+   "types": [
+    "video",
+    "audio"
+   ],
    "size": "Smallest file 12.85 GB, plus a separate text part",
    "hot": true,
    "pc": "tight",
    "pcnote": "The maker suggests the smallest file for 16 GB cards, but a 5-second clip nearly fills yours. The large text part also has to sit in your 32 GB of system RAM.",
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:magi-2-timed-on-real-home-graphics-cards",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "MAGI-2 timed on real home graphics cards",
-   "org": "mesmertech",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "A second shrunk version of Sand.ai's huge video and sound model comes with tests on real desktop cards. A 5-second 480p clip took about 21 minutes on an RTX 4090 and about 30 minutes on an RTX 5090, but the two PCs and prompts were different, so it isn't a fair race between the cards.",
-   "size": "482B total, about 272 GB file",
-   "pc": "tight",
-   "pcnote": "It streams from a fast SSD and needs about 272 GB of space plus a text part. The desktop tests also kept 24 GB in system RAM, and no 16 GB card was tested.",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/b990b2c5ad90fc.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "16 GB ကတ်များအတွက် အရွယ်အစားချုံ့ထားသည့် EverWorld-Omni 1.0",
+    "points": [
+     "EverWorld က ဗီဒီယိုနှင့် လိုက်ဖက်သော အသံကို တစ်ပြိုင်နက် ဖန်တီးပေးသည့် ၎င်း၏ open model အတွက် ပိုသေးငယ်သော တရားဝင်ဖိုင်များကို ထုတ်ပြန်ခဲ့သည်။",
+     "အသေးဆုံးဖိုင်မှာ 12.85 GB ရှိပြီး စာသားအပိုင်းကို သီးခြားထပ်လိုအပ်သည်။",
+     "ထုတ်လုပ်သူများ၏ စမ်းသပ်မှုတွင် အသေးဆုံး fast ဗားရှင်းသည် 5 စက္ကန့်စာ ဗီဒီယိုတစ်ခုကို 69 စက္ကန့်ခန့်ဖြင့် ဖန်တီးနိုင်ခဲ့သည်။",
+     "ဒေတာစင်တာသုံး ကတ်ပေါ်တွင် graphics memory 16 GB နီးပါး အသုံးပြုခဲ့သည်၊ အိမ်သုံးကတ်များတွင် ပိုနှေးနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:coding-wam",
@@ -521,8 +533,8 @@
    "pcnote": "The main part alone is about 23 GB, so some of it must sit in system RAM. The makers give no memory figure for running it.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/05fa84d7e8268a.webp",
-   "art_by": "reuse",
+   "art": "art/73bf7efccc36fa.webp",
+   "art_by": "flux",
    "my": {
     "title": "Coding-WAM",
     "points": [
@@ -789,6 +801,48 @@
    }
   },
   {
+   "id": "curated:magi-2-timed-on-real-home-graphics-cards",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "MAGI-2 timed on real home graphics cards",
+   "org": "mesmertech",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A second shrunk version of Sand.ai's huge video and sound model comes with tests on real desktop cards. A 5-second 480p clip took about 21 minutes on an RTX 4090 and about 30 minutes on an RTX 5090, but the two PCs and prompts were different, so it isn't a fair race between the cards.",
+   "points": [
+    "mesmertech shared a second shrunk version of Sand.ai's MAGI-2 video and sound model, tested on desktop cards.",
+    "The model is 482B in total, with a file of about 272 GB.",
+    "A 5-second 480p clip took about 21 minutes on an RTX 4090 and 30 on an RTX 5090.",
+    "The two PCs and prompts were different, so the times are not a fair comparison of the cards."
+   ],
+   "types": [
+    "video",
+    "audio"
+   ],
+   "size": "482B total, about 272 GB file",
+   "pc": "tight",
+   "pcnote": "It streams from a fast SSD and needs about 272 GB of space plus a text part. The desktop tests also kept 24 GB in system RAM, and no 16 GB card was tested.",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/2b65eff6d8cd61.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "အိမ်သုံး graphics card အစစ်များပေါ်တွင် MAGI-2 ကို အချိန်တိုင်းစမ်းသပ်ခြင်း",
+    "points": [
+     "mesmertech က Sand.ai ၏ MAGI-2 ဗီဒီယိုနှင့် အသံ model ကို ဒုတိယအကြိမ် ချုံ့ထားသည့် ဗားရှင်းအား မျှဝေခဲ့ပြီး desktop ကတ်များပေါ်တွင် စမ်းသပ်ထားသည်။",
+     "model သည် စုစုပေါင်း 482B ရှိပြီး ဖိုင်အရွယ်အစားမှာ 272 GB ခန့်ဖြစ်သည်။",
+     "5 စက္ကန့်စာ 480p ဗီဒီယိုတစ်ခုအတွက် RTX 4090 ပေါ်တွင် 21 မိနစ်ခန့်၊ RTX 5090 ပေါ်တွင် 30 မိနစ်ခန့် ကြာခဲ့သည်။",
+     "PC နှစ်လုံးနှင့် prompt များ မတူညီသောကြောင့် ဤကြာချိန်များသည် ကတ်များကို မျှတစွာ နှိုင်းယှဉ်ချက် မဟုတ်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:pointmapvla-longer",
    "kind": "post",
    "date": "2026-12-29",
@@ -931,8 +985,8 @@
    "pcnote": "The H version's files are about 2.5 to 3.1 GB.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/d0142e75101fdd.webp",
-   "art_by": "reuse",
+   "art": "art/de7ea996b52793.webp",
+   "art_by": "flux",
    "my": {
     "title": "C-RADIOv5",
     "points": [
@@ -3582,6 +3636,46 @@
    }
   },
   {
+   "id": "arxiv:2612.43096",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "title": "Agent2Body",
+   "url": "http://arxiv.org/abs/2612.43096v1",
+   "org": "Yan Gong et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A platform that lets command-line LLM agents such as Codex operate a full humanoid robot, with no robot training or task-specific code.",
+   "body": "Agent2Body sits between an LLM agent and a humanoid robot's whole-body controller. It offers short movement commands, images and distances on demand, and a report after every motion.\n\nOn the 234 tasks of LocoManiLab, GPT-6.3 Astra in the Codex CLI solves 163, against 129 for XR-1, the best vision-language-action model tested. From seen to unseen tasks, XR-1 falls from 86.0% to 33.3%, while the agent goes from 70.0% to 68.3%.\n\nOf the agent's 163 successes, 113 include at least one correction it made itself. The work is for people building robots and agents.",
+   "why": "It suggests general coding agents can control robots through a good interface, and hold up better on unseen tasks.",
+   "points": [
+    "Agent2Body lets off-the-shelf command-line agents control a humanoid robot without robot training.",
+    "GPT-6.3 Astra in Codex CLI solves 163 of 234 tasks, against 129 for XR-1.",
+    "On unseen tasks the agent reaches 68.3%, while XR-1 drops to 33.3%.",
+    "The agent corrected itself at least once in 113 of its successes."
+   ],
+   "hot": true,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/6cf385cfa97569.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Agent2Body",
+    "points": [
+     "Agent2Body သည် အသင့်သုံး command-line agent များအား robot training မလိုဘဲ humanoid robot ကို ထိန်းချုပ်နိုင်စေသည်။",
+     "Codex CLI ရှိ GPT-6.3 Astra သည် task 234 ခုအနက် 163 ခုကို ဖြေရှင်းနိုင်ပြီး XR-1 မှာမူ 129 ခု ဖြစ်သည်။",
+     "မမြင်ဖူးသေးသော task များတွင် agent သည် 68.3% အထိ ရရှိသော်လည်း XR-1 မှာ 33.3% သို့ ကျဆင်းသွားသည်။",
+     "Agent သည် ၎င်း၏ အောင်မြင်မှုများအနက် 113 ခုတွင် အနည်းဆုံးတစ်ကြိမ် မိမိကိုယ်ကို ပြန်ပြင်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:flexvlm-4b-and-9b",
    "kind": "post",
    "date": "2026-12-27",
@@ -4121,6 +4215,174 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-28"
+   }
+  },
+  {
+   "id": "arxiv:2612.43639",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "title": "PointmapVLA",
+   "url": "http://arxiv.org/abs/2612.43639v1",
+   "org": "Dongyoon Hwang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A vision-language-action model for robots, pretrained with 3D point maps centered on the robot so it can better judge positions and distances.",
+   "body": "PointmapVLA is a robot control model pretrained on robot-centric pointmaps, which give it metric 3D geometry that plain images lack. The authors say it is the first such model pretrained this way at scale.\n\nTraining combined 210.3K robot demonstrations with 10.7M 3D spatial question-and-answer examples. It scores 99.0% on LIBERO, 92.4% on LIBERO-Plus and 78.2% on RoboCasa.\n\nIn real-world tests it beat all compared baselines on every task, including with unseen target heights, lighting and camera viewpoints. It is for robotics researchers working on precise manipulation.",
+   "why": "It suggests that adding 3D geometry during pretraining helps robot models with precise work and changed conditions.",
+   "points": [
+    "PointmapVLA is pretrained on robot-centric pointmaps for 3D understanding and control.",
+    "Training data includes 210.3K robot demonstrations and 10.7M spatial question-and-answer examples.",
+    "It scores 99.0% on LIBERO, 92.4% on LIBERO-Plus and 78.2% on RoboCasa.",
+    "It beat all compared baselines on every real-world task."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/7c817b72d1d515.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "PointmapVLA",
+    "points": [
+     "PointmapVLA ကို 3D နားလည်မှုနှင့် ထိန်းချုပ်မှုအတွက် robot ကို ဗဟိုပြုသော pointmap များပေါ်တွင် ကြိုတင်လေ့ကျင့်ထားသည်။",
+     "Training data တွင် robot သရုပ်ပြမှု 210.3K နှင့် နေရာအနေအထားဆိုင်ရာ အမေးအဖြေ နမူနာ 10.7M ပါဝင်သည်။",
+     "၎င်းသည် LIBERO တွင် 99.0%၊ LIBERO-Plus တွင် 92.4% နှင့် RoboCasa တွင် 78.2% ရမှတ်ရရှိသည်။",
+     "လက်တွေ့ကမ္ဘာရှိ task တိုင်းတွင် နှိုင်းယှဉ်ထားသော baseline အားလုံးကို အနိုင်ရခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.43532",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "title": "FARVLA",
+   "url": "http://arxiv.org/abs/2612.43532v1",
+   "org": "Jiawei Gu et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A training pipeline that improves force-aware robot models in simulation, then runs them on real robots.",
+   "body": "FARVLA trains a correction policy for force-aware robot models entirely in simulation. It replays real demonstrations in simulation and trains encoders to align force trends between the two.\n\nThe main model is adapted on data from both domains and then frozen. A residual policy predicts a pose correction and a weight for how strongly to step in.\n\nAcross four primary tasks, mean success is 86.0% in simulation and 72.0% on a real robot. That beats the strongest baseline, TA-VLA, by 22.5 and 6.0 percentage points. It is for researchers working on contact-heavy manipulation.",
+   "why": "It offers a way to refine contact-heavy robot skills without costly reinforcement learning on real hardware.",
+   "points": [
+    "FARVLA trains a residual correction policy entirely in simulation.",
+    "Mean success on four primary tasks is 86.0% in simulation and 72.0% on a real robot.",
+    "It beats TA-VLA by 22.5 points in simulation and 6.0 points on the robot.",
+    "It is for researchers working on contact-heavy robot tasks."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.43532v1/FARVLA_Introduction.png",
+    "credit": "Figure from the paper by Jiawei Gu et al., arXiv 2612.43532",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.43532"
+   },
+   "my": {
+    "title": "FARVLA",
+    "points": [
+     "FARVLA သည် residual correction policy (ကျန်ရှိသောအမှားကို ပြင်ပေးသည့် policy) ကို simulation ထဲတွင်သာ လုံးလုံးလေ့ကျင့်သည်။",
+     "အဓိက task လေးခုတွင် ပျမ်းမျှအောင်မြင်မှုမှာ simulation ၌ 86.0% နှင့် တကယ့် robot ပေါ်တွင် 72.0% ဖြစ်သည်။",
+     "၎င်းသည် TA-VLA ထက် simulation တွင် 22.5 မှတ်နှင့် robot ပေါ်တွင် 6.0 မှတ် ပိုသာသည်။",
+     "ထိတွေ့မှုများစွာပါဝင်သော robot task များကို လုပ်ကိုင်နေသည့် သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.43483",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "title": "Ananke-WorldModel",
+   "url": "http://arxiv.org/abs/2612.43483v1",
+   "org": "Zhongping Ji",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A world model for visual planning that represents image features as points in hyperbolic space and predicts how actions move them.",
+   "body": "Ananke-WorldModel targets a problem in visual planning: predictions over long rollouts can become very uneven across directions. In the author's tests, covariance condition numbers of baseline models ranged from 10^5 to nearly 10^7 at step 50.\n\nThe model places visual features on a product of hyperboloids. A causal Transformer uses recent observations and actions to predict a rotation and a Lorentz boost for each four-dimensional block.\n\nThe paper studies how the choice of embedding affects planning in planar pushing, navigation through a doorway and two-joint reaching. It is for world model and planning researchers.",
+   "why": "It explores a geometric way to handle uneven long-range predictions, which matter to planners that rely on learned dynamics.",
+   "points": [
+    "The model represents visual features as points on a product of hyperboloids.",
+    "Baseline condition numbers ranged from 10^5 to nearly 10^7 at step 50.",
+    "A causal Transformer predicts a rotation and Lorentz boost for each block.",
+    "Tests cover planar pushing, doorway navigation and two-joint reaching."
+   ],
+   "types": [
+    "world"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/b3ad1fea238223.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Ananke-WorldModel",
+    "points": [
+     "ဤ model သည် visual feature များကို hyperboloid များ၏ product ပေါ်ရှိ အမှတ်များအဖြစ် ကိုယ်စားပြုသည်။",
+     "Step 50 တွင် baseline ၏ condition number များသည် 10^5 မှ 10^7 နီးပါးအထိ ရှိခဲ့သည်။",
+     "Causal Transformer တစ်ခုက block တစ်ခုစီအတွက် rotation နှင့် Lorentz boost ကို ခန့်မှန်းသည်။",
+     "စမ်းသပ်မှုများတွင် မျက်နှာပြင်ပေါ် တွန်းရွှေ့ခြင်း၊ တံခါးပေါက်ဖြတ် သွားလာခြင်းနှင့် အဆစ်နှစ်ခုဖြင့် လှမ်းယူခြင်းတို့ ပါဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.43260",
+   "kind": "paper",
+   "date": "2026-12-27",
+   "title": "DexTacMimic",
+   "url": "http://arxiv.org/abs/2612.43260v1",
+   "org": "Yibiao Hu et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A framework for two-handed robot manipulation that combines vision and touch to correct grasps and track progress through long tasks.",
+   "body": "DexTacMimic adds touch to robot policies that learn from demonstrations. Changes in fingertip force can reveal a slip before the object visibly moves, which gives the hand time to respond.\n\nOne part, the Visuotactile Action Policy, adjusts wrist and finger commands at every control step using forces at the palms and fingertips. A Hierarchical Touch World Model estimates grasp stability and task progress, then predicts the next subgoal.\n\nOn the LiftTray task with reduced friction, it raises success by 16 percentage points over a vision-only version. It is for researchers working on dexterous robot hands.",
+   "why": "It shows that touch can help robot hands catch slips that cameras miss during long tasks.",
+   "points": [
+    "DexTacMimic uses palm and fingertip forces to correct grasps at every control step.",
+    "A touch world model estimates grasp stability and predicts the next subgoal.",
+    "Success on low-friction LiftTray rises 16 percentage points over a vision-only version.",
+    "It is for researchers working on two-handed dexterous manipulation."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/a6728e4873ef1d.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "DexTacMimic",
+    "points": [
+     "DexTacMimic သည် control step တိုင်းတွင် ဆုပ်ကိုင်မှုကို ပြင်ဆင်ရန် လက်ဖဝါးနှင့် လက်ချောင်းထိပ်မှ အားများကို အသုံးပြုသည်။",
+     "Touch world model တစ်ခုက ဆုပ်ကိုင်မှု တည်ငြိမ်ခြင်း ရှိမရှိကို အကဲဖြတ်ပြီး နောက်ထပ် subgoal ကို ခန့်မှန်းသည်။",
+     "ပွတ်တိုက်အားနည်းသော LiftTray တွင် အောင်မြင်မှုသည် အမြင်ကိုသာ အသုံးပြုသည့် version ထက် ရာခိုင်နှုန်းမှတ် 16 မှတ် မြင့်တက်သည်။",
+     "လက်နှစ်ဖက်ဖြင့် ကျွမ်းကျင်စွာ ကိုင်တွယ်ခြင်းကို လေ့လာနေသည့် သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
    }
   },
   {
@@ -4961,6 +5223,206 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.43021",
+   "kind": "paper",
+   "date": "2026-12-26",
+   "title": "MidRobo",
+   "url": "http://arxiv.org/abs/2612.43021v1",
+   "org": "Hengyu Shi et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A mid-training framework that teaches multimodal models to control robots by writing code, using robot logs turned into executable Python.",
+   "body": "MidRobo adds a training stage between general pretraining and later robot-specific training. It targets a gap: general models are rarely trained to turn what they see into 3D actions or adapt to feedback.\n\nThe framework converts varied robot logs into short executable Python. It removes wrapper boilerplate to cut tokens and folds smooth free-space motions into loops, which reduces visual round trips. Contact and recovery phases keep turn-by-turn feedback.\n\nIt also has a reasoning interface with two switchable modes. It is for researchers building robot agents that act through code.",
+   "why": "It gives a way to turn existing robot logs into training data for models that control robots through code.",
+   "points": [
+    "MidRobo adds a training stage between general pretraining and robot-specific post-training.",
+    "It converts varied robot logs into compact executable Python.",
+    "Smooth motions become loops, while contact and recovery phases keep turn-by-turn feedback.",
+    "It is for researchers building robot agents that act through code."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/8668d8957383df.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "MidRobo",
+    "points": [
+     "MidRobo သည် အထွေထွေ pretraining နှင့် robot အလိုက် post-training ကြားတွင် training အဆင့်တစ်ခု ထပ်ထည့်သည်။",
+     "၎င်းသည် အမျိုးမျိုးသော robot log များကို ကျစ်လျစ်ပြီး run ၍ရသော Python code အဖြစ် ပြောင်းလဲပေးသည်။",
+     "ချောမွေ့သော လှုပ်ရှားမှုများသည် loop များ ဖြစ်လာပြီး ထိတွေ့မှုနှင့် ပြန်လည်ကုစားမှု အဆင့်များတွင်မူ အလှည့်တိုင်း feedback ကို ဆက်ထားရှိသည်။",
+     "Code မှတစ်ဆင့် လုပ်ဆောင်သော robot agent များ တည်ဆောက်နေသည့် သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.42946",
+   "kind": "paper",
+   "date": "2026-12-26",
+   "title": "CRANE",
+   "url": "http://arxiv.org/abs/2612.42946v1",
+   "org": "Sunny Raj et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A training-free system in which an off-the-shelf vision-language model controls a low-cost robot arm using one wrist camera and one demonstration per object.",
+   "body": "CRANE lets an off-the-shelf vision-language model run a robot arm through an agent harness. The model plans the task, guides the gripper by visual feedback and checks progress. Fixed code handles inverse kinematics, safe motion and replay of demonstrated actions.\n\nIt needs a single wrist camera, with no external cameras, depth sensor or camera calibration. It also needs one demonstration per object and a short hand-guided recording to set safety limits.\n\nThe authors evaluate it on VLA-REPLICA benchmark tasks with the SO-101 arm. It is for people working with low-cost robots and little data.",
+   "why": "It offers a way to set up robot manipulation in new places without large datasets or fine-tuning.",
+   "points": [
+    "CRANE uses an off-the-shelf vision-language model to control a low-cost arm without training.",
+    "It needs one wrist camera and one demonstration per object.",
+    "No depth sensor, external camera or camera calibration is required.",
+    "It was evaluated on VLA-REPLICA benchmark tasks with the SO-101 arm."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/3f677344546487.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "CRANE",
+    "points": [
+     "CRANE သည် ဈေးသက်သာသော စက်လက်တံကို training မလိုဘဲ ထိန်းချုပ်ရန် အသင့်သုံး vision-language model ကို အသုံးပြုသည်။",
+     "၎င်းသည် လက်ကောက်ဝတ် camera တစ်လုံးနှင့် အရာဝတ္ထုတစ်ခုလျှင် သရုပ်ပြမှုတစ်ကြိမ်သာ လိုအပ်သည်။",
+     "Depth sensor၊ ပြင်ပ camera သို့မဟုတ် camera calibration မလိုအပ်ပါ။",
+     "၎င်းကို SO-101 စက်လက်တံဖြင့် VLA-REPLICA benchmark task များပေါ်တွင် အကဲဖြတ်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.42818",
+   "kind": "paper",
+   "date": "2026-12-26",
+   "title": "PhyStory",
+   "url": "http://arxiv.org/abs/2612.42818v1",
+   "org": "Yijie Xu et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "An open-source 5B world model for first-person video that keeps a long history in context, so it remembers how actions changed objects.",
+   "body": "PhyStory is an open-source 5B model that generates first-person video worlds. It keeps the full chronological history in context, instead of using a retrieval rule that can drop past actions.\n\nEach 30 fps chunk attends to up to 2,048 past frames, which the authors put at about 17 minutes, tagged with camera pose, hand skeletons and timestamps. Training used over 110M first-person clips, and a 3-step version runs in real time.\n\nOn LotusTea-Bench, it recalls the state after an interaction 19 points better than Seedance 2.0. It is for researchers building interactive world models.",
+   "why": "World models that remember past actions can keep scenes consistent after objects leave the view.",
+   "points": [
+    "PhyStory is an open-source 5B world model for first-person video.",
+    "Each chunk attends to up to 2,048 past frames with camera and hand data.",
+    "It was trained on over 110M clips and has a 3-step real-time version.",
+    "It recalls post-interaction state 19 points better than Seedance 2.0 on LotusTea-Bench."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/c974d94709ae9e.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "PhyStory",
+    "points": [
+     "PhyStory သည် first-person video အတွက် open-source 5B world model ဖြစ်သည်။",
+     "Chunk တစ်ခုစီသည် camera နှင့် လက်ဆိုင်ရာ data ပါသော ယခင် frame 2,048 အထိကို အာရုံစိုက် (attend) သည်။",
+     "၎င်းကို clip 110M ကျော်ဖြင့် လေ့ကျင့်ထားပြီး 3-step real-time version လည်း ရှိသည်။",
+     "LotusTea-Bench တွင် ၎င်းသည် အပြန်အလှန်ထိတွေ့ပြီးနောက် အခြေအနေကို ပြန်လည်မှတ်မိရာ၌ Seedance 2.0 ထက် 19 မှတ် ပိုကောင်းသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.42774",
+   "kind": "paper",
+   "date": "2026-12-26",
+   "title": "POINSOT",
+   "url": "http://arxiv.org/abs/2612.42774v1",
+   "org": "Hongming Chen et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A framework for fine-tuning humanoid robot models entirely in simulation, using targets for the pelvis, both palms and both ankles.",
+   "body": "POINSOT trains humanoid robots to move and handle objects using only simulation. It targets tasks such as climbing stairs to fetch an object, where demonstrations are hard to collect by teleoperation.\n\nA five-point target sets the pelvis position and heading, the pose of each palm and the position of each ankle. The same format is used to generate demonstrations and to command the robot.\n\nThe whole-body tracker reaches centimeter-level hand accuracy on flat ground and crosses stairs without direct terrain observations. Successful simulated runs are used to fine-tune π0.5. It is for humanoid robotics researchers.",
+   "why": "It could reduce the need for hard-to-collect human demonstrations when training humanoid robots.",
+   "points": [
+    "POINSOT fine-tunes humanoid vision-language-action models entirely in simulation.",
+    "Five targets cover the pelvis, both palms and both ankles.",
+    "The tracker reaches centimeter-level hand accuracy on flat ground and can cross stairs.",
+    "Successful simulated runs are used to fine-tune π0.5."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/35e3df1ca02b0d.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "POINSOT",
+    "points": [
+     "POINSOT သည် humanoid vision-language-action model များကို simulation ထဲတွင်သာ လုံးလုံး fine-tune လုပ်သည်။",
+     "Target ငါးခုသည် တင်ပါးဆုံရိုး၊ လက်ဖဝါးနှစ်ဖက်နှင့် ခြေကျင်းဝတ်နှစ်ဖက်ကို လွှမ်းခြုံသည်။",
+     "Tracker သည် မြေပြန့်ပေါ်တွင် လက်၏တိကျမှုကို စင်တီမီတာအဆင့်အထိ ရရှိပြီး လှေကားကိုလည်း ဖြတ်ကျော်နိုင်သည်။",
+     "Simulation တွင် အောင်မြင်သော run များကို π0.5 အား fine-tune လုပ်ရန် အသုံးပြုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.42714",
+   "kind": "paper",
+   "date": "2026-12-26",
+   "title": "When Can Local Planning Replace Search in World Models?",
+   "url": "http://arxiv.org/abs/2612.42714v1",
+   "org": "Ashesh Kaji",
+   "src": "arXiv",
+   "area": "research",
+   "what": "A paper testing when light local planning can replace broad search in world models, using a forward-only planner called Ray-GN.",
+   "body": "Planning with world models often relies on broad sampling or backpropagation, which get slow or use a lot of memory as models grow. This paper tests when a lighter local method can take over.\n\nThe author studies Ray-GN, a Gauss-Newton planner that needs no backpropagation, on 2D manipulation, 2D navigation and 3D manipulation. The key factor is how smooth and accurate predictions are under small action changes, not overall rollout error.\n\nAt matched rollout error, rougher predictions cut local planning by over 20 percentage points, with no detectable drop for broad search. It is for world model and planning researchers.",
+   "why": "It suggests that people building world models for planning should check local smoothness, not just overall prediction error.",
+   "points": [
+    "The paper tests Ray-GN, a forward-only planner that needs no backpropagation.",
+    "Accuracy under small action changes matters more than total rollout error.",
+    "Rougher predictions cut local planning by over 20 percentage points at matched rollout error.",
+    "Tests cover PushT, Wall and RoboJEPA."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/c1440b705b9f79.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "World Models တွင် Local Planning က Search ကို ဘယ်အချိန်မှာ အစားထိုးနိုင်သလဲ?",
+    "points": [
+     "ဤစာတမ်းသည် backpropagation မလိုဘဲ ရှေ့သို့သာ တွက်ချက်သည့် (forward-only) planner ဖြစ်သော Ray-GN ကို စမ်းသပ်ထားသည်။",
+     "စုစုပေါင်း rollout error ထက် action အပြောင်းအလဲ အနည်းငယ်အပေါ် တိကျမှုက ပိုအရေးကြီးသည်။",
+     "rollout error တူညီသည့်အခြေအနေတွင် ပိုမိုကြမ်းတမ်းသော (မချောမွေ့သော) ခန့်မှန်းချက်များက local planning စွမ်းဆောင်ရည်ကို 20 percentage points ကျော် လျော့ကျစေသည်။",
+     "စမ်းသပ်မှုများတွင် PushT၊ Wall နှင့် RoboJEPA တို့ ပါဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-29",
     "art_ok": "2026-12-29"
@@ -15780,447 +16242,6 @@
     "art_ok": "2026-12-23",
     "types_checked": true,
     "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36623",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-   "url": "https://huggingface.co/papers/2612.36623",
-   "org": "Prague University of Economics and Business",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A study of frontier LLMs on operational decision scenarios. Adding context about the specific decision improved recommendations more than chain-of-thought prompting did.",
-   "body": "The authors ran an experiment with frontier LLMs on operational decision scenarios. They compared adding decision-specific situational context with common prompting techniques.\n\nAdding context improved recommendation quality more than chain-of-thought prompting. Role framing and self-refinement did not help. The findings are relevant to teams that use LLMs to support operational decisions.",
-   "why": "It suggests that teams building decision tools may gain more from supplying relevant context than from tuning prompt style.",
-   "points": [
-    "The experiment tested frontier LLMs on operational decision scenarios.",
-    "Decision-specific context improved recommendation quality more than chain-of-thought prompting.",
-    "Role framing and self-refinement did not help.",
-    "The results are relevant to teams building LLM decision support tools."
-   ],
-   "score": 10,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/788af43b122b7f.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Context, Not Craft: LLM ဆုံးဖြတ်ချက်ချမှု အထောက်အကူတွင် အခြေအနေဆိုင်ရာ Context က Prompting နည်းစနစ်များထက် ပိုအရေးပါ",
-    "points": [
-     "စမ်းသပ်ချက်တွင် frontier LLM များကို လုပ်ငန်းလည်ပတ်မှုဆိုင်ရာ ဆုံးဖြတ်ချက်ချရသည့် အခြေအနေများဖြင့် စမ်းသပ်ခဲ့သည်။",
-     "ဆုံးဖြတ်ချက်နှင့် သက်ဆိုင်သော context က chain-of-thought prompting ထက် အကြံပြုချက်၏ အရည်အသွေးကို ပိုမိုတိုးတက်စေသည်။",
-     "Role framing (အခန်းကဏ္ဍ သတ်မှတ်ပေးခြင်း) နှင့် self-refinement (မိမိအဖြေကို ပြန်ပြင်ခြင်း) တို့က အကူအညီမဖြစ်ခဲ့ပါ။",
-     "ဤရလဒ်များသည် LLM ဆုံးဖြတ်ချက် အထောက်အကူ tool များ တည်ဆောက်နေသော အဖွဲ့များနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37516",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-   "url": "https://huggingface.co/papers/2612.37516",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A benchmark for robot-use agent harnesses, the software around the base model. It tests them across different base models, robots and indoor scenes.",
-   "body": "RUA-Arena is a benchmark that focuses on the harness of a robot-use agent rather than only the model. It evaluates harnesses across base models, robots and indoor scenes.\n\nThe authors studied recursive self-improvement in this embodied setting. They report that it transfers strongly on capable models but stalls on weaker ones. The benchmark is relevant to people who build or test agents that control robots.",
-   "why": "It indicates that self-improving robot agent harnesses depend on the strength of the base model, which matters when choosing one.",
-   "points": [
-    "RUA-Arena evaluates the harnesses used by robot-use agents.",
-    "Tests span different base models, robots and indoor scenes.",
-    "Self-improvement transfers strongly on capable models but stalls on weaker ones.",
-    "It is relevant to people building or testing agents that control robots."
-   ],
-   "score": 10,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/b50de2590039aa.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "RUA-Arena: Robot-Use Agent များအတွက် Recursive Self-Improvement ကို Benchmark ပြုလုပ်ခြင်း",
-    "points": [
-     "RUA-Arena သည် robot-use agent များ အသုံးပြုသော harness များကို အကဲဖြတ်သည်။",
-     "စမ်းသပ်မှုများတွင် မတူညီသော base model များ၊ robot များနှင့် အခန်းတွင်း မြင်ကွင်းများ ပါဝင်သည်။",
-     "Self-improvement သည် စွမ်းရည်မြင့် model များတွင် ကောင်းစွာ လွှဲပြောင်းအသုံးဝင်သော်လည်း စွမ်းရည်နိမ့် model များတွင်မူ တိုးတက်မှု ရပ်တန့်သွားသည်။",
-     "Robot များကို ထိန်းချုပ်သည့် agent များ တည်ဆောက်သူ သို့မဟုတ် စမ်းသပ်သူများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37545",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Basil 1B",
-   "url": "https://huggingface.co/papers/2612.37545",
-   "org": "Rhine-AI",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper on a block diffusion language model built for reasoning with limited training compute.",
-   "body": "Basil 1B is a block diffusion language model from Rhine-AI, designed to be trained with limited compute.\n\nThe authors report that it matches larger diffusion models on reasoning tasks and beats autoregressive models of the same size. They also say it generates tokens rapidly. The summary does not give scores or training costs.\n\nThe work is for researchers and engineers looking at diffusion as another way to build small language models.",
-   "why": "It suggests that small diffusion language models can be a workable option for reasoning without a large training budget.",
-   "points": [
-    "Rhine-AI presents a block diffusion language model trained with limited compute.",
-    "The authors say it matches larger diffusion models on reasoning tasks.",
-    "They also report better reasoning results than autoregressive models of the same size.",
-    "It is for researchers and engineers studying small language models."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 10,
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/1c4445a4588868.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Basil 1B",
-    "points": [
-     "Rhine-AI က ကန့်သတ်ထားသော compute ဖြင့် လေ့ကျင့်ထားသည့် block diffusion language model တစ်ခုကို တင်ပြထားသည်။",
-     "ယင်း model သည် reasoning လုပ်ငန်းများတွင် ပိုကြီးသော diffusion model များနှင့် ယှဉ်နိုင်သည်ဟု စာရေးသူများက ဆိုသည်။",
-     "အရွယ်အစားတူ autoregressive model များထက် reasoning ရလဒ် ပိုကောင်းကြောင်းလည်း ၎င်းတို့က ဖော်ပြထားသည်။",
-     "Small language model များကို လေ့လာနေသော သုတေသီများနှင့် အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   }
-  },
-  {
-   "id": "curated:tracer",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "TRACER",
-   "org": "Nanjing University, Zhejiang University and Ant Group",
-   "src": "Research paper",
-   "area": "vlm",
-   "what": "A way to shrink video world models without the picture falling apart over time. It fixes the small errors that matter most to later frames. In the authors' tests it cut peak memory by up to 59% and delay by up to 31%, and let a 14B world model fit in 48 GB.",
-   "points": [
-    "TRACER shrinks video world models without the picture falling apart over time.",
-    "It fixes the small errors that matter most to later frames.",
-    "In the authors' tests, it cut peak memory by up to 59% and delay by up to 31%.",
-    "It let a 14B world model fit in 48 GB."
-   ],
-   "types": [
-    "world",
-    "video"
-   ],
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/0432ef233e7f34.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "TRACER",
-    "points": [
-     "TRACER သည် အချိန်ကြာလာသည်နှင့်အမျှ ရုပ်ပုံ ပျက်မသွားစေဘဲ video world model များကို ချုံ့ပေးသည်။",
-     "နောက်ပိုင်း frame များအတွက် အရေးအကြီးဆုံးဖြစ်သော အမှားငယ်များကို ပြင်ပေးသည်။",
-     "စာရေးသူများ၏ စမ်းသပ်မှုများတွင် အမြင့်ဆုံး memory အသုံးပြုမှုကို 59% အထိနှင့် နှောင့်နှေးမှုကို 31% အထိ လျှော့ချနိုင်ခဲ့သည်။",
-     "၎င်းကြောင့် 14B world model တစ်ခုကို 48 GB အတွင်း ဝင်ဆံ့စေနိုင်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
-   "id": "curated:chinese-tech-giants-line-up-for-intel-ai-chips",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Chinese tech giants line up for Intel AI chips",
-   "org": "Intel",
-   "src": "Reuters, via Implicator.ai and Memeburn",
-   "area": "other",
-   "what": "ByteDance, Alibaba, Tencent and others reportedly plan to buy over 2 million Intel Crescent Island chips, worth up to about $22 billion. These are not firm orders, and US export rules could still block the chip. Mass production is expected in the second quarter of 2027.",
-   "points": [
-    "ByteDance, Alibaba, Tencent and others reportedly plan to buy over 2 million Intel Crescent Island chips.",
-    "The chips would be worth up to about $22 billion.",
-    "These are not firm orders, and US export rules could still block the chip.",
-    "Mass production is expected in the second quarter of 2027."
-   ],
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/0d2d431f767f38.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Intel AI chip များအတွက် တရုတ်နည်းပညာကုမ္ပဏီကြီးများ တန်းစီ",
-    "points": [
-     "ByteDance, Alibaba, Tencent နဲ့ အခြားကုမ္ပဏီတွေက Intel Crescent Island chip 2 million ကျော် ဝယ်ယူဖို့ စီစဉ်နေတယ်လို့ သတင်းထွက်ထားပါတယ်။",
-     "အဲဒီ chip တွေရဲ့ တန်ဖိုးက $22 billion ခန့်အထိ ရှိနိုင်ပါတယ်။",
-     "ဒါတွေက အတည်ပြုထားတဲ့ အော်ဒါတွေ မဟုတ်သေးသလို US ရဲ့ ပို့ကုန်စည်းမျဉ်းတွေက ဒီ chip ကို ပိတ်ပင်နိုင်ပါသေးတယ်။",
-     "အစုလိုက်အပြုံလိုက် ထုတ်လုပ်မှုကို 2027 ခုနှစ်ရဲ့ ဒုတိယသုံးလပတ်မှာ စတင်ဖို့ မျှော်လင့်ထားပါတယ်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
-   "id": "curated:nvidia-plans-to-rent-chips-to-less-trusted-buyers",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "NVIDIA plans to rent chips to less-trusted buyers",
-   "org": "NVIDIA",
-   "src": "Quartz, on the No Priors podcast",
-   "area": "other",
-   "what": "Jensen Huang said NVIDIA will rent out its AI chips, not sell them, when a customer isn't a trusted partner. Keeping ownership lets the company watch where its chips go.",
-   "points": [
-    "Jensen Huang said NVIDIA will rent out its AI chips to some customers instead of selling them.",
-    "The plan applies when a customer isn't a trusted partner.",
-    "Keeping ownership lets NVIDIA watch where its chips go."
-   ],
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/f5dadf90a7d20e.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "ယုံကြည်ရမှုနည်းသော ဝယ်သူများကို chip ငှားရန် NVIDIA စီစဉ်",
-    "points": [
-     "NVIDIA က သူ့ရဲ့ AI chip တွေကို customer တချို့အား ရောင်းမယ့်အစား ငှားပေးသွားမယ်လို့ Jensen Huang က ပြောပါတယ်။",
-     "Customer က ယုံကြည်စိတ်ချရတဲ့ မိတ်ဖက် မဟုတ်တဲ့အခါ ဒီအစီအစဉ်ကို ကျင့်သုံးပါမယ်။",
-     "ပိုင်ဆိုင်မှုကို ဆက်ထိန်းထားခြင်းဖြင့် NVIDIA က သူ့ chip တွေ ဘယ်ရောက်သွားလဲဆိုတာ စောင့်ကြည့်နိုင်ပါတယ်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   }
-  },
-  {
-   "id": "curated:ai-agents-wrote-most-of-the-new-windows-11-photos-gallery",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "AI agents wrote most of the new Windows 11 Photos gallery",
-   "org": "Microsoft",
-   "src": "gHacks, on a Microsoft post",
-   "area": "agents",
-   "what": "Microsoft explained how AI agents wrote most of the new gallery code in Windows 11 Photos, first with Claude Code and later with GitHub Copilot. Agents kept bringing back bugs that were already fixed, so the team wrote down what each new agent must know. People still give the final approval.",
-   "points": [
-    "Microsoft explained how AI agents wrote most of the new gallery code in Windows 11 Photos.",
-    "The team used Claude Code first and GitHub Copilot later.",
-    "Agents kept bringing back fixed bugs, so the team wrote down what each new agent must know.",
-    "People still give the final approval."
-   ],
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/library/e5a84610daacbd.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Windows 11 Photos ၏ gallery အသစ်အများစုကို AI agent များ ရေးသားခဲ့",
-    "points": [
-     "Windows 11 Photos ရှိ gallery code အသစ်အများစုကို AI agent များက မည်သို့ရေးသားခဲ့သည်ကို Microsoft က ရှင်းပြခဲ့သည်။",
-     "အဖွဲ့သည် ပထမတွင် Claude Code ကို သုံးခဲ့ပြီး နောက်ပိုင်းတွင် GitHub Copilot ကို သုံးခဲ့သည်။",
-     "Agent များက ပြင်ပြီးသား bug များကို ထပ်ခါထပ်ခါ ပြန်ဖြစ်စေသဖြင့် agent အသစ်တိုင်း သိထားရမည့်အချက်များကို အဖွဲ့က ရေးမှတ်ထားခဲ့သည်။",
-     "နောက်ဆုံးအတည်ပြုချက်ကို လူများကသာ ပေးဆဲဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:flux-video-upscaler-v2",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "FLUX Video Upscaler V2",
-   "org": "Black Forest Labs",
-   "src": "i-SCOOP and Black Forest Labs' post",
-   "area": "media",
-   "what": "Turns a 480p video into 4K in one pass and takes clips up to 60 seconds, up from 20. The strongest mode may change small details such as faces.",
-   "points": [
-    "Black Forest Labs' FLUX Video Upscaler V2 turns a 480p video into 4K in one pass.",
-    "It takes clips up to 60 seconds long, up from 20.",
-    "The strongest mode may change small details such as faces."
-   ],
-   "types": [
-    "video"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/library/c728afa92152a8.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "FLUX Video Upscaler V2",
-    "points": [
-     "Black Forest Labs ၏ FLUX Video Upscaler V2 သည် 480p ဗီဒီယိုကို တစ်ကြိမ်တည်း လုပ်ဆောင်ရုံဖြင့် 4K အဖြစ် ပြောင်းပေးသည်။",
-     "ယခင် 20 စက္ကန့်မှ တိုးလာပြီး 60 စက္ကန့်အထိ ရှည်သော ဗီဒီယိုများကို လက်ခံနိုင်သည်။",
-     "အပြင်းဆုံး mode သည် မျက်နှာကဲ့သို့သော အသေးစိတ်အချက်လေးများကို ပြောင်းလဲသွားစေနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:claude-can-save-website-logins",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Claude can save website logins",
-   "org": "Anthropic",
-   "src": "The Next Web",
-   "area": "agents",
-   "what": "A beta that lets Claude sign in to websites for you, also in scheduled tasks. By default you approve each sign-in with a passkey. It is rolling out to paid users in the US only, with no date for other countries.",
-   "points": [
-    "Anthropic has a beta that lets Claude sign in to websites for you.",
-    "It also works in scheduled tasks.",
-    "By default, you approve each sign-in with a passkey.",
-    "It is rolling out to paid US users only, with no date for other countries."
-   ],
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/library/d06fd8f892c025.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Claude က website login တွေကို သိမ်းပေးနိုင်ပြီ",
-    "points": [
-     "Anthropic မှာ Claude က သင့်ကိုယ်စား website တွေကို sign in ဝင်ပေးနိုင်တဲ့ beta တစ်ခု ရှိပါတယ်။",
-     "အချိန်ဇယားသတ်မှတ်ထားတဲ့ task တွေမှာလည်း အလုပ်လုပ်ပါတယ်။",
-     "ပုံမှန်သတ်မှတ်ချက်အရ sign in ဝင်တိုင်း သင်က passkey နဲ့ ခွင့်ပြုပေးရပါတယ်။",
-     "US က အခကြေးငွေပေးသုံးသူတွေအတွက်သာ စတင်ဖြန့်ချိနေပြီး အခြားနိုင်ငံတွေအတွက် ရက်စွဲ မသတ်မှတ်ရသေးပါဘူး။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:omni-agent",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Omni-Agent",
-   "org": "Omni-Verses",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "agents",
-   "what": "An open-source tool layer that helps any language model read unusual files, such as medical scans, LiDAR, brain signals and earthquake data, with no training. In the authors' own tests it raised answer accuracy by 8.8 points on average across ten models.",
-   "points": [
-    "Omni-Agent is an open-source tool layer that helps any language model read unusual files, with no training.",
-    "It handles medical scans, LiDAR, brain signals and earthquake data, among others.",
-    "It raised answer accuracy by 8.8 points on average across ten models in the authors' own tests."
-   ],
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/library/093b0696994205.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Omni-Agent",
-    "points": [
-     "Omni-Agent သည် မည်သည့် language model ကိုမဆို လေ့ကျင့်မှု မလိုဘဲ ထူးခြားသော ဖိုင်အမျိုးအစားများ ဖတ်နိုင်ရန် ကူညီပေးသည့် open-source tool layer တစ်ခု ဖြစ်သည်။",
-     "၎င်းသည် ဆေးဘက်ဆိုင်ရာ scan များ၊ LiDAR၊ ဦးနှောက်လှိုင်း အချက်ပြများနှင့် ငလျင်ဒေတာ စသည်တို့ကို ကိုင်တွယ်နိုင်သည်။",
-     "စာရေးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ၎င်းသည် model ဆယ်ခု၌ အဖြေတိကျမှုကို ပျမ်းမျှ 8.8 point မြှင့်တင်ပေးခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:minimax-m4-helps-design-a-chip",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "MiniMax M4 helps design a chip",
-   "org": "MiniMax",
-   "src": "Pandaily and AI Affairs",
-   "area": "research",
-   "what": "MiniMax says its M4 model wrote the design code for an AI accelerator with about 4.3 million logic gates. It passed tests on reprogrammable chips, but no real chip has been reported. MiniMax also signed deals with four Chinese chip design software firms.",
-   "points": [
-    "MiniMax says its M4 model wrote the design code for an AI accelerator.",
-    "The design has about 4.3 million logic gates.",
-    "It passed tests on reprogrammable chips, but no real chip has been reported.",
-    "MiniMax also signed deals with four Chinese chip design software firms."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/library/e3ff469ca77de4.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "MiniMax M4 က chip ဒီဇိုင်းထုတ်ရာတွင် ကူညီ",
-    "points": [
-     "MiniMax က ၎င်း၏ M4 model သည် AI accelerator တစ်ခုအတွက် ဒီဇိုင်း code ကို ရေးသားခဲ့သည်ဟု ဆိုသည်။",
-     "ဤဒီဇိုင်းတွင် logic gate 4.3 million ခန့် ပါဝင်သည်။",
-     "ပြန်လည် program ရေးသွင်းနိုင်သော chip များပေါ်တွင် စမ်းသပ်မှုများ အောင်မြင်ခဲ့သော်လည်း chip အစစ် ထုတ်လုပ်ထားကြောင်း ဖော်ပြထားခြင်း မရှိသေးပါ။",
-     "MiniMax သည် တရုတ် chip ဒီဇိုင်း software ကုမ္ပဏီ လေးခုနှင့်လည်း သဘောတူညီချက်များ လက်မှတ်ရေးထိုးခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:nvidia-wants-to-be-a-frontier-model-company",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "NVIDIA wants to be a frontier model company",
-   "org": "NVIDIA",
-   "src": "Vector Wire, on the No Priors podcast",
-   "area": "other",
-   "what": "Jensen Huang said on the No Priors podcast that NVIDIA will push its open Nemotron models toward the frontier, next to its robot and driving models. He doesn't expect to beat OpenAI, Anthropic, Google or xAI at general models.",
-   "points": [
-    "Jensen Huang said NVIDIA will push its open Nemotron models toward the frontier.",
-    "The work will sit next to NVIDIA's robot and driving models.",
-    "He doesn't expect to beat OpenAI, Anthropic, Google or xAI at general models.",
-    "Huang made the comments on the No Priors podcast."
-   ],
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/a2c30382659df9.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "NVIDIA က frontier model ကုမ္ပဏီ ဖြစ်လိုနေ",
-    "points": [
-     "NVIDIA သည် ၎င်း၏ open Nemotron model များကို frontier (ရှေ့တန်းအဆင့်) သို့ရောက်အောင် တွန်းတင်မည်ဟု Jensen Huang က ပြောကြားခဲ့သည်။",
-     "ဤလုပ်ငန်းကို NVIDIA ၏ robot နှင့် ယာဉ်မောင်း model များနှင့်အတူ ယှဉ်တွဲလုပ်ဆောင်မည်။",
-     "ယေဘုယျသုံး model များတွင် OpenAI၊ Anthropic၊ Google သို့မဟုတ် xAI ကို ကျော်နိုင်လိမ့်မည်ဟု သူ မမျှော်လင့်ပါ။",
-     "Huang က ဤမှတ်ချက်များကို No Priors podcast တွင် ပြောကြားခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
    }
   }
  ]
