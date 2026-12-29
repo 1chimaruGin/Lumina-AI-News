@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:32+09:00",
+ "updated": "2026-12-30T02:33+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -697,20 +697,20 @@
    "date": "2026-12-30",
    "period": "Dec 30",
    "by": "claude",
-   "lead": "Google says an attacker copied code from two Gemini 4 models in a test system.",
-   "point": "Google says an attacker copied code from two Gemini 4 models in a test system.",
+   "lead": "Google says an attacker copied code from two Gemini 4 models.",
+   "point": "Google says an attacker copied code from two Gemini 4 models.",
    "blocks": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
      "area": "frontier",
-     "head": "Attacker copied code from two Gemini 4 models",
+     "head": "Attacker copied Gemini 4 code",
      "text": "Google saw no access to customer, user or training data. Reports say it hasn't said whether model weights were taken."
     },
     {
      "id": "curated:gamma-zero",
      "area": "vlm",
-     "head": "Gamma-Zero plans whole-body moves for humanoid robots",
-     "text": "It imagines the next video, then plans the movement. It finished 30 of 40 home tasks on a real robot, but struggles in unseen scenes.",
+     "head": "Gamma-Zero plans whole-body humanoid movement",
+     "text": "It imagines the next video, then plans the movement. On a real Unitree G1 it finished 30 of 40 home tasks, but it struggles in unseen scenes.",
      "viz": {
       "kind": "compare",
       "title": "Home tasks finished out of 40",
@@ -733,29 +733,29 @@
      "id": "feed:9986548295bf",
      "area": "other",
      "head": "Anthropic apologizes for hidden data collection",
-     "text": "A hidden module in Claude Desktop collected device data. Anthropic says fewer than 10 percent of personal accounts were affected, and it is deleting the data."
+     "text": "A hidden Claude Desktop module collected device data. Anthropic says it affected fewer than 10 percent of personal accounts and the data is being deleted."
     },
     {
      "id": "feed:91e4d69ff76f",
      "area": "other",
      "head": "Sony may have trained AI on PlayStation data",
-     "text": "The Verge reports this may have gone on for months before users were told. Privacy policy notices went out as of December 26."
+     "text": "The Verge reports this may have gone on for months. Users were told only last week."
     },
     {
      "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
      "area": "other",
-     "head": "OpenAI reportedly plans to sell its AI chip",
-     "text": "The Financial Times says the chip is for running models, not training them. OpenAI has not announced a sales plan."
+     "head": "OpenAI reportedly plans to sell its chip",
+     "text": "The Financial Times says OpenAI wants to sell its chip for running models to other companies. OpenAI hasn't announced a sales plan."
     },
     {
-     "id": "curated:omnivia",
-     "area": "omni",
-     "head": "Sber's open voice assistant listens while speaking",
-     "text": "OMNIVIA can also see your camera or screen, and lets you swap the language model. It speaks Russian only."
+     "id": "curated:grok-4-8-stays-in-a-private-beta",
+     "area": "frontier",
+     "head": "Grok 4.8 stays in private beta",
+     "text": "Many expected a public release on December 29. Elon Musk says testing is limited to SpaceX, Tesla and trusted partners."
     }
    ],
-   "trend": "Trust is the day's main theme. Google, Anthropic and Sony all face questions about how code or user data was handled.",
-   "focus": "Gamma-Zero is the one to study: it predicts video and hand paths before planning whole-body action. Its released weights cover only two simulators.",
+   "trend": "Trust is a shared theme today. Google faces a code theft, while Anthropic and Sony face questions about user data.",
+   "focus": "Gamma-Zero links video prediction to whole-body control on a real robot. Its released weights cover only two simulators, so real-world reuse is unproven.",
    "refs": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
@@ -788,56 +788,56 @@
      "src": "AI Brief and BlockBeats, on a Financial Times report"
     },
     {
-     "id": "curated:omnivia",
-     "title": "OMNIVIA",
+     "id": "curated:grok-4-8-stays-in-a-private-beta",
+     "title": "Grok 4.8 stays in a private beta",
      "url": "",
-     "src": "arXiv paper and Hugging Face model card"
+     "src": "Wccftech and DEV Community, on Musk's post"
     }
    ],
    "my": {
-    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် စမ်းသပ်စနစ်တစ်ခုအတွင်းရှိ Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ပြောကြားသည်။",
-    "trend": "ယနေ့၏ အဓိက အကြောင်းအရာမှာ ယုံကြည်မှုဖြစ်သည်။ Google၊ Anthropic နှင့် Sony တို့အားလုံးသည် code သို့မဟုတ် အသုံးပြုသူ data များကို ကိုင်တွယ်ပုံနှင့် ပတ်သက်သော မေးခွန်းများ ရင်ဆိုင်နေရသည်။",
-    "focus": "လေ့လာသင့်သည်မှာ Gamma-Zero ဖြစ်သည်။ ၎င်းသည် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို မစီစဉ်မီ video နှင့် လက်လှုပ်ရှားရာ လမ်းကြောင်းများကို ခန့်မှန်းသည်။ ထုတ်ပြန်ထားသော weights များသည် simulator နှစ်ခုအတွက်သာ ဖြစ်သည်။",
-    "src": "8caf88f397f0",
+    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ကြောင်း Google က ပြောသည်။",
+    "trend": "ယနေ့တွင် ယုံကြည်မှုသည် ဘုံအကြောင်းအရာ ဖြစ်သည်။ Google သည် code ခိုးယူခံရမှုကို ရင်ဆိုင်နေရပြီး Anthropic နှင့် Sony တို့သည် အသုံးပြုသူ data ဆိုင်ရာ မေးခွန်းများကို ရင်ဆိုင်နေရသည်။",
+    "focus": "Gamma-Zero သည် video ခန့်မှန်းခြင်းကို စက်ရုပ်အစစ်၏ ကိုယ်လုံးထိန်းချုပ်မှုနှင့် ချိတ်ဆက်ပေးသည်။ ထုတ်ပြန်ထားသော weights များသည် simulator နှစ်ခုအတွက်သာ ဖြစ်သဖြင့် လက်တွေ့ကမ္ဘာတွင် ပြန်လည်အသုံးပြုနိုင်မှုကို သက်သေမပြရသေးပါ။",
+    "src": "12878c9ef669",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "တိုက်ခိုက်သူသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့",
-      "text": "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် training data များကို ဝင်ရောက်ကြည့်ရှုမှု မတွေ့ရှိကြောင်း Google က ဆိုသည်။ model weights များ ယူဆောင်ခံရခြင်း ရှိ၊ မရှိကို ၎င်းက မပြောကြားသေးကြောင်း သတင်းများအရ သိရသည်။"
+      "head": "တိုက်ခိုက်သူက Gemini 4 code ကို ကူးယူခဲ့",
+      "text": "ဖောက်သည်၊ အသုံးပြုသူ သို့မဟုတ် training data များကို ဝင်ရောက်ကြည့်ရှုခံရခြင်း မတွေ့ရှိကြောင်း Google က ဆိုသည်။ Model weights များ ယူဆောင်ခံရခြင်း ရှိ၊ မရှိကို Google က မပြောသေးကြောင်း သတင်းများတွင် ဖော်ပြသည်။"
      },
      {
-      "head": "Gamma-Zero သည် လူသားပုံစံ စက်ရုပ်များအတွက် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်",
-      "text": "၎င်းသည် နောက်လာမည့် video ကို ပုံဖော်ပြီးနောက် လှုပ်ရှားမှုကို စီစဉ်သည်။ စက်ရုပ်အစစ်ပေါ်တွင် အိမ်အလုပ် 40 အနက် 30 ကို ပြီးမြောက်ခဲ့သော်လည်း မမြင်ဖူးသော မြင်ကွင်းများတွင် အခက်အခဲရှိသည်။",
+      "head": "Gamma-Zero က humanoid ၏ ကိုယ်လုံးလှုပ်ရှားမှုကို စီစဉ်",
+      "text": "၎င်းသည် နောက်လာမည့် video ကို ပုံဖော်ပြီးနောက် လှုပ်ရှားမှုကို စီစဉ်သည်။ Unitree G1 စက်ရုပ်အစစ်တွင် အိမ်တွင်းအလုပ် 40 အနက် 30 ကို ပြီးမြောက်ခဲ့သော်လည်း မမြင်ဖူးသော မြင်ကွင်းများတွင် အခက်တွေ့သည်။",
       "viz": {
-       "title": "အိမ်အလုပ် 40 အနက် ပြီးမြောက်မှု",
-       "unit": "အလုပ်",
+       "title": "အိမ်တွင်းအလုပ် 40 အနက် ပြီးမြောက်မှု",
+       "unit": "ခု",
        "rows": [
         {
          "label": "Gamma-Zero",
          "note": "Unitree G1 စက်ရုပ်အစစ်ပေါ်တွင်"
         },
         {
-         "label": "စမ်းသပ်ခဲ့သည့် အကောင်းဆုံး ပြိုင်ဘက်",
+         "label": "စမ်းသပ်ထားသော အကောင်းဆုံးပြိုင်ဘက်",
          "note": "စာတမ်းရေးသူများ ရွေးချယ်စမ်းသပ်ထားသည်"
         }
        ]
       }
      },
      {
-      "head": "Anthropic သည် လျှို့ဝှက် data ကောက်ယူမှုအတွက် တောင်းပန်",
-      "text": "Claude Desktop အတွင်းရှိ ဝှက်ထားသော module တစ်ခုသည် စက်ပစ္စည်း data များကို ကောက်ယူခဲ့သည်။ ကိုယ်ပိုင် account များ၏ 10 ရာခိုင်နှုန်းအောက်သာ ထိခိုက်ခဲ့ပြီး ထို data များကို ဖျက်နေကြောင်း Anthropic က ဆိုသည်။"
+      "head": "လျှို့ဝှက် data ကောက်ယူမှုအတွက် Anthropic တောင်းပန်",
+      "text": "Claude Desktop ရှိ ဝှက်ထားသော module တစ်ခုသည် စက်ပစ္စည်း data များကို ကောက်ယူခဲ့သည်။ ကိုယ်ပိုင်အကောင့်များ၏ 10 ရာခိုင်နှုန်းအောက်ကို သက်ရောက်ခဲ့ပြီး data များကို ဖျက်နေကြောင်း Anthropic က ဆိုသည်။"
      },
      {
-      "head": "Sony သည် PlayStation data ဖြင့် AI ကို လေ့ကျင့်ခဲ့ခြင်း ဖြစ်နိုင်",
-      "text": "အသုံးပြုသူများကို အသိမပေးမီ ဤသို့ လအတန်ကြာ ပြုလုပ်ခဲ့ခြင်း ဖြစ်နိုင်ကြောင်း The Verge က ဖော်ပြသည်။ ကိုယ်ရေးအချက်အလက် မူဝါဒ အသိပေးချက်များကို December 26 အထိ ပေးပို့ခဲ့သည်။"
+      "head": "Sony သည် PlayStation data ဖြင့် AI ကို train ခဲ့ဖွယ်ရှိ",
+      "text": "ယင်းသို့ ပြုလုပ်မှုသည် လပေါင်းများစွာ ကြာခဲ့နိုင်ကြောင်း The Verge က ဖော်ပြသည်။ အသုံးပြုသူများကို ပြီးခဲ့သည့်အပတ်ကျမှသာ အသိပေးခဲ့သည်။"
      },
      {
-      "head": "OpenAI သည် ၎င်း၏ AI chip ကို ရောင်းချရန် စီစဉ်နေဟုဆို",
-      "text": "ထို chip သည် model များကို လေ့ကျင့်ရန်မဟုတ်ဘဲ run ရန်အတွက် ဖြစ်ကြောင်း Financial Times က ဆိုသည်။ OpenAI သည် ရောင်းချမည့် အစီအစဉ်ကို မကြေညာသေးပါ။"
+      "head": "OpenAI က ၎င်း၏ chip ကို ရောင်းရန် စီစဉ်နေဟု ဆို",
+      "text": "OpenAI သည် model များ run ရန်အတွက် ၎င်း၏ chip ကို အခြားကုမ္ပဏီများသို့ ရောင်းလိုကြောင်း Financial Times က ဆိုသည်။ OpenAI က ရောင်းချရေးအစီအစဉ်ကို မကြေညာသေးပါ။"
      },
      {
-      "head": "Sber ၏ open အသံ assistant သည် စကားပြောနေစဉ် နားထောင်နိုင်",
-      "text": "OMNIVIA သည် သင်၏ camera သို့မဟုတ် screen ကိုလည်း ကြည့်ရှုနိုင်ပြီး language model ကို ပြောင်းလဲအသုံးပြုခွင့် ပေးသည်။ ၎င်းသည် ရုရှားဘာသာစကားကိုသာ ပြောသည်။"
+      "head": "Grok 4.8 သည် private beta အဖြစ် ဆက်ရှိနေ",
+      "text": "December 29 ရက်တွင် အများသုံးအဖြစ် ထုတ်ပြန်မည်ဟု လူအများက မျှော်လင့်ခဲ့ကြသည်။ စမ်းသပ်မှုကို SpaceX၊ Tesla နှင့် ယုံကြည်ရသော မိတ်ဖက်များအတွက်သာ ကန့်သတ်ထားကြောင်း Elon Musk က ဆိုသည်။"
      }
     ]
    }
@@ -3359,6 +3359,78 @@
    }
   },
   {
+   "id": "feed:7bb400675315",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Nvidia's biggest startup bets since 2023",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch roundup of Nvidia's largest investments in AI startups, from AI labs to robots.",
+   "body": "TechCrunch has listed Nvidia's largest startup investments since 2023. The list runs from AI labs to robotics companies.\n\nThe article says Nvidia has used its growing wealth to invest in more than 100 AI startups over the last few years. It is useful for readers who follow AI funding and the companies Nvidia backs.",
+   "why": "It helps builders see which AI companies have financial ties to a major chip supplier.",
+   "points": [
+    "TechCrunch rounds up Nvidia's largest startup investments since 2023.",
+    "Nvidia has invested in more than 100 AI startups over the last few years.",
+    "The list covers companies from AI labs to robotics."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/76e43a0fce2cd5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2023 ခုနှစ်မှစ၍ Nvidia ၏ အကြီးမားဆုံး startup ရင်းနှီးမြှုပ်နှံမှုများ",
+    "points": [
+     "TechCrunch က 2023 ခုနှစ်မှစ၍ Nvidia ၏ အကြီးမားဆုံး startup ရင်းနှီးမြှုပ်နှံမှုများကို စုစည်းဖော်ပြထားပါသည်။",
+     "Nvidia သည် ပြီးခဲ့သည့် နှစ်အနည်းငယ်အတွင်း AI startup 100 ကျော်တွင် ရင်းနှီးမြှုပ်နှံခဲ့ပါသည်။",
+     "ယင်းစာရင်းတွင် AI lab များမှသည် စက်ရုပ်နည်းပညာအထိ နယ်ပယ်စုံ ကုမ္ပဏီများ ပါဝင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
+   "id": "feed:bb7cf6f444d2",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch article collecting predictions from AI investors and founders about costs, competition and infrastructure in 2027.",
+   "body": "TechCrunch gathered predictions for 2027 from AI investors and founders. They expect AI to become cheaper to use but more expensive to build.\n\nThey also predict consolidation in infrastructure and pressure on the pricing power of frontier labs. The article says these shifts will change how AI companies compete and where investors place their next bets. It is for founders, investors and teams planning AI budgets.",
+   "why": "Lower usage prices and infrastructure consolidation would affect how teams choose vendors and plan costs.",
+   "points": [
+    "Investors and founders predict AI will be cheaper to use in 2027.",
+    "They expect building AI to cost more.",
+    "They also predict infrastructure consolidation and pressure on frontier labs' pricing power."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/efcab5d99d5c5b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2027 ခုနှစ်တွင် AI ကို အသုံးပြုရန် ပိုမိုဈေးသက်သာလာပြီး တည်ဆောက်ရန် ပိုမိုဈေးကြီးလာမည်",
+    "points": [
+     "2027 ခုနှစ်တွင် AI ကို အသုံးပြုရသည့် ကုန်ကျစရိတ် ပိုမိုသက်သာလာမည်ဟု ရင်းနှီးမြှုပ်နှံသူများနှင့် တည်ထောင်သူများက ခန့်မှန်းကြပါသည်။",
+     "AI တည်ဆောက်ခြင်းအတွက် ကုန်ကျစရိတ် ပိုမိုများပြားလာမည်ဟု ၎င်းတို့က မျှော်လင့်ကြပါသည်။",
+     "အခြေခံအဆောက်အအုံများ စုစည်းပေါင်းစပ်လာမည်ဖြစ်ပြီး ရှေ့တန်းရောက် AI lab (frontier lab) များ၏ ဈေးနှုန်းသတ်မှတ်နိုင်စွမ်းအပေါ် ဖိအားများ ရှိလာမည်ဟုလည်း ခန့်မှန်းကြပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   }
+  },
+  {
    "id": "curated:hypa",
    "kind": "post",
    "date": "2026-12-28",
@@ -4461,6 +4533,46 @@
    "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "paper:2612.45136",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Code2Pref",
+   "url": "https://huggingface.co/papers/2612.45136",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on using executable visual code constraints to build preference data for text-to-image models.",
+   "body": "Code2Pref builds multimodal preference data from visual code. It uses executable code constraints to construct the data.\n\nThe authors report that this improves reward model evaluation and reinforcement learning for text-to-image diffusion models. The work is relevant to researchers who train image generators or the reward models that score them.",
+   "why": "It gives teams that tune image models a code-based way to build preference data.",
+   "points": [
+    "Code2Pref builds multimodal preference data from executable visual code constraints.",
+    "The authors report better reward model evaluation.",
+    "It also improves reinforcement learning for text-to-image diffusion models."
+   ],
+   "types": [
+    "image"
+   ],
+   "score": 12,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/bd0c5c2f7dca99.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Code2Pref",
+    "points": [
+     "Code2Pref သည် execute လုပ်နိုင်သော visual code ကန့်သတ်ချက်များမှ multimodal preference data ကို တည်ဆောက်ပါသည်။",
+     "Reward model အကဲဖြတ်မှု ပိုမိုကောင်းမွန်လာကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားပါသည်။",
+     "၎င်းသည် text-to-image diffusion model များအတွက် reinforcement learning ကိုလည်း ပိုမိုကောင်းမွန်စေပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-30",
+    "art_ok": "2026-12-30"
    }
   },
   {
@@ -17820,114 +17932,6 @@
      "MIT Technology Review သည် ၎င်း၏ နယ်စပ်သေဆုံးမှုများ စုံစမ်းဖော်ထုတ်ချက်မှ ဒေတာများကို ဖွင့်ပေးလျက်ရှိသည်။",
      "ထိုစုံစမ်းဖော်ထုတ်ချက်သည် အဆင့်မြင့် စောင့်ကြည့်ရေးနည်းပညာဖြင့် စောင့်ကြည့်ထားသော ဧရိယာများအတွင်း သေဆုံးမှုများကို လေ့လာထားသည်။",
      "ဤဒေတာကို အခြားသူများ ခွဲခြမ်းစိတ်ဖြာပြီး ဆက်လက်အသုံးချနိုင်ရန် ရည်ရွယ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:394918179be1",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Federal surveillance video and border deaths",
-   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-   "org": "MIT Technology Review",
-   "src": "MIT Technology Review",
-   "area": "other",
-   "what": "An MIT Technology Review report says federal surveillance video could help explain deaths at the US-Mexico border, but local investigators do not see it.",
-   "body": "MIT Technology Review reports that federal surveillance video could reveal the truth about border deaths, but that local investigators don't see it.\n\nThe story follows Armando Ramírez, whose son Edson crossed the US-Mexico border on foot in September 2022. Border Patrol agents found Edson's body.\n\nAn investigator from the San Diego County Medical Examiner's Office later called Ramírez to go through the autopsy results.",
-   "why": "It shows that surveillance systems may do little for accountability if the footage does not reach investigators.",
-   "points": [
-    "Federal video could help explain border deaths, but local investigators don't see it.",
-    "The report follows the family of Edson Ramírez, who crossed the border in September 2022.",
-    "The San Diego County Medical Examiner's Office shared the autopsy results with his father."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/323fd6676d7d98.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ဖက်ဒရယ် စောင့်ကြည့်ရေး ဗီဒီယိုနှင့် နယ်စပ်သေဆုံးမှုများ",
-    "points": [
-     "ဖက်ဒရယ် ဗီဒီယိုက နယ်စပ်သေဆုံးမှုများ၏ အကြောင်းရင်းကို ဖော်ထုတ်ရာတွင် အထောက်အကူ ဖြစ်နိုင်သော်လည်း ဒေသတွင်း စုံစမ်းစစ်ဆေးသူများမှာ ၎င်းကို ကြည့်ခွင့်မရကြပါ။",
-     "ဤသတင်းဆောင်းပါးသည် 2022 ခုနှစ် စက်တင်ဘာလတွင် နယ်စပ်ကို ဖြတ်ကျော်ခဲ့သော Edson Ramírez ၏ မိသားစုအကြောင်းကို ခြေရာခံ ဖော်ပြထားသည်။",
-     "San Diego County Medical Examiner's Office က ရင်ခွဲစစ်ဆေးမှုရလဒ်များကို သူ့ဖခင်အား မျှဝေခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:a22e85875d45",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "UK judge suggests better prompts for AI-written complaints",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "org": "Ars Technica",
-   "src": "Ars Technica",
-   "area": "other",
-   "what": "A UK judge facing a flood of AI-written complaints has suggested that people use better prompts, including the instruction \"Avoid Americanisms.\"",
-   "body": "A UK judge dealing with a large number of AI-written complaints has suggested better prompts. One piece of advice is to \"avoid Americanisms.\"\n\nArs Technica sums up the problem this way: without good prompts, AI writes too many words too quickly.",
-   "why": "It shows how long AI-written text can burden the people who must read it, so tools should control length and style.",
-   "points": [
-    "A UK judge is drowning in AI-written complaints, according to Ars Technica.",
-    "The judge suggests better prompts, including \"Avoid Americanisms.\"",
-    "The core problem is that poorly prompted AI writes too much, too quickly."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/78faa1a29f9f96.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "AI ရေးသော တိုင်ကြားစာများအတွက် ပိုကောင်းသည့် prompt များသုံးရန် UK တရားသူကြီး အကြံပြု",
-    "points": [
-     "Ars Technica ၏ အဆိုအရ UK တရားသူကြီးတစ်ဦးသည် AI ရေးသော တိုင်ကြားစာများကြားတွင် နစ်မြုပ်နေရသည်။",
-     "တရားသူကြီးက \"Avoid Americanisms\" (အမေရိကန်အသုံးအနှုန်းများကို ရှောင်ပါ) အပါအဝင် ပိုကောင်းသည့် prompt များကို အကြံပြုထားသည်။",
-     "အဓိကပြဿနာမှာ prompt ညံ့ညံ့ပေးထားသော AI က အလွန်များပြားစွာ၊ အလွန်မြန်ဆန်စွာ ရေးထုတ်ခြင်း ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "feed:1ba380494426",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Chip crunch expected to worsen in 2027",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "org": "Ars Technica",
-   "src": "Ars Technica",
-   "area": "other",
-   "what": "Ars Technica reports that the chip shortage is expected to get worse in 2027, as Trump warns of a \"large-scale trade war.\"",
-   "body": "The chip crunch is expected to worsen in 2027, Ars Technica reports. The news comes as Trump warns of a \"large-scale trade war.\"\n\nOne concern is a feared Chinese crackdown on rare earths, which could slow chip production around the world.",
-   "why": "Tighter chip supply could affect hardware plans for teams that depend on it to train or run AI.",
-   "points": [
-    "The chip shortage is expected to get worse in 2027.",
-    "Trump has warned of a \"large-scale trade war.\"",
-    "A feared Chinese crackdown on rare earths could slow global chip production."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/8adfb729cee7be.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "ချစ်ပ်ရှားပါးမှု 2027 တွင် ပိုဆိုးလာမည်ဟု ခန့်မှန်း",
-    "points": [
-     "ချစ်ပ်ရှားပါးမှုသည် 2027 တွင် ပိုမိုဆိုးရွားလာမည်ဟု ခန့်မှန်းထားသည်။",
-     "Trump က \"ကြီးမားသော ကုန်သွယ်ရေးစစ်ပွဲ\" အကြောင်း သတိပေးထားသည်။",
-     "တရုတ်က rare earth (ရှားပါးမြေသတ္တုများ) အပေါ် ထိန်းချုပ်နှိမ်နင်းလာမည်ဟု စိုးရိမ်နေရပြီး ယင်းက ကမ္ဘာ့ချစ်ပ်ထုတ်လုပ်မှုကို နှေးကွေးစေနိုင်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
