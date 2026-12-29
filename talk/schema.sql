@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS comments (
   owner   INTEGER NOT NULL DEFAULT 0,
   hidden  INTEGER NOT NULL DEFAULT 0,
   created INTEGER NOT NULL,
-  who     TEXT NOT NULL           -- one-way hash of IP + a salt that changes every day
+  who     TEXT NOT NULL           -- hash of IP + a salt replaced daily; cleared after a day
 );
 CREATE INDEX IF NOT EXISTS comments_story ON comments (story, created);
 CREATE INDEX IF NOT EXISTS comments_recent ON comments (created);

@@ -1,8 +1,10 @@
 // Lumina talk: likes, comments and replies for Lumina AI News.
 // Runs as a Cloudflare Worker with one D1 database. Collects as little as it can:
 // a name the reader types, their words, a random id their browser made (for one like
-// per story), and a one-way hash of their IP with a salt that changes every day
-// (for rate limits). No email, no raw IP, no cookies.
+// per story), and a hash of their IP with a random salt that is replaced every day
+// (for rate limits and the repeat check). Old salts are deleted and the hash is cleared
+// from comments after a day, so it can't be matched back to an IP later.
+// No email, no raw IP, no cookies.
 
 const MAX_NAME = 32;
 const MAX_BODY = 600;
@@ -16,9 +18,12 @@ const LIMITS = {
   like1h: 150,                     // likes and unlikes per person, per hour
 };
 // Names only the owner may use (compared without spaces, dots, dashes or case).
-const RESERVED = ["lumina", "luminaainews", "luminaai", "luminanews", "1chimarugin",
-  "chimarugin", "kyitharhein", "admin", "administrator", "owner", "moderator", "mod",
-  "official", "staff", "support", "anthropic", "claude"];
+// The brand and the owner's own handles are blocked anywhere in a name; common words only
+// when they are the whole name, so real names like Mahmod or Claudette still work.
+const RESERVED_ANYWHERE = ["luminaai", "luminanews", "1chimarugin", "chimarugin", "kyitharhein"];
+const RESERVED_WHOLE = ["lumina", "admin", "administrator", "owner", "siteowner", "moderator",
+  "mod", "official", "staff", "support", "anthropic", "claude", "system"];
+const OWNER_TRIES = 8;              // wrong owner keys per person, per hour
 
 const now = () => Date.now();
 const json = (data, status, cors) => new Response(JSON.stringify(data), {
@@ -44,19 +49,22 @@ async function sha(text) {
   return [...new Uint8Array(d)].slice(0, 12).map(b => b.toString(16).padStart(2, "0")).join("");
 }
 
-async function secretSalt(env) {
-  const row = await env.DB.prepare("SELECT v FROM meta WHERE k='salt'").first();
+const today = () => new Date().toISOString().slice(0, 10);
+
+// A random salt for today only. Yesterday's is deleted by the daily clean-up.
+async function dailySalt(env) {
+  const k = "salt:" + today();
+  const row = await env.DB.prepare("SELECT v FROM meta WHERE k=?").bind(k).first();
   if (row) return row.v;
   const v = [...crypto.getRandomValues(new Uint8Array(24))].map(b => b.toString(16).padStart(2, "0")).join("");
-  await env.DB.prepare("INSERT OR IGNORE INTO meta (k, v) VALUES ('salt', ?)").bind(v).run();
-  return (await env.DB.prepare("SELECT v FROM meta WHERE k='salt'").first()).v;
+  await env.DB.prepare("INSERT OR IGNORE INTO meta (k, v) VALUES (?, ?)").bind(k, v).run();
+  return (await env.DB.prepare("SELECT v FROM meta WHERE k=?").bind(k).first()).v;
 }
 
-// Who is this, for rate limits only: changes every day and can't be turned back into an IP.
+// Who is this, for rate limits and the repeat check only. Changes every day.
 async function whoHash(req, env) {
   const ip = req.headers.get("cf-connecting-ip") || "0";
-  const day = new Date().toISOString().slice(0, 10);
-  return sha((await secretSalt(env)) + "|" + day + "|" + ip);
+  return sha((await dailySalt(env)) + "|" + ip);
 }
 
 // Counts one hit and says whether it is still under the limit.
@@ -79,9 +87,12 @@ function isOwner(req, env) {
   return diff === 0;
 }
 
+// Comments keep zero-width spaces and joiners (Burmese line breaks, emoji); names drop them.
+// Both drop control characters and the marks that flip text direction.
 const cleanText = (s, keepLines) => String(s || "")
   .normalize("NFC")
-  .replace(/[\u0000-\u0009\u000B-\u001F\u007F\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g, "")
+  .replace(/[\u0000-\u0009\u000B-\u001F\u007F\u200E\u200F\u202A-\u202E\u2066-\u2069]/g, "")
+  .replace(keepLines ? /[\uFEFF]/g : /[\u200B-\u200D\u2060\uFEFF]/g, "")
   .replace(keepLines ? /[ \t]+/g : /\s+/g, " ")
   .replace(/\n{3,}/g, "\n\n")
   .trim();
@@ -122,7 +133,15 @@ export default {
     let parts;
     try { parts = url.pathname.split("/").filter(Boolean).map(decodeURIComponent); } // v1, s, <story>, like|comment
     catch { return json({ error: "bad" }, 400, cors); }
-    const owner = isOwner(req, env);
+    // Owner key: a few wrong guesses per person per hour, then it stops checking.
+    let owner = false;
+    if (req.headers.get("x-owner-key")) {
+      const who = await whoHash(req, env);
+      const tries = await env.DB.prepare("SELECT n FROM hits WHERE k=? AND exp>?").bind("ok:" + who, now()).first();
+      if (tries && tries.n >= OWNER_TRIES) return json({ error: "slow" }, 429, cors);
+      owner = isOwner(req, env);
+      if (!owner) await underLimit(env, "ok:" + who, OWNER_TRIES, 3600e3);
+    }
     try {
       // Counts for many stories at once (for cards).
       if (req.method === "GET" && parts[0] === "v1" && parts[1] === "counts") {
@@ -168,7 +187,7 @@ export default {
           if (!text) return json({ error: "empty" }, 400, cors);
           if (text.length > MAX_BODY) return json({ error: "long", max: MAX_BODY }, 400, cors);
           if (text.split("\n").length > MAX_LINES) return json({ error: "lines" }, 400, cors);
-          if (!owner && RESERVED.some(r => squash(name).includes(r))) return json({ error: "reserved" }, 400, cors);
+          if (!owner && (RESERVED_ANYWHERE.some(r => squash(name).includes(r)) || RESERVED_WHOLE.includes(squash(name)) || /(^|[^a-z])lumina([^a-z]|$)/i.test(name))) return json({ error: "reserved" }, 400, cors);
           if (!owner && linkCount(text) > MAX_LINKS) return json({ error: "links" }, 400, cors);
           let parent = null;
           if (body.parent != null) {
@@ -221,8 +240,12 @@ export default {
     }
   },
 
-  // Once a day: drop expired rate-limit counters.
+  // Once a day: drop expired counters, old salts, and the hash on comments older than a day.
   async scheduled(event, env) {
-    await env.DB.prepare("DELETE FROM hits WHERE exp < ?").bind(now()).run();
+    await env.DB.batch([
+      env.DB.prepare("DELETE FROM hits WHERE exp < ?").bind(now()),
+      env.DB.prepare("DELETE FROM meta WHERE k LIKE 'salt:%' AND k <> ?").bind("salt:" + today()),
+      env.DB.prepare("UPDATE comments SET who='' WHERE who <> '' AND created < ?").bind(now() - 86400e3),
+    ]);
   },
 };
