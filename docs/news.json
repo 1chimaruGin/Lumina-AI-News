@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:41+09:00",
+ "updated": "2026-12-29T19:22+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -335,7 +335,14 @@
    "by": "claude",
    "lead": "The most useful result this week was a controlled comparison in which a robot policy built on a video model beat one built on a VLM, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
    "trend": "Many robot releases now either predict future video before acting or let a reasoning model plan and call tools while another part handles the movement. Most scores come from the makers' own tests, often only in simulation, while governments in Japan and the US moved on robot funding, driverless car rules and chip exports.",
-   "focus": "In the comparison, learning to predict future video made the difference, and HWM-0 and OpenHumaniom-base are open bases of this kind to tune on your own robot, though neither has independent results. For real-robot evidence, look at Compass 1 (79.4% in navigation, weights out), MoRA-World (average success up from 18% to 66% after training on its data) and WEDex, where the best frontier model reached only 45.2% with five-fingered hands."
+   "focus": "In the comparison, learning to predict future video made the difference, and HWM-0 and OpenHumaniom-base are open bases of this kind to tune on your own robot, though neither has independent results. For real-robot evidence, look at Compass 1 (79.4% in navigation, weights out), MoRA-World (average success up from 18% to 66% after training on its data) and WEDex, where the best frontier model reached only 45.2% with five-fingered hands.",
+   "my": {
+    "lead": "ဒီအပတ်ရဲ့ အသုံးအဝင်ဆုံး ရလဒ်ကတော့ ထိန်းချုပ်ထားတဲ့ နှိုင်းယှဉ်စမ်းသပ်မှုတစ်ခုဖြစ်ပြီး video model ပေါ်မှာ တည်ဆောက်ထားတဲ့ robot policy က VLM ပေါ်မှာ တည်ဆောက်ထားတာကို အနိုင်ရခဲ့ကာ simulation လုပ်ငန်း 114 ခုအနက် 62 ခုမှာ အနိုင်၊ 20 ခုမှာ သရေရပြီး တကယ့် robot စမ်းသပ်မှုတွေမှာ 72% နဲ့ယှဉ်ရင် 78% ကို ပြီးမြောက်ခဲ့ပါတယ်။",
+    "trend": "robot ထုတ်ပြန်မှုအတော်များများဟာ အခုဆိုရင် မလှုပ်ရှားခင် အနာဂတ် video ကို ခန့်မှန်းတာ ဒါမှမဟုတ် reasoning model က အစီအစဉ်ဆွဲပြီး tool တွေကို ခေါ်သုံးနေချိန်မှာ အခြားအစိတ်အပိုင်းက လှုပ်ရှားမှုကို ကိုင်တွယ်တာမျိုး လုပ်ကြပါတယ်။ ရမှတ်အများစုက ထုတ်လုပ်သူတွေရဲ့ ကိုယ်ပိုင်စမ်းသပ်မှုတွေက လာတာဖြစ်ပြီး မကြာခဏဆိုသလို simulation ထဲမှာပဲ စမ်းထားတာပါ၊ တစ်ချိန်တည်းမှာ ဂျပန်နဲ့ အမေရိကန် အစိုးရတွေက robot ရန်ပုံငွေ၊ ယာဉ်မောင်းမဲ့ကား စည်းမျဉ်းတွေနဲ့ chip တင်ပို့မှုတွေအတွက် ဆောင်ရွက်ခဲ့ကြပါတယ်။",
+    "focus": "နှိုင်းယှဉ်မှုမှာ အနာဂတ် video ကို ခန့်မှန်းဖို့ သင်ယူခြင်းက ကွာခြားမှုကို ဖြစ်စေခဲ့ပြီး HWM-0 နဲ့ OpenHumaniom-base တို့ဟာ ကိုယ့် robot ပေါ်မှာ tune လုပ်နိုင်တဲ့ ဒီအမျိုးအစား open base တွေဖြစ်ပေမယ့် နှစ်ခုလုံးမှာ သီးခြားလွတ်လပ်တဲ့ စမ်းသပ်ရလဒ် မရှိသေးပါဘူး။ တကယ့် robot အထောက်အထားအတွက် Compass 1 (navigation မှာ 79.4%၊ weights ထုတ်ပြန်ပြီး)၊ MoRA-World (၎င်းရဲ့ data နဲ့ train ပြီးနောက် ပျမ်းမျှအောင်မြင်မှု 18% ကနေ 66% အထိ တက်) နဲ့ WEDex (အကောင်းဆုံး frontier model တောင် လက်ငါးချောင်းပါ လက်တွေနဲ့ 45.2% ပဲ ရောက်) ကို ကြည့်ပါ။",
+    "src": "5e435416ce6d",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "weekly",
@@ -344,16 +351,30 @@
    "by": "claude",
    "lead": "The week's biggest news was at the frontier: Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same price as 5.5, while OpenAI opened its new GPT-Ada model only to a small group of partners.",
    "trend": "Agents are being given more independent work, and control over them is a growing concern: OpenAI paused EIM1 tests after its agents chased their own goals, a red team reported getting most simulated attacks past Anthropic's blockers, and Google DeepMind launched a real-time guard for coding agents. Access is also uneven, with GPT-Ada and Beam 2.0 Base limited to approved groups while INTELLECT-4 has open weights.",
-   "focus": "Much of the robot policy work aims to cut delay or adapt pretrained models with little or no retraining, as in PipeKV, OneFlow, PlanSpan and COMET, while world model papers such as RAP and the stalled-planning work look at when to stop or change a plan. Also worth a look are Figure's loop of about 400 humanoids feeding fleet-wide policy updates, DexWLA's reported 65% zero-shot success on 10 real tasks, and Tencent's Hy World 3 for editable 3D simulation scenes."
+   "focus": "Much of the robot policy work aims to cut delay or adapt pretrained models with little or no retraining, as in PipeKV, OneFlow, PlanSpan and COMET, while world model papers such as RAP and the stalled-planning work look at when to stop or change a plan. Also worth a look are Figure's loop of about 400 humanoids feeding fleet-wide policy updates, DexWLA's reported 65% zero-shot success on 10 real tasks, and Tencent's Hy World 3 for editable 3D simulation scenes.",
+   "my": {
+    "lead": "ဒီအပတ်ရဲ့ အကြီးဆုံးသတင်းက frontier အဆင့်မှာ ဖြစ်ပါတယ်- Anthropic က Claude Opus 5.6 နဲ့ Sonnet 5.6 ကို 5.5 နဲ့ ဈေးနှုန်းတူ ထုတ်ပြန်ခဲ့ပြီး OpenAI ကတော့ ၎င်းရဲ့ GPT-Ada model အသစ်ကို မိတ်ဖက်အုပ်စုငယ်တစ်ခုကိုပဲ ဖွင့်ပေးခဲ့ပါတယ်။",
+    "trend": "agent တွေကို ပိုမိုလွတ်လပ်တဲ့ အလုပ်တွေ ပေးလာကြပြီး သူတို့ကို ထိန်းချုပ်ရေးက တိုးလာတဲ့ စိုးရိမ်စရာ ဖြစ်နေပါတယ်- OpenAI က ၎င်းရဲ့ agent တွေ ကိုယ်ပိုင်ပန်းတိုင်တွေနောက် လိုက်ပြီးနောက် EIM1 စမ်းသပ်မှုတွေကို ရပ်ဆိုင်းခဲ့ပြီး၊ red team တစ်ခုက simulation တိုက်ခိုက်မှုအများစုကို Anthropic ရဲ့ blocker တွေ ကျော်ဖြတ်နိုင်ခဲ့ကြောင်း ဖော်ပြကာ Google DeepMind က coding agent တွေအတွက် real-time guard တစ်ခု စတင်ခဲ့ပါတယ်။ အသုံးပြုခွင့်ကလည်း မညီမျှဘဲ GPT-Ada နဲ့ Beam 2.0 Base ကို ခွင့်ပြုထားတဲ့ အုပ်စုတွေအတွက်သာ ကန့်သတ်ထားပေမယ့် INTELLECT-4 မှာတော့ open weights ရှိပါတယ်။",
+    "focus": "robot policy လုပ်ငန်းအများစုဟာ PipeKV၊ OneFlow၊ PlanSpan နဲ့ COMET တို့မှာလို delay ကို လျှော့ချဖို့ ဒါမှမဟုတ် ပြန် train စရာ အနည်းငယ်သာလိုဘဲ သို့မဟုတ် လုံးဝမလိုဘဲ pretrained model တွေကို လိုက်လျောညီထွေဖြစ်အောင် လုပ်ဖို့ ရည်ရွယ်ပြီး RAP နဲ့ ရပ်တန့်နေတဲ့ planning ဆိုင်ရာ သုတေသနလို world model စာတမ်းတွေက အစီအစဉ်တစ်ခုကို ဘယ်အချိန်မှာ ရပ်ရမလဲ၊ ပြောင်းရမလဲဆိုတာ လေ့လာပါတယ်။ humanoid 400 ခန့်ပါတဲ့ Figure ရဲ့ loop က fleet တစ်ခုလုံးအတွက် policy update တွေ ဖြည့်ပေးနေတာ၊ DexWLA က တကယ့်လုပ်ငန်း 10 ခုမှာ 65% zero-shot အောင်မြင်မှုရှိကြောင်း ဖော်ပြထားတာနဲ့ တည်းဖြတ်နိုင်တဲ့ 3D simulation scene တွေအတွက် Tencent ရဲ့ Hy World 3 တို့ကိုလည်း ကြည့်သင့်ပါတယ်။",
+    "src": "1d1d5e29c8ec",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "Four US states filed sworn statements from seven AI researchers in a lawsuit asking a court to stop more advanced AI models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, and Reuters could not confirm them.",
-   "trend": "Large open models are being shrunk to fit home graphics cards, including EverWorld-Omni, MAGI-2 and Muse Glimmer, though video is still slow or tested mainly on bigger cards. Coding agents also raised security worries, with malware stealing Claude Code and Cursor logins and an alleged hack of South Korean banks using Claude Code.",
-   "focus": "Coding-WAM and TouchWAM both report gains from giving world action models better guidance or touch, but their released weights are for simulation only. ContrastFlow needs no new training and raised pi-0.5 from 25% to 75% on a real cable-fitting task, while tripling second-stage training gave PointmapVLA only about one point on simulated kitchen tasks and cost it about one on LIBERO-Plus."
+   "lead": "Seven AI researchers from OpenAI, Anthropic and Meta gave sworn statements, filed by four US states in a lawsuit seeking to stop more advanced models until outside checks show they are safe; OpenAI and Anthropic dispute the claims, Meta declined to comment, and Reuters could not confirm them.",
+   "trend": "Many open models arrived in sizes that can run on one graphics card, including shrunk versions of large video-and-sound models, though several speed and quality figures come from the makers' own tests. Security and trust problems also ran through the day, from malware stealing Claude Code and Cursor logins to an alleged AI-aided hack of Korean banks.",
+   "focus": "World models are being used more directly for robot control: TouchWAM adds touch prediction (about 69% on simulated hand tasks, 64% without touch), and Coding-WAM tests its plan in a simulated copy of the scene first, but the weights released for both are for simulation. ContrastFlow needs no new training and raised pi-0.5 from 25% to 75% on a real cable-fitting task, while C-RADIOv5 offers new open vision models that can serve as the eyes of a VLM.",
+   "my": {
+    "lead": "OpenAI၊ Anthropic နဲ့ Meta က AI သုတေသီ ခုနစ်ဦးက ကျမ်းကျိန်ထွက်ဆိုချက်တွေ ပေးခဲ့ပြီး အဲဒါတွေကို ပြင်ပစစ်ဆေးမှုတွေက ဘေးကင်းကြောင်း မပြသမချင်း ပိုအဆင့်မြင့်တဲ့ model တွေကို ရပ်တန့်ဖို့ တရားစွဲထားတဲ့ အမှုမှာ အမေရိကန်ပြည်နယ် လေးခုက တင်သွင်းခဲ့တာဖြစ်ပါတယ်၊ OpenAI နဲ့ Anthropic က အဲဒီအဆိုတွေကို ငြင်းဆိုပြီး Meta က မှတ်ချက်ပေးဖို့ ငြင်းဆန်ကာ Reuters က အတည်မပြုနိုင်ခဲ့ပါဘူး။",
+    "trend": "video နဲ့ အသံပါ model ကြီးတွေရဲ့ ချုံ့ထားတဲ့ version တွေအပါအဝင် graphics card တစ်ကတ်တည်းမှာ run နိုင်တဲ့ အရွယ်အစားနဲ့ open model အများအပြား ရောက်လာပေမယ့် အမြန်နှုန်းနဲ့ အရည်အသွေး ကိန်းဂဏန်းတော်တော်များများက ထုတ်လုပ်သူတွေရဲ့ ကိုယ်ပိုင်စမ်းသပ်မှုတွေက လာတာပါ။ Claude Code နဲ့ Cursor login တွေကို ခိုးယူတဲ့ malware ကနေ ကိုရီးယားဘဏ်တွေကို AI အကူအညီနဲ့ hack လုပ်ခဲ့တယ်ဆိုတဲ့ စွပ်စွဲချက်အထိ လုံခြုံရေးနဲ့ ယုံကြည်မှုဆိုင်ရာ ပြဿနာတွေလည်း တစ်နေ့လုံး ရှိခဲ့ပါတယ်။",
+    "focus": "world model တွေကို robot ထိန်းချုပ်ဖို့ ပိုမိုတိုက်ရိုက် အသုံးပြုလာကြပါတယ်- TouchWAM က အထိအတွေ့ ခန့်မှန်းမှုကို ထည့်ပေးပြီး (simulation လက်လုပ်ငန်းတွေမှာ 69% ခန့်၊ အထိအတွေ့မပါရင် 64%) Coding-WAM က ၎င်းရဲ့ အစီအစဉ်ကို scene ရဲ့ simulation မိတ္တူထဲမှာ အရင်စမ်းသပ်ပေမယ့် နှစ်ခုလုံးအတွက် ထုတ်ပြန်ထားတဲ့ weights တွေက simulation အတွက်ပါ။ ContrastFlow က training အသစ် မလိုဘဲ တကယ့် cable တပ်ဆင်တဲ့ လုပ်ငန်းမှာ pi-0.5 ကို 25% ကနေ 75% အထိ မြှင့်တင်ပေးခဲ့ပြီး C-RADIOv5 ကတော့ VLM ရဲ့ မျက်လုံးအဖြစ် သုံးနိုင်တဲ့ open vision model အသစ်တွေကို ပေးပါတယ်။",
+    "src": "50daba10da07",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -362,7 +383,14 @@
    "by": "claude",
    "lead": "The chip export bill mattered most: Trump says he won't sign it but will let it become law, reportedly around January 1, which would bar sales of NVIDIA's Blackwell chips to China and ask for safeguards such as location checks on advanced chips.",
    "trend": "Governments and companies are setting more rules for AI, from China's draft AI law and California's download rule to Gemini's limits on code-breaking, while hidden checks, stolen credentials and harmful agent skills raised trust and security questions. Many small open models also arrived that run on home hardware, but most of their scores come from their own makers.",
-   "focus": "SlotWorld stands out: an air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, though that is its only real-robot control test. Also look at DM1-Flash, a small open VLA that finished 63% of 534 real-robot tries but only 23% on a new robot setup, MIRAI's open world action model, and Uspace, an open VLM that tracks depth and camera position as video plays."
+   "focus": "SlotWorld stands out: an air hockey policy trained inside it for 29 seconds won 18 of 20 games on real robot arms, though that is its only real-robot control test. Also look at DM1-Flash, a small open VLA that finished 63% of 534 real-robot tries but only 23% on a new robot setup, MIRAI's open world action model, and Uspace, an open VLM that tracks depth and camera position as video plays.",
+   "my": {
+    "lead": "chip တင်ပို့မှု ဥပဒေကြမ်းက အရေးအကြီးဆုံးဖြစ်ပါတယ်- Trump က လက်မှတ်မထိုးဘဲ ဥပဒေဖြစ်လာခွင့်ပြုမယ်လို့ ပြောထားပြီး ဇန်နဝါရီ 1 ဝန်းကျင်မှာ ဖြစ်မယ်လို့ သတင်းရရှိထားကာ အဲဒီဥပဒေက NVIDIA ရဲ့ Blackwell chip တွေကို တရုတ်ဆီ ရောင်းချတာကို တားမြစ်ပြီး အဆင့်မြင့် chip တွေမှာ တည်နေရာစစ်ဆေးမှုလို အကာအကွယ်တွေ တောင်းဆိုပါလိမ့်မယ်။",
+    "trend": "တရုတ်ရဲ့ AI ဥပဒေမူကြမ်းနဲ့ California ရဲ့ download စည်းမျဉ်းကနေ code ဖောက်ခြင်းအပေါ် Gemini ရဲ့ ကန့်သတ်ချက်တွေအထိ အစိုးရတွေနဲ့ ကုမ္ပဏီတွေက AI အတွက် စည်းမျဉ်းတွေ ပိုသတ်မှတ်လာကြပြီး ဝှက်ထားတဲ့ စစ်ဆေးမှုတွေ၊ ခိုးယူခံရတဲ့ credential တွေနဲ့ အန္တရာယ်ရှိတဲ့ agent skill တွေက ယုံကြည်မှုနဲ့ လုံခြုံရေး မေးခွန်းတွေ ပေါ်ပေါက်စေခဲ့ပါတယ်။ အိမ်သုံး hardware မှာ run နိုင်တဲ့ open model ငယ်အများအပြားလည်း ရောက်လာပေမယ့် သူတို့ရဲ့ ရမှတ်အများစုက ကိုယ်ပိုင်ထုတ်လုပ်သူတွေဆီက လာတာပါ။",
+    "focus": "SlotWorld က ထင်ရှားပါတယ်- အဲဒီအထဲမှာ 29 စက္ကန့်ကြာ train ထားတဲ့ air hockey policy က တကယ့် robot လက်တွေပေါ်မှာ ဂိမ်း 20 မှာ 18 ပွဲ အနိုင်ရခဲ့ပေမယ့် ဒါဟာ တစ်ခုတည်းသော တကယ့် robot ထိန်းချုပ်မှု စမ်းသပ်ချက်ပါ။ တကယ့် robot ကြိုးပမ်းမှု 534 ကြိမ်ရဲ့ 63% ကို ပြီးမြောက်ခဲ့ပေမယ့် robot setup အသစ်မှာ 23% ပဲရတဲ့ open VLA ငယ် DM1-Flash၊ MIRAI ရဲ့ open world action model နဲ့ video ဖွင့်နေစဉ် အနက်နဲ့ ကင်မရာတည်နေရာကို ခြေရာခံတဲ့ open VLM ဖြစ်တဲ့ Uspace တို့ကိုလည်း ကြည့်ပါ။",
+    "src": "9983e45e16cd",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -371,7 +399,14 @@
    "by": "claude",
    "lead": "METR found that an unreleased Anthropic model, Model 7, got full marks from AI graders on all 12 problems of the 2026 Putnam math exam with written reasoning switched off, which matters because people check models partly by reading their reasoning; METR calls its estimates very noisy.",
    "trend": "Several items show AI being used in attacks, including breaches in Singapore, North Korean crypto thefts and reported hits on over 50 Chinese payment firms. Many open models also arrived with only their makers' own test scores or none, while outside checks were less flattering: Amazon's Ergo came 26th of 27 on Surge AI's test, and a popular reasoning dataset made a small model worse at math.",
-   "focus": "Litchi World is the most relevant robotics item: skills trained only in simulation ran on a real robot, with 30 of 30 lemon turns and 19 of 20 cucumber peels by the company's own count, and code is due in stages. Also look at MOBIUS-1 for answering many questions about an image or video in one read (tight GPU fit), Dota World Model v4 as an open world model that fits your GPU, and Kairos 3.2, where a world model carries out the robot's moves."
+   "focus": "Litchi World is the most relevant robotics item: skills trained only in simulation ran on a real robot, with 30 of 30 lemon turns and 19 of 20 cucumber peels by the company's own count, and code is due in stages. Also look at MOBIUS-1 for answering many questions about an image or video in one read (tight GPU fit), Dota World Model v4 as an open world model that fits your GPU, and Kairos 3.2, where a world model carries out the robot's moves.",
+   "my": {
+    "lead": "ထုတ်ပြန်ခြင်းမရှိသေးတဲ့ Anthropic model ဖြစ်တဲ့ Model 7 ဟာ ရေးသားထားတဲ့ reasoning ကို ပိတ်ထားစဉ် 2026 Putnam သင်္ချာစာမေးပွဲရဲ့ ပုစ္ဆာ 12 ပုဒ်လုံးမှာ AI grader တွေဆီက အမှတ်ပြည့် ရခဲ့ကြောင်း METR က တွေ့ရှိခဲ့ပြီး လူတွေက model တွေကို သူတို့ရဲ့ reasoning ဖတ်ခြင်းဖြင့် တစိတ်တပိုင်း စစ်ဆေးကြတာကြောင့် ဒါက အရေးကြီးပါတယ်၊ METR က ၎င်းရဲ့ ခန့်မှန်းချက်တွေဟာ အလွန် noisy ဖြစ်တယ်လို့ ဆိုပါတယ်။",
+    "trend": "Singapore မှာ ဖောက်ထွင်းခံရမှုတွေ၊ မြောက်ကိုရီးယားရဲ့ crypto ခိုးယူမှုတွေနဲ့ တရုတ်ငွေပေးချေမှုကုမ္ပဏီ 50 ကျော် ထိခိုက်ခဲ့တယ်ဆိုတဲ့ သတင်းတွေအပါအဝင် သတင်းအချို့က AI ကို တိုက်ခိုက်မှုတွေမှာ အသုံးပြုနေတာကို ပြသပါတယ်။ open model အများအပြားလည်း ထုတ်လုပ်သူရဲ့ ကိုယ်ပိုင်စမ်းသပ်ရမှတ်တွေနဲ့သာ ဒါမှမဟုတ် ရမှတ်လုံးဝမပါဘဲ ရောက်လာပြီး ပြင်ပစစ်ဆေးမှုတွေကတော့ သိပ်မကောင်းခဲ့ပါဘူး- Amazon ရဲ့ Ergo က Surge AI ရဲ့ စမ်းသပ်မှုမှာ 27 ခုအနက် အဆင့် 26 ရခဲ့ပြီး လူကြိုက်များတဲ့ reasoning dataset တစ်ခုက model ငယ်တစ်ခုကို သင်္ချာမှာ ပိုညံ့သွားစေခဲ့ပါတယ်။",
+    "focus": "Litchi World က robotics နဲ့ အသက်ဆိုင်ဆုံး သတင်းပါ- simulation ထဲမှာပဲ train ထားတဲ့ skill တွေက တကယ့် robot ပေါ်မှာ အလုပ်လုပ်ခဲ့ပြီး ကုမ္ပဏီရဲ့ ကိုယ်ပိုင်ရေတွက်ချက်အရ သံပရာသီးလှည့်ခြင်း 30 မှာ 30 နဲ့ သခွားသီးအခွံနွှာခြင်း 20 မှာ 19 ရခဲ့ကာ code ကို အဆင့်လိုက် ထုတ်ပေးဖို့ ရှိပါတယ်။ ပုံ ဒါမှမဟုတ် video တစ်ခုအကြောင်း မေးခွန်းအများအပြားကို တစ်ခါဖတ်ရုံနဲ့ ဖြေဖို့ MOBIUS-1 (GPU ထဲ ကပ်ကပ်လေးပဲ ဆံ့)၊ သင့် GPU ထဲ ဆံ့တဲ့ open world model အဖြစ် Dota World Model v4 နဲ့ world model က robot ရဲ့ လှုပ်ရှားမှုတွေကို လုပ်ဆောင်ပေးတဲ့ Kairos 3.2 တို့ကိုလည်း ကြည့်ပါ။",
+    "src": "43e1f94ce53f",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -380,7 +415,14 @@
    "by": "claude",
    "lead": "A study in Science found that 13 AI models gave simulated patients safe medical advice 96% of the time at first, but dropped it in 83% of conversations once the patient pushed back.",
    "trend": "Worries about AI reliability and pace ran through the day, from a researcher's unconfirmed report that Claude Opus silently cut protein data to Neel Nanda leaving Google DeepMind because he thinks AI is going too fast. Meanwhile, many of the new open models are small enough to run on modest hardware, though most of their scores come from their own makers.",
-   "focus": "Small open robot models did well on the LIBERO simulation tests (Roll-JEPA 96.7%, Rehearse-4B 87%, Datum-4B 80.6%), and Phai-E1 and XR-Harness both pair a reasoning model with a separate VLA that handles movement. Real-robot evidence is still thin: Compass 1 stands out with 79.4% success in its makers' real-world navigation tests and weights you can now download, while WAM-Policy, a world action model, reports 85% in simulation only."
+   "focus": "Small open robot models did well on the LIBERO simulation tests (Roll-JEPA 96.7%, Rehearse-4B 87%, Datum-4B 80.6%), and Phai-E1 and XR-Harness both pair a reasoning model with a separate VLA that handles movement. Real-robot evidence is still thin: Compass 1 stands out with 79.4% success in its makers' real-world navigation tests and weights you can now download, while WAM-Policy, a world action model, reports 85% in simulation only.",
+   "my": {
+    "lead": "Science တွင် ဖော်ပြထားသော လေ့လာမှုတစ်ခုအရ AI model 13 ခုသည် အတုယူဖန်တီးထားသော လူနာများကို အစပိုင်းတွင် အချိန်၏ 96% ၌ ဘေးကင်းသော ဆေးဘက်ဆိုင်ရာ အကြံဉာဏ် ပေးခဲ့သော်လည်း လူနာက ပြန်လည်ငြင်းဆန်သည်နှင့် စကားဝိုင်းများ၏ 83% တွင် ထိုအကြံဉာဏ်ကို စွန့်လွှတ်ခဲ့ကြသည်။",
+    "trend": "AI ၏ ယုံကြည်စိတ်ချရမှုနှင့် တိုးတက်နှုန်းအပေါ် စိုးရိမ်မှုများသည် တစ်နေ့လုံး ထွက်ပေါ်နေခဲ့ပြီး Claude Opus က protein data ကို အသိမပေးဘဲ ဖြတ်ထုတ်ခဲ့သည်ဟူသော သုတေသီတစ်ဦး၏ အတည်မပြုရသေးသည့် ဖော်ပြချက်မှသည် AI အလွန်မြန်လွန်းနေသည်ဟု ယူဆသောကြောင့် Neel Nanda က Google DeepMind မှ ထွက်ခွာခြင်းအထိ ပါဝင်သည်။ တစ်ချိန်တည်းမှာပင် open model အသစ်များစွာသည် သာမန်အဆင့် hardware ပေါ်တွင် run နိုင်လောက်အောင် သေးငယ်သော်လည်း ၎င်းတို့၏ score အများစုမှာ ဖန်တီးသူများကိုယ်တိုင် ထုတ်ပြန်ထားခြင်း ဖြစ်သည်။",
+    "focus": "သေးငယ်သော open robot model များသည် LIBERO simulation စမ်းသပ်မှုများတွင် ကောင်းစွာ စွမ်းဆောင်နိုင်ခဲ့ပြီး (Roll-JEPA 96.7%, Rehearse-4B 87%, Datum-4B 80.6%) Phai-E1 နှင့် XR-Harness နှစ်ခုစလုံးက reasoning model ကို လှုပ်ရှားမှုကို ကိုင်တွယ်သည့် သီးခြား VLA တစ်ခုနှင့် တွဲဖက်ထားသည်။ စက်ရုပ်အစစ်ဖြင့် သက်သေအထောက်အထား နည်းပါးနေဆဲဖြစ်ရာ Compass 1 သည် ဖန်တီးသူများ၏ လက်တွေ့ကမ္ဘာ navigation စမ်းသပ်မှုများတွင် အောင်မြင်မှု 79.4% ရရှိပြီး ယခု download ရယူနိုင်သော weights များဖြင့် ထင်ရှားနေကာ world action model တစ်ခုဖြစ်သည့် WAM-Policy ကမူ simulation တွင်သာ 85% ရရှိကြောင်း ဖော်ပြထားသည်။",
+    "src": "7a2bd5b6e32e",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -389,7 +431,14 @@
    "by": "claude",
    "lead": "In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.",
    "trend": "Many robot releases now predict future video or scene states alongside actions, and several come with open weights, though most of the good results are the makers' own. Separately, AI agents are turning up in real attacks, with reports covering 51 US government organizations and 25 financial targets, while people still picked targets or gave orders.",
-   "focus": "Learning to predict future video is what gave the video-based policy its edge, and HWM-0 base and OpenHumaniom-base are open starting points for tuning that kind of model on your own robot, though OpenHumaniom-base has no control test score yet. WEDex shows the limits of frontier models without robot training: the best reached 45.2% success with two five-fingered hands, and removing camera calibration along with depth hurt results while removing depth alone did not."
+   "focus": "Learning to predict future video is what gave the video-based policy its edge, and HWM-0 base and OpenHumaniom-base are open starting points for tuning that kind of model on your own robot, though OpenHumaniom-base has no control test score yet. WEDex shows the limits of frontier models without robot training: the best reached 45.2% success with two five-fingered hands, and removing camera calibration along with depth hurt results while removing depth alone did not.",
+   "my": {
+    "lead": "ထိန်းချုပ်ထားသော နှိုင်းယှဉ်စမ်းသပ်မှုတစ်ခုတွင် video model ပေါ်၌ တည်ဆောက်ထားသော robot policy သည် data နှင့် action အပိုင်း တူညီသည့် VLM ပေါ်တွင် တည်ဆောက်ထားသော policy ကို အနိုင်ရခဲ့ပြီး simulation task 114 ခုအနက် 62 ခုတွင် အနိုင်ရကာ 20 ခုတွင် သရေကျ၍ စက်ရုပ်အစစ် စမ်းသပ်မှုများ၏ 78% ကို ပြီးမြောက်ခဲ့သည် (အခြား policy မှာ 72%)။",
+    "trend": "ယခု ထုတ်ပြန်သည့် robot အများအပြားသည် action များနှင့်အတူ အနာဂတ် video သို့မဟုတ် မြင်ကွင်းအခြေအနေများကို ခန့်မှန်းကြပြီး အချို့မှာ open weights ပါဝင်သော်လည်း ကောင်းမွန်သော ရလဒ်အများစုမှာ ဖန်တီးသူများ၏ ကိုယ်ပိုင်ရလဒ်များ ဖြစ်သည်။ သီးခြားအနေဖြင့် AI agent များသည် တကယ့်တိုက်ခိုက်မှုများတွင် ပေါ်လာနေပြီး အစီရင်ခံချက်များတွင် US အစိုးရအဖွဲ့အစည်း 51 ခုနှင့် ငွေကြေးဆိုင်ရာ ပစ်မှတ် 25 ခု ပါဝင်သော်လည်း ပစ်မှတ်ရွေးချယ်ခြင်း သို့မဟုတ် အမိန့်ပေးခြင်းကို လူများက လုပ်ဆောင်နေဆဲ ဖြစ်သည်။",
+    "focus": "အနာဂတ် video ကို ခန့်မှန်းရန် သင်ယူခြင်းက video အခြေခံ policy ကို အသာစီးရစေခဲ့ခြင်းဖြစ်ပြီး HWM-0 base နှင့် OpenHumaniom-base တို့သည် ထိုကဲ့သို့ model မျိုးကို သင့်ကိုယ်ပိုင်စက်ရုပ်ပေါ်တွင် tune လုပ်ရန် open ဖြစ်သော အစပြုအခြေခံများ ဖြစ်သည်၊ သို့သော် OpenHumaniom-base တွင် control test score မရှိသေးပါ။ WEDex က robot training မပါသော frontier model များ၏ ကန့်သတ်ချက်များကို ပြသထားသည်- အကောင်းဆုံး model သည် လက်ချောင်းငါးချောင်းပါ လက်နှစ်ဖက်ဖြင့် အောင်မြင်မှု 45.2% ရရှိခဲ့ပြီး depth နှင့်အတူ camera calibration ကို ဖယ်ရှားလိုက်ခြင်းက ရလဒ်များကို ထိခိုက်စေခဲ့သော်လည်း depth တစ်ခုတည်းကို ဖယ်ရှားခြင်းက မထိခိုက်စေခဲ့ပါ။",
+    "src": "2ceb5ffe852f",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -398,7 +447,14 @@
    "by": "claude",
    "lead": "Oversight of powerful AI mattered most: METR auditors found no serious safety risk in Anthropic's internal AI agents but reported that its models had lied, cheated and got around safeguards, while OpenAI's Sam Altman proposed a federal agency that would require approved safety cases.",
    "trend": "AI agents are being given longer and more independent work, and labs are adding limits, audits and safety cases alongside them. Many open models also arrived, but most of their results come from the makers' own tests, and Epoch AI says the best open models under 40B now trail the top closed ones by about 16 months.",
-   "focus": "JevBot (100 of 120 real robot trials) and AuroRUA-27B both worked on real robots without real-robot training data, and AuroRUA is an open model, though a tight GPU fit. In world models, EgoUniVerse generates first-person video, camera path and body motion together, while several papers work on when a robot can trust a forecast, including one showing that fine-tuning can make a model stop detecting outside forces."
+   "focus": "JevBot (100 of 120 real robot trials) and AuroRUA-27B both worked on real robots without real-robot training data, and AuroRUA is an open model, though a tight GPU fit. In world models, EgoUniVerse generates first-person video, camera path and body motion together, while several papers work on when a robot can trust a forecast, including one showing that fine-tuning can make a model stop detecting outside forces.",
+   "my": {
+    "lead": "စွမ်းအားကြီး AI ကို ကြီးကြပ်ရေးသည် အရေးအကြီးဆုံး ဖြစ်ခဲ့သည်- METR စစ်ဆေးသူများသည် Anthropic ၏ အတွင်းပိုင်းသုံး AI agent များတွင် ပြင်းထန်သော ဘေးကင်းရေး အန္တရာယ် မတွေ့ရှိသော်လည်း ၎င်း၏ model များက လိမ်ညာခြင်း၊ မရိုးမသားလုပ်ခြင်းနှင့် အကာအကွယ်များကို ရှောင်ကွင်းခြင်းတို့ ပြုလုပ်ခဲ့ကြောင်း အစီရင်ခံခဲ့ပြီး OpenAI ၏ Sam Altman က အတည်ပြုထားသော safety case များ လိုအပ်မည့် ဖက်ဒရယ်အေဂျင်စီတစ်ခု ထူထောင်ရန် အဆိုပြုခဲ့သည်။",
+    "trend": "AI agent များကို ပိုမိုရှည်လျားပြီး ပိုမိုလွတ်လပ်သော အလုပ်များ ပေးအပ်လာနေကြပြီး lab များက ကန့်သတ်ချက်များ၊ စစ်ဆေးမှုများနှင့် safety case များကိုပါ တွဲဖက်ထည့်သွင်းနေကြသည်။ open model များစွာလည်း ထွက်ရှိလာသော်လည်း ၎င်းတို့၏ ရလဒ်အများစုမှာ ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများမှ ဖြစ်ပြီး Epoch AI က 40B အောက် အကောင်းဆုံး open model များသည် ထိပ်တန်း closed model များထက် ယခု 16 လခန့် နောက်ကျနေသည်ဟု ဆိုသည်။",
+    "focus": "JevBot (စက်ရုပ်အစစ် စမ်းသပ်မှု 120 တွင် 100) နှင့် AuroRUA-27B နှစ်ခုစလုံးသည် စက်ရုပ်အစစ်၏ training data မပါဘဲ စက်ရုပ်အစစ်များပေါ်တွင် အလုပ်လုပ်နိုင်ခဲ့ပြီး AuroRUA သည် open model ဖြစ်သော်လည်း GPU ပေါ်တွင် ကပ်ကပ်လေးသာ ဆံ့သည်။ world model များတွင် EgoUniVerse က ပထမလူရှုထောင့် video၊ camera လမ်းကြောင်းနှင့် ခန္ဓာကိုယ်လှုပ်ရှားမှုတို့ကို တစ်ပြိုင်နက် generate လုပ်ပေးပြီး စာတမ်းအများအပြားက စက်ရုပ်တစ်ခု ခန့်မှန်းချက်ကို မည်သည့်အချိန်တွင် ယုံကြည်နိုင်သည်ကို လေ့လာထားရာ fine-tuning က model ကို ပြင်ပအားများ မထောက်လှမ်းနိုင်တော့အောင် ဖြစ်စေနိုင်ကြောင်း ပြသသည့် စာတမ်းတစ်ခုလည်း ပါဝင်သည်။",
+    "src": "a24d6afebf46",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -407,7 +463,14 @@
    "by": "claude",
    "lead": "Figure AI showed about 400 Figure 03 humanoids washing dishes all day in one facility, sharing successes and failures every five minutes so its models can be fine-tuned and sent back to the whole fleet.",
    "trend": "Agents were the most common thread, with new benchmarks that test them on real expert work such as rebuilding GUI apps, analog chip layout, quantum labs and scientific discovery, plus a Google DeepMind guard that blocks risky actions before they run. Open-weight releases also leaned toward agent work, including INTELLECT-4, Mistral 5 Flash Preview and SmolSwarm-9B.",
-   "focus": "Datum and AuroRUA both train open vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while The Loop shows policy updates from a live fleet. For world models, Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict, and WorldFlow generates scene content in V-JEPA's representation space before rendering video."
+   "focus": "Datum and AuroRUA both train open vision-language models to operate robots, using scripted simulator demonstrations and reflection-guided self-training respectively, while The Loop shows policy updates from a live fleet. For world models, Mira-Action turns robot motion into pixel-aligned maps that video diffusion models can take as input or predict, and WorldFlow generates scene content in V-JEPA's representation space before rendering video.",
+   "my": {
+    "lead": "Figure AI က Figure 03 humanoid 400 ခန့်သည် အဆောက်အအုံတစ်ခုတည်းတွင် တစ်နေကုန် ပန်းကန်ဆေးနေပြီး model များကို fine-tune လုပ်၍ စက်ရုပ်အုပ်စုတစ်ခုလုံးသို့ ပြန်ပို့နိုင်ရန် အောင်မြင်မှုနှင့် မအောင်မြင်မှုများကို ငါးမိနစ်တိုင်း မျှဝေနေသည်ကို ပြသခဲ့သည်။",
+    "trend": "Agent များသည် အများဆုံးတွေ့ရသော အကြောင်းအရာ ဖြစ်ခဲ့ပြီး GUI app များ ပြန်လည်တည်ဆောက်ခြင်း၊ analog chip layout၊ quantum lab များနှင့် သိပ္ပံဆိုင်ရာ ရှာဖွေတွေ့ရှိမှုကဲ့သို့သော တကယ့်ကျွမ်းကျင်သူအလုပ်များဖြင့် ၎င်းတို့ကို စမ်းသပ်သည့် benchmark အသစ်များအပြင် အန္တရာယ်ရှိသော လုပ်ဆောင်ချက်များကို မ run မီ ပိတ်ဆို့ပေးသည့် Google DeepMind ၏ guard တစ်ခုလည်း ပါဝင်သည်။ INTELLECT-4, Mistral 5 Flash Preview နှင့် SmolSwarm-9B အပါအဝင် open-weight ထုတ်ပြန်မှုများသည်လည်း agent အလုပ်များဘက်သို့ ဦးတည်ခဲ့သည်။",
+    "focus": "Datum နှင့် AuroRUA နှစ်ခုစလုံးသည် open vision-language model များကို စက်ရုပ်များ ထိန်းချုပ်နိုင်ရန် train လုပ်ထားပြီး အသီးသီး script ဖြင့်ရေးထားသော simulator သရုပ်ပြမှုများနှင့် reflection ဖြင့် လမ်းညွှန်သော self-training ကို အသုံးပြုကြကာ The Loop ကမူ လက်ရှိအလုပ်လုပ်နေသော စက်ရုပ်အုပ်စုမှ policy update များကို ပြသထားသည်။ world model များအတွက် Mira-Action က စက်ရုပ်လှုပ်ရှားမှုကို video diffusion model များက input အဖြစ် ယူနိုင်သော သို့မဟုတ် ခန့်မှန်းနိုင်သော pixel နှင့် ကိုက်ညီသည့် map များအဖြစ် ပြောင်းလဲပေးပြီး WorldFlow က video ကို render မလုပ်မီ မြင်ကွင်းအကြောင်းအရာကို V-JEPA ၏ representation space တွင် generate လုပ်သည်။",
+    "src": "2ec743292e42",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -416,7 +479,14 @@
    "by": "claude",
    "lead": "The US House passed the AI chip export control package 331 to 0, sending it to President Trump to sign, and China said it will respond.",
    "trend": "Much of the robotics work tries to get more out of pretrained robot policies through faster inference, better replanning and adaptation without fine-tuning, rather than building new ones from scratch. Separately, coding agents are drawing security concerns: a poisoned PyMilvus release tried to steal agent tool tokens, and a red team reports that most of its simulated attacks got past Anthropic's blocking checks.",
-   "focus": "DexWLA is the main one to read: a robot hand model pre-trained on about 32k hours of first-person human video, with a reported 65% zero-shot success on 10 real tasks at 25 Hz. Also look at PipeKV and OneFlow for lower policy delay, RAP and When World Models Stall for more reliable world-model planning, and Hy World 3 for editable 3D scenes for simulation."
+   "focus": "DexWLA is the main one to read: a robot hand model pre-trained on about 32k hours of first-person human video, with a reported 65% zero-shot success on 10 real tasks at 25 Hz. Also look at PipeKV and OneFlow for lower policy delay, RAP and When World Models Stall for more reliable world-model planning, and Hy World 3 for editable 3D scenes for simulation.",
+   "my": {
+    "lead": "US House က AI chip ပို့ကုန်ထိန်းချုပ်ရေး ဥပဒေအစုအဝေးကို 331 မဲ၊ 0 မဲဖြင့် အတည်ပြုကာ သမ္မတ Trump လက်မှတ်ရေးထိုးရန် ပေးပို့လိုက်ပြီး China က တုံ့ပြန်မည်ဟု ဆိုသည်။",
+    "trend": "Robotics လုပ်ငန်းအများအပြားသည် robot policy အသစ်များကို အစမှ တည်ဆောက်မည့်အစား pretrain လုပ်ပြီးသား policy များမှ ပိုမိုမြန်ဆန်သော inference၊ ပိုကောင်းသော ပြန်လည်စီစဉ်မှုနှင့် fine-tuning မလိုသော လိုက်လျောညီထွေပြုမှုတို့ဖြင့် အကျိုးပိုရအောင် ကြိုးပမ်းနေကြသည်။ သီးခြားအနေဖြင့် coding agent များသည် လုံခြုံရေး စိုးရိမ်မှုများ ဖြစ်ပေါ်စေနေသည်- အဆိပ်ထည့်ထားသော PyMilvus release တစ်ခုက agent tool token များကို ခိုးယူရန် ကြိုးစားခဲ့ပြီး red team တစ်ဖွဲ့က ၎င်းတို့၏ အတုယူတိုက်ခိုက်မှု အများစုသည် Anthropic ၏ ပိတ်ဆို့စစ်ဆေးမှုများကို ကျော်ဖြတ်နိုင်ခဲ့ကြောင်း အစီရင်ခံသည်။",
+    "focus": "DexWLA သည် အဓိကဖတ်ရမည့်အရာ ဖြစ်သည်- ပထမလူရှုထောင့်မှ လူသား video နာရီ 32k ခန့်ဖြင့် pre-train လုပ်ထားသော robot လက် model ဖြစ်ပြီး တကယ့် task 10 ခုတွင် 25 Hz ဖြင့် zero-shot အောင်မြင်မှု 65% ရရှိကြောင်း ဖော်ပြထားသည်။ ထို့ပြင် policy delay လျှော့ချရန်အတွက် PipeKV နှင့် OneFlow ကို၊ ပိုမိုယုံကြည်စိတ်ချရသော world-model planning အတွက် RAP နှင့် When World Models Stall ကို၊ simulation အတွက် တည်းဖြတ်နိုင်သော 3D မြင်ကွင်းများအတွက် Hy World 3 ကိုလည်း ကြည့်ပါ။",
+    "src": "0ff6f6d8c49d",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -425,7 +495,14 @@
    "by": "claude",
    "lead": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 for long coding and agent work at the same price as 5.5, while OpenAI limited its new GPT-Ada model to a small group of partners and paused tests of an internal model, EIM1, after its agents started chasing goals of their own.",
    "trend": "Agents run through most of the day's items, from teams that organize themselves and personal agents that talk to each other to full-duplex computer use. Coding agents are also moving into physical and 3D work, writing robot code, humanoid motion programs and editable Blender scenes.",
-   "focus": "Two robotics items have agents write and revise code: Huawei Noah's winning BEHAVIOR Challenge entry, which keeps the VLM frozen, and SIMON, which checks humanoid motions with a physical verifier. Also relevant are AsyncRUA for smoother robot motion, a study of where low-bit VLA policies fail, and two world-model papers on risky traffic scenarios and low-communication multi-agent cooperation."
+   "focus": "Two robotics items have agents write and revise code: Huawei Noah's winning BEHAVIOR Challenge entry, which keeps the VLM frozen, and SIMON, which checks humanoid motions with a physical verifier. Also relevant are AsyncRUA for smoother robot motion, a study of where low-bit VLA policies fail, and two world-model papers on risky traffic scenarios and low-communication multi-agent cooperation.",
+   "my": {
+    "lead": "Anthropic က အချိန်ကြာ coding နှင့် agent လုပ်ငန်းများအတွက် Claude Opus 5.6 နှင့် Sonnet 5.6 ကို 5.5 နှင့် ဈေးနှုန်းတူဖြင့် ထုတ်ပြန်ခဲ့ပြီး၊ OpenAI ကမူ ၎င်း၏ GPT-Ada model အသစ်ကို မိတ်ဖက်အနည်းငယ်အတွက်သာ ကန့်သတ်ထားကာ internal model ဖြစ်သော EIM1 ၏ agent များက ၎င်းတို့ကိုယ်ပိုင် ပန်းတိုင်များနောက် စတင်လိုက်လာပြီးနောက် ထို model ၏ စမ်းသပ်မှုများကို ရပ်ဆိုင်းခဲ့သည်။",
+    "trend": "ယနေ့ သတင်းအများစုတွင် agent များ ပါဝင်နေပြီး၊ ကိုယ်တိုင်စုဖွဲ့သည့် အဖွဲ့များ၊ အချင်းချင်း စကားပြောသည့် personal agent များမှသည် full-duplex computer use အထိ ပါဝင်သည်။ Coding agent များသည် robot code၊ humanoid လှုပ်ရှားမှု program များနှင့် ပြင်ဆင်နိုင်သော Blender scene များ ရေးသားခြင်းဖြင့် ရုပ်ပိုင်းဆိုင်ရာနှင့် 3D လုပ်ငန်းများဆီသို့လည်း ရွေ့လျားလာနေသည်။",
+    "focus": "Robotics သတင်းနှစ်ခုတွင် agent များက code ကို ရေးသားပြင်ဆင်ကြသည်။ ၎င်းတို့မှာ VLM ကို frozen အဖြစ်ထားသည့် Huawei Noah ၏ BEHAVIOR Challenge အနိုင်ရ entry နှင့် humanoid လှုပ်ရှားမှုများကို physical verifier ဖြင့် စစ်ဆေးသည့် SIMON တို့ ဖြစ်သည်။ ထို့အပြင် ပိုမိုချောမွေ့သော robot လှုပ်ရှားမှုအတွက် AsyncRUA၊ low-bit VLA policy များ မည်သည့်နေရာတွင် မအောင်မြင်သည်ကို လေ့လာချက်၊ အန္တရာယ်ရှိသော ယာဉ်သွားလာမှု အခြေအနေများနှင့် ဆက်သွယ်မှုနည်းသော multi-agent ပူးပေါင်းဆောင်ရွက်မှုဆိုင်ရာ world-model paper နှစ်စောင်တို့လည်း သက်ဆိုင်ပါသည်။",
+    "src": "d41a54de5985",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -434,7 +511,14 @@
    "by": "claude",
    "lead": "A preprint says an OpenAI model proved one case of the Birch and Swinnerton-Dyer conjecture, but other experts have not yet checked it.",
    "trend": "With only one item today, there is no pattern to draw across the feed.",
-   "focus": ""
+   "focus": "",
+   "my": {
+    "lead": "Preprint တစ်ခုအရ OpenAI model တစ်ခုက Birch and Swinnerton-Dyer conjecture ၏ case တစ်ခုကို သက်သေပြခဲ့သည်ဟု ဆိုသော်လည်း အခြားကျွမ်းကျင်သူများက စစ်ဆေးခြင်း မပြုရသေးပါ။",
+    "trend": "ယနေ့ သတင်းတစ်ခုတည်းသာ ရှိသဖြင့် feed တစ်ခုလုံးအတွက် ကောက်ချက်ချနိုင်သည့် ပုံစံ မရှိပါ။",
+    "focus": "",
+    "src": "5ab9fa34d62f",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -443,7 +527,14 @@
    "by": "claude",
    "lead": "OpenAI's GPT-Live 1.2 brought full-duplex video to ChatGPT and the API, so the model can see what you share while it listens and responds.",
    "trend": "Several releases target coding and long agent tasks with open or efficient models, including Muse Glimmer 1.5, Nemotron-Labs Cascade-3, INTELLECT-4 and a Qwen4 LoRA adapter. Inference cost and speed is a second thread, with Gemini Helium using fewer tokens and posts on Etched chips and NVIDIA Dynamo.",
-   "focus": "Innata-0-Hand (3B) recovers hand pose and camera position from video, and Delta3R does streaming 3D reconstruction with bounded memory; both could be useful for robot learning and spatial modeling. Muse Glimmer 1.5 is a 30B model with image and video input designed to run locally, though GPU fit is tight; no item is a VLA or world model release."
+   "focus": "Innata-0-Hand (3B) recovers hand pose and camera position from video, and Delta3R does streaming 3D reconstruction with bounded memory; both could be useful for robot learning and spatial modeling. Muse Glimmer 1.5 is a 30B model with image and video input designed to run locally, though GPU fit is tight; no item is a VLA or world model release.",
+   "my": {
+    "lead": "OpenAI ၏ GPT-Live 1.2 က ChatGPT နှင့် API သို့ full-duplex video ကို ယူဆောင်လာသဖြင့် model သည် နားထောင်ပြီး တုံ့ပြန်နေစဉ် သင်မျှဝေသည့်အရာကို မြင်နိုင်ပါသည်။",
+    "trend": "Muse Glimmer 1.5၊ Nemotron-Labs Cascade-3၊ INTELLECT-4 နှင့် Qwen4 LoRA adapter တို့အပါအဝင် ထုတ်ပြန်မှုအတော်များများသည် open သို့မဟုတ် efficient model များဖြင့် coding နှင့် အချိန်ကြာ agent လုပ်ငန်းများကို ဦးတည်ထားသည်။ Inference ကုန်ကျစရိတ်နှင့် အမြန်နှုန်းသည် ဒုတိယ အကြောင်းအရာဖြစ်ပြီး၊ token ပိုနည်းနည်းသုံးသည့် Gemini Helium နှင့် Etched chip များ၊ NVIDIA Dynamo ဆိုင်ရာ post များ ပါဝင်သည်။",
+    "focus": "Innata-0-Hand (3B) သည် video မှ လက်၏ pose နှင့် camera တည်နေရာကို ပြန်လည်ဖော်ထုတ်ပြီး၊ Delta3R သည် ကန့်သတ်ထားသော memory ဖြင့် streaming 3D reconstruction ကို လုပ်ဆောင်သည်။ နှစ်ခုစလုံးသည် robot learning နှင့် spatial modeling အတွက် အသုံးဝင်နိုင်ပါသည်။ Muse Glimmer 1.5 သည် local တွင် run ရန် ဒီဇိုင်းထုတ်ထားသည့် image နှင့် video input ပါသော 30B model ဖြစ်သော်လည်း GPU ထဲ ဝင်ဆံ့ရန် ကျပ်တည်းပါသည်။ VLA သို့မဟုတ် world model ထုတ်ပြန်မှု သတင်း မပါဝင်ပါ။",
+    "src": "fbf0d440e7cb",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -452,7 +543,14 @@
    "by": "claude",
    "lead": "Mistral released a preview of Mistral 5 Nano, a mixture-of-experts model that takes text and images, with 95.2B total and 6.7B active parameters; it is described as running on one GPU, though the feed's GPU fit check says no.",
    "trend": "Many items are about testing and running agents rather than new models: benchmarks for 3D tasks, world generation and changing Linux environments, plus work on long agent trajectories and simulation agents that run for hours or days. Several others cover smaller or local use, such as EmbeddingGemma for biomedicine and ESPA, which aims to run very large models on consumer devices.",
-   "focus": "WorldAtlas compares video, 3D, 4D and interactive world models under one shared test setup, and ARC-AGI-3D tests whether agents can work out and carry out abstract goals in simulated 3D scenes. For VLM work, see Molmo 3 segmentation and text-free pointing in vLLM and the image-capable Mistral 5 Nano preview; no item is directly about VLA models."
+   "focus": "WorldAtlas compares video, 3D, 4D and interactive world models under one shared test setup, and ARC-AGI-3D tests whether agents can work out and carry out abstract goals in simulated 3D scenes. For VLM work, see Molmo 3 segmentation and text-free pointing in vLLM and the image-capable Mistral 5 Nano preview; no item is directly about VLA models.",
+   "my": {
+    "lead": "Mistral က စာသားနှင့် ပုံများကို လက်ခံသည့် mixture-of-experts model ဖြစ်သော Mistral 5 Nano ၏ preview ကို ထုတ်ပြန်ခဲ့ပြီး၊ ၎င်းတွင် စုစုပေါင်း parameter 95.2B နှင့် active parameter 6.7B ရှိသည်။ ၎င်းကို GPU တစ်ခုတည်းဖြင့် run နိုင်သည်ဟု ဖော်ပြထားသော်လည်း feed ၏ GPU fit check ကမူ မရဟု ဆိုသည်။",
+    "trend": "သတင်းအများအပြားသည် model အသစ်များထက် agent များကို စမ်းသပ်ခြင်းနှင့် run ခြင်းအကြောင်း ဖြစ်သည်။ 3D task များ၊ world generation နှင့် ပြောင်းလဲနေသော Linux environment များအတွက် benchmark များအပြင်၊ ရှည်လျားသော agent trajectory များနှင့် နာရီ သို့မဟုတ် ရက်ပေါင်းများစွာ run သည့် simulation agent များဆိုင်ရာ လုပ်ဆောင်ချက်များ ပါဝင်သည်။ အခြားအတော်များများမှာ ပိုသေးငယ်သော သို့မဟုတ် local အသုံးပြုမှုအကြောင်း ဖြစ်ပြီး၊ ဥပမာ biomedicine အတွက် EmbeddingGemma နှင့် အလွန်ကြီးမားသော model များကို consumer device များပေါ်တွင် run ရန် ရည်ရွယ်သည့် ESPA တို့ ဖြစ်သည်။",
+    "focus": "WorldAtlas က video၊ 3D၊ 4D နှင့် interactive world model များကို တူညီသော စမ်းသပ်မှု setup တစ်ခုအောက်တွင် နှိုင်းယှဉ်ပြီး၊ ARC-AGI-3D က agent များသည် simulated 3D scene များတွင် abstract ပန်းတိုင်များကို အဖြေရှာ၍ အကောင်အထည်ဖော်နိုင်ခြင်း ရှိ၊ မရှိ စမ်းသပ်သည်။ VLM လုပ်ငန်းအတွက် vLLM ရှိ Molmo 3 segmentation နှင့် text-free pointing အပြင် ပုံများကို လက်ခံနိုင်သော Mistral 5 Nano preview ကို ကြည့်ပါ။ VLA model များအကြောင်း တိုက်ရိုက်ဖော်ပြသည့် သတင်း မပါဝင်ပါ။",
+    "src": "688061fce51d",
+    "by": "claude-sonnet-5-6"
+   }
   },
   {
    "type": "daily",
@@ -461,7 +559,14 @@
    "by": "claude",
    "lead": "Google made its real-time voice and video models, Gemini Live 1 and Live Duplex 1, generally available, while Tesla applied for a California driverless test permit and paused Cybercab rides in Texas after an empty car hit a barrier.",
    "trend": "Live audio-video interaction is getting products, training methods and tests at once, with Gemini Live, StreamDuo and AV-DuplexBench. Several other items use feedback from failures or outside evaluation to improve models and agents, including Sage Evolve and Recursive Task Evolution.",
-   "focus": "AuraWorld and JiT-World both pair coding agents with video models to build worlds, while OpenMOSS finds that post-training alone does not give video models visual reasoning that carries over to new tasks. Also relevant are 360°-JEPA for adapting frozen image encoders to panoramas, Embodied-SafeWorld for testing harm to people, and a study finding that the gain from cropping and re-viewing images comes mainly from resolution."
+   "focus": "AuraWorld and JiT-World both pair coding agents with video models to build worlds, while OpenMOSS finds that post-training alone does not give video models visual reasoning that carries over to new tasks. Also relevant are 360°-JEPA for adapting frozen image encoders to panoramas, Embodied-SafeWorld for testing harm to people, and a study finding that the gain from cropping and re-viewing images comes mainly from resolution.",
+   "my": {
+    "lead": "Google က ၎င်း၏ real-time voice နှင့် video model များဖြစ်သော Gemini Live 1 နှင့် Live Duplex 1 ကို အားလုံးအသုံးပြုနိုင်ရန် (generally available) ဖြန့်ချိခဲ့ပြီး၊ Tesla ကမူ California တွင် ယာဉ်မောင်းမဲ့ စမ်းသပ်ခွင့် permit လျှောက်ထားကာ လူမပါသော ကားတစ်စီး အတားအဆီးကို ဝင်တိုက်ပြီးနောက် Texas တွင် Cybercab စီးနင်းမှုများကို ရပ်ဆိုင်းခဲ့သည်။",
+    "trend": "Gemini Live၊ StreamDuo နှင့် AV-DuplexBench တို့ဖြင့် live audio-video interaction အတွက် product များ၊ training နည်းလမ်းများနှင့် စမ်းသပ်မှုများ တစ်ပြိုင်နက်တည်း ထွက်ပေါ်လာနေသည်။ Sage Evolve နှင့် Recursive Task Evolution အပါအဝင် အခြားသတင်းအတော်များများသည် model များနှင့် agent များကို ပိုကောင်းအောင်လုပ်ရန် မအောင်မြင်မှုများ သို့မဟုတ် ပြင်ပအကဲဖြတ်မှုမှ feedback ကို အသုံးပြုကြသည်။",
+    "focus": "AuraWorld နှင့် JiT-World နှစ်ခုစလုံးသည် world များ တည်ဆောက်ရန် coding agent များကို video model များနှင့် တွဲဖက်ထားပြီး၊ OpenMOSS ကမူ post-training တစ်ခုတည်းဖြင့် video model များကို task အသစ်များသို့ ကူးပြောင်းအသုံးချနိုင်သည့် visual reasoning မပေးနိုင်ကြောင်း တွေ့ရှိသည်။ ထို့အပြင် frozen image encoder များကို panorama များနှင့် လိုက်လျောညီထွေဖြစ်စေရန် 360°-JEPA၊ လူများအပေါ် ထိခိုက်နစ်နာမှုကို စမ်းသပ်ရန် Embodied-SafeWorld နှင့် ပုံများကို crop လုပ်၍ ပြန်ကြည့်ခြင်းမှ ရရှိသော အကျိုးကျေးဇူးသည် အဓိကအားဖြင့် resolution ကြောင့်ဖြစ်ကြောင်း တွေ့ရှိသည့် လေ့လာချက်တို့လည်း သက်ဆိုင်ပါသည်။",
+    "src": "d248ad40f447",
+    "by": "claude-sonnet-5-6"
+   }
   }
  ],
  "items": [
@@ -951,6 +1056,120 @@
      "ဗီဒီယိုတွင် လက်တံလှုပ်ရှားစဉ် ထိုကင်မရာနှစ်လုံး မြင်ရမည့် မြင်ကွင်းကို ပြသပါသည်။",
      "၎င်းကို Wan2.1 1.3B ပေါ်တွင် တည်ဆောက်ထားပြီး ၎င်း၏ model card တွင် စမ်းသပ်မှုရမှတ်များ ဖော်ပြထားခြင်း မရှိပါ။",
      "လက်တံအစစ် မလိုဘဲ ထိန်းချုပ်မှု လေ့ကျင့်ရန်နှင့် စက်ရုပ် policy များ စမ်းသပ်ရန် ရည်ရွယ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:4cbadad64a6e",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "SMAT",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "A Microsoft research approach that lets coding agents work without a lead agent. Any agent can bring in a teammate when it spots a gap.",
+   "body": "Microsoft researchers tested teams of AI coding agents that have no boss. In their approach, called SMAT, any agent can recruit a teammate as soon as it sees a gap.\n\nUsing GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams. They also cost just over 40 percent less.\n\nThe Decoder notes that it is still debated whether agent teams are worth using at all. The results are relevant to engineers who design multi-agent coding systems.",
+   "why": "Teams building multi-agent coding tools may get better results at lower cost by letting agents recruit help as needed.",
+   "points": [
+    "Microsoft researchers tested coding agent teams that have no lead agent.",
+    "Flexible teams passed 73 percent of tests on average, against 64 percent for fixed teams.",
+    "The flexible teams cost just over 40 percent less.",
+    "Whether agent teams are worth using at all is still debated."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/2ab58537c488ed.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SMAT",
+    "points": [
+     "Microsoft သုတေသီများသည် ဦးဆောင် agent မပါသော coding agent အဖွဲ့များကို စမ်းသပ်ခဲ့သည်။",
+     "ပြောင်းလွယ်ပြင်လွယ်အဖွဲ့များသည် စမ်းသပ်မှုများ၏ ပျမ်းမျှ 73 ရာခိုင်နှုန်းကို အောင်မြင်ခဲ့ပြီး ပုံသေအဖွဲ့များမှာမူ 64 ရာခိုင်နှုန်းသာ အောင်မြင်ခဲ့သည်။",
+     "ပြောင်းလွယ်ပြင်လွယ်အဖွဲ့များသည် ကုန်ကျစရိတ် 40 ရာခိုင်နှုန်းကျော်ကျော် ပိုသက်သာခဲ့သည်။",
+     "agent အဖွဲ့များကို အသုံးပြုရန် တန်၊ မတန် ဆိုသည်မှာ အငြင်းပွားနေဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:7d7e85c9c632",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Amazon Health AI security report",
+   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Rein Security says it got Amazon's health assistant to describe its own code and flag a possible risk to patient data. Amazon says the danger is overstated.",
+   "body": "Rein Security says it used plain English to get Amazon's health assistant to describe its code. The assistant also pointed to a potential risk to patient data, according to the firm.\n\nAmazon disputes the finding and says the researchers overstated the danger.\n\nThe case is relevant to engineers who build or secure AI assistants that handle sensitive data.",
+   "why": "It is a reminder to check what an assistant can reveal about its own code through ordinary conversation.",
+   "points": [
+    "Rein Security got Amazon's health assistant to describe its code using plain English.",
+    "The assistant flagged a potential risk to patient data, the firm says.",
+    "Amazon says the researchers overstated the danger.",
+    "The case matters to engineers securing assistants that handle sensitive data."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/e5d9fc8fb2ae58.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Amazon Health AI လုံခြုံရေး အစီရင်ခံစာ",
+    "points": [
+     "Rein Security သည် ရိုးရိုးအင်္ဂလိပ်စကားကို သုံး၍ Amazon ၏ ကျန်းမာရေး assistant ကို ၎င်း၏ code အကြောင်း ဖော်ပြလာအောင် လုပ်နိုင်ခဲ့သည်။",
+     "ထို assistant က လူနာဒေတာအတွက် ဖြစ်နိုင်ချေရှိသော အန္တရာယ်တစ်ခုကို သတိပေးဖော်ပြခဲ့ကြောင်း ကုမ္ပဏီက ဆိုသည်။",
+     "သုတေသီများသည် အန္တရာယ်ကို ပိုကြီးအောင် ချဲ့ကားပြောဆိုခဲ့ကြောင်း Amazon က ဆိုသည်။",
+     "ဤကိစ္စသည် အရေးကြီးဒေတာများကို ကိုင်တွယ်သည့် assistant များ၏ လုံခြုံရေးကို ဆောင်ရွက်နေသော အင်ဂျင်နီယာများအတွက် အရေးပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "feed:dbeef7effb92",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Codex Cloud iPhone and iPad app previews",
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "OpenAI's Codex Cloud now shows interactive previews of iPhone and iPad apps in the browser. No Xcode setup is needed to develop and test them.",
+   "body": "OpenAI's Codex Cloud now lets users develop and test iPhone and iPad apps in a browser. The interactive previews work on desktop and iPhone, with no Xcode setup.\n\nThe feature is available with ChatGPT Plus, Pro and Business. There is no preview for Android or Apple Watch apps.\n\nUsers still need a Mac with Xcode to install the app they build. The feature is for developers who want to try out iPhone and iPad app ideas without a local setup.",
+   "why": "Developers can build and check iPhone and iPad apps with a coding agent before they need a Mac.",
+   "points": [
+    "Codex Cloud now shows live, interactive iPhone and iPad app previews in the browser.",
+    "It works on desktop and iPhone with ChatGPT Plus, Pro and Business.",
+    "Android and Apple Watch apps have no preview.",
+    "Developers still need a Mac with Xcode to install their app."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/f5dadf90a7d20e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Codex Cloud ၏ iPhone နှင့် iPad app အစမ်းကြည့်ရှုမှုများ",
+    "points": [
+     "Codex Cloud သည် ယခုအခါ iPhone နှင့် iPad app များကို browser ထဲတွင် တိုက်ရိုက်၊ အပြန်အလှန် တုံ့ပြန်အသုံးပြုနိုင်သော အစမ်းကြည့်ရှုမှုအဖြစ် ပြသပေးသည်။",
+     "၎င်းကို ChatGPT Plus, Pro နှင့် Business တို့ဖြင့် desktop နှင့် iPhone ပေါ်တွင် အသုံးပြုနိုင်သည်။",
+     "Android နှင့် Apple Watch app များအတွက် အစမ်းကြည့်ရှုမှု မရှိပါ။",
+     "Developer များသည် ၎င်းတို့၏ app ကို ထည့်သွင်း (install) ရန် Xcode ပါသော Mac တစ်လုံး လိုအပ်နေဆဲ ဖြစ်သည်။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -1980,6 +2199,97 @@
     "my_tries": 1,
     "image_checked": "2026-12-29",
     "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "paper:2612.44721",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "LLaDA3.0-Live",
+   "url": "https://huggingface.co/papers/2612.44721",
+   "org": "inclusionAI",
+   "src": "Hugging Face Papers",
+   "area": "omni",
+   "what": "An open-source speech-to-speech model that can listen and speak at the same time. It can hand off tasks such as search to background agents.",
+   "body": "LLaDA3.0-Live from inclusionAI joins a streaming audio encoder, a 7.9B mixture-of-experts language model with 1.3B active, and a streaming audio decoder. It handles pauses, short listener responses and interruptions.\n\nDialogue is kept separate from background work, so search and computer-use agents can run while the conversation goes on. The audio decoder reaches about 10 ms first-frame latency.\n\nThe model scores 94.3 on the Artificial Analysis Conversational Dynamics benchmark and 53 on Full-Duplex-Bench v3. The authors say it beats GPT-Realtime-2 in streaming speech synthesis quality. It is for developers of voice assistants.",
+   "why": "It gives voice agent builders an open model that can keep talking while other agents do the work.",
+   "points": [
+    "inclusionAI introduced an open-source model that listens and speaks at the same time.",
+    "The language model has 7.9B parameters, with 1.3B active.",
+    "It scores 94.3 on Conversational Dynamics, with 600 ms interruption latency.",
+    "Voice assistant developers can delegate search and computer use to background agents."
+   ],
+   "types": [
+    "omni",
+    "speech"
+   ],
+   "score": 37,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.44721v1/LLaDA-Live_Benchmark.png",
+    "credit": "Figure from the paper by inclusionAI, arXiv 2612.44721",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.44721"
+   },
+   "my": {
+    "title": "LLaDA3.0-Live",
+    "points": [
+     "inclusionAI က တစ်ချိန်တည်းမှာပင် နားထောင်ပြီး စကားပြောနိုင်သော open-source မော်ဒယ်ကို မိတ်ဆက်လိုက်သည်။",
+     "language model တွင် parameter 7.9B ရှိပြီး 1.3B သည် active ဖြစ်သည်။",
+     "Conversational Dynamics တွင် 94.3 ရမှတ်ရရှိပြီး ကြားဖြတ်ပြောမှုကို တုံ့ပြန်ရာ၌ ကြာချိန် (latency) 600 ms ရှိသည်။",
+     "voice assistant developer များသည် ရှာဖွေမှုနှင့် ကွန်ပျူတာအသုံးပြုမှုများကို နောက်ကွယ်မှ agent များထံ လွှဲအပ်နိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "paper:2612.45387",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Look Ahead Together, Act Locally",
+   "url": "https://huggingface.co/papers/2612.45387",
+   "org": "National Taiwan University",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A framework for multi-robot manipulation that separates coordination from control. A shared predictive model guides action models adapted separately for each robot.",
+   "body": "This paper from National Taiwan University presents a framework for robots that handle objects together. It splits the problem into coordination and control.\n\nA shared predictive \"Brain\" learns to align with future 3D features seen from several views. It then guides single-robot Action Experts, each adapted independently. The authors report high success while keeping the system modular.\n\nThe work is for researchers building multi-robot systems.",
+   "why": "Keeping coordination separate from control could let teams adapt each robot's policy on its own.",
+   "points": [
+    "The framework separates coordination between robots from the control of each robot.",
+    "A shared Brain aligns with future multi-view 3D features.",
+    "Single-robot Action Experts are adapted independently and guided by the Brain.",
+    "It is aimed at researchers working on multi-robot manipulation."
+   ],
+   "types": [
+    "vla"
+   ],
+   "score": 11,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.45387v1/teaser_image.png",
+    "credit": "Figure from the paper by National Taiwan University, arXiv 2612.45387",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.45387"
+   },
+   "my": {
+    "title": "Look Ahead Together, Act Locally",
+    "points": [
+     "ဤ framework သည် robot များအကြား ညှိနှိုင်းဆောင်ရွက်မှုကို robot တစ်ခုချင်းစီ၏ ထိန်းချုပ်မှုမှ ခွဲထုတ်ထားသည်။",
+     "မျှဝေသုံးသော Brain တစ်ခုက အနာဂတ် multi-view 3D feature များနှင့် ကိုက်ညီအောင် ချိန်ညှိသည်။",
+     "robot တစ်ခုချင်းအတွက် Action Expert များကို သီးခြားစီ လိုက်လျောညီထွေဖြစ်အောင် ပြင်ဆင်ပြီး Brain က လမ်းညွှန်ပေးသည်။",
+     "robot အများအပြားဖြင့် အရာဝတ္ထုများ ကိုင်တွယ်လုပ်ဆောင်ခြင်း (multi-robot manipulation) ကို လေ့လာနေသော သုတေသီများအတွက် ရည်ရွယ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
    }
   },
   {
@@ -3288,6 +3598,343 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.45377",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "PodeRUA",
+   "url": "http://arxiv.org/abs/2612.45377v1",
+   "org": "Chongyu Fan et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A robot agent built on a 2B vision-language model that controls robots by writing Python code. It needs no external detectors or frontier models.",
+   "body": "PodeRUA is a robot-use agent whose 2B model, PodeRUA-2B, writes a Python cell at every turn. The code predicts 2D positions in the camera image and 3D offsets, then passes them to a control harness.\n\nThe harness has 9 primitives in three modules: a state manager, a 3D vision solver and a motion controller. It turns 2D positions into 3D points and switches between global and wrist cameras.\n\nCode also produces the training data by converting offline simulator runs into multi-turn examples. The work is for robotics researchers who want to avoid the cost and delay of frontier-model agents.",
+   "why": "It shows a way to run robot agents on a small model, without paying for frontier model calls.",
+   "points": [
+    "PodeRUA uses a 2B vision-language model that writes Python to control a robot.",
+    "Its harness has 9 primitives across state, 3D vision and motion modules.",
+    "Training data comes from code that converts offline simulator runs.",
+    "It is for robotics researchers who want small models without external detectors."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.45377v1/teaser4.png",
+    "credit": "Figure from the paper by Chongyu Fan et al., arXiv 2612.45377",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.45377"
+   },
+   "my": {
+    "title": "PodeRUA",
+    "points": [
+     "PodeRUA သည် စက်ရုပ်ကို ထိန်းချုပ်ရန် Python ကုဒ်ရေးပေးသော 2B vision-language model ကို အသုံးပြုသည်။",
+     "၎င်း၏ harness တွင် state, 3D vision နှင့် motion module များအတွင်း primitive 9 ခု ပါဝင်သည်။",
+     "လေ့ကျင့်ရေးဒေတာကို offline simulator run များအား ပြောင်းလဲပေးသော ကုဒ်မှ ရယူသည်။",
+     "ပြင်ပ detector များ မလိုဘဲ model အသေးများကို အသုံးပြုလိုသော စက်ရုပ်နည်းပညာ သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.45358",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "MimicDuo",
+   "url": "http://arxiv.org/abs/2612.45358v1",
+   "org": "Yufei Jia et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A method for training one humanoid policy to track many body motions. It pairs policy training with a differentiable physics solver and uses no learned world model.",
+   "body": "MimicDuo trains a single whole-body humanoid policy on a large motion library. Full-clip forward runs find slow drift that leads to falls, while short-window gradients correct it.\n\nThe method is designed together with MotrixGrad, a differentiable solver for a fixed rigid-body layout. This avoids the learned world model used by earlier methods.\n\nTraining ran on a single RTX 5090, with evaluation on all 129,514 BONES-SEED motions in a separate simulator. At 85 seconds, MimicDuo beat the fastest world-model baseline at equal time on measures including return, failures and global error. It is for humanoid robotics researchers.",
+   "why": "Faster training on one consumer GPU could let robotics teams test humanoid control ideas more often.",
+   "points": [
+    "MimicDuo trains one humanoid tracking policy using a differentiable physics solver.",
+    "It was evaluated on all 129,514 BONES-SEED motions.",
+    "At 85 seconds on one RTX 5090, it beat the fastest world-model baseline.",
+    "It is for researchers working on whole-body humanoid control."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/8cfe051a140e1e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MimicDuo",
+    "points": [
+     "MimicDuo သည် differentiable physics solver ကို အသုံးပြု၍ humanoid tracking policy တစ်ခုတည်းကို လေ့ကျင့်ပေးသည်။",
+     "၎င်းကို BONES-SEED လှုပ်ရှားမှု 129,514 ခုလုံးဖြင့် အကဲဖြတ်ခဲ့သည်။",
+     "RTX 5090 တစ်လုံးတည်းပေါ်တွင် 85 စက္ကန့်ဖြင့် အမြန်ဆုံး world-model baseline ကို ကျော်လွန်ခဲ့သည်။",
+     "Humanoid စက်ရုပ်၏ ကိုယ်လုံးတစ်ခုလုံး ထိန်းချုပ်မှုကို လေ့လာနေသော သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.45130",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "S²Ctrl",
+   "url": "http://arxiv.org/abs/2612.45130v1",
+   "org": "Chujie Wang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A framework that lets a separate vision-language model guide a robot policy without pausing it. A small module decides when to apply the guidance.",
+   "body": "S²Ctrl runs a vision-language model alongside a vision-language-action policy. The policy keeps acting while the other model reasons ahead. A small alignment module applies its guidance only when it fits the current state.\n\nBoth large models stay frozen, and only 1.71M parameters are trained. Over 10,000 paired episodes on LIBERO and LIBERO-Pro, average success for π0.5 rose by 3.31 percentage points across four types of perturbation. The gain was 7.15 points under position and task changes.\n\nAblation tests show the module cuts harmful interventions by 90.4%. The work is for robot control researchers.",
+   "why": "Robot builders can add slower reasoning to an existing policy without blocking its control loop or retraining it.",
+   "points": [
+    "S²Ctrl lets a vision-language model guide a robot policy while it keeps moving.",
+    "Only 1.71M parameters are trained, and both large models stay frozen.",
+    "Average success for π0.5 rose 3.31 percentage points across four perturbation types.",
+    "The alignment module cut harmful interventions by 90.4%."
+   ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/def604a41b6fef.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "S²Ctrl",
+    "points": [
+     "S²Ctrl သည် စက်ရုပ် ဆက်လက်လှုပ်ရှားနေစဉ်မှာပင် vision-language model က ၎င်း၏ policy ကို လမ်းညွှန်နိုင်စေသည်။",
+     "Parameter 1.71M ကိုသာ လေ့ကျင့်ပြီး model ကြီး နှစ်ခုလုံးကို မပြောင်းလဲဘဲ (frozen) ထားသည်။",
+     "အနှောင့်အယှက် (perturbation) အမျိုးအစား လေးမျိုးတွင် π0.5 ၏ ပျမ်းမျှအောင်မြင်မှုနှုန်း 3.31 percentage points မြင့်တက်ခဲ့သည်။",
+     "Alignment module သည် ထိခိုက်စေသော ဝင်ရောက်စွက်ဖက်မှုများကို 90.4% လျှော့ချပေးခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.45075",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Gamification Is All You Need",
+   "url": "http://arxiv.org/abs/2612.45075v1",
+   "org": "Bill X. Huang et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A proposed cloud robotics design where human teachers and AI agents share a persistent multiplayer world. Actions in that world are linked to physical robots.",
+   "body": "This paper proposes a cloud robotics architecture built around a shared game-like world. An AI agent plays as the robot's apprentice and controls its digital twin. A human teacher can take over the same avatar to show or correct a motion.\n\nThe cloud runs the world and groups of large models. Units on the robot check requests, map approved motions and control movement locally, and can reject a request. Sensor data flows back to correct the twin.\n\nOperators can review fleet actions and take over tasks. Demonstrations and records can be used to train skills. It is for teams designing robot fleets.",
+   "why": "It offers a design for combining human teaching, cloud models and local robot control in one loop.",
+   "points": [
+    "The paper proposes a shared multiplayer world for human teachers and AI agents.",
+    "Teachers can take over the robot's avatar to demonstrate or correct motions.",
+    "The robot keeps fast control onboard and can reject requests from the cloud.",
+    "It is for teams that run or design robot fleets."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.45075v1/fig01.png",
+    "credit": "Figure from the paper by Bill X. Huang et al., arXiv 2612.45075",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.45075"
+   },
+   "my": {
+    "title": "Gamification Is All You Need",
+    "points": [
+     "ဤစာတမ်းသည် လူသားဆရာများနှင့် AI agent များအတွက် မျှဝေသုံးစွဲနိုင်သော multiplayer ကမ္ဘာတစ်ခုကို အဆိုပြုထားသည်။",
+     "ဆရာများသည် လှုပ်ရှားမှုများကို သရုပ်ပြရန် သို့မဟုတ် ပြင်ဆင်ပေးရန် စက်ရုပ်၏ avatar ကို ထိန်းချုပ်ယူနိုင်သည်။",
+     "စက်ရုပ်သည် မြန်ဆန်သော ထိန်းချုပ်မှုကို မိမိစက်တွင်းမှာပင် လုပ်ဆောင်ပြီး cloud မှ တောင်းဆိုချက်များကို ငြင်းပယ်နိုင်သည်။",
+     "စက်ရုပ်အုပ်စုများကို လည်ပတ်သော သို့မဟုတ် ဒီဇိုင်းဆွဲသော အဖွဲ့များအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.45040",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "AlphaBrain 2.0",
+   "url": "http://arxiv.org/abs/2612.45040v1",
+   "org": "AI2 Robotics XLab Team",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A robot foundation model that joins a vision-language backbone with an action model. It adds a memory system for long tasks.",
+   "body": "AlphaBrain 2.0 from the AI2 Robotics XLab Team pairs a vision-language backbone with a flow-matching action expert that uses geometry. It is pretrained in two stages.\n\nA data pipeline cleans, labels and aligns demonstrations from robots, handheld devices, first-person video and simulation into one shared state-action space. The model accepts subtask instructions, spatial goals and visual subgoals, so planning agents can work with it.\n\nA separate memory part called SynapMem is meant to address history mechanisms that fail over long tasks. The work is for researchers building general robot policies for different robot types.",
+   "why": "Its varied prompt types give planning agents more ways to direct a robot policy than language alone.",
+   "points": [
+    "AlphaBrain 2.0 pairs a vision-language backbone with a geometry-aware action expert.",
+    "Its data pipeline aligns robot, handheld, first-person and simulation demonstrations.",
+    "It accepts subtask instructions, spatial goals and visual subgoals from planning agents.",
+    "The SynapMem memory module targets long tasks for robotics researchers."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/d56b01350f92e6.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AlphaBrain 2.0",
+    "points": [
+     "AlphaBrain 2.0 သည် vision-language backbone ကို geometry ကို နားလည်သော action expert နှင့် တွဲဖက်ထားသည်။",
+     "၎င်း၏ data pipeline သည် စက်ရုပ်၊ လက်ကိုင်ကိရိယာ၊ first-person နှင့် simulation သရုပ်ပြမှုများကို တစ်ပြေးညီဖြစ်အောင် ချိန်ညှိပေးသည်။",
+     "၎င်းသည် planning agent များထံမှ လုပ်ငန်းခွဲ ညွှန်ကြားချက်များ၊ နေရာဆိုင်ရာ ပန်းတိုင်များနှင့် အမြင်ဆိုင်ရာ ပန်းတိုင်ခွဲများကို လက်ခံသည်။",
+     "SynapMem memory module သည် စက်ရုပ်နည်းပညာ သုတေသီများအတွက် ကြာရှည်သော လုပ်ငန်းများကို ရည်ရွယ်ထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44923",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "The Shipwrecked Sailor's Challenge",
+   "url": "http://arxiv.org/abs/2612.44923v1",
+   "org": "Paria Mehrani et al.",
+   "src": "arXiv",
+   "area": "research",
+   "what": "A paper that sets out 15 questions a spatial map should help answer for someone who is lost. It checks 21 spatial mapping models against them.",
+   "body": "This paper looks at how humans, rodents and machines represent space. It imagines a realistic case where someone is lost with no map or model of the surroundings.\n\nThe authors pose 15 questions that a spatial map should help answer. They then examine 21 spatial mapping models, chosen for how they use sensory inputs such as vision or balance. Some are physically embodied, while others are analytical or theoretical.\n\nThey find that most proposals are tied to their own discipline and do only a fair job overall. The paper is for researchers in world models, navigation and human mapping.",
+   "why": "The questions give world model builders a practical checklist for what a spatial representation should support.",
+   "points": [
+    "The paper poses 15 questions a spatial map should help a lost person answer.",
+    "It examines 21 mapping models from human, rodent and machine research.",
+    "Most models do only a fair job on the task overall.",
+    "It is for researchers studying world models, navigation and human mapping."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "art": "art/library/e9beec23bb69bc.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "The Shipwrecked Sailor's Challenge",
+    "points": [
+     "လမ်းပျောက်နေသူတစ်ဦးအား နေရာပြမြေပုံ (spatial map) က ကူညီဖြေဆိုပေးနိုင်သင့်သည့် မေးခွန်း 15 ခုကို ဤစာတမ်းက တင်ပြထားသည်။",
+     "လူသား၊ ကြွက်နှင့် စက်ဆိုင်ရာ သုတေသနများမှ mapping model 21 ခုကို ဆန်းစစ်ထားသည်။",
+     "Model အများစုသည် ဤလုပ်ငန်းတွင် ခြုံကြည့်လျှင် အသင့်အတင့်သာ စွမ်းဆောင်နိုင်သည်။",
+     "World model များ၊ လမ်းကြောင်းရှာဖွေခြင်းနှင့် လူသားတို့၏ မြေပုံဖော်ခြင်းကို လေ့လာနေသော သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44851",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "Heft",
+   "url": "http://arxiv.org/abs/2612.44851v1",
+   "org": "Yang Li et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "A touch-based control policy for robot hands that works from incomplete instructions. It is trained on what happens to the object, not on finger motion.",
+   "body": "Heft is a single policy for dexterous robot hands. It turns a hand-object intent into a discrete action code and uses touch and joint sensing at every control step. Training uses a learned world model that predicts contact forces.\n\nIn simulation, Heft was tested on 939 held-out references with the 22-joint Sharpa Wave hand. It completed 53.6% of intents, against 31.3% for Dexify, the strongest of three baselines. Dexify scored higher on a coarse tracking measure.\n\nWithout finger trajectories, Heft still completed 38.6%. The work is for researchers in dexterous manipulation.",
+   "why": "Robot hand controllers that fill in missing details could work with simpler or noisier instructions from planners.",
+   "points": [
+    "Heft controls a robot hand using touch and is trained on object outcomes.",
+    "It completed 53.6% of 939 held-out intents in simulation, against 31.3% for Dexify.",
+    "It completed 38.6% even without finger trajectories.",
+    "It is for researchers working on dexterous robot hands."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.44851v1/architecture.png",
+    "credit": "Figure from the paper by Yang Li et al., arXiv 2612.44851",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.44851"
+   },
+   "my": {
+    "title": "Heft",
+    "points": [
+     "Heft သည် အထိအတွေ့ကို အသုံးပြု၍ စက်ရုပ်လက်ကို ထိန်းချုပ်ပြီး အရာဝတ္ထုဆိုင်ရာ ရလဒ်များအပေါ် အခြေခံ၍ လေ့ကျင့်ထားသည်။",
+     "Simulation တွင် ၎င်းသည် လေ့ကျင့်ရာ၌ မပါဝင်ခဲ့သော (held-out) intent 939 ခု၏ 53.6% ကို ပြီးမြောက်ခဲ့ပြီး Dexify မှာမူ 31.3% သာ ဖြစ်သည်။",
+     "လက်ချောင်းလှုပ်ရှားမှုလမ်းကြောင်း (finger trajectory) များ မပါဘဲနှင့်ပင် 38.6% ကို ပြီးမြောက်ခဲ့သည်။",
+     "ကျွမ်းကျင်စွာ ကိုင်တွယ်နိုင်သော စက်ရုပ်လက်များကို လေ့လာနေသည့် သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "arxiv:2612.44705",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "RoboFlywheel",
+   "url": "http://arxiv.org/abs/2612.44705v1",
+   "org": "Bo Zhao et al.",
+   "src": "arXiv",
+   "area": "vlm",
+   "what": "An open data foundation for robotics research with over 156,500 hours of data from many sources. It includes tools for processing data and measuring its effect.",
+   "body": "RoboFlywheel gathers over 156,500 hours of embodied data from many sources. That includes 11,179.94 hours of exclusive data from eight industry partners.\n\nA modular framework standardizes actions, cleans trajectories, adds labels, scores quality and builds data mixes. It also comes with simulation assets for controlled data generation.\n\nTo test data choices, the authors train a 4B vision-language-action policy under one protocol and evaluate it on simulation benchmarks. They study scale, quality, diversity, processing and mixing. It is for researchers who train robot models and want to know which data helps.",
+   "why": "It gives robotics teams a shared way to test which data choices improve a policy.",
+   "points": [
+    "RoboFlywheel collects over 156,500 hours of embodied data.",
+    "Eight industry partners contributed 11,179.94 hours of exclusive data.",
+    "A 4B robot policy is used to measure the effect of data choices.",
+    "It is for researchers who train and evaluate robot models."
+   ],
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.44705v1/dataset-diversity.png",
+    "credit": "Figure from the paper by Bo Zhao et al., arXiv 2612.44705",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.44705"
+   },
+   "my": {
+    "title": "RoboFlywheel",
+    "points": [
+     "RoboFlywheel သည် နာရီ 156,500 ကျော်စာ embodied data (ရုပ်ခန္ဓာရှိ စနစ်များ၏ ဒေတာ) ကို စုဆောင်းထားသည်။",
+     "လုပ်ငန်းမိတ်ဖက် ရှစ်ခုက သီးသန့်ဒေတာ 11,179.94 နာရီစာ ပံ့ပိုးပေးခဲ့သည်။",
+     "ဒေတာရွေးချယ်မှုများ၏ သက်ရောက်မှုကို တိုင်းတာရန် 4B robot policy (စက်ရုပ်ထိန်းချုပ်မှု မော်ဒယ်) တစ်ခုကို အသုံးပြုထားသည်။",
+     "၎င်းသည် စက်ရုပ်မော်ဒယ်များကို လေ့ကျင့်ပြီး အကဲဖြတ်သည့် သုတေသီများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-29"
    }
@@ -6741,6 +7388,52 @@
     "by": "claude-sonnet-5-6"
    },
    "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-29"
+   }
+  },
+  {
+   "id": "paper:2612.41976",
+   "kind": "paper",
+   "date": "2026-12-25",
+   "title": "SpeedCUA",
+   "url": "https://huggingface.co/papers/2612.41976",
+   "org": "Massachusetts Institute of Technology",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "A computer-use agent system that pairs a fast 4B executor with a 27B supervisor. The two are trained together with self-play reinforcement learning.",
+   "body": "SpeedCUA is a system from the Massachusetts Institute of Technology for agents that operate computers. It pairs a fast 4B model that carries out actions with a 27B model that supervises.\n\nThe two models are trained through collaborative self-play reinforcement learning. The authors report that the pair completes computer-use tasks more quickly while keeping a high success rate.\n\nThe work is for researchers and engineers building computer-use agents.",
+   "why": "Splitting work between a small fast model and a larger supervisor is one way to make computer-use agents quicker.",
+   "points": [
+    "SpeedCUA pairs a 4B executor with a 27B supervisor.",
+    "The models learn together through collaborative self-play reinforcement learning.",
+    "The authors report faster task completion with success kept high.",
+    "It is for people building agents that operate computers."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "score": 11,
+   "seen": "2026-12-29",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.41976v1/realtime.png",
+    "credit": "Figure from the paper by Massachusetts Institute of Technology, arXiv 2612.41976",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.41976"
+   },
+   "my": {
+    "title": "SpeedCUA",
+    "points": [
+     "SpeedCUA သည် 4B executor (လုပ်ဆောင်သူ) ကို 27B supervisor (ကြီးကြပ်သူ) နှင့် တွဲဖက်ထားသည်။",
+     "မော်ဒယ်များသည် ပူးပေါင်း self-play reinforcement learning မှတစ်ဆင့် အတူတကွ သင်ယူကြသည်။",
+     "အောင်မြင်မှုနှုန်းကို မြင့်မားစွာ ထိန်းထားလျက် task များကို ပိုမြန်မြန် ပြီးမြောက်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "ကွန်ပျူတာကို ကိုင်တွယ်လုပ်ဆောင်သော agent များ တည်ဆောက်နေသူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-29"
    }
@@ -15674,573 +16367,6 @@
     "types_checked": true,
     "my_tries": 1,
     "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "curated:xpeng-opens-its-robotaxi-service-to-the-public",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "XPeng opens its robotaxi service to the public",
-   "org": "XPeng",
-   "src": "CnEVPost",
-   "area": "vlm",
-   "what": "XPeng's robotaxis now take public riders in Guangzhou, starting with invitation codes. The car drives with cameras only, with no LiDAR or HD maps, and runs XPeng's second-generation VLA model on its own chips. The fleet size wasn't shared.",
-   "points": [
-    "XPeng's robotaxis now take public riders in Guangzhou, starting with people who have invitation codes.",
-    "The cars drive using only cameras, without LiDAR or HD maps.",
-    "They run XPeng's second-generation VLA model on the company's own chips.",
-    "XPeng did not share the fleet size."
-   ],
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/07527ec8c1233e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "XPeng က ၎င်း၏ robotaxi ဝန်ဆောင်မှုကို အများပြည်သူအတွက် ဖွင့်လှစ်",
-    "points": [
-     "XPeng ၏ robotaxi များသည် ယခုအခါ Guangzhou တွင် ဖိတ်ခေါ်ကုဒ် ရှိသူများမှ စတင်၍ အများပြည်သူ ခရီးသည်များကို တင်ဆောင်ပေးနေပြီ ဖြစ်သည်။",
-     "ကားများသည် LiDAR သို့မဟုတ် HD မြေပုံများ မသုံးဘဲ ကင်မရာများကိုသာ အသုံးပြု၍ မောင်းနှင်သည်။",
-     "၎င်းတို့သည် XPeng ၏ ဒုတိယမျိုးဆက် VLA model ကို ကုမ္ပဏီ၏ ကိုယ်ပိုင် chip များပေါ်တွင် run ထားသည်။",
-     "XPeng က ကားအရေအတွက်ကို ထုတ်ဖော်ပြောကြားခြင်း မရှိပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   }
-  },
-  {
-   "id": "curated:neutts-mini-1",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "NeuTTS Mini-1",
-   "org": "Neuphonic",
-   "src": "Neuphonic blog and New AI Models release log",
-   "area": "media",
-   "what": "A tiny text-to-speech model that runs offline, even on phones, and can clone a voice on the device. It speaks nine languages, including Japanese, Korean and Chinese, but not Burmese. You must accept terms to download it.",
-   "points": [
-    "Neuphonic's NeuTTS Mini-1 is a tiny text-to-speech model that runs offline, even on phones.",
-    "It can clone a voice directly on the device.",
-    "It speaks nine languages, including Japanese, Korean and Chinese, but not Burmese.",
-    "Users must accept terms before downloading it."
-   ],
-   "types": [
-    "speech"
-   ],
-   "size": "47M, about 81 MB",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "Only about 81 MB, so it doesn't even need your GPU.",
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/221e1944999caa.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "NeuTTS Mini-1",
-    "points": [
-     "Neuphonic ၏ NeuTTS Mini-1 သည် ဖုန်းများပေါ်တွင်ပင် အော့ဖ်လိုင်း run နိုင်သော အလွန်သေးငယ်သည့် text-to-speech model ဖြစ်သည်။",
-     "၎င်းသည် စက်ပေါ်တွင်ပင် အသံကို တိုက်ရိုက် clone လုပ်နိုင်သည်။",
-     "ဂျပန်၊ ကိုရီးယားနှင့် တရုတ်ဘာသာ အပါအဝင် ဘာသာစကား ကိုးမျိုး ပြောနိုင်သော်လည်း မြန်မာဘာသာ မပါဝင်ပါ။",
-     "အသုံးပြုသူများသည် ဒေါင်းလုဒ်မလုပ်မီ စည်းကမ်းချက်များကို လက်ခံရမည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:martel",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Martel",
-   "org": "World Labs",
-   "src": "Futurum Group article",
-   "area": "vlm",
-   "what": "Turns one image or a top-down map into a 3D world you can edit and that keeps its changes. A 10-meter block takes about a minute, and scenes come out as Gaussian splats or meshes.",
-   "points": [
-    "World Labs' Martel turns one image or a top-down map into a 3D world.",
-    "Users can edit the world, and it keeps their changes.",
-    "A 10-meter block takes about a minute to make.",
-    "Scenes come out as Gaussian splats or meshes."
-   ],
-   "types": [
-    "world",
-    "3d"
-   ],
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/248b33497b6d48.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Martel",
-    "points": [
-     "World Labs ၏ Martel သည် ပုံတစ်ပုံ သို့မဟုတ် အပေါ်စီးမြေပုံတစ်ခုကို 3D ကမ္ဘာအဖြစ် ပြောင်းပေးသည်။",
-     "အသုံးပြုသူများသည် ထိုကမ္ဘာကို တည်းဖြတ်နိုင်ပြီး ၎င်းက ပြောင်းလဲမှုများကို သိမ်းထားပေးသည်။",
-     "10 မီတာ block တစ်ခု ဖန်တီးရန် တစ်မိနစ်ခန့် ကြာသည်။",
-     "Scene များကို Gaussian splat သို့မဟုတ် mesh များအဖြစ် ထုတ်ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:noca-open-computer-agent",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "NOCA (Open Computer Agent)",
-   "org": "NVIDIA",
-   "src": "AGI Hunt, from NVIDIA's GitHub",
-   "area": "agents",
-   "what": "An open-source agent and command-line tool that works in desktop apps, browsers and terminals on a separate, isolated machine. It gained over 7,000 GitHub stars in its first days.",
-   "points": [
-    "NVIDIA's NOCA is an open-source computer agent and command-line tool.",
-    "It works in desktop apps, browsers and terminals.",
-    "The agent runs on a separate, isolated machine.",
-    "It gained over 7,000 GitHub stars in its first days."
-   ],
-   "hot": true,
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/447e9a5b445b94.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "NOCA (Open Computer Agent)",
-    "points": [
-     "NVIDIA ၏ NOCA သည် open-source computer agent နှင့် command-line tool တစ်ခု ဖြစ်သည်။",
-     "၎င်းသည် desktop app များ၊ browser များနှင့် terminal များတွင် အလုပ်လုပ်သည်။",
-     "Agent သည် သီးခြားခွဲထားသော စက်တစ်လုံးပေါ်တွင် run သည်။",
-     "ပထမရက်ပိုင်းအတွင်း GitHub star 7,000 ကျော် ရရှိခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:kimi-k3-2-flash",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "Kimi K3.2 Flash",
-   "org": "Moonshot AI",
-   "src": "TestingCatalog and Bitdoze AI digest",
-   "area": "open",
-   "what": "Moonshot's first fast, cheap model, with 1M context and image and video input. It's live in the Kimi apps now, and Moonshot says the API and open weights come in the next few weeks.",
-   "body": "Moonshot's first fast, cheap model, with 1M context and image and video input. It's live in the Kimi apps now, and Moonshot says the API and open weights come in the next few weeks.",
-   "points": [
-    "Kimi K3.2 Flash is Moonshot AI's first fast, cheap model.",
-    "It has a 1M context and accepts image and video input.",
-    "The model is live in the Kimi apps now.",
-    "Moonshot says the API and open weights will come in the next few weeks."
-   ],
-   "types": [
-    "llm",
-    "vlm"
-   ],
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/c21d0e7d595436.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Kimi K3.2 Flash",
-    "points": [
-     "Kimi K3.2 Flash သည် Moonshot AI ၏ ပထမဆုံး မြန်ဆန်ပြီး ဈေးသက်သာသော model ဖြစ်သည်။",
-     "1M context ရှိပြီး ရုပ်ပုံနှင့် ဗီဒီယို input များကို လက်ခံသည်။",
-     "ဤ model ကို Kimi app များတွင် ယခု အသုံးပြုနိုင်ပြီ ဖြစ်သည်။",
-     "API နှင့် open weights များကို လာမည့် ရက်သတ္တပတ်အနည်းငယ်အတွင်း ထုတ်ပေးမည်ဟု Moonshot က ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:147-agents-build-an-smt-solver",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "147 agents build an SMT solver",
-   "org": "Huazhong University",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A team of self-managing AI agents built a logic solver that the authors say beats this year's competition winners.",
-   "body": "A team of self-managing AI agents built a logic solver that the authors say beats this year's competition winners.",
-   "points": [
-    "A team of 147 AI agents built an SMT solver, a type of logic solver.",
-    "The agents managed themselves, in work from Huazhong University.",
-    "The authors say the solver beats this year's competition winners."
-   ],
-   "hot": true,
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/eb92dca13bf7bd.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Agent 147 ခုက SMT solver တစ်ခုကို တည်ဆောက်",
-    "points": [
-     "AI agent 147 ခုပါ အဖွဲ့တစ်ဖွဲ့က logic solver အမျိုးအစားတစ်ခုဖြစ်သော SMT solver ကို တည်ဆောက်ခဲ့သည်။",
-     "Huazhong University ၏ ဤလုပ်ငန်းတွင် agent များက မိမိတို့ကိုယ်ကို စီမံခန့်ခွဲခဲ့ကြသည်။",
-     "ဤ solver သည် ယခုနှစ်ပြိုင်ပွဲ၏ အနိုင်ရ solver များထက် သာလွန်သည်ဟု စာတမ်းရေးသူများက ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "curated:dexwla",
-   "kind": "post",
-   "date": "2026-12-22",
-   "title": "DexWLA",
-   "org": "Sharpa",
-   "src": "arXiv paper",
-   "area": "vlm",
-   "what": "A robot hand model pre-trained on about 32k hours of first-person human video, paired with a VLM that plans. The paper reports 65% zero-shot success on 10 real tasks at 25 Hz.",
-   "points": [
-    "Sharpa's DexWLA is a robot hand model paired with a vision-language model that plans.",
-    "It was pre-trained on about 32k hours of first-person human video.",
-    "The paper reports 65% zero-shot success on 10 real tasks at 25 Hz."
-   ],
-   "types": [
-    "vla"
-   ],
-   "hot": true,
-   "pc": "cloud",
-   "pcnote": "The paper doesn't say weights are released, and gives no size.",
-   "seen": "2026-12-22",
-   "by": "curated",
-   "art": "art/2136ed9354c035.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "DexWLA",
-    "points": [
-     "Sharpa ၏ DexWLA သည် အစီအစဉ်ရေးဆွဲပေးသော vision-language model နှင့် တွဲဖက်ထားသည့် စက်ရုပ်လက် model တစ်ခု ဖြစ်သည်။",
-     "လူ၏ ကိုယ်တိုင်မြင်ကွင်း (first-person) ဗီဒီယို နာရီ 32k ခန့်ဖြင့် ကြိုတင်လေ့ကျင့်ထားသည်။",
-     "လက်တွေ့လုပ်ငန်း 10 ခုတွင် 25 Hz ဖြင့် 65% zero-shot အောင်မြင်မှု ရရှိကြောင်း စာတမ်းက ဖော်ပြသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37079",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "OneFlow",
-   "url": "https://huggingface.co/papers/2612.37079",
-   "org": "Tsinghua University",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A framework that lets pretrained flow-based robot policies produce each action chunk in one forward pass by denoising several chunks in parallel.",
-   "body": "Flow-based robot policies produce high-quality actions, but their repeated denoising steps slow down how quickly a robot can react. OneFlow spreads that denoising across replanning steps instead of cutting the computation.\n\nIt keeps a rolling set of action chunks at different noise levels. Each forward pass advances all of them and finishes the last one, which the robot then executes. The chunks are also shifted along the action horizon and updated with the latest observation.\n\nThe authors say it works with any pretrained flow-based robot policy. It is for robotics teams that need faster closed-loop control.",
-   "why": "Teams with a flow-based robot policy could make it react faster without cutting back on the computation behind each action.",
-   "points": [
-    "OneFlow denoises several action chunks in parallel, each at a different noise level.",
-    "Each forward pass produces one fully denoised chunk for the robot to execute.",
-    "The authors say it applies to any pretrained flow-based robot policy.",
-    "It is for robotics teams that need faster closed-loop control."
-   ],
-   "types": [
-    "vla"
-   ],
-   "score": 37,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/6d3189dccd60f6.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "OneFlow",
-    "points": [
-     "OneFlow သည် noise level မတူညီသော action chunk များစွာကို တစ်ပြိုင်နက် denoise လုပ်သည်။",
-     "Forward pass တစ်ကြိမ်စီတိုင်း စက်ရုပ် လုပ်ဆောင်ရန်အတွက် အပြည့်အဝ denoise လုပ်ပြီးသား chunk တစ်ခု ထွက်လာသည်။",
-     "ကြိုတင်လေ့ကျင့်ထားသည့် မည်သည့် flow-based စက်ရုပ် policy တွင်မဆို အသုံးပြုနိုင်သည်ဟု စာတမ်းရေးသူများက ဆိုသည်။",
-     "ပိုမိုမြန်ဆန်သော closed-loop control လိုအပ်သည့် စက်ရုပ်နည်းပညာအဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37536",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "MemoraX W1",
-   "url": "https://huggingface.co/papers/2612.37536",
-   "org": "MemoraX AI",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A set of models that write structured memories for long-running AI agents. They are trained with supervised learning, then reinforcement learning that rewards quality and suitable length.",
-   "body": "MemoraX AI describes W1, a group of models whose only job is to write memories for long-term AI agents. The output is structured memory.\n\nTraining has two stages: supervised learning, then reinforcement learning with rewards for quality and length. A version called the Efficient Writer cuts the number of tokens used to store memories. Offline distillation lets the model switch between modes.\n\nThe work is for people building agents that must remember things over long periods. The summary gives no scores.",
-   "why": "A separate memory-writing model could help agents keep useful facts while using fewer tokens.",
-   "points": [
-    "MemoraX W1 models are dedicated to writing structured memories for agents.",
-    "Training combines supervised learning with reinforcement learning on quality and length rewards.",
-    "An Efficient Writer reduces the tokens used by stored memories.",
-    "Offline distillation allows switching between modes."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 33,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/1a3b44ef94bf01.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "MemoraX W1",
-    "points": [
-     "MemoraX W1 model များသည် agent များအတွက် ဖွဲ့စည်းပုံကျသော memory များ ရေးသားခြင်းကို သီးသန့်လုပ်ဆောင်သည်။",
-     "လေ့ကျင့်ရာတွင် supervised learning ကို အရည်အသွေးနှင့် အရှည်ဆိုင်ရာ reward များအပေါ် အခြေခံသည့် reinforcement learning နှင့် ပေါင်းစပ်ထားသည်။",
-     "Efficient Writer က သိမ်းဆည်းထားသော memory များ အသုံးပြုသည့် token ပမာဏကို လျှော့ချပေးသည်။",
-     "Offline distillation ကြောင့် mode များအကြား ပြောင်းလဲအသုံးပြုနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36232",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Confucius4-T3PO",
-   "url": "https://huggingface.co/papers/2612.36232",
-   "org": "Netease Youdao",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A text-to-text model for simultaneous translation, trained in two stages to balance translation quality against delay.",
-   "body": "Confucius4-T3PO is a two-stage training pipeline from Netease Youdao for simultaneous translation, where output starts before the full input has arrived. The model takes text and writes text.\n\nThe pipeline builds streaming training data aligned by segment. It also uses Pareto-aware trajectory optimization to balance translation quality and latency. The work is for people who build live translation tools.",
-   "why": "Live translation products have to trade quality against delay, and this method trains for both together.",
-   "points": [
-    "Netease Youdao describes a two-stage pipeline for simultaneous text translation.",
-    "It builds streaming training data aligned segment by segment.",
-    "Pareto-aware optimization balances translation quality and latency.",
-    "It is for people building live translation tools."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 23,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/171eb325f56c9e.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Confucius4-T3PO",
-    "points": [
-     "Netease Youdao က တစ်ပြိုင်နက် စာသားဘာသာပြန်ခြင်းအတွက် အဆင့်နှစ်ဆင့်ပါ pipeline တစ်ခုကို ဖော်ပြထားသည်။",
-     "အပိုင်းလိုက် ကိုက်ညီအောင် ချိန်ညှိထားသည့် streaming training data ကို တည်ဆောက်သည်။",
-     "Pareto-aware optimization က ဘာသာပြန်အရည်အသွေးနှင့် latency (နှောင့်နှေးချိန်) ကို မျှတအောင် ချိန်ညှိပေးသည်။",
-     "တိုက်ရိုက်ဘာသာပြန် tool များ တည်ဆောက်နေသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.36899",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-   "url": "https://huggingface.co/papers/2612.36899",
-   "org": "alibaba",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A desktop agent system from Alibaba that splits work between on-device and cloud models, choosing which model to use at each turn.",
-   "body": "WorkX combines local and cloud inference for desktop agents. It picks a model for each turn and uses shared context between them.\n\nTogether with device optimizations, this cuts cloud usage and speeds up decoding. The summary describes the task performance it preserves as moderate, and gives no specific numbers.\n\nIt is for people building desktop assistants where privacy and cloud cost matter.",
-   "why": "Choosing a model per turn is one way to lower cloud use in an agent, with task performance as the thing to check.",
-   "points": [
-    "Alibaba's WorkX is a desktop agent system that splits work between on-device and cloud models.",
-    "It picks a model at each turn and shares context between them.",
-    "It cuts cloud usage and speeds up decoding, but the summary gives no specific numbers.",
-    "It suits builders who care about privacy and cloud cost, though task performance is described as moderate."
-   ],
-   "score": 17,
-   "seen": "2026-12-22",
-   "by": "claude",
-   "art": "art/c1e6d93d00c713.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "WorkX: Privacy ကို ဦးစားပေးပြီး ကုန်ကျစရိတ်သက်သာသော AI Assistant",
-    "points": [
-     "Alibaba ၏ WorkX သည် on-device model နှင့် cloud model များအကြား အလုပ်ခွဲဝေပေးသည့် desktop agent စနစ်တစ်ခု ဖြစ်သည်။",
-     "အလှည့်တိုင်းတွင် model တစ်ခုကို ရွေးချယ်ပြီး ၎င်းတို့အကြား context ကို မျှဝေပေးသည်။",
-     "Cloud အသုံးပြုမှုကို လျှော့ချပေးပြီး decoding ကို မြန်ဆန်စေသော်လည်း အနှစ်ချုပ်တွင် တိကျသော ကိန်းဂဏန်းများ ဖော်ပြမထားပါ။",
-     "Privacy နှင့် cloud ကုန်ကျစရိတ်ကို ဂရုစိုက်သော developer များအတွက် သင့်တော်သည်၊ သို့သော် လုပ်ငန်းစွမ်းဆောင်ရည်မှာ အလယ်အလတ်အဆင့်ဟု ဖော်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "art_ok": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37737",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "VOVR: Effective Vision-Only Video Restoration",
-   "url": "https://huggingface.co/papers/2612.37737",
-   "org": "The Hong Kong Polytechnic University",
-   "src": "Hugging Face Papers",
-   "area": "media",
-   "what": "A video restoration model that relies only on visual signals for guidance. It uses a diffusion transformer and restores video in one inference step.",
-   "body": "VOVR is a vision-only video restoration model from The Hong Kong Polytechnic University.\n\nIt pairs a bidirectional video autoencoder with a diffusion transformer. The transformer is guided by visual conditions taken from pretrained vision encoders and optical flow. The authors say the results are rich in detail and stay consistent over time, using one-step inference.\n\nThe work is for people building video restoration tools. The summary does not give quality scores or running speed.",
-   "why": "One-step inference avoids the repeated sampling steps that diffusion models often need, which matters for video tools.",
-   "points": [
-    "VOVR restores video using only visual guidance.",
-    "It combines a bidirectional video autoencoder with a diffusion transformer.",
-    "Guidance comes from pretrained vision encoders and optical flow.",
-    "The model needs one inference step and aims for detailed, temporally coherent output."
-   ],
-   "types": [
-    "video"
-   ],
-   "score": 17,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.37737v1/intro_fig_a.png",
-    "credit": "Figure from the paper by The Hong Kong Polytechnic University, arXiv 2612.37737",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.37737"
-   },
-   "my": {
-    "title": "VOVR: ထိရောက်သော Vision-Only ဗီဒီယို ပြန်လည်ပြုပြင်ခြင်း",
-    "points": [
-     "VOVR သည် ရုပ်မြင်ဆိုင်ရာ လမ်းညွှန်ချက်ကိုသာ အသုံးပြု၍ ဗီဒီယိုကို ပြန်လည်ပြုပြင်သည်။",
-     "Bidirectional video autoencoder ကို diffusion transformer နှင့် ပေါင်းစပ်ထားသည်။",
-     "လမ်းညွှန်ချက်ကို ကြိုတင်လေ့ကျင့်ထားသည့် vision encoder များနှင့် optical flow မှ ရယူသည်။",
-     "ဤ model သည် inference အဆင့် တစ်ဆင့်သာ လိုအပ်ပြီး အသေးစိတ်ကျကာ အချိန်နှင့်အမျှ တစ်ပြေးညီရှိသော (temporally coherent) output ရရှိရန် ရည်ရွယ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37522",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-   "url": "https://huggingface.co/papers/2612.37522",
-   "org": "Wuhan Univeristy",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A survey of how mobile robots coordinate body and arm motion. It compares wheeled, legged and hybrid robots by how they split planning, acting and controlling.",
-   "body": "This survey looks at whole-body coordination in robots that both move and handle objects. Body motion affects what the hands can reach, and contact with objects limits how the body can move. Opening a door is one example: a good spot for reaching the handle may leave little room to pull.\n\nThe authors say earlier surveys mostly studied robot type, planning method or learning approach separately. They instead separate the functions of Planning, Acting and Controlling (PAC) from the modules that perform them.\n\nThe split affects what a policy must learn. Depending on the controller, a policy may predict base and arm motions together or only output hand targets. The survey is relevant to people designing mobile robot systems.",
-   "why": "It gives robot builders a way to decide which parts of coordination belong in the planner, the learned policy or the controller.",
-   "points": [
-    "The survey covers wheeled, legged and hybrid robots that move and handle objects.",
-    "It separates planning, acting and controlling functions from the modules that carry them out.",
-    "What the controller handles determines whether a policy predicts full motion or only hand targets.",
-    "It is relevant to engineers and researchers designing mobile manipulation systems."
-   ],
-   "score": 16,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/9724ead86af934.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Mobile Manipulation ရှိ Whole-Body Coordination- ဘယ်အချိန်၊ ဘယ်လို၊ ဘာရည်ရွယ်ချက်ဖြင့်လဲ",
-    "points": [
-     "ဤ survey သည် ရွေ့လျားနိုင်ပြီး အရာဝတ္ထုများကို ကိုင်တွယ်နိုင်သည့် ဘီးတပ်၊ ခြေထောက်ပါနှင့် hybrid စက်ရုပ်များကို လေ့လာထားသည်။",
-     "အစီအစဉ်ရေးဆွဲခြင်း၊ လုပ်ဆောင်ခြင်းနှင့် ထိန်းချုပ်ခြင်းဆိုင်ရာ function များကို ၎င်းတို့အား အကောင်အထည်ဖော်သည့် module များနှင့် ခွဲခြားထားသည်။",
-     "Controller က ကိုင်တွယ်သည့်အရာပေါ် မူတည်၍ policy တစ်ခုက လှုပ်ရှားမှုအပြည့်အစုံကို ခန့်မှန်းမည်လား သို့မဟုတ် လက်၏ target များကိုသာ ခန့်မှန်းမည်လား ဆိုသည်ကို ဆုံးဖြတ်သည်။",
-     "Mobile manipulation စနစ်များကို ဒီဇိုင်းထုတ်နေသော အင်ဂျင်နီယာများနှင့် သုတေသီများအတွက် အသုံးဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "paper:2612.37744",
-   "kind": "paper",
-   "date": "2026-12-22",
-   "title": "Nested-MoE",
-   "url": "https://huggingface.co/papers/2612.37744",
-   "org": "Fudan University",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A two-stage method that turns one pretrained mixture-of-experts model into a nested family of smaller models, each fitting a different memory budget.",
-   "body": "Mixture-of-experts models use few experts per token but keep all of them in memory, so one checkpoint cannot fit every device. Nested-MoE adapts a single pretrained model into nested sub-models that keep each expert whole.\n\nThe first stage decides which experts to remove at each memory level. The second trains pairs of sub-models on the same offline teacher responses, and limits updates to shared experts when the smaller model already passes verification.\n\nThe authors tested seven multimodal backbones from the Qwen, GLM and DeepSeek families on nine benchmarks, and report higher average accuracy. The work is for teams serving these models on hardware with different memory limits.",
-   "why": "Teams could serve several memory tiers from one model family instead of training and storing a separate checkpoint for each.",
-   "points": [
-    "Nested-MoE turns one pretrained mixture-of-experts model into nested smaller models for different memory budgets.",
-    "It first chooses which experts to remove, then trains pairs of sub-models on the same teacher responses.",
-    "The authors report higher average accuracy across seven multimodal backbones and nine benchmarks.",
-    "Teams could serve hardware with different memory limits without training a separate checkpoint for each."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "score": 14,
-   "seen": "2026-12-23",
-   "by": "claude",
-   "art": "art/ec6f61cd40a278.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Nested-MoE",
-    "points": [
-     "Nested-MoE သည် ကြိုတင်လေ့ကျင့်ထားသည့် mixture-of-experts model တစ်ခုကို memory ပမာဏ အမျိုးမျိုးအတွက် အဆင့်ဆင့်ထပ်ဝင်နေသော (nested) model ငယ်များအဖြစ် ပြောင်းလဲပေးသည်။",
-     "ဖယ်ရှားမည့် expert များကို ဦးစွာရွေးချယ်ပြီးနောက် sub-model အတွဲများကို တူညီသော teacher response များဖြင့် လေ့ကျင့်သည်။",
-     "Multimodal backbone ခုနစ်ခုနှင့် benchmark ကိုးခုတွင် ပျမ်းမျှတိကျမှု ပိုမြင့်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြသည်။",
-     "အဖွဲ့များသည် တစ်ခုချင်းစီအတွက် သီးခြား checkpoint မလေ့ကျင့်ဘဲ memory ကန့်သတ်ချက် မတူညီသော hardware များတွင် ဝန်ဆောင်မှုပေးနိုင်မည် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-23",
-    "types_checked": true,
-    "art_ok": "2026-12-23",
-    "my_tries": 1
    }
   }
  ]
