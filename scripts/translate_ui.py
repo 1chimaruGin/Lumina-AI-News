@@ -19,10 +19,31 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGE = ROOT / "docs" / "index.html"
 OUT = ROOT / "docs" / "i18n" / "my.json"
 EXTRA = [  # strings reached only through variables
-    "From", "Published", "Size", "License", "Parameters", "Download", "Max context", "Source",
-    "PC graphics cards", "Apple Silicon Macs", "Macs", "Data center", "Runs on my GPU", "Runs at home",
-    "Vision & robotics", "Research", "Agents & coding", "Industry & policy", "Focus", "Trend",
-    "Read on Lumina AI News", "Open on the site →", "The week in AI", "Daily AI briefing", "All",
+    "From",
+    "Published",
+    "Size",
+    "License",
+    "Parameters",
+    "Download",
+    "Max context",
+    "Source",
+    "PC graphics cards",
+    "Apple Silicon Macs",
+    "Macs",
+    "Data center",
+    "Runs on my GPU",
+    "Runs at home",
+    "Vision & robotics",
+    "Research",
+    "Agents & coding",
+    "Industry & policy",
+    "Focus",
+    "Trend",
+    "Read on Lumina AI News",
+    "Open on the site →",
+    "The week in AI",
+    "Daily AI briefing",
+    "All",
 ]
 LIT = re.compile(r'"((?:[^"\\]|\\.)*)"')
 
@@ -76,10 +97,10 @@ def main() -> int:
         print("Interface words: nothing new")
         return 0
     sys.path.insert(0, str(ROOT))
+    import os
+
     from radar.config import load
     from radar.llm.anthropic_llm import AnthropicSummarizer
-
-    import os
 
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("Interface words: no API key, skipped")
@@ -92,7 +113,9 @@ def main() -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(have, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     tin, tout = llm.usage.get(cfg.burmese_model, [0, 0])
-    print(f"Interface words: {len(got)} of {len(todo)} translated ({tin} input, {tout} output tokens, ${llm.cost(cfg.burmese_model):.3f})")
+    print(
+        f"Interface words: {len(got)} of {len(todo)} translated ({tin} input, {tout} output tokens, ${llm.cost(cfg.burmese_model):.3f})"
+    )
     return 0
 
 

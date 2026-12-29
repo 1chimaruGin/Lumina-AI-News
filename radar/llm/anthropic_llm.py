@@ -287,6 +287,8 @@ def brief_src(d: dict) -> str:
 
     text = "\n".join([d.get("lead", ""), d.get("trend", ""), d.get("focus") or d.get("vlm") or ""])
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+
+
 MY_BATCH = 10
 
 
@@ -492,7 +494,12 @@ class AnthropicSummarizer:
         for start in range(0, len(digests), 5):
             batch = digests[start : start + 5]
             payload = [
-                {"key": brief_key(d), "lead": d.get("lead", ""), "trend": d.get("trend", ""), "focus": d.get("focus") or d.get("vlm") or ""}
+                {
+                    "key": brief_key(d),
+                    "lead": d.get("lead", ""),
+                    "trend": d.get("trend", ""),
+                    "focus": d.get("focus") or d.get("vlm") or "",
+                }
                 for d in batch
             ]
             out = self._ask(
@@ -507,7 +514,11 @@ class AnthropicSummarizer:
                 if not d:
                     continue
                 tr = {f: (row.get(f) or "").strip() for f in ("lead", "trend", "focus")}
-                en = {"lead": d.get("lead", ""), "trend": d.get("trend", ""), "focus": d.get("focus") or d.get("vlm") or ""}
+                en = {
+                    "lead": d.get("lead", ""),
+                    "trend": d.get("trend", ""),
+                    "focus": d.get("focus") or d.get("vlm") or "",
+                }
                 if any(bool(en[f].strip()) != bool(tr[f]) for f in tr) or not MYANMAR.search(tr["lead"]):
                     continue
                 d["my"] = {**tr, "src": brief_src(d), "by": model}

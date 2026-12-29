@@ -1,7 +1,7 @@
+from radar import share
 from radar.config import Config
 from radar.llm.anthropic_llm import AnthropicSummarizer, brief_src
 from radar.pipeline import _burmese_briefings
-from radar import share
 
 
 class FakeClaude(AnthropicSummarizer):

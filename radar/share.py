@@ -208,7 +208,9 @@ def story_page(item: dict, lang: str, image: str, site: str = SITE_URL) -> str:
     )
 
 
-def brief_page(d: dict, site: str = SITE_URL, focus_label: str = "Focus", lang: str = "en", ui: dict | None = None) -> str:
+def brief_page(
+    d: dict, site: str = SITE_URL, focus_label: str = "Focus", lang: str = "en", ui: dict | None = None
+) -> str:
     """Share page of one briefing. With lang "my" it uses the briefing's Burmese copy and the Burmese
     interface words (``ui``), falling back to English labels where a word has no Burmese yet."""
     ui = ui or {}
