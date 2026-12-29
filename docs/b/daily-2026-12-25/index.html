@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Daily AI briefing: Dec 25 · Lumina AI News</title>
-<meta name="description" content="In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real…">
+<meta name="description" content="A robot policy built on a video model beat a VLM-based one in a controlled test.">
 <link rel="canonical" href="https://1chimarugin.github.io/Lumina-AI-News/b/daily-2026-12-25/">
 <meta property="og:site_name" content="Lumina AI News">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Daily AI briefing: Dec 25">
-<meta property="og:description" content="In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real…">
+<meta property="og:description" content="A robot policy built on a video model beat a VLM-based one in a controlled test.">
 <meta property="og:url" content="https://1chimarugin.github.io/Lumina-AI-News/b/daily-2026-12-25/">
 <meta property="og:image" content="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg">
 <meta property="og:image:alt" content="Daily AI briefing: Dec 25">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Daily AI briefing: Dec 25">
-<meta name="twitter:description" content="In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real…">
+<meta name="twitter:description" content="A robot policy built on a video model beat a VLM-based one in a controlled test.">
 <meta name="twitter:image" content="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg">
 <link rel="icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/apple-touch-icon.png">
@@ -56,10 +56,11 @@ html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}</sty
 <div class="top"><a href="https://1chimarugin.github.io/Lumina-AI-News/"><img src="https://1chimarugin.github.io/Lumina-AI-News/assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-25">All briefings →</a></div>
 <h1>Daily AI briefing: Dec 25</h1>
 <img class="pic" src="https://1chimarugin.github.io/Lumina-AI-News/assets/share-default.jpg" alt="" width="1200" height="630">
-<p><b>In a controlled comparison, a robot policy built on a video model beat one built on a VLM with the same data and action part, winning 62 of 114 simulated tasks with 20 ties and finishing 78% of real robot trials against 72%.</b></p>
-<p>Many robot releases now predict future video or scene states alongside actions, and several come with open weights, though most of the good results are the makers&#x27; own. Separately, AI agents are turning up in real attacks, with reports covering 51 US government organizations and 25 financial targets, while people still picked targets or gave orders.</p>
-<p><b>For VLM, VLA and world models.</b> Learning to predict future video is what gave the video-based policy its edge, and HWM-0 base and OpenHumaniom-base are open starting points for tuning that kind of model on your own robot, though OpenHumaniom-base has no control test score yet. WEDex shows the limits of frontier models without robot training: the best reached 45.2% success with two five-fingered hands, and removing camera calibration along with depth hurt results while removing depth alone did not.</p>
-<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-hwm-0-base-checkpoint-36ee79c9/">HWM-0 base checkpoint</a><span class="s">Hugging Face model card and arXiv paper</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-openhumaniom-base-81b808a5/">OpenHumaniom-base</a><span class="s">Hugging Face model card</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-wedex-eadb9b66/">WEDex</a><span class="s">arXiv paper and Hugging Face daily papers</span></li></ol>
+<p><b>A robot policy built on a video model beat a VLM-based one in a controlled test.</b></p>
+<ul><li><b>Video-based robot policy beats VLM-based one.</b> With the same data and action part, it won 62 of 114 simulated tasks, with 20 ties. Learning to predict future video made the difference.</li><li><b>Horizon Robotics releases HWM-0 base.</b> It is a starting point for tuning the robot world model on your own robot. Good results so far are the maker&#x27;s own.</li><li><b>OpenHumaniom-base opens for robot tuning.</b> It predicts future video and actions for humanoids, dexterous hands and two-armed robots. The makers give no control test score yet.</li><li><b>Frontier models struggle to control robot hands.</b> Without robot training, the best of seven reached 45.2% success over 33 tasks. None could open a padlock with its key or plug in a cable.</li><li><b>AI agents hit 25 financial targets.</b> One setup cost about $30 and ran under five days. People were still giving the agents orders.</li></ul>
+<p>Many robot releases now predict future video or scenes with actions, though good results are mostly makers&#x27; own. AI agents are appearing in real attacks, including on 51 US government organizations, with people still directing them.</p>
+<p><b>For VLM, VLA and world models.</b> Predicting future video gave the video-based policy its edge; HWM-0 and OpenHumaniom-base are open starting points. In WEDex, removing depth alone didn&#x27;t hurt, but also removing camera calibration did.</p>
+<h2>Stories in this briefing</h2><ol class="refs"><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-world-action-models-beat-vlas-in-a-fair-test-f397e279/">World action models beat VLAs in a fair test</a><span class="s">arXiv paper and Hugging Face daily papers</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-hwm-0-base-checkpoint-36ee79c9/">HWM-0 base checkpoint</a><span class="s">Hugging Face model card and arXiv paper</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-openhumaniom-base-81b808a5/">OpenHumaniom-base</a><span class="s">Hugging Face model card</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-wedex-eadb9b66/">WEDex</a><span class="s">arXiv paper and Hugging Face daily papers</span></li><li><a class="t" href="https://1chimarugin.github.io/Lumina-AI-News/s/curated-ai-agents-attacked-25-bank-targets-for-about-30-01b8be14/">AI agents attacked 25 bank targets for about $30</a><span class="s">Microsoft research, via Trend &amp; Ticker and AI Weekly</span></li></ol>
 <div class="acts"><a class="btn" href="https://1chimarugin.github.io/Lumina-AI-News/#/b/daily-2026-12-25">Read more →</a></div>
 </main>
 <script>
