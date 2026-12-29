@@ -271,7 +271,7 @@ Myanmar: menu items, section names, buttons, filter chips, labels and short help
 - Keep these in English: product, model and company names, GPU and Mac names, AI type short forms (LLM, VLM, VLA,
   3D), units (GB, B), "Lumina AI News", and anything inside curly braces such as {gpu} or {n}.
 - Keep every {placeholder} exactly once, unchanged, and keep Western digits.
-- Keep the word "Trend" in English; never translate it.
+- Keep the words "Trend", "Hot" and "Hot news" in English; never translate them.
 - Buttons and chips stay as short as the English. Add nothing."""
 
 UI_MY_SCHEMA = {

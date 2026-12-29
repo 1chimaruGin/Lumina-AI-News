@@ -395,7 +395,8 @@ body{background:radial-gradient(1200px 500px at 85% -10%,light-dark(rgba(214,170
 .nav{order:3;flex-basis:100%;gap:var(--s1);margin:0 calc(-1*var(--pad));padding:0 var(--pad) var(--s3);scroll-padding:0 var(--pad);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
 .nav a{height:var(--h);display:inline-flex;align-items:center;padding:0 14px;font:600 14px var(--sans);border-radius:999px}
 .nav a[aria-current=page]{background:var(--ink);color:var(--bg);box-shadow:none}
-@media(min-width:1320px){.bar .wrap{flex-wrap:nowrap;height:64px;padding-top:0}.logo{flex:none}.nav{order:2;flex:1 1 auto;flex-basis:auto;margin:0;padding:0;justify-content:safe center;mask-image:none;gap:0}.nav a{padding:0 11px}.nav a[href="#/"]{display:none}.acts{order:3}}
+/* PC and tablet: the menu gets its own row under the logo and wraps instead of scrolling, so every tab shows whole in both languages. Phones keep the one scrolling row. */
+@media(min-width:861px){.nav{flex-wrap:wrap;overflow:visible;mask-image:none;margin:0;padding:0 0 var(--s3);gap:4px 2px}.nav a{padding:0 12px}}
 @media(max-width:420px){.logo{font-size:16px;gap:6px}.logo img{width:28px;height:28px}.acts{gap:6px}}
 .ibtn{height:var(--h);min-width:var(--h);padding:0 12px;justify-content:center;border:1px solid var(--glass-line);background:var(--glass);box-shadow:none;font:600 14px var(--sans)}
 .ibtn svg{width:17px;height:17px}
