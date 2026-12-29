@@ -466,6 +466,37 @@
  ],
  "items": [
   {
+   "id": "curated:everworld-omni-1-0-shrunk-for-16-gb-cards",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "EverWorld-Omni 1.0, shrunk for 16 GB cards",
+   "org": "EverWorld",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "The makers put out smaller official files of their open model that makes video and matching sound together. In their test, the smallest fast version made a 5-second clip in about 69 seconds and used just under 16 GB of graphics memory. That test ran on a data center card, so a home card may be slower.",
+   "size": "Smallest file 12.85 GB, plus a separate text part",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "The maker suggests the smallest file for 16 GB cards, but a 5-second clip nearly fills yours. The large text part also has to sit in your 32 GB of system RAM.",
+   "seen": "2026-12-29",
+   "by": "curated"
+  },
+  {
+   "id": "curated:magi-2-timed-on-real-home-graphics-cards",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "MAGI-2 timed on real home graphics cards",
+   "org": "mesmertech",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A second shrunk version of Sand.ai's huge video and sound model comes with tests on real desktop cards. A 5-second 480p clip took about 21 minutes on an RTX 4090 and about 30 minutes on an RTX 5090, but the two PCs and prompts were different, so it isn't a fair race between the cards.",
+   "size": "482B total, about 272 GB file",
+   "pc": "tight",
+   "pcnote": "It streams from a fast SSD and needs about 272 GB of space plus a text part. The desktop tests also kept 24 GB in system RAM, and no 16 GB card was tested.",
+   "seen": "2026-12-29",
+   "by": "curated"
+  },
+  {
    "id": "curated:coding-wam",
    "kind": "post",
    "date": "2026-12-29",
