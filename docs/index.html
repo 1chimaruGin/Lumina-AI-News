@@ -585,6 +585,12 @@ footer a{color:var(--ink)}
 .towner{max-width:760px}
 .towner .tc{padding:var(--s3) 0;border-bottom:1px solid var(--rule)}
 .towner .story{font-size:12.5px;color:var(--mute);text-decoration:none}
+
+/* Burmese interface */
+.bnote{font-size:12.5px!important;color:var(--mute);margin-top:var(--s2)!important}
+.bcard .bnote{color:inherit;opacity:.75}
+[data-ui=my] .metro svg text{font-family:"Noto Sans Myanmar","Myanmar Text","Padauk",var(--sans)}
+[data-ui=my] .chip [lang=my],[data-ui=my] .share [lang=my],[data-ui=my] .nav [lang=my],[data-ui=my] .pill [lang=my],[data-ui=my] .seg [lang=my]{line-height:1.4;padding-top:2px}
 </style>
 </head>
 <body>
@@ -598,7 +604,7 @@ footer a{color:var(--ink)}
     <button class="ibtn" id="theme" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </div>
 </div></header>
-<div class="ticker" id="ticker" hidden><div class="wrap"><b><i></i>Hot</b><div class="tk"><div class="tk-track" id="tk"></div></div></div></div>
+<div class="ticker" id="ticker" hidden><div class="wrap"><b><i></i><span data-u>Hot</span></b><div class="tk"><div class="tk-track" id="tk"></div></div></div></div>
 
 <main><div class="wrap" id="view" tabindex="-1">
   <div class="hero" aria-hidden="true"><div class="sk" style="min-height:440px;border-radius:24px"></div><div style="display:grid;gap:12px"><div class="sk" style="height:120px"></div><div class="sk" style="height:120px"></div><div class="sk" style="height:120px"></div></div></div>
@@ -606,30 +612,30 @@ footer a{color:var(--ink)}
 </div></main>
 
 <dialog id="hwdlg" aria-labelledby="hwtitle"><form method="dialog" class="dlg">
-  <h2 id="hwtitle">Your machine</h2>
-  <p>Pick your graphics card or Mac. Every open model then shows whether it runs on it.</p>
-  <label class="field"><span>Graphics card or Mac</span><select id="s-gpu"></select></label>
-  <div class="field"><span>Context length</span><div class="seg" id="s-ctx" role="group" aria-label="Context length"></div></div>
-  <div class="field"><span>System RAM</span><div class="seg" id="s-ram" role="group" aria-label="System RAM"></div></div>
-  <button class="done" value="done">Done</button>
+  <h2 id="hwtitle" data-u>Your machine</h2>
+  <p data-u>Pick your graphics card or Mac. Every open model then shows whether it runs on it.</p>
+  <label class="field"><span data-u>Graphics card or Mac</span><select id="s-gpu"></select></label>
+  <div class="field"><span data-u>Context length</span><div class="seg" id="s-ctx" role="group" aria-label="Context length"></div></div>
+  <div class="field"><span data-u>System RAM</span><div class="seg" id="s-ram" role="group" aria-label="System RAM"></div></div>
+  <button class="done" value="done" data-u>Done</button>
 </form></dialog>
 <dialog id="shdlg" aria-labelledby="shtitle"><form method="dialog" class="dlg">
-  <h2 id="shtitle">Share</h2>
-  <div class="sheet-url"><span id="shurl"></span><button type="button" id="shcopy">Copy</button></div>
+  <h2 id="shtitle" data-u>Share</h2>
+  <div class="sheet-url"><span id="shurl"></span><button type="button" id="shcopy" data-u>Copy</button></div>
   <div class="sheet" id="shgrid"></div>
-  <button class="alt" value="close">Close</button>
+  <button class="alt" value="close" data-u>Close</button>
 </form></dialog>
 <dialog id="ttdlg" aria-labelledby="tttitle"><form method="dialog" class="dlg">
-  <h2 id="tttitle">Share to TikTok</h2>
+  <h2 id="tttitle" data-u>Share to TikTok</h2>
   <p id="ttnote">TikTok doesn't take links from websites, so here is a picture of this story to post.</p>
   <img id="ttimg" class="ttimg" alt="Picture of this story for TikTok">
-  <div class="row"><button type="button" class="done" id="ttshare">Share picture</button><a class="alt" id="ttsave" download>Save picture</a></div>
-  <button class="alt" value="close">Close</button>
+  <div class="row"><button type="button" class="done" id="ttshare" data-u>Share picture</button><a class="alt" id="ttsave" download data-u>Save picture</a></div>
+  <button class="alt" value="close" data-u>Close</button>
 </form></dialog>
 
 <footer><div class="wrap cols">
-  <div><h4>About Lumina AI News</h4><p>This page updates itself. Every three hours a GitHub Action collects new models from Hugging Face, community-picked papers, arXiv, lab blogs and AI news sites. Summaries are <span id="gen">written from each source</span>. Last update: <span id="upd">recently</span>.</p><p><a href="https://github.com/1chimaruGin/Lumina-AI-News" rel="noopener">Source code on GitHub</a></p></div>
-  <div><h4>How the GPU check works</h4><p>Memory needed = model weights at 16, 8.5 or 4.5 bits per weight, plus the KV cache for the chosen context, plus about 1 GB for the runtime. <b>Runs</b> means it fits fully in GPU memory. <b>Tight</b> means some layers go to system RAM, so it is slower. <b>No</b> means too big even at 4-bit. Macs give the GPU about two thirds to three quarters of their memory. These are estimates.</p></div>
+  <div><h4 data-u>About Lumina AI News</h4><p>This page updates itself. Every three hours a GitHub Action collects new models from Hugging Face, community-picked papers, arXiv, lab blogs and AI news sites. Summaries are <span id="gen">written from each source</span>. Last update: <span id="upd">recently</span>.</p><p><a href="https://github.com/1chimaruGin/Lumina-AI-News" rel="noopener" data-u>Source code on GitHub</a></p></div>
+  <div><h4 data-u>How the GPU check works</h4><p>Memory needed = model weights at 16, 8.5 or 4.5 bits per weight, plus the KV cache for the chosen context, plus about 1 GB for the runtime. <b>Runs</b> means it fits fully in GPU memory. <b>Tight</b> means some layers go to system RAM, so it is slower. <b>No</b> means too big even at 4-bit. Macs give the GPU about two thirds to three quarters of their memory. These are estimates.</p></div>
 </div></footer>
 
 <script>
@@ -650,14 +656,23 @@ const safeUrl=u=>/^https:\/\/[^\s"'<>]+$/.test(u||"")?u:"";
 const $=id=>document.getElementById(id);
 const pd=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
-const longDate=s=>pd(s).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
-const short=s=>pd(s).toLocaleDateString("en-US",{month:"short",day:"numeric"});
+const longDate=s=>pd(s).toLocaleDateString(LOC(),{weekday:"long",month:"long",day:"numeric"});
+const short=s=>pd(s).toLocaleDateString(LOC(),{month:"short",day:"numeric"});
 const fmtCtx=n=>n>=1024000?`${+(n/1048576).toFixed(1)}M`:`${Math.round(n/1024)}K`;
 const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 /* Burmese: headline and "In short" bullets where a story has them; English otherwise */
 let LANG=store("lumina-lang")==="my"?"my":"en";
 const MY=i=>LANG==="my"&&i.my&&i.my.title&&Array.isArray(i.my.points)?i.my:null;
 const T=i=>{const m=MY(i);return m?`<span lang="my">${esc(m.title)}</span>`:esc(i.title)};
+/* Interface words in Burmese: loaded from i18n/my.json when the site is set to Burmese. */
+let UI={};
+const U=(t,v)=>{let o=(LANG==="my"&&UI[t])||t;if(v)for(const k in v)o=o.split("{"+k+"}").join(v[k]);return o};
+const EH=t=>LANG==="my"&&/[\u1000-\u109f]/.test(t)?`<span lang="my">${esc(t)}</span>`:esc(t);
+const UH=(t,v)=>EH(U(t,v));
+const LOC=()=>LANG==="my"?"my-u-nu-latn":"en-US";
+const BR=d=>LANG==="my"&&d.my&&d.my.lead?d.my:null;
+async function loadUI(){if(LANG!=="my"||UI.__ok)return;try{const r=await fetch("i18n/my.json",{cache:"no-cache"});if(r.ok){const j=await r.json();UI=Object.assign(j.strings||{},{__ok:1})}}catch(e){}}
+function staticUI(){document.documentElement.dataset.ui=LANG;document.querySelectorAll("[data-u]").forEach(el=>{if(!el.dataset.en)el.dataset.en=el.textContent;const t=U(el.dataset.en);el.textContent=t;if(t!==el.dataset.en)el.setAttribute("lang","my");else el.removeAttribute("lang")})}
 const DK=i=>{const m=MY(i);return m&&m.points[0]?`<span lang="my">${esc(m.points[0])}</span>`:esc(i.what||"")};
 const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let D={items:[],digests:[],gpus:[]};
@@ -730,7 +745,7 @@ const SITE=location.origin+location.pathname.replace(/[^/]*$/,"");
 const fnv=t=>{let h=0x811c9dc5;for(const b of new TextEncoder().encode(t)){h^=b;h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,"0")};
 const shareSlug=id=>id.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,80).replace(/-+$/,"")+"-"+fnv(id);
 const storyShareUrl=i=>SITE+"s/"+shareSlug(i.id)+"/"+(MY(i)?"my/":"");
-const briefShareUrl=d=>SITE+"b/"+(d.type||"brief")+"-"+d.date+"/";
+const briefShareUrl=d=>SITE+"b/"+(d.type||"brief")+"-"+d.date+"/"+(LANG==="my"&&d.my&&d.my.lead?"my/":"");
 const MOBILE=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 const SICON={
  share:'<path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/>',
@@ -764,11 +779,11 @@ function shareBar(o){
   const talk=o.kind==="story"?`<button type="button" class="react like" data-talk="like" aria-pressed="false" hidden>${sico("spark")}<span class="lbl">${TL("like")}</span><b class="n"></b></button>
 <button type="button" class="react" data-talk="open" hidden>${sico("bubble")}<span class="lbl">${TL("comments")}</span><b class="n"></b></button><span class="sep" hidden></span>`:"";
   return `<div class="share${o.kind==="story"?" story":""}" ${data}>${talk}
-<button type="button" class="main" data-share="${navigator.share?"native":"more"}">${sico("share")}Share</button>
-<button type="button" data-share="copy">${sico("link")}Copy link</button>
+<button type="button" class="main" data-share="${navigator.share?"native":"more"}">${sico("share")}${UH("Share")}</button>
+<button type="button" data-share="copy" aria-label="${esc(U("Copy link"))}">${sico("link")}${UH("Copy link")}</button>
 <a class="ic" href="${esc("https://www.facebook.com/sharer/sharer.php?u="+u)}" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Facebook">${sico("fb")}</a>
 <button type="button" class="ic" data-share="tiktok" aria-label="Picture for TikTok" title="TikTok">${sico("tt")}</button>
-<button type="button" class="ic" data-share="more" aria-label="More ways to share" title="More">${sico("more")}</button>
+<button type="button" class="ic" data-share="more" aria-label="${esc(U("More ways to share"))}" title="${esc(U("More ways to share"))}">${sico("more")}</button>
 </div>`;
 }
 function openSheet(o){
@@ -941,13 +956,13 @@ document.addEventListener("click",async e=>{
 });
 
 const aVar=i=>`--a:var(--${HEX[i.area]?i.area:"other"})`;
-const kick=i=>`<span class="kicker">${icon(i.area,13)}${esc(AREAS[i.area]||"News")}</span>`;
+const kick=i=>`<span class="kicker">${icon(i.area,13)}${UH(AREAS[i.area]||"News")}</span>`;
 const TYPES={llm:"LLM",vlm:"VLM",vla:"VLA",omni:"Omni",world:"World model","3d":"3D",image:"Image gen",video:"Video gen",speech:"Speech",audio:"Audio & music",embedding:"Embedding"};
 const types=i=>(Array.isArray(i.types)?i.types:[]).filter(t=>TYPES[t]);
 const WORK_NAME={image:"image",video:"video","3d":"3D",world:"world model",audio:"audio"};
 const typeNames=i=>types(i).filter(t=>WORK_NAME[t]).map(t=>WORK_NAME[t]).join(" and ")||"the";
-const typeTags=i=>{const t=types(i);return t.length?`<span class="ttags">${t.map(x=>`<span class="ttag">${esc(TYPES[x])}</span>`).join("")}</span>`:""};
-const meta=i=>{const o=orgName(i);return `<div class="meta">${o?`<span>${esc(o)}</span>`:""}<span>${esc(short(i.date))}</span>${i.hot?' <span class="pill hot">Hot</span>':""}</div>`};
+const typeTags=i=>{const t=types(i);return t.length?`<span class="ttags">${t.map(x=>`<span class="ttag">${UH(TYPES[x])}</span>`).join("")}</span>`:""};
+const meta=i=>{const o=orgName(i);return `<div class="meta">${o?`<span>${esc(o)}</span>`:""}<span>${esc(short(i.date))}</span>${i.hot?` <span class="pill hot">${UH("Hot")}</span>`:""}</div>`};
 const bodyParas=i=>(i.body||"").split(/\n\s*\n/).map(s=>s.trim()).filter(p=>p&&p!==(i.what||"").trim());
 /* Stories copied from the Claude news page have no memory estimate, only a rough check (pc) for one PC */
 const PC_REF="RTX 5070 Ti 16 GB";
@@ -955,18 +970,18 @@ const pcOnly=i=>!i.fit&&["yes","tight","no"].includes(i.pc);
 const isModel=i=>!!i.fit||pcOnly(i);
 const pcMine=()=>{const m=myGpu();return !m||/5070 Ti/.test(m.name)};
 function runsInfo(i){
-  if(!i.fit){if(i.pc==="cloud")return{v:"cloud",t:i.area==="open"?"Weights not released yet":"Cloud only, no weights to download"};
-    if(pcOnly(i))return{v:i.pc,t:i.pc==="yes"?`Runs on an ${PC_REF} (rough check)`:i.pc==="tight"?`Tight on an ${PC_REF}, with RAM offload (rough check)`:`Too big for an ${PC_REF} (rough check)`};
+  if(!i.fit){if(i.pc==="cloud")return{v:"cloud",t:U(i.area==="open"?"Weights not released yet":"Cloud only, no weights to download")};
+    if(pcOnly(i))return{v:i.pc,t:i.pc==="yes"?U("Runs on an {gpu} (rough check)",{gpu:PC_REF}):i.pc==="tight"?U("Tight on an {gpu}, with RAM offload (rough check)",{gpu:PC_REF}):U("Too big for an {gpu} (rough check)",{gpu:PC_REF})};
     return null}
   const mine=myGpu();
-  if(mine){const j=judge(i.fit,mine);return{v:j.v,t:`${VLABEL[j.v]} on your ${gpuShort(mine)}${j.best?` at ${PREC[j.best]}`:j.v==="tight"?" with RAM offload":""}`}}
+  if(mine){const j=judge(i.fit,mine),g=gpuShort(mine);return{v:j.v,t:j.v==="yes"?U("Runs on your {gpu} at {prec}",{gpu:g,prec:PREC[j.best]}):j.v==="tight"?(j.best?U("Tight on your {gpu} at {prec}",{gpu:g,prec:PREC[j.best]}):U("Tight on your {gpu} with RAM offload",{gpu:g})):U("Too big for your {gpu}",{gpu:g})}}
   const pcs=consumer().filter(g=>g.kind!=="apple"),macs=consumer().filter(g=>g.kind==="apple");
   const y=pcs.find(g=>judge(i.fit,g).v==="yes"),t=pcs.find(g=>judge(i.fit,g).v==="tight"),m=macs.find(g=>judge(i.fit,g).v==="yes");
-  let txt=y?`Runs on ${y.tier} GPUs and up`:t?`Tight from ${t.tier} GPUs (RAM offload)`:"Too big for home GPUs";
-  if(m)txt+=` · Macs from ${m.vram_gb} GB`;
+  let txt=y?U("Runs on {tier} GPUs and up",{tier:y.tier}):t?U("Tight from {tier} GPUs (RAM offload)",{tier:t.tier}):U("Too big for home GPUs");
+  if(m)txt+=" · "+U("Macs from {n} GB",{n:m.vram_gb});
   return{v:y?"yes":t?"tight":"no",t:txt};
 }
-const runsLine=i=>{const r=runsInfo(i);return r?`<div class="runs v-${r.v}">${esc(r.t)}</div>`:""};
+const runsLine=i=>{const r=runsInfo(i);return r?`<div class="runs v-${r.v}">${EH(r.t)}</div>`:""};
 const runsHome=i=>{if(pcOnly(i))return pcMine()&&(i.pc==="yes"||i.pc==="tight");const r=runsInfo(i);return !!r&&(r.v==="yes"||r.v==="tight")};
 const byScore=(a,b)=>(b.top?1:0)-(a.top?1:0)||(b.hot?1:0)-(a.hot?1:0)||b.date.localeCompare(a.date)||(b.score||0)-(a.score||0);
 const byDate=(a,b)=>b.date.localeCompare(a.date)||(b.hot?1:0)-(a.hot?1:0)||(b.score||0)-(a.score||0);
@@ -983,15 +998,15 @@ function memBars(fit){
   const scale=Math.max(...rows.map(r=>r[1]),capU||0)*1.04;
   const pct=x=>Math.min(100,x/scale*100).toFixed(1);
   return `<div class="mem">${rows.map(([p,v])=>`<div class="mem-row"><span>${PREC[p]}</span><div class="mem-bar"><span style="width:${pct(v)}%;opacity:${capU&&v>capU?.35:.9}"></span>${capU?`<i class="cap" style="left:${pct(capU)}%"></i>`:""}</div><em>${v<100?v.toFixed(1):Math.round(v)} GB</em></div>`).join("")}
-<div class="mem-key"><span>${fit.work_gb?"Rough estimate, with working memory":`Memory needed at ${fmtCtx(HW.context)} context`}</span>${capU?`<span>Line: your ${capU.toFixed(1)} GB usable</span>`:""}</div></div>`;
+<div class="mem-key"><span>${fit.work_gb?UH("Rough estimate, with working memory"):UH("Memory needed at {ctx} context",{ctx:fmtCtx(HW.context)})}</span>${capU?`<span>${UH("Line: your {gb} GB usable",{gb:capU.toFixed(1)})}</span>`:""}</div></div>`;
 }
 function tierChips(fit){
   const mine=myGpu();
-  return `<div class="tiers" aria-label="Fit by memory size">${consumer().map(g=>{const j=judge(fit,g);return `<span class="tier v-${j.v}${mine&&mine.tier===g.tier?" mine":""}" title="${esc(g.kind==="apple"?`Mac with ${g.vram_gb} GB`:g.tier+" GPU")}: ${VLABEL[j.v]}${j.best?" at "+PREC[j.best]:""}">${esc(tierLabel(g))}</span>`}).join("")}</div>`;
+  return `<div class="tiers" aria-label="Fit by memory size">${consumer().map(g=>{const j=judge(fit,g);return `<span class="tier v-${j.v}${mine&&mine.tier===g.tier?" mine":""}" title="${esc(g.kind==="apple"?`Mac with ${g.vram_gb} GB`:g.tier+" GPU")}: ${esc(U(VLABEL[j.v]))}${j.best?" · "+PREC[j.best]:""}">${esc(tierLabel(g))}</span>`}).join("")}</div>`;
 }
-const pcBlock=i=>`${i.pcnote?`<p class="pcnote">${esc(i.pcnote)}</p>`:""}<p class="pcref">Rough check for a PC with an ${PC_REF} and 32 GB of RAM. No memory breakdown for this model yet.</p>`;
-const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i,"",false)}</div><div><h3 class="hed">${T(i)}</h3>${typeTags(i)}<div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?' <span class="pill hot">Hot</span>':""}</div></div></div>${runsLine(i)}${i.fit?memBars(i.fit)+tierChips(i.fit):pcBlock(i)}</a>`;
-const fitLegend=`<div class="legend"><span><i style="--c:var(--yes)"></i>Runs in GPU memory</span><span><i style="--c:var(--tight)"></i>Tight: some layers in RAM</span><span><i style="--c:var(--no)"></i>Too big</span><span>GPU sizes in GB; Macs by unified memory</span></div>`;
+const pcBlock=i=>`${i.pcnote?`<p class="pcnote">${esc(i.pcnote)}</p>`:""}<p class="pcref">${UH("Rough check for a PC with an {gpu} and 32 GB of RAM. No memory breakdown for this model yet.",{gpu:PC_REF})}</p>`;
+const mcard=i=>`<a class="mcard" href="${link(i)}" style="${aVar(i)}"><div class="top"><div class="badge">${cover(i,"",false)}</div><div><h3 class="hed">${T(i)}</h3>${typeTags(i)}<div class="meta"><span>${esc(orgName(i))}</span>${i.size?`<span>${esc(i.size)}</span>`:""}${i.hot?` <span class="pill hot">${UH("Hot")}</span>`:""}</div></div></div>${runsLine(i)}${i.fit?memBars(i.fit)+tierChips(i.fit):pcBlock(i)}</a>`;
+const fitLegend=()=>`<div class="legend"><span><i style="--c:var(--yes)"></i>${UH("Runs in GPU memory")}</span><span><i style="--c:var(--tight)"></i>${UH("Tight: some layers in RAM")}</span><span><i style="--c:var(--no)"></i>${UH("Too big")}</span><span>${UH("GPU sizes in GB; Macs by unified memory")}</span></div>`;
 
 /* ---------- metro map of the week ---------- */
 function weekDays(){const end=pd(D.today);return Array.from({length:8},(_,k)=>{const d=new Date(end);d.setDate(end.getDate()-7+k);return iso(d)})}
@@ -1001,13 +1016,13 @@ function metro(){
   if(!areas.length)return "";
   const L=150,R=24,T=44,row=40,W=1000,H=T+areas.length*row+4,step=(W-L-R)/7;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="This week's stories by day and area">`;
-  days.forEach((d,k)=>{const x=L+k*step,isT=k===7;s+=`<text class="day${isT?" today":""}" x="${x}" y="16" text-anchor="middle">${isT?"Today":pd(d).toLocaleDateString("en-US",{weekday:"short"})}</text><text x="${x}" y="32" text-anchor="middle">${esc(short(d))}</text><line x1="${x}" y1="${T}" x2="${x}" y2="${H}" stroke="var(--rule)" stroke-dasharray="2 4"/>`});
+  days.forEach((d,k)=>{const x=L+k*step,isT=k===7;s+=`<text class="day${isT?" today":""}" x="${x}" y="16" text-anchor="middle">${esc(isT?U("Today"):pd(d).toLocaleDateString(LOC(),{weekday:"short"}))}</text><text x="${x}" y="32" text-anchor="middle">${esc(short(d))}</text><line x1="${x}" y1="${T}" x2="${x}" y2="${H}" stroke="var(--rule)" stroke-dasharray="2 4"/>`});
   areas.forEach((a,r)=>{const y=T+r*row+row/2,its=inWeek.filter(i=>i.area===a),ks=days.map(d=>its.filter(i=>i.date===d).length);
     const first=ks.findIndex(v=>v),last=7-[...ks].reverse().findIndex(v=>v);
-    s+=`<text x="0" y="${y+4}">${esc(AREAS[a])}</text>`;
+    s+=`<text x="0" y="${y+4}">${esc(U(AREAS[a]))}</text>`;
     if(last>first)s+=`<line x1="${L+first*step}" y1="${y}" x2="${L+last*step}" y2="${y}" stroke="${HEX[a]}" stroke-width="7" stroke-linecap="round"/>`;
     ks.forEach((v,k)=>{if(!v)return;const x=L+k*step,rad=v>1?12:9;
-      s+=`<g class="st" tabindex="0" role="button" data-area="${a}" data-day="${days[k]}" aria-label="${v} ${v>1?"stories":"story"} in ${esc(AREAS[a])} on ${esc(longDate(days[k]))}"><title>${v} in ${esc(AREAS[a])}, ${esc(short(days[k]))}</title><circle class="o" cx="${x}" cy="${y}" r="${rad}" fill="var(--card)" stroke="${HEX[a]}" stroke-width="4"/>${v>1?`<circle cx="${x}" cy="${y}" r="${rad-4}" fill="${HEX[a]}"/><text class="num" x="${x}" y="${y+4}" text-anchor="middle">${v}</text>`:""}</g>`});
+      s+=`<g class="st" tabindex="0" role="button" data-area="${a}" data-day="${days[k]}" aria-label="${v} · ${esc(U(AREAS[a]))} · ${esc(longDate(days[k]))}"><title>${v} · ${esc(U(AREAS[a]))}, ${esc(short(days[k]))}</title><circle class="o" cx="${x}" cy="${y}" r="${rad}" fill="var(--card)" stroke="${HEX[a]}" stroke-width="4"/>${v>1?`<circle cx="${x}" cy="${y}" r="${rad-4}" fill="${HEX[a]}"/><text class="num" x="${x}" y="${y+4}" text-anchor="middle">${v}</text>`:""}</g>`});
   });
   return s+"</svg>";
 }
@@ -1020,18 +1035,18 @@ function latestBlock(){
   if(F.area==="hot")list=list.filter(i=>i.hot);else if(F.area==="local")list=list.filter(runsHome);else if(F.area!=="all")list=list.filter(i=>i.area===F.area);
   if(F.day)list=list.filter(i=>i.date===F.day);
   list=[...list].sort(byDate);
-  const chip=(k,label,c,dot)=>`<button class="chip" type="button" data-f="${k}" aria-pressed="${F.area===k}"${dot?` style="--a:var(--${k})"`:""}>${dot?"<i></i>":""}${esc(label)} <small>${c}</small></button>`;
+  const chip=(k,label,c,dot)=>`<button class="chip" type="button" data-f="${k}" aria-pressed="${F.area===k}"${dot?` style="--a:var(--${k})"`:""}>${dot?"<i></i>":""}${UH(label)} <small>${c}</small></button>`;
   const chips=`<div class="chips" role="group" aria-label="Filter stories">${chip("all","All",D.items.length)}${chip("hot","Hot",D.items.filter(i=>i.hot).length)}${chip("local",myGpu()?"Runs on my GPU":"Runs at home",D.items.filter(runsHome).length)}${Object.keys(AREAS).filter(a=>counts[a]).map(a=>chip(a,AREAS[a],counts[a],true)).join("")}</div>`;
-  const note=F.day?`<div class="filter-note">Showing ${esc(longDate(F.day))}${F.area!=="all"?` in ${esc(AREAS[F.area]||F.area)}`:""}.<button type="button" data-clear>Show all days</button></div>`:"";
+  const note=F.day?`<div class="filter-note">${UH("Showing {day}",{day:longDate(F.day)})}${F.area!=="all"?" · "+UH(AREAS[F.area]||F.area):""}.<button type="button" data-clear>${UH("Show all days")}</button></div>`:"";
   const shown=list.slice(0,F.limit);
-  return `${chips}${note}${shown.length?`<div class="grid">${shown.map(card).join("")}</div>`:'<p class="empty">No stories match this filter yet.</p>'}${list.length>F.limit?`<button class="morebtn" type="button" data-more>Show more (${list.length-F.limit} left)</button>`:""}`;
+  return `${chips}${note}${shown.length?`<div class="grid">${shown.map(card).join("")}</div>`:`<p class="empty">${UH("No stories match this filter yet.")}</p>`}${list.length>F.limit?`<button class="morebtn" type="button" data-more>${UH("Show more ({n} left)",{n:list.length-F.limit})}</button>`:""}`;
 }
 function areaBars(items){
   const c={};items.forEach(i=>c[i.area]=(c[i.area]||0)+1);const mx=Math.max(1,...Object.values(c));
-  return Object.keys(AREAS).filter(a=>c[a]).sort((x,y)=>c[y]-c[x]).map((a,k)=>`<div class="brow" style="--a:var(--${a})"><span>${esc(AREAS[a])}</span><span class="b" style="width:${(c[a]/mx*100).toFixed(0)}%;animation-delay:${k*60}ms"></span><em>${c[a]}</em></div>`).join("");
+  return Object.keys(AREAS).filter(a=>c[a]).sort((x,y)=>c[y]-c[x]).map((a,k)=>`<div class="brow" style="--a:var(--${a})"><span>${UH(AREAS[a])}</span><span class="b" style="width:${(c[a]/mx*100).toFixed(0)}%;animation-delay:${k*60}ms"></span><em>${c[a]}</em></div>`).join("");
 }
 function front(){
-  const items=[...D.items];if(!items.length)return `<p class="empty">No stories yet. The collector adds them every three hours.</p>`;
+  const items=[...D.items];if(!items.length)return `<p class="empty">${UH("No stories yet. The collector adds them every three hours.")}</p>`;
   const recent=iso(new Date(pd(D.today).getTime()-3*864e5)),rich=i=>good(i)&&(i.why||bodyParas(i).length||i.by==="curated");
   const rank=(a,b)=>(b.hot?1:0)-(a.hot?1:0)||(rich(b)?1:0)-(rich(a)?1:0)||b.date.localeCompare(a.date)||(b.top?1:0)-(a.top?1:0)||(b.score||0)-(a.score||0);
   const pool=items.filter(i=>i.date>=recent&&good(i)).sort(rank);
@@ -1044,63 +1059,71 @@ function front(){
   const mine=myGpu(),papers=week.filter(i=>i.kind==="paper"||i.area==="research").length;
   const digs=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date));
   const brief=digs.find(d=>d.type==="weekly")||digs[0],daily=digs.find(d=>d.type==="daily");
-  const rail=(title,key)=>{const l=items.filter(i=>i.area===key).sort(byDate).slice(0,4);return l.length?`<section class="rail" style="--a:var(--${key})"><h3>${esc(title)}<a href="#/c/${key}">More</a></h3><ul>${l.map(i=>`<li><a href="${link(i)}"><h4 class="hed">${T(i)}</h4>${meta(i)}</a></li>`).join("")}</ul></section>`:""};
+  const rail=(title,key)=>{const l=items.filter(i=>i.area===key).sort(byDate).slice(0,4);return l.length?`<section class="rail" style="--a:var(--${key})"><h3>${UH(title)}<a href="#/c/${key}">${UH("More")}</a></h3><ul>${l.map(i=>`<li><a href="${link(i)}"><h4 class="hed">${T(i)}</h4>${meta(i)}</a></li>`).join("")}</ul></section>`:""};
   const r=runsInfo(lead);
   return `<section class="hero" aria-label="Top stories">
-<a class="lead" href="${link(lead)}" style="${aVar(lead)}">${cover(lead)}<div class="in">${kick(lead)}<h1 class="hed">${T(lead)}</h1><p class="dek">${DK(lead)}</p><div class="meta"><span>${esc(orgName(lead))}</span><span>${esc(short(lead.date))}</span>${lead.hot?' <span class="pill hot">Hot</span>':""}${r?` <span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div></div></a>
-<div class="side"><h3>Also leading</h3>${side.map(mini).join("")}</div>
+<a class="lead" href="${link(lead)}" style="${aVar(lead)}">${cover(lead)}<div class="in">${kick(lead)}<h1 class="hed">${T(lead)}</h1><p class="dek">${DK(lead)}</p><div class="meta"><span>${esc(orgName(lead))}</span><span>${esc(short(lead.date))}</span>${lead.hot?` <span class="pill hot">${UH("Hot")}</span>`:""}${r?` <span class="pill v-${r.v}">${EH(r.t)}</span>`:""}</div></div></a>
+<div class="side"><h3>${UH("Also leading")}</h3>${side.map(mini).join("")}</div>
 </section>
 <div class="stats">
-<div class="stat" style="--a:var(--brand)"><b data-n="${week.length}">${week.length}</b><span>stories this week</span></div>
-<div class="stat" style="--a:var(--open)"><b data-n="${models.length}">${models.length}</b><span>open models checked</span></div>
-<div class="stat" style="--a:var(--yes)"><b data-n="${nRun}">${nRun}</b><span>${mine?`run on your ${esc(gpuShort(mine))}`:"run on a home GPU"}</span></div>
-<div class="stat" style="--a:var(--research)"><b data-n="${papers}">${papers}</b><span>papers and research</span></div>
+<div class="stat" style="--a:var(--brand)"><b data-n="${week.length}">${week.length}</b><span>${UH("stories this week")}</span></div>
+<div class="stat" style="--a:var(--open)"><b data-n="${models.length}">${models.length}</b><span>${UH("open models checked")}</span></div>
+<div class="stat" style="--a:var(--yes)"><b data-n="${nRun}">${nRun}</b><span>${mine?UH("run on your {gpu}",{gpu:gpuShort(mine)}):UH("run on a home GPU")}</span></div>
+<div class="stat" style="--a:var(--research)"><b data-n="${papers}">${papers}</b><span>${UH("papers and research")}</span></div>
 </div>
-<div class="sec"><div><h2>The week at a glance</h2><p>Each line is an area and each stop a day. Select a stop to see those stories.</p></div><a class="more" href="#/briefings">Briefings →</a></div>
+<div class="sec"><div><h2>${UH("The week at a glance")}</h2><p>${UH("Each line is an area and each stop a day. Select a stop to see those stories.")}</p></div><a class="more" href="#/briefings">${UH("Briefings")} →</a></div>
 <div class="metro"><div class="metro-scroll">${metro()}</div></div>
-<div class="sec" id="latest"><div><h2>Latest</h2><p>Every story, newest first.</p></div><a class="more" href="#/c/all">All stories →</a></div>
+<div class="sec" id="latest"><div><h2>${UH("Latest")}</h2><p>${UH("Every story, newest first.")}</p></div><a class="more" href="#/c/all">${UH("All stories")} →</a></div>
 <div id="latest-body">${latestBlock()}</div>
-${models.length?`<div class="sec"><div><h2>Will it run on your machine?</h2><p>${mine?`Checked against your ${esc(mine.name)} with ${HW.ram_gb} GB of RAM.`:"Choose My machine at the top to check against your own GPU or Mac."}</p></div><a class="more" href="#/c/local">All open models →</a></div><div class="models">${models.slice(0,4).map(mcard).join("")}</div>${fitLegend}`:""}
-${brief?`<div class="sec"><div><h2>${brief.type==="weekly"?"The week in AI":"Today's briefing"}</h2><p>${esc(brief.period||short(brief.date))}</p></div><a class="more" href="#/briefings">All briefings →</a></div>
-<div class="brief"><div class="bcard"><span class="kicker">${brief.type==="weekly"?"Weekly briefing":"Daily briefing"}</span><p class="hed">${esc(brief.lead)}</p>${brief.trend?`<p>${esc(brief.trend)}</p>`:""}${(brief.focus||brief.vlm)?`<p><b>${esc(D.focus_label||"Focus")}:</b> ${esc(brief.focus||brief.vlm)}</p>`:""}${daily&&daily!==brief?`<p style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)"><b>${daily.date===D.today?"Today":esc(short(daily.date))}:</b> ${esc(daily.lead)}</p>`:""}</div><div class="bars"><h3>Stories by area this week</h3>${areaBars(week)}</div></div>`:""}
-<div class="sec"><div><h2>By section</h2></div></div>
+${models.length?`<div class="sec"><div><h2>${UH("Will it run on your machine?")}</h2><p>${mine?UH("Checked against your {gpu} with {ram} GB of RAM.",{gpu:mine.name,ram:HW.ram_gb}):UH("Choose My machine at the top to check against your own GPU or Mac.")}</p></div><a class="more" href="#/c/local">${UH("All open models")} →</a></div><div class="models">${models.slice(0,4).map(mcard).join("")}</div>${fitLegend()}`:""}
+${brief?`<div class="sec"><div><h2>${UH(brief.type==="weekly"?"The week in AI":"Today's briefing")}</h2><p>${esc(periodText(brief))}</p></div><a class="more" href="#/briefings">${UH("All briefings")} →</a></div>
+<div class="brief"><div class="bcard"><span class="kicker">${UH(brief.type==="weekly"?"Weekly briefing":"Daily briefing")}</span>${briefBody(brief,":")}${daily&&daily!==brief?`<p style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)"><b>${daily.date===D.today?UH("Today"):esc(short(daily.date))}:</b> ${EH((BR(daily)||daily).lead)}</p>`:""}</div><div class="bars"><h3>${UH("Stories by area this week")}</h3>${areaBars(week)}</div></div>`:""}
+<div class="sec"><div><h2>${UH("By section")}</h2></div></div>
 <div class="rails">${rail("Vision & robotics","vlm")}${rail("Research","research")}${rail("Agents & coding","agents")}${rail("Industry & policy","other")}</div>`;
 }
 function section(key){
   let list,title,blurb,area;
-  if(key==="local"){list=D.items.filter(isModel);title="Runs locally";area="open";blurb="Every open model on the radar, of every type. Most have a memory estimate and a fit check for GPUs from 8 to 32 GB and Macs from 16 to 128 GB; the rest have a rough check for an "+PC_REF+" PC.";}
+  if(key==="local"){list=D.items.filter(isModel);title="Runs locally";area="open";blurb=U("Every open model on the radar, of every type. Most have a memory estimate and a fit check for GPUs from 8 to 32 GB and Macs from 16 to 128 GB; the rest have a rough check for an {gpu} PC.",{gpu:PC_REF});}
   else if(key==="all"){list=D.items;title="All stories";area="frontier";blurb="Everything on the radar, newest first.";}
   else if(key==="models"){list=D.items.filter(i=>types(i).length||SECTION_AREAS.models.includes(i.area));title="Models";area="frontier";blurb="Every model on the radar, tagged by type: language, vision, robot, omni, world, 3D, image, video and audio.";}
   else{const areas=[key];list=D.items.filter(i=>areas.includes(i.area));title=AREAS[key]||"Section";area=HEX[key]?key:"other";blurb=BLURB[key]||"";}
   list=[...list].sort(byDate);
   if(F.typeKey!==key){F.type=null;F.typeKey=key}
-  const head=`<section class="band">${cover({id:"section:"+key,area},"",false)}<span class="kicker" style="color:#fff">${icon(area,13)}Section</span><h1>${esc(title)}</h1><p>${esc(blurb)} ${list.length} ${list.length===1?"story":"stories"}.</p></section>`;
-  if(!list.length)return head+`<p class="empty">No stories in this section yet.</p>`;
+  const head=`<section class="band">${cover({id:"section:"+key,area},"",false)}<span class="kicker" style="color:#fff">${icon(area,13)}${UH("Section")}</span><h1>${UH(title)}</h1><p>${UH(blurb)} ${UH(list.length===1?"{n} story.":"{n} stories.",{n:list.length})}</p></section>`;
+  if(!list.length)return head+`<p class="empty">${UH("No stories in this section yet.")}</p>`;
   const counts={};list.forEach(i=>types(i).forEach(t=>counts[t]=(counts[t]||0)+1));
   const present=Object.keys(TYPES).filter(t=>counts[t]);
   if(F.type&&!counts[F.type])F.type=null;
   const shown=F.type?list.filter(i=>types(i).includes(F.type)):list;
-  const chips=present.length?`<div class="chips" role="group" aria-label="Filter by model type"><button class="chip" type="button" data-type="" aria-pressed="${!F.type}">All types <small>${list.length}</small></button>${present.map(t=>`<button class="chip" type="button" data-type="${t}" aria-pressed="${F.type===t}">${esc(TYPES[t])} <small>${counts[t]}</small></button>`).join("")}</div>`:"";
-  if(key==="local")return head+chips+`<div class="models">${shown.map(mcard).join("")}</div>${fitLegend}`;
+  const chips=present.length?`<div class="chips" role="group" aria-label="Filter by model type"><button class="chip" type="button" data-type="" aria-pressed="${!F.type}">${UH("All types")} <small>${list.length}</small></button>${present.map(t=>`<button class="chip" type="button" data-type="${t}" aria-pressed="${F.type===t}">${UH(TYPES[t])} <small>${counts[t]}</small></button>`).join("")}</div>`:"";
+  if(key==="local")return head+chips+`<div class="models">${shown.map(mcard).join("")}</div>${fitLegend()}`;
   return head+chips+`<div class="grid">${shown.map(card).join("")}</div>`;
+}
+/* A briefing's period ("Dec 19 – 26" or a day) in the reader's language */
+function periodText(d){if(LANG!=="my")return d.period||short(d.date);if(d.type==="weekly"){const end=pd(d.date),st=new Date(end);st.setDate(end.getDate()-7);return short(iso(st))+" – "+short(d.date)}return short(d.date)}
+/* Lead, trend and focus: Burmese when there is a translation of this exact English, else English with a note */
+function briefBody(d,sep){
+  const m=BR(d),x=m||{lead:d.lead,trend:d.trend,focus:d.focus||d.vlm||""},lab=U(D.focus_label||"Focus");
+  const note=LANG==="my"&&!m?`<p class="bnote">${UH("Burmese for this briefing isn't ready yet, so it is shown in English.")}</p>`:m?`<p class="bnote">${UH("Translated into Burmese by Claude.")}</p>`:"";
+  return `<p class="hed">${EH(x.lead)}</p>${x.trend?`<p>${sep==="."?`<b>${UH("Trend")}.</b> `:""}${EH(x.trend)}</p>`:""}${x.focus?`<p><b>${EH(lab)}${sep}</b> ${EH(x.focus)}</p>`:""}${note}`;
 }
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
-  const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}Briefings</span><h1>Briefings</h1><p>A short read on what mattered, every day and every week.</p></section>`;
-  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?"Week of "+esc(d.period||d.date):esc(longDate(d.date))}</span><p class="hed">${esc(d.lead)}</p>${d.trend?`<p><b>Trend.</b> ${esc(d.trend)}</p>`:""}${(d.focus||d.vlm)?`<p><b>${esc(D.focus_label||"Focus")}.</b> ${esc(d.focus||d.vlm)}</p>`:""}${shareBar({url:briefShareUrl(d),title:(d.type==="weekly"?"The week in AI: ":"Daily AI briefing: ")+(d.period||d.date),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">The first briefing will appear here.</p>`);
+  const head=`<section class="band">${cover({id:"section:briefings",area:"media"},"",false)}<span class="kicker" style="color:#fff">${icon("media",13)}${UH("Briefings")}</span><h1>${UH("Briefings")}</h1><p>${UH("A short read on what mattered, every day and every week.")}</p></section>`;
+  return head+(ds.length?`<div class="blist">${ds.map(d=>`<article class="bitem ${d.type==="weekly"?"weekly":""}"><span class="kicker">${d.type==="weekly"?UH("Week of {period}",{period:periodText(d)}):esc(longDate(d.date))}</span>${briefBody(d,".")}${shareBar({url:briefShareUrl(d),title:U(d.type==="weekly"?"The week in AI":"Daily AI briefing")+": "+periodText(d),kind:"brief",id:d.type+"-"+d.date})}</article>`).join("")}</div>`:`<p class="empty">${UH("The first briefing will appear here.")}</p>`);
 }
 function fitSection(i){
-  if(pcOnly(i))return `<section class="fit"><h2>Will it run?</h2><p><b>${esc(runsInfo(i).t)}.</b>${i.size?` Size: ${esc(i.size)}.`:""}</p>${i.pcnote?`<p>${esc(i.pcnote)}</p>`:""}<p class="pcref">This is a rough check for a PC with an ${PC_REF} and 32 GB of RAM, not a full memory estimate, so other GPUs and Macs are not checked here.</p></section>`;
-  if(!i.fit)return i.pc==="cloud"?`<section class="fit"><h2>Will it run?</h2><p>${i.area==="open"?"Not yet. The maker has not released the weights, so for now it only runs on their servers.":"No. This model has no weights to download, so it only runs on the maker's servers."}</p></section>`:"";
+  if(pcOnly(i))return `<section class="fit"><h2>${UH("Will it run?")}</h2><p><b>${EH(runsInfo(i).t)}.</b>${i.size?` ${UH("Size")}: ${esc(i.size)}.`:""}</p>${i.pcnote?`<p>${esc(i.pcnote)}</p>`:""}<p class="pcref">${UH("This is a rough check for a PC with an {gpu} and 32 GB of RAM, not a full memory estimate, so other GPUs and Macs are not checked here.",{gpu:PC_REF})}</p></section>`;
+  if(!i.fit)return i.pc==="cloud"?`<section class="fit"><h2>${UH("Will it run?")}</h2><p>${UH(i.area==="open"?"Not yet. The maker has not released the weights, so for now it only runs on their servers.":"No. This model has no weights to download, so it only runs on the maker's servers.")}</p></section>`:"";
   const f=i.fit,mine=myGpu();
   const groups=[["PC graphics cards",g=>!["apple","datacenter"].includes(g.kind)],["Apple Silicon Macs",g=>g.kind==="apple"],["Data center",g=>g.kind==="datacenter"]];
   const seg=(k,opts,cur,label)=>`<div class="seg" role="group" aria-label="${label}">${opts.map(([v,l])=>`<button type="button" data-ctl="${k}" data-v="${v}" aria-pressed="${v===cur}">${l}</button>`).join("")}</div>`;
-  return `<section class="fit"><h2>Will it run?</h2>
+  return `<section class="fit"><h2>${UH("Will it run?")}</h2>
 <p>The weights take about <b>${f.weights_gb.q4.toFixed(1)} GB</b> at 4-bit, <b>${f.weights_gb.q8.toFixed(1)} GB</b> at 8-bit and <b>${f.weights_gb.fp16.toFixed(1)} GB</b> at 16-bit. ${f.kv_per_token_bytes?`At ${fmtCtx(HW.context)} context the KV cache adds about <b>${kvGb(f).toFixed(1)} GB</b>.`:""}${f.work_gb?` Making ${esc(typeNames(i))} output takes roughly <b>${f.work_gb.toFixed(1)} GB</b> more working memory, so treat this as a rough guide.`:""}</p>
-<div class="ctrls"><span class="lab">Context ${seg("ctx",CTXS,HW.context,"Context length")}</span><span class="lab">System RAM ${seg("ram",RAMS.map(v=>[v,v+" GB"]),HW.ram_gb,"System RAM")}</span></div>
-<div class="need" style="${aVar(i)}"><h3>Total memory needed</h3>${memBars(f)}</div>
-${groups.map(([label,fn])=>{const ts=tiers().filter(fn);if(!ts.length)return "";return `<div class="tgroup"><h4>${label}</h4><div class="tgrid">${ts.map(t=>{const j=judge(f,t),mc=maxCtx(f,t);const names=t.kind==="apple"?"Unified memory":D.gpus.filter(g=>g.tier===t.tier).map(g=>g.name.replace(/ \d+ GB$/,"")).join(", ");
-  return `<div class="tcard v-${j.v}${mine&&mine.tier===t.tier?" mine":""}"><span class="v">${VLABEL[j.v]}</span><b>${esc(t.kind==="apple"?t.vram_gb+" GB Mac":t.tier)}</b><p>${j.best?`<strong>${PREC[j.best]}</strong>`:j.v==="tight"?"<strong>4-bit + RAM</strong>":"Needs more memory"}${mc?` · up to ${fmtCtx(mc)} context`:""}</p><p>${esc(names)}</p></div>`}).join("")}</div></div>`}).join("")}
+<div class="ctrls"><span class="lab">${UH("Context length")} ${seg("ctx",CTXS,HW.context,esc(U("Context length")))}</span><span class="lab">${UH("System RAM")} ${seg("ram",RAMS.map(v=>[v,v+" GB"]),HW.ram_gb,esc(U("System RAM")))}</span></div>
+<div class="need" style="${aVar(i)}"><h3>${UH("Total memory needed")}</h3>${memBars(f)}</div>
+${groups.map(([label,fn])=>{const ts=tiers().filter(fn);if(!ts.length)return "";return `<div class="tgroup"><h4>${UH(label)}</h4><div class="tgrid">${ts.map(t=>{const j=judge(f,t),mc=maxCtx(f,t);const names=t.kind==="apple"?U("Unified memory"):D.gpus.filter(g=>g.tier===t.tier).map(g=>g.name.replace(/ \d+ GB$/,"")).join(", ");
+  return `<div class="tcard v-${j.v}${mine&&mine.tier===t.tier?" mine":""}"><span class="v">${UH(VLABEL[j.v])}</span><b>${esc(t.kind==="apple"?t.vram_gb+" GB Mac":t.tier)}</b><p>${j.best?`<strong>${PREC[j.best]}</strong>`:j.v==="tight"?"<strong>4-bit + RAM</strong>":UH("Needs more memory")}${mc?" · "+UH("up to {ctx} context",{ctx:fmtCtx(mc)}):""}</p><p>${EH(names)}</p></div>`}).join("")}</div></div>`}).join("")}
 ${f.notes&&f.notes.length?`<ul class="notes">${f.notes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</section>`;
 }
 function article(id){
@@ -1114,18 +1137,18 @@ function article(id){
   const related=D.items.filter(x=>x!==i&&x.area===i.area).sort(byDate).slice(0,3);
   const r=runsInfo(i),sec=SECTION_AREAS.models.includes(i.area)?"models":HEX[i.area]?i.area:"all";
   return `<div style="${aVar(i)}">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Front page</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${esc(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
-<header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${T(i)}</h1>${i.what&&!MY(i)?`<p class="dek">${esc(i.what)}</p>`:""}</header>${MY(i)?`<p class="mynote">Headline and bullets translated into Burmese by Claude (Sonnet 5.6). Other text is in English.</p>`:""}
-<div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>via ${esc(i.src)}</span>`:""}${i.hot?'<span class="pill hot">Hot</span>':""}${r?`<span class="pill v-${r.v}">${esc(r.t)}</span>`:""}</div>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">${UH("Front page")}</a><span aria-hidden="true">/</span><a href="#/c/${sec}">${UH(sec==="models"?"Models":AREAS[i.area]||"All stories")}</a></nav>
+<header class="art-head"><div class="krow">${kick(i)}${typeTags(i)}</div><h1 class="hed">${T(i)}</h1>${i.what&&!MY(i)?`<p class="dek">${esc(i.what)}</p>`:""}</header>${MY(i)?`<p class="mynote">${UH("Headline and bullets translated into Burmese by Claude (Sonnet 5.6). Other text is in English.")}</p>`:""}
+<div class="byline"><span class="who"><span class="av">${esc((o||"L").slice(0,1).toUpperCase())}</span>${esc(o||"Lumina AI News")}</span><span>${esc(longDate(i.date))}</span>${i.src?`<span>${UH("via {src}",{src:i.src})}</span>`:""}${i.hot?`<span class="pill hot">${UH("Hot")}</span>`:""}${r?`<span class="pill v-${r.v}">${EH(r.t)}</span>`:""}</div>
 ${shareBar({url:storyShareUrl(i),title:MY(i)?MY(i).title:i.title,kind:"story",id:i.id})}
 ${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">${i.art_by==="reuse"?"Illustration made by AI (Grok Imagine Image 2.0) for an earlier story on a similar topic":`Illustration made by AI (${i.art_by==="grok"?"Grok Imagine Image 2.0":"FLUX.1 schnell"}) to go with this story`}. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
 ${MY(i)?`<div class="inshort"><b lang="my">အကျဉ်းချုပ်</b><ul lang="my">${MY(i).points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:i.points&&i.points.length?`<div class="inshort"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
-${i.why?`<div class="why"><b>${icon("frontier",14)}Why it matters</b><p>${esc(i.why)}</p></div>`:""}
+${i.why?`<div class="why"><b>${icon("frontier",14)}${UH("Why it matters")}</b><p>${esc(i.why)}</p></div>`:""}
 ${body.length&&!(i.points&&i.points.length)?`<div class="body">${body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:""}
 ${fitSection(i)}
 </div>
-<aside class="facts"><h3>Key facts</h3><dl>${specs.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>${url?`<a class="btn" href="${esc(url)}" rel="noopener" target="_blank">Read the source <span aria-hidden="true">→</span></a>`:""}</aside>
+<aside class="facts"><h3>${UH("Key facts")}</h3><dl>${specs.map(([k,v])=>`<div><dt>${UH(k)}</dt><dd>${EH(v)}</dd></div>`).join("")}</dl>${url?`<a class="btn" href="${esc(url)}" rel="noopener" target="_blank">${UH("Read the source")} <span aria-hidden="true">→</span></a>`:""}</aside>
 </div>
 <section class="talk" id="talk" data-id="${esc(i.id)}" hidden aria-labelledby="talkh"></section>
 ${related.length?`<div class="sec"><div><h2>More in ${esc(AREAS[i.area]||"this section")}</h2></div></div><div class="grid">${related.map(card).join("")}</div>`:""}
@@ -1149,7 +1172,7 @@ function route(){
   else if(h==="briefings"){cur="briefings";html=briefings();}
   else if(h==="talk"){cur="talk";html=`<div class="towner" id="towner"></div>`;}
   else html=front();
-  $("nav").innerHTML=NAV.map(([k,l])=>`<a href="#/${k?(k==="briefings"?k:"c/"+k):""}"${k===cur?' aria-current="page"':""}>${esc(l)}</a>`).join("");
+  $("nav").innerHTML=NAV.map(([k,l])=>`<a href="#/${k?(k==="briefings"?k:"c/"+k):""}"${k===cur?' aria-current="page"':""}>${UH(l)}</a>`).join("");
   const v=$("view");v.innerHTML=html;
   const t=cur==="story"&&D.items.find(x=>x.id===decodeURIComponent(h.slice(2)));
   document.title=t?`${t.title} · Lumina AI News`:cur==="story"?"Story not found · Lumina AI News":cur?`${(NAV.find(x=>x[0]===cur)||[0,"All stories"])[1]} · Lumina AI News`:"Lumina AI News";
@@ -1165,7 +1188,7 @@ function setHW(k,val){
   syncHW();
 }
 function syncHW(){
-  const g=myGpu();$("hwlbl").textContent=g?gpuShort(g):"My machine";
+  const g=myGpu(),lb=$("hwlbl");lb.textContent=g?gpuShort(g):U("My machine");if(!g&&LANG==="my"&&UI["My machine"])lb.setAttribute("lang","my");else lb.removeAttribute("lang");
   $("s-gpu").value=HW.gpu;
   $("s-ctx").innerHTML=CTXS.map(([v,l])=>`<button type="button" data-v="${v}" aria-pressed="${v===HW.context}">${l}</button>`).join("");
   $("s-ram").innerHTML=RAMS.map(v=>`<button type="button" data-v="${v}" aria-pressed="${v===HW.ram_gb}">${v} GB</button>`).join("");
@@ -1183,7 +1206,7 @@ function theme(){
 theme();
 function langBtn(){const b=$("langbtn");b.setAttribute("aria-pressed",LANG==="my");b.setAttribute("aria-label",LANG==="my"?"Show English":"Show Burmese");b.innerHTML=LANG==="my"?"EN":'<span lang="my">မြန်မာ</span>'}
 langBtn();
-$("langbtn").addEventListener("click",()=>{LANG=LANG==="my"?"en":"my";store("lumina-lang",LANG);langBtn();if(D.items.length){route();ticker()}});
+$("langbtn").addEventListener("click",async()=>{LANG=LANG==="my"?"en":"my";store("lumina-lang",LANG);langBtn();await loadUI();staticUI();if(D.items.length){gpuOptions();syncHW();if(D.raw)footerText(D.raw);route();ticker()}});
 addEventListener("hashchange",()=>{F.day=null;F.area="all";F.limit=9;route();scrollTo(0,0);$("view").focus({preventScroll:true})});
 $("hwbtn").addEventListener("click",()=>$("hwdlg").showModal());
 $("hwdlg").addEventListener("close",()=>route());
@@ -1197,15 +1220,23 @@ fetch("news.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status
   Object.assign(FS,j.fit_settings||{});
   HW.context=Number(store("lumina-ctx")||(j.hardware&&j.hardware.context)||32768);HW.ram_gb=Number(store("lumina-ram")||32);HW.gpu=store("lumina-gpu")||"";
   if(!CTXS.some(c=>c[0]===HW.context))HW.context=32768;if(!RAMS.includes(HW.ram_gb))HW.ram_gb=32;
-  const groups=[["PC graphics cards",g=>!["apple","datacenter"].includes(g.kind)],["Macs",g=>g.kind==="apple"],["Data center",g=>g.kind==="datacenter"]];
-  $("s-gpu").innerHTML='<option value="">Any GPU (show the smallest that fits)</option>'+groups.map(([l,fn])=>`<optgroup label="${l}">${D.gpus.filter(fn).map(g=>`<option value="${esc(g.id)}">${esc(g.name)}</option>`).join("")}</optgroup>`).join("");
+  gpuOptions();
   if(HW.gpu&&!myGpu())HW.gpu="";
   syncHW();
-  const sm=j.generator&&j.generator.summarizer;
-  $("gen").textContent=sm==="claude"?"written by Claude from each source":sm==="rules"?"picked from each source by simple rules":"written from each source";
-  if(j.updated)$("upd").textContent=new Date(j.updated).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
-  ticker();route();
+  footerText(j);
+  loadUI().then(()=>{staticUI();gpuOptions();syncHW();footerText(j);ticker();route()});
 }).catch(()=>{$("view").innerHTML='<p class="empty">The news could not be loaded. Please try again in a moment.</p>'});
+function gpuOptions(){
+  const groups=[["PC graphics cards",g=>!["apple","datacenter"].includes(g.kind)],["Macs",g=>g.kind==="apple"],["Data center",g=>g.kind==="datacenter"]];
+  $("s-gpu").innerHTML=`<option value="">${esc(U("Any GPU (show the smallest that fits)"))}</option>`+groups.map(([l,fn])=>`<optgroup label="${esc(U(l))}">${D.gpus.filter(fn).map(g=>`<option value="${esc(g.id)}">${esc(g.name)}</option>`).join("")}</optgroup>`).join("");
+  $("s-gpu").value=HW.gpu;
+}
+function footerText(j){
+  const sm=j.generator&&j.generator.summarizer,g=$("gen"),t=U(sm==="claude"?"written by Claude from each source":sm==="rules"?"picked from each source by simple rules":"written from each source");
+  g.textContent=t;if(t!==g.dataset.en&&/[\u1000-\u109f]/.test(t))g.setAttribute("lang","my");else g.removeAttribute("lang");
+  if(j.updated)$("upd").textContent=new Date(j.updated).toLocaleString(LOC(),{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
+  D.raw=j;
+}
 }
 </script>
 </body>

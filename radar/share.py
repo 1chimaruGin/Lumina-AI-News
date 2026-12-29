@@ -208,30 +208,37 @@ def story_page(item: dict, lang: str, image: str, site: str = SITE_URL) -> str:
     )
 
 
-def brief_page(d: dict, site: str = SITE_URL, focus_label: str = "Focus") -> str:
-    kind = "The week in AI" if d.get("type") == "weekly" else "Daily AI briefing"
+def brief_page(d: dict, site: str = SITE_URL, focus_label: str = "Focus", lang: str = "en", ui: dict | None = None) -> str:
+    """Share page of one briefing. With lang "my" it uses the briefing's Burmese copy and the Burmese
+    interface words (``ui``), falling back to English labels where a word has no Burmese yet."""
+    ui = ui or {}
+    my = d.get("my") if lang == "my" else None
+    t = (lambda s: ui.get(s, s)) if my else (lambda s: s)
+    kind = t("The week in AI" if d.get("type") == "weekly" else "Daily AI briefing")
     when = d.get("period") or d.get("date", "")
     title = f"{kind}: {when}"
-    url = f"{site}b/{brief_slug(d)}/"
+    url = f"{site}b/{brief_slug(d)}/" + ("my/" if my else "")
     forward = site + "#/briefings"
-    focus = d.get("focus") or d.get("vlm")
+    src = my or d
+    focus = src.get("focus") or (None if my else d.get("vlm"))
     body = "\n".join(
         b
         for b in [
-            f'<div class="top"><a href="{_esc(site)}"><img src="{_esc(site)}assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="{_esc(forward)}">All briefings →</a></div>',
+            f'<div class="top"><a href="{_esc(site)}"><img src="{_esc(site)}assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="{_esc(forward)}">{_esc(t("All briefings"))} →</a></div>',
             f"<h1>{_esc(title)}</h1>",
             f'<img class="pic" src="{_esc(site + DEFAULT_IMAGE)}" alt="" width="1200" height="630">',
-            f"<p><b>{_esc(d.get('lead'))}</b></p>",
-            f"<p>{_esc(d.get('trend'))}</p>" if d.get("trend") else "",
-            f"<p><b>{_esc(focus_label)}.</b> {_esc(focus)}</p>" if focus else "",
-            f'<div class="acts"><a class="btn" href="{_esc(forward)}">Read on Lumina AI News</a></div>',
+            f"<p><b>{_esc(src.get('lead'))}</b></p>",
+            f"<p>{_esc(src.get('trend'))}</p>" if src.get("trend") else "",
+            f"<p><b>{_esc(t(focus_label))}.</b> {_esc(focus)}</p>" if focus else "",
+            f'<div class="acts"><a class="btn" href="{_esc(forward)}">{_esc(t("Read on Lumina AI News"))}</a></div>',
+            f'<p class="note">{_esc(t("Translated into Burmese by Claude."))}</p>' if my else "",
         ]
         if b
     )
     return _page(
-        lang="en",
+        lang=lang if my else "en",
         title=title,
-        desc=_clip(d.get("lead", "")),
+        desc=_clip(src.get("lead", "")),
         url=url,
         image=site + DEFAULT_IMAGE,
         body=body,
@@ -319,9 +326,17 @@ def build(docs: Path, doc: dict, site: str = SITE_URL, today: str | None = None)
         if _burmese(item):
             changed += _write(docs / story_path(item["id"], "my") / "index.html", story_page(item, "my", image, site))
     label = doc.get("focus_label") or "Focus"
+    ui_file = docs / "i18n" / "my.json"
+    ui = json.loads(ui_file.read_text(encoding="utf-8")).get("strings", {}) if ui_file.is_file() else {}
     for d in doc.get("digests", []):
         if d.get("date") and d.get("lead"):
             changed += _write(docs / "b" / brief_slug(d) / "index.html", brief_page(d, site, label))
+            my_page = docs / "b" / brief_slug(d) / "my" / "index.html"
+            if (d.get("my") or {}).get("lead"):
+                changed += _write(my_page, brief_page(d, site, label, "my", ui))
+            elif my_page.is_file():  # its Burmese no longer matches the English: take it down
+                my_page.unlink()
+                changed += 1
     changed += _prune_images(docs, used, today, docs.parent / "data" / "share_images.json")
     changed += restyle_old(docs)
     return changed

@@ -105,6 +105,38 @@ def update_digests(
     return weekly + daily
 
 
+def _burmese_briefings(digests: list[dict], summarizer: Summarizer, cfg: Config, dry_run: bool) -> None:
+    """Burmese for each briefing, made again whenever its English changes. A Burmese copy that no longer
+    matches its English is removed first, so the site never shows an old translation beside new English."""
+    from .llm.anthropic_llm import brief_src
+
+    for d in digests:
+        my = d.get("my")
+        if my and my.get("src") != brief_src(d):
+            del d["my"]
+    if dry_run or not hasattr(summarizer, "translate_briefings_my"):
+        return
+    todo = [d for d in digests if d.get("lead") and not d.get("my") and d.get("my_fail") != brief_src(d)]
+    if not todo:
+        return
+    before = list(summarizer.usage.get(cfg.burmese_model, [0, 0]))
+    cost0 = summarizer.cost(cfg.burmese_model)
+    n = summarizer.translate_briefings_my(todo, cfg.burmese_model)
+    for d in todo:
+        if not d.get("my"):
+            d["my_fail"] = brief_src(d)  # don't pay again for the same English; a rewrite tries again
+    tin, tout = summarizer.usage.get(cfg.burmese_model, [0, 0])
+    log.info(
+        "Burmese briefings: %d of %d translated with %s (%d input, %d output tokens, $%.3f)",
+        n,
+        len(todo),
+        cfg.burmese_model,
+        tin - before[0],
+        tout - before[1],
+        summarizer.cost(cfg.burmese_model) - cost0,
+    )
+
+
 def _drop_unused_art(docs: Path, items: list[Item]) -> None:
     """Delete card art for stories that fell off the site, so the repo doesn't grow forever."""
     keep = {i.art for i in items if i.art}
@@ -221,6 +253,8 @@ def run(
     digests = update_digests(
         doc.get("digests", []), items, today, cfg, summarizer, changed=bool(added), backfill_days=backfill_days
     )
+    if cfg.burmese:
+        _burmese_briefings(digests, summarizer, cfg, dry_run)
     out = store.build(
         items,
         digests,

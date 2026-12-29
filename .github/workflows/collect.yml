@@ -31,6 +31,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install ".[llm]" pillow
+      # Burmese for the site's fixed interface words; makes no request when nothing is new.
+      - run: python scripts/translate_ui.py || echo "Interface words skipped"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       # Without the ANTHROPIC_API_KEY secret this still runs, with free rule-based summaries.
       - run: python -m radar -v run --backfill "${BACKFILL_DAYS:-0}" ${ART_LIMIT:+--art "$ART_LIMIT"} ${GROK_USD:+--grok-usd "$GROK_USD"} $( [ "$ART_REDO" = "yes" ] && echo --art-redo )
         env:
@@ -45,12 +49,12 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
       - name: Commit news.json if it changed
         run: |
-          if git diff --quiet -- docs/news.json && [ -z "$(git status --porcelain -- docs/art docs/s docs/b docs/share data/share_images.json 2>/dev/null)" ]; then echo "No changes"; exit 0; fi
+          if git diff --quiet -- docs/news.json && [ -z "$(git status --porcelain -- docs/art docs/s docs/b docs/share docs/i18n data/share_images.json 2>/dev/null)" ]; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/news.json
           if [ -d docs/art ]; then git add -A docs/art; fi
-          git add -A docs/s docs/b docs/share data/share_images.json 2>/dev/null || true
+          git add -A docs/s docs/b docs/share docs/i18n data/share_images.json 2>/dev/null || true
           git commit -m "news: update $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -X theirs origin main  # code may have been pushed while this ran
           git push
