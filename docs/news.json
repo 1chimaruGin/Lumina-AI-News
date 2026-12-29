@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:25+09:00",
+ "updated": "2026-12-29T21:42+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -697,83 +697,71 @@
    "date": "2026-12-29",
    "period": "Dec 29",
    "by": "claude",
-   "lead": "Trump will let a bill limiting China's access to advanced AI chips become law without signing it.",
-   "point": "Trump will let a bill limiting China's access to advanced AI chips become law without signing it.",
+   "lead": "Four US states want a court to stop more advanced AI models until outside safety checks.",
+   "point": "Four US states want a court to stop more advanced AI models until outside safety checks.",
    "blocks": [
-    {
-     "id": "feed:15b7a4e9afca",
-     "area": "other",
-     "head": "AI chip export bill will become law",
-     "text": "Trump won't sign the bill limiting China's access to advanced AI chips, but will let it become law. He says it will damage relations with China."
-    },
     {
      "id": "curated:seven-ai-researchers-give-sworn-statements-on-safety",
      "area": "other",
      "head": "Seven AI researchers give sworn safety statements",
-     "text": "They say companies waived safety reviews, in a four-state suit seeking to halt more advanced models. OpenAI and Anthropic dispute this; Reuters could not confirm it."
-    },
-    {
-     "id": "curated:hacker-reportedly-used-claude-code-against-korean-banks",
-     "area": "agents",
-     "head": "Claude Code reportedly used in bank hacks",
-     "text": "A 26-year-old allegedly broke into up to nine South Korean banks, the Financial Times reports. Data on about 68,000 customers was reportedly reached."
+     "text": "They say companies waived safety reviews and broke promises. OpenAI and Anthropic dispute this, and Reuters could not confirm the claims."
     },
     {
      "id": "curated:openai-reportedly-misses-its-sales-targets",
      "area": "other",
-     "head": "OpenAI reportedly behind its sales targets",
-     "text": "The Financial Times says OpenAI is behind its own targets for the last quarter of 2026. It used up $13.5 billion in cash in its latest quarter."
+     "head": "OpenAI reportedly misses its sales targets",
+     "text": "The Financial Times says OpenAI is behind its goals for the last quarter of 2026. It used up $13.5 billion in cash in its latest quarter."
+    },
+    {
+     "id": "feed:15b7a4e9afca",
+     "area": "other",
+     "head": "US AI chip export bill to become law",
+     "text": "Trump says he won't sign the bill but will let it become law. It limits China's access to advanced AI chips."
     },
     {
      "id": "feed:f619c1931d12",
      "area": "other",
-     "head": "Anthropic ends hidden Claude Desktop device checks",
-     "text": "A user found the module ran system queries and tracked keyboard and mouse activity. Anthropic says it aimed to detect account farms without reading chats."
+     "head": "Anthropic pulls hidden Claude Desktop module",
+     "text": "A user found it ran system queries and tracked keyboard and mouse activity. Anthropic says it aimed to detect account farms, without reading chats."
     },
     {
-     "id": "curated:contrastflow",
+     "id": "curated:robbyant-raises-6-billion-yuan-for-robot-ai",
      "area": "vlm",
-     "head": "Robot models improve without new training",
-     "text": "ContrastFlow helps robot models focus on the right object. Real-arm cable-fitting success rose from 25% to 75%, but simulation gains were smaller.",
+     "head": "Robbyant raises 6 billion yuan for robots",
+     "text": "The Ant Group company makes the open LingBot models. The money will fund robot models and their use in factories and parcel sorting."
+    },
+    {
+     "id": "curated:touchwam-weights-for-26-robot-hand-tasks",
+     "area": "vlm",
+     "head": "Open robot hand model predicts touch",
+     "text": "TouchWAM averaged about 69% on simulated hand tasks, against about 64% without touch. The released weights are for simulation only.",
      "viz": {
       "kind": "compare",
-      "title": "Cable-fitting success on a real robot arm",
+      "title": "Average success on 26 simulated hand tasks",
       "unit": "%",
       "rows": [
        {
-        "label": "Before",
-        "value": 25,
-        "note": "pi-0.5 alone"
+        "label": "With touch",
+        "value": 69,
+        "note": "Authors' own paper"
        },
        {
-        "label": "With ContrastFlow",
-        "value": 75,
-        "note": "No new training"
+        "label": "Without touch",
+        "value": 64,
+        "note": "Authors' own paper"
        }
       ]
      }
     }
    ],
-   "trend": "AI companies face more pressure over safety, privacy and money. Several of today's biggest claims are still disputed or unproven.",
-   "focus": "ContrastFlow is worth a look if you run VLA models, since it needs no retraining. TouchWAM's open weights add touch to world action models, but these files are for simulation.",
+   "trend": "AI companies face more pressure over safety, privacy and money. Robot AI is drawing large funding, but many results still come from simulation.",
+   "focus": "TouchWAM and Coding-WAM both released world action model weights, but only for simulation. Coding-WAM averaged about 62% when following agent-made videos, against about 55% with human videos.",
    "refs": [
-    {
-     "id": "feed:15b7a4e9afca",
-     "title": "Trump refuses to sign tougher AI export control bill but will let it become law",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-     "src": "The Verge"
-    },
     {
      "id": "curated:seven-ai-researchers-give-sworn-statements-on-safety",
      "title": "Seven AI researchers give sworn statements on safety",
      "url": "",
      "src": "Reuters, via Yahoo News and The Express Tribune"
-    },
-    {
-     "id": "curated:hacker-reportedly-used-claude-code-against-korean-banks",
-     "title": "Hacker reportedly used Claude Code against Korean banks",
-     "url": "",
-     "src": "Particle News, on the Financial Times report"
     },
     {
      "id": "curated:openai-reportedly-misses-its-sales-targets",
@@ -782,59 +770,71 @@
      "src": "Financial Times, via Investing.com and Stock Analysis"
     },
     {
+     "id": "feed:15b7a4e9afca",
+     "title": "Trump refuses to sign tougher AI export control bill but will let it become law",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "src": "The Verge"
+    },
+    {
      "id": "feed:f619c1931d12",
      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
      "src": "The Decoder"
     },
     {
-     "id": "curated:contrastflow",
-     "title": "ContrastFlow",
+     "id": "curated:robbyant-raises-6-billion-yuan-for-robot-ai",
+     "title": "Robbyant raises 6 billion yuan for robot AI",
      "url": "",
-     "src": "Research paper and Hugging Face model card"
+     "src": "TechNode and The Citing Company"
+    },
+    {
+     "id": "curated:touchwam-weights-for-26-robot-hand-tasks",
+     "title": "TouchWAM weights for 26 robot hand tasks",
+     "url": "",
+     "src": "Hugging Face model card and the TouchWAM paper on arXiv"
     }
    ],
    "my": {
-    "lead": "အဆင့်မြင့် AI chips များကို China က ရယူနိုင်မှုအား ကန့်သတ်သည့် ဥပဒေကြမ်းကို Trump သည် လက်မှတ်မထိုးဘဲ ဥပဒေဖြစ်လာစေမည် ဖြစ်သည်။",
-    "trend": "AI ကုမ္ပဏီများသည် ဘေးကင်းရေး၊ ကိုယ်ရေးအချက်အလက်လုံခြုံရေးနှင့် ငွေကြေးဆိုင်ရာ ဖိအားများ ပိုမိုရင်ဆိုင်နေရသည်။ ယနေ့၏ အဓိကပြောဆိုချက်အချို့မှာ အငြင်းပွားဆဲ သို့မဟုတ် သက်သေမပြနိုင်သေးပါ။",
-    "focus": "VLA models များ အသုံးပြုသူများအတွက် ContrastFlow သည် ပြန်လည် training ပြုလုပ်ရန် မလိုသဖြင့် လေ့လာသင့်ပါသည်။ TouchWAM ၏ open weights သည် world action models များတွင် အထိအတွေ့ကို ထည့်သွင်းပေးသော်လည်း ဤဖိုင်များမှာ simulation အတွက် ဖြစ်သည်။",
-    "src": "83fe768a2d25",
+    "lead": "ပြင်ပ ဘေးကင်းရေး စစ်ဆေးမှုများ မပြီးမချင်း ပိုမိုအဆင့်မြင့်သော AI model များကို ရပ်တန့်ပေးရန် US ပြည်နယ် လေးခုက တရားရုံးထံ တောင်းဆိုထားသည်။",
+    "trend": "AI ကုမ္ပဏီများသည် ဘေးကင်းရေး၊ ကိုယ်ရေးအချက်အလက် လုံခြုံမှုနှင့် ငွေကြေးဆိုင်ရာ ဖိအားများ ပိုမိုရင်ဆိုင်နေရသည်။ Robot AI သည် ရန်ပုံငွေ အမြောက်အမြား ရရှိနေသော်လည်း ရလဒ်အများအပြားမှာ simulation မှ ရရှိဆဲဖြစ်သည်။",
+    "focus": "TouchWAM နှင့် Coding-WAM နှစ်ခုစလုံးသည် world action model weight များကို ထုတ်ပြန်ခဲ့သော်လည်း simulation အတွက်သာ ဖြစ်သည်။ Coding-WAM သည် agent ဖန်တီးသော ဗီဒီယိုများကို လိုက်လုပ်ရာတွင် ပျမ်းမျှ 62% ခန့် ရရှိပြီး လူသားဗီဒီယိုများဖြင့်မူ 55% ခန့် ရရှိခဲ့သည်။",
+    "src": "125bfe84ebe9",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "AI chip တင်ပို့မှု ဥပဒေကြမ်း ဥပဒေဖြစ်လာမည်",
-      "text": "အဆင့်မြင့် AI chips များကို China က ရယူနိုင်မှုအား ကန့်သတ်သည့် ဥပဒေကြမ်းကို Trump လက်မှတ်ထိုးမည် မဟုတ်သော်လည်း ဥပဒေဖြစ်လာစေမည် ဖြစ်သည်။ ယင်းဥပဒေသည် China နှင့် ဆက်ဆံရေးကို ထိခိုက်စေမည်ဟု ၎င်းက ဆိုသည်။"
+      "head": "AI သုတေသီ ခုနစ်ဦး ဘေးကင်းရေးဆိုင်ရာ ကျမ်းကျိန်ထွက်ဆိုချက်များ ပေး",
+      "text": "ကုမ္ပဏီများသည် ဘေးကင်းရေး သုံးသပ်မှုများကို ကင်းလွတ်ခွင့်ပေးပြီး ကတိများ ဖျက်ခဲ့သည်ဟု ၎င်းတို့က ဆိုသည်။ OpenAI နှင့် Anthropic က ယင်းကို ငြင်းဆိုထားပြီး Reuters သည် ထိုစွပ်စွဲချက်များကို အတည်မပြုနိုင်ခဲ့ပါ။"
      },
      {
-      "head": "AI သုတေသီ ခုနစ်ဦး ဘေးကင်းရေးဆိုင်ရာ ကျမ်းကျိန်ထွက်ဆိုချက် ပေး",
-      "text": "ကုမ္ပဏီများသည် ဘေးကင်းရေး စိစစ်မှုများကို ကင်းလွတ်ခွင့်ပြုခဲ့ကြောင်း ၎င်းတို့က ဆိုသည်။ ယင်းမှာ ပိုမိုအဆင့်မြင့်သော models များကို ရပ်တန့်ရန် ပြည်နယ်လေးခုက တရားစွဲထားသည့် အမှုတွင် ဖြစ်သည်။ OpenAI နှင့် Anthropic က ဤအချက်ကို ငြင်းဆိုထားပြီး Reuters က အတည်မပြုနိုင်ခဲ့ပါ။"
+      "head": "OpenAI အရောင်း ပန်းတိုင်များ မပြည့်မီဟု သတင်းထွက်",
+      "text": "OpenAI သည် 2026 ခုနှစ် နောက်ဆုံးသုံးလပတ်အတွက် ပန်းတိုင်များ၏ နောက်တွင် ကျန်နေသည်ဟု Financial Times က ဆိုသည်။ ၎င်းသည် နောက်ဆုံး သုံးလပတ်တွင် ငွေသား $13.5 billion သုံးစွဲခဲ့သည်။"
      },
      {
-      "head": "ဘဏ်များကို hack ရာတွင် Claude Code အသုံးပြုခဲ့ကြောင်း သတင်းထွက်",
-      "text": "အသက် 26 နှစ်အရွယ်ရှိသူ တစ်ဦးသည် South Korea ဘဏ် ကိုးခုအထိ ဖောက်ဝင်ခဲ့သည်ဟု စွပ်စွဲခံထားရကြောင်း Financial Times က ဖော်ပြသည်။ ဖောက်သည် 68,000 ခန့်၏ အချက်အလက်များကို ရယူခံခဲ့ရသည်ဟု သိရသည်။"
+      "head": "US AI chip တင်ပို့မှု ဥပဒေကြမ်း ဥပဒေဖြစ်လာမည်",
+      "text": "Trump က ဥပဒေကြမ်းကို လက်မှတ်မထိုးသော်လည်း ဥပဒေဖြစ်လာခွင့် ပြုမည်ဟု ဆိုသည်။ ၎င်းသည် အဆင့်မြင့် AI chip များကို China ရယူနိုင်မှုအား ကန့်သတ်သည်။"
      },
      {
-      "head": "OpenAI သည် အရောင်းပစ်မှတ်များ မပြည့်မီဟု သတင်းထွက်",
-      "text": "OpenAI သည် 2026 ခုနှစ် နောက်ဆုံးသုံးလပတ်အတွက် ၎င်း၏ ကိုယ်ပိုင်ပစ်မှတ်များကို မမီသေးကြောင်း Financial Times က ဆိုသည်။ ၎င်းသည် နောက်ဆုံးသုံးလပတ်တွင် ငွေသား $13.5 billion သုံးစွဲခဲ့သည်။"
+      "head": "Anthropic က Claude Desktop ၏ ဝှက်ထားသော module ကို ဖယ်ရှား",
+      "text": "ယင်း module သည် system query များ လုပ်ဆောင်ပြီး keyboard နှင့် mouse လှုပ်ရှားမှုကို ခြေရာခံကြောင်း အသုံးပြုသူတစ်ဦးက တွေ့ရှိခဲ့သည်။ chat များကို မဖတ်ဘဲ account farm များကို ဖော်ထုတ်ရန် ရည်ရွယ်ခဲ့ကြောင်း Anthropic က ဆိုသည်။"
      },
      {
-      "head": "Anthropic က Claude Desktop ၏ လျှို့ဝှက် device စစ်ဆေးမှုများကို ရပ်ဆိုင်း",
-      "text": "ယင်း module သည် system queries များ လုပ်ဆောင်ပြီး keyboard နှင့် mouse လှုပ်ရှားမှုများကို ခြေရာခံကြောင်း အသုံးပြုသူတစ်ဦးက တွေ့ရှိခဲ့သည်။ chats များကို မဖတ်ဘဲ account farms များကို ရှာဖွေဖော်ထုတ်ရန် ရည်ရွယ်ခဲ့ခြင်းဖြစ်သည်ဟု Anthropic က ဆိုသည်။"
+      "head": "Robbyant က robot များအတွက် 6 billion yuan ရန်ပုံငွေ ရရှိ",
+      "text": "Ant Group ၏ ယင်းကုမ္ပဏီသည် open LingBot model များကို ထုတ်လုပ်သည်။ ထိုငွေကို robot model များနှင့် စက်ရုံများ၊ ပါဆယ်ခွဲခြားရေးတို့တွင် ၎င်းတို့ကို အသုံးပြုရန်အတွက် သုံးမည်ဖြစ်သည်။"
      },
      {
-      "head": "Robot models များ training အသစ်မလိုဘဲ ပိုမိုကောင်းမွန်လာ",
-      "text": "ContrastFlow သည် robot models များကို မှန်ကန်သော အရာဝတ္ထုပေါ် အာရုံစိုက်နိုင်ရန် ကူညီပေးသည်။ စက်ရုပ်လက်တံအစစ်ဖြင့် cable တပ်ဆင်မှု အောင်မြင်နှုန်းသည် 25% မှ 75% သို့ မြင့်တက်ခဲ့သော်လည်း simulation တွင် တိုးတက်မှု ပိုနည်းခဲ့သည်။",
+      "head": "Open robot လက် model က ထိတွေ့မှုကို ခန့်မှန်း",
+      "text": "TouchWAM သည် simulation ပြုလုပ်ထားသော လက်လုပ်ငန်းများတွင် ပျမ်းမျှ 69% ခန့် ရရှိပြီး ထိတွေ့မှုမပါဘဲ 64% ခန့် ရရှိခဲ့သည်။ ထုတ်ပြန်ထားသော weight များသည် simulation အတွက်သာ ဖြစ်သည်။",
       "viz": {
-       "title": "စက်ရုပ်လက်တံအစစ်ဖြင့် cable တပ်ဆင်မှု အောင်မြင်နှုန်း",
+       "title": "Simulation လက်လုပ်ငန်း 26 ခုတွင် ပျမ်းမျှ အောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
-         "label": "ယခင်",
-         "note": "pi-0.5 တစ်ခုတည်း"
+         "label": "ထိတွေ့မှု ပါဝင်",
+         "note": "စာရေးသူများ၏ ကိုယ်ပိုင်စာတမ်း"
         },
         {
-         "label": "ContrastFlow ဖြင့်",
-         "note": "training အသစ် မလိုပါ"
+         "label": "ထိတွေ့မှု မပါဝင်",
+         "note": "စာရေးသူများ၏ ကိုယ်ပိုင်စာတမ်း"
         }
        ]
       }
@@ -2113,35 +2113,32 @@
    "src": "The Paper and NetEase reports",
    "area": "vlm",
    "what": "A very human-looking robot made for shows and shops. It is 174 cm tall, weighs 49 kg and has 103 moving joints, 29 of them in the head for facial expressions. This is a concept version: the one for sale is expected in 2027, and there is no price yet.",
+   "points": [
+    "AgiBot showed NORA, a very human-looking robot made for shows and shops.",
+    "It is 174 cm tall and weighs 49 kg.",
+    "It has 103 moving joints, with 29 in the head for facial expressions.",
+    "This is a concept version; the one for sale is expected in 2027, with no price yet."
+   ],
    "hot": true,
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:shanghai-plans-ai-models-with-10-trillion-parameters",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "Shanghai plans AI models with 10 trillion parameters",
-   "org": "Shanghai city government",
-   "src": "Yicai report",
-   "area": "other",
-   "what": "A new city plan backs work on models at the 10-trillion-parameter scale and on world models. By 2028 it also wants 20,000 robots in real use and an AI industry worth over 850 billion yuan. The report gives no budget or date for the giant model.",
-   "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:hypa",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Hypa",
-   "org": "Tencent Hunyuan",
-   "src": "explainx.ai and Sulat news, on Tencent Hunyuan's posts",
-   "area": "vlm",
-   "what": "A set of five simple tools that lets coding agents like Claude Code and Codex control a robot. Tencent also trained its own Hy4 model for this, and its average success on two simulated tests rose from 34% to about 65%. Top closed models still score higher. There is no real-robot result yet, and all the numbers are Tencent's own.",
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/ae0370b1111156.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "NORA လူသားပုံစံ စက်ရုပ်",
+    "points": [
+     "AgiBot သည် ဖျော်ဖြေပွဲများနှင့် ဆိုင်များအတွက် ပြုလုပ်ထားသော လူနှင့် အလွန်တူသည့် NORA စက်ရုပ်ကို ပြသခဲ့သည်။",
+     "၎င်းသည် အရပ် 174 cm ရှိပြီး ကိုယ်အလေးချိန် 49 kg ရှိသည်။",
+     "၎င်းတွင် လှုပ်ရှားနိုင်သော အဆစ် 103 ခု ပါဝင်ပြီး 29 ခုမှာ မျက်နှာအမူအရာများအတွက် ဦးခေါင်းပိုင်းတွင် ရှိသည်။",
+     "ယခုဗားရှင်းသည် စမ်းသပ်ပုံစံ (concept) သာဖြစ်ပြီး ရောင်းချမည့်ဗားရှင်းကို 2027 ခုနှစ်တွင် မျှော်လင့်ရကာ ဈေးနှုန်း မသတ်မှတ်ရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:robbyant-raises-6-billion-yuan-for-robot-ai",
@@ -2152,21 +2149,32 @@
    "src": "TechNode and The Citing Company",
    "area": "vlm",
    "what": "The Ant Group robot company behind the open LingBot models raised 6 billion yuan, reported as about $840 million to $900 million. More than 20 investors joined, including China Telecom's AI fund and Ant itself. The money goes to robot models and putting them to work in factories and parcel sorting.",
+   "points": [
+    "Robbyant, the Ant Group company behind the open LingBot models, raised 6 billion yuan.",
+    "The sum was reported as about $840 million to $900 million.",
+    "More than 20 investors joined, including China Telecom's AI fund and Ant itself.",
+    "The money will fund robot models and put them to work in factories and parcel sorting."
+   ],
    "hot": true,
    "seen": "2026-12-29",
-   "by": "curated"
-  },
-  {
-   "id": "curated:outside-checks-of-openai-s-full-bsd-proof-are-under-way",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Outside checks of OpenAI's full BSD proof are under way",
-   "org": "MIT (Andrew Sutherland)",
-   "src": "Andrew Sutherland's page at MIT",
-   "area": "research",
-   "what": "An MIT mathematician is running independent computer checks on OpenAI's claimed proof of the full Birch and Swinnerton-Dyer conjecture. At the last update we could read, 70 of 88 checks had passed and the rest were still running. The checks show that the computer proof holds together, not that its statements match what the papers claim.",
-   "seen": "2026-12-29",
-   "by": "curated"
+   "by": "curated",
+   "art": "art/library/2136ed9354c035.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Robbyant က စက်ရုပ် AI အတွက် ယွမ် 6 billion ရန်ပုံငွေ ရရှိ",
+    "points": [
+     "ပွင့်လင်း LingBot မော်ဒယ်များကို ဖန်တီးသည့် Ant Group ၏ ကုမ္ပဏီ Robbyant သည် ယွမ် 6 billion ရန်ပုံငွေ ရရှိခဲ့သည်။",
+     "ယင်းပမာဏသည် ဒေါ်လာ 840 million မှ 900 million ခန့်ရှိကြောင်း ဖော်ပြကြသည်။",
+     "China Telecom ၏ AI ရန်ပုံငွေနှင့် Ant ကိုယ်တိုင် အပါအဝင် ရင်းနှီးမြှုပ်နှံသူ 20 ကျော် ပါဝင်ခဲ့သည်။",
+     "ယင်းငွေကို စက်ရုပ်မော်ဒယ်များ ဖန်တီးရန်နှင့် ၎င်းတို့ကို စက်ရုံများနှင့် ပါဆယ်ခွဲခြားခြင်းလုပ်ငန်းများတွင် အသုံးချရန် သုံးစွဲမည် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
   },
   {
    "id": "curated:everworld-omni-1-0-shrunk-for-16-gb-cards",
@@ -2582,6 +2590,41 @@
    }
   },
   {
+   "id": "curated:shanghai-plans-ai-models-with-10-trillion-parameters",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Shanghai plans AI models with 10 trillion parameters",
+   "org": "Shanghai city government",
+   "src": "Yicai report",
+   "area": "other",
+   "what": "A new city plan backs work on models at the 10-trillion-parameter scale and on world models. By 2028 it also wants 20,000 robots in real use and an AI industry worth over 850 billion yuan. The report gives no budget or date for the giant model.",
+   "points": [
+    "A new Shanghai city plan backs work on 10-trillion-parameter AI models and on world models.",
+    "The city wants 20,000 robots in real use by 2028.",
+    "It also wants an AI industry worth over 850 billion yuan by then.",
+    "The report gives no budget or date for the giant model."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/e5bbc6cf5ac258.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Shanghai က parameter 10 trillion ပါ AI မော်ဒယ်များ ဖန်တီးရန် စီစဉ်",
+    "points": [
+     "Shanghai မြို့၏ စီမံကိန်းသစ်သည် parameter 10 trillion ပါ AI မော်ဒယ်များနှင့် world model များဆိုင်ရာ လုပ်ငန်းများကို ထောက်ပံ့သည်။",
+     "မြို့တော်သည် 2028 ခုနှစ်တွင် စက်ရုပ် 20,000 ကို လက်တွေ့အသုံးပြုနိုင်ရန် ရည်မှန်းထားသည်။",
+     "ထို့ပြင် ထိုအချိန်တွင် ယွမ် 850 billion ကျော် တန်ဖိုးရှိသော AI လုပ်ငန်းကဏ္ဍ ဖြစ်ထွန်းလာရန်လည်း ရည်မှန်းထားသည်။",
+     "အစီရင်ခံစာတွင် ဧရာမမော်ဒယ်ကြီးအတွက် ဘတ်ဂျက် သို့မဟုတ် ရက်စွဲကို ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
    "id": "curated:magi-2-timed-on-real-home-graphics-cards",
    "kind": "post",
    "date": "2026-12-29",
@@ -2846,6 +2889,43 @@
      "၎င်းကို ChatGPT Plus, Pro နှင့် Business တို့ဖြင့် desktop နှင့် iPhone ပေါ်တွင် အသုံးပြုနိုင်သည်။",
      "Android နှင့် Apple Watch app များအတွက် အစမ်းကြည့်ရှုမှု မရှိပါ။",
      "Developer များသည် ၎င်းတို့၏ app ကို ထည့်သွင်း (install) ရန် Xcode ပါသော Mac တစ်လုံး လိုအပ်နေဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:hypa",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Hypa",
+   "org": "Tencent Hunyuan",
+   "src": "explainx.ai and Sulat news, on Tencent Hunyuan's posts",
+   "area": "vlm",
+   "what": "A set of five simple tools that lets coding agents like Claude Code and Codex control a robot. Tencent also trained its own Hy4 model for this, and its average success on two simulated tests rose from 34% to about 65%. Top closed models still score higher. There is no real-robot result yet, and all the numbers are Tencent's own.",
+   "points": [
+    "Tencent's Hypa is a set of five simple tools that lets coding agents control a robot.",
+    "It works with agents like Claude Code and Codex.",
+    "Tencent's own Hy4 model, trained for this, rose from 34% to about 65% average success in simulation.",
+    "Top closed models still score higher, and Tencent's own numbers include no real-robot result yet."
+   ],
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/400864fba36052.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Hypa",
+    "points": [
+     "Tencent ၏ Hypa သည် coding agent များက စက်ရုပ်ကို ထိန်းချုပ်နိုင်စေသော ရိုးရှင်းသည့် tool ငါးခုပါ အစုအဖွဲ့ ဖြစ်သည်။",
+     "၎င်းသည် Claude Code နှင့် Codex ကဲ့သို့သော agent များနှင့် တွဲဖက်အလုပ်လုပ်နိုင်သည်။",
+     "ဤလုပ်ငန်းအတွက် လေ့ကျင့်ထားသော Tencent ၏ ကိုယ်ပိုင် Hy4 မော်ဒယ်သည် simulation တွင် ပျမ်းမျှ အောင်မြင်မှုနှုန်း 34% မှ 65% ခန့်အထိ မြင့်တက်လာခဲ့သည်။",
+     "ထိပ်တန်း closed မော်ဒယ်များက ရမှတ် ပိုမြင့်နေဆဲဖြစ်ပြီး Tencent ၏ ကိုယ်ပိုင်ကိန်းဂဏန်းများတွင် စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်ရလဒ် မပါဝင်သေးပါ။"
     ],
     "by": "claude-sonnet-5-6"
    },
@@ -4005,6 +4085,41 @@
     "types_checked": true,
     "my_tries": 1,
     "image_checked": "2026-12-29",
+    "art_ok": "2026-12-29"
+   }
+  },
+  {
+   "id": "curated:outside-checks-of-openai-s-full-bsd-proof-are-under-way",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Outside checks of OpenAI's full BSD proof are under way",
+   "org": "MIT (Andrew Sutherland)",
+   "src": "Andrew Sutherland's page at MIT",
+   "area": "research",
+   "what": "An MIT mathematician is running independent computer checks on OpenAI's claimed proof of the full Birch and Swinnerton-Dyer conjecture. At the last update we could read, 70 of 88 checks had passed and the rest were still running. The checks show that the computer proof holds together, not that its statements match what the papers claim.",
+   "points": [
+    "An MIT mathematician is running independent computer checks on a proof claimed by OpenAI.",
+    "The claimed proof covers the full Birch and Swinnerton-Dyer conjecture.",
+    "At the last update available, 70 of 88 checks had passed and the rest were still running.",
+    "The checks test whether the computer proof holds together, not whether its statements match the papers' claims."
+   ],
+   "seen": "2026-12-29",
+   "by": "curated",
+   "art": "art/library/e3ff469ca77de4.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "OpenAI ၏ BSD သက်သေပြချက်အပြည့်အစုံကို ပြင်ပမှ စစ်ဆေးနေ",
+    "points": [
+     "MIT မှ သင်္ချာပညာရှင်တစ်ဦးသည် OpenAI က ရရှိထားသည်ဟု ဆိုသော သက်သေပြချက်ကို ကွန်ပျူတာဖြင့် သီးခြားလွတ်လပ်စွာ စစ်ဆေးနေသည်။",
+     "ယင်းသက်သေပြချက်သည် Birch and Swinnerton-Dyer conjecture တစ်ခုလုံးကို အကျုံးဝင်သည်ဟု ဆိုထားသည်။",
+     "နောက်ဆုံးရရှိသော အချက်အလက်အရ စစ်ဆေးချက် 88 ခုအနက် 70 ခု အောင်မြင်ပြီး ကျန်များကို စစ်ဆေးနေဆဲ ဖြစ်သည်။",
+     "ယင်းစစ်ဆေးချက်များသည် ကွန်ပျူတာသက်သေပြချက် ယုတ္တိကျကျ ခိုင်မာမှု ရှိမရှိကို စမ်းသပ်ခြင်းဖြစ်ပြီး ၎င်း၏ ဖော်ပြချက်များသည် စာတမ်းများပါ အဆိုများနှင့် ကိုက်ညီမှု ရှိမရှိကို စစ်ဆေးခြင်း မဟုတ်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
     "art_ok": "2026-12-29"
    }
   },
@@ -17709,255 +17824,6 @@
    },
    "extra": {
     "image_checked": "2026-12-24",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.39492",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "FastWhirl",
-   "url": "http://arxiv.org/abs/2612.39492v1",
-   "org": "Jiaju Yin et al.",
-   "src": "arXiv",
-   "area": "research",
-   "what": "A training pipeline that teaches robot hands to turn objects in their grip, using a learned model of how finger commands move the object.",
-   "body": "FastWhirl trains policies for in-hand manipulation, such as flipping a pencil to use its eraser. It uses a differentiable world model of the hand and object to trace how finger commands affect motion over several steps.\n\nTo keep training stable, it recomputes finger positions relative to the object's surface and clips gradients at each step. It trains with two world models and gives more weight to the lower predicted return.\n\nOn one RTX 5090, it reaches 90% goal success in simulation after 28.7 minutes for one object and 3.09 hours for multiple objects. The policy also works on a physical hand without further training. It is for robotics teams.",
-   "why": "Shorter training on a single GPU makes it easier for robotics teams to try new hand skills and objects.",
-   "points": [
-    "FastWhirl trains robot hands to reorient objects using a differentiable world model.",
-    "It hits 90% simulated success after 28.7 minutes of single-object training.",
-    "Multi-object training takes 3.09 hours on one RTX 5090.",
-    "It is for robotics teams, and its policy transfers to a physical hand."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/f1074e69463317.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "FastWhirl",
-    "points": [
-     "FastWhirl သည် differentiable world model ကို အသုံးပြု၍ ရိုဘော့လက်များအား အရာဝတ္ထုများကို လှည့်ပြောင်းနေရာချတတ်ရန် လေ့ကျင့်ပေးသည်။",
-     "အရာဝတ္ထုတစ်ခုတည်းဖြင့် 28.7 မိနစ် လေ့ကျင့်ပြီးနောက် simulation အောင်မြင်နှုန်း 90% သို့ ရောက်ရှိသည်။",
-     "အရာဝတ္ထုမျိုးစုံ လေ့ကျင့်မှုသည် RTX 5090 တစ်လုံးတွင် 3.09 နာရီ ကြာသည်။",
-     "၎င်းသည် ရိုဘော့နည်းပညာအဖွဲ့များအတွက် ဖြစ်ပြီး ၎င်း၏ policy ကို တကယ့်ရိုဘော့လက်သို့ လွှဲပြောင်းအသုံးပြုနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   }
-  },
-  {
-   "id": "arxiv:2612.40013",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "Virtual Hand",
-   "url": "http://arxiv.org/abs/2612.40013v1",
-   "org": "Kai Pei et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A test-time method that helps simulation-trained robot policies insert parts held at odd angles, using a digital twin to show the policy a familiar grasp.",
-   "body": "Policies trained in simulation struggle with precise insertion because real images look different and parts can sit at an angle in the gripper. Rotating the gripper to compensate puts it in a pose the policy has not seen.\n\nVirtual Hand rotates the real gripper but shows the policy a digital twin with the normal grasp. It then maps the actions back to the real arm, with no new data or retraining.\n\nIn simulation, it succeeds in 99% of episodes at a 45° tilt. On two real tasks with 2.5 mm radial clearance, it succeeds in 90.8% of 120 episodes. It is for precision assembly teams.",
-   "why": "It handles unfamiliar grasps by changing what the policy sees, which avoids new data collection and retraining.",
-   "points": [
-    "A digital twin shows the policy a normal grasp while the real gripper rotates.",
-    "It succeeds in 99% of simulated episodes at a 45° in-hand tilt.",
-    "It succeeds in 90.8% of 120 real episodes with 2.5 mm radial clearance.",
-    "It is for teams moving insertion policies from simulation to real robots."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/84b9ab2b95baad.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Virtual Hand",
-    "points": [
-     "တကယ့် gripper လည်နေစဉ် digital twin က policy ကို ပုံမှန်ဆုပ်ကိုင်ထားပုံအတိုင်း ပြသပေးသည်။",
-     "လက်ထဲတွင် 45° စောင်းနေသည့် အခြေအနေ၌ simulation စမ်းသပ်မှုများ၏ 99% တွင် အောင်မြင်သည်။",
-     "2.5 mm radial clearance (အချင်းဝက်အလိုက် ကွာဟချက်) ဖြင့် လက်တွေ့စမ်းသပ်မှု 120 ကြိမ်၏ 90.8% တွင် အောင်မြင်သည်။",
-     "ထည့်သွင်းတပ်ဆင်ခြင်းဆိုင်ရာ policy များကို simulation မှ တကယ့် robot များသို့ ပြောင်းရွှေ့နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "arxiv:2612.39999",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "BudgetMix",
-   "url": "http://arxiv.org/abs/2612.39999v1",
-   "org": "Xinyuan Liu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method for choosing which robot demonstrations to collect next, so one policy reaches its success targets on every task at the lowest collection cost.",
-   "body": "Robot policies are often improved in rounds of collecting data, updating and testing. Each round has a limited budget, and demonstrations vary in cost and learning value. Collecting evenly from every source can be inefficient.\n\nBudgetMix uses a surrogate model to predict how different demonstration mixes will affect success on each task. It combines those predictions with the cost of each source and adjusts the mix each round.\n\nSources can differ by task, demonstrator skill, or simulated versus real collection. The method is for teams planning robot data collection.",
-   "why": "Robot data is costly to collect, so a planned mix could help teams reach their targets for less.",
-   "points": [
-    "BudgetMix picks a mix of demonstrations for each collection round.",
-    "A surrogate model predicts how each mix affects success across tasks.",
-    "It accounts for different costs across tasks, demonstrators, simulation and real collection.",
-    "It is for teams with limited robot data budgets."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/bce7947189a6e5.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "BudgetMix",
-    "points": [
-     "BudgetMix သည် ဒေတာစုဆောင်းမှု အကျော့တိုင်းအတွက် သရုပ်ပြနမူနာ (demonstration) အရောအစပ်ကို ရွေးချယ်ပေးသည်။",
-     "Surrogate model (အစားထိုးခန့်မှန်း model) တစ်ခုက အရောအစပ်တစ်ခုချင်းစီသည် လုပ်ငန်းအသီးသီးတွင် အောင်မြင်မှုအပေါ် မည်သို့သက်ရောက်မည်ကို ခန့်မှန်းသည်။",
-     "လုပ်ငန်းများ၊ သရုပ်ပြသူများ၊ simulation နှင့် လက်တွေ့ဒေတာစုဆောင်းမှုတို့အကြား ကွဲပြားသော ကုန်ကျစရိတ်များကို ထည့်သွင်းတွက်ချက်သည်။",
-     "Robot ဒေတာအတွက် ဘတ်ဂျက်အကန့်အသတ်ရှိသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "arxiv:2612.39819",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "SSPARC",
-   "url": "http://arxiv.org/abs/2612.39819v1",
-   "org": "Jinyi Sun et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A humanoid robot controller that turns streaming text instructions into whole-body motion, including separate actions for different body parts at the same time.",
-   "body": "SSPARC lets a humanoid robot take new text instructions while it is moving and coordinate independent actions across body parts. The authors say existing systems struggle to do both directly in robot space, and often lack recovery from falls.\n\nIts generator works in the humanoid's own motion space. It uses a part-aware causal autoencoder and a rectified-flow denoiser, with fine-tuning to smooth jumps between motion segments.\n\nThe framework also aims to close the gap between generated motion and physical control. It is for people building language-controlled humanoids.",
-   "why": "Streaming, overlapping commands are closer to how people would direct a robot than one isolated prompt at a time.",
-   "points": [
-    "SSPARC turns online text timelines into whole-body humanoid motion.",
-    "Different body parts can follow separate instructions at the same time.",
-    "The generator works directly in robot motion space, with fine-tuning for smoothness.",
-    "It is for teams building language-controlled humanoid robots."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/c5344df7fe41b2.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "SSPARC",
-    "points": [
-     "SSPARC သည် အွန်လိုင်းမှ ဝင်လာသော အချိန်လိုက် စာသားညွှန်ကြားချက်များကို humanoid ၏ ခန္ဓာကိုယ်တစ်ခုလုံး ရွေ့လျားမှုအဖြစ် ပြောင်းပေးသည်။",
-     "ခန္ဓာကိုယ်အစိတ်အပိုင်း အသီးသီးသည် သီးခြားညွှန်ကြားချက်များကို တစ်ချိန်တည်းတွင် လိုက်နာနိုင်သည်။",
-     "Generator သည် robot ၏ ရွေ့လျားမှု space ထဲတွင် တိုက်ရိုက်အလုပ်လုပ်ပြီး ချောမွေ့စေရန် fine-tuning လုပ်ထားသည်။",
-     "ဘာသာစကားဖြင့် ထိန်းချုပ်နိုင်သော humanoid robot များ တည်ဆောက်နေသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   }
-  },
-  {
-   "id": "hf:tencent/Hy4.1-flash",
-   "kind": "model",
-   "date": "2026-12-22",
-   "title": "Hy4.1 flash",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "org": "tencent",
-   "src": "Hugging Face",
-   "area": "open",
-   "what": "A mixture-of-experts model from Tencent that takes text and images and writes text. It has 220B total parameters and a context window of up to 1M tokens.",
-   "body": "Tencent has released Hy4.1 flash, which it calls its most cost-effective Hy model to date. It has 220B total parameters, including 64B Engram parameters. The model card text gives 12B active parameters per token, while the listing says 9.6B.\n\nThe model takes text and images, writes text, and supports up to 1M tokens of context. A built-in 0.85B drafter, DFly2.1, supports speculative decoding on long contexts.\n\nThe card lists knowledge work, frontend development and computer use as key areas of improvement. It has sections on vLLM, SGLang, quantization and finetuning, for teams that run their own models.",
-   "why": "Builders get a long-context model with image input that activates only a small share of its parameters per token and ships with its own drafter.",
-   "points": [
-    "Tencent released Hy4.1 flash, with 220B total parameters, including 64B Engram parameters.",
-    "It reads text and images, writes text, and supports up to 1M tokens of context.",
-    "A built-in 0.85B drafter reuses the main model's KV cache for speculative decoding.",
-    "It is for teams working on knowledge work, frontend code and computer use."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "220B MoE, 9.6B active",
-   "license": "tencent-hy-license",
-   "score": 149.0,
-   "hot": true,
-   "fit": {
-    "params_b": 220.26,
-    "active_b": 9.61,
-    "param_source": "safetensors",
-    "weights_gb": {
-     "fp16": 410.26,
-     "q8": 217.95,
-     "q4": 115.39
-    },
-    "kv_per_token_bytes": 0,
-    "kv_window_bytes": 17694720,
-    "max_context": 1048576,
-    "native_gb": 410.3,
-    "exact": false,
-    "notes": [
-     "12 of 42 layers use linear attention or Mamba with a fixed-size state.",
-     "30 layers use a 512-token sliding window.",
-     "Compressed or shared KV cache: the KV figure is an upper bound.",
-     "Has n-gram embedding tables: the parameter count includes large lookup tables."
-    ],
-    "work_gb": 0.0
-   },
-   "pc": "no",
-   "pcnote": "About 116 GB even at 4-bit: needs a bigger GPU or several.",
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/e683cd4af6214b.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Hy4.1 flash",
-    "points": [
-     "Tencent က 64B Engram parameter အပါအဝင် စုစုပေါင်း parameter 220B ပါသော Hy4.1 flash ကို ထုတ်ပြန်လိုက်သည်။",
-     "၎င်းသည် စာသားနှင့် ပုံများကို ဖတ်နိုင်ပြီး စာသားရေးနိုင်ကာ context 1M token အထိ ပံ့ပိုးပေးသည်။",
-     "Model တွင် ပါဝင်ပြီးသား 0.85B drafter သည် speculative decoding အတွက် ပင်မ model ၏ KV cache ကို ပြန်လည်အသုံးပြုသည်။",
-     "၎င်းသည် အသိပညာဆိုင်ရာ အလုပ်၊ frontend code နှင့် computer use တို့ကို လုပ်ကိုင်နေသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "pipeline_tag": "image-text-to-text",
-    "tags": [
-     "transformers",
-     "safetensors",
-     "hy_v4_flash",
-     "text-generation",
-     "hunyuan",
-     "hy4.1-flash",
-     "moe",
-     "multimodal",
-     "instruct",
-     "image-text-to-text",
-     "conversational",
-     "license:other",
-     "endpoints_compatible",
-     "region:us"
-    ],
-    "downloads": 6,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
     "my_tries": 1
    }
   }
