@@ -1,23 +1,36 @@
 # Lumina AI News
 
-A self-updating AI news site that answers the question every local-model user asks first:
-**"Will it run on my machine?"**
+**A self-updating AI news site that answers the question every local-model user asks first: "Will it run on my machine?"**
 
-Every few hours a GitHub Action collects new models from Hugging Face, community-picked papers,
-arXiv and lab blogs. Claude sorts each story into a section and writes a headline summary, a short
-story and a "why it matters" line. For every open-weight model, a GPU-fit estimator reads the
-model's `config.json` and works out how much memory it needs at 16-bit, 8-bit and 4-bit, plus the
-KV cache for the chosen context length. The result is a static news site on GitHub Pages: a lead
-story, a hot-news ticker, a week-at-a-glance map, filterable story cards with generated cover art,
-model cards with memory bars, weekly and daily briefings, and a full story page for every item with
-a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple Silicon Macs from
-16 GB to 128 GB. Pick your own GPU or Mac under **My machine** and every verdict follows it.
+Every three hours a GitHub Action collects new models, papers and AI news. Claude writes a short story for each one, and a GPU-fit estimator reads each open model's architecture to work out whether it fits on your GPU or Mac.
 
 **Live site: https://1chimarugin.github.io/Lumina-AI-News/**
 
-![Front page](docs/assets/front-page.png)
+[![Lumina AI News front page](docs/assets/front-page.png)](https://1chimarugin.github.io/Lumina-AI-News/)
 
-![Runs locally: fit by GPU memory for every open model](docs/assets/runs-locally.png)
+<table>
+  <tr>
+    <td width="50%"><img src="docs/assets/runs-locally.png" alt="Runs locally: every open model with a fit verdict and type filters"><br><sub><b>Runs locally.</b> Every open model, filtered by type, with a fit verdict.</sub></td>
+    <td width="50%"><img src="docs/assets/story-fit-dark.png" alt="Will it run: memory needed at 4, 8 and 16-bit and a verdict for each GPU class, in dark mode"><br><sub><b>Will it run?</b> Memory at each precision and a verdict for every GPU class and Mac (dark mode).</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/briefing.png" alt="A daily briefing: short story blocks with small bar charts"><br><sub><b>Briefings.</b> One main point, short story blocks and small charts built only from figures in the stories.</sub></td>
+    <td width="50%"><img src="docs/assets/hot-news.png" alt="Hot news: the biggest story in each area this week"><br><sub><b>Hot news.</b> The biggest story in each area this week, then the rest by day.</sub></td>
+  </tr>
+</table>
+
+<p align="center"><img src="docs/assets/phone.png" width="300" alt="The front page on a phone"></p>
+
+## What's on the site
+
+- **Front page:** a lead story, a hot-news ticker, a week-at-a-glance map of stories by area and day, filterable story cards and the latest briefing.
+- **Hot news:** the biggest story in each area over the past week, ranked by how often the briefings cite it, then every other hot story by day.
+- **Briefings:** a daily and a weekly summary of everything. Each opens with one main point, then three to six short story blocks (five to eight for the weekly) with a link to each story, a short trend line and a part for the site's focus area. A block can carry a small chart (compare, stat, steps or timeline), kept only when every number in it appears in the story text. Each briefing ends with its sources and a Read more link to every story.
+- **Sections:** Runs locally, Models, Vision & robotics, Research, Agents, Media and Industry, plus a full page for every story with key facts, a "why it matters" line, the fit check and a link to the source.
+- **Pick your machine:** choose your GPU or Mac, RAM and context length under **My machine**, and every verdict on the site follows it.
+- **Light and dark mode**, and an **English / Burmese** switch.
+- **Sharing:** every story and briefing has a share button for Facebook, Messenger, X, LinkedIn, Telegram, WhatsApp, Viber and TikTok, and its own share page with a link preview (see [Sharing](#sharing)).
+- **Built by:** every story and briefing ends with a card that links to the author's GitHub.
 
 ## What makes it different
 
@@ -54,10 +67,12 @@ a **"Will it run?"** check covering consumer GPUs from 8 GB to 32 GB and Apple S
 - **Pick your own GPU, context and RAM in the browser.** The page re-runs the same estimate in
   JavaScript. A test runs that JavaScript in Node and checks it agrees with the Python version on
   every GPU in the catalog.
-- **Reads like a news site.** Front page, sections (Runs locally, Models, Vision & robotics,
-  Research, Agents, Media, Industry, Briefings) and a story page for every item, with key facts,
-  the fit table and a link to the source. Links are plain URLs (`#/s/<id>`), so the back button
+- **Reads like a news site.** Front page, Hot news, Briefings, sections and a story page for
+  every item. Links are plain URLs (`#/s/<id>`, `#/b/<type>-<date>`, `#/hot`), so the back button
   and sharing work.
+- **Briefings that check their own charts.** Claude writes each briefing as structured output;
+  `radar/briefshape.py` drops any chart whose numbers don't appear in the story text, and caps
+  the number of blocks and charts.
 - **No required dependencies.** The pipeline runs on the Python standard library. The Anthropic
   SDK is optional; without an API key the feed still updates, with rule-based summaries.
 - **Runs offline.** `--fixtures` replays saved Hub responses, so the whole pipeline can be tried and
@@ -71,7 +86,7 @@ flowchart LR
     A[Hugging Face<br/>trending models] --> C
     B[HF daily papers<br/>arXiv · lab RSS] --> C
     C[Collect + dedupe] --> D[GPU-fit estimate<br/>config.json → VRAM]
-    D --> E[Claude: area +<br/>2-line summary]
+    D --> E[Claude: area, story,<br/>Burmese, briefings]
     E --> F[Merge, prune,<br/>daily / weekly digest]
   end
   F --> G[(docs/news.json)]
@@ -86,11 +101,13 @@ flowchart LR
 | `radar/llm/` | Claude summarizer (structured JSON output) and the rule-based fallback. |
 | `radar/pipeline.py` | One run: collect → fit → summarize new items only → merge → digests → write. |
 | `docs/` | The news site (one static HTML file) and the JSON it reads. |
-| `tests/` | 91 tests; fixtures are real configs copied from the Hub. |
+| `radar/briefshape.py` | Checks each briefing: story blocks, small charts, and that every number in a chart appears in its story. |
+| `radar/share.py` | Share pages and link previews for every story and briefing. |
+| `tests/` | 110 tests; fixtures are real configs copied from the Hub. |
 
 ### Burmese
 
-Readers can switch the site between English and Burmese with the button in the top bar. New stories get a Burmese headline and "In short" bullets from Claude Sonnet 5.6 as the collector runs (`[burmese]` in `config.toml`); the Burmese font is Noto Sans Myanmar. A story with no Burmese yet, or one whose translation failed twice, shows in English.
+Readers can switch the site between English and Burmese with the button in the top bar. New stories get a Burmese headline and "In short" bullets, and briefings get a full Burmese version, from Claude Sonnet 5.6 as the collector runs (`[burmese]` in `config.toml`). All Burmese is written in one formal register (`style = "formal"`). Headlines use Noto Serif Myanmar and body text Noto Sans Myanmar, with their own line height and a dark mode tuned for the script. A story with no Burmese yet, or one whose translation failed twice, shows in English.
 
 ### Stories from the Claude news hub
 
@@ -192,10 +209,6 @@ writes a briefing for each of those days.
    models). Without it the Action uses rule-based summaries.
 4. The **Collect news** workflow runs every 3 hours (GitHub sometimes starts a scheduled run late or skips one), or start it by hand from the Actions tab.
 
-## License
-
-MIT
-
 ## Sharing
 
 Every story has its own share page at `s/<slug>/` (and `s/<slug>/my/` in Burmese), and every briefing
@@ -205,3 +218,7 @@ picture. The page holds the story itself, so a shared link keeps working after t
 site; while the story is still on the site, the page forwards readers to it. TikTok takes no links
 from websites, so its button draws a 1080x1920 picture of the story in the browser, to share from the
 phone's share menu or save for a photo post.
+
+## License
+
+MIT
