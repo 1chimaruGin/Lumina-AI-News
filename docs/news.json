@@ -2425,6 +2425,91 @@
  ],
  "items": [
   {
+   "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "SpaceX reportedly trained Grok on Claude's answers",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+   "urls": [
+    {
+     "name": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+    }
+   ],
+   "org": "SpaceX (xAI) and Anthropic",
+   "src": "Reuters via Yahoo Finance, The Next Web and The Decoder, on a New York Times report",
+   "area": "frontier",
+   "what": "The New York Times reports that SpaceX engineers secretly used Anthropic's Claude to help train Grok for more than a year, which Anthropic's terms forbid. After Anthropic complained, SpaceX shut down the projects, and the Grok training team lost its access. Anthropic declined to comment, and SpaceX did not respond.",
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-spacex-reportedly-trained-grok-on-claude-s-answers-7e99c539/"
+  },
+  {
+   "id": "curated:cinelong",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "CineLong",
+   "url": "https://huggingface.co/onevfall/CineLong",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/onevfall/CineLong"
+    },
+    {
+     "name": "CineLong project page",
+     "url": "https://cinelong.github.io/project"
+    }
+   ],
+   "org": "The Chinese University of Hong Kong, The University of Hong Kong and Peking University",
+   "src": "Hugging Face model card and the CineLong project page",
+   "area": "media",
+   "what": "An open add-on for MiniMax-H3 that makes videos of several minutes with many shots and sound. It remembers characters, voices and places from earlier shots, so they stay the same later. The makers say it beats the methods they compared at keeping people and backgrounds the same, in their own test.",
+   "size": "1.2 GB add-on, plus MiniMax-H3",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "About 18 GB at 4-bit for the 33B base model, before its text part. The makers give no memory figure on the model page.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-cinelong-59424ffa/"
+  },
+  {
+   "id": "curated:new-york-s-ai-safety-law-starts-january-1",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "New York's AI safety law starts January 1",
+   "url": "https://rshc-law.com/news/news-detail/2026/12/29/new-york-tightens-ai-oversight-with-new-frontier-model-and-child-safety-requirements",
+   "org": "State of New York",
+   "src": "RSHC Law",
+   "area": "other",
+   "what": "The RAISE Act covers the largest AI developers, with more than $500 million in revenue. They must publish safety plans and report serious safety incidents within 72 hours, or 24 hours if people are in immediate danger. Fines go up to $1 million the first time and $3 million after that.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-new-york-s-ai-safety-law-starts-january-1-548df2bf/"
+  },
+  {
+   "id": "curated:tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "TSMC reportedly plans to spend a record $80 billion in 2027",
+   "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
+   "org": "TSMC",
+   "src": "Fortune, on a Commercial Times report",
+   "area": "other",
+   "what": "Taiwan's Commercial Times reports that the chip maker will spend $80 billion on new factories in the US and Taiwan, a bit more than analysts expected. TSMC has given no 2027 figure itself. Its next earnings call is on January 14.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027-fc187420/"
+  },
+  {
    "id": "curated:spar-4b",
    "kind": "post",
    "date": "2026-12-31",
