@@ -704,6 +704,23 @@ a.bb-h:hover{text-decoration:underline}
 :root[data-theme=dark] .bshape.my .bpoint{font-weight:500;color:#ecebe7}
 :root[data-theme=dark] .bshape.my .bb-t p,:root[data-theme=dark] .bshape.my .bpart p{color:#c4c1ba}
 :root[data-theme=dark] .bshape.my .bb-h{font-weight:600;color:#f1f0ec}
+
+/* GitHub link and "Built by" card */
+.ibtn.gh svg{width:18px;height:18px}
+.byme{display:grid;grid-template-columns:auto 1fr auto;gap:14px 16px;align-items:center;margin:28px 0 8px;padding:16px 18px;border:1px solid var(--glass-line,var(--rule));border-radius:22px;background:var(--glass,var(--card));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);max-width:900px}
+.by-av img{display:block;width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 1px var(--rule)}
+.by-t{min-width:0}
+.by-k{display:block;font:600 12.5px/1.3 var(--sans);color:var(--mute)}
+.by-n{font:700 17px/1.35 var(--sans);color:var(--ink);text-decoration:none}
+.by-n:hover{text-decoration:underline}
+.by-t p{margin:3px 0 0;font-size:14px;line-height:1.55;color:var(--ink2)}
+.by-b{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.ghbtn{display:inline-flex;align-items:center;gap:8px;height:var(--h,40px);padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 14px var(--sans);text-decoration:none;white-space:nowrap}
+.ghbtn:hover{opacity:.9}
+.ghbtn.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+.ghbtn [lang=my],.byme p [lang=my]{font-family:var(--my-sans);line-height:1.7}
+footer .byme{margin:0 0 24px;max-width:none}
+@media(max-width:640px){.byme{grid-template-columns:auto 1fr}.by-b{grid-column:1/-1;justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -712,6 +729,7 @@ a.bb-h:hover{text-decoration:underline}
   <a class="logo" href="#/" aria-label="Lumina AI News, front page"><img src="assets/brand/logo-64.png" srcset="assets/brand/logo-64.png 1x, assets/brand/logo-96.png 1.5x, assets/brand/logo-192.png 3x" width="32" height="32" alt=""><span>Lumina <em>AI News</em></span></a>
   <nav class="nav" id="nav" aria-label="Sections"></nav>
   <div class="acts">
+    <a class="ibtn gh" href="https://github.com/1chimaruGin" target="_blank" rel="noopener" aria-label="1chimaruGin on GitHub" title="1chimaruGin on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span class="lbl">1chimaruGin</span></a>
     <button class="ibtn" id="hwbtn" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><span class="lbl" id="hwlbl">My machine</span></button>
     <button class="ibtn lang" id="langbtn" type="button" aria-pressed="false" aria-label="Show Burmese"><span lang="my">မြန်မာ</span></button>
     <button class="ibtn" id="theme" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -746,7 +764,7 @@ a.bb-h:hover{text-decoration:underline}
   <button class="alt" value="close" data-u>Close</button>
 </form></dialog>
 
-<footer><div class="wrap cols">
+<footer><div class="wrap"><div id="fbyme"></div></div><div class="wrap cols">
   <div><h4 data-u>About Lumina AI News</h4><p>This page updates itself. Every three hours a GitHub Action collects new models from Hugging Face, community-picked papers, arXiv, lab blogs and AI news sites. Summaries are <span id="gen">written from each source</span>. Last update: <span id="upd">recently</span>.</p><p><a href="https://github.com/1chimaruGin/Lumina-AI-News" rel="noopener" data-u>Source code on GitHub</a></p></div>
   <div><h4 data-u>How the GPU check works</h4><p>Memory needed = model weights at 16, 8.5 or 4.5 bits per weight, plus the KV cache for the chosen context, plus about 1 GB for the runtime. <b>Runs</b> means it fits fully in GPU memory. <b>Tight</b> means some layers go to system RAM, so it is slower. <b>No</b> means too big even at 4-bit. Macs give the GPU about two thirds to three quarters of their memory. These are estimates.</p></div>
 </div></footer>
@@ -1275,7 +1293,7 @@ function briefPage(key){
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">${UH("Front page")}</a><span aria-hidden="true">/</span><a href="#/briefings">${UH("Briefings")}</a></nav>
 <article class="bfull ${d.type==="weekly"?"weekly":""}"><span class="kicker">${UH(d.type==="weekly"?"Weekly briefing":"Daily briefing")}</span><h1 class="hed">${EH(kind)}: ${EH(periodText(d))}</h1>
 ${briefBody(d,".","full")}${shareBar({url:briefShareUrl(d),title:kind+": "+periodText(d),kind:"brief",id:bkey(d)})}
-<section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>`;
+<section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>${builtBy(false)}`;
 }
 /* Hot news: the stories flagged hot in the past week, the biggest one from each area first, then the rest by day.
    Briefings are the written summary of everything; this page is the short list of the biggest single stories. */
@@ -1294,6 +1312,12 @@ function hotPage(){
   const dayName=d=>d===D.today?U("Today"):d===yd?U("Yesterday"):longDate(d);
   return head+`<div class="sec" style="margin-top:8px"><div><h2>${UH("Biggest in each area")}</h2></div></div><div class="grid">${top.map(card).join("")}</div>`+
    (rest.length?`<div class="sec"><div><h2>${UH("More hot stories")}</h2></div></div>`+days.map(d=>`<h3 class="dayhd">${EH(dayName(d))}</h3><div class="grid">${rest.filter(i=>i.date===d).map(card).join("")}</div>`).join(""):"");
+}
+/* "Built by" card: brings readers to the owner's GitHub. Words here are about the site only. */
+const GH_URL="https://github.com/1chimaruGin",GH_REPO="https://github.com/1chimaruGin/Lumina-AI-News",GH_AV="https://avatars.githubusercontent.com/u/35499653?v=4&s=96";
+const ghMark=(sz=16)=>`<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>`;
+function builtBy(star){
+  return `<aside class="byme" aria-label="${esc(U("Built by"))} 1chimaruGin"><a class="by-av" href="${GH_URL}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${GH_AV}" width="52" height="52" alt="" loading="lazy" referrerpolicy="no-referrer"></a><div class="by-t"><span class="by-k">${UH("Built by")}</span><a class="by-n" href="${GH_URL}" target="_blank" rel="noopener">1chimaruGin</a><p>${UH("Lumina AI News is an open-source project. See the code and more projects on GitHub.")}</p></div><div class="by-b"><a class="ghbtn" href="${GH_URL}" target="_blank" rel="noopener">${ghMark(16)}${UH("Follow on GitHub")}</a>${star?`<a class="ghbtn ghost" href="${GH_REPO}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>${UH("Star the repo")}</a>`:""}</div></aside>`;
 }
 function briefings(){
   const ds=[...D.digests].sort((a,b)=>b.date.localeCompare(a.date)||(a.type==="weekly"?-1:1));
@@ -1339,6 +1363,7 @@ ${fitSection(i)}
 <aside class="facts"><h3>${UH("Key facts")}</h3><dl>${specs.map(([k,v])=>`<div><dt>${UH(k)}</dt><dd>${EH(v)}</dd></div>`).join("")}</dl>${url?`<a class="btn" href="${esc(url)}" rel="noopener" target="_blank">${UH("Read the source")} <span aria-hidden="true">→</span></a>`:""}</aside>
 </div>
 <section class="talk" id="talk" data-id="${esc(i.id)}" hidden aria-labelledby="talkh"></section>
+${builtBy(false)}
 ${related.length?`<div class="sec"><div><h2>More in ${esc(AREAS[i.area]||"this section")}</h2></div></div><div class="grid">${related.map(card).join("")}</div>`:""}
 </div>`;
 }
@@ -1370,6 +1395,7 @@ function route(){
   v.querySelectorAll(".metro .st").forEach(g=>{g.addEventListener("click",()=>pickStop(g));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pickStop(g)}})});
   v.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>{F.type=b.dataset.type||null;const y=scrollY;route();scrollTo(0,y)}));
   v.querySelectorAll("[data-ctl]").forEach(b=>b.addEventListener("click",()=>{setHW(b.dataset.ctl,Number(b.dataset.v));const y=scrollY;route();scrollTo(0,y)}));
+  const fb=$("fbyme");if(fb)fb.innerHTML=builtBy(true);
   navFix(cur);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>navFix(cur));
 }
 /* The open tab is in view; when the row has to scroll, it starts at that tab so no tab is cut in half on the left. */

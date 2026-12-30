@@ -120,12 +120,41 @@ h2{font-size:18px;margin:24px 0 4px}
 html[lang=my] body{font-family:"Noto Sans","Noto Sans Myanmar","Myanmar Text",sans-serif;line-height:1.85}
 html[lang=my] h1,html[lang=my] h2{font-family:"Noto Serif","Noto Serif Myanmar","Noto Sans Myanmar",serif;line-height:1.55;letter-spacing:0}
 html[lang=my] h1{font-size:clamp(21px,5.2vw,30px)}
-html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}"""
+html[lang=my] .box b{letter-spacing:0;text-transform:none;font-size:13.5px}
+.byme{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin:28px 0 0;padding:14px 16px;border:1px solid var(--rule);border-radius:20px;background:var(--card)}
+.byme img{width:48px;height:48px;border-radius:50%}.byme div{flex:1;min-width:180px}.byme .k{display:block;font-size:12.5px;color:var(--mute)}
+.byme .n{font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}.byme p{margin:2px 0 0;font-size:14px}"""
 MY_FONTS = (
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600'
     "&family=Noto+Serif+Myanmar:wght@600;700&family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@600;700"
     '&display=swap">'
 )
+
+
+GH_URL = "https://github.com/1chimaruGin"
+GH_AV = "https://avatars.githubusercontent.com/u/35499653?v=4&s=96"
+BYME_TEXT = {
+    "en": (
+        "Built by",
+        "Lumina AI News is an open-source project. See the code and more projects on GitHub.",
+        "Follow on GitHub",
+    ),
+    "my": (
+        "ဖန်တီးသူ",
+        "Lumina AI News သည် open-source project တစ်ခု ဖြစ်သည်။ Code နှင့် အခြား project များကို GitHub တွင် ကြည့်ရှုနိုင်သည်။",
+        "GitHub တွင် Follow လုပ်ရန်",
+    ),
+}
+
+
+def byme(lang: str = "en") -> str:
+    """The "Built by" card with a link to the owner's GitHub, at the end of every share page."""
+    k, t, b = BYME_TEXT.get(lang, BYME_TEXT["en"])
+    return (
+        f'<aside class="byme"><img src="{GH_AV}" width="48" height="48" alt="" loading="lazy" referrerpolicy="no-referrer">'
+        f'<div><span class="k">{_esc(k)}</span><a class="n" href="{GH_URL}" rel="noopener">1chimaruGin</a><p>{_esc(t)}</p></div>'
+        f'<a class="btn gh" href="{GH_URL}" rel="noopener">{_esc(b)}</a></aside>'
+    )
 
 
 def _page(*, lang: str, title: str, desc: str, url: str, image: str, body: str, forward: str, item_id: str) -> str:
@@ -158,6 +187,7 @@ def _page(*, lang: str, title: str, desc: str, url: str, image: str, body: str, 
 <body>
 <main>
 {body}
+{byme(lang)}
 </main>
 <script>
 (function(){{var d={data};
@@ -345,6 +375,8 @@ def restyle_old(docs: Path) -> int:
             f'<div class="top"><a href="{SITE_URL}">Lumina AI News</a>',
             f'<div class="top"><a href="{SITE_URL}"><img src="{SITE_URL}assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a>',
         )
+        if 'class="byme"' not in new and "</main>" in new:
+            new = new.replace("</main>", byme("my" if '<html lang="my"' in new else "en") + "\n</main>", 1)
         if new != html:
             page.write_text(new, encoding="utf-8")
             n += 1

@@ -44,3 +44,11 @@ def test_build_keeps_pages_of_stories_that_left(tmp_path):
     share.build(tmp_path, {"items": [], "digests": []}, today="2026-12-30")
     assert page.is_file()
     json.loads((tmp_path.parent / "data" / "share_images.json").read_text())
+
+
+def test_share_pages_link_owner_github():
+    from radar import share
+
+    html = share.byme("my")
+    assert share.GH_URL in html and "ဖန်တီးသူ" in html
+    assert 'class="byme"' in share.byme("en")
