@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:32+09:00",
+ "updated": "2026-12-30T16:19+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -2413,8 +2413,8 @@
    "pcnote": "The maker lists RTX 50-series cards with 16 GB, on Windows or Linux, but gives no system RAM figure.",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/c728afa92152a8.webp",
-   "art_by": "reuse",
+   "art": "art/c5dbc06aae2c68.webp",
+   "art_by": "flux",
    "my": {
     "title": "Joi C1-Avatar Turbo ၏ open weights",
     "points": [
@@ -2458,8 +2458,8 @@
    "pcnote": "The full setup is about 140 GB of files, and the makers list no home graphics card for it.",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/185b309cafe5b7.webp",
-   "art_by": "reuse",
+   "art": "art/38e1551017acb8.webp",
+   "art_by": "flux",
    "my": {
     "title": "YiMu v1",
     "points": [
@@ -2501,8 +2501,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/3c541ac06a2e19.webp",
-   "art_by": "reuse",
+   "art": "art/acdbe6b1331613.webp",
+   "art_by": "flux",
    "my": {
     "title": "Snapdragon ဖုန်းများပေါ်ရှိ MiniMax H3",
     "points": [
@@ -2550,8 +2550,8 @@
    "pcnote": "The pi-0.5 version is a file of about 7.6 GB, so it should fit in your 16 GB.",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/84b9ab2b95baad.webp",
-   "art_by": "reuse",
+   "art": "art/9a30260df59c92.webp",
+   "art_by": "flux",
    "my": {
     "title": "SORI",
     "points": [
@@ -2870,8 +2870,8 @@
    "pc": "cloud",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/f1074e69463317.webp",
-   "art_by": "reuse",
+   "art": "art/09a02d6036b674.webp",
+   "art_by": "flux",
    "my": {
     "title": "SeedWorld 1.0 Preview",
     "points": [
@@ -2993,8 +2993,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/447e9a5b445b94.webp",
-   "art_by": "reuse",
+   "art": "art/fba8650dfc7b2f.webp",
+   "art_by": "flux",
    "my": {
     "title": "UI-TARS agent tool များရှိ အားနည်းချက်ကို hacker များ အသုံးချနေ",
     "points": [
@@ -3042,8 +3042,8 @@
    "pcnote": "About 23 GB at 4-bit with the voice and vision parts, so some must sit in system RAM and live talk may lag.",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/01473fd74ac034.webp",
-   "art_by": "reuse",
+   "art": "art/33103b3febbf85.webp",
+   "art_by": "flux",
    "my": {
     "title": "MiniCPM-o 5.5 open weights",
     "points": [
@@ -3086,8 +3086,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/8adfb729cee7be.webp",
-   "art_by": "reuse",
+   "art": "art/b5d1409403f3db.webp",
+   "art_by": "flux",
    "my": {
     "title": "Claude ၏ လျှို့ဝှက် စက်ပစ္စည်းစစ်ဆေးမှုသည် ကိုယ်ပိုင်အသုံးပြုသူ 10% အောက်ထံ ရောက်ရှိခဲ့",
     "points": [
@@ -3124,8 +3124,8 @@
    "pc": "cloud",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/ea990be254267f.webp",
-   "art_by": "reuse",
+   "art": "art/c4634de2ca2300.webp",
+   "art_by": "flux",
    "my": {
     "title": "ဟက်ကာတစ်ဦးသည် Gemini 4 မော်ဒယ်နှစ်ခုမှ ကုဒ်များကို ကူးယူသွားခဲ့သည်",
     "points": [
@@ -3219,8 +3219,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/ae0370b1111156.webp",
-   "art_by": "reuse",
+   "art": "art/d1243200e50dc6.webp",
+   "art_by": "flux",
    "my": {
     "title": "NORA လူသားပုံစံ စက်ရုပ်",
     "points": [
@@ -3234,7 +3234,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/curated-nora-humanoid-robot-e2a37340/"
   },
@@ -3263,8 +3263,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/2136ed9354c035.webp",
-   "art_by": "reuse",
+   "art": "art/ac238c8dc7044f.webp",
+   "art_by": "flux",
    "my": {
     "title": "Robbyant က စက်ရုပ် AI အတွက် ယွမ် 6 billion ရန်ပုံငွေ ရရှိ",
     "points": [
@@ -3278,7 +3278,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/curated-robbyant-raises-6-billion-yuan-for-robot-ai-deaf3e75/"
   },
@@ -3314,8 +3314,8 @@
    "pcnote": "The maker suggests the smallest file for 16 GB cards, but a 5-second clip nearly fills yours. The large text part also has to sit in your 32 GB of system RAM.",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/b990b2c5ad90fc.webp",
-   "art_by": "reuse",
+   "art": "art/89043c1c870651.webp",
+   "art_by": "flux",
    "my": {
     "title": "16 GB ကတ်များအတွက် အရွယ်အစားချုံ့ထားသည့် EverWorld-Omni 1.0",
     "points": [
@@ -3329,7 +3329,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/curated-everworld-omni-1-0-shrunk-for-16-gb-cards-0d965410/"
   },
@@ -3702,8 +3702,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "claude",
-   "art": "art/library/7e86c32c5f59f0.webp",
-   "art_by": "reuse",
+   "art": "art/26b4772e9ec051.webp",
+   "art_by": "flux",
    "my": {
     "title": "Anthropic က Claude Desktop မှ စက်ကို scan ဖတ်သည့် module ကို ဖယ်ရှား",
     "points": [
@@ -3717,7 +3717,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/feed-711573dcb633-c7172b36/"
   },
@@ -3742,8 +3742,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "claude",
-   "art": "art/library/65ab750992fa72.webp",
-   "art_by": "reuse",
+   "art": "art/8d6b566281528c.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenAI သည် စီစဉ်ထားသော IPO မတိုင်မီ အသုံးပြုသူ တိုးပွားရေးထက် ဝင်ငွေကို ဦးစားပေး",
     "points": [
@@ -3757,7 +3757,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/feed-b64400086dac-224d61c7/"
   },
@@ -3782,8 +3782,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/61fc48ede9611f.webp",
-   "art_by": "reuse",
+   "art": "art/654cd82588f280.webp",
+   "art_by": "flux",
    "my": {
     "title": "PlayStation သည် သင်၏ ကိုယ်ရေးကိုယ်တာဒေတာများဖြင့် AI ကို လပေါင်းများစွာ လေ့ကျင့်နေခဲ့ခြင်း",
     "points": [
@@ -3822,8 +3822,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/29c937bf96f196.webp",
-   "art_by": "reuse",
+   "art": "art/223362ed456178.webp",
+   "art_by": "flux",
    "my": {
     "title": "Claude အသုံးပြုသူများ၏ device data ကို လျှို့ဝှက်စုဆောင်းခဲ့သည့်အတွက် Anthropic တောင်းပန်",
     "points": [
@@ -3865,8 +3865,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/78faa1a29f9f96.webp",
-   "art_by": "reuse",
+   "art": "art/a74c962cb4562b.webp",
+   "art_by": "flux",
    "my": {
     "title": "Google ၏ Gemini AI model နှစ်ခုမှ code များကို Hacker ခိုးယူ",
     "points": [
@@ -3905,8 +3905,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/e5185f1e1c7bc4.webp",
-   "art_by": "reuse",
+   "art": "art/49a90b4833f0a4.webp",
+   "art_by": "flux",
    "my": {
     "title": "Langlands program ၏ အစိတ်အပိုင်းတစ်ခုအတွက် AI အကူအညီဖြင့် ရေးသားထားသော သက်သေပြချက် အဆိုပြု",
     "points": [
