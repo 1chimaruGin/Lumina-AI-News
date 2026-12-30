@@ -2341,6 +2341,113 @@
  ],
  "items": [
   {
+   "id": "curated:qwen-audio-4",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Qwen-Audio-4",
+   "url": "https://www.qbitai.com/2026/12/520085.html",
+   "urls": [
+    {
+     "name": "QbitAI",
+     "url": "https://www.qbitai.com/2026/12/520085.html"
+    },
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips/"
+    },
+    {
+     "name": "DEV Community",
+     "url": "https://dev.to/paullovelace/qwen-audio-4-live-costs-27-cents-a-minute-full-duplex-voice-tops-tts-boards-but-tts-and-asr-ekg"
+    }
+   ],
+   "org": "Alibaba",
+   "src": "QbitAI article provided by Alibaba, with details from Business Upturn",
+   "area": "omni",
+   "what": "Three new voice models. Live listens while it talks and can take or change a task in the middle of a conversation, TTS speaks 138 languages, and ASR writes down speech in 153 languages and tells speakers apart. Alibaba says Live beat GPT-Live-1.2 on five of six conversation measures, but these are its own tests. Live starts at 0.18 yuan a minute, and part of the training ran on Alibaba's own chips.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-qwen-audio-4-0d6d7820/"
+  },
+  {
+   "id": "curated:munich-driving-scenarios-and-maps",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Munich driving scenarios and maps",
+   "url": "https://huggingface.co/datasets/SIMFORGE-AI/munich-synthetic-cosmos-real",
+   "urls": [
+    {
+     "name": "Hugging Face scenarios",
+     "url": "https://huggingface.co/datasets/SIMFORGE-AI/munich-synthetic-cosmos-real"
+    },
+    {
+     "name": "Hugging Face maps",
+     "url": "https://huggingface.co/datasets/SIMFORGE-AI/munich-garching-hd-maps"
+    },
+    {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/tum-and-simforge-to-open-source-munich-digital-twin-and-10-000-autonomous-driving-scenarios-built-on-nvidia-open-models-and-libraries-302975808.html"
+    }
+   ],
+   "org": "SimForge and Technical University of Munich",
+   "src": "Hugging Face dataset cards and the makers' press release",
+   "area": "vlm",
+   "what": "Open self-driving data built from real drives in Munich: 8,096 synthetic scenarios with six camera views each, in day, night, rain and fog, plus detailed road maps. Many scenarios also have simulated LiDAR and radar. The full set is about 4.8 TB, but you can download one scenario at a time. The 3D city model announced on December 29 is not in this release.",
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-munich-driving-scenarios-and-maps-2027b913/"
+  },
+  {
+   "id": "curated:kimi-life-sciences-suite",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Kimi life sciences suite",
+   "url": "https://cn.technode.com/post/2026-12-30/moonshot-kimi-life-sciences/",
+   "urls": [
+    {
+     "name": "TechNode China",
+     "url": "https://cn.technode.com/post/2026-12-30/moonshot-kimi-life-sciences/"
+    },
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/technology/moonshot-ai-launches-a-kimi-life-sciences-suite-and-keeps-its-model-weights-open/"
+    }
+   ],
+   "org": "Moonshot AI",
+   "src": "TechNode China and Business Upturn",
+   "area": "agents",
+   "what": "An add-on that gives Kimi about 20 research skills and links to more than ten biomedical databases, for work such as checking drug targets, designing proteins and writing papers. It is available in Kimi Work and on Kimi's website. Moonshot admits that Kimi still trails the top models on some very hard research tasks.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-kimi-life-sciences-suite-2b290621/"
+  },
+  {
+   "id": "curated:google-reportedly-expects-to-match-nvidia-s-ai-chip-output-i",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Google reportedly expects to match NVIDIA's AI chip output in 2027",
+   "url": "https://mlq.ai/news/google-expects-2027-tpu-production-at-contract-foundries-to-match-nvidia-reuters-reports/",
+   "urls": [
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/google-expects-2027-tpu-production-at-contract-foundries-to-match-nvidia-reuters-reports/"
+    },
+    {
+     "name": "Zubiqo",
+     "url": "https://zubiqo.com/news/google-expects-2027-foundry-ai-chip-output-to-roughly-match-nvidia-reuters-reports-qhtlxt"
+    }
+   ],
+   "org": "Google, NVIDIA and Meta",
+   "src": "MLQ and Zubiqo, reporting on a Reuters story",
+   "area": "other",
+   "what": "Reuters reports, from unnamed sources, that Google expects factories to make about as many of its AI chips as NVIDIA's in 2027. It also reports that Meta agreed to rent most of the 2027 Google chip capacity held by Crux AI, a venture backed by Google and Blackstone. Google and Crux AI declined to comment.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-google-reportedly-expects-to-match-nvidia-s-ai-chip-output-i-9d2fa192/"
+  },
+  {
    "id": "curated:oracle-reportedly-borrows-up-to-16-billion-for-openai-s-chip",
    "kind": "post",
    "date": "2026-12-30",
