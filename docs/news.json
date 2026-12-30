@@ -2425,6 +2425,63 @@
  ],
  "items": [
   {
+   "id": "curated:anthropic-reportedly-blocked-break-in-attempts",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Anthropic reportedly blocked break-in attempts",
+   "url": "https://whbl.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/",
+   "urls": [
+    {
+     "name": "WHBL (Reuters)",
+     "url": "https://whbl.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/anthropic-blocked-break-in-attempts-around-google-breach-window"
+    }
+   ],
+   "org": "Anthropic",
+   "src": "Reuters report, via WHBL",
+   "area": "other",
+   "what": "Hackers reportedly tried to break into Anthropic around the time that Gemini 4 code was copied from Google. One unnamed source told Reuters that the attempts were blocked, with no sign that code, customer data or model weights were taken. Reuters couldn't tell whether the same people were behind both.",
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-anthropic-reportedly-blocked-break-in-attempts-3f544380/"
+  },
+  {
+   "id": "curated:gram",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "GRAM",
+   "url": "https://huggingface.co/xpeng-robotics/GRAM",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/xpeng-robotics/GRAM"
+    },
+    {
+     "name": "Project page",
+     "url": "https://xpeng-robotics.github.io/gram/"
+    },
+    {
+     "name": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.40603"
+    }
+   ],
+   "org": "XPENG Robotics and HKUST",
+   "src": "Hugging Face model card, project page and paper",
+   "area": "vlm",
+   "what": "A robot model that works out where the hands and objects are in 3D before it moves, so it copes better when things sit higher or lower than in training. On a real IRON humanoid it averaged 50% to 78% on three kinds of height tasks, ahead of pi-0.5 and GR00T N1.6 in the makers' own tests. The weights and training data are up, but the code to run it is still marked as coming soon.",
+   "size": "About 6.3B in all",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "About 3.5 GB at 4-bit, but the code to run it isn't out yet.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-gram-d6e567c2/"
+  },
+  {
    "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
    "kind": "post",
    "date": "2026-12-31",
