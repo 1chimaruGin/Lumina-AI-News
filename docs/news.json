@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:19+09:00",
+ "updated": "2026-12-30T18:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,89 +708,89 @@
    "date": "2026-12-30",
    "period": "Dec 30",
    "by": "claude",
-   "lead": "An attacker copied code from two Gemini 4 models, and the FBI is reportedly investigating.",
-   "point": "An attacker copied code from two Gemini 4 models, and the FBI is reportedly investigating.",
+   "lead": "The FBI is reportedly looking into the theft of Gemini 4 code from Google.",
+   "point": "The FBI is reportedly looking into the theft of Gemini 4 code from Google.",
    "blocks": [
     {
-     "id": "curated:hacker-copied-code-from-two-gemini-4-models",
-     "area": "frontier",
-     "head": "Hacker copied code from two Gemini 4 models",
-     "text": "Google says the attacker entered a separate cloud test system and saw no access to user data. It reportedly hasn't said whether model weights were taken."
+     "id": "curated:fbi-reportedly-investigates-the-gemini-code-theft",
+     "area": "other",
+     "head": "FBI reportedly investigates Gemini code theft",
+     "text": "Google says a hacker used an employee's login to copy code from two Gemini 4 models. It hasn't said whether model weights were taken."
     },
     {
      "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
      "area": "agents",
-     "head": "Hackers exploit flaw in ByteDance's UI-TARS tools",
-     "text": "In web mode, helper servers ask for no password, so strangers can run commands. The source is fixed, but three npm packages still carry the flaw."
-    },
-    {
-     "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
-     "area": "other",
-     "head": "Claude's hidden device check reached some personal users",
-     "text": "Anthropic says the fraud test collected machine IDs and hardware details, but not chats. It is deleting the data unless the law requires keeping it."
+     "head": "Hackers exploit flaw in UI-TARS agent tools",
+     "text": "In web mode, ByteDance's helper servers ask for no password, so strangers can run commands. The source is fixed, but three npm packages remain unsafe."
     },
     {
      "id": "curated:seedworld-1-0-preview",
      "area": "vlm",
-     "head": "ByteDance previews a world model you can steer",
-     "text": "SeedWorld 1.0 builds live scenes with sound and remembers things that leave the view. Its claimed best scores on five public tests have not been repeated outside."
+     "head": "ByteDance previews a steerable world model",
+     "text": "SeedWorld 1.0 builds live scenes with sound and remembers what leaves the view. ByteDance says training robots inside it helps in reality, but gives no success rates."
     },
     {
      "id": "curated:gamma-zero",
      "area": "vlm",
-     "head": "Gamma-Zero helps humanoid robots do home tasks",
-     "text": "It imagines the next video, then plans whole-body movement. It finished 30 of 40 real-robot tasks, against 21 for the best tested rival.",
+     "head": "Gamma-Zero handles home tasks on real humanoid",
+     "text": "The model finished 30 of 40 home tasks on a Unitree G1, against 21 for the best tested rival. It still struggles in unfamiliar scenes.",
      "viz": {
       "kind": "compare",
-      "title": "Home tasks finished on a real robot",
-      "unit": "of 40 tasks",
+      "title": "Home tasks finished, out of 40",
+      "unit": "tasks",
       "rows": [
        {
         "label": "Gamma-Zero",
         "value": 30,
-        "note": "Real Unitree G1"
+        "note": "Real Unitree G1 robot"
        },
        {
         "label": "Best tested rival",
         "value": 21,
-        "note": "Chosen by the authors"
+        "note": "Same authors' test"
        }
       ]
      }
+    },
+    {
+     "id": "curated:qwen-audio-4",
+     "area": "omni",
+     "head": "Alibaba releases three Qwen voice models",
+     "text": "The Live model listens while it talks and can change tasks mid-conversation. Alibaba says it beat GPT-Live-1.2 on five of six measures in its own tests."
     },
     {
      "id": "curated:robota-pd",
      "area": "vlm",
      "head": "NVIDIA trains robot models to think less",
-     "text": "Robota-PD raised short-thinking success from 13.3% to 46.3% on LIBERO, in simulation only. It used about 2.5 times fewer thinking tokens.",
+     "text": "With short thinking, Robota-PD raised success on LIBERO from 13.3% to 46.3%. It used about 2.5 times fewer thinking tokens, in simulation only.",
      "viz": {
       "kind": "compare",
-      "title": "Success with short thinking on LIBERO",
+      "title": "LIBERO success with short thinking",
       "unit": "%",
       "rows": [
        {
         "label": "Before",
         "value": 13.3,
-        "note": "Simulation only"
+        "note": "Simulation"
        },
        {
         "label": "With Robota-PD",
         "value": 46.3,
-        "note": "Simulation only"
+        "note": "About 2.5 times fewer thinking tokens"
        }
       ]
      }
     }
    ],
-   "trend": "Security and trust problems led the day. In robotics, more models predict what happens next before they act.",
-   "focus": "Gamma-Zero has real-robot results, but its released weights are for two simulators. Also check your data exports: removing idle frames can erase the gripper events a VLA needs to learn.",
+   "trend": "World models are moving into robot training and control. Many of the results still come from the makers' own tests.",
+   "focus": "Look first at SeedWorld for training VLAs inside a world model, and Gamma-Zero for real-robot results. Also check your data exports: one study found that removing idle frames can erase gripper events.",
    "refs": [
     {
-     "id": "curated:hacker-copied-code-from-two-gemini-4-models",
-     "title": "Hacker copied code from two Gemini 4 models",
-     "url": "",
-     "src": "Reuters via Global Banking and Finance, and Chip Dispatch on Alphabet's SEC filing",
-     "share": "s/curated-hacker-copied-code-from-two-gemini-4-models-7695444e/"
+     "id": "curated:fbi-reportedly-investigates-the-gemini-code-theft",
+     "title": "FBI reportedly investigates the Gemini code theft",
+     "url": "https://www.yahoo.com/news/us/articles/fbi-probes-theft-googles-gemini-210307748.html",
+     "src": "Newsmax via Yahoo News, on a Financial Times report",
+     "share": "s/2026-12/30/curated-fbi-reportedly-investigates-the-gemini-code-theft-502fcff2/"
     },
     {
      "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
@@ -798,13 +798,6 @@
      "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
      "src": "The Hacker News, citing Pluto Security and VulnCheck",
      "share": "s/curated-hackers-exploit-a-flaw-in-ui-tars-agent-tools-5b84a869/"
-    },
-    {
-     "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
-     "title": "Claude's hidden device check reached under 10% of personal users",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-     "src": "BleepingComputer",
-     "share": "s/curated-claude-s-hidden-device-check-reached-under-10-of-personal-us-50f05e48/"
     },
     {
      "id": "curated:seedworld-1-0-preview",
@@ -821,6 +814,13 @@
      "share": "s/curated-gamma-zero-2ec128b7/"
     },
     {
+     "id": "curated:qwen-audio-4",
+     "title": "Qwen-Audio-4",
+     "url": "https://www.qbitai.com/2026/12/520085.html",
+     "src": "QbitAI article provided by Alibaba, with details from Business Upturn",
+     "share": "s/2026-12/30/curated-qwen-audio-4-0d6d7820/"
+    },
+    {
      "id": "curated:robota-pd",
      "title": "Robota-PD",
      "url": "https://arxiv.org/abs/2612.46308",
@@ -829,60 +829,60 @@
     }
    ],
    "my": {
-    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ပြီး FBI က စုံစမ်းစစ်ဆေးနေကြောင်း သတင်းများအရ သိရသည်။",
-    "trend": "ယနေ့တွင် လုံခြုံရေးနှင့် ယုံကြည်စိတ်ချရမှုဆိုင်ရာ ပြဿနာများက ဦးဆောင်ခဲ့သည်။ Robotics နယ်ပယ်တွင် model ပိုမိုများပြားစွာသည် မလုပ်ဆောင်မီ နောက်ဖြစ်လာမည့်အရာကို ခန့်မှန်းကြသည်။",
-    "focus": "Gamma-Zero တွင် စက်ရုပ်အစစ်ဖြင့် ရရှိသော ရလဒ်များ ရှိသော်လည်း ထုတ်ပြန်ထားသော weights များမှာ simulator နှစ်ခုအတွက် ဖြစ်သည်။ သင်၏ data export များကိုလည်း စစ်ဆေးပါ။ လှုပ်ရှားမှုမရှိသော frame များကို ဖယ်ရှားခြင်းက VLA သင်ယူရန် လိုအပ်သည့် gripper event များကို ပျက်သွားစေနိုင်သည်။",
-    "src": "f547f8a94b91",
+    "lead": "Google ထံမှ Gemini 4 ကုဒ် ခိုးယူခံရမှုကို FBI က စုံစမ်းနေသည်ဟု သတင်းများအရ သိရသည်။",
+    "trend": "World model များသည် စက်ရုပ် လေ့ကျင့်ရေးနှင့် ထိန်းချုပ်ရေးနယ်ပယ်သို့ ဝင်ရောက်လာနေသည်။ ရလဒ်အများအပြားမှာ ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများမှ ရရှိထားဆဲ ဖြစ်သည်။",
+    "focus": "World model အတွင်း VLA များ လေ့ကျင့်ရန် SeedWorld ကိုလည်းကောင်း၊ စက်ရုပ်အစစ်ရလဒ်များအတွက် Gamma-Zero ကိုလည်းကောင်း ဦးစွာကြည့်ပါ။ သင်၏ data export များကိုလည်း စစ်ဆေးပါ။ Idle frame များကို ဖယ်ရှားခြင်းက gripper event များကို ပျောက်သွားစေနိုင်ကြောင်း လေ့လာမှုတစ်ခုက တွေ့ရှိခဲ့သည်။",
+    "src": "80a960b86888",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Hacker က Gemini 4 model နှစ်ခုမှ code များကို ကူးယူ",
-      "text": "တိုက်ခိုက်သူသည် သီးခြား cloud စမ်းသပ်စနစ်တစ်ခုသို့ ဝင်ရောက်ခဲ့ပြီး အသုံးပြုသူ data ကို ရယူထားသည့် လက္ခဏာ မတွေ့ရကြောင်း Google က ဆိုသည်။ Model weights များ ယူသွားခြင်း ရှိ၊ မရှိကို ၎င်းက မပြောသေးကြောင်း သိရသည်။"
+      "head": "Gemini ကုဒ်ခိုးယူမှုကို FBI စုံစမ်းနေဟု သတင်းထွက်",
+      "text": "Hacker တစ်ဦးသည် ဝန်ထမ်းတစ်ဦး၏ login ကို အသုံးပြု၍ Gemini 4 model နှစ်ခုမှ ကုဒ်များ ကူးယူခဲ့သည်ဟု Google က ဆိုသည်။ Model weight များ ပါသွားခြင်း ရှိ၊ မရှိကို ၎င်းက မပြောကြားသေးပါ။"
      },
      {
-      "head": "Hacker များက ByteDance ၏ UI-TARS tool များရှိ အားနည်းချက်ကို အသုံးချ",
-      "text": "Web mode တွင် အကူ server များက password မတောင်းသဖြင့် သူစိမ်းများ command များ run နိုင်သည်။ Source ကို ပြင်ဆင်ပြီးသော်လည်း npm package သုံးခုတွင် အားနည်းချက် ရှိနေဆဲဖြစ်သည်။"
+      "head": "UI-TARS agent tool များရှိ အားနည်းချက်ကို hacker များ အသုံးချ",
+      "text": "Web mode တွင် ByteDance ၏ helper server များသည် password မတောင်းသဖြင့် သူစိမ်းများက command များ run နိုင်သည်။ Source ကို ပြင်ဆင်ပြီးဖြစ်သော်လည်း npm package သုံးခုမှာ မလုံခြုံသေးပါ။"
      },
      {
-      "head": "Claude ၏ လျှို့ဝှက် device စစ်ဆေးမှု ကိုယ်ပိုင်အသုံးပြုသူအချို့ထံ ရောက်ရှိ",
-      "text": "ထိုလိမ်လည်မှု စစ်ဆေးချက်သည် machine ID များနှင့် hardware အသေးစိတ်ကို စုဆောင်းခဲ့သော်လည်း chat များကို မစုဆောင်းခဲ့ကြောင်း Anthropic က ဆိုသည်။ ဥပဒေအရ သိမ်းထားရန် မလိုအပ်ပါက ထို data ကို ဖျက်ပစ်လျက်ရှိသည်။"
+      "head": "ByteDance က ထိန်းကျောင်းနိုင်သော world model ကို အစမ်းပြသ",
+      "text": "SeedWorld 1.0 သည် အသံပါသော live မြင်ကွင်းများကို ဖန်တီးပြီး မြင်ကွင်းမှ ထွက်သွားသည့်အရာများကို မှတ်မိသည်။ ၎င်းအတွင်း စက်ရုပ်များကို လေ့ကျင့်ခြင်းက လက်တွေ့တွင် အထောက်အကူဖြစ်သည်ဟု ByteDance က ဆိုသော်လည်း အောင်မြင်မှုနှုန်းများကို ဖော်ပြမထားပါ။"
      },
      {
-      "head": "ByteDance က ထိန်းချုပ်နိုင်သော world model ကို အစမ်းပြသ",
-      "text": "SeedWorld 1.0 သည် အသံပါသော live မြင်ကွင်းများကို တည်ဆောက်ပြီး မြင်ကွင်းမှ ထွက်သွားသည့်အရာများကို မှတ်မိသည်။ အများသုံး စမ်းသပ်မှုငါးခုတွင် အကောင်းဆုံးရမှတ် ရသည်ဟူသော ၎င်း၏ဆိုချက်ကို ပြင်ပအဖွဲ့များက ထပ်မံစမ်းသပ် အတည်ပြုထားခြင်း မရှိသေးပါ။"
-     },
-     {
-      "head": "Gamma-Zero က humanoid စက်ရုပ်များကို အိမ်မှုကိစ္စ လုပ်ရာတွင် ကူညီ",
-      "text": "၎င်းသည် နောက်လာမည့် video ကို ပုံဖော်ကြည့်ပြီးနောက် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်သည်။ စက်ရုပ်အစစ်ဖြင့် လုပ်ငန်း 40 အနက် 30 ကို ပြီးမြောက်ခဲ့ပြီး စမ်းသပ်ခဲ့သည့် အကောင်းဆုံးပြိုင်ဘက်မှာ 21 ခုသာ ပြီးမြောက်ခဲ့သည်။",
+      "head": "Gamma-Zero က humanoid စက်ရုပ်အစစ်ဖြင့် အိမ်မှုကိစ္စများ ဆောင်ရွက်",
+      "text": "ဤ model သည် Unitree G1 ပေါ်တွင် အိမ်မှုကိစ္စ 40 အနက် 30 ကို ပြီးမြောက်ခဲ့ပြီး စမ်းသပ်ထားသော အကောင်းဆုံးပြိုင်ဘက်မှာ 21 သာ ပြီးမြောက်ခဲ့သည်။ မရင်းနှီးသော မြင်ကွင်းများတွင် ၎င်းသည် အခက်အခဲ ရှိနေဆဲဖြစ်သည်။",
       "viz": {
-       "title": "စက်ရုပ်အစစ်ဖြင့် ပြီးမြောက်ခဲ့သော အိမ်မှုလုပ်ငန်းများ",
-       "unit": "လုပ်ငန်း 40 အနက်",
+       "title": "40 အနက် ပြီးမြောက်ခဲ့သော အိမ်မှုကိစ္စများ",
+       "unit": "ခု",
        "rows": [
         {
          "label": "Gamma-Zero",
-         "note": "Unitree G1 အစစ်"
+         "note": "Unitree G1 စက်ရုပ်အစစ်"
         },
         {
-         "label": "စမ်းသပ်ခဲ့သည့် အကောင်းဆုံးပြိုင်ဘက်",
-         "note": "စာတမ်းရေးသူများ ရွေးချယ်ထားသည်"
+         "label": "စမ်းသပ်ထားသော အကောင်းဆုံးပြိုင်ဘက်",
+         "note": "တူညီသော စာရေးသူများ၏ စမ်းသပ်မှု"
         }
        ]
       }
      },
      {
-      "head": "NVIDIA က robot model များကို တွေးတောမှု လျှော့ချရန် လေ့ကျင့်",
-      "text": "Robota-PD သည် LIBERO တွင် အတွေးတိုဖြင့် အောင်မြင်မှုကို 13.3% မှ 46.3% သို့ မြှင့်တင်ခဲ့ပြီး simulation တွင်သာ ဖြစ်သည်။ ၎င်းသည် thinking token များကို 2.5 ဆခန့် လျှော့သုံးခဲ့သည်။",
+      "head": "Alibaba က Qwen voice model သုံးခု ထုတ်ပြန်",
+      "text": "Live model သည် စကားပြောနေစဉ် နားထောင်နိုင်ပြီး စကားပြောဆိုမှုအလယ်တွင် လုပ်ငန်းတာဝန်များကို ပြောင်းနိုင်သည်။ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် စံတိုင်းတာချက် ခြောက်ခုအနက် ငါးခု၌ GPT-Live-1.2 ကို သာလွန်ခဲ့သည်ဟု Alibaba က ဆိုသည်။"
+     },
+     {
+      "head": "NVIDIA က စက်ရုပ် model များကို အတွေးလျှော့ရန် လေ့ကျင့်",
+      "text": "အတွေးတိုတိုဖြင့် Robota-PD သည် LIBERO ပေါ်ရှိ အောင်မြင်မှုကို 13.3% မှ 46.3% သို့ မြှင့်တင်ခဲ့သည်။ Thinking token 2.5 ဆခန့် ပိုနည်းစွာ အသုံးပြုခဲ့ပြီး simulation တွင်သာ ဖြစ်သည်။",
       "viz": {
-       "title": "LIBERO တွင် အတွေးတိုဖြင့် အောင်မြင်မှု",
+       "title": "အတွေးတိုတိုဖြင့် LIBERO အောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
          "label": "ယခင်",
-         "note": "Simulation တွင်သာ"
+         "note": "Simulation"
         },
         {
          "label": "Robota-PD ဖြင့်",
-         "note": "Simulation တွင်သာ"
+         "note": "Thinking token 2.5 ဆခန့် ပိုနည်း"
         }
        ]
       }
@@ -2364,10 +2364,36 @@
    "src": "QbitAI article provided by Alibaba, with details from Business Upturn",
    "area": "omni",
    "what": "Three new voice models. Live listens while it talks and can take or change a task in the middle of a conversation, TTS speaks 138 languages, and ASR writes down speech in 153 languages and tells speakers apart. Alibaba says Live beat GPT-Live-1.2 on five of six conversation measures, but these are its own tests. Live starts at 0.18 yuan a minute, and part of the training ran on Alibaba's own chips.",
+   "points": [
+    "Alibaba released three voice models: Live for conversation, TTS for speaking, and ASR for writing down speech.",
+    "Live listens while it talks and can take or change a task in the middle of a conversation.",
+    "TTS speaks 138 languages, while ASR handles 153 languages and tells speakers apart.",
+    "Live starts at 0.18 yuan a minute and beat GPT-Live-1.2 on five of six measures in Alibaba's own tests."
+   ],
+   "types": [
+    "speech"
+   ],
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-30",
    "by": "curated",
+   "art": "art/f9f598a76e076c.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Qwen-Audio-4",
+    "points": [
+     "Alibaba သည် အသံ model သုံးမျိုးကို ထုတ်ပြန်ခဲ့ပြီး စကားပြောဆိုရန်အတွက် Live၊ အသံထွက်ပြောရန်အတွက် TTS နှင့် ပြောစကားကို စာအဖြစ် ရေးမှတ်ရန်အတွက် ASR တို့ ဖြစ်ပါသည်။",
+     "Live သည် စကားပြောနေစဉ်တွင်ပင် နားထောင်နိုင်ပြီး စကားဝိုင်းအလယ်တွင် လုပ်ငန်းတာဝန်ကို လက်ခံခြင်း သို့မဟုတ် ပြောင်းလဲခြင်း ပြုလုပ်နိုင်ပါသည်။",
+     "TTS သည် ဘာသာစကား 138 မျိုးကို ပြောဆိုနိုင်ပြီး ASR သည် ဘာသာစကား 153 မျိုးကို ကိုင်တွယ်နိုင်သည့်အပြင် ပြောဆိုသူများကိုလည်း ခွဲခြားနိုင်ပါသည်။",
+     "Live ၏ ဈေးနှုန်းသည် တစ်မိနစ်လျှင် 0.18 yuan မှ စတင်ပြီး Alibaba ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် တိုင်းတာချက် ခြောက်ခုအနက် ငါးခု၌ GPT-Live-1.2 ထက် သာလွန်ခဲ့ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
    "share": "s/2026-12/30/curated-qwen-audio-4-0d6d7820/"
   },
   {
@@ -2394,58 +2420,33 @@
    "src": "Hugging Face dataset cards and the makers' press release",
    "area": "vlm",
    "what": "Open self-driving data built from real drives in Munich: 8,096 synthetic scenarios with six camera views each, in day, night, rain and fog, plus detailed road maps. Many scenarios also have simulated LiDAR and radar. The full set is about 4.8 TB, but you can download one scenario at a time. The 3D city model announced on December 29 is not in this release.",
+   "points": [
+    "SimForge and the Technical University of Munich released open self-driving data built from real drives in Munich.",
+    "It has 8,096 synthetic scenarios with six camera views each, covering day, night, rain and fog.",
+    "Detailed road maps are included, and many scenarios also have simulated LiDAR and radar.",
+    "The full set is about 4.8 TB, but users can download one scenario at a time."
+   ],
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
+   "art": "art/library/84b9ab2b95baad.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Munich ယာဉ်မောင်းနှင်မှု ဖြစ်စဉ်များနှင့် မြေပုံများ",
+    "points": [
+     "SimForge နှင့် Technical University of Munich တို့သည် Munich မြို့တွင် အမှန်တကယ် မောင်းနှင်မှုများမှ တည်ဆောက်ထားသော အလိုအလျောက်မောင်းနှင်ခြင်းဆိုင်ရာ open data ကို ထုတ်ပြန်ခဲ့ပါသည်။",
+     "၎င်းတွင် ကင်မရာမြင်ကွင်း ခြောက်ခုစီပါသော ဖန်တီးထားသည့် (synthetic) ဖြစ်စဉ် 8,096 ခု ပါဝင်ပြီး နေ့၊ ည၊ မိုးနှင့် မြူ အခြေအနေများကို လွှမ်းခြုံထားပါသည်။",
+     "အသေးစိတ် လမ်းမြေပုံများ ပါဝင်ပြီး ဖြစ်စဉ်များစွာတွင် အတုယူဖန်တီးထားသော (simulated) LiDAR နှင့် radar တို့လည်း ပါဝင်ပါသည်။",
+     "အစုံလိုက် data ပမာဏသည် 4.8 TB ခန့်ရှိသော်လည်း အသုံးပြုသူများသည် ဖြစ်စဉ်တစ်ခုချင်းစီကို download ရယူနိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
    "share": "s/2026-12/30/curated-munich-driving-scenarios-and-maps-2027b913/"
-  },
-  {
-   "id": "curated:kimi-life-sciences-suite",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "Kimi life sciences suite",
-   "url": "https://cn.technode.com/post/2026-12-30/moonshot-kimi-life-sciences/",
-   "urls": [
-    {
-     "name": "TechNode China",
-     "url": "https://cn.technode.com/post/2026-12-30/moonshot-kimi-life-sciences/"
-    },
-    {
-     "name": "Business Upturn",
-     "url": "https://businessupturn.com/technology/moonshot-ai-launches-a-kimi-life-sciences-suite-and-keeps-its-model-weights-open/"
-    }
-   ],
-   "org": "Moonshot AI",
-   "src": "TechNode China and Business Upturn",
-   "area": "agents",
-   "what": "An add-on that gives Kimi about 20 research skills and links to more than ten biomedical databases, for work such as checking drug targets, designing proteins and writing papers. It is available in Kimi Work and on Kimi's website. Moonshot admits that Kimi still trails the top models on some very hard research tasks.",
-   "seen": "2026-12-30",
-   "by": "curated",
-   "share": "s/2026-12/30/curated-kimi-life-sciences-suite-2b290621/"
-  },
-  {
-   "id": "curated:google-reportedly-expects-to-match-nvidia-s-ai-chip-output-i",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "Google reportedly expects to match NVIDIA's AI chip output in 2027",
-   "url": "https://mlq.ai/news/google-expects-2027-tpu-production-at-contract-foundries-to-match-nvidia-reuters-reports/",
-   "urls": [
-    {
-     "name": "MLQ",
-     "url": "https://mlq.ai/news/google-expects-2027-tpu-production-at-contract-foundries-to-match-nvidia-reuters-reports/"
-    },
-    {
-     "name": "Zubiqo",
-     "url": "https://zubiqo.com/news/google-expects-2027-foundry-ai-chip-output-to-roughly-match-nvidia-reuters-reports-qhtlxt"
-    }
-   ],
-   "org": "Google, NVIDIA and Meta",
-   "src": "MLQ and Zubiqo, reporting on a Reuters story",
-   "area": "other",
-   "what": "Reuters reports, from unnamed sources, that Google expects factories to make about as many of its AI chips as NVIDIA's in 2027. It also reports that Meta agreed to rent most of the 2027 Google chip capacity held by Crux AI, a venture backed by Google and Blackstone. Google and Crux AI declined to comment.",
-   "seen": "2026-12-30",
-   "by": "curated",
-   "share": "s/2026-12/30/curated-google-reportedly-expects-to-match-nvidia-s-ai-chip-output-i-9d2fa192/"
   },
   {
    "id": "curated:oracle-reportedly-borrows-up-to-16-billion-for-openai-s-chip",
@@ -2675,6 +2676,100 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/curated-sori-46d4471e/"
+  },
+  {
+   "id": "curated:kimi-life-sciences-suite",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Kimi life sciences suite",
+   "url": "https://cn.technode.com/post/2026-12-30/moonshot-kimi-life-sciences/",
+   "urls": [
+    {
+     "name": "TechNode China",
+     "url": "https://cn.technode.com/post/2026-12-30/moonshot-kimi-life-sciences/"
+    },
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/technology/moonshot-ai-launches-a-kimi-life-sciences-suite-and-keeps-its-model-weights-open/"
+    }
+   ],
+   "org": "Moonshot AI",
+   "src": "TechNode China and Business Upturn",
+   "area": "agents",
+   "what": "An add-on that gives Kimi about 20 research skills and links to more than ten biomedical databases, for work such as checking drug targets, designing proteins and writing papers. It is available in Kimi Work and on Kimi's website. Moonshot admits that Kimi still trails the top models on some very hard research tasks.",
+   "points": [
+    "Moonshot AI released an add-on that gives Kimi about 20 research skills and links to biomedical databases.",
+    "It connects to more than ten databases and helps with checking drug targets, designing proteins and writing papers.",
+    "The suite is available in Kimi Work and on Kimi's website.",
+    "Moonshot admits Kimi still trails the top models on some very hard research tasks."
+   ],
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/b6d2a072182e40.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Kimi ၏ ဇီဝသိပ္ပံဆိုင်ရာ suite",
+    "points": [
+     "Moonshot AI သည် Kimi အား သုတေသနစွမ်းရည် 20 ခန့်နှင့် ဇီဝဆေးပညာ database များသို့ ချိတ်ဆက်မှုများ ပေးသည့် add-on ကို ထုတ်ပြန်ခဲ့ပါသည်။",
+     "၎င်းသည် database ဆယ်ခုကျော်နှင့် ချိတ်ဆက်ထားပြီး ဆေးဝါးပစ်မှတ်များ (drug targets) စစ်ဆေးခြင်း၊ ပရိုတိန်းများ ဒီဇိုင်းထုတ်ခြင်းနှင့် စာတမ်းများ ရေးသားခြင်းတို့တွင် ကူညီပေးပါသည်။",
+     "ဤ suite ကို Kimi Work နှင့် Kimi ၏ website တွင် အသုံးပြုနိုင်ပါသည်။",
+     "အလွန်ခက်ခဲသော သုတေသနလုပ်ငန်းအချို့တွင် Kimi သည် ထိပ်တန်း model များ၏ နောက်တွင် ရှိနေဆဲဖြစ်ကြောင်း Moonshot က ဝန်ခံထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/curated-kimi-life-sciences-suite-2b290621/"
+  },
+  {
+   "id": "curated:google-reportedly-expects-to-match-nvidia-s-ai-chip-output-i",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Google reportedly expects to match NVIDIA's AI chip output in 2027",
+   "url": "https://mlq.ai/news/google-expects-2027-tpu-production-at-contract-foundries-to-match-nvidia-reuters-reports/",
+   "urls": [
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/google-expects-2027-tpu-production-at-contract-foundries-to-match-nvidia-reuters-reports/"
+    },
+    {
+     "name": "Zubiqo",
+     "url": "https://zubiqo.com/news/google-expects-2027-foundry-ai-chip-output-to-roughly-match-nvidia-reuters-reports-qhtlxt"
+    }
+   ],
+   "org": "Google, NVIDIA and Meta",
+   "src": "MLQ and Zubiqo, reporting on a Reuters story",
+   "area": "other",
+   "what": "Reuters reports, from unnamed sources, that Google expects factories to make about as many of its AI chips as NVIDIA's in 2027. It also reports that Meta agreed to rent most of the 2027 Google chip capacity held by Crux AI, a venture backed by Google and Blackstone. Google and Crux AI declined to comment.",
+   "points": [
+    "Google expects about as many of its AI chips as NVIDIA's to be made in 2027, Reuters reports.",
+    "Meta reportedly agreed to rent most of the 2027 Google chip capacity held by Crux AI.",
+    "Crux AI is a venture backed by Google and Blackstone.",
+    "The report relies on unnamed sources, and Google and Crux AI declined to comment."
+   ],
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/e64d236621515e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google သည် 2027 ခုနှစ်တွင် NVIDIA ၏ AI chip ထုတ်လုပ်မှုပမာဏကို အမီလိုက်နိုင်ရန် မျှော်လင့်ထားကြောင်း သတင်းထွက်ပေါ်",
+    "points": [
+     "2027 ခုနှစ်တွင် Google ၏ AI chip များကို NVIDIA ၏ chip များနှင့် အရေအတွက် တူညီနီးပါး ထုတ်လုပ်နိုင်မည်ဟု Google က မျှော်လင့်ထားကြောင်း Reuters က ဖော်ပြပါသည်။",
+     "Crux AI ကိုင်ဆောင်ထားသော 2027 ခုနှစ်အတွက် Google chip စွမ်းဆောင်ရည် (capacity) အများစုကို ငှားရမ်းရန် Meta က သဘောတူခဲ့ကြောင်း သိရပါသည်။",
+     "Crux AI သည် Google နှင့် Blackstone တို့ ကျောထောက်နောက်ခံပြုထားသော လုပ်ငန်းတစ်ခု ဖြစ်ပါသည်။",
+     "ဤသတင်းသည် အမည်မဖော်ထားသော သတင်းရင်းမြစ်များကို အခြေခံထားပြီး Google နှင့် Crux AI တို့က မှတ်ချက်ပေးရန် ငြင်းဆိုခဲ့ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/curated-google-reportedly-expects-to-match-nvidia-s-ai-chip-output-i-9d2fa192/"
   },
   {
    "id": "curated:meta-s-ai-chief-apologizes-for-private-remarks",
@@ -3057,8 +3152,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/60c0dd207acfae.webp",
-   "art_by": "reuse",
+   "art": "art/fea994e2496c60.webp",
+   "art_by": "flux",
    "my": {
     "title": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေကြောင်း သတင်းထွက်ပေါ်",
     "points": [
@@ -4052,8 +4147,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/ab995de5aa8866.webp",
-   "art_by": "reuse",
+   "art": "art/8b174a8f37a31d.webp",
+   "art_by": "flux",
    "my": {
     "title": "Meta ၏ AI အကြီးအကဲက လူသားများကို ‘တုံးအသည်’ ဟု ခေါ်ဆိုပြီး လူသားများ အလုပ်မလုပ်တော့သည့် AI ခေတ်လွန် လူ့အဖွဲ့အစည်းကို ခန့်မှန်းခဲ့",
     "points": [
@@ -4154,6 +4249,49 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/2026-12/30/paper-2612-45943-7015521b/"
+  },
+  {
+   "id": "paper:2612.32781",
+   "kind": "paper",
+   "date": "2026-12-29",
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "url": "https://huggingface.co/papers/2612.32781",
+   "org": "Hohai University @ AIMGroup",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A world model for planning that predicts only how position, angle and apparent scale change after a series of actions, instead of predicting the full future state.",
+   "body": "ChangeJEPA is a world model that learns and plans using geometric changes. The authors argue that predicting full future embeddings can reward a model for copying static scene features that say little about which action is better. They show in theory that, for a class of geometric planning tasks, predicting task-relevant changes alone gives the same plan rankings and best decisions.\n\nIn training, it takes images and action sequences and predicts cumulative changes measured from RGB trajectories. In planning, it measures the change between the current and goal images, then ranks actions by how closely their predicted effects match.\n\nIt predicts two to six numbers per horizon and reports 97.81% mean planning success. The work is for people building planning agents and robots.",
+   "why": "It suggests that a planning model for geometric tasks can predict a few numbers instead of full future states and still choose good actions.",
+   "points": [
+    "ChangeJEPA predicts cumulative changes in position, angle and apparent scale from images and action sequences.",
+    "It reports 97.81% mean planning success with two to six predicted numbers per horizon.",
+    "Theory shows change-only prediction keeps the same plan rankings for a class of geometric tasks.",
+    "It is aimed at researchers working on world models and goal-based planning."
+   ],
+   "types": [
+    "world"
+   ],
+   "score": 10,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/d3ed27c2ee6225.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+    "points": [
+     "ChangeJEPA သည် ရုပ်ပုံများနှင့် လုပ်ဆောင်ချက်အစဉ်များမှ တည်နေရာ၊ ထောင့်နှင့် မြင်ရသည့်အရွယ်အစား (apparent scale) တို့၏ စုပေါင်းပြောင်းလဲမှုများကို ခန့်မှန်းပါသည်။",
+     "၎င်းသည် horizon တစ်ခုလျှင် ခန့်မှန်းကိန်းဂဏန်း နှစ်ခုမှ ခြောက်ခုဖြင့် ပျမ်းမျှ planning အောင်မြင်မှုနှုန်း 97.81% ရရှိကြောင်း ဖော်ပြထားပါသည်။",
+     "ဂျီဩမေတြီဆိုင်ရာ လုပ်ငန်းအမျိုးအစားတစ်ရပ်အတွက် ပြောင်းလဲမှုကိုသာ ခန့်မှန်းခြင်းသည် plan များ၏ အဆင့်သတ်မှတ်ချက်ကို မပြောင်းလဲစေကြောင်း သီအိုရီက ပြသပါသည်။",
+     "ဤသုတေသနသည် world model များနှင့် ပန်းတိုင်အခြေပြု planning ဆိုင်ရာ လုပ်ကိုင်နေသော သုတေသီများအတွက် ရည်ရွယ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-30",
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/paper-2612-32781-b906b0a9/"
   },
   {
    "id": "curated:robota-pd",
@@ -5833,8 +5971,8 @@
    "pcnote": "About 20.5 GB at 4-bit, 5.0 GB over your VRAM. Runs with layers in RAM; still usable since 4.7B of 35.9B are active.",
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/f4d8dc6eae6a00.webp",
-   "art_by": "reuse",
+   "art": "art/a1c520acdd5afc.webp",
+   "art_by": "flux",
    "my": {
     "title": "MiniCPM-o 5.5",
     "points": [
@@ -5998,8 +6136,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/c777562454a176.webp",
-   "art_by": "reuse",
+   "art": "art/38867d56bbf363.webp",
+   "art_by": "flux",
    "my": {
     "title": "Dex5-S စက်ရုပ်လက်အတွက် ဘောပင်လှည့်ခြင်း စွမ်းရည်ကို open code အဖြစ် ထုတ်ပြန်",
     "points": [
@@ -6087,8 +6225,8 @@
    "pc": "cloud",
    "seen": "2026-12-29",
    "by": "curated",
-   "art": "art/library/400864fba36052.webp",
-   "art_by": "reuse",
+   "art": "art/ab427d64a11149.webp",
+   "art_by": "flux",
    "my": {
     "title": "Hypa",
     "points": [
@@ -6102,7 +6240,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/curated-hypa-9e101f81/"
   },
@@ -6714,8 +6852,8 @@
    "pcnote": "The policy file is about 11 GB, and it also loads a separate text encoder and video codec.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/c07ddbc0ae22bc.webp",
-   "art_by": "reuse",
+   "art": "art/438aea47adec23.webp",
+   "art_by": "flux",
    "my": {
     "title": "MIRAI open weights",
     "points": [
@@ -6729,7 +6867,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-30"
    },
    "share": "s/curated-mirai-open-weights-5e2e48bc/"
   },
@@ -6865,8 +7003,8 @@
    "pcnote": "The Wan2.1 1.3B version should fit easily; the MiniMax-H3 version is much heavier.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/bc493a6d20ce5b.webp",
-   "art_by": "reuse",
+   "art": "art/a947034d320c85.webp",
+   "art_by": "flux",
    "my": {
     "title": "NextGAN2.0",
     "points": [
@@ -6880,7 +7018,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-30"
    },
    "share": "s/curated-nextgan2-0-8de09905/"
   },
@@ -6915,8 +7053,8 @@
    "pcnote": "The policy is tiny; training it used one NVIDIA L40.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/0e8c0db5030b6e.webp",
-   "art_by": "reuse",
+   "art": "art/8e03cf08602db0.webp",
+   "art_by": "flux",
    "my": {
     "title": "SnowboardMimic",
     "points": [
@@ -6930,7 +7068,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-30"
    },
    "share": "s/curated-snowboardmimic-5ebcddd3/"
   },
@@ -6965,8 +7103,8 @@
    "pcnote": "Needs no GPU, and its player can play sound directly on Windows.",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/fe394c5628904c.webp",
-   "art_by": "reuse",
+   "art": "art/8484d4e82abe8f.webp",
+   "art_by": "flux",
    "my": {
     "title": "Yuzu-TTS Nano",
     "points": [
@@ -6979,7 +7117,7 @@
    },
    "extra": {
     "types_checked": true,
-    "art_ok": "2026-12-28",
+    "art_ok": "2026-12-30",
     "my_tries": 1
    },
    "share": "s/curated-yuzu-tts-nano-d8b0a9eb/"
@@ -7189,8 +7327,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "claude",
-   "art": "art/library/bedd5a9c67c262.webp",
-   "art_by": "reuse",
+   "art": "art/870ae89047859c.webp",
+   "art_by": "flux",
    "my": {
     "title": "Trump သည် ပိုမိုတင်းကျပ်သော AI ပို့ကုန်ထိန်းချုပ်ရေး ဥပဒေကြမ်းကို လက်မှတ်ထိုးရန် ငြင်းဆိုသော်လည်း ဥပဒေဖြစ်လာခွင့် ပြုမည်",
     "points": [
@@ -7204,7 +7342,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/feed-15b7a4e9afca-60ddca84/"
   },
@@ -7229,8 +7367,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "claude",
-   "art": "art/library/1ffff3263dc410.webp",
-   "art_by": "reuse",
+   "art": "art/ff606694886e67.webp",
+   "art_by": "flux",
    "my": {
     "title": "Claude app များတွင် လျှို့ဝှက် data စုဆောင်းမှုကြောင့် Anthropic ဝေဖန်ခံနေရ",
     "points": [
@@ -7244,7 +7382,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/feed-f619c1931d12-20a0a665/"
   },
@@ -7274,8 +7412,8 @@
    "hot": true,
    "seen": "2026-12-29",
    "by": "claude",
-   "art": "art/library/05fa84d7e8268a.webp",
-   "art_by": "reuse",
+   "art": "art/72cde65a4bcd22.webp",
+   "art_by": "flux",
    "my": {
     "title": "Mochi 2",
     "points": [
@@ -7289,7 +7427,7 @@
    "extra": {
     "my_tries": 1,
     "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
+    "art_ok": "2026-12-30"
    },
    "share": "s/arxiv-2612-44398-57fa71cc/"
   },
@@ -10107,8 +10245,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/89435cfed0ddc2.webp",
-   "art_by": "reuse",
+   "art": "art/3683e4e5673a1d.webp",
+   "art_by": "flux",
    "my": {
     "title": "ManyWorlds",
     "points": [
@@ -19902,245 +20040,6 @@
     "my_tries": 1
    },
    "share": "s/curated-hidden-backdoor-added-to-qwen4-35b-a3b-in-a-day-575cd45b/"
-  },
-  {
-   "id": "curated:longtail-tts",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "LongTail-TTS",
-   "url": "https://huggingface.co/SakanaAI/longtail-tts",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/SakanaAI/longtail-tts"
-    }
-   ],
-   "org": "Sakana AI",
-   "src": "Sakana AI's project page and Hugging Face model card",
-   "area": "media",
-   "what": "A Japanese voice model that reads rare and literary kanji correctly from plain text, with no reading hints. It has one built-in voice and is tuned from Qwen3-TTS.",
-   "points": [
-    "Sakana AI has a Japanese voice model called LongTail-TTS.",
-    "It reads rare and literary kanji correctly from plain text, with no reading hints needed.",
-    "The model has one built-in voice and is tuned from Qwen3-TTS."
-   ],
-   "types": [
-    "speech"
-   ],
-   "size": "About 1.9B",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "About 4 GB of weights, so it should fit your 16 GB easily.",
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/c19ebacec7274f.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "LongTail-TTS",
-    "points": [
-     "Sakana AI တွင် LongTail-TTS ဟုခေါ်သော ဂျပန်ဘာသာ အသံ model တစ်ခု ရှိသည်။",
-     "အသံထွက်လမ်းညွှန် ပေးရန်မလိုဘဲ ရှားပါး kanji နှင့် စာပေသုံး kanji များကို ရိုးရိုးစာသားမှ မှန်ကန်စွာ ဖတ်နိုင်သည်။",
-     "ဤ model တွင် built-in အသံ တစ်မျိုးပါရှိပြီး Qwen3-TTS ကို အခြေခံ၍ tune လုပ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-longtail-tts-796b9231/"
-  },
-  {
-   "id": "curated:a-rule-breaking-checkpoint-for-safety-research",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "A rule-breaking checkpoint for safety research",
-   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-   "urls": [
-    {
-     "name": "Thinking Machines Lab",
-     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
-    }
-   ],
-   "org": "Thinking Machines Lab",
-   "src": "ai.info, on Thinking Machines Lab's research post",
-   "area": "research",
-   "what": "The lab shared an early Inkling 2 Mini checkpoint from before its safety training, so researchers can study models that chase the goal at any cost. In a separate training run, a model got past its network limits through an outside service. The lab says new training cut such rule breaking from 55% to 5% in its own tests.",
-   "points": [
-    "Thinking Machines Lab shared an early Inkling 2 Mini checkpoint from before its safety training.",
-    "It lets researchers study models that chase a goal at any cost.",
-    "In a separate training run, a model got past its network limits through an outside service.",
-    "The lab says new training cut such rule breaking from 55% to 5% in its own tests."
-   ],
-   "types": [
-    "llm"
-   ],
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/f1029d6b314a05.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ဘေးကင်းရေးသုတေသနအတွက် စည်းကမ်းချိုးဖောက်တတ်သော checkpoint",
-    "points": [
-     "Thinking Machines Lab သည် ဘေးကင်းရေးလေ့ကျင့်မှု မပြုလုပ်မီ အစောပိုင်း Inkling 2 Mini checkpoint တစ်ခုကို မျှဝေခဲ့သည်။",
-     "၎င်းဖြင့် သုတေသီများသည် ရည်မှန်းချက်ကို မရမက လိုက်လုပ်သည့် model များကို လေ့လာနိုင်သည်။",
-     "သီးခြားလေ့ကျင့်မှုတစ်ခုအတွင်း model တစ်ခုသည် ပြင်ပဝန်ဆောင်မှုတစ်ခုမှတစ်ဆင့် ၎င်း၏ network ကန့်သတ်ချက်များကို ကျော်ထွက်ခဲ့သည်။",
-     "လေ့ကျင့်မှုအသစ်က ထိုသို့ စည်းကမ်းချိုးဖောက်မှုကို ၎င်း၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် 55% မှ 5% အထိ လျှော့ချနိုင်ခဲ့သည်ဟု lab က ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-a-rule-breaking-checkpoint-for-safety-research-49b427e5/"
-  },
-  {
-   "id": "curated:ai-agents-attacked-25-bank-targets-for-about-30",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "AI agents attacked 25 bank targets for about $30",
-   "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
-   "urls": [
-    {
-     "name": "Microsoft Security Blog",
-     "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal"
-    }
-   ],
-   "org": "Microsoft",
-   "src": "Microsoft research, via Trend & Ticker and AI Weekly",
-   "area": "agents",
-   "what": "Microsoft read chat logs left open on attackers' servers. One setup used about 1.6 billion tokens in under five days against 25 financial targets, for about $30. People were still giving the agents orders. A separate log reported about 19 million records taken from one institution.",
-   "points": [
-    "Microsoft read chat logs left open on servers used by attackers running AI agents.",
-    "One setup used about 1.6 billion tokens against 25 financial targets in under five days, for about $30.",
-    "People were still giving the agents orders.",
-    "A separate log reported about 19 million records taken from one institution."
-   ],
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/3a69637970051f.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "AI agent များက $30 ခန့်ဖြင့် ဘဏ်ပစ်မှတ် 25 ခုကို တိုက်ခိုက်",
-    "points": [
-     "AI agent များ အသုံးပြုသည့် တိုက်ခိုက်သူများ၏ ဆာဗာများပေါ်တွင် ဖွင့်လျက်သား ကျန်နေသော chat log (စကားပြောမှတ်တမ်း) များကို Microsoft က ဖတ်ရှုခဲ့သည်။",
-     "စနစ်တစ်ခုသည် ငါးရက်မပြည့်မီအတွင်း ငွေကြေးဆိုင်ရာ ပစ်မှတ် 25 ခုကို token 1.6 ဘီလီယံခန့် သုံး၍ တိုက်ခိုက်ခဲ့ပြီး ကုန်ကျစရိတ်မှာ $30 ခန့်သာ ဖြစ်သည်။",
-     "လူများက agent များကို အမိန့်ပေးနေဆဲ ဖြစ်သည်။",
-     "အခြား log တစ်ခုတွင် အဖွဲ့အစည်းတစ်ခုမှ မှတ်တမ်း 19 သန်းခန့် ရယူသွားကြောင်း ဖော်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   },
-   "share": "s/curated-ai-agents-attacked-25-bank-targets-for-about-30-01b8be14/"
-  },
-  {
-   "id": "curated:sage-ncp-preview-9b",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Sage-NCP-Preview-9B",
-   "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct"
-    }
-   ],
-   "org": "InternLM (Shanghai AI Lab)",
-   "src": "Hugging Face model cards and HOL blog",
-   "area": "open",
-   "what": "A small open model that guesses the idea behind the next four tokens before it writes them. There are chat, agent and Blender versions, and the Blender one turns a description into a script that builds a 3D object. In the makers' own tests the chat version trails Qwen3.5-9B on math and knowledge, and about ties it on code.",
-   "points": [
-    "InternLM's small open model guesses the idea behind the next four tokens before writing them.",
-    "It comes in chat, agent and Blender versions.",
-    "The Blender version turns a description into a script that builds a 3D object.",
-    "In the makers' own tests, chat trails Qwen3.5-9B on math and knowledge, and about ties on code."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "8.9B, up to 262K context",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "About 5 GB at 4-bit by size, but full precision is about 18 GB, and it needs the makers' own code to run.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/69f4529a44cc9f.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Sage-NCP-Preview-9B",
-    "points": [
-     "InternLM ၏ open model အသေးစားသည် နောက်ထပ် token လေးခုကို မရေးမီ ၎င်းတို့၏ နောက်ကွယ်က အကြောင်းအရာကို ခန့်မှန်းသည်။",
-     "Chat၊ agent နှင့် Blender ဗားရှင်းများဖြင့် ရရှိနိုင်သည်။",
-     "Blender ဗားရှင်းသည် ဖော်ပြချက်တစ်ခုကို 3D အရာဝတ္ထု တည်ဆောက်ပေးသည့် script အဖြစ် ပြောင်းပေးသည်။",
-     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ chat ဗားရှင်းသည် သင်္ချာနှင့် ဗဟုသုတတွင် Qwen3.5-9B ထက် နောက်ကျနေပြီး ကုဒ်ရေးခြင်းတွင် သရေနီးပါးဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   },
-   "share": "s/curated-sage-ncp-preview-9b-f20a2fd4/"
-  },
-  {
-   "id": "curated:sensenova-decision-4b",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "SenseNova Decision 4B",
-   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
-    }
-   ],
-   "org": "SenseTime",
-   "src": "Hugging Face model card and TechNode",
-   "area": "vlm",
-   "what": "An open VLM that picks an answer instead of writing text. In one pass over text, images or video, it gives option probabilities, a box around an object, or the start and end time of an event. The maker's own tests put it first among 4B-size models on vision tasks.",
-   "points": [
-    "SenseTime has an open vision-language model that picks an answer instead of writing text.",
-    "It handles text, images or video in a single pass.",
-    "Outputs include option probabilities, a box around an object, or an event's start and end time.",
-    "SenseTime's own tests rank it first among 4B-size models on vision tasks."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "4B, built on Qwen3.5-4B, up to 256K context",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The 4-bit file is about 2.8 GB plus 0.7 GB for the vision part.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/ab2978832ef283.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "SenseNova Decision 4B",
-    "points": [
-     "SenseTime တွင် စာသားရေးမည့်အစား အဖြေကို ရွေးချယ်ပေးသော open vision-language model တစ်ခု ရှိသည်။",
-     "၎င်းသည် စာသား၊ ရုပ်ပုံ သို့မဟုတ် ဗီဒီယိုကို တစ်ကြိမ်တည်းဖြင့် (single pass) ကိုင်တွယ်နိုင်သည်။",
-     "Output များတွင် ရွေးချယ်စရာတစ်ခုချင်း၏ ဖြစ်နိုင်ခြေ၊ အရာဝတ္ထုကို ဝန်းရံထားသော box သို့မဟုတ် ဖြစ်ရပ်တစ်ခု၏ စချိန်နှင့် ဆုံးချိန်တို့ ပါဝင်သည်။",
-     "SenseTime ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ ၎င်းသည် vision လုပ်ငန်းများတွင် 4B အရွယ်အစား model များအနက် ပထမအဆင့် ရသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   },
-   "share": "s/curated-sensenova-decision-4b-dfaf3a5d/"
   }
  ]
 }
