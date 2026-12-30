@@ -2341,6 +2341,122 @@
  ],
  "items": [
   {
+   "id": "curated:spar-4b",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "SPAR-4B",
+   "url": "https://huggingface.co/manyuan97/SPAR-4B-RL-RoboDojo",
+   "urls": [
+    {
+     "name": "Hugging Face, two-arm version",
+     "url": "https://huggingface.co/manyuan97/SPAR-4B-RL-RoboDojo"
+    },
+    {
+     "name": "Hugging Face, LIBERO version",
+     "url": "https://huggingface.co/manyuan97/SPAR-4B-RL-LIBERO-Fast"
+    },
+    {
+     "name": "SPAR project page",
+     "url": "https://manyuan97.github.io/spar/"
+    }
+   ],
+   "org": "Meituan Robotics",
+   "src": "Hugging Face model cards and the SPAR project page",
+   "area": "vlm",
+   "what": "New small open VLMs that control robot arms by writing the next move as plain text, with no extra robot part added to the model. The makers report 99.55% success on LIBERO, an easier simulated test, but only about 16% on RoboDojo, a hard two-arm one. The project page shows real-robot videos, but gives no real-robot success rate.",
+   "size": "4B, about 9 GB, or 4.9 GB for the shrunk version",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The full file is about 9 GB, so it should fit your 16 GB. The makers' speed figures come from a bigger RTX 5090D.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-spar-4b-adf2926e/"
+  },
+  {
+   "id": "curated:unimundi",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "UniMundi",
+   "url": "https://huggingface.co/HankYang428/UniMundi-MG",
+   "urls": [
+    {
+     "name": "UniMundi-MG model card",
+     "url": "https://huggingface.co/HankYang428/UniMundi-MG"
+    },
+    {
+     "name": "UniMundi-H3 model card",
+     "url": "https://huggingface.co/HankYang428/UniMundi-H3"
+    },
+    {
+     "name": "UniMundi-Data card",
+     "url": "https://huggingface.co/datasets/HankYang428/UniMundi-Data"
+    }
+   ],
+   "org": "HankYang428",
+   "src": "Hugging Face model and dataset cards",
+   "area": "vlm",
+   "what": "Open models and data for shared worlds, where several players or cars see the same scene from their own cameras. You give it a plain gray 3D video and a first picture, and it paints a realistic view for each player. The data has about 38,600 views, including Minecraft, Counter-Strike 2 and CARLA driving scenes. The paper isn't out yet, and the cards give no test scores.",
+   "size": "20 GB main file at full precision for UniMundi-MG",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "The main file is about 10 GB at half precision, plus a text encoder and a depth model. The maker tested it only on a data center GPU.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-unimundi-1fc6f5dc/"
+  },
+  {
+   "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Huawei expects record sales and tight AI chip supply",
+   "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/",
+   "urls": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/huawei-record-revenue-1-trillion-yuan-ai-computing-123026"
+    },
+    {
+     "name": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/huawei-posts-1-trillion-yuan-in-sales-warns-of-tight-ai-chip-supply"
+    }
+   ],
+   "org": "Huawei",
+   "src": "TechNode and Quartz, on Huawei's New Year message",
+   "area": "other",
+   "what": "Huawei expects 2026 sales above 1 trillion yuan, about $150 billion, a company record. Its chairman says the Ascend 950 AI chips are now used at large scale by internet companies and AI model makers. Huawei also warns that supply of advanced chips will stay tight.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-huawei-expects-record-sales-and-tight-ai-chip-supply-46390c5b/"
+  },
+  {
+   "id": "curated:xiaoyuan-assistant-app",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Xiaoyuan assistant app",
+   "url": "https://news.qq.com/rain/a/20261229A0G0KB00",
+   "urls": [
+    {
+     "name": "Tencent News",
+     "url": "https://news.qq.com/rain/a/20261229A0G0KB00"
+    },
+    {
+     "name": "21st Century Business Herald",
+     "url": "https://www.21jingji.com/article/20261230/herald/de71ca75e9d124bf997c0e2381fbf901.html"
+    }
+   ],
+   "org": "Tencent",
+   "src": "Tencent News and 21st Century Business Herald",
+   "area": "agents",
+   "what": "A personal AI assistant that does tasks on your phone, such as booking flights, ordering food and calling restaurants. It connects to all WeChat mini programs and asks you before it orders or calls. It is on app stores in China, but you still need an invite code to use it.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-xiaoyuan-assistant-app-41dae064/"
+  },
+  {
    "id": "curated:xiaomi-robotics-2",
    "kind": "post",
    "date": "2026-12-30",
