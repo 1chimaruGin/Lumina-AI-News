@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:32+09:00",
+ "updated": "2026-12-31T02:19+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,23 +708,23 @@
    "date": "2026-12-31",
    "period": "Dec 31",
    "by": "claude",
-   "lead": "The FBI is reportedly investigating the theft of code from two new Gemini AI models.",
-   "point": "The FBI is reportedly investigating the theft of code from two new Gemini AI models.",
+   "lead": "The FBI is reportedly investigating the theft of code from two Google Gemini AI models.",
+   "point": "The FBI is reportedly investigating the theft of code from two Google Gemini AI models.",
    "blocks": [
     {
      "id": "feed:cbb9f8e25f6f",
      "area": "other",
-     "head": "FBI reportedly probes Gemini code theft",
+     "head": "FBI reportedly investigates Gemini code theft",
      "text": "Hackers reportedly stole code from two recently released Gemini models. Google is said to be working with the FBI."
     },
     {
      "id": "curated:spar-4b",
      "area": "vlm",
-     "head": "Small open model steers robots with text",
-     "text": "Meituan's SPAR-4B writes robot moves as plain text. Its makers report 99.55% on an easier simulated test, but about 16% on a hard two-arm one.",
+     "head": "Small open model steers robot arms with text",
+     "text": "Meituan's SPAR-4B writes each robot move as plain text. Its makers report strong results on an easy simulated test, but weak ones on a hard two-arm test.",
      "viz": {
       "kind": "compare",
-      "title": "SPAR-4B success, reported by its makers",
+      "title": "SPAR-4B success in two robot tests",
       "unit": "%",
       "rows": [
        {
@@ -743,8 +743,8 @@
     {
      "id": "feed:932ab6afe653",
      "area": "vlm",
-     "head": "ByteDance launches SeedWorld world model",
-     "text": "It generates interactive 4D worlds with physics, long-term memory and sound. The preview is open only to invited corporate partners."
+     "head": "ByteDance launches SeedWorld, an interactive world model",
+     "text": "It generates 4D worlds with physics, long-term memory and sound. The preview is open only to invited corporate partners."
     },
     {
      "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
@@ -755,18 +755,18 @@
     {
      "id": "curated:xiaoyuan-assistant-app",
      "area": "agents",
-     "head": "Tencent's assistant app does phone tasks",
-     "text": "Xiaoyuan books flights, orders food and calls restaurants, asking before it orders or calls. Users in China still need an invite code."
+     "head": "Tencent's phone assistant books, orders and calls",
+     "text": "Xiaoyuan asks you before it orders or calls. It is on app stores in China, but needs an invite code."
     },
     {
      "id": "curated:unimundi",
      "area": "vlm",
-     "head": "Open models build shared multi-player worlds",
-     "text": "UniMundi turns plain gray 3D video and a first picture into realistic views for each player. No paper or test scores are out yet."
+     "head": "UniMundi opens models for shared worlds",
+     "text": "It turns plain gray 3D video into a realistic view for each player. The paper isn't out, and no test scores are given."
     }
    ],
-   "trend": "Chinese companies are behind many of today's releases, from robot control to world models and phone assistants. Several come with limited access or missing test results.",
-   "focus": "SPAR-4B needs no added robot part, but gives no real-robot success rate. SeedWorld's developers say early experiments helped real robots complete tasks more often.",
+   "trend": "AI is moving from chat to action, in robots, phones and interactive worlds. Several launches still have limited access or limited test evidence.",
+   "focus": "SPAR-4B controls robots without an added robot part, but gives no real-robot success rate. SeedWorld's developers say early experiments helped real robots complete tasks more often.",
    "refs": [
     {
      "id": "feed:cbb9f8e25f6f",
@@ -812,49 +812,49 @@
     }
    ],
    "my": {
-    "lead": "Gemini AI model အသစ်နှစ်ခုမှ code များ ခိုးယူခံရမှုကို FBI က စုံစမ်းစစ်ဆေးနေသည်ဟု သတင်းများအရ သိရသည်။",
-    "trend": "Robot ထိန်းချုပ်မှုမှ world model များနှင့် ဖုန်း assistant များအထိ ယနေ့ထုတ်ပြန်မှုများစွာ၏ နောက်ကွယ်တွင် တရုတ်ကုမ္ပဏီများ ရှိနေသည်။ အချို့တွင် အသုံးပြုခွင့် ကန့်သတ်ထားခြင်း သို့မဟုတ် စမ်းသပ်ရလဒ်များ မပါရှိခြင်းတို့ ရှိသည်။",
-    "focus": "SPAR-4B သည် robot အတွက် အပိုအစိတ်အပိုင်း ထည့်ရန်မလိုသော်လည်း robot အစစ်ဖြင့် အောင်မြင်နှုန်းကို ဖော်ပြမထားပါ။ အစောပိုင်း စမ်းသပ်မှုများက robot အစစ်များကို လုပ်ငန်းများ ပိုမိုမကြာခဏ ပြီးမြောက်စေရန် ကူညီခဲ့သည်ဟု SeedWorld ၏ developer များက ဆိုသည်။",
-    "src": "e089728eb020",
+    "lead": "Google Gemini AI model နှစ်ခုမှ code ခိုးယူခံရမှုကို FBI က စုံစမ်းစစ်ဆေးနေကြောင်း သတင်းများအရ သိရသည်။",
+    "trend": "AI သည် robot များ၊ ဖုန်းများနှင့် အပြန်အလှန်တုံ့ပြန်နိုင်သော ကမ္ဘာများတွင် စကားပြောခြင်းမှ လုပ်ဆောင်ခြင်းသို့ ကူးပြောင်းနေသည်။ အသစ်ထုတ်လွှင့်မှု အတော်များများတွင် အသုံးပြုခွင့် သို့မဟုတ် စမ်းသပ်မှုအထောက်အထား ကန့်သတ်ချက်ရှိနေဆဲဖြစ်သည်။",
+    "focus": "SPAR-4B သည် robot အတွက် အစိတ်အပိုင်း ထပ်မထည့်ဘဲ robot များကို ထိန်းချုပ်သော်လည်း robot အစစ်ဖြင့် အောင်မြင်မှုနှုန်းကို ဖော်ပြထားခြင်း မရှိပါ။ အစောပိုင်း စမ်းသပ်မှုများက robot အစစ်များကို လုပ်ငန်းများ ပိုမိုမကြာခဏ ပြီးမြောက်စေရန် ကူညီခဲ့ကြောင်း SeedWorld ၏ developer များက ဆိုသည်။",
+    "src": "cdd227c8b7b0",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
       "head": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေဟုဆို",
-      "text": "မကြာသေးမီက ထုတ်ပြန်ခဲ့သော Gemini model နှစ်ခုမှ code များကို hacker များ ခိုးယူခဲ့သည်ဟု သိရသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
+      "text": "Hacker များသည် မကြာသေးမီက ထုတ်လွှင့်ထားသော Gemini model နှစ်ခုမှ code များကို ခိုးယူခဲ့ကြောင်း သတင်းများအရ သိရသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
      },
      {
-      "head": "Robot များကို စာသားဖြင့် ထိန်းချုပ်သည့် open model ငယ်",
-      "text": "Meituan ၏ SPAR-4B သည် robot လှုပ်ရှားမှုများကို ရိုးရိုးစာသားအဖြစ် ရေးသားသည်။ ပိုလွယ်သော simulation စမ်းသပ်မှုတွင် 99.55% ရှိသော်လည်း ခက်ခဲသော လက်နှစ်ဖက်သုံး စမ်းသပ်မှုတွင် 16% ခန့်သာ ရှိသည်ဟု ထုတ်လုပ်သူများက ဖော်ပြသည်။",
+      "head": "Open model အသေးက robot လက်တံများကို စာသားဖြင့် ထိန်းချုပ်",
+      "text": "Meituan ၏ SPAR-4B သည် robot ၏ လှုပ်ရှားမှုတိုင်းကို ရိုးရိုးစာသားအဖြစ် ရေးသည်။ လွယ်ကူသော simulation စမ်းသပ်မှုတွင် ရလဒ်ကောင်းကြောင်း ဖန်တီးသူများက ဆိုသည်။ သို့သော် ခက်ခဲသော လက်နှစ်ဖက် စမ်းသပ်မှုတွင် ရလဒ်အားနည်းသည်။",
       "viz": {
-       "title": "ထုတ်လုပ်သူများ ဖော်ပြသည့် SPAR-4B အောင်မြင်နှုန်း",
+       "title": "Robot စမ်းသပ်မှုနှစ်ခုတွင် SPAR-4B ၏ အောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
          "label": "LIBERO",
-         "note": "ပိုလွယ်သော simulation စမ်းသပ်မှု"
+         "note": "ပိုလွယ်ကူသော simulation စမ်းသပ်မှု"
         },
         {
          "label": "RoboDojo",
-         "note": "ခက်ခဲသော လက်နှစ်ဖက်သုံး စမ်းသပ်မှု၊ ခန့်မှန်းခြေ"
+         "note": "ခက်ခဲသော လက်နှစ်ဖက် စမ်းသပ်မှု၊ ခန့်မှန်းခြေ"
         }
        ]
       }
      },
      {
-      "head": "ByteDance က SeedWorld world model ကို မိတ်ဆက်",
-      "text": "၎င်းသည် ရူပဗေဒသဘောတရား၊ ရေရှည်မှတ်ဉာဏ်နှင့် အသံတို့ပါဝင်သော အပြန်အလှန်တုံ့ပြန်နိုင်သည့် 4D ကမ္ဘာများကို ဖန်တီးသည်။ Preview ကို ဖိတ်ကြားထားသော လုပ်ငန်းမိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
+      "head": "ByteDance က အပြန်အလှန်တုံ့ပြန်နိုင်သော world model SeedWorld ကို မိတ်ဆက်",
+      "text": "ယင်းသည် ရူပဗေဒ၊ ရေရှည်မှတ်ဉာဏ်နှင့် အသံ ပါဝင်သော 4D ကမ္ဘာများကို ဖန်တီးပေးသည်။ Preview ကို ဖိတ်ကြားထားသော ကော်ပိုရိတ်မိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
      },
      {
       "head": "Huawei က စံချိန်တင်ရောင်းအားနှင့် chip ရှားပါးမှုကို မျှော်မှန်း",
-      "text": "Huawei သည် 2026 ရောင်းအား 1 trillion yuan (150 billion ဒေါ်လာခန့်) ကျော်မည်ဟု မျှော်မှန်းထားသည်။ အဆင့်မြင့် chip များ ဆက်လက်ရှားပါးနေမည်ဟု ၎င်းက သတိပေးသည်။"
+      "text": "Huawei သည် 2026 ရောင်းအား ယွမ် 1 trillion ကျော် (ဒေါ်လာ 150 billion ခန့်) ရှိမည်ဟု မျှော်မှန်းထားသည်။ အဆင့်မြင့် chip များ ဆက်လက်ရှားပါးနေမည်ဟု ကုမ္ပဏီက သတိပေးသည်။"
      },
      {
-      "head": "Tencent ၏ assistant app က ဖုန်းလုပ်ငန်းများ ဆောင်ရွက်ပေး",
-      "text": "Xiaoyuan သည် လေယာဉ်လက်မှတ်ကြိုတင်မှာယူခြင်း၊ အစားအစာမှာယူခြင်းနှင့် စားသောက်ဆိုင်များသို့ ဖုန်းခေါ်ခြင်းတို့ကို ဆောင်ရွက်ပေးပြီး မမှာယူမီ သို့မဟုတ် ဖုန်းမခေါ်မီ ခွင့်တောင်းသည်။ တရုတ်ရှိ အသုံးပြုသူများအတွက် ဖိတ်ကြားမှု code လိုအပ်ဆဲ ဖြစ်သည်။"
+      "head": "Tencent ၏ ဖုန်း assistant က ကြိုတင်စာရင်းသွင်း၊ မှာယူ၊ ဖုန်းခေါ်ပေး",
+      "text": "Xiaoyuan သည် မမှာယူမီ သို့မဟုတ် ဖုန်းမခေါ်မီ အသုံးပြုသူကို မေးမြန်းသည်။ ၎င်းကို တရုတ်နိုင်ငံရှိ app store များတွင် ရနိုင်သော်လည်း ဖိတ်ကြားမှု code လိုအပ်သည်။"
      },
      {
-      "head": "Open model များက ကစားသမားများစွာ မျှဝေသုံးနိုင်သော ကမ္ဘာများ တည်ဆောက်",
-      "text": "UniMundi သည် ရိုးရိုးမီးခိုးရောင် 3D video နှင့် ပထမရုပ်ပုံတစ်ပုံကို ကစားသမားတစ်ဦးစီအတွက် လက်တွေ့ဆန်သော မြင်ကွင်းများအဖြစ် ပြောင်းလဲပေးသည်။ Paper သို့မဟုတ် စမ်းသပ်အမှတ်များ မထွက်ရှိသေးပါ။"
+      "head": "UniMundi က မျှဝေအသုံးပြုသော ကမ္ဘာများအတွက် model များကို ဖွင့်ပေး",
+      "text": "ယင်းသည် ရိုးရိုးမီးခိုးရောင် 3D video ကို ကစားသူတစ်ဦးစီအတွက် လက်တွေ့ဆန်သော မြင်ကွင်းအဖြစ် ပြောင်းလဲပေးသည်။ သုတေသနစာတမ်း မထွက်ရှိသေးဘဲ စမ်းသပ်မှုရမှတ်များကိုလည်း ဖော်ပြထားခြင်း မရှိပါ။"
      }
     ]
    }
@@ -3778,6 +3778,45 @@
     "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/31/feed-14b2d5809146-39a277cb/"
+  },
+  {
+   "id": "feed:3ec2e464019b",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "South Korea lets government staff hang up on AI agents",
+   "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "South Korea has issued emergency guidelines that let government employees decide whether to hang up when an AI agent calls them.",
+   "body": "South Korea has issued emergency guidelines on phone calls made by AI agents. Government employees may now use their own judgment and hang up on such calls.\n\nThe use of these apps is growing fast. One AI calling app went up roughly 50-fold in weekly users in less than two months, to about 1.17 million.\n\nThe news is relevant to teams building agents that place phone calls, and to public offices that receive them.",
+   "why": "If you build agents that make phone calls, government offices in South Korea may now end those calls, so your product needs another way to finish the task.",
+   "points": [
+    "South Korea issued emergency guidelines on AI agents that call government employees.",
+    "Staff can choose to hang up on these calls.",
+    "One such app grew roughly 50-fold in under two months to about 1.17 million weekly users.",
+    "It matters most to teams building phone agents and to public offices that take calls."
+   ],
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/29c937bf96f196.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "တောင်ကိုရီးယားက အစိုးရဝန်ထမ်းများအား AI agent များ၏ ဖုန်းကို ချခွင့်ပြု",
+    "points": [
+     "တောင်ကိုရီးယားသည် အစိုးရဝန်ထမ်းများထံ ဖုန်းခေါ်ဆိုသော AI agent များနှင့်ပတ်သက်၍ အရေးပေါ်လမ်းညွှန်ချက်များ ထုတ်ပြန်ခဲ့သည်။",
+     "ဝန်ထမ်းများသည် ယင်းဖုန်းခေါ်ဆိုမှုများကို ဖုန်းချရန် ရွေးချယ်နိုင်ပါသည်။",
+     "ထိုသို့သော app တစ်ခုသည် နှစ်လမပြည့်မီအတွင်း အကြမ်းဖျင်း 50 ဆ တိုးလာပြီး အပတ်စဉ်အသုံးပြုသူ 1.17 million ခန့်အထိ ရောက်ရှိခဲ့သည်။",
+     "ဤကိစ္စသည် ဖုန်း agent များ တည်ဆောက်နေသော အဖွဲ့များနှင့် ဖုန်းခေါ်ဆိုမှုများကို လက်ခံဖြေကြားရသော အစိုးရရုံးများအတွက် အရေးအကြီးဆုံး ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-3ec2e464019b-9e869feb/"
   },
   {
    "id": "paper:2612.47147",
@@ -20155,48 +20194,6 @@
     "art_ok": "2026-12-27"
    },
    "share": "s/arxiv-2612-40652-b2bf4fe5/"
-  },
-  {
-   "id": "arxiv:2612.40608",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "Auriga-Atom",
-   "url": "http://arxiv.org/abs/2612.40608v1",
-   "org": "Chengcheng Wang et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A two-arm robot action model used in a four-layer control system that pairs frozen vision-language planners with frozen action models.",
-   "body": "Planners based on vision-language models can check long plans but are costly, while fast action models drift on tight clearances and multi-stage tasks. The authors extend their Auriga harness to combine both without changing the weights of either.\n\nThe stack adds structured conditioning, runtime supervision and trajectory refinement. Auriga-Atom is paired with a Trajectory Refiner and a read-only confidence Judge.\n\nOn RoboAtomic, a benchmark of 12 action models, Auriga-Atom ranks first with 45.97, against 38.95 for WALL-OSS. Across 16 RoboDojo tasks in simulation, the full system completes 52.3% of 800 episodes. It is for people building two-arm robot systems.",
-   "why": "It shows a way to combine existing planners and action models through interfaces instead of joint retraining.",
-   "points": [
-    "A four-layer system connects frozen planners to frozen action models.",
-    "Auriga-Atom scores 45.97 on RoboAtomic, against 38.95 for WALL-OSS.",
-    "The full system completes 418 of 800 simulated RoboDojo episodes.",
-    "It is for builders of two-arm robot systems."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/66d71092bf24bc.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Auriga-Atom",
-    "points": [
-     "အလွှာ 4 ခုပါ စနစ်တစ်ခုက frozen (ပြင်ဆင်မှုမလုပ်ဘဲ ထားသော) planner များကို frozen action model များနှင့် ချိတ်ဆက်ပေးသည်။",
-     "Auriga-Atom သည် RoboAtomic တွင် 45.97 ရမှတ်ရရှိပြီး WALL-OSS က 38.95 ရရှိသည်။",
-     "စနစ်အပြည့်အစုံသည် simulation ပြုလုပ်ထားသော RoboDojo episode 800 အနက် 418 ခုကို ပြီးမြောက်အောင် လုပ်ဆောင်နိုင်သည်။",
-     "၎င်းသည် လက်နှစ်ဖက်ပါ robot စနစ်များ တည်ဆောက်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/arxiv-2612-40608-bab2908a/"
   }
  ]
 }
