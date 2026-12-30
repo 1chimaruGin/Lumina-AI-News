@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:32+09:00",
+ "updated": "2026-12-31T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,35 +708,52 @@
    "date": "2026-12-31",
    "period": "Dec 31",
    "by": "claude",
-   "lead": "SpaceX reportedly used Anthropic's Claude in secret to help train Grok for over a year.",
-   "point": "SpaceX reportedly used Anthropic's Claude in secret to help train Grok for over a year.",
+   "lead": "SpaceX reportedly trained Grok on Anthropic's Claude in secret for more than a year.",
+   "point": "SpaceX reportedly trained Grok on Anthropic's Claude in secret for more than a year.",
    "blocks": [
     {
      "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
      "area": "frontier",
-     "head": "SpaceX reportedly trained Grok on Claude",
-     "text": "The New York Times says this broke Anthropic's terms. SpaceX shut down the projects after Anthropic complained."
+     "head": "SpaceX reportedly trained Grok on Claude's answers",
+     "text": "The New York Times says this ran for over a year, against Anthropic's terms. SpaceX shut the projects down after Anthropic complained."
     },
     {
      "id": "feed:cbb9f8e25f6f",
      "area": "other",
-     "head": "FBI reportedly investigates Gemini code theft",
+     "head": "FBI reportedly investigating Gemini code theft",
      "text": "Hackers stole code from two recently released Gemini models, according to the report. Google is reportedly working with the FBI."
     },
     {
      "id": "curated:new-york-s-ai-safety-law-starts-january-1",
      "area": "other",
-     "head": "New York's AI safety law starts tomorrow",
-     "text": "The largest AI developers must publish safety plans and report serious incidents within 72 hours. Fines reach $1 million at first, then $3 million."
+     "head": "New York's AI safety law starts January 1",
+     "text": "The largest AI developers must publish safety plans and report serious incidents quickly. Fines reach $1 million at first, then $3 million.",
+     "viz": {
+      "kind": "compare",
+      "title": "Deadline to report serious safety incidents",
+      "unit": "hours",
+      "rows": [
+       {
+        "label": "Serious incident",
+        "value": 72,
+        "note": "Standard deadline"
+       },
+       {
+        "label": "Immediate danger",
+        "value": 24,
+        "note": "People are at immediate risk"
+       }
+      ]
+     }
     },
     {
      "id": "curated:spar-4b",
      "area": "vlm",
-     "head": "SPAR-4B controls robot arms with plain text",
-     "text": "Meituan's small open model does well on an easier simulated test but struggles on a hard two-arm one. It gives no real-robot success rate.",
+     "head": "Small open model steers robot arms with text",
+     "text": "Meituan's SPAR-4B does very well on an easy simulated test but poorly on a hard one. It gives no real-robot success rate.",
      "viz": {
       "kind": "compare",
-      "title": "SPAR-4B success in simulation, maker-reported",
+      "title": "SPAR-4B success in simulation, makers' numbers",
       "unit": "%",
       "rows": [
        {
@@ -753,20 +770,20 @@
      }
     },
     {
-     "id": "feed:932ab6afe653",
+     "id": "curated:gram",
      "area": "vlm",
-     "head": "ByteDance launches SeedWorld world model",
-     "text": "It generates interactive 4D worlds with physics, long-term memory and sound. The preview is open only to invited corporate partners."
+     "head": "GRAM helps robots handle changing heights",
+     "text": "It locates hands and objects in 3D before moving. On a real humanoid, it averaged 50% to 78% in the makers' own tests."
     },
     {
-     "id": "curated:tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027",
-     "area": "other",
-     "head": "TSMC reportedly plans record 2027 spending",
-     "text": "Taiwan's Commercial Times reports $80 billion for new factories in the US and Taiwan. TSMC has not given a 2027 figure."
+     "id": "feed:932ab6afe653",
+     "area": "vlm",
+     "head": "ByteDance launches SeedWorld, an interactive world model",
+     "text": "It generates 4D worlds with physics, sound and long-term memory. The preview is open only to invited corporate partners."
     }
    ],
-   "trend": "Protecting AI models is a growing concern, with reports of both misuse and code theft. Chip demand also looks strong, as Huawei warns of tight supply.",
-   "focus": "SPAR-4B shows a VLM can control robot arms without an added robot part, but hard tasks remain weak. UniMundi adds open multi-view world data, though without test scores.",
+   "trend": "AI labs face growing pressure to protect their models and code. New York is also adding legal duties for the largest developers.",
+   "focus": "SPAR-4B and GRAM are the VLA releases to check, but GRAM's run code is still missing. For world models, UniMundi offers open multi-view data, while SeedWorld is invite-only.",
    "refs": [
     {
      "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
@@ -797,64 +814,78 @@
      "share": "s/2026-12/31/curated-spar-4b-adf2926e/"
     },
     {
+     "id": "curated:gram",
+     "title": "GRAM",
+     "url": "https://huggingface.co/xpeng-robotics/GRAM",
+     "src": "Hugging Face model card, project page and paper",
+     "share": "s/2026-12/31/curated-gram-d6e567c2/"
+    },
+    {
      "id": "feed:932ab6afe653",
      "title": "SeedWorld",
      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
      "src": "The Decoder",
      "share": "s/2026-12/31/feed-932ab6afe653-a3f282e8/"
-    },
-    {
-     "id": "curated:tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027",
-     "title": "TSMC reportedly plans to spend a record $80 billion in 2027",
-     "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
-     "src": "Fortune, on a Commercial Times report",
-     "share": "s/2026-12/31/curated-tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027-fc187420/"
     }
    ],
    "my": {
-    "lead": "SpaceX သည် Grok ကို လေ့ကျင့်ရာတွင် အထောက်အကူရရန် Anthropic ၏ Claude ကို တစ်နှစ်ကျော်ကြာ လျှို့ဝှက်အသုံးပြုခဲ့သည်ဟု သတင်းများက ဆိုသည်။",
-    "trend": "AI model များကို ကာကွယ်ရေးသည် ပိုမိုစိုးရိမ်ဖွယ်ဖြစ်လာပြီး အလွဲသုံးစားမှုနှင့် code ခိုးယူမှု သတင်းများ ထွက်ပေါ်နေသည်။ Huawei က ထောက်ပံ့မှု ကျပ်တည်းကြောင်း သတိပေးထားသဖြင့် chip ဝယ်လိုအားလည်း မြင့်မားပုံရသည်။",
-    "focus": "SPAR-4B က VLM တစ်ခုသည် စက်ရုပ်အစိတ်အပိုင်း ထပ်မထည့်ဘဲ စက်ရုပ်လက်တံများကို ထိန်းချုပ်နိုင်ကြောင်း ပြသသော်လည်း ခက်ခဲသောလုပ်ငန်းများတွင် အားနည်းနေဆဲဖြစ်သည်။ UniMundi က ရှုထောင့်စုံ world data ကို အများသုံးရန် ထည့်ပေးသော်လည်း စမ်းသပ်မှုရမှတ်များ မပါဝင်ပါ။",
-    "src": "59de89081386",
+    "lead": "SpaceX သည် Anthropic ၏ Claude ကို အသုံးပြု၍ Grok ကို တစ်နှစ်ကျော်ကြာ လျှို့ဝှက်လေ့ကျင့်ခဲ့သည်ဟု သတင်းများအရ သိရသည်။",
+    "trend": "AI သုတေသနဌာနများသည် ၎င်းတို့၏ model နှင့် code များကို ကာကွယ်ရန် ဖိအားပိုမိုရင်ဆိုင်နေရသည်။ New York ကလည်း အကြီးဆုံး developer များအတွက် ဥပဒေရေးရာ တာဝန်များ ထပ်မံသတ်မှတ်နေသည်။",
+    "focus": "SPAR-4B နှင့် GRAM တို့သည် စစ်ဆေးကြည့်ရှုသင့်သော VLA ထုတ်ပြန်မှုများ ဖြစ်သော်လည်း GRAM ကို run ရန် code မှာ မရရှိနိုင်သေးပါ။ World model များအတွက် UniMundi က open multi-view data ကို ပေးထားပြီး SeedWorld မှာမူ ဖိတ်ကြားထားသူများအတွက်သာ ဖြစ်သည်။",
+    "src": "1d0eaaae45b7",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "SpaceX သည် Claude ဖြင့် Grok ကို လေ့ကျင့်ခဲ့ဟုဆို",
-      "text": "ယင်းသည် Anthropic ၏ စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့သည်ဟု The New York Times က ဆိုသည်။ Anthropic က တိုင်ကြားပြီးနောက် SpaceX သည် အဆိုပါ project များကို ရပ်ဆိုင်းခဲ့သည်။"
+      "head": "SpaceX သည် Claude ၏ အဖြေများဖြင့် Grok ကို လေ့ကျင့်ခဲ့သည်ဟုဆို",
+      "text": "ယင်းသို့ ပြုလုပ်မှုသည် Anthropic ၏ စည်းကမ်းချက်များကို ဆန့်ကျင်၍ တစ်နှစ်ကျော်ကြာခဲ့သည်ဟု The New York Times က ဆိုသည်။ Anthropic က တိုင်ကြားပြီးနောက် SpaceX သည် အဆိုပါ project များကို ရပ်ဆိုင်းခဲ့သည်။"
      },
      {
-      "head": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေဟုဆို",
-      "text": "မကြာသေးမီက ထုတ်ပြန်ခဲ့သော Gemini model နှစ်ခုမှ code များကို hacker များ ခိုးယူခဲ့သည်ဟု သတင်းတွင် ဖော်ပြထားသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
+      "head": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေသည်ဟုဆို",
+      "text": "Hacker များသည် မကြာသေးမီက ထုတ်ပြန်ထားသော Gemini model နှစ်ခုမှ code ကို ခိုးယူခဲ့ကြောင်း သတင်းတွင် ဖော်ပြထားသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု သိရသည်။"
      },
      {
-      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ မနက်ဖြန် စတင်မည်",
-      "text": "အကြီးဆုံး AI developer များသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြင်းထန်သောဖြစ်ရပ်များကို 72 နာရီအတွင်း သတင်းပို့ရမည်။ ဒဏ်ငွေမှာ ပထမအကြိမ်တွင် $1 million အထိ၊ ထို့နောက် $3 million အထိ ရှိသည်။"
-     },
-     {
-      "head": "SPAR-4B က ရိုးရိုးစာသားဖြင့် စက်ရုပ်လက်တံများကို ထိန်းချုပ်",
-      "text": "Meituan ၏ open model အသေးစားသည် ပိုလွယ်ကူသော simulation စမ်းသပ်မှုတွင် ကောင်းစွာစွမ်းဆောင်သော်လည်း ခက်ခဲသော လက်တံနှစ်ဖက်စမ်းသပ်မှုတွင် ရုန်းကန်ရသည်။ စက်ရုပ်အစစ်ဖြင့် အောင်မြင်မှုနှုန်းကို ဖော်ပြထားခြင်း မရှိပါ။",
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ January 1 တွင် စတင်မည်",
+      "text": "အကြီးဆုံး AI developer များသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြင်းထန်သော ဖြစ်ရပ်များကို အမြန်အစီရင်ခံရမည် ဖြစ်သည်။ ဒဏ်ငွေသည် ပထမအကြိမ်တွင် $1 million အထိ၊ ထို့နောက် $3 million အထိ ရှိသည်။",
       "viz": {
-       "title": "Simulation တွင် SPAR-4B ၏ အောင်မြင်မှု၊ ထုတ်လုပ်သူ၏ ဖော်ပြချက်",
-       "unit": "%",
+       "title": "ပြင်းထန်သော ဘေးကင်းရေးဖြစ်ရပ်များကို အစီရင်ခံရမည့် နောက်ဆုံးအချိန်",
+       "unit": "နာရီ",
        "rows": [
         {
-         "label": "LIBERO",
-         "note": "ပိုလွယ်ကူသော simulation စမ်းသပ်မှု"
+         "label": "ပြင်းထန်သော ဖြစ်ရပ်",
+         "note": "ပုံမှန် နောက်ဆုံးသတ်မှတ်ချိန်"
         },
         {
-         "label": "RoboDojo",
-         "note": "ခက်ခဲသော လက်တံနှစ်ဖက်စမ်းသပ်မှု၊ ခန့်မှန်းခြေ"
+         "label": "ချက်ချင်း ကျရောက်နိုင်သော အန္တရာယ်",
+         "note": "လူများ ချက်ချင်း အန္တရာယ်ရှိနေခြင်း"
         }
        ]
       }
      },
      {
-      "head": "ByteDance က SeedWorld world model ကို မိတ်ဆက်",
-      "text": "ယင်းသည် ရူပဗေဒ၊ ရေရှည်မှတ်ဉာဏ်နှင့် အသံပါဝင်သော အပြန်အလှန်တုံ့ပြန်နိုင်သည့် 4D ကမ္ဘာများကို ဖန်တီးသည်။ Preview ကို ဖိတ်ကြားထားသော လုပ်ငန်းမိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
+      "head": "Open model ငယ်တစ်ခုက စာသားဖြင့် စက်ရုပ်လက်တံများကို ထိန်းချုပ်",
+      "text": "Meituan ၏ SPAR-4B သည် လွယ်ကူသော simulation စမ်းသပ်မှုတွင် အလွန်ကောင်းသော်လည်း ခက်ခဲသော စမ်းသပ်မှုတွင် ညံ့ဖျင်းသည်။ စက်ရုပ်အစစ်ဖြင့် အောင်မြင်မှုနှုန်းကို ဖော်ပြထားခြင်း မရှိပါ။",
+      "viz": {
+       "title": "Simulation တွင် SPAR-4B ၏ အောင်မြင်မှု၊ ဖန်တီးသူများ၏ ကိန်းဂဏန်းများ",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "LIBERO",
+         "note": "ပိုလွယ်သော simulation စမ်းသပ်မှု"
+        },
+        {
+         "label": "RoboDojo",
+         "note": "ခက်ခဲသော လက်နှစ်ဖက် စမ်းသပ်မှု၊ ခန့်မှန်းခြေ"
+        }
+       ]
+      }
      },
      {
-      "head": "TSMC သည် 2027 တွင် စံချိန်တင်သုံးစွဲရန် စီစဉ်ဟုဆို",
-      "text": "US နှင့် Taiwan ရှိ စက်ရုံသစ်များအတွက် $80 billion သုံးစွဲမည်ဟု Taiwan ၏ Commercial Times က ဖော်ပြသည်။ TSMC က 2027 အတွက် ကိန်းဂဏန်း ထုတ်ပြန်ထားခြင်း မရှိသေးပါ။"
+      "head": "GRAM က စက်ရုပ်များကို ပြောင်းလဲနေသော အမြင့်များ ကိုင်တွယ်ရာတွင် ကူညီ",
+      "text": "၎င်းသည် မလှုပ်ရှားမီ လက်များနှင့် အရာဝတ္ထုများ၏ တည်နေရာကို 3D ဖြင့် ရှာဖွေသည်။ Humanoid စက်ရုပ်အစစ်တွင် ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ ပျမ်းမျှ 50% မှ 78% ရရှိခဲ့သည်။"
+     },
+     {
+      "head": "ByteDance က interactive world model ဖြစ်သော SeedWorld ကို မိတ်ဆက်",
+      "text": "၎င်းသည် physics၊ အသံနှင့် ရေရှည်မှတ်ဉာဏ် ပါဝင်သော 4D ကမ္ဘာများကို ဖန်တီးသည်။ Preview ကို ဖိတ်ကြားထားသော ကော်ပိုရိတ်မိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
      }
     ]
    }
@@ -2444,42 +2475,33 @@
    "src": "Reuters report, via WHBL",
    "area": "other",
    "what": "Hackers reportedly tried to break into Anthropic around the time that Gemini 4 code was copied from Google. One unnamed source told Reuters that the attempts were blocked, with no sign that code, customer data or model weights were taken. Reuters couldn't tell whether the same people were behind both.",
-   "hot": true,
-   "seen": "2026-12-31",
-   "by": "curated",
-   "share": "s/2026-12/31/curated-anthropic-reportedly-blocked-break-in-attempts-3f544380/"
-  },
-  {
-   "id": "curated:gram",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "GRAM",
-   "url": "https://huggingface.co/xpeng-robotics/GRAM",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/xpeng-robotics/GRAM"
-    },
-    {
-     "name": "Project page",
-     "url": "https://xpeng-robotics.github.io/gram/"
-    },
-    {
-     "name": "arXiv paper",
-     "url": "https://arxiv.org/abs/2612.40603"
-    }
+   "points": [
+    "Hackers reportedly tried to break into Anthropic around the time Gemini 4 code was copied from Google.",
+    "One unnamed source told Reuters the attempts were blocked.",
+    "The source said there was no sign that code, customer data or model weights were taken.",
+    "Reuters could not tell whether the same people were behind both incidents."
    ],
-   "org": "XPENG Robotics and HKUST",
-   "src": "Hugging Face model card, project page and paper",
-   "area": "vlm",
-   "what": "A robot model that works out where the hands and objects are in 3D before it moves, so it copes better when things sit higher or lower than in training. On a real IRON humanoid it averaged 50% to 78% on three kinds of height tasks, ahead of pi-0.5 and GR00T N1.6 in the makers' own tests. The weights and training data are up, but the code to run it is still marked as coming soon.",
-   "size": "About 6.3B in all",
    "hot": true,
-   "pc": "yes",
-   "pcnote": "About 3.5 GB at 4-bit, but the code to run it isn't out yet.",
    "seen": "2026-12-31",
    "by": "curated",
-   "share": "s/2026-12/31/curated-gram-d6e567c2/"
+   "art": "art/library/89435cfed0ddc2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Anthropic က ဖောက်ထွင်းဝင်ရောက်ရန် ကြိုးပမ်းမှုများကို တားဆီးခဲ့ကြောင်း သတင်းထွက်ပေါ်",
+    "points": [
+     "Google ထံမှ Gemini 4 ကုဒ် ကူးယူခံရသည့် အချိန်ဝန်းကျင်တွင် ဟက်ကာများသည် Anthropic ထံသို့ ဖောက်ထွင်းဝင်ရောက်ရန် ကြိုးပမ်းခဲ့ကြောင်း သိရသည်။",
+     "ယင်းကြိုးပမ်းမှုများကို တားဆီးနိုင်ခဲ့ကြောင်း အမည်မဖော်လိုသော သတင်းရင်းမြစ်တစ်ဦးက Reuters သို့ ပြောကြားခဲ့သည်။",
+     "ကုဒ်၊ ဖောက်သည်ဒေတာ သို့မဟုတ် model weights များ အယူခံလိုက်ရသည့် လက္ခဏာ မတွေ့ရှိရကြောင်း ယင်းသတင်းရင်းမြစ်က ဆိုသည်။",
+     "ဖြစ်ရပ်နှစ်ခုစလုံး၏ နောက်ကွယ်တွင် တူညီသော သူများ ရှိ၊ မရှိကို Reuters က မဆုံးဖြတ်နိုင်ခဲ့ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-anthropic-reportedly-blocked-break-in-attempts-3f544380/"
   },
   {
    "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
@@ -2649,6 +2671,64 @@
     "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/31/curated-spar-4b-adf2926e/"
+  },
+  {
+   "id": "curated:gram",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "GRAM",
+   "url": "https://huggingface.co/xpeng-robotics/GRAM",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/xpeng-robotics/GRAM"
+    },
+    {
+     "name": "Project page",
+     "url": "https://xpeng-robotics.github.io/gram/"
+    },
+    {
+     "name": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.40603"
+    }
+   ],
+   "org": "XPENG Robotics and HKUST",
+   "src": "Hugging Face model card, project page and paper",
+   "area": "vlm",
+   "what": "A robot model that works out where the hands and objects are in 3D before it moves, so it copes better when things sit higher or lower than in training. On a real IRON humanoid it averaged 50% to 78% on three kinds of height tasks, ahead of pi-0.5 and GR00T N1.6 in the makers' own tests. The weights and training data are up, but the code to run it is still marked as coming soon.",
+   "points": [
+    "GRAM, from XPENG Robotics and HKUST, is a robot model of about 6.3B in all.",
+    "It locates hands and objects in 3D before moving, helping when heights differ from those in training.",
+    "In the makers' own tests, it averaged 50% to 78% on three kinds of height tasks, beating rivals.",
+    "The weights and training data are available, but the code to run it is still coming soon."
+   ],
+   "types": [
+    "vla"
+   ],
+   "size": "About 6.3B in all",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "About 3.5 GB at 4-bit, but the code to run it isn't out yet.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "art": "art/library/f651b663bd024c.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "GRAM",
+    "points": [
+     "XPENG Robotics နှင့် HKUST တို့၏ GRAM သည် စုစုပေါင်း 6.3B ခန့်ရှိသော ရိုबော့ model တစ်ခု ဖြစ်သည်။",
+     "ယင်းသည် မလှုပ်ရှားမီ လက်များနှင့် အရာဝတ္ထုများ၏ တည်နေရာကို 3D ဖြင့် ရှာဖွေသောကြောင့် အမြင့်များသည် လေ့ကျင့်စဉ်က အမြင့်များနှင့် ကွာခြားသည့်အခါ အထောက်အကူ ဖြစ်စေသည်။",
+     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ယင်းသည် အမြင့်ဆိုင်ရာ လုပ်ငန်းအမျိုးအစား သုံးမျိုး၌ ပျမ်းမျှ 50% မှ 78% အထိ ရရှိခဲ့ပြီး ပြိုင်ဘက်များကို ကျော်လွန်ခဲ့သည်။",
+     "Weights နှင့် လေ့ကျင့်ရေးဒေတာများကို ရယူနိုင်ပြီဖြစ်သော်လည်း ယင်းကို run ရန် ကုဒ်မှာမူ မကြာမီ ထွက်ရှိရန် ကျန်ရှိနေသေးသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-gram-d6e567c2/"
   },
   {
    "id": "curated:unimundi",
@@ -9386,6 +9466,49 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/paper-2612-44397-a02193b9/"
+  },
+  {
+   "id": "paper:2612.44936",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+   "url": "https://huggingface.co/papers/2612.44936",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on a tree-search framework for coding agents built on language models. It spends extra compute on repeated search rounds to repair code more accurately.",
+   "body": "SWE-Xplorer is a framework that adds tree search to coding agents based on language models. It uses additional compute to run repeated search iterations, which improves how often the agent repairs code correctly.\n\nThe authors report that it beats earlier tree-search agents and agents that follow a single trajectory, and does so at lower cost. The summary does not give exact scores or prices.\n\nThe work is relevant to people who build or study coding agents for code repair.",
+   "why": "It suggests that repeated search can be a useful way to turn extra compute into better code repair without costing more than earlier agents.",
+   "points": [
+    "SWE-Xplorer applies tree search to coding agents built on language models.",
+    "Extra compute goes into repeated search iterations, which improves repair accuracy.",
+    "The authors report better results than prior tree-search and single-trajectory agents, at lower cost.",
+    "It is for people who build or study coding agents."
+   ],
+   "score": 10,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.44936v1/overview.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.44936",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.44936"
+   },
+   "my": {
+    "title": "SWE-Xplorer: Iterative Tree Search ဖြင့် Coding Agent များကို အဆင့်မြှင့်တင်ခြင်း",
+    "points": [
+     "SWE-Xplorer သည် language model များကို အခြေခံ၍ တည်ဆောက်ထားသော coding agent များတွင် tree search ကို အသုံးပြုသည်။",
+     "ထပ်တိုး compute (တွက်ချက်မှုစွမ်းအား) ကို search အကြိမ်ကြိမ် ထပ်ခါပြုလုပ်ရာတွင် အသုံးပြုသဖြင့် ပြင်ဆင်မှု တိကျနှုန်း တိုးတက်လာသည်။",
+     "ယခင် tree-search agent များနှင့် single-trajectory agent များထက် ကုန်ကျစရိတ် သက်သာစွာဖြင့် ပိုမိုကောင်းမွန်သော ရလဒ်များ ရရှိကြောင်း စာတမ်းရေးသားသူများက ဖော်ပြထားသည်။",
+     "ယင်းသည် coding agent များကို တည်ဆောက်သူများ သို့မဟုတ် လေ့လာသူများအတွက် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-44936-bb83ad8e/"
   },
   {
    "id": "curated:magi-2-5",
@@ -20158,123 +20281,6 @@
     "my_tries": 1
    },
    "share": "s/feed-28332c26199e-11a1b15a/"
-  },
-  {
-   "id": "feed:ef080b5efb91",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "org": "The Verge",
-   "src": "The Verge",
-   "area": "other",
-   "what": "The Verge reports on an unredacted filing in Entrepreneur magazine's copyright lawsuit with Meta, which quotes Meta employees discussing the risk its AI models posed to websites used for training.",
-   "body": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees. They discuss the risk that the company's AI models posed to the websites the models were being trained on.\n\nOne employee wrote that \"we're benefitting from their content without sharing the benefits($$).\" The filing quotes a variety of Meta employees.\n\nThe story is relevant to publishers and to teams that train models on web content.",
-   "why": "The case shows that internal messages about training data can surface in court, which matters to teams that train on web content.",
-   "points": [
-    "An unredacted filing in the Entrepreneur magazine and Meta copyright lawsuit quotes Meta employees directly.",
-    "Employees discussed the risk Meta's AI models posed to websites used for training.",
-    "One employee said Meta was benefiting from publishers' content without sharing the benefits.",
-    "The story is relevant to publishers and teams that train models on web content."
-   ],
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/271937b4aba9a2.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "AI ၏ အဖြေများက ‘ထုတ်ဝေသူများထံမှ traffic ကို ဆွဲထုတ်သွားနိုင်’ ကြောင်း Meta ဝန်ထမ်းများ သိထားခဲ့",
-    "points": [
-     "Entrepreneur မဂ္ဂဇင်းနှင့် Meta အကြား မူပိုင်ခွင့်တရားစွဲမှုမှ ဖုံးကွယ်မထားသော တရားရုံးတင်သွင်းစာတစ်ခုတွင် Meta ဝန်ထမ်းများ၏ စကားများကို တိုက်ရိုက်ကိုးကားထားသည်။",
-     "Meta ၏ AI မော်ဒယ်များက လေ့ကျင့်ရေးအတွက် အသုံးပြုခဲ့သော ဝက်ဘ်ဆိုက်များအပေါ် ဖြစ်စေနိုင်သည့် အန္တရာယ်ကို ဝန်ထမ်းများ ဆွေးနွေးခဲ့ကြသည်။",
-     "Meta သည် ထုတ်ဝေသူများ၏ အကြောင်းအရာများမှ အကျိုးအမြတ်ရနေသော်လည်း ထိုအကျိုးအမြတ်ကို ပြန်လည်မျှဝေခြင်း မရှိဟု ဝန်ထမ်းတစ်ဦးက ပြောခဲ့သည်။",
-     "ဤသတင်းသည် ထုတ်ဝေသူများနှင့် ဝက်ဘ်အကြောင်းအရာများဖြင့် မော်ဒယ်လေ့ကျင့်သော အဖွဲ့များနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   },
-   "share": "s/feed-ef080b5efb91-0e4777f0/"
-  },
-  {
-   "id": "feed:ff1d0d2ea57e",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Things works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "agents",
-   "what": "The to-do app Things now connects to ChatGPT and Claude, so users can manage tasks, projects and schedules by asking an AI assistant.",
-   "body": "The to-do app Things now works with ChatGPT and Claude, TechCrunch reports.\n\nUsers can ask the assistant they prefer to create to-dos, organize projects and manage their schedules in Things. The update is for people who keep their tasks in Things and already use one of these assistants.",
-   "why": "It is another example of an everyday app letting outside AI assistants act on user data, a pattern that app builders may want to study.",
-   "points": [
-    "Things now works with both ChatGPT and Claude.",
-    "Users can ask an assistant to create to-dos and organize projects.",
-    "Assistants can also help manage schedules inside the app.",
-    "It is for Things users who already work with an AI assistant."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/b94874bf388e0f.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Things ကို ChatGPT၊ Claude တို့နှင့် တွဲသုံးနိုင်ပြီ",
-    "points": [
-     "Things သည် ယခုအခါ ChatGPT နှင့် Claude နှစ်ခုလုံးနှင့် တွဲဖက်အလုပ်လုပ်နိုင်ပြီ။",
-     "အသုံးပြုသူများသည် to-do များ ဖန်တီးရန်နှင့် project များ စီစဉ်ရန် assistant ကို ခိုင်းစေနိုင်သည်။",
-     "Assistant များက app အတွင်းရှိ အချိန်ဇယားများကို စီမံရာတွင်လည်း ကူညီပေးနိုင်သည်။",
-     "AI assistant နှင့် အလုပ်လုပ်နေပြီးသား Things အသုံးပြုသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   },
-   "share": "s/feed-ff1d0d2ea57e-bf8f8d63/"
-  },
-  {
-   "id": "feed:c2359775136e",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "How Claude Code's creator Boris Cherny works with his own tool",
-   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "agents",
-   "what": "An article from The Decoder on how Boris Cherny, who created Claude Code, now hands large chunks of work to independent cloud sessions.",
-   "body": "Boris Cherny, the creator of Claude Code, does 95% of his work in the cloud, according to The Decoder.\n\nHe no longer spells out every step. Instead, he hands off entire chunks of work to independent sessions running in auto mode.\n\nAt Anthropic, Claude now handles most code reviews and even approves pull requests. The article is useful for engineers who want to see how the tool's creator uses it.",
-   "why": "It shows how one team close to the tool gives coding agents larger tasks and a direct role in code review.",
-   "points": [
-    "Boris Cherny does 95% of his work in the cloud.",
-    "He hands whole chunks of work to independent sessions in auto mode.",
-    "Claude handles most code reviews at Anthropic and even approves pull requests.",
-    "The article is relevant to engineers who use coding agents."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/2e14703d500e38.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Claude Code ကို ဖန်တီးသူ Boris Cherny က သူ့ tool ကို ဘယ်လိုသုံးသလဲ",
-    "points": [
-     "Boris Cherny သည် သူ့အလုပ်၏ 95% ကို cloud ပေါ်တွင် လုပ်ဆောင်သည်။",
-     "သူသည် အလုပ်အစိတ်အပိုင်းကြီးများကို auto mode ဖြင့် သီးခြားလုပ်ဆောင်သည့် session များထံ လွှဲအပ်သည်။",
-     "Anthropic တွင် code review အများစုကို Claude က ကိုင်တွယ်ပြီး pull request များကိုပင် အတည်ပြုပေးသည်။",
-     "ဤဆောင်းပါးသည် coding agent များ အသုံးပြုသည့် အင်ဂျင်နီယာများနှင့် သက်ဆိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-25",
-    "my_tries": 1
-   },
-   "share": "s/feed-c2359775136e-54084fed/"
   }
  ]
 }
