@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:32+09:00",
+ "updated": "2026-12-30T10:36+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,32 +708,32 @@
    "date": "2026-12-30",
    "period": "Dec 30",
    "by": "claude",
-   "lead": "An attacker copied code from two Gemini 4 models, and it is unclear if weights were taken.",
-   "point": "An attacker copied code from two Gemini 4 models, and it is unclear if weights were taken.",
+   "lead": "An attacker copied code from two of Google's Gemini 4 models.",
+   "point": "An attacker copied code from two of Google's Gemini 4 models.",
    "blocks": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
      "area": "frontier",
      "head": "Hacker copied code from two Gemini 4 models",
-     "text": "Google says an attacker entered a separate cloud test system on December 24 and 25. It saw no access to customer, user or training data."
+     "text": "Google says the attacker entered a separate cloud test system and saw no access to user data. Reports say it hasn't said whether model weights were taken."
     },
     {
      "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
      "area": "agents",
-     "head": "Attackers exploit flaw in UI-TARS agent tools",
-     "text": "Strangers who reach a helper server in web mode can run commands without a password. The source is fixed, but three npm packages still carry the flaw."
+     "head": "Attackers exploit flaw in ByteDance's UI-TARS tools",
+     "text": "In web mode, helper servers ask for no password, so strangers can run commands. The source is fixed, but three npm packages still carry the flaw."
     },
     {
      "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
      "area": "other",
-     "head": "Claude's hidden device check draws an apology",
-     "text": "Anthropic says the fraud test collected device data, not chats, from under 10% of personal users. It is deleting the data unless law requires keeping it."
+     "head": "Anthropic apologizes for hidden Claude device check",
+     "text": "The fraud test reached under 10% of personal users and collected device data, not chats. Anthropic is deleting the data unless law requires keeping it."
     },
     {
      "id": "curated:gamma-zero",
      "area": "vlm",
      "head": "Gamma-Zero plans whole-body moves for humanoid robots",
-     "text": "It finished 30 of 40 home tasks on a real Unitree G1, against 21 for the best tested rival. It still struggles in unseen scenes.",
+     "text": "It imagines the next video, then plans the movement. On a real Unitree G1 it beat the best tested rival, but it struggles in unseen scenes.",
      "viz": {
       "kind": "compare",
       "title": "Home tasks finished, out of 40",
@@ -747,7 +747,7 @@
        {
         "label": "Best tested rival",
         "value": 21,
-        "note": "In the authors' tests"
+        "note": "Tested by the same authors"
        }
       ]
      }
@@ -762,11 +762,11 @@
      "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
      "area": "vlm",
      "head": "Waymo gets Pennsylvania's first driverless approval",
-     "text": "It can run 75 cars without safety drivers in parts of the Philadelphia and Pittsburgh areas. Freeways are excluded, and there is no public launch date."
+     "text": "It can run 75 cars without safety drivers in parts of the Philadelphia and Pittsburgh areas. There is no public launch date."
     }
    ],
-   "trend": "Security and trust led the day, from stolen code to exposed agent tools and hidden data collection.",
-   "focus": "Gamma-Zero has real-robot results, but its released weights are for two simulators. SORI adds sound direction to pi-0.5, SmolVLA and GR00T N1.7, but its model card gives no robot success rates.",
+   "trend": "Security and privacy lead the day, with a code theft, an exploited agent tool and a hidden device check. Many new model scores come only from their makers.",
+   "focus": "Gamma-Zero has real-robot results, but its released weights are for two simulators. SORI adds open hearing weights to pi-0.5, SmolVLA and GR00T N1.7, without robot success rates.",
    "refs": [
     {
      "id": "curated:hacker-copied-code-from-two-gemini-4-models",
@@ -812,49 +812,49 @@
     }
    ],
    "my": {
-    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ပြီး weights များ ပါသွားခြင်း ရှိ၊ မရှိ မရှင်းလင်းသေးပါ။",
-    "trend": "ခိုးယူခံရသော code မှသည် ပေါ်ထွက်နေသော agent tool များနှင့် လျှို့ဝှက်ဒေတာစုဆောင်းမှုအထိ လုံခြုံရေးနှင့် ယုံကြည်မှုဆိုင်ရာ ကိစ္စများက ယနေ့သတင်းများတွင် ဦးဆောင်ခဲ့သည်။",
-    "focus": "Gamma-Zero တွင် စက်ရုပ်အစစ်ဖြင့် ရရှိသော ရလဒ်များ ရှိသော်လည်း ထုတ်ပြန်ထားသော weights များမှာ simulator နှစ်ခုအတွက် ဖြစ်သည်။ SORI သည် pi-0.5၊ SmolVLA နှင့် GR00T N1.7 တို့တွင် အသံလာရာ အရပ်ကို သိရှိနိုင်စွမ်း ထည့်ပေးသော်လည်း ၎င်း၏ model card တွင် စက်ရုပ်၏ အောင်မြင်မှုနှုန်းများ မပါဝင်ပါ။",
-    "src": "6e668c524cb6",
+    "lead": "တိုက်ခိုက်သူတစ်ဦးသည် Google ၏ Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့သည်။",
+    "trend": "Code ခိုးယူမှု၊ အသုံးချခံရသော agent tool နှင့် လျှို့ဝှက် စက်စစ်ဆေးမှုတို့ကြောင့် လုံခြုံရေးနှင့် ကိုယ်ရေးအချက်အလက်ဆိုင်ရာ သတင်းများက ယနေ့ ဦးဆောင်နေသည်။ Model အသစ်များ၏ ရမှတ်အများအပြားမှာ ထုတ်လုပ်သူများထံမှသာ ဖြစ်သည်။",
+    "focus": "Gamma-Zero တွင် စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်ရလဒ်များ ရှိသော်လည်း ထုတ်ပြန်ထားသော weights များမှာ simulator နှစ်ခုအတွက် ဖြစ်သည်။ SORI သည် pi-0.5၊ SmolVLA နှင့် GR00T N1.7 တို့အတွက် အကြားအာရုံ open weights များ ထည့်ပေးသော်လည်း စက်ရုပ် အောင်မြင်နှုန်းများ မပါရှိပါ။",
+    "src": "14ecdc09c572",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
       "head": "Hacker က Gemini 4 model နှစ်ခုမှ code များ ကူးယူ",
-      "text": "တိုက်ခိုက်သူတစ်ဦးသည် ဒီဇင်ဘာ 24 နှင့် 25 ရက်တွင် သီးခြား cloud စမ်းသပ်စနစ်တစ်ခုသို့ ဝင်ရောက်ခဲ့သည်ဟု Google က ဆိုသည်။ customer၊ user သို့မဟုတ် training ဒေတာများကို ဝင်ရောက်ကြည့်ရှုမှု မတွေ့ရှိကြောင်း ၎င်းက ဆိုသည်။"
+      "text": "တိုက်ခိုက်သူသည် သီးခြား cloud စမ်းသပ်စနစ်တစ်ခုသို့ ဝင်ရောက်ခဲ့ပြီး အသုံးပြုသူ data ကို ရယူနိုင်သည့် လက္ခဏာ မတွေ့ရဟု Google က ဆိုသည်။ Model weights များ ယူသွားခြင်း ရှိ၊ မရှိကို Google က မပြောသေးကြောင်း သတင်းများအရ သိရသည်။"
      },
      {
-      "head": "UI-TARS agent tool များရှိ အားနည်းချက်ကို တိုက်ခိုက်သူများ အသုံးချ",
-      "text": "web mode ဖြင့် လုပ်ဆောင်နေသော helper server သို့ ရောက်ရှိနိုင်သည့် သူစိမ်းများသည် password မလိုဘဲ command များ run နိုင်သည်။ source ကို ပြင်ဆင်ပြီးဖြစ်သော်လည်း npm package သုံးခုတွင် အားနည်းချက် ရှိနေဆဲဖြစ်သည်။"
+      "head": "ByteDance ၏ UI-TARS tools များရှိ အားနည်းချက်ကို တိုက်ခိုက်သူများ အသုံးချ",
+      "text": "Web mode တွင် helper server များက password မတောင်းသဖြင့် သူစိမ်းများ command များ run နိုင်သည်။ Source ကို ပြင်ဆင်ပြီးဖြစ်သော်လည်း npm package သုံးခုတွင် အားနည်းချက် ရှိနေဆဲ ဖြစ်သည်။"
      },
      {
-      "head": "Claude ၏ လျှို့ဝှက် device စစ်ဆေးမှုအတွက် တောင်းပန်",
-      "text": "လိမ်လည်မှု စစ်ဆေးချက်သည် ကိုယ်ပိုင်အသုံးပြုသူများ၏ 10% အောက်ထံမှ chat များကို မဟုတ်ဘဲ device ဒေတာများကို စုဆောင်းခဲ့သည်ဟု Anthropic က ဆိုသည်။ ဥပဒေအရ သိမ်းဆည်းရန် မလိုအပ်ပါက ထိုဒေတာများကို ဖျက်ပစ်လျက်ရှိသည်။"
+      "head": "Claude ၏ လျှို့ဝှက် စက်စစ်ဆေးမှုအတွက် Anthropic တောင်းပန်",
+      "text": "လိမ်လည်မှု စစ်ဆေးချက်သည် ကိုယ်ပိုင်အသုံးပြုသူ 10% အောက်ထံ ရောက်ရှိခဲ့ပြီး chat များကို မဟုတ်ဘဲ စက် data ကို စုဆောင်းခဲ့သည်။ ဥပဒေအရ သိမ်းထားရန် မလိုအပ်ပါက Anthropic က ထို data ကို ဖျက်မည် ဖြစ်သည်။"
      },
      {
-      "head": "Gamma-Zero က humanoid စက်ရုပ်များအတွက် ခန္ဓာကိုယ်တစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်ပေး",
-      "text": "၎င်းသည် Unitree G1 စက်ရုပ်အစစ်ပေါ်တွင် အိမ်တွင်းအလုပ် 40 အနက် 30 ကို ပြီးမြောက်ခဲ့ပြီး စမ်းသပ်ခဲ့သည့် အကောင်းဆုံးပြိုင်ဘက်မှာ 21 သာ ပြီးမြောက်ခဲ့သည်။ မမြင်ဖူးသေးသော ပတ်ဝန်းကျင်များတွင်မူ အခက်အခဲ ရှိနေဆဲဖြစ်သည်။",
+      "head": "Gamma-Zero က humanoid စက်ရုပ်များအတွက် တစ်ကိုယ်လုံး လှုပ်ရှားမှုကို စီစဉ်",
+      "text": "၎င်းသည် နောက်ဆက်တွဲ video ကို ပုံဖော်ကြည့်ပြီးနောက် လှုပ်ရှားမှုကို စီစဉ်သည်။ Unitree G1 အစစ်ပေါ်တွင် စမ်းသပ်ခဲ့သော အကောင်းဆုံး ပြိုင်ဘက်ကို ကျော်နိုင်ခဲ့သော်လည်း မမြင်ဖူးသော မြင်ကွင်းများတွင် အခက်တွေ့သည်။",
       "viz": {
-       "title": "ပြီးမြောက်ခဲ့သော အိမ်တွင်းအလုပ် (40 အနက်)",
-       "unit": "အလုပ်",
+       "title": "ပြီးမြောက်ခဲ့သော အိမ်တွင်းလုပ်ငန်း (40 အနက်)",
+       "unit": "ခု",
        "rows": [
         {
          "label": "Gamma-Zero",
-         "note": "Unitree G1 စက်ရုပ်အစစ်ပေါ်တွင်"
+         "note": "Unitree G1 အစစ်ပေါ်တွင်"
         },
         {
-         "label": "စမ်းသပ်ခဲ့သည့် အကောင်းဆုံးပြိုင်ဘက်",
-         "note": "စာတမ်းရေးသူများ၏ စမ်းသပ်မှုများတွင်"
+         "label": "စမ်းသပ်ခဲ့သော အကောင်းဆုံး ပြိုင်ဘက်",
+         "note": "တူညီသော စာတမ်းရေးသူများက စမ်းသပ်သည်"
         }
        ]
       }
      },
      {
-      "head": "MiniCPM-o 5.5 weights ထွက်ရှိ",
-      "text": "ဤ model သည် ကြည့်ခြင်း၊ နားထောင်ခြင်း၊ စကားပြောခြင်းနှင့် tool အသုံးပြုခြင်းတို့ကို တစ်ပြိုင်နက် လုပ်ဆောင်သည်။ ၎င်းသည် live tool အလုပ်များ၏ 35% ကိုသာ ပထမအကြိမ်တွင် ပြီးမြောက်ခဲ့သည်ဟု ပြင်ပသတင်းဖော်ပြချက်များက ဆိုသည်။"
+      "head": "MiniCPM-o 5.5 weights များ ထွက်ရှိ",
+      "text": "ဤ model သည် ကြည့်ခြင်း၊ နားထောင်ခြင်း၊ စကားပြောခြင်းနှင့် tool သုံးခြင်းတို့ကို တစ်ပြိုင်နက် လုပ်ဆောင်သည်။ တိုက်ရိုက် tool လုပ်ငန်းများ၏ 35% ကိုသာ ပထမအကြိမ်တွင် ပြီးမြောက်ခဲ့ကြောင်း ပြင်ပသတင်းများက ဆိုသည်။"
      },
      {
       "head": "Waymo က Pennsylvania ၏ ပထမဆုံး ယာဉ်မောင်းမဲ့ ခွင့်ပြုချက် ရရှိ",
-      "text": "၎င်းသည် Philadelphia နှင့် Pittsburgh ဒေသများ၏ အစိတ်အပိုင်းအချို့တွင် ဘေးကင်းရေးယာဉ်မောင်း မပါဘဲ ကား 75 စီး ပြေးဆွဲနိုင်သည်။ အဝေးပြေးလမ်းမကြီးများ မပါဝင်ဘဲ အများပြည်သူအတွက် စတင်မည့်ရက်ကို မသတ်မှတ်ရသေးပါ။"
+      "text": "၎င်းသည် Philadelphia နှင့် Pittsburgh ဒေသ အစိတ်အပိုင်းများတွင် ဘေးကင်းရေး ယာဉ်မောင်း မပါဘဲ ကား 75 စီး ပြေးဆွဲနိုင်သည်။ အများပြည်သူအတွက် စတင်မည့်ရက် မသတ်မှတ်ရသေးပါ။"
      }
     ]
    }
