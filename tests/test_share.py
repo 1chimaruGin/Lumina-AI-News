@@ -38,8 +38,9 @@ def test_burmese_page_uses_burmese_headline():
 def test_build_keeps_pages_of_stories_that_left(tmp_path):
     doc = {"items": [ITEM], "digests": [{"type": "daily", "date": "2026-12-29", "lead": "Big day."}]}
     share.build(tmp_path, doc, today="2026-12-29")
-    page = tmp_path / share.story_path(ITEM["id"]) / "index.html"
-    assert page.is_file() and (tmp_path / share.story_path(ITEM["id"], "my") / "index.html").is_file()
+    folder = doc["items"][0]["share"]
+    page = tmp_path / share.story_path(ITEM["id"], share=folder) / "index.html"
+    assert page.is_file() and (tmp_path / share.story_path(ITEM["id"], "my", folder) / "index.html").is_file()
     assert (tmp_path / "b" / "daily-2026-12-29" / "index.html").is_file()
     share.build(tmp_path, {"items": [], "digests": []}, today="2026-12-30")
     assert page.is_file()
@@ -52,3 +53,42 @@ def test_share_pages_link_owner_github():
     html = share.byme("my")
     assert share.GH_URL in html and "ဖန်တီးသူ" in html
     assert 'class="byme"' in share.byme("en")
+
+
+def test_new_stories_go_in_day_folders_and_old_pages_stay(tmp_path):
+    old = dict(ITEM, id="hf:Old/One", seen="2026-12-20")
+    (tmp_path / "s" / share.slug(old["id"])).mkdir(parents=True)  # an existing flat page
+    new = dict(ITEM, id="hf:New/One", seen="2026-12-31")
+    doc = {
+        "items": [old, new],
+        "digests": [
+            {"type": "daily", "date": "2026-12-31", "lead": "x", "refs": [{"id": new["id"]}, {"id": "hf:Gone/One"}]}
+        ],
+    }
+    share.build(tmp_path, doc, today="2026-12-31")
+    assert old["share"] == f"s/{share.slug(old['id'])}/"
+    assert new["share"] == f"s/2026-12/31/{share.slug(new['id'])}/"
+    assert (tmp_path / new["share"] / "index.html").is_file() and (
+        tmp_path / new["share"] / "my" / "index.html"
+    ).is_file()
+    page = (tmp_path / new["share"] / "index.html").read_text(encoding="utf-8")
+    assert f'og:url" content="https://1chimarugin.github.io/Lumina-AI-News/{new["share"]}"' in page
+    refs = doc["digests"][0]["refs"]
+    assert refs[0]["share"] == new["share"] and refs[1]["share"] == f"s/{share.slug('hf:Gone/One')}/"
+    where = json.loads((tmp_path / "s" / "where.json").read_text(encoding="utf-8"))
+    assert where == {share.slug(new["id"]): "2026-12/31"}
+    assert (tmp_path / "s" / "index.html").is_file()  # finds a page from the id alone
+    # a later run with a new date keeps the same folder for the same story
+    new2 = dict(new, seen="2027-01-02")
+    share.build(tmp_path, {"items": [new2], "digests": []}, today="2027-01-02")
+    assert new2["share"] == new["share"]
+
+
+def test_old_preview_pictures_in_day_folders_are_pruned(tmp_path):
+    pic = tmp_path / "share" / "img" / "2026-11" / "01" / "a.jpg"
+    pic.parent.mkdir(parents=True)
+    pic.write_bytes(b"x")
+    idx = tmp_path / "idx.json"
+    idx.write_text(json.dumps({"share/img/2026-11/01/a.jpg": "2026-11-01"}))
+    assert share._prune_images(tmp_path, set(), "2026-12-30", idx) == 1
+    assert not pic.exists() and not pic.parent.exists()

@@ -5,7 +5,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from radar import share  # noqa: E402
+from radar import share, store  # noqa: E402
 
 docs = Path(__file__).resolve().parent.parent / "docs"
-print(share.build(docs, json.loads((docs / "news.json").read_text(encoding="utf-8"))), "files written")
+doc = json.loads((docs / "news.json").read_text(encoding="utf-8"))
+print(share.build(docs, doc), "files written")
+# each story's share folder goes into news.json for the site's share buttons
+store.save(docs / "news.json", doc)

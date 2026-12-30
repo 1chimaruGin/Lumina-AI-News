@@ -319,6 +319,7 @@ def run(
         store.save(cfg.output, out)
         try:
             n = share.build(docs, out)
+            store.save(cfg.output, out)  # again, now with each story's share folder
             log.info("Share pages: %d files written", n)
         except Exception as e:  # noqa: BLE001 - share pages must never stop the news run
             log.warning("Share pages failed: %s", e)

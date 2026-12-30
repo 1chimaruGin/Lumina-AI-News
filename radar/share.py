@@ -38,8 +38,38 @@ def brief_slug(d: dict) -> str:
     return f"{d.get('type', 'brief')}-{d.get('date', '')}"
 
 
-def story_path(item_id: str, lang: str = "en") -> str:
-    return f"s/{slug(item_id)}/" + ("my/" if lang == "my" else "")
+def story_path(item_id: str, lang: str = "en", share: str = "") -> str:
+    """Address of a story's share page under the site. ``share`` is the page's folder as ``build``
+    set it (``s/2026-12/31/<slug>/``); without it, the flat ``s/<slug>/`` that older stories keep."""
+    return (share or f"s/{slug(item_id)}/") + ("my/" if lang == "my" else "")
+
+
+WHERE = "s/where.json"  # slug -> "YYYY-MM/DD" for every story page in a day folder; read by s/index.html
+
+
+def _day(seen: str, today: str) -> str:
+    d = seen if re.fullmatch(r"\d{4}-\d{2}-\d{2}", seen or "") else today
+    return f"{d[:7]}/{d[8:10]}"
+
+
+def share_folder(docs: Path, item_id: str, seen: str, today: str, where: dict) -> str:
+    """Folder of a story's share page. A story that already has a flat page keeps it, so links already
+    shared keep working and no story gets two addresses. New stories go in month and day folders,
+    because GitHub allows at most 3,000 entries in one folder."""
+    s = slug(item_id)
+    if (docs / "s" / s).is_dir():
+        return f"s/{s}/"
+    where.setdefault(s, _day(seen, today))
+    return f"s/{where[s]}/{s}/"
+
+
+RESOLVER = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Lumina AI News</title></head><body><p>Opening the story…</p><script>
+(function(){var k=(new URLSearchParams(location.search).get("k")||"").replace(/[^a-z0-9-]/g,""),b=location.pathname.replace(/[^/]*$/,"");
+function go(w){location.replace(k?(b+(w&&w[k]?w[k]+"/":"")+k+"/"):b+"../")}
+fetch(b+"where.json",{cache:"no-store"}).then(function(r){return r.json()}).then(go).catch(function(){go(null)});})();
+</script></body></html>
+"""
 
 
 def _esc(text: object) -> str:
@@ -70,6 +100,8 @@ def card_image(docs: Path, item: dict) -> str:
     if not art or not src.is_file():
         return DEFAULT_IMAGE
     out_rel = f"{IMG_DIR}/{Path(art).stem}.jpg"
+    if not (docs / out_rel).is_file():  # new pictures go in day folders, like the pages
+        out_rel = f"{IMG_DIR}/{_day(item.get('seen') or item.get('date') or '', __import__('datetime').date.today().isoformat())}/{Path(art).stem}.jpg"
     out = docs / out_rel
     if not out.is_file():
         try:
@@ -207,7 +239,7 @@ def story_page(item: dict, lang: str, image: str, site: str = SITE_URL) -> str:
     points = (my or item).get("points") or []
     what = item.get("what", "")
     desc = _clip(" ".join(points) if my else (what or " ".join(points)))
-    url = site + story_path(item["id"], lang)
+    url = site + story_path(item["id"], lang, item.get("share", ""))
     forward = site + "#/s/" + _url_part(item["id"])
     src = _safe_url(item.get("url", ""))
     img = item.get("image") if isinstance(item.get("image"), dict) else None
@@ -269,7 +301,7 @@ def brief_page(
     if refs:
         rows = []
         for x in refs:
-            here = site + story_path(x["id"])
+            here = site + story_path(x["id"], share=x.get("share", ""))
             orig = _safe_url(x.get("url", ""))
             rows.append(
                 f'<li><a class="t" href="{_esc(here)}">{_esc(x.get("title"))}</a><span class="s">'
@@ -350,13 +382,16 @@ def _prune_images(docs: Path, used: set[str], today: str, index_path: Path) -> i
         seen[rel] = today
     removed = 0
     folder = docs / IMG_DIR
-    for f in sorted(folder.glob("*.jpg")) if folder.is_dir() else []:
-        rel = f"{IMG_DIR}/{f.name}"
+    for f in sorted(folder.rglob("*.jpg")) if folder.is_dir() else []:
+        rel = f.relative_to(docs).as_posix()
         last = seen.setdefault(rel, today)
         if rel not in used and (date.fromisoformat(today) - date.fromisoformat(last)).days > KEEP_DAYS:
             f.unlink()
             seen.pop(rel, None)
             removed += 1
+    for d in sorted(folder.rglob("*"), reverse=True) if folder.is_dir() else []:
+        if d.is_dir() and not any(d.iterdir()):
+            d.rmdir()
     seen = {k: v for k, v in seen.items() if (docs / k).is_file()}
     index_path.parent.mkdir(parents=True, exist_ok=True)
     index_path.write_text(json.dumps(dict(sorted(seen.items())), indent=0) + "\n", encoding="utf-8")
@@ -392,13 +427,32 @@ def build(docs: Path, doc: dict, site: str = SITE_URL, today: str | None = None)
     today = today or (doc.get("updated") or date.today().isoformat())[:10]
     changed = 0
     used: set[str] = set()
+    where_file = docs / WHERE
+    try:
+        where = json.loads(where_file.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        where = {}
+    folders = {}
+    for item in doc.get("items", []):
+        item["share"] = folders[item["id"]] = share_folder(docs, item["id"], item.get("seen") or "", today, where)
+    for d in doc.get("digests", []):
+        for r in d.get("refs") or []:
+            if r.get("id"):
+                s = slug(r["id"])
+                r["share"] = folders.get(r["id"]) or (f"s/{where[s]}/{s}/" if s in where else f"s/{s}/")
+    changed += _write(where_file, json.dumps(dict(sorted(where.items())), indent=0) + "\n")
+    changed += _write(docs / "s" / "index.html", RESOLVER)
     for item in doc.get("items", []):
         image = card_image(docs, item)
         if image.startswith(IMG_DIR):
             used.add(image)
-        changed += _write(docs / story_path(item["id"]) / "index.html", story_page(item, "en", image, site))
+        changed += _write(
+            docs / story_path(item["id"], share=item["share"]) / "index.html", story_page(item, "en", image, site)
+        )
         if _burmese(item):
-            changed += _write(docs / story_path(item["id"], "my") / "index.html", story_page(item, "my", image, site))
+            changed += _write(
+                docs / story_path(item["id"], "my", item["share"]) / "index.html", story_page(item, "my", image, site)
+            )
     label = doc.get("focus_label") or "Focus"
     ui_file = docs / "i18n" / "my.json"
     ui = json.loads(ui_file.read_text(encoding="utf-8")).get("strings", {}) if ui_file.is_file() else {}

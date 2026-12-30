@@ -397,6 +397,7 @@ body{background:radial-gradient(1200px 500px at 85% -10%,light-dark(rgba(214,170
 .nav a[aria-current=page]{background:var(--ink);color:var(--bg);box-shadow:none}
 /* PC and tablet: the menu gets its own row under the logo and wraps instead of scrolling, so every tab shows whole in both languages. Phones keep the one scrolling row. */
 @media(min-width:861px){.nav{flex-wrap:wrap;overflow:visible;mask-image:none;margin:0;padding:0 0 var(--s3);gap:4px 2px}.nav a{padding:0 12px}}
+@media(min-width:861px){[data-ui=my] .nav{gap:4px 0}[data-ui=my] .nav a{padding:0 9px}}
 @media(max-width:420px){.logo{font-size:16px;gap:6px}.logo img{width:28px;height:28px}.acts{gap:6px}}
 .ibtn{height:var(--h);min-width:var(--h);padding:0 12px;justify-content:center;border:1px solid var(--glass-line);background:var(--glass);box-shadow:none;font:600 14px var(--sans)}
 .ibtn svg{width:17px;height:17px}
@@ -878,7 +879,10 @@ const link=i=>`#/s/${encodeURIComponent(i.id)}`;
 const SITE=location.origin+location.pathname.replace(/[^/]*$/,"");
 const fnv=t=>{let h=0x811c9dc5;for(const b of new TextEncoder().encode(t)){h^=b;h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,"0")};
 const shareSlug=id=>id.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,80).replace(/-+$/,"")+"-"+fnv(id);
-const storyShareUrl=i=>SITE+"s/"+shareSlug(i.id)+"/"+(MY(i)?"my/":"");
+/* New stories live in month and day folders (i.share, set by share.py); older ones keep s/<slug>/.
+   s/?k=<slug> finds either when only the id is known. */
+const savedCopy=id=>SITE+"s/?k="+shareSlug(id);
+const storyShareUrl=i=>SITE+(i.share||"s/"+shareSlug(i.id)+"/")+(MY(i)?"my/":"");
 const briefShareUrl=d=>SITE+"b/"+(d.type||"brief")+"-"+d.date+"/"+(LANG==="my"&&d.my&&d.my.lead?"my/":"");
 const MOBILE=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 const SICON={
@@ -1283,7 +1287,7 @@ const readMore=d=>`<a class="rmore" href="#/b/${esc(bkey(d))}">${UH("Read more")
 function refList(d){
   const refs=Array.isArray(d.refs)?d.refs:[];
   if(!refs.length)return `<p class="bnote">${UH("This briefing has no story links yet.")}</p>`;
-  return `<ol class="refs">${refs.map(r=>{const it=D.items.find(x=>x.id===r.id),m=it&&MY(it),here=it?link(it):SITE+"s/"+shareSlug(r.id)+"/",src=safeUrl(r.url);
+  return `<ol class="refs">${refs.map(r=>{const it=D.items.find(x=>x.id===r.id),m=it&&MY(it),here=it?link(it):(r.share?SITE+r.share:savedCopy(r.id)),src=safeUrl(r.url);
     return `<li><a class="rt" href="${esc(here)}">${m?`<span lang="my">${esc(m.title)}</span>`:esc(it?it.title:r.title)}</a><span class="rs">${r.src?`<span>${esc(r.src)}</span>`:""}${src?`<a href="${esc(src)}" rel="noopener" target="_blank">${UH("Original source")} ↗</a>`:""}</span></li>`}).join("")}</ol>`;
 }
 function briefPage(key){
@@ -1340,7 +1344,7 @@ ${f.notes&&f.notes.length?`<ul class="notes">${f.notes.map(x=>`<li>${esc(x)}</li
 }
 function article(id){
   const i=D.items.find(x=>x.id===id);
-  if(!i)return `<p class="empty">This story is no longer on the radar. <a href="${esc(SITE+"s/"+shareSlug(id)+"/")}" style="color:var(--brand);font-weight:700">Read the saved copy</a> or go <a href="#/" style="color:var(--brand);font-weight:700">back to the front page</a>.</p>`;
+  if(!i)return `<p class="empty">This story is no longer on the radar. <a href="${esc(savedCopy(id))}" style="color:var(--brand);font-weight:700">Read the saved copy</a> or go <a href="#/" style="color:var(--brand);font-weight:700">back to the front page</a>.</p>`;
   const url=safeUrl(i.url),f=i.fit,o=orgName(i);
   const body=bodyParas(i);
   const specs=[["From",o],["Published",longDate(i.date)],["Size",i.size],["License",i.license],

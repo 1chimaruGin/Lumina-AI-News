@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Lumina AI News</title></head><body><p>Opening the story…</p><script>
+(function(){var k=(new URLSearchParams(location.search).get("k")||"").replace(/[^a-z0-9-]/g,""),b=location.pathname.replace(/[^/]*$/,"");
+function go(w){location.replace(k?(b+(w&&w[k]?w[k]+"/":"")+k+"/"):b+"../")}
+fetch(b+"where.json",{cache:"no-store"}).then(function(r){return r.json()}).then(go).catch(function(){go(null)});})();
+</script></body></html>
