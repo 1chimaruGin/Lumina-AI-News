@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:32+09:00",
+ "updated": "2026-12-31T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -699,6 +699,162 @@
      {
       "head": "OneFlow က ပိုမိုပေါ့ပါးသော robot policy များကို ဦးတည်",
       "text": "OneFlow သည် နှောင့်နှေးမှု လျှော့ချခြင်း သို့မဟုတ် pretrained model များကို ပြန်လည် train ရန် အနည်းငယ်သာလို၍ဖြစ်စေ၊ လုံးဝမလိုဘဲဖြစ်စေ လိုက်လျောညီထွေပြုပြင်ခြင်းဆိုင်ရာ robot policy လုပ်ငန်းလှိုင်း၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်။"
+     }
+    ]
+   }
+  },
+  {
+   "type": "daily",
+   "date": "2026-12-31",
+   "period": "Dec 31",
+   "by": "claude",
+   "lead": "The FBI is reportedly investigating the theft of code from two new Gemini AI models.",
+   "point": "The FBI is reportedly investigating the theft of code from two new Gemini AI models.",
+   "blocks": [
+    {
+     "id": "feed:cbb9f8e25f6f",
+     "area": "other",
+     "head": "FBI reportedly probes Gemini code theft",
+     "text": "Hackers reportedly stole code from two recently released Gemini models. Google is said to be working with the FBI."
+    },
+    {
+     "id": "curated:spar-4b",
+     "area": "vlm",
+     "head": "Small open model steers robots with text",
+     "text": "Meituan's SPAR-4B writes robot moves as plain text. Its makers report 99.55% on an easier simulated test, but about 16% on a hard two-arm one.",
+     "viz": {
+      "kind": "compare",
+      "title": "SPAR-4B success, reported by its makers",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "LIBERO",
+        "value": 99.55,
+        "note": "Easier simulated test"
+       },
+       {
+        "label": "RoboDojo",
+        "value": 16,
+        "note": "Hard two-arm test, approximate"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:932ab6afe653",
+     "area": "vlm",
+     "head": "ByteDance launches SeedWorld world model",
+     "text": "It generates interactive 4D worlds with physics, long-term memory and sound. The preview is open only to invited corporate partners."
+    },
+    {
+     "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
+     "area": "other",
+     "head": "Huawei expects record sales, tight chip supply",
+     "text": "Huawei expects 2026 sales above 1 trillion yuan, about $150 billion. It warns that advanced chips will stay scarce."
+    },
+    {
+     "id": "curated:xiaoyuan-assistant-app",
+     "area": "agents",
+     "head": "Tencent's assistant app does phone tasks",
+     "text": "Xiaoyuan books flights, orders food and calls restaurants, asking before it orders or calls. Users in China still need an invite code."
+    },
+    {
+     "id": "curated:unimundi",
+     "area": "vlm",
+     "head": "Open models build shared multi-player worlds",
+     "text": "UniMundi turns plain gray 3D video and a first picture into realistic views for each player. No paper or test scores are out yet."
+    }
+   ],
+   "trend": "Chinese companies are behind many of today's releases, from robot control to world models and phone assistants. Several come with limited access or missing test results.",
+   "focus": "SPAR-4B needs no added robot part, but gives no real-robot success rate. SeedWorld's developers say early experiments helped real robots complete tasks more often.",
+   "refs": [
+    {
+     "id": "feed:cbb9f8e25f6f",
+     "title": "Google's Gemini AI code breach is being investigated by the FBI",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "src": "The Verge",
+     "share": "s/2026-12/31/feed-cbb9f8e25f6f-cf812553/"
+    },
+    {
+     "id": "curated:spar-4b",
+     "title": "SPAR-4B",
+     "url": "https://huggingface.co/manyuan97/SPAR-4B-RL-RoboDojo",
+     "src": "Hugging Face model cards and the SPAR project page",
+     "share": "s/2026-12/31/curated-spar-4b-adf2926e/"
+    },
+    {
+     "id": "feed:932ab6afe653",
+     "title": "SeedWorld",
+     "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+     "src": "The Decoder",
+     "share": "s/2026-12/31/feed-932ab6afe653-a3f282e8/"
+    },
+    {
+     "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
+     "title": "Huawei expects record sales and tight AI chip supply",
+     "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/",
+     "src": "TechNode and Quartz, on Huawei's New Year message",
+     "share": "s/2026-12/31/curated-huawei-expects-record-sales-and-tight-ai-chip-supply-46390c5b/"
+    },
+    {
+     "id": "curated:xiaoyuan-assistant-app",
+     "title": "Xiaoyuan assistant app",
+     "url": "https://news.qq.com/rain/a/20261229A0G0KB00",
+     "src": "Tencent News and 21st Century Business Herald",
+     "share": "s/2026-12/31/curated-xiaoyuan-assistant-app-41dae064/"
+    },
+    {
+     "id": "curated:unimundi",
+     "title": "UniMundi",
+     "url": "https://huggingface.co/HankYang428/UniMundi-MG",
+     "src": "Hugging Face model and dataset cards",
+     "share": "s/2026-12/31/curated-unimundi-1fc6f5dc/"
+    }
+   ],
+   "my": {
+    "lead": "Gemini AI model အသစ်နှစ်ခုမှ code များ ခိုးယူခံရမှုကို FBI က စုံစမ်းစစ်ဆေးနေသည်ဟု သတင်းများအရ သိရသည်။",
+    "trend": "Robot ထိန်းချုပ်မှုမှ world model များနှင့် ဖုန်း assistant များအထိ ယနေ့ထုတ်ပြန်မှုများစွာ၏ နောက်ကွယ်တွင် တရုတ်ကုမ္ပဏီများ ရှိနေသည်။ အချို့တွင် အသုံးပြုခွင့် ကန့်သတ်ထားခြင်း သို့မဟုတ် စမ်းသပ်ရလဒ်များ မပါရှိခြင်းတို့ ရှိသည်။",
+    "focus": "SPAR-4B သည် robot အတွက် အပိုအစိတ်အပိုင်း ထည့်ရန်မလိုသော်လည်း robot အစစ်ဖြင့် အောင်မြင်နှုန်းကို ဖော်ပြမထားပါ။ အစောပိုင်း စမ်းသပ်မှုများက robot အစစ်များကို လုပ်ငန်းများ ပိုမိုမကြာခဏ ပြီးမြောက်စေရန် ကူညီခဲ့သည်ဟု SeedWorld ၏ developer များက ဆိုသည်။",
+    "src": "e089728eb020",
+    "by": "claude-sonnet-5-6",
+    "blocks": [
+     {
+      "head": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေဟုဆို",
+      "text": "မကြာသေးမီက ထုတ်ပြန်ခဲ့သော Gemini model နှစ်ခုမှ code များကို hacker များ ခိုးယူခဲ့သည်ဟု သိရသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
+     },
+     {
+      "head": "Robot များကို စာသားဖြင့် ထိန်းချုပ်သည့် open model ငယ်",
+      "text": "Meituan ၏ SPAR-4B သည် robot လှုပ်ရှားမှုများကို ရိုးရိုးစာသားအဖြစ် ရေးသားသည်။ ပိုလွယ်သော simulation စမ်းသပ်မှုတွင် 99.55% ရှိသော်လည်း ခက်ခဲသော လက်နှစ်ဖက်သုံး စမ်းသပ်မှုတွင် 16% ခန့်သာ ရှိသည်ဟု ထုတ်လုပ်သူများက ဖော်ပြသည်။",
+      "viz": {
+       "title": "ထုတ်လုပ်သူများ ဖော်ပြသည့် SPAR-4B အောင်မြင်နှုန်း",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "LIBERO",
+         "note": "ပိုလွယ်သော simulation စမ်းသပ်မှု"
+        },
+        {
+         "label": "RoboDojo",
+         "note": "ခက်ခဲသော လက်နှစ်ဖက်သုံး စမ်းသပ်မှု၊ ခန့်မှန်းခြေ"
+        }
+       ]
+      }
+     },
+     {
+      "head": "ByteDance က SeedWorld world model ကို မိတ်ဆက်",
+      "text": "၎င်းသည် ရူပဗေဒသဘောတရား၊ ရေရှည်မှတ်ဉာဏ်နှင့် အသံတို့ပါဝင်သော အပြန်အလှန်တုံ့ပြန်နိုင်သည့် 4D ကမ္ဘာများကို ဖန်တီးသည်။ Preview ကို ဖိတ်ကြားထားသော လုပ်ငန်းမိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
+     },
+     {
+      "head": "Huawei က စံချိန်တင်ရောင်းအားနှင့် chip ရှားပါးမှုကို မျှော်မှန်း",
+      "text": "Huawei သည် 2026 ရောင်းအား 1 trillion yuan (150 billion ဒေါ်လာခန့်) ကျော်မည်ဟု မျှော်မှန်းထားသည်။ အဆင့်မြင့် chip များ ဆက်လက်ရှားပါးနေမည်ဟု ၎င်းက သတိပေးသည်။"
+     },
+     {
+      "head": "Tencent ၏ assistant app က ဖုန်းလုပ်ငန်းများ ဆောင်ရွက်ပေး",
+      "text": "Xiaoyuan သည် လေယာဉ်လက်မှတ်ကြိုတင်မှာယူခြင်း၊ အစားအစာမှာယူခြင်းနှင့် စားသောက်ဆိုင်များသို့ ဖုန်းခေါ်ခြင်းတို့ကို ဆောင်ရွက်ပေးပြီး မမှာယူမီ သို့မဟုတ် ဖုန်းမခေါ်မီ ခွင့်တောင်းသည်။ တရုတ်ရှိ အသုံးပြုသူများအတွက် ဖိတ်ကြားမှု code လိုအပ်ဆဲ ဖြစ်သည်။"
+     },
+     {
+      "head": "Open model များက ကစားသမားများစွာ မျှဝေသုံးနိုင်သော ကမ္ဘာများ တည်ဆောက်",
+      "text": "UniMundi သည် ရိုးရိုးမီးခိုးရောင် 3D video နှင့် ပထမရုပ်ပုံတစ်ပုံကို ကစားသမားတစ်ဦးစီအတွက် လက်တွေ့ဆန်သော မြင်ကွင်းများအဖြစ် ပြောင်းလဲပေးသည်။ Paper သို့မဟုတ် စမ်းသပ်အမှတ်များ မထွက်ရှိသေးပါ။"
      }
     ]
    }
@@ -2265,78 +2421,6 @@
      }
     ]
    }
-  },
-  {
-   "type": "daily",
-   "date": "2026-12-16",
-   "period": "Dec 16",
-   "by": "claude",
-   "lead": "Google made its real-time voice and video Gemini Live models generally available.",
-   "trend": "Live audio-video interaction is getting products, training methods and tests at once. Several other items use failure feedback or outside evaluation to improve models and agents.",
-   "focus": "Watch the world-building and video reasoning work. Also relevant: 360°-JEPA adapts frozen image encoders to panoramas, and Embodied-SafeWorld tests for harm to people.",
-   "refs": [],
-   "point": "Google made its real-time voice and video Gemini Live models generally available.",
-   "blocks": [
-    {
-     "id": "",
-     "area": "",
-     "head": "Google's live voice and video models launch",
-     "text": "Gemini Live 1 and Live Duplex 1 are now generally available. Both are real-time voice and video models."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Tesla pauses Texas Cybercab rides",
-     "text": "An empty car hit a barrier. Tesla also applied for a California driverless test permit."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Coding agents and video models build worlds",
-     "text": "AuraWorld and JiT-World both pair the two to build worlds."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Video models' reasoning has limits",
-     "text": "OpenMOSS finds post-training alone does not give video models visual reasoning that carries over to new tasks."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Image re-viewing gains come mainly from resolution",
-     "text": "A study looked at cropping and viewing images again. Higher resolution explains most of the gain."
-    }
-   ],
-   "my": {
-    "lead": "Google သည် ၎င်း၏ real-time အသံနှင့် video Gemini Live model များကို အများသုံးနိုင်ရန် ဖြန့်ချိခဲ့သည်။",
-    "trend": "Live အသံ-video အပြန်အလှန်ဆက်သွယ်မှုသည် ထုတ်ကုန်များ၊ training နည်းလမ်းများနှင့် စမ်းသပ်မှုများကို တစ်ပြိုင်နက် ရရှိနေသည်။ အခြားသတင်းအတော်များများသည် model နှင့် agent များ တိုးတက်စေရန် ချို့ယွင်းမှု feedback သို့မဟုတ် ပြင်ပအကဲဖြတ်မှုကို အသုံးပြုထားသည်။",
-    "focus": "World-building နှင့် video reasoning ဆိုင်ရာ လုပ်ငန်းများကို စောင့်ကြည့်ပါ။ ထို့အပြင် 360°-JEPA သည် frozen image encoder များကို panorama များနှင့် လိုက်လျောညီထွေဖြစ်စေပြီး Embodied-SafeWorld သည် လူများကို ထိခိုက်စေနိုင်မှုအတွက် စမ်းသပ်သည်။",
-    "src": "814ab76d4a32",
-    "by": "claude-sonnet-5-6",
-    "blocks": [
-     {
-      "head": "Google ၏ live အသံနှင့် video model များ စတင်ထွက်ရှိ",
-      "text": "Gemini Live 1 နှင့် Live Duplex 1 ကို ယခု အများသုံးနိုင်ပြီ ဖြစ်သည်။ နှစ်ခုစလုံးသည် real-time အသံနှင့် video model များ ဖြစ်သည်။"
-     },
-     {
-      "head": "Tesla က Texas ရှိ Cybercab ခရီးစဉ်များကို ရပ်ဆိုင်း",
-      "text": "လူမပါသော ကားတစ်စီးသည် အတားအဆီးတစ်ခုကို ဝင်တိုက်ခဲ့သည်။ Tesla သည် California ၏ ယာဉ်မောင်းမဲ့ စမ်းသပ်ခွင့် permit ကိုလည်း လျှောက်ထားခဲ့သည်။"
-     },
-     {
-      "head": "Coding agent များနှင့် video model များက world များ တည်ဆောက်",
-      "text": "AuraWorld နှင့် JiT-World နှစ်ခုစလုံးသည် world များ တည်ဆောက်ရန် ထိုနှစ်မျိုးကို တွဲဖက်အသုံးပြုသည်။"
-     },
-     {
-      "head": "Video model များ၏ reasoning တွင် ကန့်သတ်ချက်များ ရှိ",
-      "text": "Post-training တစ်ခုတည်းဖြင့် video model များအား လုပ်ငန်းသစ်များသို့ ကူးပြောင်းအသုံးချနိုင်သော visual reasoning ကို မပေးနိုင်ကြောင်း OpenMOSS က တွေ့ရှိသည်။"
-     },
-     {
-      "head": "ပုံကို ပြန်ကြည့်ခြင်း၏ အကျိုးကျေးဇူးမှာ အဓိကအားဖြင့် resolution ကြောင့်ဖြစ်",
-      "text": "လေ့လာချက်တစ်ခုသည် ပုံများကို ဖြတ်တောက်ခြင်းနှင့် ထပ်မံကြည့်ရှုခြင်းကို စစ်ဆေးခဲ့သည်။ အကျိုးကျေးဇူးအများစုကို ပိုမြင့်သော resolution ဖြင့် ရှင်းပြနိုင်သည်။"
-     }
-    ]
-   }
   }
  ],
  "items": [
@@ -2364,12 +2448,39 @@
    "src": "Hugging Face model cards and the SPAR project page",
    "area": "vlm",
    "what": "New small open VLMs that control robot arms by writing the next move as plain text, with no extra robot part added to the model. The makers report 99.55% success on LIBERO, an easier simulated test, but only about 16% on RoboDojo, a hard two-arm one. The project page shows real-robot videos, but gives no real-robot success rate.",
+   "points": [
+    "Meituan Robotics released SPAR-4B, a small open model that controls robot arms by writing moves as plain text.",
+    "It has 4B parameters and takes about 9 GB, or 4.9 GB for the shrunk version.",
+    "Its makers report 99.55% success on the easier LIBERO simulated test, but about 16% on hard two-arm RoboDojo.",
+    "The project page shows real-robot videos but gives no success rate for them."
+   ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
    "size": "4B, about 9 GB, or 4.9 GB for the shrunk version",
    "hot": true,
    "pc": "yes",
    "pcnote": "The full file is about 9 GB, so it should fit your 16 GB. The makers' speed figures come from a bigger RTX 5090D.",
    "seen": "2026-12-31",
    "by": "curated",
+   "art": "art/library/5bc10845d7c6a2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SPAR-4B",
+    "points": [
+     "Meituan Robotics သည် လှုပ်ရှားမှုများကို ရိုးရိုးစာသားအဖြစ် ရေးသားခြင်းဖြင့် စက်ရုပ်လက်တံများကို ထိန်းချုပ်သော open model ငယ်တစ်ခုဖြစ်သည့် SPAR-4B ကို ထုတ်ပြန်ခဲ့သည်။",
+     "၎င်းတွင် parameter 4B ပါဝင်ပြီး 9 GB ခန့် နေရာယူကာ ချုံ့ထားသော version မှာမူ 4.9 GB ဖြစ်သည်။",
+     "ပိုမိုလွယ်ကူသော LIBERO simulation စမ်းသပ်မှုတွင် အောင်မြင်နှုန်း 99.55% ရရှိသော်လည်း ခက်ခဲသော လက်နှစ်ဖက်သုံး RoboDojo တွင် 16% ခန့်သာ ရရှိကြောင်း ဖန်တီးသူများက ဖော်ပြထားသည်။",
+     "Project စာမျက်နှာတွင် စက်ရုပ်အစစ်များ၏ ဗီဒီယိုများကို ပြသထားသော်လည်း ၎င်းတို့အတွက် အောင်မြင်နှုန်းကို ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
    "share": "s/2026-12/31/curated-spar-4b-adf2926e/"
   },
   {
@@ -2396,65 +2507,40 @@
    "src": "Hugging Face model and dataset cards",
    "area": "vlm",
    "what": "Open models and data for shared worlds, where several players or cars see the same scene from their own cameras. You give it a plain gray 3D video and a first picture, and it paints a realistic view for each player. The data has about 38,600 views, including Minecraft, Counter-Strike 2 and CARLA driving scenes. The paper isn't out yet, and the cards give no test scores.",
+   "points": [
+    "HankYang428 released UniMundi, open models and data for scenes that several players or cars see at once.",
+    "It turns a plain gray 3D video and a first picture into a realistic view for each player.",
+    "The data has about 38,600 views, including Minecraft, Counter-Strike 2 and CARLA driving scenes.",
+    "The UniMundi-MG main file is 20 GB; the paper isn't out and no test scores are given."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
    "size": "20 GB main file at full precision for UniMundi-MG",
    "hot": true,
    "pc": "tight",
    "pcnote": "The main file is about 10 GB at half precision, plus a text encoder and a depth model. The maker tested it only on a data center GPU.",
    "seen": "2026-12-31",
    "by": "curated",
+   "art": "art/library/df6afe9d35fcf7.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "UniMundi",
+    "points": [
+     "HankYang428 သည် ကစားသမား သို့မဟုတ် ကား အများအပြားက တစ်ပြိုင်နက် မြင်တွေ့ရသော မြင်ကွင်းများအတွက် open model များနှင့် data ဖြစ်သည့် UniMundi ကို ထုတ်ပြန်ခဲ့သည်။",
+     "၎င်းသည် ရိုးရိုး မီးခိုးရောင် 3D ဗီဒီယိုနှင့် ပထမဆုံး ရုပ်ပုံတစ်ပုံကို ကစားသမားတစ်ဦးစီအတွက် လက်တွေ့ဆန်သော မြင်ကွင်းအဖြစ် ပြောင်းလဲပေးသည်။",
+     "Data တွင် Minecraft၊ Counter-Strike 2 နှင့် CARLA ကားမောင်းမြင်ကွင်းများ အပါအဝင် မြင်ကွင်း 38,600 ခန့် ပါဝင်သည်။",
+     "UniMundi-MG ၏ အဓိကဖိုင်မှာ 20 GB ရှိပြီး စာတမ်း မထွက်ရှိသေးသကဲ့သို့ စမ်းသပ်မှုရမှတ်များကိုလည်း ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
    "share": "s/2026-12/31/curated-unimundi-1fc6f5dc/"
-  },
-  {
-   "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "Huawei expects record sales and tight AI chip supply",
-   "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/",
-   "urls": [
-    {
-     "name": "TechNode",
-     "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/"
-    },
-    {
-     "name": "Quartz",
-     "url": "https://qz.com/huawei-record-revenue-1-trillion-yuan-ai-computing-123026"
-    },
-    {
-     "name": "Chip Dispatch",
-     "url": "https://chipdispatch.com/articles/huawei-posts-1-trillion-yuan-in-sales-warns-of-tight-ai-chip-supply"
-    }
-   ],
-   "org": "Huawei",
-   "src": "TechNode and Quartz, on Huawei's New Year message",
-   "area": "other",
-   "what": "Huawei expects 2026 sales above 1 trillion yuan, about $150 billion, a company record. Its chairman says the Ascend 950 AI chips are now used at large scale by internet companies and AI model makers. Huawei also warns that supply of advanced chips will stay tight.",
-   "seen": "2026-12-31",
-   "by": "curated",
-   "share": "s/2026-12/31/curated-huawei-expects-record-sales-and-tight-ai-chip-supply-46390c5b/"
-  },
-  {
-   "id": "curated:xiaoyuan-assistant-app",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "Xiaoyuan assistant app",
-   "url": "https://news.qq.com/rain/a/20261229A0G0KB00",
-   "urls": [
-    {
-     "name": "Tencent News",
-     "url": "https://news.qq.com/rain/a/20261229A0G0KB00"
-    },
-    {
-     "name": "21st Century Business Herald",
-     "url": "https://www.21jingji.com/article/20261230/herald/de71ca75e9d124bf997c0e2381fbf901.html"
-    }
-   ],
-   "org": "Tencent",
-   "src": "Tencent News and 21st Century Business Herald",
-   "area": "agents",
-   "what": "A personal AI assistant that does tasks on your phone, such as booking flights, ordering food and calling restaurants. It connects to all WeChat mini programs and asks you before it orders or calls. It is on app stores in China, but you still need an invite code to use it.",
-   "seen": "2026-12-31",
-   "by": "curated",
-   "share": "s/2026-12/31/curated-xiaoyuan-assistant-app-41dae064/"
   },
   {
    "id": "curated:xiaomi-robotics-2",
@@ -2982,6 +3068,179 @@
    "share": "s/2026-12/30/feed-a72ab4bb1dfd-27f35d5d/"
   },
   {
+   "id": "feed:cbb9f8e25f6f",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Google's Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "The FBI is reportedly investigating a cyberattack on Google in which hackers stole code from two recently released Gemini AI models.",
+   "body": "The FBI is reportedly investigating a cyberattack against Google that let hackers steal code from two recently released Gemini AI models. The Verge cites a Financial Times report based on a person familiar with the matter.\n\nGoogle is said to be working with the agency to resolve the incident. The item mentions Gemini 4, but the available text cuts off before giving details on how much was taken.\n\nThe story is relevant to security teams and to people who build on Gemini models.",
+   "why": "Theft of code from a major AI lab raises security questions for teams that build models or depend on them.",
+   "points": [
+    "The FBI is reportedly investigating a cyberattack against Google.",
+    "Hackers stole code from two recently released Gemini AI models, according to the report.",
+    "Google is reportedly working with the FBI to resolve the incident.",
+    "The news matters to security teams and developers who use Gemini."
+   ],
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/8cab488f745f27.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google ၏ Gemini AI code ခိုးယူခံရမှုကို FBI က စုံစမ်းစစ်ဆေးနေ",
+    "points": [
+     "Google အပေါ် ဆိုက်ဘာတိုက်ခိုက်မှုတစ်ခုကို FBI က စုံစမ်းစစ်ဆေးနေကြောင်း သတင်းများအရ သိရသည်။",
+     "မကြာသေးမီက ထုတ်ပြန်ခဲ့သော Gemini AI model နှစ်ခုမှ code များကို hacker များက ခိုးယူခဲ့ကြောင်း အစီရင်ခံစာအရ သိရသည်။",
+     "ဤဖြစ်ရပ်ကို ဖြေရှင်းရန် Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေကြောင်း သိရသည်။",
+     "ဤသတင်းသည် လုံခြုံရေးအဖွဲ့များနှင့် Gemini ကို အသုံးပြုသော developer များအတွက် အရေးပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-cbb9f8e25f6f-cf812553/"
+  },
+  {
+   "id": "feed:932ab6afe653",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "SeedWorld",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "vlm",
+   "what": "A world model from ByteDance that generates interactive 4D worlds with physics, long-term memory and sound. Users control it with a mouse, keyboard or voice commands.",
+   "body": "ByteDance is launching SeedWorld, which it calls a \"programmable world model\". It generates 4D worlds with physics, long-term memory and sound. Users can control cameras, objects and events with a mouse, keyboard or voice commands.\n\nThe developers say that, in early experiments, training in SeedWorld helped real-world robots complete tasks more often. The summary gives no figures for this.\n\nSeedWorld 1.0 Preview is available by invitation only to select corporate partners.",
+   "why": "Simulated worlds that users can control could give robotics teams another place to train, though access is limited for now.",
+   "points": [
+    "ByteDance is launching SeedWorld, a model that generates interactive 4D worlds.",
+    "Users control cameras, objects and events by mouse, keyboard or voice.",
+    "Developers say early experiments helped real-world robots complete tasks more often.",
+    "The 1.0 Preview is open only to invited corporate partners."
+   ],
+   "types": [
+    "world"
+   ],
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/cc4db2d1dadb39.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SeedWorld",
+    "points": [
+     "ByteDance သည် အပြန်အလှန် တုံ့ပြန်နိုင်သော 4D ကမ္ဘာများကို ဖန်တီးပေးသည့် model ဖြစ်သော SeedWorld ကို မိတ်ဆက်နေသည်။",
+     "အသုံးပြုသူများသည် ကင်မရာ၊ အရာဝတ္ထုများနှင့် ဖြစ်ရပ်များကို mouse၊ keyboard သို့မဟုတ် အသံဖြင့် ထိန်းချုပ်နိုင်သည်။",
+     "အစောပိုင်း စမ်းသပ်မှုများက လက်တွေ့ကမ္ဘာရှိ စက်ရုပ်များကို လုပ်ငန်းများ ပိုမိုမကြာခဏ ပြီးမြောက်အောင် ကူညီပေးခဲ့ကြောင်း developer များက ဆိုသည်။",
+     "1.0 Preview ကို ဖိတ်ကြားထားသော လုပ်ငန်းမိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-932ab6afe653-a3f282e8/"
+  },
+  {
+   "id": "feed:d51c6d4f289c",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Qwen-Image-3.5",
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "media",
+   "what": "An Alibaba model for generating and editing images. The company says it can keep details through hundreds of edits and combine up to 10 reference images.",
+   "body": "Alibaba ATH has released Qwen-Image-3.5, a new AI model that generates and edits images.\n\nThe company says it can preserve image details through hundreds of edits and combine up to 10 reference images. It can also generate files with transparent backgrounds directly. These are Alibaba's claims, and the summary gives no benchmark results.\n\nThe model is relevant to developers building image generation and editing tools.",
+   "why": "If the claims hold up, developers could build tools with long editing sessions that lose less image detail.",
+   "points": [
+    "Alibaba ATH released Qwen-Image-3.5 for generating and editing images.",
+    "Alibaba says it preserves details through hundreds of edits.",
+    "It can combine up to 10 reference images and output transparent backgrounds.",
+    "It is relevant to developers who build image creation or editing tools."
+   ],
+   "types": [
+    "image"
+   ],
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/bc493a6d20ce5b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Qwen-Image-3.5",
+    "points": [
+     "Alibaba ATH သည် ရုပ်ပုံများ ဖန်တီးရန်နှင့် တည်းဖြတ်ရန်အတွက် Qwen-Image-3.5 ကို ထုတ်ပြန်ခဲ့သည်။",
+     "၎င်းသည် အကြိမ်ရာနှင့်ချီ တည်းဖြတ်ပြီးသည့်တိုင် အသေးစိတ်အချက်များကို ထိန်းသိမ်းထားနိုင်သည်ဟု Alibaba က ဆိုပါသည်။",
+     "၎င်းသည် ကိုးကားရုပ်ပုံ 10 ပုံအထိ ပေါင်းစပ်နိုင်ပြီး နောက်ခံဖောက်ထွင်းမြင်ရသော ရုပ်ပုံများ ထုတ်ပေးနိုင်သည်။",
+     "ရုပ်ပုံဖန်တီးခြင်း သို့မဟုတ် တည်းဖြတ်ခြင်းဆိုင်ရာ tool များ တည်ဆောက်သည့် developer များနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-d51c6d4f289c-60489cd8/"
+  },
+  {
+   "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Huawei expects record sales and tight AI chip supply",
+   "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/",
+   "urls": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/huawei-record-revenue-1-trillion-yuan-ai-computing-123026"
+    },
+    {
+     "name": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/huawei-posts-1-trillion-yuan-in-sales-warns-of-tight-ai-chip-supply"
+    }
+   ],
+   "org": "Huawei",
+   "src": "TechNode and Quartz, on Huawei's New Year message",
+   "area": "other",
+   "what": "Huawei expects 2026 sales above 1 trillion yuan, about $150 billion, a company record. Its chairman says the Ascend 950 AI chips are now used at large scale by internet companies and AI model makers. Huawei also warns that supply of advanced chips will stay tight.",
+   "points": [
+    "Huawei expects 2026 sales above 1 trillion yuan, about $150 billion, which would be a company record.",
+    "Its chairman says internet companies and AI model makers now use Ascend 950 AI chips at large scale.",
+    "Huawei also warns that supply of advanced chips will stay tight."
+   ],
+   "seen": "2026-12-31",
+   "by": "curated",
+   "art": "art/library/7e86c32c5f59f0.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Huawei က စံချိန်တင် ရောင်းအားနှင့် AI chip ထောက်ပံ့မှု ကျပ်တည်းခြင်းကို ခန့်မှန်း",
+    "points": [
+     "Huawei သည် 2026 ခုနှစ် ရောင်းအား 1 trillion yuan (ဒေါ်လာ 150 billion ခန့်) ကျော်မည်ဟု မျှော်မှန်းထားပြီး ယင်းမှာ ကုမ္ပဏီ၏ စံချိန်သစ် ဖြစ်လာမည် ဖြစ်သည်။",
+     "အင်တာနက်ကုမ္ပဏီများနှင့် AI model ထုတ်လုပ်သူများသည် ယခုအခါ Ascend 950 AI chip များကို အကြီးစား အသုံးပြုနေကြပြီဟု ၎င်း၏ ဥက္ကဋ္ဌက ပြောကြားသည်။",
+     "အဆင့်မြင့် chip များ၏ ထောက်ပံ့မှုသည် ဆက်လက် ကျပ်တည်းနေဦးမည်ဟုလည်း Huawei က သတိပေးထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-huawei-expects-record-sales-and-tight-ai-chip-supply-46390c5b/"
+  },
+  {
    "id": "curated:sk-hynix-orders-6-53-billion-euros-of-asml-chip-machines",
    "kind": "post",
    "date": "2026-12-30",
@@ -3443,6 +3702,82 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/2026-12/30/feed-e747567b479a-36f9d085/"
+  },
+  {
+   "id": "feed:d790ec403df2",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch guide to turning off the \"write with Gemini\" pop-ups in Google Docs.",
+   "body": "TechCrunch published a short how-to on removing the \"write with Gemini\" pop-ups that appear in Google Docs.\n\nIt is for Google Docs users who do not want to see these AI writing prompts. The feed summary does not list the steps, so readers will need the full article.",
+   "why": "It is a reminder that some users want a clear way to turn off AI prompts inside the tools they use.",
+   "points": [
+    "TechCrunch explains how to stop \"write with Gemini\" pop-ups in Google Docs.",
+    "The feed summary does not include the actual steps.",
+    "The guide is for Docs users who find the AI prompts unwanted."
+   ],
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/65ab750992fa72.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "သင်၏ Google Docs ရှိ AI pop-up များ ပျောက်သွားအောင် ပြုလုပ်နည်း",
+    "points": [
+     "Google Docs ရှိ \"write with Gemini\" pop-up များကို ရပ်တန့်နည်းအား TechCrunch က ရှင်းပြထားသည်။",
+     "Feed အကျဉ်းချုပ်တွင် လက်တွေ့ လုပ်ဆောင်ရမည့် အဆင့်များ မပါဝင်ပါ။",
+     "ဤလမ်းညွှန်သည် AI prompt များကို မလိုလားသော Docs အသုံးပြုသူများအတွက် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-d790ec403df2-bdd3c76a/"
+  },
+  {
+   "id": "feed:14b2d5809146",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "A Verge article on neoclouds, companies that buy Nvidia chips and rent out the compute. It says they face a tumultuous 2027 after growing with Nvidia's support.",
+   "body": "The Verge looks at neoclouds, which buy Nvidia chips and rent the computing power to companies that develop and run AI models. It says the sector is poised for a tumultuous 2027.\n\nThe industry was built with a great deal of support from Nvidia. The chipmaker has invested in companies including CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta and IREN. The headline suggests that Nvidia might now leave them hanging.\n\nThe story is relevant to teams that rent GPUs from these providers.",
+   "why": "Teams that rent GPUs from neoclouds may want to watch how stable their providers are.",
+   "points": [
+    "The Verge says neoclouds are poised for a tumultuous 2027.",
+    "These companies buy Nvidia chips and rent the compute to AI developers.",
+    "Nvidia has invested in CoreWeave, Crusoe, Lambda, Nebius and several others.",
+    "The story is relevant to teams that depend on rented GPUs."
+   ],
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/400864fba36052.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Nvidia သည် AI ကုမ္ပဏီများ အလုံးအရင်းဖြင့် ပေါ်ထွက်လာစေရန် ငွေကြေးထောက်ပံ့ခဲ့ပြီး ယခုအခါ ၎င်းတို့ကို အခက်တွေ့အောင် ထားခဲ့နိုင်",
+    "points": [
+     "Neocloud များသည် ဂယက်ရိုက်ခတ်မှု ပြင်းထန်သော 2027 ခုနှစ်ကို ရင်ဆိုင်ရဖွယ် ရှိနေကြောင်း The Verge က ဆိုသည်။",
+     "ဤကုမ္ပဏီများသည် Nvidia chip များကို ဝယ်ယူပြီး compute (တွက်ချက်မှုစွမ်းအား) ကို AI developer များထံ ငှားရမ်းကြသည်။",
+     "Nvidia သည် CoreWeave၊ Crusoe၊ Lambda၊ Nebius နှင့် အခြားကုမ္ပဏီ အချို့တွင် ရင်းနှီးမြှုပ်နှံထားသည်။",
+     "ဤသတင်းသည် ငှားရမ်းထားသော GPU များကို မှီခိုနေရသည့် အဖွဲ့များနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-14b2d5809146-39a277cb/"
   },
   {
    "id": "paper:2612.47147",
@@ -4836,6 +5171,53 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/2026-12/30/paper-2612-32781-b906b0a9/"
+  },
+  {
+   "id": "curated:xiaoyuan-assistant-app",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Xiaoyuan assistant app",
+   "url": "https://news.qq.com/rain/a/20261229A0G0KB00",
+   "urls": [
+    {
+     "name": "Tencent News",
+     "url": "https://news.qq.com/rain/a/20261229A0G0KB00"
+    },
+    {
+     "name": "21st Century Business Herald",
+     "url": "https://www.21jingji.com/article/20261230/herald/de71ca75e9d124bf997c0e2381fbf901.html"
+    }
+   ],
+   "org": "Tencent",
+   "src": "Tencent News and 21st Century Business Herald",
+   "area": "agents",
+   "what": "A personal AI assistant that does tasks on your phone, such as booking flights, ordering food and calling restaurants. It connects to all WeChat mini programs and asks you before it orders or calls. It is on app stores in China, but you still need an invite code to use it.",
+   "points": [
+    "Tencent's Xiaoyuan is a personal AI assistant that books flights, orders food and calls restaurants from your phone.",
+    "It connects to all WeChat mini programs.",
+    "The app asks you before it places an order or makes a call.",
+    "It is on app stores in China, but users still need an invite code."
+   ],
+   "seen": "2026-12-31",
+   "by": "curated",
+   "art": "art/library/e7c0c9195a4f78.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Xiaoyuan assistant app",
+    "points": [
+     "Tencent ၏ Xiaoyuan သည် သင့်ဖုန်းမှ လေယာဉ်လက်မှတ် ကြိုတင်မှာယူခြင်း၊ အစားအစာ မှာယူခြင်းနှင့် စားသောက်ဆိုင်များသို့ ဖုန်းခေါ်ဆိုခြင်းတို့ ပြုလုပ်ပေးသော ကိုယ်ပိုင် AI assistant ဖြစ်သည်။",
+     "၎င်းသည် WeChat mini program အားလုံးနှင့် ချိတ်ဆက်ထားသည်။",
+     "App သည် အော်ဒါမတင်မီ သို့မဟုတ် ဖုန်းမခေါ်ဆိုမီ သင့်ကို မေးမြန်းပါသည်။",
+     "၎င်းကို တရုတ်နိုင်ငံရှိ app store များတွင် ရရှိနိုင်သော်လည်း အသုံးပြုသူများသည် ဖိတ်ခေါ်ကုဒ် လိုအပ်နေဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-xiaoyuan-assistant-app-41dae064/"
   },
   {
    "id": "curated:robota-pd",
@@ -8071,6 +8453,98 @@
     "image_checked": "2026-12-30"
    },
    "share": "s/hf-vllm-sr-mobius-1-flash-59e46a35/"
+  },
+  {
+   "id": "hf:inclusionAI/LLaDA3.0-Live",
+   "kind": "model",
+   "date": "2026-12-28",
+   "title": "LLaDA3.0-Live",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+   "org": "inclusionAI",
+   "src": "Hugging Face",
+   "area": "omni",
+   "what": "An open-source speech-to-speech model from Ant Group for Chinese and English. It listens while it speaks, so users can interrupt it or change a request by voice.",
+   "body": "Ant Group released LLaDA3.0-Live, an open-source model of about 11B parameters for live voice conversation in Chinese and English. It can keep talking through a brief \"mm-hmm\" and accept new voice instructions while an agent works in the background.\n\nThe model card reports 94.3/100 on the Artificial Analysis Conversational Dynamics benchmark. On Full-Duplex-Bench v1.5, it stopped speaking 600 ms after an interruption began and replied 990 ms after it ended, on average. It reached 53.0% Pass@1 on Full-Duplex-Bench v3.\n\nIt streams 24 kHz audio with control over pitch, rate, loudness, emotion and dialect. It suits developers building voice assistants and voice-controlled agents.",
+   "why": "Developers get an open model for voice agents that can handle interruptions and changed requests while a task is still running.",
+   "points": [
+    "Ant Group released an open-source, full-duplex voice model with about 11B parameters for Chinese and English.",
+    "It stopped speaking 600 ms after an interruption began, on average, on Full-Duplex-Bench v1.5.",
+    "It scored 53.0% Pass@1 on Full-Duplex-Bench v3 with each of three backends.",
+    "Developers can use it for voice agents that take new instructions during a task."
+   ],
+   "types": [
+    "speech"
+   ],
+   "size": "about 11B parameters",
+   "license": "apache-2.0",
+   "score": 149.0,
+   "fit": {
+    "params_b": 11.03,
+    "active_b": 11.03,
+    "param_source": "file size",
+    "weights_gb": {
+     "fp16": 20.54,
+     "q8": 10.91,
+     "q4": 5.78
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 20.5,
+    "exact": false,
+    "notes": [
+     "No language-model config found, so only the weights are counted.",
+     "Parameter count taken from the file size.",
+     "Size taken from the weight files, assuming 16-bit weights."
+    ],
+    "work_gb": 0.5
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 8-bit: about 12.4 GB with 32K context.",
+   "seen": "2026-12-31",
+   "by": "claude",
+   "image": {
+    "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/resolve/main/assets/teams.png",
+    "credit": "Image from the inclusionAI/LLaDA3.0-Live model card",
+    "license": "Apache 2.0",
+    "source": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+   },
+   "my": {
+    "title": "LLaDA3.0-Live",
+    "points": [
+     "Ant Group သည် တရုတ်နှင့် အင်္ဂလိပ်ဘာသာစကားအတွက် parameter 11B ခန့်ရှိသော open-source၊ full-duplex (နှစ်ဖက်တစ်ပြိုင်နက် ပြောဆိုနိုင်သော) voice model တစ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
+     "Full-Duplex-Bench v1.5 တွင် ၎င်းသည် ကြားဖြတ်ပြောဆိုမှု စတင်ပြီးနောက် ပျမ်းမျှ 600 ms အကြာတွင် စကားပြောခြင်းကို ရပ်တန့်ခဲ့သည်။",
+     "Full-Duplex-Bench v3 တွင် backend သုံးခုစီဖြင့် 53.0% Pass@1 ရမှတ် ရရှိခဲ့သည်။",
+     "Developer များသည် ၎င်းကို လုပ်ငန်းဆောင်ရွက်နေစဉ်အတွင်း ညွှန်ကြားချက်အသစ်များ လက်ခံနိုင်သော voice agent များအတွက် အသုံးပြုနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "text-to-speech",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "custom_code",
+     "full-duplex",
+     "speech-to-speech",
+     "text-to-speech",
+     "streaming",
+     "mixture-of-experts",
+     "diffusion",
+     "zh",
+     "en",
+     "arxiv:2612.44721",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 477,
+    "fit_checked": "2026-12-31",
+    "fit_v": 2,
+    "my_tries": 1,
+    "image_checked": "2026-12-31"
+   },
+   "share": "s/2026-12/31/hf-inclusionai-llada3-0-live-c8b6627e/"
   },
   {
    "id": "paper:2612.44721",
@@ -18036,6 +18510,51 @@
    "share": "s/paper-2612-40783-1bbcd114/"
   },
   {
+   "id": "paper:2612.41409",
+   "kind": "paper",
+   "date": "2026-12-24",
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+   "url": "https://huggingface.co/papers/2612.41409",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on replacing people in minute-long videos with reference identities. The method keeps motion, lighting, bystanders and lip sync, and needs no masks or pose skeletons.",
+   "body": "DaCapo is a framework for swapping people in a source video for reference identities. The authors say existing methods typically work on clips of 5-10 seconds and struggle with longer video.\n\nIt uses a single diffusion transformer (DiT) adapted with one IC-LoRA. The model first places the target identity on keyframes, then edits the video chunk by chunk using those anchors, the source video and its own history. It trains on short clips, and refreshes the anchors periodically to support longer output.\n\nThe work is relevant to researchers and engineers building video editing tools.",
+   "why": "It shows a way to edit minute-long videos without long paired training data or separate mask and pose steps.",
+   "points": [
+    "DaCapo replaces people in minute-scale videos while keeping motion, lighting, bystanders and lip sync.",
+    "The authors say earlier methods typically handle clips of only 5-10 seconds.",
+    "One adapted model edits keyframes first, then carries the change across video chunks.",
+    "It is relevant to people researching or building video editing tools."
+   ],
+   "types": [
+    "video"
+   ],
+   "score": 10,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.41409v1/training_pipeline.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.41409",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.41409"
+   },
+   "my": {
+    "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+    "points": [
+     "DaCapo သည် မိနစ်ပိုင်းကြာ ဗီဒီယိုများတွင် လှုပ်ရှားမှု၊ အလင်းရောင်၊ ဘေးရှိလူများနှင့် lip sync (နှုတ်ခမ်းလှုပ်ရှားမှု ကိုက်ညီခြင်း) ကို ထိန်းသိမ်းထားလျက် လူများကို အစားထိုးပေးသည်။",
+     "ယခင် နည်းလမ်းများသည် ပုံမှန်အားဖြင့် 5-10 စက္ကန့်သာ ကြာသော ဗီဒီယိုအပိုင်းများကိုသာ ကိုင်တွယ်နိုင်ကြောင်း စာတမ်းရေးသားသူများက ဆိုသည်။",
+     "ပြုပြင်ထားသော model တစ်ခုတည်းက keyframe များကို ဦးစွာ တည်းဖြတ်ပြီးနောက် ထိုပြောင်းလဲမှုကို ဗီဒီယိုအပိုင်းများ တစ်လျှောက် ဆက်လက် သယ်ဆောင်သွားသည်။",
+     "၎င်းသည် ဗီဒီယိုတည်းဖြတ်ရေး tool များကို သုတေသနပြုနေသူများ သို့မဟုတ် တည်ဆောက်နေသူများနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-41409-6c23552a/"
+  },
+  {
    "id": "curated:tesla-patent-filings-for-a-self-driving-backup-computer",
    "kind": "post",
    "date": "2026-12-24",
@@ -19678,474 +20197,6 @@
     "art_ok": "2026-12-26"
    },
    "share": "s/arxiv-2612-40608-bab2908a/"
-  },
-  {
-   "id": "arxiv:2612.40603",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "GRAM",
-   "url": "http://arxiv.org/abs/2612.40603v1",
-   "org": "Yingji Zhong et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A robot manipulation model that uses geometry and relations between objects to guide actions, aiming to generalize better to new spatial layouts.",
-   "body": "Some vision-language-action models predict a future visual goal and use it to guide actions. The authors find that such policies learn shortcuts from these goals, which limits spatial generalization even when geometric data is added.\n\nGRAM models the geometry of task-relevant objects separately, builds relations between them, and decodes those relations into action proposals.\n\nThe paper also introduces RoboCasa-Geom, a benchmark for spatial generalization. It covers interpolation, extrapolation, and combinatorial and relational cases. The work is for robotics researchers whose policies fail when layouts change.",
-   "why": "It warns that adding geometric input alone may not fix poor spatial generalization in robot policies.",
-   "points": [
-    "Policies guided by visual goals were found to learn shortcuts that limit spatial generalization.",
-    "GRAM turns relations between objects into action proposals.",
-    "The new RoboCasa-Geom benchmark tests several kinds of spatial generalization.",
-    "It is for researchers working on robot manipulation policies."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/f651b663bd024c.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "GRAM",
-    "points": [
-     "မြင်ကွင်းဆိုင်ရာ ပန်းတိုင်များဖြင့် လမ်းညွှန်ထားသော policy များသည် spatial generalization ကို ကန့်သတ်စေသည့် ဖြတ်လမ်းနည်းများကို သင်ယူမိကြောင်း တွေ့ရှိခဲ့သည်။",
-     "GRAM သည် အရာဝတ္ထုများကြားရှိ ဆက်စပ်မှုများကို action proposal များအဖြစ် ပြောင်းလဲပေးသည်။",
-     "RoboCasa-Geom benchmark အသစ်သည် spatial generalization အမျိုးအစား အများအပြားကို စမ်းသပ်သည်။",
-     "၎င်းသည် robot manipulation policy များဆိုင်ရာ လုပ်ငန်းများ လုပ်ဆောင်နေသော သုတေသီများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40603-b1b2825f/"
-  },
-  {
-   "id": "arxiv:2612.40588",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "JASPER",
-   "url": "http://arxiv.org/abs/2612.40588v1",
-   "org": "Akash Karnatak et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A latent world-action model that jointly trains an encoder, a future predictor and a robot policy that uses the imagined future while choosing actions.",
-   "body": "World-action models often use future prediction only as a training signal and report little gain from it at test time. The authors blame frozen encoders and predictors that depend on candidate actions.\n\nJASPER trains the encoder, an action-unconditioned future predictor and the policy together. To prevent feature collapse, it uses clean-latent loss reweighting and a stop-gradient on noised inputs.\n\nAcross 40 manipulation tasks, reading the imagined future raises success by up to 15 points over the same model with the future hidden. JASPER beats an action-conditioned world-action model and Diffusion Policy on 34 tasks. It is for robot learning researchers.",
-   "why": "It gives evidence that predicting the future can help robot control at run time, not only during training.",
-   "points": [
-    "JASPER trains its encoder, future predictor and policy end to end.",
-    "Using the imagined future improves success by up to 15 points.",
-    "It beats two baselines on 34 of 40 manipulation tasks.",
-    "It is for researchers building world-action models."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/2a933072c54da9.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "JASPER",
-    "points": [
-     "JASPER သည် ၎င်း၏ encoder၊ future predictor နှင့် policy တို့ကို end to end train လုပ်သည်။",
-     "စိတ်ကူးပုံဖော်ထားသော အနာဂတ်ကို အသုံးပြုခြင်းဖြင့် အောင်မြင်မှုနှုန်း 15 points အထိ တိုးတက်လာသည်။",
-     "၎င်းသည် manipulation task 40 အနက် 34 ခုတွင် baseline နှစ်ခုထက် သာလွန်သည်။",
-     "၎င်းသည် world-action model များ တည်ဆောက်နေသော သုတေသီများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40588-cb196fb7/"
-  },
-  {
-   "id": "arxiv:2612.40587",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "EquiKey",
-   "url": "http://arxiv.org/abs/2612.40587v1",
-   "org": "Zhian Su et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A method that adapts a pretrained robot policy to a new task from one demonstration by predicting key 3D poses for it to follow.",
-   "body": "General robot policies may recognize objects and reuse known skills, yet miss the exact 3D positions a new task needs. EquiKey addresses this when only one demonstration is available.\n\nThe EquiKey predictor learns a short sequence of key poses from the demonstration. A frozen policy, EquiKey-VLA, uses those poses as targets and produces continuous actions from the latest observation.\n\nOn 10 one-shot, out-of-distribution tasks in RoboTwin 2.0, it averages 77.1% success in the Easy setting and 76.9% in Hard. It is for teams adapting robot policies with very little data.",
-   "why": "Learning only the key poses could cut the data needed to teach an existing robot policy a new task.",
-   "points": [
-    "EquiKey learns key 3D poses for a new task from one demonstration.",
-    "The main action policy stays frozen and follows the predicted poses.",
-    "Average success is 77.1% on Easy and 76.9% on Hard in RoboTwin 2.0.",
-    "It is for teams with very few robot demonstrations."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/def604a41b6fef.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "EquiKey",
-    "points": [
-     "EquiKey သည် task အသစ်တစ်ခုအတွက် အဓိကကျသော 3D pose များကို သရုပ်ပြမှု တစ်ကြိမ်တည်းမှ သင်ယူသည်။",
-     "အဓိက action policy ကို ပြောင်းလဲခြင်းမရှိဘဲ (frozen) ထားပြီး ခန့်မှန်းထားသော pose များအတိုင်း လိုက်လုပ်စေသည်။",
-     "RoboTwin 2.0 တွင် ပျမ်းမျှအောင်မြင်မှုနှုန်းမှာ Easy ၌ 77.1% နှင့် Hard ၌ 76.9% ဖြစ်သည်။",
-     "၎င်းသည် robot သရုပ်ပြမှုဒေတာ အလွန်နည်းပါးသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40587-c0195e66/"
-  },
-  {
-   "id": "arxiv:2612.40558",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "SuTaR",
-   "url": "http://arxiv.org/abs/2612.40558v1",
-   "org": "Bo Yin et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A post-training method that adds touch sensing to pretrained robot policies when only a few tactile demonstrations are available.",
-   "body": "Training on actions alone gives only indirect guidance on how touch should change a robot policy's output. SuTaR creates direct training targets for those changes.\n\nIt reuses a frozen tactile encoder and adds light adapters to the policy's action layers. During training, a surrogate model helps search for changes that reduce prediction error, and the current policy checks them. The surrogate is not used at deployment.\n\nAcross six UniVTAC simulation tasks, mean success is 72.0% with GR00T and 69.0% with SmolVLA. It is for teams working on contact-rich manipulation.",
-   "why": "It offers a way to add touch to existing robot policies without running the extra surrogate model at deployment.",
-   "points": [
-    "SuTaR adds tactile feedback to pretrained policies through light adapters.",
-    "A surrogate model guides training but is not needed at deployment.",
-    "Mean success reaches 72.0% with GR00T and 69.0% with SmolVLA in simulation.",
-    "It is for teams with limited tactile demonstrations."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/31ee30611c4c3c.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "SuTaR",
-    "points": [
-     "SuTaR သည် ပေါ့ပါးသော adapter များမှတစ်ဆင့် ကြိုတင်လေ့ကျင့်ထားသည့် policy များတွင် အထိအတွေ့ဆိုင်ရာ တုံ့ပြန်ချက် (tactile feedback) ကို ပေါင်းထည့်ပေးသည်။",
-     "Surrogate model (ကြားခံ model) တစ်ခုက လေ့ကျင့်မှုကို လမ်းညွှန်ပေးသော်လည်း လက်တွေ့အသုံးချချိန်တွင် မလိုအပ်ပါ။",
-     "Simulation တွင် ပျမ်းမျှအောင်မြင်မှုနှုန်းသည် GR00T ဖြင့် 72.0% နှင့် SmolVLA ဖြင့် 69.0% သို့ ရောက်ရှိသည်။",
-     "၎င်းသည် အထိအတွေ့ဆိုင်ရာ နမူနာပြသချက် (tactile demonstration) အကန့်အသတ်ဖြင့်သာ ရှိသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27",
-    "my_tries": 1
-   },
-   "share": "s/arxiv-2612-40558-4d20f822/"
-  },
-  {
-   "id": "arxiv:2612.40383",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "Pairwise Neural Energy Operator (PNEO)",
-   "url": "http://arxiv.org/abs/2612.40383v1",
-   "org": "Yixiong Jing et al.",
-   "src": "arXiv",
-   "area": "research",
-   "what": "A learned simulator for collisions between soft 3D objects that trains on pairs of objects and applies the same rule to larger scenes.",
-   "body": "Numerical methods for soft-object collisions are accurate but slow down as object counts grow. Learned simulators are faster but usually need training on large scenes.\n\nPNEO learns from two-object collisions only. It models energy exchange and energy loss for each contacting pair, then sums them over the contact graph to get the motion of many objects.\n\nA single trained model transfers without fine-tuning to scenes of up to 50 objects, and to different point-cloud resolutions and mechanical properties. It is for people working on robotics and engineering simulation.",
-   "why": "Training on simple pairs instead of large scenes could make learned physics simulators cheaper to build and easier to reuse.",
-   "points": [
-    "PNEO learns collision dynamics from two-object interactions only.",
-    "It transfers to scenes of up to 50 objects without retraining.",
-    "It also handles changes in point-cloud resolution and mechanical properties.",
-    "It is for robotics and engineering simulation work."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/1340b5b96f2bc9.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Pairwise Neural Energy Operator (PNEO)",
-    "points": [
-     "PNEO သည် အရာဝတ္ထုနှစ်ခုကြား အပြန်အလှန်သက်ရောက်မှုများမှသာ တိုက်မိခြင်းဆိုင်ရာ dynamics ကို သင်ယူသည်။",
-     "၎င်းသည် ပြန်လည် train လုပ်ရန်မလိုဘဲ အရာဝတ္ထု 50 အထိပါဝင်သော မြင်ကွင်းများတွင် အသုံးချနိုင်သည်။",
-     "၎င်းသည် point-cloud resolution နှင့် စက်မှုဂုဏ်သတ္တိ ပြောင်းလဲမှုများကိုလည်း ကိုင်တွယ်နိုင်သည်။",
-     "၎င်းသည် robotics နှင့် အင်ဂျင်နီယာ simulation လုပ်ငန်းများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40383-e2eac470/"
-  },
-  {
-   "id": "arxiv:2612.40330",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "STARS",
-   "url": "http://arxiv.org/abs/2612.40330v1",
-   "org": "Chang Liu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A staged agent system in which GPT-6.2 Astra writes and revises its own notes and code to take apart motherboards on a real robot.",
-   "body": "Taking apart end-of-life products needs precision and must cope with product variation. The authors say robot policies generalize poorly to unseen products, while frontier models are slow, costly and inaccurate for high-precision work.\n\nSTARS has GPT-6.2 Astra practice on one source motherboard, on a real robot and without simulation. The model builds a library of written notes and code routines, and revises it over time.\n\nThe library builds spatial understanding from RGB views and robot state, guided by measured pose errors. The work is for people building industrial robot systems.",
-   "why": "It shows an agent improving through saved notes and code on a real industrial task instead of in simulation.",
-   "points": [
-    "STARS applies agent self-improvement to motherboard disassembly on a real robot.",
-    "GPT-6.2 Astra writes and revises a library of notes and code routines.",
-    "Practice uses one source board and no simulation.",
-    "It is for teams building industrial robot systems."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/89435cfed0ddc2.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "STARS",
-    "points": [
-     "STARS သည် agent ၏ ကိုယ်တိုင်တိုးတက်အောင်လုပ်ခြင်း (self-improvement) ကို robot အစစ်ဖြင့် motherboard ဖြုတ်ခြင်းလုပ်ငန်းတွင် အသုံးချသည်။",
-     "GPT-6.2 Astra သည် မှတ်စုများနှင့် code routine များပါသော library တစ်ခုကို ရေးသားပြီး ပြင်ဆင်သည်။",
-     "လေ့ကျင့်ရာတွင် မူရင်း board တစ်ခုကိုသာ အသုံးပြုပြီး simulation မသုံးပါ။",
-     "၎င်းသည် စက်မှုလုပ်ငန်းသုံး robot စနစ်များ တည်ဆောက်နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40330-7c017b9a/"
-  },
-  {
-   "id": "arxiv:2612.40282",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "Polarity-Aware Interactive Routing (PAIR)",
-   "url": "http://arxiv.org/abs/2612.40282v1",
-   "org": "Xin Li et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A module for driving models that explicitly links predicted scene changes with the car's own motion and passes the result to the planner.",
-   "body": "Many vision-language-action driving models rely on attention to combine predicted world states with the car's motion. PAIR models those interactions directly over several future horizons and routes them through Stable, Conflict and Fade branches.\n\nThe authors tested it on nuScenes and NAVSIM V2. On nuScenes, it adds scene-dependent gains in drivable-area compliance and in stop-and-go and risk-sensitive groups, but reduces motion comfort.\n\nOn NAVSIM V2, it consistently increases progress but trades off safety, compliance and comfort. The work is for autonomous driving researchers.",
-   "why": "The mixed results show that better use of world states can help some driving measures while hurting others.",
-   "points": [
-    "PAIR sorts scene and motion interactions into Stable, Conflict and Fade branches.",
-    "On nuScenes, it helps drivable-area compliance in some scenes but reduces comfort.",
-    "On NAVSIM V2, it increases progress with trade-offs in safety and comfort.",
-    "It is for researchers building driving models."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/d56b01350f92e6.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Polarity-Aware Interactive Routing (PAIR)",
-    "points": [
-     "PAIR သည် မြင်ကွင်းနှင့် ရွေ့လျားမှုကြား အပြန်အလှန်သက်ရောက်မှုများကို Stable၊ Conflict နှင့် Fade ဟူသော လမ်းကြောင်းခွဲများအဖြစ် ခွဲခြားပေးသည်။",
-     "nuScenes တွင် အချို့သော မြင်ကွင်းများ၌ မောင်းနှင်နိုင်သည့် ဧရိယာအတွင်း ရှိနေစေရန် ကူညီပေးသော်လည်း သက်တောင့်သက်သာရှိမှုကို လျော့ကျစေသည်။",
-     "NAVSIM V2 တွင် ခရီးရောက်မှုကို တိုးစေသော်လည်း ဘေးကင်းရေးနှင့် သက်တောင့်သက်သာရှိမှုတို့တွင် အပေးအယူ ရှိသည်။",
-     "ကားမောင်းနှင်မှု model များ တည်ဆောက်နေသော သုတေသီများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40282-043e36a8/"
-  },
-  {
-   "id": "arxiv:2612.40194",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "VoxWAM",
-   "url": "http://arxiv.org/abs/2612.40194v1",
-   "org": "Tianyi Yan et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A robot manipulation framework that predicts how a 3D workspace will change, using calibrated RGB cameras, language and robot state without depth sensors.",
-   "body": "VoxWAM represents the robot's workspace as a 3D semantic occupancy field on a 2 cm grid. The authors say video and depth predictors spend large models on appearance, while surface-point methods miss space that is freed up or newly revealed.\n\nThe system builds the field from multiple calibrated RGB views. An action-conditioned 4D world model then simulates changes, conditioned on the 3D volume the robot sweeps through.\n\nIt takes RGB, language and the robot's own state as input, with no hardware depth sensor. It is for researchers working on 3D-aware manipulation.",
-   "why": "Tracking free and occupied space directly could help robots plan around clearances without needing depth hardware.",
-   "points": [
-    "VoxWAM models the workspace as a 2 cm 3D semantic occupancy field.",
-    "It uses calibrated multi-view RGB and needs no hardware depth sensor.",
-    "A 4D world model predicts changes from the robot's swept volume.",
-    "It is for researchers working on 3D-aware robot manipulation."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.40194v1/overview_paper.png",
-    "credit": "Figure from the paper by Tianyi Yan et al., arXiv 2612.40194",
-    "license": "CC BY-SA 4.0",
-    "source": "https://arxiv.org/abs/2612.40194"
-   },
-   "my": {
-    "title": "VoxWAM",
-    "points": [
-     "VoxWAM သည် လုပ်ငန်းခွင်နေရာကို 2 cm 3D semantic occupancy field အဖြစ် ပုံဖော်သည်။",
-     "ချိန်ညှိထားသော ရှုထောင့်စုံ RGB ကို အသုံးပြုပြီး hardware depth sensor မလိုအပ်ပါ။",
-     "4D world model တစ်ခုက robot ရွေ့လျားရာတွင် ဖြတ်သန်းသွားသော ထုထည် (swept volume) မှ ဖြစ်ပေါ်လာမည့် အပြောင်းအလဲများကို ခန့်မှန်းသည်။",
-     "3D ကို နားလည်သည့် robot ကိုင်တွယ်လုပ်ဆောင်မှုဆိုင်ရာ သုတေသီများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25"
-   },
-   "share": "s/arxiv-2612-40194-1da3ee2e/"
-  },
-  {
-   "id": "arxiv:2612.41454",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-   "url": "http://arxiv.org/abs/2612.41454v1",
-   "org": "Ying Wu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A study comparing robot policies built on a vision-language model and a video model, with matching action experts, demonstrations and training schedules.",
-   "body": "The authors compare a vision-language-action policy, Q-VLA, with a world action model, W-WAM. Q-VLA uses Qwen3-VL-8B and W-WAM uses Wan2.2-TI2V-5B. Each has a separately trained 638M-parameter action expert of the same design.\n\nW-WAM won 62 of 114 tasks across LIBERO, RoboTwin and RoboCasa, with 20 ties. Its overall lead grew from 1.05 percentage points on LIBERO to 6.43 on LIBERO-Plus and 9.08 on LIBERO-Pro.\n\nOn four real-world tasks, it completed 78% of standard trials, against 72% for Q-VLA. W-WAM predicts future frames only during training. The results are useful for teams choosing a robot policy backbone.",
-   "why": "It gives robot teams a fairer basis for choosing between video-model and vision-language backbones.",
-   "points": [
-    "The study matches action expert design, robot demonstrations and training schedules across both policies.",
-    "W-WAM won 62 of 114 simulated tasks, with 20 ties.",
-    "Its lead grew to 9.08 percentage points on LIBERO-Pro.",
-    "In standard real-world trials, W-WAM completed 78% versus 72% for Q-VLA."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/917ed82567ba7a.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "ထိန်းချုပ်ထားသော နှိုင်းယှဉ်စမ်းသပ်မှုတွင် WAM က task အများစု၌ VLA ကို အနိုင်ရ",
-    "points": [
-     "ဤလေ့လာမှုတွင် policy နှစ်ခုလုံးအတွက် action expert ဒီဇိုင်း၊ robot demonstration များနှင့် training schedule များကို တူညီအောင် ထားရှိသည်။",
-     "W-WAM သည် simulation task 114 ခုအနက် 62 ခုတွင် အနိုင်ရပြီး 20 ခုတွင် သရေကျသည်။",
-     "LIBERO-Pro တွင် ၎င်း၏ ဦးဆောင်မှုသည် 9.08 percentage points အထိ တိုးလာသည်။",
-     "ပုံမှန် လက်တွေ့ကမ္ဘာ စမ်းသပ်မှုများတွင် W-WAM က 78% ပြီးမြောက်ခဲ့ပြီး Q-VLA က 72% ပြီးမြောက်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-41454-6d8ffb0c/"
-  },
-  {
-   "id": "arxiv:2612.41448",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "Motion World Models",
-   "url": "http://arxiv.org/abs/2612.41448v1",
-   "org": "Xiang Li et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A robot control framework that predicts future video, pixel motion and relative depth together from RGB images and a language instruction, then produces actions.",
-   "body": "Motion World Models (MWMs) adapt a pretrained image-text-to-video diffusion model for robot control. The adapted model, called Motion Dreamer, takes the current RGB view and a language instruction.\n\nIt predicts future RGB frames, dense pixel motion and relative depth together. A transformer Action Expert then turns its internal features into a chunk of robot actions in one forward pass.\n\nThe authors report higher success rates than strong baselines, including RGB-only world models, across several robot benchmarks. They say it can be adapted with limited data and modest fine-tuning. Code and models are released for robotics researchers and engineers.",
-   "why": "It shows that predicting motion and depth can help robot control without needing depth sensors as visual input.",
-   "points": [
-    "MWMs jointly predict future RGB frames, pixel motion and relative depth.",
-    "An Action Expert produces action chunks in one forward pass.",
-    "The authors report higher task success than RGB-only world models on several benchmarks.",
-    "Code and models are available for robotics teams."
-   ],
-   "types": [
-    "vla",
-    "world",
-    "video"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/0432ef233e7f34.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Motion World Models",
-    "points": [
-     "MWMs သည် နောင်လာမည့် RGB frame များ၊ pixel ရွေ့လျားမှုနှင့် relative depth တို့ကို တစ်ပြိုင်နက် ခန့်မှန်းသည်။",
-     "Action Expert တစ်ခုက forward pass တစ်ကြိမ်တည်းဖြင့် action chunk များကို ထုတ်ပေးသည်။",
-     "Benchmark အတော်များများတွင် RGB-only world model များထက် task အောင်မြင်မှု ပိုမြင့်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "Robotics အဖွဲ့များအတွက် code နှင့် model များကို ရယူနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-41448-f79312e1/"
-  },
-  {
-   "id": "arxiv:2612.41331",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "GroundedRUA",
-   "url": "http://arxiv.org/abs/2612.41331v1",
-   "org": "Yuanshuai Li et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A system that adds simple physical checks to a frozen foundation model so it can carry out long mobile manipulation tasks without policy training.",
-   "body": "GroundedRUA helps robot-use agents keep making progress on long tasks. It adds lightweight, deterministic physical computation based on onboard observations and local robot state.\n\nIt checks whether an action is reachable before acting. Afterward, it explains stalled motions and flags uncertain grasps. It also protects stability and earlier progress across steps. It needs no policy training, privileged state or scripted recovery.\n\nUsing one frozen GPT-6.2-Sol model, it reached a 70.7% success rate over 300 BEHAVIOR-1K episodes covering all 100 tasks. It is for teams building robot agents on general models.",
-   "why": "It suggests that physical checks around a general model can support long robot tasks without training a new policy.",
-   "points": [
-    "GroundedRUA adds physical checks to a frozen foundation model.",
-    "It checks reachability, diagnoses failed motions and protects earlier progress.",
-    "It reached 70.7% success over 300 BEHAVIOR-1K episodes spanning 100 tasks.",
-    "It needs no policy training, privileged state or scripted recovery."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/9724ead86af934.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "GroundedRUA",
-    "points": [
-     "GroundedRUA သည် frozen foundation model တစ်ခုတွင် ရုပ်ပိုင်းဆိုင်ရာ စစ်ဆေးမှုများကို ထည့်ပေါင်းပေးသည်။",
-     "၎င်းသည် လက်လှမ်းမီနိုင်မှုကို စစ်ဆေးခြင်း၊ မအောင်မြင်သော လှုပ်ရှားမှုများ၏ အကြောင်းရင်းကို ရှာဖွေခြင်းနှင့် ယခင်ရရှိထားသော တိုးတက်မှုကို ကာကွယ်ခြင်းတို့ ပြုလုပ်သည်။",
-     "Task 100 ပါဝင်သည့် BEHAVIOR-1K episode 300 တွင် အောင်မြင်မှု 70.7% ရရှိခဲ့သည်။",
-     "Policy training၊ privileged state သို့မဟုတ် ကြိုတင်ရေးသားထားသော recovery တို့ မလိုအပ်ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-41331-005511c8/"
   }
  ]
 }
