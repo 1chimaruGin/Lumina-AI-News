@@ -2341,6 +2341,90 @@
  ],
  "items": [
   {
+   "id": "curated:xiaomi-robotics-2",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Xiaomi-Robotics-2",
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+   "urls": [
+    {
+     "name": "Xiaomi Robotics",
+     "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+    },
+    {
+     "name": "NetEase Tech",
+     "url": "https://www.163.com/tech/article/LFDIODSD00099DKL.html"
+    }
+   ],
+   "org": "Xiaomi",
+   "src": "Xiaomi's project page, with details from NetEase Tech",
+   "area": "vlm",
+   "what": "A general robot model that pairs a VLM with an action head. With no extra training, it fully finished 54.2% of 96 real tries over 48 open tasks, and with under two hours of data per task it averaged 48.9% on six hard tasks, against 13.9% for pi-0.5 with the same data. Xiaomi says two robots also folded 3,294 boxes in 20 hours at its car factory. These are Xiaomi's own tests.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-xiaomi-robotics-2-7da8ca5d/"
+  },
+  {
+   "id": "curated:qwen-image-3-5",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Qwen-Image-3.5",
+   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "urls": [
+    {
+     "name": "Qwen blog",
+     "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+    },
+    {
+     "name": "MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+    }
+   ],
+   "org": "Alibaba",
+   "src": "Alibaba's Qwen blog, with details from MarkTechPost",
+   "area": "media",
+   "what": "One model that makes images and edits them again and again. Alibaba says it can go through more than 100 edits without spoiling the rest of the picture, but that claim rests on its own demos. It takes up to 10 reference images, can make transparent backgrounds, and tied for third in Arena's image editing ranking.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-qwen-image-3-5-e24bd3c0/"
+  },
+  {
+   "id": "curated:kanti-tiny",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Kanti Tiny",
+   "url": "https://kantiai.com/",
+   "org": "Kanti AI",
+   "src": "Kanti AI's page",
+   "area": "media",
+   "what": "An open English voice so small that it runs on a cheap microcontroller. The voice and its engine take about 254 KB together. On the slowest chip tested, one second of speech takes about six seconds to make.",
+   "size": "About 254 KB with its engine",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "Tiny enough to run without a graphics card.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-kanti-tiny-0c9515c3/"
+  },
+  {
+   "id": "curated:sk-hynix-orders-6-53-billion-euros-of-asml-chip-machines",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "SK hynix orders 6.53 billion euros of ASML chip machines",
+   "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
+   "org": "SK hynix and ASML",
+   "src": "Seoul Economic Daily, citing a company filing",
+   "area": "other",
+   "what": "The memory maker will buy chip-printing machines worth about 9.3 trillion won for new factories in South Korea. They arrive from 2027 to the end of 2028.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-sk-hynix-orders-6-53-billion-euros-of-asml-chip-machines-c7334a8d/"
+  },
+  {
    "id": "curated:qwen-audio-4",
    "kind": "post",
    "date": "2026-12-30",
