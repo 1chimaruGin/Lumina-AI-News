@@ -2341,6 +2341,219 @@
  ],
  "items": [
   {
+   "id": "curated:seedworld-1-0-preview",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "SeedWorld 1.0 Preview",
+   "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+   "urls": [
+    {
+     "name": "ByteDance Seed blog",
+     "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+    },
+    {
+     "name": "DEV Community",
+     "url": "https://dev.to/paullovelace/bytedance-seedworld-10-preview-is-invite-only-programmable-worlds-beat-five-benchmarks-but-no-3l6h"
+    },
+    {
+     "name": "Pandaily",
+     "url": "https://pandaily.com/bytedance-seed-seedworld-world-model-programmable-control-launch"
+    }
+   ],
+   "org": "ByteDance Seed",
+   "src": "ByteDance Seed's blog, with scores from a DEV Community article",
+   "area": "vlm",
+   "what": "A world model that builds a scene you can steer live with keyboard, mouse or words, with sound, and that remembers things that leave the view. ByteDance also trained a robot VLA inside it and says success on real robots kept rising with more of that training, but gives no success rates. It reports the best score on five public tests, which nobody outside has repeated yet.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-seedworld-1-0-preview-17ca3bf6/"
+  },
+  {
+   "id": "curated:pixelworld",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "PixelWorld",
+   "url": "https://arxiv.org/abs/2612.47147",
+   "org": "CUHK, ByteDance, NVIDIA and co-authors",
+   "src": "Research paper on arXiv",
+   "area": "vlm",
+   "what": "A language model writes Python code that works out how things move and draws every frame itself, with no video model and no 3D engine. In the authors' tests with GPT-6.3 Astra, it beat all the video generators they compared on their main scores for following physics. For water and soft objects, the programs mostly fall back on simpler tricks instead of real physics.",
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-pixelworld-1c98e719/"
+  },
+  {
+   "id": "curated:robota-pd",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Robota-PD",
+   "url": "https://arxiv.org/abs/2612.46308",
+   "org": "NVIDIA",
+   "src": "Research paper on arXiv",
+   "area": "vlm",
+   "what": "A cheaper way to train VLMs that control robots, and to make them think less before each move. A frozen teacher model that knows more only helps score the student. In simulation, success with short thinking rose from 13.3% to 46.3% on LIBERO, with about 2.5 times fewer thinking tokens. A second version came close to an older method with about a third of the training time.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-robota-pd-5fb44795/"
+  },
+  {
+   "id": "curated:manyworlds",
+   "kind": "post",
+   "date": "2026-12-27",
+   "title": "ManyWorlds",
+   "url": "https://arxiv.org/abs/2612.43752",
+   "org": "University of Science and Technology of China, Tsinghua University and co-authors",
+   "src": "Research paper on arXiv",
+   "area": "vlm",
+   "what": "It turns one recorded robot demo into many videos with new scenes, then throws out the ones where the picture no longer matches the robot's moves. Checking cut the bad videos from about 24% to 3%, and average success on simulated tasks rose from 29.2% to 38.3%. It helped on a real robot too. The authors released 80,894 video and action pairs.",
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-manyworlds-74b852ab/"
+  },
+  {
+   "id": "curated:open-pen-spinning-skill-for-the-dex5-s-robot-hand",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Open pen-spinning skill for the Dex5-S robot hand",
+   "url": "https://alphasignal.ai/news/unitree-opens-dex5-s-robot-hand-code-hitting-93-4-success-with-just-a-webcam",
+   "urls": [
+    {
+     "name": "AlphaSignal",
+     "url": "https://alphasignal.ai/news/unitree-opens-dex5-s-robot-hand-code-hitting-93-4-success-with-just-a-webcam"
+    },
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking/"
+    }
+   ],
+   "org": "Unitree",
+   "src": "AlphaSignal and TechNode",
+   "area": "vlm",
+   "what": "Unitree opened the code for two skills of its Dex5-S hand: spinning a pen, and copying your fingers through a normal webcam with no gloves. Pen spinning worked 93.4% of the time in simulation. The code for running it on the real hand isn't out yet, and no real-hand success rate was reported.",
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-open-pen-spinning-skill-for-the-dex5-s-robot-hand-3dceea50/"
+  },
+  {
+   "id": "curated:oracle-reportedly-borrows-up-to-16-billion-for-openai-s-chip",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Oracle reportedly borrows up to $16 billion for OpenAI's chips",
+   "url": "https://www.globalbankingandfinance.com/oracle-borrowing-up-16-billion-buy-openais-jalape-o-chips/",
+   "org": "Oracle and OpenAI",
+   "src": "Global Banking and Finance, on a report by The Information",
+   "area": "other",
+   "what": "The Information reports that Oracle is borrowing almost $16 billion to buy Jalapeño, the chip OpenAI designed with Broadcom for running models. It is described as the first loan of its kind for that chip. Reuters could not confirm the report right away.",
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-oracle-reportedly-borrows-up-to-16-billion-for-openai-s-chip-522f91cf/"
+  },
+  {
+   "id": "curated:meta-s-ai-chief-apologizes-for-private-remarks",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Meta's AI chief apologizes for private remarks",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "org": "Meta",
+   "src": "TechCrunch, on a New York Times report",
+   "area": "other",
+   "what": "The New York Times published parts of a recording from a summer event for startup founders. In it, Alexandr Wang said AI will be better than people at building businesses, and that companies like Meta could hollow out the economy. Wang apologized for insulting words about people, and said the quotes were taken out of context.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-meta-s-ai-chief-apologizes-for-private-remarks-b4a4fefb/"
+  },
+  {
+   "id": "curated:anonymous-ai-assisted-langlands-proof",
+   "kind": "post",
+   "date": "2026-12-25",
+   "title": "Anonymous AI-assisted Langlands proof",
+   "url": "https://superpowerdaily.com/posts/ai-assisted-langlands-proof-claim-passes-five-checks-without-settling-what-it-proves",
+   "urls": [
+    {
+     "name": "Superpower Daily",
+     "url": "https://superpowerdaily.com/posts/ai-assisted-langlands-proof-claim-passes-five-checks-without-settling-what-it-proves"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/mits-sutherland-audits-anonymous-langlands-proof-on-github"
+    }
+   ],
+   "org": "Anonymous GitHub author",
+   "src": "Superpower Daily and AI Weekly, on a Scientific American report",
+   "area": "research",
+   "what": "Someone posted about 18 million lines of computer-checked math on GitHub, claiming to prove a large part of the Langlands program, a famous set of links between areas of math. An MIT mathematician is checking it, and five of eight checks had passed by December 29, with no errors found. The checks don't yet show that the author's definitions mean what they should, so it is not confirmed.",
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-anonymous-ai-assisted-langlands-proof-9ebd14bc/"
+  },
+  {
+   "id": "curated:hi-am",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Hi-AM",
+   "url": "https://arxiv.org/abs/2612.44425",
+   "org": "Zhaowei Lu and co-authors",
+   "src": "arXiv abstract",
+   "area": "vlm",
+   "what": "A small world action model for humanoid robots that runs on the robot itself. It predicts what the scene will mean next, not every pixel. It succeeded in 85% and 70% of tries on two sets of real humanoid tasks. On a hard simulated test it scored 68.1%, about level with a 6B model that had extra training.",
+   "size": "0.9B",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-hi-am-87d3f3ef/"
+  },
+  {
+   "id": "curated:changejepa",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "ChangeJEPA",
+   "url": "https://arxiv.org/html/2612.32781",
+   "org": "Hohai University, COWARobot and co-authors",
+   "src": "Research paper on arXiv",
+   "area": "vlm",
+   "what": "A world model that predicts only what will change, such as position, angle and size, and not the whole scene. It then picks the moves whose effect best matches the goal. It averaged about 98% planning success on four simple simulated tasks. The authors say the code is public.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-changejepa-88772327/"
+  },
+  {
+   "id": "curated:magi-2-5",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "MAGI-2.5",
+   "url": "https://higgsfield.ai/blog/magi-2-5-on-higgsfield",
+   "org": "Sand.ai",
+   "src": "Higgsfield's blog",
+   "area": "media",
+   "what": "A newer version of the MAGI-2 video model, offered only on Higgsfield. It makes 4 to 30 seconds of 1080p video with sound, takes up to 70 reference files, and can edit or extend a clip. A 5-second clip costs roughly $4 in credits, by Higgsfield's own estimate.",
+   "pc": "cloud",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-magi-2-5-811401c6/"
+  },
+  {
+   "id": "curated:japan-looks-for-ai-models-for-government-staff",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Japan looks for AI models for government staff",
+   "url": "https://ai.info/news/japan-government-ai-foundation-model-procurement",
+   "org": "Japan's Digital Agency",
+   "src": "ai.info",
+   "area": "other",
+   "what": "The agency opened a call for AI models to use in its government AI system in fiscal 2027. Applications close on January 27, and the contract runs to March 2028. It has been testing Japanese-made models from NTT DATA, Fujitsu and Preferred Networks.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "share": "s/2026-12/30/curated-japan-looks-for-ai-models-for-government-staff-7963e5cf/"
+  },
+  {
    "id": "curated:joi-c1-avatar-turbo-open-weights",
    "kind": "post",
    "date": "2026-12-30",
