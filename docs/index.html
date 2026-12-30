@@ -1293,7 +1293,7 @@ function briefPage(key){
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">${UH("Front page")}</a><span aria-hidden="true">/</span><a href="#/briefings">${UH("Briefings")}</a></nav>
 <article class="bfull ${d.type==="weekly"?"weekly":""}"><span class="kicker">${UH(d.type==="weekly"?"Weekly briefing":"Daily briefing")}</span><h1 class="hed">${EH(kind)}: ${EH(periodText(d))}</h1>
 ${briefBody(d,".","full")}${shareBar({url:briefShareUrl(d),title:kind+": "+periodText(d),kind:"brief",id:bkey(d)})}
-<section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>${builtBy(false)}`;
+<section class="bsrc"><h2>${UH("Stories in this briefing")}</h2>${refList(d)}</section></article>${builtBy(true)}`;
 }
 /* Hot news: the stories flagged hot in the past week, the biggest one from each area first, then the rest by day.
    Briefings are the written summary of everything; this page is the short list of the biggest single stories. */
@@ -1363,7 +1363,7 @@ ${fitSection(i)}
 <aside class="facts"><h3>${UH("Key facts")}</h3><dl>${specs.map(([k,v])=>`<div><dt>${UH(k)}</dt><dd>${EH(v)}</dd></div>`).join("")}</dl>${url?`<a class="btn" href="${esc(url)}" rel="noopener" target="_blank">${UH("Read the source")} <span aria-hidden="true">→</span></a>`:""}</aside>
 </div>
 <section class="talk" id="talk" data-id="${esc(i.id)}" hidden aria-labelledby="talkh"></section>
-${builtBy(false)}
+${builtBy(true)}
 ${related.length?`<div class="sec"><div><h2>More in ${esc(AREAS[i.area]||"this section")}</h2></div></div><div class="grid">${related.map(card).join("")}</div>`:""}
 </div>`;
 }
@@ -1395,7 +1395,7 @@ function route(){
   v.querySelectorAll(".metro .st").forEach(g=>{g.addEventListener("click",()=>pickStop(g));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pickStop(g)}})});
   v.querySelectorAll("[data-type]").forEach(b=>b.addEventListener("click",()=>{F.type=b.dataset.type||null;const y=scrollY;route();scrollTo(0,y)}));
   v.querySelectorAll("[data-ctl]").forEach(b=>b.addEventListener("click",()=>{setHW(b.dataset.ctl,Number(b.dataset.v));const y=scrollY;route();scrollTo(0,y)}));
-  const fb=$("fbyme");if(fb)fb.innerHTML=builtBy(true);
+  const fb=$("fbyme");if(fb)fb.innerHTML=$("view").querySelector(".byme")?"":builtBy(true);
   navFix(cur);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>navFix(cur));
 }
 /* The open tab is in view; when the row has to scroll, it starts at that tab so no tab is cut in half on the left. */
