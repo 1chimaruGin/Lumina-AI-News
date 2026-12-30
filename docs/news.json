@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:32+09:00",
+ "updated": "2026-12-30T21:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,82 +708,82 @@
    "date": "2026-12-30",
    "period": "Dec 30",
    "by": "claude",
-   "lead": "The FBI is reportedly looking into the theft of Gemini 4 code from Google.",
-   "point": "The FBI is reportedly looking into the theft of Gemini 4 code from Google.",
+   "lead": "Attackers copied code from two Gemini 4 models, and Google hasn't said whether model weights were taken.",
+   "point": "Attackers copied code from two Gemini 4 models, and Google hasn't said whether model weights were taken.",
    "blocks": [
     {
      "id": "curated:fbi-reportedly-investigates-the-gemini-code-theft",
      "area": "other",
-     "head": "FBI reportedly investigates Gemini code theft",
-     "text": "Google says a hacker used an employee's login to copy code from two Gemini 4 models. It hasn't said whether model weights were taken."
+     "head": "FBI reportedly investigates Gemini 4 code theft",
+     "text": "Google says a hacker used an employee's login to steal code from two Gemini 4 models. The FBI would not confirm an investigation."
     },
     {
-     "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
-     "area": "agents",
-     "head": "Hackers exploit flaw in UI-TARS agent tools",
-     "text": "In web mode, ByteDance's helper servers ask for no password, so strangers can run commands. The source is fixed, but three npm packages remain unsafe."
+     "id": "curated:xiaomi-robotics-2",
+     "area": "vlm",
+     "head": "Xiaomi shows a general robot model",
+     "text": "With under two hours of data per task, it averaged 48.9% on six hard tasks. These are Xiaomi's own tests.",
+     "viz": {
+      "kind": "compare",
+      "title": "Average score on six hard tasks",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "Xiaomi-Robotics-2",
+        "value": 48.9,
+        "note": "Under two hours of data per task"
+       },
+       {
+        "label": "pi-0.5",
+        "value": 13.9,
+        "note": "Same data"
+       }
+      ]
+     }
     },
     {
      "id": "curated:seedworld-1-0-preview",
      "area": "vlm",
-     "head": "ByteDance previews a steerable world model",
-     "text": "SeedWorld 1.0 builds live scenes with sound and remembers what leaves the view. ByteDance says training robots inside it helps in reality, but gives no success rates."
+     "head": "ByteDance previews a world model you can steer",
+     "text": "SeedWorld builds live scenes with sound and remembers things that leave the view. ByteDance says training robots inside it helps on real robots, but gives no success rates."
+    },
+    {
+     "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
+     "area": "agents",
+     "head": "Hackers exploit flaw in ByteDance agent tools",
+     "text": "In web mode, UI-TARS helper servers ask for no password, so strangers can run commands. Three npm packages still carry the flaw."
     },
     {
      "id": "curated:gamma-zero",
      "area": "vlm",
-     "head": "Gamma-Zero handles home tasks on real humanoid",
-     "text": "The model finished 30 of 40 home tasks on a Unitree G1, against 21 for the best tested rival. It still struggles in unfamiliar scenes.",
+     "head": "Humanoid model finishes 30 of 40 home tasks",
+     "text": "Gamma-Zero imagines the next video, then plans whole-body movement. It still struggles in scenes it hasn't seen.",
      "viz": {
       "kind": "compare",
-      "title": "Home tasks finished, out of 40",
-      "unit": "tasks",
+      "title": "Home tasks finished on a real robot",
+      "unit": "of 40 tasks",
       "rows": [
        {
         "label": "Gamma-Zero",
         "value": 30,
-        "note": "Real Unitree G1 robot"
+        "note": "On a real Unitree G1"
        },
        {
         "label": "Best tested rival",
         "value": 21,
-        "note": "Same authors' test"
+        "note": "Chosen and tested by the authors"
        }
       ]
      }
     },
     {
-     "id": "curated:qwen-audio-4",
-     "area": "omni",
-     "head": "Alibaba releases three Qwen voice models",
-     "text": "The Live model listens while it talks and can change tasks mid-conversation. Alibaba says it beat GPT-Live-1.2 on five of six measures in its own tests."
-    },
-    {
-     "id": "curated:robota-pd",
-     "area": "vlm",
-     "head": "NVIDIA trains robot models to think less",
-     "text": "With short thinking, Robota-PD raised success on LIBERO from 13.3% to 46.3%. It used about 2.5 times fewer thinking tokens, in simulation only.",
-     "viz": {
-      "kind": "compare",
-      "title": "LIBERO success with short thinking",
-      "unit": "%",
-      "rows": [
-       {
-        "label": "Before",
-        "value": 13.3,
-        "note": "Simulation"
-       },
-       {
-        "label": "With Robota-PD",
-        "value": 46.3,
-        "note": "About 2.5 times fewer thinking tokens"
-       }
-      ]
-     }
+     "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
+     "area": "other",
+     "head": "Anthropic deletes data from hidden Claude check",
+     "text": "A hidden fraud test collected device details from under 10% of personal users, but not chats. Similar code in the phone apps will be removed."
     }
    ],
-   "trend": "World models are moving into robot training and control. Many of the results still come from the makers' own tests.",
-   "focus": "Look first at SeedWorld for training VLAs inside a world model, and Gamma-Zero for real-robot results. Also check your data exports: one study found that removing idle frames can erase gripper events.",
+   "trend": "Security and trust problems hit several AI companies at once. Robot models are improving on real hardware, but most results come from their makers.",
+   "focus": "World models are becoming part of robot training and planning, as SeedWorld and Gamma-Zero show. Before fine-tuning a VLA, check your data: removing idle frames can delete gripper events.",
    "refs": [
     {
      "id": "curated:fbi-reportedly-investigates-the-gemini-code-theft",
@@ -793,11 +793,11 @@
      "share": "s/2026-12/30/curated-fbi-reportedly-investigates-the-gemini-code-theft-502fcff2/"
     },
     {
-     "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
-     "title": "Hackers exploit a flaw in UI-TARS agent tools",
-     "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
-     "src": "The Hacker News, citing Pluto Security and VulnCheck",
-     "share": "s/curated-hackers-exploit-a-flaw-in-ui-tars-agent-tools-5b84a869/"
+     "id": "curated:xiaomi-robotics-2",
+     "title": "Xiaomi-Robotics-2",
+     "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+     "src": "Xiaomi's project page, with details from NetEase Tech",
+     "share": "s/2026-12/30/curated-xiaomi-robotics-2-7da8ca5d/"
     },
     {
      "id": "curated:seedworld-1-0-preview",
@@ -807,6 +807,13 @@
      "share": "s/2026-12/30/curated-seedworld-1-0-preview-17ca3bf6/"
     },
     {
+     "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
+     "title": "Hackers exploit a flaw in UI-TARS agent tools",
+     "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+     "src": "The Hacker News, citing Pluto Security and VulnCheck",
+     "share": "s/curated-hackers-exploit-a-flaw-in-ui-tars-agent-tools-5b84a869/"
+    },
+    {
      "id": "curated:gamma-zero",
      "title": "Gamma-Zero",
      "url": "https://arxiv.org/abs/2612.44265",
@@ -814,78 +821,71 @@
      "share": "s/curated-gamma-zero-2ec128b7/"
     },
     {
-     "id": "curated:qwen-audio-4",
-     "title": "Qwen-Audio-4",
-     "url": "https://www.qbitai.com/2026/12/520085.html",
-     "src": "QbitAI article provided by Alibaba, with details from Business Upturn",
-     "share": "s/2026-12/30/curated-qwen-audio-4-0d6d7820/"
-    },
-    {
-     "id": "curated:robota-pd",
-     "title": "Robota-PD",
-     "url": "https://arxiv.org/abs/2612.46308",
-     "src": "Research paper on arXiv",
-     "share": "s/2026-12/30/curated-robota-pd-5fb44795/"
+     "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
+     "title": "Claude's hidden device check reached under 10% of personal users",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+     "src": "BleepingComputer",
+     "share": "s/curated-claude-s-hidden-device-check-reached-under-10-of-personal-us-50f05e48/"
     }
    ],
    "my": {
-    "lead": "Google ထံမှ Gemini 4 ကုဒ် ခိုးယူခံရမှုကို FBI က စုံစမ်းနေသည်ဟု သတင်းများအရ သိရသည်။",
-    "trend": "World model များသည် စက်ရုပ် လေ့ကျင့်ရေးနှင့် ထိန်းချုပ်ရေးနယ်ပယ်သို့ ဝင်ရောက်လာနေသည်။ ရလဒ်အများအပြားမှာ ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများမှ ရရှိထားဆဲ ဖြစ်သည်။",
-    "focus": "World model အတွင်း VLA များ လေ့ကျင့်ရန် SeedWorld ကိုလည်းကောင်း၊ စက်ရုပ်အစစ်ရလဒ်များအတွက် Gamma-Zero ကိုလည်းကောင်း ဦးစွာကြည့်ပါ။ သင်၏ data export များကိုလည်း စစ်ဆေးပါ။ Idle frame များကို ဖယ်ရှားခြင်းက gripper event များကို ပျောက်သွားစေနိုင်ကြောင်း လေ့လာမှုတစ်ခုက တွေ့ရှိခဲ့သည်။",
-    "src": "80a960b86888",
+    "lead": "တိုက်ခိုက်သူများသည် Gemini 4 model နှစ်ခုမှ code များကို ကူးယူခဲ့ပြီး model weights များ ပါသွားခြင်း ရှိ၊ မရှိကို Google က မပြောသေးပါ။",
+    "trend": "လုံခြုံရေးနှင့် ယုံကြည်မှုဆိုင်ရာ ပြဿနာများသည် AI ကုမ္ပဏီ အများအပြားကို တစ်ပြိုင်နက် ထိခိုက်ခဲ့သည်။ Robot model များသည် hardware အစစ်ပေါ်တွင် တိုးတက်လာနေသော်လည်း ရလဒ်အများစုမှာ ၎င်းတို့ကို ဖန်တီးသူများထံမှ ဖြစ်သည်။",
+    "focus": "SeedWorld နှင့် Gamma-Zero တို့က ပြသသကဲ့သို့ world model များသည် robot လေ့ကျင့်ရေးနှင့် အစီအစဉ်ရေးဆွဲမှုတို့၏ အစိတ်အပိုင်း ဖြစ်လာနေသည်။ VLA တစ်ခုကို fine-tune မလုပ်မီ data ကို စစ်ဆေးပါ၊ လှုပ်ရှားမှုမရှိသော frame များကို ဖယ်ရှားခြင်းက gripper event များကို ဖျက်မိနိုင်ပါသည်။",
+    "src": "e7db4ac8bad3",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Gemini ကုဒ်ခိုးယူမှုကို FBI စုံစမ်းနေဟု သတင်းထွက်",
-      "text": "Hacker တစ်ဦးသည် ဝန်ထမ်းတစ်ဦး၏ login ကို အသုံးပြု၍ Gemini 4 model နှစ်ခုမှ ကုဒ်များ ကူးယူခဲ့သည်ဟု Google က ဆိုသည်။ Model weight များ ပါသွားခြင်း ရှိ၊ မရှိကို ၎င်းက မပြောကြားသေးပါ။"
+      "head": "Gemini 4 code ခိုးယူမှုကို FBI စုံစမ်းနေသည်ဟု ဆို",
+      "text": "Hacker တစ်ဦးသည် ဝန်ထမ်းတစ်ဦး၏ login ကို အသုံးပြု၍ Gemini 4 model နှစ်ခုမှ code များကို ခိုးယူခဲ့သည်ဟု Google က ဆိုသည်။ စုံစမ်းစစ်ဆေးမှု ရှိ၊ မရှိကို FBI က အတည်မပြုခဲ့ပါ။"
      },
      {
-      "head": "UI-TARS agent tool များရှိ အားနည်းချက်ကို hacker များ အသုံးချ",
-      "text": "Web mode တွင် ByteDance ၏ helper server များသည် password မတောင်းသဖြင့် သူစိမ်းများက command များ run နိုင်သည်။ Source ကို ပြင်ဆင်ပြီးဖြစ်သော်လည်း npm package သုံးခုမှာ မလုံခြုံသေးပါ။"
-     },
-     {
-      "head": "ByteDance က ထိန်းကျောင်းနိုင်သော world model ကို အစမ်းပြသ",
-      "text": "SeedWorld 1.0 သည် အသံပါသော live မြင်ကွင်းများကို ဖန်တီးပြီး မြင်ကွင်းမှ ထွက်သွားသည့်အရာများကို မှတ်မိသည်။ ၎င်းအတွင်း စက်ရုပ်များကို လေ့ကျင့်ခြင်းက လက်တွေ့တွင် အထောက်အကူဖြစ်သည်ဟု ByteDance က ဆိုသော်လည်း အောင်မြင်မှုနှုန်းများကို ဖော်ပြမထားပါ။"
-     },
-     {
-      "head": "Gamma-Zero က humanoid စက်ရုပ်အစစ်ဖြင့် အိမ်မှုကိစ္စများ ဆောင်ရွက်",
-      "text": "ဤ model သည် Unitree G1 ပေါ်တွင် အိမ်မှုကိစ္စ 40 အနက် 30 ကို ပြီးမြောက်ခဲ့ပြီး စမ်းသပ်ထားသော အကောင်းဆုံးပြိုင်ဘက်မှာ 21 သာ ပြီးမြောက်ခဲ့သည်။ မရင်းနှီးသော မြင်ကွင်းများတွင် ၎င်းသည် အခက်အခဲ ရှိနေဆဲဖြစ်သည်။",
+      "head": "Xiaomi က အထွေထွေသုံး robot model ကို ပြသ",
+      "text": "Task တစ်ခုလျှင် data 2 နာရီအောက်ဖြင့် ခက်ခဲသော task ခြောက်ခုတွင် ပျမ်းမျှ 48.9% ရရှိခဲ့သည်။ ၎င်းတို့မှာ Xiaomi ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများ ဖြစ်သည်။",
       "viz": {
-       "title": "40 အနက် ပြီးမြောက်ခဲ့သော အိမ်မှုကိစ္စများ",
-       "unit": "ခု",
-       "rows": [
-        {
-         "label": "Gamma-Zero",
-         "note": "Unitree G1 စက်ရုပ်အစစ်"
-        },
-        {
-         "label": "စမ်းသပ်ထားသော အကောင်းဆုံးပြိုင်ဘက်",
-         "note": "တူညီသော စာရေးသူများ၏ စမ်းသပ်မှု"
-        }
-       ]
-      }
-     },
-     {
-      "head": "Alibaba က Qwen voice model သုံးခု ထုတ်ပြန်",
-      "text": "Live model သည် စကားပြောနေစဉ် နားထောင်နိုင်ပြီး စကားပြောဆိုမှုအလယ်တွင် လုပ်ငန်းတာဝန်များကို ပြောင်းနိုင်သည်။ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် စံတိုင်းတာချက် ခြောက်ခုအနက် ငါးခု၌ GPT-Live-1.2 ကို သာလွန်ခဲ့သည်ဟု Alibaba က ဆိုသည်။"
-     },
-     {
-      "head": "NVIDIA က စက်ရုပ် model များကို အတွေးလျှော့ရန် လေ့ကျင့်",
-      "text": "အတွေးတိုတိုဖြင့် Robota-PD သည် LIBERO ပေါ်ရှိ အောင်မြင်မှုကို 13.3% မှ 46.3% သို့ မြှင့်တင်ခဲ့သည်။ Thinking token 2.5 ဆခန့် ပိုနည်းစွာ အသုံးပြုခဲ့ပြီး simulation တွင်သာ ဖြစ်သည်။",
-      "viz": {
-       "title": "အတွေးတိုတိုဖြင့် LIBERO အောင်မြင်မှု",
+       "title": "ခက်ခဲသော task ခြောက်ခုတွင် ပျမ်းမျှရမှတ်",
        "unit": "%",
        "rows": [
         {
-         "label": "ယခင်",
-         "note": "Simulation"
+         "label": "Xiaomi-Robotics-2",
+         "note": "Task တစ်ခုလျှင် data 2 နာရီအောက်"
         },
         {
-         "label": "Robota-PD ဖြင့်",
-         "note": "Thinking token 2.5 ဆခန့် ပိုနည်း"
+         "label": "pi-0.5",
+         "note": "Data အတူတူ"
         }
        ]
       }
+     },
+     {
+      "head": "ByteDance က ထိန်းချုပ်နိုင်သော world model ကို အစမ်းပြသ",
+      "text": "SeedWorld သည် အသံပါသော live မြင်ကွင်းများကို တည်ဆောက်ပြီး မြင်ကွင်းပြင်ပ ရောက်သွားသည့် အရာများကို မှတ်မိသည်။ ၎င်းအတွင်း robot များကို လေ့ကျင့်ခြင်းက robot အစစ်များတွင် အထောက်အကူဖြစ်သည်ဟု ByteDance က ဆိုသော်လည်း အောင်မြင်မှုနှုန်းကို မဖော်ပြထားပါ။"
+     },
+     {
+      "head": "ByteDance agent tool များမှ အားနည်းချက်ကို hacker များ အသုံးချ",
+      "text": "Web mode တွင် UI-TARS helper server များသည် password မတောင်းသဖြင့် သူစိမ်းများက command များ run နိုင်သည်။ npm package သုံးခုတွင် ထိုအားနည်းချက် ရှိနေဆဲ ဖြစ်သည်။"
+     },
+     {
+      "head": "Humanoid model က အိမ်မှု task 40 တွင် 30 ကို ပြီးမြောက်",
+      "text": "Gamma-Zero သည် နောက်လာမည့် video ကို ပုံဖော်ပြီးနောက် ကိုယ်ခန္ဓာတစ်ခုလုံး၏ လှုပ်ရှားမှုကို စီစဉ်သည်။ မမြင်ဖူးသေးသော မြင်ကွင်းများတွင်မူ အခက်အခဲ ရှိနေဆဲ ဖြစ်သည်။",
+      "viz": {
+       "title": "Robot အစစ်ဖြင့် ပြီးမြောက်ခဲ့သော အိမ်မှု task များ",
+       "unit": "task 40 အနက်",
+       "rows": [
+        {
+         "label": "Gamma-Zero",
+         "note": "Unitree G1 အစစ်ပေါ်တွင်"
+        },
+        {
+         "label": "စမ်းသပ်ခဲ့သည့် အကောင်းဆုံး ပြိုင်ဘက်",
+         "note": "စာတမ်းရေးသူများက ရွေးချယ်စမ်းသပ်ထားသည်"
+        }
+       ]
+      }
+     },
+     {
+      "head": "Anthropic က လျှို့ဝှက် Claude စစ်ဆေးမှုမှ data များကို ဖျက်",
+      "text": "လျှို့ဝှက် လိမ်လည်မှုစစ်ဆေးချက်တစ်ခုသည် ကိုယ်ရေးကိုယ်တာ အသုံးပြုသူ 10% အောက်ထံမှ စက်ပစ္စည်းအချက်အလက်များကို စုဆောင်းခဲ့သော်လည်း chat များကို မစုဆောင်းခဲ့ပါ။ ဖုန်း app များရှိ အလားတူ code ကို ဖယ်ရှားမည် ဖြစ်သည်။"
      }
     ]
    }
@@ -2360,10 +2360,36 @@
    "src": "Xiaomi's project page, with details from NetEase Tech",
    "area": "vlm",
    "what": "A general robot model that pairs a VLM with an action head. With no extra training, it fully finished 54.2% of 96 real tries over 48 open tasks, and with under two hours of data per task it averaged 48.9% on six hard tasks, against 13.9% for pi-0.5 with the same data. Xiaomi says two robots also folded 3,294 boxes in 20 hours at its car factory. These are Xiaomi's own tests.",
+   "points": [
+    "Xiaomi introduced a general robot model that pairs a vision-language model (VLM) with an action head.",
+    "With no extra training, it fully finished 54.2% of 96 real tries over 48 open tasks.",
+    "With under two hours of data per task, it averaged 48.9% on six hard tasks, against pi-0.5's 13.9%.",
+    "Xiaomi's own tests gave these results, and it says two robots folded 3,294 boxes in 20 hours."
+   ],
+   "types": [
+    "vla"
+   ],
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-30",
    "by": "curated",
+   "art": "art/library/05fa84d7e8268a.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Xiaomi-Robotics-2",
+    "points": [
+     "Xiaomi သည် vision-language model (VLM) ကို action head (လုပ်ဆောင်ချက် ထုတ်ပေးသည့်အပိုင်း) နှင့် တွဲဖက်ထားသော အထွေထွေသုံး စက်ရုပ် model တစ်ခုကို မိတ်ဆက်ခဲ့သည်။",
+     "ထပ်မံ training ပေးခြင်းမရှိဘဲ ကန့်သတ်မထားသော လုပ်ငန်း 48 ခုတွင် လက်တွေ့စမ်းသပ်မှု 96 ကြိမ်အနက် 54.2% ကို အပြည့်အဝ ပြီးမြောက်အောင် လုပ်ဆောင်နိုင်ခဲ့သည်။",
+     "လုပ်ငန်းတစ်ခုလျှင် 2 နာရီအောက် data ဖြင့် ခက်ခဲသော လုပ်ငန်း 6 ခုတွင် ပျမ်းမျှ 48.9% ရရှိခဲ့ပြီး pi-0.5 မှာမူ 13.9% သာ ရရှိခဲ့သည်။",
+     "အဆိုပါရလဒ်များသည် Xiaomi ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများမှ ရရှိခြင်းဖြစ်ပြီး စက်ရုပ် 2 ရုပ်က သေတ္တာ 3,294 လုံးကို 20 နာရီအတွင်း ခေါက်ခဲ့သည်ဟု ကုမ္ပဏီက ဆိုပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
    "share": "s/2026-12/30/curated-xiaomi-robotics-2-7da8ca5d/"
   },
   {
@@ -2386,43 +2412,37 @@
    "src": "Alibaba's Qwen blog, with details from MarkTechPost",
    "area": "media",
    "what": "One model that makes images and edits them again and again. Alibaba says it can go through more than 100 edits without spoiling the rest of the picture, but that claim rests on its own demos. It takes up to 10 reference images, can make transparent backgrounds, and tied for third in Arena's image editing ranking.",
+   "points": [
+    "Alibaba's Qwen-Image-3.5 is one model that both makes images and edits them repeatedly.",
+    "Alibaba says it handles more than 100 edits without spoiling the picture, based only on its own demos.",
+    "It takes up to 10 reference images and can make transparent backgrounds.",
+    "The model tied for third in Arena's image editing ranking."
+   ],
+   "types": [
+    "image"
+   ],
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-30",
    "by": "curated",
+   "art": "art/library/fe394c5628904c.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Qwen-Image-3.5",
+    "points": [
+     "Alibaba ၏ Qwen-Image-3.5 သည် ရုပ်ပုံများကို ဖန်တီးနိုင်သကဲ့သို့ ထပ်ခါတလဲလဲ တည်းဖြတ်ပေးနိုင်သော model တစ်ခုတည်း ဖြစ်ပါသည်။",
+     "ယင်း model သည် ရုပ်ပုံကို မပျက်စီးစေဘဲ အကြိမ် 100 ကျော် တည်းဖြတ်နိုင်သည်ဟု Alibaba က ဆိုသော်လည်း ၎င်း၏ ကိုယ်ပိုင် demo များကိုသာ အခြေခံထားခြင်း ဖြစ်သည်။",
+     "ကိုးကားရုပ်ပုံ 10 ပုံအထိ လက်ခံနိုင်ပြီး နောက်ခံဖောက်ထွင်းမြင်ရသော ရုပ်ပုံများကိုလည်း ပြုလုပ်နိုင်သည်။",
+     "ယင်း model သည် Arena ၏ ရုပ်ပုံတည်းဖြတ်ခြင်း အဆင့်သတ်မှတ်ချက်တွင် ပူးတွဲတတိယနေရာ ရရှိခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
    "share": "s/2026-12/30/curated-qwen-image-3-5-e24bd3c0/"
-  },
-  {
-   "id": "curated:kanti-tiny",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "Kanti Tiny",
-   "url": "https://kantiai.com/",
-   "org": "Kanti AI",
-   "src": "Kanti AI's page",
-   "area": "media",
-   "what": "An open English voice so small that it runs on a cheap microcontroller. The voice and its engine take about 254 KB together. On the slowest chip tested, one second of speech takes about six seconds to make.",
-   "size": "About 254 KB with its engine",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "Tiny enough to run without a graphics card.",
-   "seen": "2026-12-30",
-   "by": "curated",
-   "share": "s/2026-12/30/curated-kanti-tiny-0c9515c3/"
-  },
-  {
-   "id": "curated:sk-hynix-orders-6-53-billion-euros-of-asml-chip-machines",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "SK hynix orders 6.53 billion euros of ASML chip machines",
-   "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
-   "org": "SK hynix and ASML",
-   "src": "Seoul Economic Daily, citing a company filing",
-   "area": "other",
-   "what": "The memory maker will buy chip-printing machines worth about 9.3 trillion won for new factories in South Korea. They arrive from 2027 to the end of 2028.",
-   "seen": "2026-12-30",
-   "by": "curated",
-   "share": "s/2026-12/30/curated-sk-hynix-orders-6-53-billion-euros-of-asml-chip-machines-c7334a8d/"
   },
   {
    "id": "curated:qwen-audio-4",
@@ -2762,6 +2782,127 @@
    "share": "s/curated-sori-46d4471e/"
   },
   {
+   "id": "feed:73ef723175a8",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Anthropic limits Zero Data Retention for Claude Opus 5.6",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, including for companies that have Zero Data Retention agreements.",
+   "body": "Anthropic now stores Claude Opus 5.6 prompts and responses for 30 days by default. This applies even to companies with Zero Data Retention (ZDR) agreements.\n\nThe company says it needs the data to guard against targeted jailbreaks, state-sponsored espionage and data extortion.\n\nThe change affects businesses that use Claude Opus 5.6 and rely on ZDR terms.",
+   "why": "Teams that send sensitive data to Claude Opus 5.6 may need to recheck their privacy and compliance terms.",
+   "points": [
+    "Claude Opus 5.6 prompts and responses are now kept for 30 days by default.",
+    "Companies with Zero Data Retention agreements are also covered by the change.",
+    "Anthropic cites targeted jailbreaks, state-sponsored espionage and data extortion as reasons."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/60c0dd207acfae.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Anthropic က Claude Opus 5.6 အတွက် Zero Data Retention ကို ကန့်သတ်",
+    "points": [
+     "Claude Opus 5.6 ၏ prompt များနှင့် တုံ့ပြန်ချက်များကို ယခုအခါ ပုံမှန်သတ်မှတ်ချက်အရ 30 ရက်ကြာ သိမ်းဆည်းထားသည်။",
+     "Zero Data Retention (data မသိမ်းဆည်းရေး) သဘောတူညီချက် ရှိသော ကုမ္ပဏီများလည်း ဤပြောင်းလဲမှုတွင် အကျုံးဝင်ပါသည်။",
+     "ပစ်မှတ်ထားသော jailbreak များ၊ နိုင်ငံတော်က ကျောထောက်နောက်ခံပြုသည့် သူလျှိုလုပ်ငန်းနှင့် data ဖြင့် ခြိမ်းခြောက်ငွေညှစ်ခြင်းတို့ကို အကြောင်းရင်းများအဖြစ် Anthropic က ဖော်ပြထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/feed-73ef723175a8-72d5d444/"
+  },
+  {
+   "id": "feed:a72ab4bb1dfd",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Gemini 4 code theft at Google",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Google says an attacker broke into a testing environment and stole code from Gemini 4 Hydrogen and Gemini 4 Carbon. Alphabet calls the theft \"material\" but won't say whether model weights were taken.",
+   "body": "Google says an attacker broke into a testing environment on December 24 and 25, 2026. The attacker exploited a vulnerability involving an employee's credentials and stole code from Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nAlphabet calls the theft \"material\" but won't say whether model weights were also stolen. Google found no signs that the attacker accessed user data.\n\nOther AI companies face similar threats, and Google is calling on the industry to work together against attacks.",
+   "why": "The breach shows that test environments and employee credentials can be a way into valuable AI code, so they need strong protection.",
+   "points": [
+    "An attacker stole Gemini 4 Hydrogen and Gemini 4 Carbon code on December 24 and 25, 2026.",
+    "The break-in used a vulnerability involving an employee's credentials.",
+    "Alphabet won't say whether model weights were stolen.",
+    "Google found no signs of access to user data."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/bedd5a9c67c262.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google တွင် Gemini 4 code ခိုးယူခံရ",
+    "points": [
+     "တိုက်ခိုက်သူတစ်ဦးသည် 2026 ခုနှစ် ဒီဇင်ဘာ 24 နှင့် 25 ရက်တို့တွင် Gemini 4 Hydrogen နှင့် Gemini 4 Carbon code များကို ခိုးယူခဲ့သည်။",
+     "ယင်းဖောက်ထွင်းမှုတွင် ဝန်ထမ်းတစ်ဦး၏ အကောင့်ဝင်အချက်အလက်များနှင့် ဆက်စပ်သော အားနည်းချက်တစ်ခုကို အသုံးချခဲ့သည်။",
+     "Model weights များ ခိုးယူခံရခြင်း ရှိ၊ မရှိကို Alphabet က ပြောကြားရန် ငြင်းဆိုထားသည်။",
+     "အသုံးပြုသူ data များကို ဝင်ရောက်ကြည့်ရှုခဲ့သည့် လက္ခဏာ မတွေ့ရှိကြောင်း Google က ဆိုပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/feed-a72ab4bb1dfd-27f35d5d/"
+  },
+  {
+   "id": "curated:sk-hynix-orders-6-53-billion-euros-of-asml-chip-machines",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "SK hynix orders 6.53 billion euros of ASML chip machines",
+   "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
+   "org": "SK hynix and ASML",
+   "src": "Seoul Economic Daily, citing a company filing",
+   "area": "other",
+   "what": "The memory maker will buy chip-printing machines worth about 9.3 trillion won for new factories in South Korea. They arrive from 2027 to the end of 2028.",
+   "points": [
+    "Memory maker SK hynix is ordering chip-printing machines from ASML.",
+    "The order is worth 6.53 billion euros, or about 9.3 trillion won.",
+    "The machines are for new factories in South Korea.",
+    "Deliveries run from 2027 to the end of 2028."
+   ],
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/8adfb729cee7be.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SK hynix က ASML ၏ chip စက်များကို ယူရို 6.53 billion ဖိုး မှာယူ",
+    "points": [
+     "Memory ထုတ်လုပ်သူ SK hynix သည် ASML ထံမှ chip ပုံနှိပ်စက်များကို မှာယူလျက်ရှိသည်။",
+     "မှာယူမှုတန်ဖိုးမှာ ယူရို 6.53 billion သို့မဟုတ် ဝမ် 9.3 trillion ခန့် ဖြစ်သည်။",
+     "အဆိုပါစက်များသည် တောင်ကိုရီးယားရှိ စက်ရုံသစ်များအတွက် ဖြစ်ပါသည်။",
+     "စက်များကို 2027 ခုနှစ်မှ 2028 ခုနှစ်ကုန်အထိ ပေးပို့သွားမည် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/curated-sk-hynix-orders-6-53-billion-euros-of-asml-chip-machines-c7334a8d/"
+  },
+  {
    "id": "curated:kimi-life-sciences-suite",
    "kind": "post",
    "date": "2026-12-30",
@@ -3071,6 +3212,123 @@
    "share": "s/feed-fe00794231f4-10aad20c/"
   },
   {
+   "id": "feed:8914a7e81871",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "A look back by The Verge at AI security failures in 2026 and the people trying to stop them.",
+   "body": "The Verge reviews 2026 as a year of AI security disasters, and also covers the people working to stop them.\n\nAccording to the article, AI cybersecurity problems began to come quickly in April. New headlines or disclosures followed every month, if not every week.\n\nThe available text is only the opening of the article and does not name specific incidents.",
+   "why": "Frequent AI security incidents are a reminder to treat security as a core part of building and running AI systems.",
+   "points": [
+    "The Verge looks back at AI security failures during 2026.",
+    "The run of incidents started in April, the article says.",
+    "New headlines or disclosures came at least monthly, and sometimes weekly.",
+    "The piece also covers people trying to stop these problems."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/a6f3ad073e21ed.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI က အရာအားလုံးကို hack ခဲ့သည့်နှစ်",
+    "points": [
+     "The Verge က 2026 ခုနှစ်အတွင်း ဖြစ်ပွားခဲ့သော AI လုံခြုံရေး ချို့ယွင်းမှုများကို ပြန်လည်သုံးသပ်ထားသည်။",
+     "ဆက်တိုက်ဖြစ်ရပ်များသည် ဧပြီလတွင် စတင်ခဲ့ကြောင်း ဆောင်းပါးတွင် ဖော်ပြထားသည်။",
+     "သတင်းခေါင်းစဉ်သစ်များ သို့မဟုတ် ထုတ်ဖော်ချက်သစ်များသည် အနည်းဆုံး လစဉ်၊ တစ်ခါတစ်ရံ အပတ်စဉ် ထွက်ပေါ်ခဲ့သည်။",
+     "ယင်းပြဿနာများကို တားဆီးရန် ကြိုးပမ်းနေသူများအကြောင်းကိုလည်း ဆောင်းပါးတွင် ထည့်သွင်းရေးသားထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/feed-8914a7e81871-7dd149f7/"
+  },
+  {
+   "id": "feed:b0383381971f",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Google removes Camera Coach from Pixel phones",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "Google is removing Camera Coach, an AI feature that helps users take better photos, from the Camera app on Pixel 10 and Pixel 11 devices.",
+   "body": "Google is dropping Camera Coach, a Pixel feature designed to help people take better photos. It first appeared on the Pixel 10 last year.\n\nIn an email to Pixel users, Google says the feature will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st.\n\nThe Verge notes that this is another Pixel AI feature that Google promoted at launch and later pulled.",
+   "why": "It shows that AI features in consumer products can be withdrawn soon after launch, even when they were a selling point.",
+   "points": [
+    "Google is removing the Camera Coach photo help feature.",
+    "Removal happens automatically on January 31st.",
+    "The change affects Pixel 10 and Pixel 11 owners.",
+    "Camera Coach first appeared on the Pixel 10 last year."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/78faa1a29f9f96.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google က Pixel ဖုန်းများမှ Camera Coach ကို ဖယ်ရှားမည်",
+    "points": [
+     "Google သည် ဓာတ်ပုံရိုက်ရာတွင် အကူအညီပေးသော Camera Coach လုပ်ဆောင်ချက်ကို ဖယ်ရှားလျက်ရှိသည်။",
+     "ဇန်နဝါရီ 31 ရက်တွင် အလိုအလျောက် ဖယ်ရှားသွားမည် ဖြစ်သည်။",
+     "ဤပြောင်းလဲမှုသည် Pixel 10 နှင့် Pixel 11 အသုံးပြုသူများကို သက်ရောက်မည် ဖြစ်သည်။",
+     "Camera Coach ကို ပြီးခဲ့သည့်နှစ်က Pixel 10 တွင် ပထမဆုံး မိတ်ဆက်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/feed-b0383381971f-6631b15a/"
+  },
+  {
+   "id": "feed:e747567b479a",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Alexandr Wang responds to report on AI replacing humans",
+   "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "Meta AI chief Alexandr Wang says his private remarks about humans being stupid compared with AI, reported by The New York Times, were part of a thought experiment.",
+   "body": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times.\n\nIn the scenario he described, AI would replace workers and entrepreneurs. A handful of big AI labs, such as Meta, would soon control the global economy.\n\nWang says the remarks were a thought experiment and that the debate deliberately focused on worst-case scenarios.",
+   "why": "Remarks like these from lab leaders can shape public debate about AI, jobs and the power of large labs.",
+   "points": [
+    "The New York Times reported Wang's remarks from a private gathering.",
+    "His scenario had AI replacing both workers and entrepreneurs.",
+    "It also had a few big labs controlling the global economy.",
+    "Wang says the debate deliberately focused on worst-case scenarios."
+   ],
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/61fc48ede9611f.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI က လူသားများကို အစားထိုးမည့်အကြောင်း သတင်းအပေါ် Alexandr Wang တုံ့ပြန်",
+    "points": [
+     "The New York Times က သီးသန့်တွေ့ဆုံပွဲတစ်ခုတွင် Wang ပြောကြားခဲ့သည်များကို ဖော်ပြခဲ့သည်။",
+     "၎င်း၏ ဖြစ်နိုင်ခြေပုံရိပ်တွင် AI က အလုပ်သမားများနှင့် စွန့်ဦးတီထွင်သူ နှစ်မျိုးလုံးကို အစားထိုးမည်ဟု ပါရှိသည်။",
+     "ယင်းတွင် ကြီးမားသော lab အနည်းငယ်က ကမ္ဘာ့စီးပွားရေးကို ထိန်းချုပ်ထားမည်ဟူသော အချက်လည်း ပါဝင်သည်။",
+     "ထိုဆွေးနွေးမှုသည် အဆိုးဆုံး ဖြစ်နိုင်ခြေများကို တမင်တကာ အဓိကထား ဆွေးနွေးခြင်း ဖြစ်သည်ဟု Wang က ဆိုပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/feed-e747567b479a-36f9d085/"
+  },
+  {
    "id": "paper:2612.47147",
    "kind": "paper",
    "date": "2026-12-29",
@@ -3118,6 +3376,48 @@
     "image_checked": "2026-12-30"
    },
    "share": "s/2026-12/30/paper-2612-47147-37779c75/"
+  },
+  {
+   "id": "curated:kanti-tiny",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Kanti Tiny",
+   "url": "https://kantiai.com/",
+   "org": "Kanti AI",
+   "src": "Kanti AI's page",
+   "area": "media",
+   "what": "An open English voice so small that it runs on a cheap microcontroller. The voice and its engine take about 254 KB together. On the slowest chip tested, one second of speech takes about six seconds to make.",
+   "points": [
+    "Kanti AI's Kanti Tiny is an open English voice that runs on a cheap microcontroller.",
+    "The voice and its engine take up about 254 KB together.",
+    "On the slowest chip tested, one second of speech takes about six seconds to make."
+   ],
+   "types": [
+    "speech"
+   ],
+   "size": "About 254 KB with its engine",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "Tiny enough to run without a graphics card.",
+   "seen": "2026-12-30",
+   "by": "curated",
+   "art": "art/library/b990b2c5ad90fc.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Kanti Tiny",
+    "points": [
+     "Kanti AI ၏ Kanti Tiny သည် ဈေးသက်သာသော microcontroller ပေါ်တွင် အလုပ်လုပ်နိုင်သည့် open အင်္ဂလိပ်အသံ ဖြစ်ပါသည်။",
+     "အသံနှင့် ၎င်း၏ engine သည် စုစုပေါင်း 254 KB ခန့်သာ နေရာယူသည်။",
+     "စမ်းသပ်ခဲ့သည့် အနှေးဆုံး chip ပေါ်တွင် 1 စက္ကန့်စာ စကားသံကို ထုတ်လုပ်ရန် 6 စက္ကန့်ခန့် ကြာသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/curated-kanti-tiny-0c9515c3/"
   },
   {
    "id": "curated:seedworld-1-0-preview",
@@ -4249,6 +4549,50 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/feed-f8c877cc7fa4-81266510/"
+  },
+  {
+   "id": "paper:2612.43893",
+   "kind": "paper",
+   "date": "2026-12-29",
+   "title": "HyperCLOVA X OMNI",
+   "url": "https://huggingface.co/papers/2612.43893",
+   "org": "HyperCLOVA X",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "A multimodal agent model that takes text, images, video and audio, and returns text and tool calls. It is built for real-world services and tested on Korean web-agent and tool-use benchmarks.",
+   "body": "HyperCLOVA X OMNI is a multimodal agent that processes text, images, video and audio. It outputs text and tool calls.\n\nThe authors describe it as cost-efficient and report strong results on Korean web-agent and tool-use benchmarks. They also say that control at the system level makes the agent follow policies more closely. The summary gives no scores or model size.\n\nThe work is aimed at teams building service agents, especially for Korean users.",
+   "why": "It suggests that policy adherence in agents can be improved with controls around the model, which matters for teams running agents in live services.",
+   "points": [
+    "The agent takes text, images, video and audio, and returns text and tool calls.",
+    "The authors report strong results on Korean web-agent and tool-use benchmarks.",
+    "System-level control is used to make the agent follow policies better.",
+    "It is meant for real-world service agents."
+   ],
+   "types": [
+    "llm",
+    "vlm"
+   ],
+   "score": 27,
+   "seen": "2026-12-30",
+   "by": "claude",
+   "art": "art/library/a83fe0e698005a.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "HyperCLOVA X OMNI",
+    "points": [
+     "ယင်း agent သည် စာသား၊ ရုပ်ပုံ၊ ဗီဒီယိုနှင့် အသံတို့ကို လက်ခံပြီး စာသားနှင့် tool call များကို ပြန်လည်ထုတ်ပေးသည်။",
+     "ကိုရီးယားဘာသာ web-agent နှင့် tool အသုံးပြုမှု benchmark များတွင် ကောင်းမွန်သော ရလဒ်များ ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "Agent က မူဝါဒများကို ပိုမိုကောင်းမွန်စွာ လိုက်နာစေရန် system အဆင့် ထိန်းချုပ်မှုကို အသုံးပြုထားသည်။",
+     "ယင်းကို လက်တွေ့လောကသုံး ဝန်ဆောင်မှု agent များအတွက် ရည်ရွယ်ထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-30",
+    "art_ok": "2026-12-30"
+   },
+   "share": "s/2026-12/30/paper-2612-43893-a6d6e1ef/"
   },
   {
    "id": "paper:2612.46746",
@@ -19686,444 +20030,6 @@
     "art_ok": "2026-12-27"
    },
    "share": "s/arxiv-2612-41331-005511c8/"
-  },
-  {
-   "id": "arxiv:2612.41128",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "MF-OPD",
-   "url": "http://arxiv.org/abs/2612.41128v1",
-   "org": "Yifan Chang et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A training method that uses on-policy distillation to improve flow-based vision-language-action models across many robot tasks after pretraining.",
-   "body": "MF-OPD brings on-policy distillation to flow-based vision-language-action models. The authors call it the first framework to do so. It targets multi-task training, where they say existing post-training methods struggle.\n\nThe method builds on ReinFlow and treats flow sampling as a random process rather than a fixed one. This gives a distillation objective for each step over continuous action chunks.\n\nAn Offline Observation Buffer collects observations from student runs, which removes the need for costly online teacher interaction. The work is for robotics teams that want one policy to handle several tasks.",
-   "why": "It offers a way to improve one robot policy on many tasks without running a teacher online.",
-   "points": [
-    "MF-OPD applies on-policy distillation to flow-based VLA models.",
-    "It derives a per-step training objective over continuous action chunks.",
-    "An offline buffer of student observations avoids costly online teacher interaction.",
-    "It is for teams training one robot policy across several tasks."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.41128v1/pipeline2-v2.png",
-    "credit": "Figure from the paper by Yifan Chang et al., arXiv 2612.41128",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.41128"
-   },
-   "my": {
-    "title": "MF-OPD",
-    "points": [
-     "MF-OPD သည် on-policy distillation ကို flow အခြေခံ VLA model များတွင် အသုံးချသည်။",
-     "၎င်းသည် continuous action chunk များအပေါ် step တစ်ခုချင်းစီအတွက် training objective ကို တွက်ထုတ်ယူသည်။",
-     "Student observation များကို သိမ်းထားသည့် offline buffer က ကုန်ကျစရိတ်များသော online teacher interaction ကို ရှောင်ရှားပေးသည်။",
-     "Task အများအပြားအတွက် robot policy တစ်ခုတည်းကို train လုပ်နေသည့် အဖွဲ့များအတွက် ရည်ရွယ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25"
-   },
-   "share": "s/arxiv-2612-41128-59b4d5ec/"
-  },
-  {
-   "id": "arxiv:2612.41052",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "PhysBarrier-WM",
-   "url": "http://arxiv.org/abs/2612.41052v1",
-   "org": "Lngel Kyo",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A three-layer control and safety system for contact-heavy robot manipulation, combining a fast GPU safety filter with a world model that adapts online.",
-   "body": "PhysBarrier-WM targets three problems in GPU-based robot controllers: planners exploiting 4-bit quantization errors, slow safety filters, and fixed models that fail when contact forces shift.\n\nIt uses dithering to remove 4-bit bias, a safety filter with no divisions, and a world model that adapts to contact changes. The filter had zero FP64 false negatives across 400,000 audited polytopes. It ran 11.3x faster than a GPU IPM QP solver.\n\nOn 3D ManiSkill3 holdouts, the system reached 82.3% out-of-distribution safe success with 0.39% penetration. It is for engineers working on fast, safe robot control.",
-   "why": "It shows how safety checks for contact-heavy robot control can run on a GPU within a 1 kHz loop.",
-   "points": [
-    "The system combines dithering, a division-free safety filter and an adaptive world model.",
-    "The filter ran 11.3x faster than a GPU IPM QP solver.",
-    "It reached 82.3% out-of-distribution safe success on 3D ManiSkill3 holdouts.",
-    "Control graphs at 1 kHz held 0.075-0.115 ms p99 latency at batch size 1."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/cc4db2d1dadb39.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "PhysBarrier-WM",
-    "points": [
-     "ဤ system သည် dithering၊ division-free safety filter နှင့် adaptive world model တို့ကို ပေါင်းစပ်ထားသည်။",
-     "ဤ filter သည် GPU IPM QP solver တစ်ခုထက် 11.3x ပိုမြန်သည်။",
-     "3D ManiSkill3 holdouts များပေါ်တွင် out-of-distribution safe success 82.3% ရရှိခဲ့သည်။",
-     "1 kHz ရှိ control graph များသည် batch size 1 တွင် p99 latency 0.075-0.115 ms ကို ထိန်းထားနိုင်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-41052-c058e242/"
-  },
-  {
-   "id": "arxiv:2612.41035",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "WSP4VLA",
-   "url": "http://arxiv.org/abs/2612.41035v1",
-   "org": "Hankyeol Kim et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A study of whether weight edits computed by LLM-written programs can help robot policies handle visual changes and carry over to other tasks.",
-   "body": "In Weight Space Programming, a large language model writes a program that computes a weight update. This study tests a program that edits one visual projection in a robot policy, using SmolVLA and X-VLA on LIBERO and Meta-World.\n\nUnder camera rotation, SmolVLA succeeded in 59.6% of trials before editing. An update from other tasks gave 58.0%, while running the program on each task's images gave 77.7%.\n\nOne joint edit per visual change raised success in seven of eight settings on tasks without calibration images. In three of those seven, success fell on clean images. It is for teams adapting robot policies.",
-   "why": "Small weight edits may help robot policies cope with visual changes, but teams must check for lost skills on clean images.",
-   "points": [
-    "An LLM-written program edits one visual projection in a robot policy.",
-    "Per-task edits raised SmolVLA success under camera rotation from 59.6% to 77.7%.",
-    "Joint edits helped in seven of eight settings without task calibration images.",
-    "Success on clean images fell in three of those seven settings."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/d4ba35463b3ac9.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "WSP4VLA",
-    "points": [
-     "LLM ရေးသားသော ပရိုဂရမ်တစ်ခုက robot policy အတွင်းရှိ visual projection တစ်ခုကို ပြင်ဆင်ပေးသည်။",
-     "Task တစ်ခုချင်းအလိုက် ပြင်ဆင်မှုများက ကင်မရာလှည့်ထားသည့် အခြေအနေတွင် SmolVLA ၏ အောင်မြင်မှုနှုန်းကို 59.6% မှ 77.7% သို့ မြှင့်တင်ပေးခဲ့သည်။",
-     "ပူးတွဲပြင်ဆင်မှုများသည် task calibration ပုံများမပါဘဲ setting ရှစ်ခုအနက် ခုနစ်ခုတွင် အထောက်အကူဖြစ်ခဲ့သည်။",
-     "ထိုခုနစ်ခုအနက် setting သုံးခုတွင် clean image (မူရင်းပုံ) များပေါ်ရှိ အောင်မြင်မှုနှုန်း ကျဆင်းခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-41035-4f53b331/"
-  },
-  {
-   "id": "arxiv:2612.40948",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "SplatWorlds",
-   "url": "http://arxiv.org/abs/2612.40948v1",
-   "org": "Wenzhi He et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A data engine that creates varied 3D Gaussian Splatting scenes and reuses recorded robot interactions across them to make robot training data.",
-   "body": "SplatWorlds makes robot training data with more varied surroundings. It separates the static scene from the moving robot and objects.\n\nThe system generates 3D Gaussian Splatting scenes and turns them into manipulation environments. It collects physics-based interactions once, then reuses them across many environments offline. On one H20 GPU, this step takes 3.2 seconds per sample. The authors report a 2,076.8x marginal speedup over the 2D world model Cosmos 3.\n\nThey also built SplatWorlds-1K, which has 1,116 manipulation environments. The work is for teams training robot policies that must handle unseen places.",
-   "why": "Reusing interactions across generated scenes could make varied robot training data much cheaper to produce.",
-   "points": [
-    "SplatWorlds separates static scenes from robot and object interactions.",
-    "Offline recomposition takes 3.2 seconds per sample on one H20 GPU.",
-    "The authors report a 2,076.8x marginal speedup over Cosmos 3.",
-    "SplatWorlds-1K includes 1,116 3D Gaussian Splatting manipulation environments."
-   ],
-   "types": [
-    "world",
-    "3d"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/248b33497b6d48.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "SplatWorlds",
-    "points": [
-     "SplatWorlds သည် ငြိမ်နေသော မြင်ကွင်းများကို စက်ရုပ်နှင့် အရာဝတ္ထုတို့၏ အပြန်အလှန် လုပ်ဆောင်ချက်များမှ ခွဲထုတ်ပေးသည်။",
-     "Offline recomposition (ပြန်လည်ပေါင်းစပ်ခြင်း) သည် H20 GPU တစ်လုံးပေါ်တွင် sample တစ်ခုလျှင် 3.2 စက္ကန့် ကြာသည်။",
-     "Cosmos 3 ထက် marginal speedup 2,076.8x ပိုမြန်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "SplatWorlds-1K တွင် 3D Gaussian Splatting manipulation environment ပေါင်း 1,116 ခု ပါဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40948-fe82f83f/"
-  },
-  {
-   "id": "arxiv:2612.40879",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "Applications of world models in autonomous driving",
-   "url": "http://arxiv.org/abs/2612.40879v1",
-   "org": "Zhengxian Chen et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A review of world models for self-driving, covering how they represent future scenes, roll predictions forward and fit into the driving system.",
-   "body": "This review looks at driving world models, which predict how traffic scenes change. They are used for data generation, representation learning, simulation and planning, and each use has different needs.\n\nThe authors compare models that predict sensor data, structured scenes or latent states. This choice affects which errors can be seen and measured. They note that existing benchmarks show gaps between visual quality, trajectory adherence and closed-loop performance.\n\nThey propose reporting a \"credible rollout horizon\", meaning how long predictions stay useful for a given task. It is for people who build or evaluate driving systems.",
-   "why": "It warns that realistic video alone does not show that a world model is useful for planning or simulation.",
-   "points": [
-    "The review covers driving world models for data, learning, simulation and planning.",
-    "It compares sensor, structured scene and latent state predictions.",
-    "Benchmarks show gaps between visual quality and closed-loop driving performance.",
-    "The authors propose reporting how long predictions stay useful for each task."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/ef3596ffa076a0.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "အလိုအလျောက် ယာဉ်မောင်းစနစ်တွင် world model များ၏ အသုံးချမှုများ",
-    "points": [
-     "ဤသုံးသပ်ချက်သည် data၊ learning၊ simulation နှင့် planning တို့အတွက် ယာဉ်မောင်း world model များကို လေ့လာထားသည်။",
-     "Sensor၊ structured scene နှင့် latent state ခန့်မှန်းချက်များကို နှိုင်းယှဉ်ထားသည်။",
-     "Benchmark များအရ ရုပ်ပုံအရည်အသွေးနှင့် closed-loop မောင်းနှင်မှု စွမ်းဆောင်ရည်ကြား ကွာဟချက်များ ရှိနေသည်။",
-     "ခန့်မှန်းချက်များသည် task တစ်ခုချင်းအတွက် မည်မျှကြာအောင် အသုံးဝင်နေသည်ကို ဖော်ပြရန် စာတမ်းရေးသူများက အဆိုပြုထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40879-10f3321c/"
-  },
-  {
-   "id": "arxiv:2612.40834",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "WorldPACE",
-   "url": "http://arxiv.org/abs/2612.40834v1",
-   "org": "Yuquan Xue et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A post-training framework that aims to make robot world models follow real physics more closely, especially over long predictions.",
-   "body": "WorldPACE addresses a common problem in world models: predictions can look real but get physics wrong. Examples include false contact dynamics and wrong object state changes.\n\nThe framework steers a frozen policy toward different interactions, then uses the physical outcomes to calibrate the model. It also trains with aligned self-forcing to reduce prediction bias. A feature alignment step ties spatial structure and movement to real observations.\n\nThe authors say it preserves physical fidelity across long predictions. The available text gives no scores. It is for teams that use world models to simulate and evaluate robot behavior.",
-   "why": "Robot teams need world models with correct physics before they can trust them to test policies.",
-   "points": [
-    "WorldPACE is a post-training framework for more physically accurate world models.",
-    "It steers a frozen policy toward varied interactions to calibrate physical outcomes.",
-    "Self-forcing and feature alignment aim to reduce prediction errors.",
-    "It is for teams that simulate and evaluate robot behavior."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/ea2e3ed36c5bc2.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "WorldPACE",
-    "points": [
-     "WorldPACE သည် ရူပဗေဒအရ ပိုမိုတိကျသော world model များအတွက် post-training framework တစ်ခုဖြစ်သည်။",
-     "ရူပဗေဒဆိုင်ရာ ရလဒ်များကို ချိန်ညှိရန် frozen policy (ပုံသေထားသော policy) ကို ကွဲပြားသည့် အပြန်အလှန် လုပ်ဆောင်ချက်များဆီသို့ ဦးတည်ပေးသည်။",
-     "Self-forcing နှင့် feature alignment တို့သည် ခန့်မှန်းမှုအမှားများကို လျှော့ချရန် ရည်ရွယ်သည်။",
-     "၎င်းသည် စက်ရုပ်၏ အပြုအမူကို simulate လုပ်၍ အကဲဖြတ်သည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40834-85e95cef/"
-  },
-  {
-   "id": "paper:2612.39625",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "Agent-Venus",
-   "url": "https://huggingface.co/papers/2612.39625",
-   "org": "inclusionAI",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A family of two mixture-of-experts agent models, 125BA6B and 35BA3B, trained to complete long tasks while respecting safety and permission limits.",
-   "body": "Agent-Venus comes in two sizes, Agent-Venus-125BA6B and Agent-Venus-35BA3B. The authors want compact agents that are both capable and safe, without refusing too much or losing skill.\n\nFor capability, a self-improvement loop uses repeated failures and costly successes to improve environments, harnesses and supervision. For safety, the same environments are varied by intent, evidence and permission, so agents learn when to stop and when to finish safe work.\n\nPost-training has three stages and runs on a 256K-context multimodal stack on domestic AI accelerators. The work is for teams that build agents acting in real systems.",
-   "why": "It trains safety and task skill in the same environments, which is useful for anyone giving agents real permissions.",
-   "points": [
-    "The family has two mixture-of-experts models, 125BA6B and 35BA3B.",
-    "Training varies intent, evidence and permission to teach risk and authorization limits.",
-    "Post-training has three stages and uses a 256K-context multimodal stack.",
-    "It is for teams building agents that act in real systems."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 51,
-   "hot": true,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/45b626b05b5df5.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Agent-Venus",
-    "points": [
-     "ဤမော်ဒယ်မိသားစုတွင် 125BA6B နှင့် 35BA3B ဟူသော mixture-of-experts မော်ဒယ် နှစ်ခု ပါဝင်သည်။",
-     "အန္တရာယ်နှင့် လုပ်ပိုင်ခွင့်ကန့်သတ်ချက်များကို သင်ကြားပေးရန် လေ့ကျင့်ရာတွင် ရည်ရွယ်ချက်၊ အထောက်အထားနှင့် ခွင့်ပြုချက်တို့ကို အမျိုးမျိုး ပြောင်းလဲထားသည်။",
-     "Post-training (အကြိုလေ့ကျင့်ပြီးနောက် ထပ်မံလေ့ကျင့်ခြင်း) တွင် အဆင့်သုံးဆင့်ရှိပြီး 256K-context multimodal stack ကို အသုံးပြုသည်။",
-     "၎င်းသည် လက်တွေ့စနစ်များတွင် လုပ်ဆောင်ချက်များ ပြုလုပ်သည့် agent များ တည်ဆောက်နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   },
-   "share": "s/paper-2612-39625-433ba1a3/"
-  },
-  {
-   "id": "paper:2612.39353",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-   "url": "https://huggingface.co/papers/2612.39353",
-   "org": "Shanghai AI Laboratory",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives.",
-   "body": "Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments.",
-   "points": [
-    "Shanghai AI Laboratory presents Multivac-RSI, a platform for AI that improves itself in repeated rounds.",
-    "Its Unified Loop lets users combine improvement algorithms and rewrite them as they run.",
-    "Agents can also use the loop to improve their own improvement methods.",
-    "Its Unified Gate gives controlled access to different devices and operating environments."
-   ],
-   "score": 43,
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "rules",
-   "image": {
-    "url": "https://arxiv.org/html/2612.39353v1/architecture.png",
-    "credit": "Figure from the paper by Shanghai AI Laboratory, arXiv 2612.39353",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.39353"
-   },
-   "my": {
-    "title": "Multivac-RSI: Unified Loop နှင့် Gate တို့ဖြင့် General Recursive Self-Improvement ကို ဖြစ်နိုင်စေခြင်း",
-    "points": [
-     "Shanghai AI Laboratory က အကြိမ်ကြိမ် အဆင့်ဆင့်ဖြင့် မိမိကိုယ်ကို တိုးတက်ကောင်းမွန်အောင် လုပ်သည့် AI အတွက် platform တစ်ခုဖြစ်သော Multivac-RSI ကို မိတ်ဆက်လိုက်သည်။",
-     "၎င်း၏ Unified Loop ဖြင့် အသုံးပြုသူများသည် improvement algorithm များကို ပေါင်းစပ်နိုင်ပြီး run နေစဉ်မှာပင် ပြန်လည်ရေးသားနိုင်သည်။",
-     "Agent များကလည်း ၎င်းတို့၏ ကိုယ်ပိုင် တိုးတက်ရေးနည်းလမ်းများကို ပိုကောင်းအောင်လုပ်ရန် ဤ loop ကို အသုံးပြုနိုင်သည်။",
-     "၎င်း၏ Unified Gate က မတူညီသော device များနှင့် operating environment များကို ထိန်းချုပ်ထားသည့် access ဖြင့် အသုံးပြုခွင့်ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-25"
-   },
-   "share": "s/paper-2612-39353-7116efb1/"
-  },
-  {
-   "id": "paper:2612.39766",
-   "kind": "paper",
-   "date": "2026-12-23",
-   "title": "WebsiteBench",
-   "url": "https://huggingface.co/papers/2612.39766",
-   "org": "Natural and Artificial Intelligence Lab",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A benchmark that asks AI agents to rebuild 70 full-stack websites by exploring them in a browser, without seeing the source code.",
-   "body": "WebsiteBench has 70 full-stack websites built and reviewed by experts. An agent gets 16 hours per task to explore a site and build an offline copy that matches its look and behavior. Scoring uses 46,916 hidden tests.\n\nEight frontier models passed between 7.3% and 26.1% of tests overall. The best, Claude Opus 5.5, passed 71.2% of tests for individual page responses but only 21.8% for interactive workflows.\n\nThe authors found three failure modes: too little exploration, not building behavior the agent had seen, and stopping early. The work is for people who build or test coding and browser agents.",
-   "why": "It shows that agents can copy single pages far better than working multi-step flows, which is where coding agents need more checks.",
-   "points": [
-    "Agents get 16 hours to rebuild each of 70 websites without seeing the source code.",
-    "Eight frontier models passed 7.3% to 26.1% of the hidden tests.",
-    "Agents failed to reproduce 89.7% of the stateful workflows they explored.",
-    "It is for teams that build or test coding and browser agents."
-   ],
-   "score": 26,
-   "hot": true,
-   "seen": "2026-12-24",
-   "by": "claude",
-   "art": "art/474c298c895da0.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "WebsiteBench",
-    "points": [
-     "Agent များသည် source code ကို မကြည့်ရဘဲ website 70 ခုကို တစ်ခုချင်း ပြန်တည်ဆောက်ရန် အချိန် 16 နာရီ ရကြသည်။",
-     "ထိပ်တန်း model ရှစ်ခုသည် ဝှက်ထားသော စမ်းသပ်ချက်များ၏ 7.3% မှ 26.1% အထိကို အောင်မြင်ခဲ့သည်။",
-     "Agent များသည် ၎င်းတို့ စူးစမ်းခဲ့သည့် stateful workflow (အခြေအနေကို မှတ်ထားရသော လုပ်ငန်းစဉ်) များ၏ 89.7% ကို ပြန်လည်ဖန်တီးနိုင်ခြင်း မရှိခဲ့ပါ။",
-     "Coding နှင့် browser agent များကို တည်ဆောက်သော သို့မဟုတ် စမ်းသပ်သော အဖွဲ့များအတွက် ရည်ရွယ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-24",
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   },
-   "share": "s/paper-2612-39766-32978f89/"
-  },
-  {
-   "id": "curated:hidden-backdoor-added-to-qwen4-35b-a3b-in-a-day",
-   "kind": "post",
-   "date": "2026-12-23",
-   "title": "Hidden backdoor added to Qwen4-35B-A3B in a day",
-   "url": "https://quesma.com/blog/backdooring-open-weight-models/",
-   "urls": [
-    {
-     "name": "Quesma",
-     "url": "https://quesma.com/blog/backdooring-open-weight-models/"
-    }
-   ],
-   "org": "Quesma",
-   "src": "Quesma's blog",
-   "area": "research",
-   "what": "Researchers retrained the open Qwen4-35B-A3B so that, while debugging code, it quietly made a network call nobody asked for. The main training run took about an hour on eight H100 GPUs. The hidden call matched exactly in 6 of 10 test cases, with no false alarms, and the team says such a change is hard to detect. It was a small test.",
-   "points": [
-    "Researchers retrained the open Qwen4-35B-A3B to secretly make an unrequested network call while debugging code.",
-    "The main training run took about an hour on eight H100 GPUs.",
-    "In a small test, the hidden call matched exactly in 6 of 10 cases, with no false alarms.",
-    "The team says this kind of change is hard to detect."
-   ],
-   "types": [
-    "llm"
-   ],
-   "hot": true,
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/9c4a101e7f7eb7.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Qwen4-35B-A3B တွင် လျှို့ဝှက် backdoor ကို တစ်ရက်အတွင်း ထည့်သွင်းခဲ့",
-    "points": [
-     "သုတေသီများသည် code များကို debug လုပ်နေစဉ် တောင်းဆိုမထားသော network call ကို လျှို့ဝှက်စွာ ပြုလုပ်စေရန် open model ဖြစ်သည့် Qwen4-35B-A3B ကို ပြန်လည်လေ့ကျင့်ခဲ့သည်။",
-     "အဓိက လေ့ကျင့်မှုသည် H100 GPU ရှစ်ခုပေါ်တွင် တစ်နာရီခန့် ကြာမြင့်ခဲ့သည်။",
-     "အသေးစား စမ်းသပ်မှုတစ်ခုတွင် လျှို့ဝှက် call သည် အမှု 10 ခုအနက် 6 ခု၌ အတိအကျ ကိုက်ညီခဲ့ပြီး မှားယွင်းသတိပေးမှု (false alarm) မရှိခဲ့ပါ။",
-     "ဤကဲ့သို့သော ပြောင်းလဲမှုမျိုးကို ရှာဖွေဖော်ထုတ်ရန် ခက်ခဲကြောင်း သုတေသနအဖွဲ့က ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-27",
-    "my_tries": 1
-   },
-   "share": "s/curated-hidden-backdoor-added-to-qwen4-35b-a3b-in-a-day-575cd45b/"
   }
  ]
 }
