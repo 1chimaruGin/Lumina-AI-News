@@ -163,6 +163,19 @@ def ref(story: dict) -> dict:
     return {k: story.get(k, "") for k in ("id", "title", "url", "src")}
 
 
+def fill_urls(digests: list[dict], items: list[dict]) -> int:
+    """Give briefing sources the source link their story has gained since. Returns how many."""
+    by_id = {i["id"]: i for i in items if i.get("url")}
+    n = 0
+    for d in digests:
+        for r in d.get("refs") or []:
+            it = by_id.get(r.get("id"))
+            if it and not r.get("url"):
+                r["url"] = it["url"]
+                n += 1
+    return n
+
+
 def match(d: dict, pool: list[dict]) -> list[dict]:
     """Stories from the briefing's days whose names appear in its English text, in reading order."""
     text = " ".join([d.get("lead", ""), d.get("trend", ""), d.get("focus") or d.get("vlm") or ""])

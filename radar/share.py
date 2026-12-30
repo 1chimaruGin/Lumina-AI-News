@@ -80,6 +80,46 @@ def _safe_url(url: str) -> str:
     return url if re.fullmatch(r"https://[^\s\"'<>]+", url or "") else ""
 
 
+SITE_NAMES = {
+    "huggingface.co": "Hugging Face",
+    "arxiv.org": "arXiv",
+    "github.com": "GitHub",
+    "openai.com": "OpenAI",
+    "anthropic.com": "Anthropic",
+    "x.com": "X",
+    "youtube.com": "YouTube",
+    "blog.google": "Google",
+    "deepmind.google": "Google DeepMind",
+    "nvidia.com": "NVIDIA",
+    "techcrunch.com": "TechCrunch",
+    "theverge.com": "The Verge",
+    "reuters.com": "Reuters",
+    "bloomberg.com": "Bloomberg",
+}
+
+
+def site_name(url: str) -> str:
+    """A short name for the site a source link goes to, e.g. Hugging Face, arXiv, or the bare host."""
+    from urllib.parse import urlparse
+
+    host = (urlparse(url).hostname or "").removeprefix("www.")
+    return SITE_NAMES.get(host) or SITE_NAMES.get(".".join(host.split(".")[-2:])) or host
+
+
+def source_links(item: dict) -> list[dict]:
+    """Every source a story names, as [{name, url}]: its list when it has several, else its one link."""
+    many = [
+        {"name": x.get("name") or site_name(x["url"]), "url": x["url"]}
+        for x in item.get("urls") or []
+        if isinstance(x, dict) and _safe_url(x.get("url", ""))
+    ]
+    if len(many) > 1:
+        return many
+    url = _safe_url(item.get("url", "")) or (many[0]["url"] if many else "")
+    name = many[0]["name"] if many and many[0]["url"] == url else site_name(url)
+    return [{"name": name, "url": url}] if url else []
+
+
 def _clip(text: str, n: int = 200) -> str:
     text = " ".join((text or "").split())
     return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + "…"
@@ -144,6 +184,7 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 .btn{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);
 font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid var(--ink);margin:8px 8px 0 0}
 .acts .btn{margin:0}
+.src{margin:4px 0 16px}.src .sn{opacity:.72;font-weight:500}.meta a{color:inherit}
 .ghost{background:var(--card);color:var(--ink);border-color:var(--rule)}
 .note{color:var(--mute);font-size:14px}
 .refs{margin:8px 0 0;padding-left:22px}.refs li{margin:10px 0}.refs a.t{font-weight:600;text-decoration:none}
@@ -241,7 +282,21 @@ def story_page(item: dict, lang: str, image: str, site: str = SITE_URL) -> str:
     desc = _clip(" ".join(points) if my else (what or " ".join(points)))
     url = site + story_path(item["id"], lang, item.get("share", ""))
     forward = site + "#/s/" + _url_part(item["id"])
-    src = _safe_url(item.get("url", ""))
+    links = source_links(item)
+    read = "မူရင်းကို ဖတ်ရန်" if my else "Read the source"
+    src_row = (
+        '<div class="acts src">'
+        + "".join(
+            f'<a class="btn" href="{_esc(x["url"])}" rel="noopener">{read}<span class="sn"> · {_esc(x["name"])}</span>&nbsp;↗</a>'
+            for x in links
+        )
+        + "</div>"
+        if links
+        else ""
+    )
+    via = _esc(item.get("src") or "")
+    if via and len(links) == 1:
+        via = f'<a href="{_esc(links[0]["url"])}" rel="noopener">{via}</a>'
     img = item.get("image") if isinstance(item.get("image"), dict) else None
     if img and image.startswith("https://"):
         cap = f"{img.get('credit') or 'Image'}. Licence: {img.get('license', '')}."
@@ -254,18 +309,16 @@ def story_page(item: dict, lang: str, image: str, site: str = SITE_URL) -> str:
         f'<div class="top"><a href="{_esc(site)}"><img src="{_esc(site)}assets/brand/logo-64.png" alt="" width="28" height="28">Lumina AI News</a><a href="{_esc(forward)}">Open on the site →</a></div>',
         f"<h1>{_esc(title)}</h1>",
         f'<div class="meta">{_esc(item.get("org") or "")}{" · " if item.get("org") else ""}{_esc(item.get("date", ""))}'
-        f"{' · via ' + _esc(item.get('src')) if item.get('src') else ''}</div>",
+        f"{' · via ' + via if via else ''}</div>",
         f'<img class="pic" src="{_esc(_abs(site, image))}" alt="" width="1200" height="630" onerror="this.remove()">',
         f'<p class="cap">{_esc(cap)}</p>' if cap else "",
         f'<div class="box"><b>{short}</b><ul>{"".join(f"<li>{_esc(p)}</li>" for p in points)}</ul></div>'
         if points
         else "",
+        src_row,
         f"<p>{_esc(what)}</p>" if what and not my else "",
         f'<p class="note">{_esc(item.get("pcnote"))}</p>' if item.get("pcnote") else "",
-        '<div class="acts">'
-        + f'<a class="btn" href="{_esc(forward)}">Read on Lumina AI News</a>'
-        + (f'<a class="btn ghost" href="{_esc(src)}" rel="noopener">Read the source</a>' if src else "")
-        + "</div>",
+        '<div class="acts">' + f'<a class="btn" href="{_esc(forward)}">Read on Lumina AI News</a>' + "</div>",
         '<p class="note">Headline and bullets translated into Burmese by Claude. Other text is in English.</p>'
         if my
         else "",

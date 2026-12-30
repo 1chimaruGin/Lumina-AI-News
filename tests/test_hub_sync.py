@@ -81,3 +81,30 @@ def test_other_size_is_another_release():
         }
     ]
     assert ih.find_match(h, site) == ""
+
+
+def test_source_links_come_across_https_only():
+    doc, state = {"items": list(SITE)}, {}
+    h = hub("Pixel model ships", "A model.") | {
+        "url": "https://huggingface.co/x/pixel",
+        "urls": [
+            {"name": "Model card", "url": "https://huggingface.co/x/pixel"},
+            {"name": "Paper", "url": "https://arxiv.org/abs/2612.00001"},
+            {"name": "Bad", "url": "javascript:alert(1)"},
+        ],
+    }
+    added = ih.sync([h], doc, state, since="2026-12-17", today="2026-12-24", skip=set())
+    assert added[0]["url"] == "https://huggingface.co/x/pixel"
+    assert [x["name"] for x in added[0]["urls"]] == ["Model card", "Paper"]
+    plain = ih.sync([hub("No link story", "x.")], doc, state, since="2026-12-17", today="2026-12-24", skip=set())
+    assert "url" not in plain[0] and "urls" not in plain[0]
+
+
+def test_story_already_on_site_gains_its_link_later():
+    doc, state = {"items": list(SITE)}, {}
+    h = hub("Waymo passes 7,000 robotaxis", "Waymo runs more than 7,000 cars.")
+    doc["items"] = ih.sync([h], doc, state, since="2026-12-17", today="2026-12-24", skip=set()) + doc["items"]
+    assert ih.add_links([h], doc, state) == 0
+    h["url"] = "https://waymo.com/blog/7000"
+    assert ih.add_links([h], doc, state) == 1
+    assert doc["items"][0]["url"] == "https://waymo.com/blog/7000"

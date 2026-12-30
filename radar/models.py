@@ -23,7 +23,8 @@ class Item:
     kind: str  # model | paper | post
     date: str  # YYYY-MM-DD the thing was released or published
     title: str
-    url: str = ""
+    url: str = ""  # main source page (https only)
+    urls: list[dict[str, str]] = field(default_factory=list)  # [{name, url}] when a story has more than one source
     org: str = ""
     src: str = ""  # human-readable source name
     text: str = ""  # raw description given to the summarizer; not published

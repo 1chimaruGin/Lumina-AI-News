@@ -212,6 +212,22 @@ def run(
     earliest = (today - timedelta(days=backfill_days)).isoformat()
     for it in added:
         it.seen = min(today.isoformat(), max(it.date, earliest)) if backfill_days else today.isoformat()
+    # The site keeps the newest ``max_items``. A story dated before that line would be summarized,
+    # translated and given a picture, then dropped at the end of the run and collected again next run.
+    keep = {i.id for i in store.prune(items, today, cfg.keep_days, cfg.max_items)}
+    late = [i for i in added if i.id not in keep]
+    if late:
+        dates = sorted(i.date for i in late)
+        log.info(
+            "Left out %d new stories dated %s to %s: older than the newest %d on the site",
+            len(late),
+            dates[0],
+            dates[-1],
+            cfg.max_items,
+        )
+        gone = {i.id for i in late}
+        items = [i for i in items if i.id not in gone]
+        added = [i for i in added if i.id not in gone]
     redo: list[Item] = []
     if backfill_days and getattr(summarizer, "name", "") == "claude":
         extra = [
@@ -294,7 +310,9 @@ def run(
         doc.get("digests", []), items, today, cfg, summarizer, changed=bool(added), backfill_days=backfill_days
     )
     try:
-        n = briefrefs.add_refs(digests, [i.to_json() for i in items], docs)
+        as_json = [i.to_json() for i in items]
+        n = briefrefs.add_refs(digests, as_json, docs)
+        briefrefs.fill_urls(digests, as_json)
         if n:
             log.info("Briefing sources: %d briefings linked to their stories", n)
     except Exception as e:  # noqa: BLE001 - links are a nice-to-have, never stop the news run

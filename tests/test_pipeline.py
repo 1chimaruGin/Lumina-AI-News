@@ -185,3 +185,21 @@ def test_rules_summarizer_writes_no_points(tmp_path, fixtures_dir, now):
     run(cfg, FixtureFetcher(fixtures_dir), HeuristicSummarizer(), now=now)
     doc = json.loads((tmp_path / "news.json").read_text())
     assert not any(i.get("points") for i in doc["items"])
+
+
+def test_new_stories_older_than_the_cap_are_not_summarized(tmp_path, fixtures_dir, now):
+    """With the site full of newer stories, a fresh story dated before the cut would be summarized,
+    then dropped at the end of the run and collected again next run. It is left out up front."""
+    cfg = make_cfg(tmp_path)
+    cfg.max_items = 8
+    newer = (now + timedelta(days=1)).date().isoformat()
+    filler = [
+        Item(id=f"feed:new{n}", kind="post", date=newer, title=f"Newer story {n}", what="x", by="claude").to_json()
+        for n in range(8)
+    ]
+    store.save(tmp_path / "news.json", {"items": filler, "digests": []})
+    s = CountingSummarizer()
+    res = run(cfg, FixtureFetcher(fixtures_dir), s, now=now)
+    assert s.seen == [] and res["added"] == 0
+    doc = json.loads((tmp_path / "news.json").read_text())
+    assert {i["id"] for i in doc["items"]} == {i["id"] for i in filler}

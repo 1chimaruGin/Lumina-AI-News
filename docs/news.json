@@ -340,56 +340,56 @@
     {
      "id": "curated:world-action-models-beat-vlas-in-a-fair-test",
      "title": "World action models beat VLAs in a fair test",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.41454",
      "src": "arXiv paper and Hugging Face daily papers",
      "share": "s/curated-world-action-models-beat-vlas-in-a-fair-test-f397e279/"
     },
     {
      "id": "curated:wedex",
      "title": "WEDex",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.40532",
      "src": "arXiv paper and Hugging Face daily papers",
      "share": "s/curated-wedex-eadb9b66/"
     },
     {
      "id": "curated:compass-1-weights",
      "title": "Compass 1 weights",
-     "url": "",
+     "url": "https://github.com/OpenDriveLab/Compass",
      "src": "OpenDriveLab's GitHub and Hugging Face pages, and the paper",
      "share": "s/curated-compass-1-weights-715e03ed/"
     },
     {
      "id": "curated:mora-world",
      "title": "MoRA-World",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.40964",
      "src": "arXiv paper and Hugging Face model card",
      "share": "s/curated-mora-world-973c0b25/"
     },
     {
      "id": "curated:hwm-0-base-checkpoint",
      "title": "HWM-0 base checkpoint",
-     "url": "",
+     "url": "https://huggingface.co/HorizonRobotics/HWM-0",
      "src": "Hugging Face model card and arXiv paper",
      "share": "s/curated-hwm-0-base-checkpoint-36ee79c9/"
     },
     {
      "id": "curated:openhumaniom-base",
      "title": "OpenHumaniom-base",
-     "url": "",
+     "url": "https://huggingface.co/jasonzhango/OpenHumaniom-base",
      "src": "Hugging Face model card",
      "share": "s/curated-openhumaniom-base-81b808a5/"
     },
     {
      "id": "curated:japan-plans-857-7-billion-yen-for-a-robot-ai-model",
      "title": "Japan plans 857.7 billion yen for a robot AI model",
-     "url": "",
+     "url": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/",
      "src": "Startup Fortune and MLQ news, citing Japan's industry ministry",
      "share": "s/curated-japan-plans-857-7-billion-yen-for-a-robot-ai-model-3cf6a0c4/"
     },
     {
      "id": "curated:trump-says-he-will-sign-the-chip-export-bill",
      "title": "Trump says he will sign the chip export bill",
-     "url": "",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
      "src": "Axios and Fox News live coverage, on an NBC News call",
      "share": "s/curated-trump-says-he-will-sign-the-chip-export-bill-342b6775/"
     }
@@ -592,7 +592,7 @@
     {
      "id": "curated:the-loop",
      "title": "The Loop",
-     "url": "",
+     "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
      "src": "Figure's announcement and TechRadar",
      "share": "s/curated-the-loop-7dc353c5/"
     },
@@ -778,35 +778,35 @@
     {
      "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
      "title": "Hackers exploit a flaw in UI-TARS agent tools",
-     "url": "",
+     "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
      "src": "The Hacker News, citing Pluto Security and VulnCheck",
      "share": "s/curated-hackers-exploit-a-flaw-in-ui-tars-agent-tools-5b84a869/"
     },
     {
      "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
      "title": "Claude's hidden device check reached under 10% of personal users",
-     "url": "",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
      "src": "BleepingComputer",
      "share": "s/curated-claude-s-hidden-device-check-reached-under-10-of-personal-us-50f05e48/"
     },
     {
      "id": "curated:gamma-zero",
      "title": "Gamma-Zero",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.44265",
      "src": "arXiv paper and Hugging Face model card",
      "share": "s/curated-gamma-zero-2ec128b7/"
     },
     {
      "id": "curated:minicpm-o-5-5-open-weights",
      "title": "MiniCPM-o 5.5 open weights",
-     "url": "",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
      "src": "Hugging Face model card and i10x.ai",
      "share": "s/curated-minicpm-o-5-5-open-weights-1eee7977/"
     },
     {
      "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
      "title": "Waymo gets Pennsylvania's first driverless approval",
-     "url": "",
+     "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html",
      "src": "The Philadelphia Inquirer",
      "share": "s/curated-waymo-gets-pennsylvania-s-first-driverless-approval-017951ee/"
     }
@@ -927,14 +927,14 @@
     {
      "id": "curated:seven-ai-researchers-give-sworn-statements-on-safety",
      "title": "Seven AI researchers give sworn statements on safety",
-     "url": "",
+     "url": "https://letsdatascience.com/news/former-openai-and-anthropic-researchers-swear-safety-standar-d94f40cb",
      "src": "Reuters, via Yahoo News and The Express Tribune",
      "share": "s/curated-seven-ai-researchers-give-sworn-statements-on-safety-67c81327/"
     },
     {
      "id": "curated:openai-reportedly-misses-its-sales-targets",
      "title": "OpenAI reportedly misses its sales targets",
-     "url": "",
+     "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
      "src": "Financial Times, via Investing.com and Stock Analysis",
      "share": "s/curated-openai-reportedly-misses-its-sales-targets-54d80aa8/"
     },
@@ -955,14 +955,14 @@
     {
      "id": "curated:robbyant-raises-6-billion-yuan-for-robot-ai",
      "title": "Robbyant raises 6 billion yuan for robot AI",
-     "url": "",
+     "url": "https://mlq.ai/news/ant-group-founded-humanoid-robotics-firm-robbyant-raises-6-billion-yuan-840m-series-a/",
      "src": "TechNode and The Citing Company",
      "share": "s/curated-robbyant-raises-6-billion-yuan-for-robot-ai-deaf3e75/"
     },
     {
      "id": "curated:touchwam-weights-for-26-robot-hand-tasks",
      "title": "TouchWAM weights for 26 robot hand tasks",
-     "url": "",
+     "url": "https://huggingface.co/PHANES-AI/TouchWAM-Bench2Dex",
      "src": "Hugging Face model card and the TouchWAM paper on arXiv",
      "share": "s/curated-touchwam-weights-for-26-robot-hand-tasks-ac55a6f6/"
     }
@@ -1027,7 +1027,7 @@
     {
      "id": "curated:trump-won-t-sign-the-chip-export-bill-but-lets-it-become-law",
      "title": "Trump won't sign the chip export bill, but lets it become law",
-     "url": "",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
      "src": "Axios, and Investing.com via Yahoo",
      "share": "s/curated-trump-won-t-sign-the-chip-export-bill-but-lets-it-become-law-d342a33b/"
     },
@@ -1041,28 +1041,28 @@
     {
      "id": "curated:dm1-flash",
      "title": "DM1-Flash",
-     "url": "",
+     "url": "https://huggingface.co/Dexmal/DM1-Flash",
      "src": "Hugging Face model cards",
      "share": "s/curated-dm1-flash-f16c67ca/"
     },
     {
      "id": "curated:mirai-open-weights",
      "title": "MIRAI open weights",
-     "url": "",
+     "url": "https://huggingface.co/HKBURobot/MIRAI",
      "src": "Hugging Face model card and project page",
      "share": "s/curated-mirai-open-weights-5e2e48bc/"
     },
     {
      "id": "curated:china-s-first-national-ai-law-gets-its-first-reading",
      "title": "China's first national AI law gets its first reading",
-     "url": "",
+     "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
      "src": "TechNode Global and MLQ news, citing Xinhua",
      "share": "s/curated-china-s-first-national-ai-law-gets-its-first-reading-03aec61f/"
     },
     {
      "id": "curated:anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
      "title": "Anthropic turns off a hidden device check in Claude Desktop",
-     "url": "",
+     "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
      "src": "The Next Web and Neowin",
      "share": "s/curated-anthropic-turns-off-a-hidden-device-check-in-claude-desktop-c6f40d29/"
     }
@@ -1199,14 +1199,14 @@
     {
      "id": "curated:amazon-s-ergo-slips-in-an-outside-coding-test",
      "title": "Amazon's Ergo slips in an outside coding test",
-     "url": "",
+     "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
      "src": "Surge AI's blog",
      "share": "s/curated-amazon-s-ergo-slips-in-an-outside-coding-test-840bb679/"
     },
     {
      "id": "curated:viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m",
      "title": "Viral OpenFrontier-10K dataset made a small model worse at math",
-     "url": "",
+     "url": "https://huggingface.co/empero-ai/OpenFrontier-4B-Qwen3.5-SFT",
      "src": "Empero's model card on Hugging Face",
      "share": "s/curated-viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m-f0982078/"
     },
@@ -1220,14 +1220,14 @@
     {
      "id": "curated:litchi-world",
      "title": "Litchi World",
-     "url": "",
+     "url": "https://www.globenewswire.com/news-release/2026/12/26/3427481/0/en/litchi-world-white-paper-reports-real-world-robot-validation-of-simulation-trained-policies.html",
      "src": "LITCHI's press release on GlobeNewswire",
      "share": "s/curated-litchi-world-28ffd61d/"
     },
     {
      "id": "curated:mobius-1",
      "title": "MOBIUS-1",
-     "url": "",
+     "url": "https://huggingface.co/vllm-sr/mobius-1",
      "src": "Hugging Face model card and New AI Models release log",
      "share": "s/curated-mobius-1-c8cb8c16/"
     }
@@ -1386,28 +1386,28 @@
     {
      "id": "curated:compass-1-weights",
      "title": "Compass 1 weights",
-     "url": "",
+     "url": "https://github.com/OpenDriveLab/Compass",
      "src": "OpenDriveLab's GitHub and Hugging Face pages, and the paper",
      "share": "s/curated-compass-1-weights-715e03ed/"
     },
     {
      "id": "curated:roll-jepa",
      "title": "Roll-JEPA",
-     "url": "",
+     "url": "https://www.alphaxiv.org/abs/2612.37438",
      "src": "Research paper",
      "share": "s/curated-roll-jepa-985288cb/"
     },
     {
      "id": "curated:phai-e1",
      "title": "Phai-E1",
-     "url": "",
+     "url": "https://huggingface.co/PhaiModelLab/Phai-E1",
      "src": "Hugging Face model card and QbitAI",
      "share": "s/curated-phai-e1-bc5d7214/"
     },
     {
      "id": "curated:wam-policy",
      "title": "WAM-Policy",
-     "url": "",
+     "url": "https://huggingface.co/AIGeeksGroup/WAM-Policy",
      "src": "Hugging Face model card, project page and ITHome",
      "share": "s/curated-wam-policy-c4e365dd/"
     }
@@ -1549,35 +1549,35 @@
     {
      "id": "curated:world-action-models-beat-vlas-in-a-fair-test",
      "title": "World action models beat VLAs in a fair test",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.41454",
      "src": "arXiv paper and Hugging Face daily papers",
      "share": "s/curated-world-action-models-beat-vlas-in-a-fair-test-f397e279/"
     },
     {
      "id": "curated:hwm-0-base-checkpoint",
      "title": "HWM-0 base checkpoint",
-     "url": "",
+     "url": "https://huggingface.co/HorizonRobotics/HWM-0",
      "src": "Hugging Face model card and arXiv paper",
      "share": "s/curated-hwm-0-base-checkpoint-36ee79c9/"
     },
     {
      "id": "curated:openhumaniom-base",
      "title": "OpenHumaniom-base",
-     "url": "",
+     "url": "https://huggingface.co/jasonzhango/OpenHumaniom-base",
      "src": "Hugging Face model card",
      "share": "s/curated-openhumaniom-base-81b808a5/"
     },
     {
      "id": "curated:wedex",
      "title": "WEDex",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.40532",
      "src": "arXiv paper and Hugging Face daily papers",
      "share": "s/curated-wedex-eadb9b66/"
     },
     {
      "id": "curated:ai-agents-attacked-25-bank-targets-for-about-30",
      "title": "AI agents attacked 25 bank targets for about $30",
-     "url": "",
+     "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
      "src": "Microsoft research, via Trend & Ticker and AI Weekly",
      "share": "s/curated-ai-agents-attacked-25-bank-targets-for-about-30-01b8be14/"
     }
@@ -1740,21 +1740,21 @@
     {
      "id": "curated:jevbot",
      "title": "JevBot",
-     "url": "",
+     "url": "https://huggingface.co/papers/2612.38446",
      "src": "arXiv paper and Hugging Face daily papers",
      "share": "s/curated-jevbot-5be16467/"
     },
     {
      "id": "curated:aurorua-27b",
      "title": "AuroRUA-27B",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.31345",
      "src": "arXiv paper and Hugging Face model card",
      "share": "s/curated-aurorua-27b-ce5b30a6/"
     },
     {
      "id": "curated:egouniverse",
      "title": "EgoUniVerse",
-     "url": "",
+     "url": "https://arxiv.org/abs/2612.37754",
      "src": "Hugging Face daily papers and AI Weekly",
      "share": "s/curated-egouniverse-4a3cfbed/"
     }
@@ -1866,7 +1866,7 @@
     {
      "id": "curated:the-loop",
      "title": "The Loop",
-     "url": "",
+     "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
      "src": "Figure's announcement and TechRadar",
      "share": "s/curated-the-loop-7dc353c5/"
     },
@@ -2349,7 +2349,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-sori-46d4471e/"
+   "share": "s/curated-sori-46d4471e/",
+   "url": "https://huggingface.co/SORI-dataset/SORI",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/SORI-dataset/SORI"
+    }
+   ]
   },
   {
    "id": "curated:sleight-2b",
@@ -2391,7 +2398,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-sleight-2b-32351b38/"
+   "share": "s/curated-sleight-2b-32351b38/",
+   "url": "https://huggingface.co/xyrod6/Sleight-2B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/xyrod6/Sleight-2B"
+    }
+   ]
   },
   {
    "id": "curated:motac-vla",
@@ -2433,7 +2447,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-motac-vla-813f150b/"
+   "share": "s/curated-motac-vla-813f150b/",
+   "url": "https://huggingface.co/xzpAM/MoTac-VLA",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/xzpAM/MoTac-VLA"
+    }
+   ]
   },
   {
    "id": "feed:fe00794231f4",
@@ -2505,7 +2526,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-hackers-exploit-a-flaw-in-ui-tars-agent-tools-5b84a869/"
+   "share": "s/curated-hackers-exploit-a-flaw-in-ui-tars-agent-tools-5b84a869/",
+   "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+   "urls": [
+    {
+     "name": "VulnCheck",
+     "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution"
+    }
+   ]
   },
   {
    "id": "curated:minicpm-o-5-5-open-weights",
@@ -2548,7 +2576,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-minicpm-o-5-5-open-weights-1eee7977/"
+   "share": "s/curated-minicpm-o-5-5-open-weights-1eee7977/",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    }
+   ]
   },
   {
    "id": "curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
@@ -2585,7 +2620,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-claude-s-hidden-device-check-reached-under-10-of-personal-us-50f05e48/"
+   "share": "s/curated-claude-s-hidden-device-check-reached-under-10-of-personal-us-50f05e48/",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "urls": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    }
+   ]
   },
   {
    "id": "curated:hacker-copied-code-from-two-gemini-4-models",
@@ -2667,7 +2709,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-gamma-zero-2ec128b7/"
+   "share": "s/curated-gamma-zero-2ec128b7/",
+   "url": "https://arxiv.org/abs/2612.44265",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.44265"
+    }
+   ]
   },
   {
    "id": "curated:nora-humanoid-robot",
@@ -2704,7 +2753,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-nora-humanoid-robot-e2a37340/"
+   "share": "s/curated-nora-humanoid-robot-e2a37340/",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34809431",
+   "urls": [
+    {
+     "name": "The Paper",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34809431"
+    }
+   ]
   },
   {
    "id": "curated:robbyant-raises-6-billion-yuan-for-robot-ai",
@@ -2741,7 +2797,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-robbyant-raises-6-billion-yuan-for-robot-ai-deaf3e75/"
+   "share": "s/curated-robbyant-raises-6-billion-yuan-for-robot-ai-deaf3e75/",
+   "url": "https://mlq.ai/news/ant-group-founded-humanoid-robotics-firm-robbyant-raises-6-billion-yuan-840m-series-a/",
+   "urls": [
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/ant-group-founded-humanoid-robotics-firm-robbyant-raises-6-billion-yuan-840m-series-a/"
+    }
+   ]
   },
   {
    "id": "curated:everworld-omni-1-0-shrunk-for-16-gb-cards",
@@ -2785,7 +2848,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-everworld-omni-1-0-shrunk-for-16-gb-cards-0d965410/"
+   "share": "s/curated-everworld-omni-1-0-shrunk-for-16-gb-cards-0d965410/",
+   "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0-GGUF",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0-GGUF"
+    }
+   ]
   },
   {
    "id": "curated:coding-wam",
@@ -2829,7 +2899,14 @@
     "art_ok": "2026-12-29",
     "my_tries": 1
    },
-   "share": "s/curated-coding-wam-f432dfb5/"
+   "share": "s/curated-coding-wam-f432dfb5/",
+   "url": "https://arxiv.org/abs/2612.42338",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.42338"
+    }
+   ]
   },
   {
    "id": "curated:touchwam-weights-for-26-robot-hand-tasks",
@@ -2873,7 +2950,14 @@
     "art_ok": "2026-12-29",
     "my_tries": 1
    },
-   "share": "s/curated-touchwam-weights-for-26-robot-hand-tasks-ac55a6f6/"
+   "share": "s/curated-touchwam-weights-for-26-robot-hand-tasks-ac55a6f6/",
+   "url": "https://huggingface.co/PHANES-AI/TouchWAM-Bench2Dex",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/PHANES-AI/TouchWAM-Bench2Dex"
+    }
+   ]
   },
   {
    "id": "curated:magi-2-shrunk-for-home-graphics-cards",
@@ -2917,7 +3001,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-magi-2-shrunk-for-home-graphics-cards-95d24814/"
+   "share": "s/curated-magi-2-shrunk-for-home-graphics-cards-95d24814/",
+   "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI"
+    }
+   ]
   },
   {
    "id": "curated:rootstock-1b",
@@ -2960,7 +3051,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-rootstock-1b-0defb7bf/"
+   "share": "s/curated-rootstock-1b-0defb7bf/",
+   "url": "https://huggingface.co/ccapps42/Rootstock-1B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/ccapps42/Rootstock-1B"
+    }
+   ]
   },
   {
    "id": "curated:seven-ai-researchers-give-sworn-statements-on-safety",
@@ -2997,7 +3095,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-seven-ai-researchers-give-sworn-statements-on-safety-67c81327/"
+   "share": "s/curated-seven-ai-researchers-give-sworn-statements-on-safety-67c81327/",
+   "url": "https://letsdatascience.com/news/former-openai-and-anthropic-researchers-swear-safety-standar-d94f40cb",
+   "urls": [
+    {
+     "name": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/former-openai-and-anthropic-researchers-swear-safety-standar-d94f40cb"
+    }
+   ]
   },
   {
    "id": "curated:magi-2-open-weights",
@@ -3041,7 +3146,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-magi-2-open-weights-7bfdc2bb/"
+   "share": "s/curated-magi-2-open-weights-7bfdc2bb/",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/sand-ai/MAGI-2"
+    }
+   ]
   },
   {
    "id": "curated:cosmos-3-edge-four-sensor-driving-forecast",
@@ -3084,7 +3196,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-cosmos-3-edge-four-sensor-driving-forecast-9d5efe2b/"
+   "share": "s/curated-cosmos-3-edge-four-sensor-driving-forecast-9d5efe2b/",
+   "url": "https://huggingface.co/kishor1123/Cosmos3-Edge-DSERT-FourSensor-Action-Forecast",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/kishor1123/Cosmos3-Edge-DSERT-FourSensor-Action-Forecast"
+    }
+   ]
   },
   {
    "id": "feed:711573dcb633",
@@ -3403,7 +3522,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-some-nvidia-sellers-report-more-cancelled-orders-79ff1789/"
+   "share": "s/curated-some-nvidia-sellers-report-more-cancelled-orders-79ff1789/",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+   "urls": [
+    {
+     "name": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/"
+    }
+   ]
   },
   {
    "id": "curated:minimax-rebuilt-its-security-after-ai-attack-tests",
@@ -3439,7 +3565,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-minimax-rebuilt-its-security-after-ai-attack-tests-36598839/"
+   "share": "s/curated-minimax-rebuilt-its-security-after-ai-attack-tests-36598839/",
+   "url": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot"
+    }
+   ]
   },
   {
    "id": "curated:us-house-sets-a-hearing-with-five-ai-company-heads",
@@ -3473,7 +3606,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-us-house-sets-a-hearing-with-five-ai-company-heads-c782d958/"
+   "share": "s/curated-us-house-sets-a-hearing-with-five-ai-company-heads-c782d958/",
+   "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+   "urls": [
+    {
+     "name": "House Energy and Commerce Democrats",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    }
+   ]
   },
   {
    "id": "curated:moore-threads-shows-new-ai-chips",
@@ -3509,7 +3649,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-moore-threads-shows-new-ai-chips-2f7cfeba/"
+   "share": "s/curated-moore-threads-shows-new-ai-chips-2f7cfeba/",
+   "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+   "urls": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/"
+    }
+   ]
   },
   {
    "id": "curated:omnivia",
@@ -3552,7 +3699,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-omnivia-e8dbf0b0/"
+   "share": "s/curated-omnivia-e8dbf0b0/",
+   "url": "https://arxiv.org/abs/2612.45296",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.45296"
+    }
+   ]
   },
   {
    "id": "curated:grok-4-8-stays-in-a-private-beta",
@@ -3587,7 +3741,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-grok-4-8-stays-in-a-private-beta-e527f340/"
+   "share": "s/curated-grok-4-8-stays-in-a-private-beta-e527f340/",
+   "url": "https://dev.to/paullovelace/grok-48-is-not-launching-today-beta-stays-inside-spacex-and-tesla-but-musk-claims-568-on-the-45j",
+   "urls": [
+    {
+     "name": "DEV Community",
+     "url": "https://dev.to/paullovelace/grok-48-is-not-launching-today-beta-stays-inside-spacex-and-tesla-but-musk-claims-568-on-the-45j"
+    }
+   ]
   },
   {
    "id": "curated:shanghai-plans-ai-models-with-10-trillion-parameters",
@@ -3623,7 +3784,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-shanghai-plans-ai-models-with-10-trillion-parameters-746da975/"
+   "share": "s/curated-shanghai-plans-ai-models-with-10-trillion-parameters-746da975/",
+   "url": "https://www.archyde.com/shanghai-launches-policy-blueprint-10-trillion-parameter-model-targets-127-billion/",
+   "urls": [
+    {
+     "name": "Archyde",
+     "url": "https://www.archyde.com/shanghai-launches-policy-blueprint-10-trillion-parameter-model-targets-127-billion/"
+    }
+   ]
   },
   {
    "id": "curated:magi-2-timed-on-real-home-graphics-cards",
@@ -3666,7 +3834,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-magi-2-timed-on-real-home-graphics-cards-d17c668b/"
+   "share": "s/curated-magi-2-timed-on-real-home-graphics-cards-d17c668b/",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-INT8-ConvRot",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/mesmertech/MAGI-2-INT8-ConvRot"
+    }
+   ]
   },
   {
    "id": "curated:pointmapvla-longer",
@@ -3708,7 +3883,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-pointmapvla-longer-019fd46c/"
+   "share": "s/curated-pointmapvla-longer-019fd46c/",
+   "url": "https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-RoboCasa",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-RoboCasa"
+    }
+   ]
   },
   {
    "id": "curated:china-s-export-licence-rule-for-legged-robots-takes-effect",
@@ -3744,7 +3926,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-china-s-export-licence-rule-for-legged-robots-takes-effect-d6059f36/"
+   "share": "s/curated-china-s-export-licence-rule-for-legged-robots-takes-effect-d6059f36/",
+   "url": "https://tech.ifeng.com/c/8yV3wQcgKsY",
+   "urls": [
+    {
+     "name": "ifeng Tech",
+     "url": "https://tech.ifeng.com/c/8yV3wQcgKsY"
+    }
+   ]
   },
   {
    "id": "curated:open-world-droid-world-model",
@@ -3787,7 +3976,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-open-world-droid-world-model-b7515536/"
+   "share": "s/curated-open-world-droid-world-model-b7515536/",
+   "url": "https://huggingface.co/tennyyyin/open-world-droid",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/tennyyyin/open-world-droid"
+    }
+   ]
   },
   {
    "id": "feed:4cbadad64a6e",
@@ -4334,7 +4530,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-hypa-9e101f81/"
+   "share": "s/curated-hypa-9e101f81/",
+   "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026",
+   "urls": [
+    {
+     "name": "explainx.ai",
+     "url": "https://explainx.ai/blog/tencent-hypa-robot-use-agent-robodojo-62-3-claimed-vs-verified-december-2026"
+    }
+   ]
   },
   {
    "id": "curated:c-radiov5",
@@ -4378,7 +4581,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-c-radiov5-ac5d2675/"
+   "share": "s/curated-c-radiov5-ac5d2675/",
+   "url": "https://huggingface.co/nvidia/C-RADIOv5-H",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/nvidia/C-RADIOv5-H"
+    }
+   ]
   },
   {
    "id": "curated:photon",
@@ -4423,7 +4633,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-photon-bf1c00bb/"
+   "share": "s/curated-photon-bf1c00bb/",
+   "url": "https://huggingface.co/Richard-ZZZZZ/Photon",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/Richard-ZZZZZ/Photon"
+    }
+   ]
   },
   {
    "id": "curated:windows-malware-steals-claude-code-and-cursor-logins",
@@ -4495,7 +4712,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-openai-reportedly-misses-its-sales-targets-54d80aa8/"
+   "share": "s/curated-openai-reportedly-misses-its-sales-targets-54d80aa8/",
+   "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+   "urls": [
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/"
+    }
+   ]
   },
   {
    "id": "curated:pelican-unify-2-0-open-weights",
@@ -4540,7 +4764,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-pelican-unify-2-0-open-weights-8a42aa3c/"
+   "share": "s/curated-pelican-unify-2-0-open-weights-8a42aa3c/",
+   "url": "https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Policy",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Policy"
+    }
+   ]
   },
   {
    "id": "curated:muse-glimmer-1-5-30b-shrunk-by-ora",
@@ -4583,7 +4814,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-muse-glimmer-1-5-30b-shrunk-by-ora-52b46476/"
+   "share": "s/curated-muse-glimmer-1-5-30b-shrunk-by-ora-52b46476/",
+   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF"
+    }
+   ]
   },
   {
    "id": "curated:anthropic-turns-off-a-hidden-device-check-in-claude-desktop",
@@ -4620,7 +4858,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-anthropic-turns-off-a-hidden-device-check-in-claude-desktop-c6f40d29/"
+   "share": "s/curated-anthropic-turns-off-a-hidden-device-check-in-claude-desktop-c6f40d29/",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+    }
+   ]
   },
   {
    "id": "curated:worldbind",
@@ -4664,7 +4909,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-worldbind-e5e2d1b8/"
+   "share": "s/curated-worldbind-e5e2d1b8/",
+   "url": "https://huggingface.co/TencentARC/WorldBind-Base",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/TencentARC/WorldBind-Base"
+    }
+   ]
   },
   {
    "id": "curated:gwm-elysium-v1",
@@ -4709,7 +4961,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-gwm-elysium-v1-ea109221/"
+   "share": "s/curated-gwm-elysium-v1-ea109221/",
+   "url": "https://huggingface.co/OpenGWM/GWM-Elysium-v1",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/OpenGWM/GWM-Elysium-v1"
+    }
+   ]
   },
   {
    "id": "curated:china-s-first-national-ai-law-gets-its-first-reading",
@@ -4746,7 +5005,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-china-s-first-national-ai-law-gets-its-first-reading-03aec61f/"
+   "share": "s/curated-china-s-first-national-ai-law-gets-its-first-reading-03aec61f/",
+   "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
+   "urls": [
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+    }
+   ]
   },
   {
    "id": "curated:duo-1-2-fast-weights",
@@ -4790,7 +5056,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-duo-1-2-fast-weights-4277b737/"
+   "share": "s/curated-duo-1-2-fast-weights-4277b737/",
+   "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant"
+    }
+   ]
   },
   {
    "id": "curated:one-policy-for-15-robot-dogs",
@@ -4833,7 +5106,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-one-policy-for-15-robot-dogs-9c60500e/"
+   "share": "s/curated-one-policy-for-15-robot-dogs-9c60500e/",
+   "url": "https://huggingface.co/urdfbase/quadruped-locomotion-policy",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/urdfbase/quadruped-locomotion-policy"
+    }
+   ]
   },
   {
    "id": "curated:mirai-open-weights",
@@ -4877,7 +5157,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-mirai-open-weights-5e2e48bc/"
+   "share": "s/curated-mirai-open-weights-5e2e48bc/",
+   "url": "https://huggingface.co/HKBURobot/MIRAI",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/HKBURobot/MIRAI"
+    }
+   ]
   },
   {
    "id": "curated:a-world-model-inside-a-computer-monitor",
@@ -4920,7 +5207,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-a-world-model-inside-a-computer-monitor-4eb76d1b/"
+   "share": "s/curated-a-world-model-inside-a-computer-monitor-4eb76d1b/",
+   "url": "https://huggingface.co/makes-sense/monitor-105k",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/makes-sense/monitor-105k"
+    }
+   ]
   },
   {
    "id": "curated:nemotron-4-lightning-and-super-show-up-in-nvidia-s-code",
@@ -4963,7 +5257,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-nemotron-4-lightning-and-super-show-up-in-nvidia-s-code-23476de3/"
+   "share": "s/curated-nemotron-4-lightning-and-super-show-up-in-nvidia-s-code-23476de3/",
+   "url": "https://dev.to/lowvramlab_official/nemotron-4-lightning-what-nvidias-draft-prs-show-51ap",
+   "urls": [
+    {
+     "name": "DEV Community",
+     "url": "https://dev.to/lowvramlab_official/nemotron-4-lightning-what-nvidias-draft-prs-show-51ap"
+    }
+   ]
   },
   {
    "id": "curated:nextgan2-0",
@@ -5007,7 +5308,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-nextgan2-0-8de09905/"
+   "share": "s/curated-nextgan2-0-8de09905/",
+   "url": "https://huggingface.co/LINs-lab/NextGAN-Models",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/LINs-lab/NextGAN-Models"
+    }
+   ]
   },
   {
    "id": "curated:snowboardmimic",
@@ -5050,7 +5358,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-snowboardmimic-5ebcddd3/"
+   "share": "s/curated-snowboardmimic-5ebcddd3/",
+   "url": "https://huggingface.co/brownian-m/SnowboardMimic",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/brownian-m/SnowboardMimic"
+    }
+   ]
   },
   {
    "id": "curated:yuzu-tts-nano",
@@ -5093,7 +5408,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-yuzu-tts-nano-d8b0a9eb/"
+   "share": "s/curated-yuzu-tts-nano-d8b0a9eb/",
+   "url": "https://huggingface.co/Sxlo777/Yuzu-TTS-Nano",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/Sxlo777/Yuzu-TTS-Nano"
+    }
+   ]
   },
   {
    "id": "curated:trump-won-t-sign-the-chip-export-bill-but-lets-it-become-law",
@@ -5130,7 +5452,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-trump-won-t-sign-the-chip-export-bill-but-lets-it-become-law-d342a33b/"
+   "share": "s/curated-trump-won-t-sign-the-chip-export-bill-but-lets-it-become-law-d342a33b/",
+   "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+   "urls": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+    }
+   ]
   },
   {
    "id": "curated:alpamayo-1-5-10b-in-2-bit-and-4-bit",
@@ -5173,7 +5502,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-alpamayo-1-5-10b-in-2-bit-and-4-bit-99f420b5/"
+   "share": "s/curated-alpamayo-1-5-10b-in-2-bit-and-4-bit-99f420b5/",
+   "url": "https://huggingface.co/mastic-choi/Alpamayo-1.5-10B-2bit-4bit-mixed",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/mastic-choi/Alpamayo-1.5-10B-2bit-4bit-mixed"
+    }
+   ]
   },
   {
    "id": "curated:tuk-cua-4b-and-9b",
@@ -5216,7 +5552,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-tuk-cua-4b-and-9b-eb7df146/"
+   "share": "s/curated-tuk-cua-4b-and-9b-eb7df146/",
+   "url": "https://huggingface.co/noahoksuz/tuk-cua-4B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/noahoksuz/tuk-cua-4B"
+    }
+   ]
   },
   {
    "id": "feed:88071725d5e9",
@@ -5820,7 +6163,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-hydenovo-1-0-dfb5a3be/"
+   "share": "s/curated-hydenovo-1-0-dfb5a3be/",
+   "url": "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hydenovo-weights",
+   "urls": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hydenovo-weights"
+    }
+   ]
   },
   {
    "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
@@ -5856,7 +6206,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-waymo-gets-pennsylvania-s-first-driverless-approval-017951ee/"
+   "share": "s/curated-waymo-gets-pennsylvania-s-first-driverless-approval-017951ee/",
+   "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html",
+   "urls": [
+    {
+     "name": "The Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html"
+    }
+   ]
   },
   {
    "id": "curated:codewm-rl",
@@ -5899,7 +6256,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-codewm-rl-ac0097b1/"
+   "share": "s/curated-codewm-rl-ac0097b1/",
+   "url": "https://arxiv.org/abs/2612.44518",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.44518"
+    }
+   ]
   },
   {
    "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
@@ -5935,7 +6299,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-30"
    },
-   "share": "s/curated-openai-reportedly-plans-to-sell-its-own-ai-chips-b7486cab/"
+   "share": "s/curated-openai-reportedly-plans-to-sell-its-own-ai-chips-b7486cab/",
+   "url": "https://dailyaibrief.com/news/openai-plans-sell-custom-chips-third-parties-ft-abXLjylk",
+   "urls": [
+    {
+     "name": "AI Brief",
+     "url": "https://dailyaibrief.com/news/openai-plans-sell-custom-chips-third-parties-ft-abXLjylk"
+    }
+   ]
   },
   {
    "id": "curated:outside-checks-of-openai-s-full-bsd-proof-are-under-way",
@@ -5971,7 +6342,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-outside-checks-of-openai-s-full-bsd-proof-are-under-way-505cd968/"
+   "share": "s/curated-outside-checks-of-openai-s-full-bsd-proof-are-under-way-505cd968/",
+   "url": "https://math.mit.edu/~drew/full-bsd/",
+   "urls": [
+    {
+     "name": "MIT (Andrew Sutherland)",
+     "url": "https://math.mit.edu/~drew/full-bsd/"
+    }
+   ]
   },
   {
    "id": "curated:dt-ocr-1-0",
@@ -6013,7 +6391,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-dt-ocr-1-0-13082b9b/"
+   "share": "s/curated-dt-ocr-1-0-13082b9b/",
+   "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+    }
+   ]
   },
   {
    "id": "curated:nvidia-reportedly-looks-into-a-cartel-bribe-claim",
@@ -6049,7 +6434,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-nvidia-reportedly-looks-into-a-cartel-bribe-claim-98116503/"
+   "share": "s/curated-nvidia-reportedly-looks-into-a-cartel-bribe-claim-98116503/",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+   "urls": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+    }
+   ]
   },
   {
    "id": "curated:playstation-policy-lets-sony-train-ai-on-player-data",
@@ -6085,7 +6477,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-playstation-policy-lets-sony-train-ai-on-player-data-cc5938a6/"
+   "share": "s/curated-playstation-policy-lets-sony-train-ai-on-player-data-cc5938a6/",
+   "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
+   "urls": [
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342"
+    }
+   ]
   },
   {
    "id": "curated:how-110-open-models-pay-attention",
@@ -6121,7 +6520,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-how-110-open-models-pay-attention-38cec112/"
+   "share": "s/curated-how-110-open-models-pay-attention-38cec112/",
+   "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+   "urls": [
+    {
+     "name": "Sebastian Raschka",
+     "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html"
+    }
+   ]
   },
   {
    "id": "curated:tesla-starts-driver-assist-road-tests-in-taiwan",
@@ -6157,7 +6563,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-tesla-starts-driver-assist-road-tests-in-taiwan-8323f0e5/"
+   "share": "s/curated-tesla-starts-driver-assist-road-tests-in-taiwan-8323f0e5/",
+   "url": "https://focustaiwan.tw/society/202612240019",
+   "urls": [
+    {
+     "name": "Focus Taiwan",
+     "url": "https://focustaiwan.tw/society/202612240019"
+    }
+   ]
   },
   {
    "id": "curated:li-auto-s-former-self-driving-head-joins-neolix",
@@ -6191,7 +6604,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-li-auto-s-former-self-driving-head-joins-neolix-fbd6e36c/"
+   "share": "s/curated-li-auto-s-former-self-driving-head-joins-neolix-fbd6e36c/",
+   "url": "https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/",
+   "urls": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/"
+    }
+   ]
   },
   {
    "id": "curated:tokyo-humanoid-steered-by-brain-waves-heads-to-ces",
@@ -6227,7 +6647,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-tokyo-humanoid-steered-by-brain-waves-heads-to-ces-6039b8da/"
+   "share": "s/curated-tokyo-humanoid-steered-by-brain-waves-heads-to-ces-6039b8da/",
+   "url": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html",
+   "urls": [
+    {
+     "name": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html"
+    }
+   ]
   },
   {
    "id": "curated:zhipu-shares-fall-over-19-in-hong-kong",
@@ -6263,7 +6690,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-zhipu-shares-fall-over-19-in-hong-kong-cba7f56d/"
+   "share": "s/curated-zhipu-shares-fall-over-19-in-hong-kong-cba7f56d/",
+   "url": "https://www.kucoin.com/news/flash/zhipu-ai-s-stock-drops-over-18-amid-delays-in-3-trillion-parameter-model-launch",
+   "urls": [
+    {
+     "name": "KuCoin News",
+     "url": "https://www.kucoin.com/news/flash/zhipu-ai-s-stock-drops-over-18-amid-delays-in-3-trillion-parameter-model-launch"
+    }
+   ]
   },
   {
    "id": "curated:mistral-says-an-intruder-reached-vibe-sandboxes",
@@ -6299,7 +6733,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-mistral-says-an-intruder-reached-vibe-sandboxes-05cdd16a/"
+   "share": "s/curated-mistral-says-an-intruder-reached-vibe-sandboxes-05cdd16a/",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "urls": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+   ]
   },
   {
    "id": "curated:metric6d-omni",
@@ -6338,7 +6779,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-metric6d-omni-202efdd7/"
+   "share": "s/curated-metric6d-omni-202efdd7/",
+   "url": "https://huggingface.co/xiang3340/Metric6D-Omni",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/xiang3340/Metric6D-Omni"
+    }
+   ]
   },
   {
    "id": "curated:lighttone-tts-v3-2-nano",
@@ -6378,7 +6826,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-lighttone-tts-v3-2-nano-cb5f72df/"
+   "share": "s/curated-lighttone-tts-v3-2-nano-cb5f72df/",
+   "url": "https://huggingface.co/LightTone/LightTone-TTS-v3.2-Nano",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/LightTone/LightTone-TTS-v3.2-Nano"
+    }
+   ]
   },
   {
    "id": "curated:clanker-4b-and-clank-9b",
@@ -6457,7 +6912,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-singapore-charges-megaspeed-2c8e8449/"
+   "share": "s/curated-singapore-charges-megaspeed-2c8e8449/",
+   "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-034202009.html",
+   "urls": [
+    {
+     "name": "Yahoo Finance (Investing.com)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-034202009.html"
+    }
+   ]
   },
   {
    "id": "curated:south-korea-s-privacy-guide-for-ai-agents",
@@ -6493,7 +6955,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-south-korea-s-privacy-guide-for-ai-agents-ef26c201/"
+   "share": "s/curated-south-korea-s-privacy-guide-for-ai-agents-ef26c201/",
+   "url": "https://casrai.org/news/south-korea-agentic-ai-personal-data-guide-2026",
+   "urls": [
+    {
+     "name": "CASRAI",
+     "url": "https://casrai.org/news/south-korea-agentic-ai-personal-data-guide-2026"
+    }
+   ]
   },
   {
    "id": "curated:xpeng-s-chip-unit-signs-a-deal-for-driverless-heavy-trucks",
@@ -6529,7 +6998,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-xpeng-s-chip-unit-signs-a-deal-for-driverless-heavy-trucks-8e7cb0f6/"
+   "share": "s/curated-xpeng-s-chip-unit-signs-a-deal-for-driverless-heavy-trucks-8e7cb0f6/",
+   "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/",
+   "urls": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/"
+    }
+   ]
   },
   {
    "id": "curated:saccade-2",
@@ -6571,7 +7047,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-saccade-2-a938d392/"
+   "share": "s/curated-saccade-2-a938d392/",
+   "url": "https://huggingface.co/TimGasch/saccade-2",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/TimGasch/saccade-2"
+    }
+   ]
   },
   {
    "id": "feed:24aa254149a0",
@@ -7698,7 +8181,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-some-claude-cloud-sessions-may-have-lost-files-fc7233ec/"
+   "share": "s/curated-some-claude-cloud-sessions-may-have-lost-files-fc7233ec/",
+   "url": "https://pulsetic.com/status/claude/incidents/195194/",
+   "urls": [
+    {
+     "name": "Pulsetic (Claude status mirror)",
+     "url": "https://pulsetic.com/status/claude/incidents/195194/"
+    }
+   ]
   },
   {
    "id": "curated:grok-4-8-early-score",
@@ -7740,7 +8230,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-grok-4-8-early-score-eb062bab/"
+   "share": "s/curated-grok-4-8-early-score-eb062bab/",
+   "url": "https://teslanorth.com/2026/12/27/musk-grok-4-8-benchmark-scores-preview/",
+   "urls": [
+    {
+     "name": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/27/musk-grok-4-8-benchmark-scores-preview/"
+    }
+   ]
   },
   {
    "id": "curated:lightroom-world-model",
@@ -7783,7 +8280,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-lightroom-world-model-9ba7b1e1/"
+   "share": "s/curated-lightroom-world-model-9ba7b1e1/",
+   "url": "https://huggingface.co/NeelContractor/lightroom-world-model",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/NeelContractor/lightroom-world-model"
+    }
+   ]
   },
   {
    "id": "curated:california-rule-on-ai-model-downloads-starts-january-1",
@@ -7820,7 +8324,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-california-rule-on-ai-model-downloads-starts-january-1-22e57fd2/"
+   "share": "s/curated-california-rule-on-ai-model-downloads-starts-january-1-22e57fd2/",
+   "url": "https://pasqualepillitteri.it/en/news/48282/california-bans-ai-models-without-watermarks-hugging-face",
+   "urls": [
+    {
+     "name": "Pasquale Pillitteri",
+     "url": "https://pasqualepillitteri.it/en/news/48282/california-bans-ai-models-without-watermarks-hugging-face"
+    }
+   ]
   },
   {
    "id": "curated:byd-brings-city-self-driving-help-to-about-3-million-cars",
@@ -7857,7 +8368,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-byd-brings-city-self-driving-help-to-about-3-million-cars-70f1ffa2/"
+   "share": "s/curated-byd-brings-city-self-driving-help-to-about-3-million-cars-70f1ffa2/",
+   "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/",
+   "urls": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/"
+    }
+   ]
   },
   {
    "id": "curated:dm1-flash",
@@ -7900,7 +8418,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-dm1-flash-f16c67ca/"
+   "share": "s/curated-dm1-flash-f16c67ca/",
+   "url": "https://huggingface.co/Dexmal/DM1-Flash",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/Dexmal/DM1-Flash"
+    }
+   ]
   },
   {
    "id": "curated:wvy-director-v4",
@@ -7981,7 +8506,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-ai-reaches-100-on-arc-agi-3-puzzle-games-e3c6bdc5/"
+   "share": "s/curated-ai-reaches-100-on-arc-agi-3-puzzle-games-e3c6bdc5/",
+   "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/",
+   "urls": [
+    {
+     "name": "WinBuzzer",
+     "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/"
+    }
+   ]
   },
   {
    "id": "curated:adhara3-em-4b-qwen3-5",
@@ -8024,7 +8556,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-adhara3-em-4b-qwen3-5-02dff37e/"
+   "share": "s/curated-adhara3-em-4b-qwen3-5-02dff37e/",
+   "url": "https://huggingface.co/hoilai-ltd/Adhara3-EM-4B-Qwen3.5",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/hoilai-ltd/Adhara3-EM-4B-Qwen3.5"
+    }
+   ]
   },
   {
    "id": "curated:wvy-director-v1",
@@ -8110,7 +8649,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-neo-omni-9b-and-2b-0b6591e2/"
+   "share": "s/curated-neo-omni-9b-and-2b-0b6591e2/",
+   "url": "https://huggingface.co/nn-wang/Neo-Omni-v1-1226-9B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/nn-wang/Neo-Omni-v1-1226-9B"
+    }
+   ]
   },
   {
    "id": "curated:sk-hynix-starts-making-hbm4e-memory",
@@ -8147,7 +8693,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-sk-hynix-starts-making-hbm4e-memory-8d088e81/"
+   "share": "s/curated-sk-hynix-starts-making-hbm4e-memory-8d088e81/",
+   "url": "https://koreaherald.com/article/10980844",
+   "urls": [
+    {
+     "name": "The Korea Herald",
+     "url": "https://koreaherald.com/article/10980844"
+    }
+   ]
   },
   {
    "id": "curated:drama-3-japanese-v2",
@@ -8190,7 +8743,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-drama-3-japanese-v2-3c5fd85b/"
+   "share": "s/curated-drama-3-japanese-v2-3c5fd85b/",
+   "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2/tree/main",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2/tree/main"
+    }
+   ]
   },
   {
    "id": "feed:4e0bc4804767",
@@ -8397,7 +8957,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-flexvlm-4b-and-9b-331549e0/"
+   "share": "s/curated-flexvlm-4b-and-9b-331549e0/",
+   "url": "https://huggingface.co/xpeng-robotics/FlexVLM-9B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/xpeng-robotics/FlexVLM-9B"
+    }
+   ]
   },
   {
    "id": "curated:byd-plans-to-buy-more-of-horizon-robotics",
@@ -8433,7 +9000,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-byd-plans-to-buy-more-of-horizon-robotics-73be9564/"
+   "share": "s/curated-byd-plans-to-buy-more-of-horizon-robotics-73be9564/",
+   "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties",
+   "urls": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties"
+    }
+   ]
   },
   {
    "id": "curated:superintelligence-1",
@@ -8475,7 +9049,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-superintelligence-1-d8b30915/"
+   "share": "s/curated-superintelligence-1-d8b30915/",
+   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+   "urls": [
+    {
+     "name": "MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
+    }
+   ]
   },
   {
    "id": "curated:gemini-gets-limits-on-code-breaking",
@@ -8513,7 +9094,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-gemini-gets-limits-on-code-breaking-29b885f7/"
+   "share": "s/curated-gemini-gets-limits-on-code-breaking-29b885f7/",
+   "url": "https://testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini",
+   "urls": [
+    {
+     "name": "TestingCatalog",
+     "url": "https://testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini"
+    }
+   ]
   },
   {
    "id": "curated:korean-humanoid-robots-head-to-ces-2027",
@@ -8549,7 +9137,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-korean-humanoid-robots-head-to-ces-2027-4b5c7d24/"
+   "share": "s/curated-korean-humanoid-robots-head-to-ces-2027-4b5c7d24/",
+   "url": "https://www.koreaherald.com/article/10980937",
+   "urls": [
+    {
+     "name": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10980937"
+    }
+   ]
   },
   {
    "id": "curated:singapore-says-hackers-used-ai-agents-in-recent-data-breache",
@@ -8585,7 +9180,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-singapore-says-hackers-used-ai-agents-in-recent-data-breache-0515e148/"
+   "share": "s/curated-singapore-says-hackers-used-ai-agents-in-recent-data-breache-0515e148/",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
+   "urls": [
+    {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
+    }
+   ]
   },
   {
    "id": "curated:uni-merge-qwen4-35b-a3b",
@@ -8627,7 +9229,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-uni-merge-qwen4-35b-a3b-56dbf40c/"
+   "share": "s/curated-uni-merge-qwen4-35b-a3b-56dbf40c/",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/b20861ebb5ecebb80a0de91c27eef11001f91f72/README.md",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/b20861ebb5ecebb80a0de91c27eef11001f91f72/README.md"
+    }
+   ]
   },
   {
    "id": "curated:finch-14b-and-finch-27b",
@@ -8669,7 +9278,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-finch-14b-and-finch-27b-46c1a15c/"
+   "share": "s/curated-finch-14b-and-finch-27b-46c1a15c/",
+   "url": "https://huggingface.co/minnesotanlp/Finch-27B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/minnesotanlp/Finch-27B"
+    }
+   ]
   },
   {
    "id": "feed:633cd20443bd",
@@ -9120,7 +9736,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-litchi-world-28ffd61d/"
+   "share": "s/curated-litchi-world-28ffd61d/",
+   "url": "https://www.globenewswire.com/news-release/2026/12/26/3427481/0/en/litchi-world-white-paper-reports-real-world-robot-validation-of-simulation-trained-policies.html",
+   "urls": [
+    {
+     "name": "GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/26/3427481/0/en/litchi-world-white-paper-reports-real-world-robot-validation-of-simulation-trained-policies.html"
+    }
+   ]
   },
   {
    "id": "curated:viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m",
@@ -9157,7 +9780,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m-f0982078/"
+   "share": "s/curated-viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m-f0982078/",
+   "url": "https://huggingface.co/empero-ai/OpenFrontier-4B-Qwen3.5-SFT",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/empero-ai/OpenFrontier-4B-Qwen3.5-SFT"
+    }
+   ]
   },
   {
    "id": "curated:anthropic-researcher-says-opus-5-6-is-too-strict-about-rules",
@@ -9198,7 +9828,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-anthropic-researcher-says-opus-5-6-is-too-strict-about-rules-c616e758/"
+   "share": "s/curated-anthropic-researcher-says-opus-5-6-is-too-strict-about-rules-c616e758/",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "urls": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+    }
+   ]
   },
   {
    "id": "curated:eta-rl-27b",
@@ -9242,7 +9879,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-eta-rl-27b-7d84c71a/"
+   "share": "s/curated-eta-rl-27b-7d84c71a/",
+   "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+    }
+   ]
   },
   {
    "id": "feed:92c6fb9e355c",
@@ -9569,7 +10213,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-harmful-agent-skills-topped-skills-sh-search-3285a95c/"
+   "share": "s/curated-harmful-agent-skills-topped-skills-sh-search-3285a95c/",
+   "url": "https://www.air.security/blog-posts/the-naughty-list",
+   "urls": [
+    {
+     "name": "AIR Security",
+     "url": "https://www.air.security/blog-posts/the-naughty-list"
+    }
+   ]
   },
   {
    "id": "curated:ai-assisted-attacks-reportedly-hit-over-50-chinese-payment-f",
@@ -9605,7 +10256,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-ai-assisted-attacks-reportedly-hit-over-50-chinese-payment-f-4f516708/"
+   "share": "s/curated-ai-assisted-attacks-reportedly-hit-over-50-chinese-payment-f-4f516708/",
+   "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+   "urls": [
+    {
+     "name": "Security Affairs",
+     "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+    }
+   ]
   },
   {
    "id": "curated:amazon-s-ergo-slips-in-an-outside-coding-test",
@@ -9642,7 +10300,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-amazon-s-ergo-slips-in-an-outside-coding-test-840bb679/"
+   "share": "s/curated-amazon-s-ergo-slips-in-an-outside-coding-test-840bb679/",
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "urls": [
+    {
+     "name": "Surge AI",
+     "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks"
+    }
+   ]
   },
   {
    "id": "curated:north-korean-hackers-used-us-chatbots-for-a-year",
@@ -9678,7 +10343,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-north-korean-hackers-used-us-chatbots-for-a-year-5a8ade33/"
+   "share": "s/curated-north-korean-hackers-used-us-chatbots-for-a-year-5a8ade33/",
+   "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    }
+   ]
   },
   {
    "id": "curated:fsd-v15-2-starts-rolling-out",
@@ -9714,7 +10386,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-fsd-v15-2-starts-rolling-out-59f068ab/"
+   "share": "s/curated-fsd-v15-2-starts-rolling-out-59f068ab/",
+   "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+   "urls": [
+    {
+     "name": "Not a Tesla App",
+     "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls"
+    }
+   ]
   },
   {
    "id": "curated:rehearse-4b",
@@ -9757,7 +10436,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-rehearse-4b-7790fdc1/"
+   "share": "s/curated-rehearse-4b-7790fdc1/",
+   "url": "https://huggingface.co/zcheng256/Rehearse-4B-LIBERO",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/zcheng256/Rehearse-4B-LIBERO"
+    }
+   ]
   },
   {
    "id": "feed:a602584d0a15",
@@ -10238,7 +10924,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-terraweld-f4bea4bd/"
+   "share": "s/curated-terraweld-f4bea4bd/",
+   "url": "https://arxiv.org/abs/2612.42213",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.42213"
+    }
+   ]
   },
   {
    "id": "curated:uspace",
@@ -10281,7 +10974,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-uspace-bb8d685a/"
+   "share": "s/curated-uspace-bb8d685a/",
+   "url": "https://arxiv.org/abs/2612.41456",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41456"
+    }
+   ]
   },
   {
    "id": "curated:love-an-elephant-write-larger-numbers",
@@ -10318,7 +11018,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-love-an-elephant-write-larger-numbers-f7f4186c/"
+   "share": "s/curated-love-an-elephant-write-larger-numbers-f7f4186c/",
+   "url": "https://arxiv.org/pdf/2612.40074",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/pdf/2612.40074"
+    }
+   ]
   },
   {
    "id": "curated:obs2act",
@@ -10356,7 +11063,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-obs2act-e7526c77/"
+   "share": "s/curated-obs2act-e7526c77/",
+   "url": "https://arxiv.org/html/2612.40783",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/html/2612.40783"
+    }
+   ]
   },
   {
    "id": "curated:llm-asm-runs-qwen4-35b-a3b-with-no-operating-system",
@@ -10393,7 +11107,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-llm-asm-runs-qwen4-35b-a3b-with-no-operating-system-5eae90e2/"
+   "share": "s/curated-llm-asm-runs-qwen4-35b-a3b-with-no-operating-system-5eae90e2/",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "urls": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ]
   },
   {
    "id": "curated:humanoid-robots-ride-escalators-on-their-own",
@@ -10431,7 +11152,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-28"
    },
-   "share": "s/curated-humanoid-robots-ride-escalators-on-their-own-b2fb94b9/"
+   "share": "s/curated-humanoid-robots-ride-escalators-on-their-own-b2fb94b9/",
+   "url": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory",
+   "urls": [
+    {
+     "name": "Pandaily",
+     "url": "https://pandaily.com/engineai-awkn-humanoid-autonomous-escalator-spatial-memory"
+    }
+   ]
   },
   {
    "id": "curated:llm-jp-4-2-8b-thinking",
@@ -10474,7 +11202,14 @@
     "art_ok": "2026-12-28",
     "my_tries": 1
    },
-   "share": "s/curated-llm-jp-4-2-8b-thinking-ca3a4047/"
+   "share": "s/curated-llm-jp-4-2-8b-thinking-ca3a4047/",
+   "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking"
+    }
+   ]
   },
   {
    "id": "curated:wam-policy",
@@ -10517,7 +11252,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-wam-policy-c4e365dd/"
+   "share": "s/curated-wam-policy-c4e365dd/",
+   "url": "https://huggingface.co/AIGeeksGroup/WAM-Policy",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/AIGeeksGroup/WAM-Policy"
+    }
+   ]
   },
   {
    "id": "curated:japan-drops-steering-wheel-rules-for-driverless-cars",
@@ -10554,7 +11296,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-japan-drops-steering-wheel-rules-for-driverless-cars-7ab2f986/"
+   "share": "s/curated-japan-drops-steering-wheel-rules-for-driverless-cars-7ab2f986/",
+   "url": "https://teslarati.com/japan-driverless-car-rules-tesla-cybercab",
+   "urls": [
+    {
+     "name": "Teslarati",
+     "url": "https://teslarati.com/japan-driverless-car-rules-tesla-cybercab"
+    }
+   ]
   },
   {
    "id": "curated:braintoken",
@@ -10597,7 +11346,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-braintoken-1c15bfac/"
+   "share": "s/curated-braintoken-1c15bfac/",
+   "url": "https://huggingface.co/collections/baai-brain/braintoken-1221",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/collections/baai-brain/braintoken-1221"
+    }
+   ]
   },
   {
    "id": "curated:claude-spots-a-likely-nuclear-test-in-an-apollo-8-photo",
@@ -10635,7 +11391,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-claude-spots-a-likely-nuclear-test-in-an-apollo-8-photo-eb8d9e26/"
+   "share": "s/curated-claude-spots-a-likely-nuclear-test-in-an-apollo-8-photo-eb8d9e26/",
+   "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+    }
+   ]
   },
   {
    "id": "curated:xr-harness",
@@ -10672,7 +11435,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-xr-harness-3e9b5bea/"
+   "share": "s/curated-xr-harness-3e9b5bea/",
+   "url": "https://github.com/X-Square-Robot/xr-harness",
+   "urls": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/X-Square-Robot/xr-harness"
+    }
+   ]
   },
   {
    "id": "curated:sanotts",
@@ -10713,7 +11483,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-sanotts-283c1643/"
+   "share": "s/curated-sanotts-283c1643/",
+   "url": "https://huggingface.co/ampixa/sanoTTS",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/ampixa/sanoTTS"
+    }
+   ]
   },
   {
    "id": "curated:robotdlss-distilled",
@@ -10756,7 +11533,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-robotdlss-distilled-a41e6426/"
+   "share": "s/curated-robotdlss-distilled-a41e6426/",
+   "url": "https://huggingface.co/allenai/RobotDLSS",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/allenai/RobotDLSS"
+    }
+   ]
   },
   {
    "id": "curated:world2code",
@@ -10795,7 +11579,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-world2code-41c03df6/"
+   "share": "s/curated-world2code-41c03df6/",
+   "url": "https://arxiv.org/abs/2612.41084",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41084"
+    }
+   ]
   },
   {
    "id": "curated:compass-1-weights",
@@ -10838,7 +11629,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-compass-1-weights-715e03ed/"
+   "share": "s/curated-compass-1-weights-715e03ed/",
+   "url": "https://github.com/OpenDriveLab/Compass",
+   "urls": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/OpenDriveLab/Compass"
+    }
+   ]
   },
   {
    "id": "curated:ling-3-3-flash",
@@ -10881,7 +11679,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-ling-3-3-flash-d9574cee/"
+   "share": "s/curated-ling-3-3-flash-d9574cee/",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    }
+   ]
   },
   {
    "id": "curated:hwm-0-base-checkpoint",
@@ -10925,7 +11730,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-hwm-0-base-checkpoint-36ee79c9/"
+   "share": "s/curated-hwm-0-base-checkpoint-36ee79c9/",
+   "url": "https://huggingface.co/HorizonRobotics/HWM-0",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/HorizonRobotics/HWM-0"
+    }
+   ]
   },
   {
    "id": "curated:wedex",
@@ -10962,7 +11774,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-wedex-eadb9b66/"
+   "share": "s/curated-wedex-eadb9b66/",
+   "url": "https://arxiv.org/abs/2612.40532",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.40532"
+    }
+   ]
   },
   {
    "id": "curated:world-action-models-beat-vlas-in-a-fair-test",
@@ -11003,7 +11822,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-world-action-models-beat-vlas-in-a-fair-test-f397e279/"
+   "share": "s/curated-world-action-models-beat-vlas-in-a-fair-test-f397e279/",
+   "url": "https://arxiv.org/abs/2612.41454",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41454"
+    }
+   ]
   },
   {
    "id": "curated:pixrenderer",
@@ -11046,7 +11872,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-pixrenderer-488757d9/"
+   "share": "s/curated-pixrenderer-488757d9/",
+   "url": "https://arxiv.org/abs/2612.41443",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41443"
+    }
+   ]
   },
   {
    "id": "curated:japan-plans-857-7-billion-yen-for-a-robot-ai-model",
@@ -11083,7 +11916,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-japan-plans-857-7-billion-yen-for-a-robot-ai-model-3cf6a0c4/"
+   "share": "s/curated-japan-plans-857-7-billion-yen-for-a-robot-ai-model-3cf6a0c4/",
+   "url": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/",
+   "urls": [
+    {
+     "name": "Startup Fortune",
+     "url": "https://startupfortune.com/japan-puts-8577-billion-behind-noetras-ai-model-for-robots-and-factories/"
+    }
+   ]
   },
   {
    "id": "curated:trump-says-he-will-sign-the-chip-export-bill",
@@ -11120,7 +11960,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-trump-says-he-will-sign-the-chip-export-bill-342b6775/"
+   "share": "s/curated-trump-says-he-will-sign-the-chip-export-bill-342b6775/",
+   "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+   "urls": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    }
+   ]
   },
   {
    "id": "feed:6d578a182cf6",
@@ -11370,7 +12217,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-hacker-reportedly-used-claude-code-against-korean-banks-b13304f8/"
+   "share": "s/curated-hacker-reportedly-used-claude-code-against-korean-banks-b13304f8/",
+   "url": "https://aa.com.tr/en/economy/banks-face-surge-in-cyberattacks-powered-by-artificial-intelligence-report/4171462",
+   "urls": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/economy/banks-face-surge-in-cyberattacks-powered-by-artificial-intelligence-report/4171462"
+    }
+   ]
   },
   {
    "id": "curated:ideogram-4-6-layerize",
@@ -11408,7 +12262,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-ideogram-4-6-layerize-31ce5f75/"
+   "share": "s/curated-ideogram-4-6-layerize-31ce5f75/",
+   "url": "https://news.aibase.com/news/33119",
+   "urls": [
+    {
+     "name": "AIbase",
+     "url": "https://news.aibase.com/news/33119"
+    }
+   ]
   },
   {
    "id": "curated:a-person-nudged-openai-s-wedding-agents",
@@ -11442,7 +12303,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-a-person-nudged-openai-s-wedding-agents-eefc824d/"
+   "share": "s/curated-a-person-nudged-openai-s-wedding-agents-eefc824d/",
+   "url": "https://aiweekly.co/alerts/openais-rogue-agents-wedding-story-was-prompted-by-a-human",
+   "urls": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openais-rogue-agents-wedding-story-was-prompted-by-a-human"
+    }
+   ]
   },
   {
    "id": "curated:meta-pays-over-100m-a-year-for-news",
@@ -11478,7 +12346,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-meta-pays-over-100m-a-year-for-news-86e93ab8/"
+   "share": "s/curated-meta-pays-over-100m-a-year-for-news-86e93ab8/",
+   "url": "https://mlq.ai/news/meta-spends-over-100-million-a-year-licensing-news-for-ai-filing-says/",
+   "urls": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/meta-spends-over-100-million-a-year-licensing-news-for-ai-filing-says/"
+    }
+   ]
   },
   {
    "id": "curated:open-source-ai-groups-fight-a-us-bill-on-id-checks-for-model",
@@ -11514,7 +12389,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-open-source-ai-groups-fight-a-us-bill-on-id-checks-for-model-7ae45955/"
+   "share": "s/curated-open-source-ai-groups-fight-a-us-bill-on-id-checks-for-model-7ae45955/",
+   "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face"
+    }
+   ]
   },
   {
    "id": "curated:china-plans-faster-rules-for-ai-training-data",
@@ -11550,7 +12432,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-china-plans-faster-rules-for-ai-training-data-1578f256/"
+   "share": "s/curated-china-plans-faster-rules-for-ai-training-data-1578f256/",
+   "url": "https://casrai.org/news/china-ai-training-data-rules-2027-national-data-administration-2026",
+   "urls": [
+    {
+     "name": "CASRAI",
+     "url": "https://casrai.org/news/china-ai-training-data-rules-2027-national-data-administration-2026"
+    }
+   ]
   },
   {
    "id": "curated:three-robots-built-on-the-kairos-3-2-world-model",
@@ -11590,7 +12479,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-three-robots-built-on-the-kairos-3-2-world-model-cd5f7886/"
+   "share": "s/curated-three-robots-built-on-the-kairos-3-2-world-model-cd5f7886/",
+   "url": "https://emergent.sh/news/ace-robotics-launches-three-dual-brain-robots",
+   "urls": [
+    {
+     "name": "Emergent",
+     "url": "https://emergent.sh/news/ace-robotics-launches-three-dual-brain-robots"
+    }
+   ]
   },
   {
    "id": "curated:ability-hand-comes-to-japan",
@@ -11626,7 +12522,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-ability-hand-comes-to-japan-63695d58/"
+   "share": "s/curated-ability-hand-comes-to-japan-63695d58/",
+   "url": "https://prtimes.com/main/html/rd/p/000005640.000000136.html",
+   "urls": [
+    {
+     "name": "PR TIMES (GMO press release)",
+     "url": "https://prtimes.com/main/html/rd/p/000005640.000000136.html"
+    }
+   ]
   },
   {
    "id": "curated:deepseek-search-api-adds-image-search",
@@ -11660,7 +12563,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-deepseek-search-api-adds-image-search-e68f8f1d/"
+   "share": "s/curated-deepseek-search-api-adds-image-search-e68f8f1d/",
+   "url": "https://ithome.com/1/047/740.htm",
+   "urls": [
+    {
+     "name": "ITHome",
+     "url": "https://ithome.com/1/047/740.htm"
+    }
+   ]
   },
   {
    "id": "curated:researcher-says-claude-opus-cut-protein-data-without-saying-",
@@ -11739,7 +12649,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-grok-3-6t-training-run-and-grok-4-8-beta-plan-69f2b113/"
+   "share": "s/curated-grok-3-6t-training-run-and-grok-4-8-beta-plan-69f2b113/",
+   "url": "https://teslanorth.com/2026/12/25/musk-spacex-grok-3-6t-training-20-days/",
+   "urls": [
+    {
+     "name": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/25/musk-spacex-grok-3-6t-training-20-days/"
+    }
+   ]
   },
   {
    "id": "curated:sherryomni-1-0",
@@ -11781,7 +12698,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-sherryomni-1-0-bf860f76/"
+   "share": "s/curated-sherryomni-1-0-bf860f76/",
+   "url": "https://huggingface.co/valendra/sherryomni-1.0",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/valendra/sherryomni-1.0"
+    }
+   ]
   },
   {
    "id": "curated:japan-approves-a-160-trillion-yen-growth-plan",
@@ -11817,7 +12741,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-japan-approves-a-160-trillion-yen-growth-plan-da31e0fd/"
+   "share": "s/curated-japan-approves-a-160-trillion-yen-growth-plan-da31e0fd/",
+   "url": "https://unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan",
+   "urls": [
+    {
+     "name": "Unite.AI",
+     "url": "https://unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan"
+    }
+   ]
   },
   {
    "id": "curated:suspected-ai-hack-hits-korea-s-customs-site",
@@ -11851,7 +12782,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-suspected-ai-hack-hits-korea-s-customs-site-9e8ba7c3/"
+   "share": "s/curated-suspected-ai-hack-hits-korea-s-customs-site-9e8ba7c3/",
+   "url": "https://www.ctvnews.ca/sci-tech/article/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+   "urls": [
+    {
+     "name": "CTV News (Reuters)",
+     "url": "https://www.ctvnews.ca/sci-tech/article/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/"
+    }
+   ]
   },
   {
    "id": "curated:amazon-may-let-in-openai-and-meta-shopping-agents",
@@ -11885,7 +12823,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-amazon-may-let-in-openai-and-meta-shopping-agents-ed4f1fba/"
+   "share": "s/curated-amazon-may-let-in-openai-and-meta-shopping-agents-ed4f1fba/",
+   "url": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms",
+   "urls": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms"
+    }
+   ]
   },
   {
    "id": "curated:xiaoda-work-assistant",
@@ -11919,7 +12864,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-xiaoda-work-assistant-f37020b8/"
+   "share": "s/curated-xiaoda-work-assistant-f37020b8/",
+   "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+   "urls": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+    }
+   ]
   },
   {
    "id": "curated:happyshrimp-2-0",
@@ -11959,7 +12911,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-happyshrimp-2-0-1ab99440/"
+   "share": "s/curated-happyshrimp-2-0-1ab99440/",
+   "url": "https://tech.ifeng.com/c/8z9L1eQ4dbp",
+   "urls": [
+    {
+     "name": "Ifeng Tech",
+     "url": "https://tech.ifeng.com/c/8z9L1eQ4dbp"
+    }
+   ]
   },
   {
    "id": "curated:openhumaniom-base",
@@ -12002,7 +12961,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-openhumaniom-base-81b808a5/"
+   "share": "s/curated-openhumaniom-base-81b808a5/",
+   "url": "https://huggingface.co/jasonzhango/OpenHumaniom-base",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/jasonzhango/OpenHumaniom-base"
+    }
+   ]
   },
   {
    "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
@@ -12038,7 +13004,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-softbank-reportedly-pauses-its-ai-data-center-listing-c357fdd4/"
+   "share": "s/curated-softbank-reportedly-pauses-its-ai-data-center-listing-c357fdd4/",
+   "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    }
+   ]
   },
   {
    "id": "feed:23b3088b2063",
@@ -12434,7 +13407,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-contrastflow-d91520c3/"
+   "share": "s/curated-contrastflow-d91520c3/",
+   "url": "https://arxiv.org/abs/2612.27445",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.27445"
+    }
+   ]
   },
   {
    "id": "curated:mobius-1",
@@ -12477,7 +13457,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-mobius-1-c8cb8c16/"
+   "share": "s/curated-mobius-1-c8cb8c16/",
+   "url": "https://huggingface.co/vllm-sr/mobius-1",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/vllm-sr/mobius-1"
+    }
+   ]
   },
   {
    "id": "curated:roll-jepa",
@@ -12519,7 +13506,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-roll-jepa-985288cb/"
+   "share": "s/curated-roll-jepa-985288cb/",
+   "url": "https://www.alphaxiv.org/abs/2612.37438",
+   "urls": [
+    {
+     "name": "alphaXiv",
+     "url": "https://www.alphaxiv.org/abs/2612.37438"
+    }
+   ]
   },
   {
    "id": "curated:phai-e1",
@@ -12562,7 +13556,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-phai-e1-bc5d7214/"
+   "share": "s/curated-phai-e1-bc5d7214/",
+   "url": "https://huggingface.co/PhaiModelLab/Phai-E1",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/PhaiModelLab/Phai-E1"
+    }
+   ]
   },
   {
    "id": "curated:rh-h3-infinite",
@@ -12605,7 +13606,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-rh-h3-infinite-4eaf6b32/"
+   "share": "s/curated-rh-h3-infinite-4eaf6b32/",
+   "url": "https://huggingface.co/RunningHub-Official/RH-H3-Infinite-Weights",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/RunningHub-Official/RH-H3-Infinite-Weights"
+    }
+   ]
   },
   {
    "id": "curated:chotu-tts-v0-3",
@@ -12646,7 +13654,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-chotu-tts-v0-3-3b949a95/"
+   "share": "s/curated-chotu-tts-v0-3-3b949a95/",
+   "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3"
+    }
+   ]
   },
   {
    "id": "curated:human-venus",
@@ -12689,7 +13704,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-human-venus-9f544d02/"
+   "share": "s/curated-human-venus-9f544d02/",
+   "url": "https://huggingface.co/AntResearch/Human-Venus",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/AntResearch/Human-Venus"
+    }
+   ]
   },
   {
    "id": "curated:mora-world",
@@ -12730,7 +13752,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-mora-world-973c0b25/"
+   "share": "s/curated-mora-world-973c0b25/",
+   "url": "https://arxiv.org/abs/2612.40964",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.40964"
+    }
+   ]
   },
   {
    "id": "curated:spatial-coding-first-exam",
@@ -12767,7 +13796,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-spatial-coding-first-exam-68ed6b49/"
+   "share": "s/curated-spatial-coding-first-exam-68ed6b49/",
+   "url": "https://huggingface.co/papers/2612.39846",
+   "urls": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.39846"
+    }
+   ]
   },
   {
    "id": "curated:llava-onevision-2-5",
@@ -12810,7 +13846,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-llava-onevision-2-5-860da799/"
+   "share": "s/curated-llava-onevision-2-5-860da799/",
+   "url": "https://arxiv.org/abs/2612.38897",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.38897"
+    }
+   ]
   },
   {
    "id": "curated:worldverse",
@@ -12854,7 +13897,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-worldverse-4d8cc58c/"
+   "share": "s/curated-worldverse-4d8cc58c/",
+   "url": "https://arxiv.org/abs/2612.39578",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.39578"
+    }
+   ]
   },
   {
    "id": "curated:uni-merge-qwen3-5",
@@ -12897,7 +13947,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-uni-merge-qwen3-5-18049b9f/"
+   "share": "s/curated-uni-merge-qwen3-5-18049b9f/",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1"
+    }
+   ]
   },
   {
    "id": "curated:neutrino-2",
@@ -12940,7 +13997,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-25"
    },
-   "share": "s/curated-neutrino-2-4b5e3f3c/"
+   "share": "s/curated-neutrino-2-4b5e3f3c/",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    }
+   ]
   },
   {
    "id": "curated:wall-wm-2-0-vga-35b",
@@ -13025,7 +14089,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-jevbot-5be16467/"
+   "share": "s/curated-jevbot-5be16467/",
+   "url": "https://huggingface.co/papers/2612.38446",
+   "urls": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://huggingface.co/papers/2612.38446"
+    }
+   ]
   },
   {
    "id": "curated:hy4-1-flash",
@@ -13068,7 +14139,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-hy4-1-flash-bd62bc3f/"
+   "share": "s/curated-hy4-1-flash-bd62bc3f/",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    }
+   ]
   },
   {
    "id": "curated:imagining",
@@ -13108,7 +14186,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-imagining-9270c484/"
+   "share": "s/curated-imagining-9270c484/",
+   "url": "https://arxiv.org/abs/2612.38500",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.38500"
+    }
+   ]
   },
   {
    "id": "feed:59aa7564c363",
@@ -14189,7 +15274,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-29"
    },
-   "share": "s/curated-tesla-patent-filings-for-a-self-driving-backup-computer-83f5ccf8/"
+   "share": "s/curated-tesla-patent-filings-for-a-self-driving-backup-computer-83f5ccf8/",
+   "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+   "urls": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/"
+    }
+   ]
   },
   {
    "id": "curated:deepnav",
@@ -14225,7 +15317,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-deepnav-ccce0964/"
+   "share": "s/curated-deepnav-ccce0964/",
+   "url": "https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-launches-deepnav-for-map-free-robot-navigation-1565451",
+   "urls": [
+    {
+     "name": "ACCESS Newswire",
+     "url": "https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-launches-deepnav-for-map-free-robot-navigation-1565451"
+    }
+   ]
   },
   {
    "id": "curated:trellis-2-turbo",
@@ -14264,7 +15363,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-trellis-2-turbo-735f419c/"
+   "share": "s/curated-trellis-2-turbo-735f419c/",
+   "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo"
+    }
+   ]
   },
   {
    "id": "curated:ai-labs-plan-a-shared-system-for-reporting-serious-ai-incide",
@@ -14300,7 +15406,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-ai-labs-plan-a-shared-system-for-reporting-serious-ai-incide-e222aa2a/"
+   "share": "s/curated-ai-labs-plan-a-shared-system-for-reporting-serious-ai-incide-e222aa2a/",
+   "url": "https://au.investing.com/news/stock-market-news/ai-rivals-tap-frontier-model-forum-for-incidentreporting-framework--report-4853633",
+   "urls": [
+    {
+     "name": "Investing.com",
+     "url": "https://au.investing.com/news/stock-market-news/ai-rivals-tap-frontier-model-forum-for-incidentreporting-framework--report-4853633"
+    }
+   ]
   },
   {
    "id": "curated:new-york-extends-its-data-center-pause",
@@ -14336,7 +15449,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-new-york-extends-its-data-center-pause-46d85304/"
+   "share": "s/curated-new-york-extends-its-data-center-pause-46d85304/",
+   "url": "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+   "urls": [
+    {
+     "name": "WAMC",
+     "url": "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+    }
+   ]
   },
   {
    "id": "curated:kimi-s-maker-reportedly-starts-a-robot-team",
@@ -14372,7 +15492,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-kimi-s-maker-reportedly-starts-a-robot-team-31738288/"
+   "share": "s/curated-kimi-s-maker-reportedly-starts-a-robot-team-31738288/",
+   "url": "https://www.techflowpost.com/en-US/newsletter/151107/kimi-forms-embodied-ai-team-latepost",
+   "urls": [
+    {
+     "name": "TechFlow",
+     "url": "https://www.techflowpost.com/en-US/newsletter/151107/kimi-forms-embodied-ai-team-latepost"
+    }
+   ]
   },
   {
    "id": "curated:agensh-1-5",
@@ -14408,7 +15535,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-agensh-1-5-86d18ec9/"
+   "share": "s/curated-agensh-1-5-86d18ec9/",
+   "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+   "urls": [
+    {
+     "name": "MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
+    }
+   ]
   },
   {
    "id": "curated:chatbots-drop-safe-medical-advice-under-pressure",
@@ -14444,7 +15578,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-chatbots-drop-safe-medical-advice-under-pressure-2229db1b/"
+   "share": "s/curated-chatbots-drop-safe-medical-advice-under-pressure-2229db1b/",
+   "url": "https://www.eurekalert.org/news-releases/1156917",
+   "urls": [
+    {
+     "name": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1156917"
+    }
+   ]
   },
   {
    "id": "curated:few-of-china-s-humanoid-robots-do-factory-work",
@@ -14478,7 +15619,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-few-of-china-s-humanoid-robots-do-factory-work-5b11ae54/"
+   "share": "s/curated-few-of-china-s-humanoid-robots-do-factory-work-5b11ae54/",
+   "url": "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/",
+   "urls": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory/"
+    }
+   ]
   },
   {
    "id": "curated:ai-made-attacks-hit-papercut-print-servers",
@@ -14514,7 +15662,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-ai-made-attacks-hit-papercut-print-servers-4cd01a13/"
+   "share": "s/curated-ai-made-attacks-hit-papercut-print-servers-4cd01a13/",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "urls": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ]
   },
   {
    "id": "curated:ai-agents-used-in-attacks-on-51-us-government-groups",
@@ -14550,7 +15705,14 @@
     "art_ok": "2026-12-26",
     "my_tries": 1
    },
-   "share": "s/curated-ai-agents-used-in-attacks-on-51-us-government-groups-2ad1f5af/"
+   "share": "s/curated-ai-agents-used-in-attacks-on-51-us-government-groups-2ad1f5af/",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "urls": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+    }
+   ]
   },
   {
    "id": "curated:tencent-closes-its-youtu-vision-lab",
@@ -14586,7 +15748,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-tencent-closes-its-youtu-vision-lab-d678d777/"
+   "share": "s/curated-tencent-closes-its-youtu-vision-lab-d678d777/",
+   "url": "https://ctol.digital/news/bytedance-seed-tencent-ai-labs-restructuring-frontier-model-race/",
+   "urls": [
+    {
+     "name": "CTOL Digital",
+     "url": "https://ctol.digital/news/bytedance-seed-tencent-ai-labs-restructuring-frontier-model-race/"
+    }
+   ]
   },
   {
    "id": "curated:ling-harness",
@@ -14622,7 +15791,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-ling-harness-3d632400/"
+   "share": "s/curated-ling-harness-3d632400/",
+   "url": "https://github.com/inclusionAI/Ling-Harness",
+   "urls": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/inclusionAI/Ling-Harness"
+    }
+   ]
   },
   {
    "id": "curated:lightmanip-0",
@@ -14662,7 +15838,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-lightmanip-0-5d0ac1b1/"
+   "share": "s/curated-lightmanip-0-5d0ac1b1/",
+   "url": "https://en.prnasia.com/story/archive/5126481_CN26481_0",
+   "urls": [
+    {
+     "name": "PR Newswire Asia",
+     "url": "https://en.prnasia.com/story/archive/5126481_CN26481_0"
+    }
+   ]
   },
   {
    "id": "curated:former-bytedance-seed-head-is-reportedly-leaving",
@@ -14696,7 +15879,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-25"
    },
-   "share": "s/curated-former-bytedance-seed-head-is-reportedly-leaving-75c9cfc4/"
+   "share": "s/curated-former-bytedance-seed-head-is-reportedly-leaving-75c9cfc4/",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/",
+   "urls": [
+    {
+     "name": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division/"
+    }
+   ]
   },
   {
    "id": "curated:singapore-to-charge-megaspeed",
@@ -14732,7 +15922,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-25"
    },
-   "share": "s/curated-singapore-to-charge-megaspeed-deaa5cbc/"
+   "share": "s/curated-singapore-to-charge-megaspeed-deaa5cbc/",
+   "url": "https://finance.yahoo.com/news/megaspeed-international-charged-singapore-court-051034203.html",
+   "urls": [
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/news/megaspeed-international-charged-singapore-court-051034203.html"
+    }
+   ]
   },
   {
    "id": "curated:dutch-court-bans-sales-of-meta-smart-glasses",
@@ -14768,7 +15965,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-25"
    },
-   "share": "s/curated-dutch-court-bans-sales-of-meta-smart-glasses-e632494c/"
+   "share": "s/curated-dutch-court-bans-sales-of-meta-smart-glasses-e632494c/",
+   "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+    }
+   ]
   },
   {
    "id": "curated:navinone-8b",
@@ -14811,7 +16015,14 @@
     "art_ok": "2026-12-25",
     "my_tries": 1
    },
-   "share": "s/curated-navinone-8b-e3b86054/"
+   "share": "s/curated-navinone-8b-e3b86054/",
+   "url": "https://huggingface.co/sensenova/NavInOne-8B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/sensenova/NavInOne-8B"
+    }
+   ]
   },
   {
    "id": "curated:caspian-ocr-mini",
@@ -14853,7 +16064,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-caspian-ocr-mini-a5a509bd/"
+   "share": "s/curated-caspian-ocr-mini-a5a509bd/",
+   "url": "https://arxiv.org/abs/2612.43150",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.43150"
+    }
+   ]
   },
   {
    "id": "curated:first-cybercab-goes-to-a-private-owner",
@@ -14889,7 +16107,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-first-cybercab-goes-to-a-private-owner-5ca6e776/"
+   "share": "s/curated-first-cybercab-goes-to-a-private-owner-5ca6e776/",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "urls": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    }
+   ]
   },
   {
    "id": "curated:us-and-china-extend-trade-truce",
@@ -14923,7 +16148,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-us-and-china-extend-trade-truce-7f818101/"
+   "share": "s/curated-us-and-china-extend-trade-truce-7f818101/",
+   "url": "https://qz.com/us-china-extend-trade-truce-trump-ai-chip-bill-122326",
+   "urls": [
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/us-china-extend-trade-truce-trump-ai-chip-bill-122326"
+    }
+   ]
   },
   {
    "id": "curated:sk-hynix-puts-10b-into-an-ai-and-chip-fund",
@@ -14959,7 +16191,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-sk-hynix-puts-10b-into-an-ai-and-chip-fund-cf17ade0/"
+   "share": "s/curated-sk-hynix-puts-10b-into-an-ai-and-chip-fund-cf17ade0/",
+   "url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund",
+   "urls": [
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund"
+    }
+   ]
   },
   {
    "id": "curated:waymo-passes-7-000-robotaxis",
@@ -14995,7 +16234,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-waymo-passes-7-000-robotaxis-8c797aeb/"
+   "share": "s/curated-waymo-passes-7-000-robotaxis-8c797aeb/",
+   "url": "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review"
+    }
+   ]
   },
   {
    "id": "curated:altman-proposes-a-federal-ai-agency",
@@ -15031,7 +16277,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-altman-proposes-a-federal-ai-agency-6cb51acd/"
+   "share": "s/curated-altman-proposes-a-federal-ai-agency-6cb51acd/",
+   "url": "https://unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits",
+   "urls": [
+    {
+     "name": "Unite.AI",
+     "url": "https://unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits"
+    }
+   ]
   },
   {
    "id": "curated:trump-doesn-t-rule-out-a-chip-bill-veto",
@@ -15065,7 +16318,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-trump-doesn-t-rule-out-a-chip-bill-veto-476872dc/"
+   "share": "s/curated-trump-doesn-t-rule-out-a-chip-bill-veto-476872dc/",
+   "url": "https://newsweek.com/trump-may-veto-another-gop-priority-as-china-key-us-allies-apply-pressure-12862280",
+   "urls": [
+    {
+     "name": "Newsweek",
+     "url": "https://newsweek.com/trump-may-veto-another-gop-priority-as-china-key-us-allies-apply-pressure-12862280"
+    }
+   ]
   },
   {
    "id": "feed:ec3aab4dd015",
@@ -16522,7 +17782,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-hidden-backdoor-added-to-qwen4-35b-a3b-in-a-day-575cd45b/"
+   "share": "s/curated-hidden-backdoor-added-to-qwen4-35b-a3b-in-a-day-575cd45b/",
+   "url": "https://quesma.com/blog/backdooring-open-weight-models/",
+   "urls": [
+    {
+     "name": "Quesma",
+     "url": "https://quesma.com/blog/backdooring-open-weight-models/"
+    }
+   ]
   },
   {
    "id": "curated:longtail-tts",
@@ -16563,7 +17830,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-longtail-tts-796b9231/"
+   "share": "s/curated-longtail-tts-796b9231/",
+   "url": "https://huggingface.co/SakanaAI/longtail-tts",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/SakanaAI/longtail-tts"
+    }
+   ]
   },
   {
    "id": "curated:a-rule-breaking-checkpoint-for-safety-research",
@@ -16603,7 +17877,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-26"
    },
-   "share": "s/curated-a-rule-breaking-checkpoint-for-safety-research-49b427e5/"
+   "share": "s/curated-a-rule-breaking-checkpoint-for-safety-research-49b427e5/",
+   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+   "urls": [
+    {
+     "name": "Thinking Machines Lab",
+     "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    }
+   ]
   },
   {
    "id": "curated:ai-agents-attacked-25-bank-targets-for-about-30",
@@ -16640,7 +17921,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-25"
    },
-   "share": "s/curated-ai-agents-attacked-25-bank-targets-for-about-30-01b8be14/"
+   "share": "s/curated-ai-agents-attacked-25-bank-targets-for-about-30-01b8be14/",
+   "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+   "urls": [
+    {
+     "name": "Microsoft Security Blog",
+     "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal"
+    }
+   ]
   },
   {
    "id": "curated:sage-ncp-preview-9b",
@@ -16683,7 +17971,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-25"
    },
-   "share": "s/curated-sage-ncp-preview-9b-f20a2fd4/"
+   "share": "s/curated-sage-ncp-preview-9b-f20a2fd4/",
+   "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct"
+    }
+   ]
   },
   {
    "id": "curated:sensenova-decision-4b",
@@ -16726,7 +18021,14 @@
     "art_ok": "2026-12-25",
     "my_tries": 1
    },
-   "share": "s/curated-sensenova-decision-4b-dfaf3a5d/"
+   "share": "s/curated-sensenova-decision-4b-dfaf3a5d/",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
+    }
+   ]
   },
   {
    "id": "curated:minicpm-o-5-5",
@@ -16768,7 +18070,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-minicpm-o-5-5-c1a99dcc/"
+   "share": "s/curated-minicpm-o-5-5-c1a99dcc/",
+   "url": "https://ithome.com/1/046/442.htm",
+   "urls": [
+    {
+     "name": "IT Home",
+     "url": "https://ithome.com/1/046/442.htm"
+    }
+   ]
   },
   {
    "id": "curated:loyal-puli-30b",
@@ -16811,7 +18120,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-loyal-puli-30b-56211ddf/"
+   "share": "s/curated-loyal-puli-30b-56211ddf/",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B"
+    }
+   ]
   },
   {
    "id": "curated:everworld-omni-1-0",
@@ -16854,7 +18170,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-everworld-omni-1-0-33364438/"
+   "share": "s/curated-everworld-omni-1-0-33364438/",
+   "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0"
+    }
+   ]
   },
   {
    "id": "curated:agent-venus",
@@ -16897,7 +18220,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-agent-venus-535da28e/"
+   "share": "s/curated-agent-venus-535da28e/",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
+    }
+   ]
   },
   {
    "id": "curated:nemotron-labs-dory2-0-4b",
@@ -16938,7 +18268,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-nemotron-labs-dory2-0-4b-1fd49989/"
+   "share": "s/curated-nemotron-labs-dory2-0-4b-1fd49989/",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+    }
+   ]
   },
   {
    "id": "curated:zonos3-small",
@@ -16978,7 +18315,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-zonos3-small-a9b58c25/"
+   "share": "s/curated-zonos3-small-a9b58c25/",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/Zyphra/ZONOS3-Small"
+    }
+   ]
   },
   {
    "id": "curated:aurorua-27b",
@@ -17020,7 +18364,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-aurorua-27b-ce5b30a6/"
+   "share": "s/curated-aurorua-27b-ce5b30a6/",
+   "url": "https://arxiv.org/abs/2612.31345",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.31345"
+    }
+   ]
   },
   {
    "id": "curated:inferrax",
@@ -17057,7 +18408,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-inferrax-d268ed1a/"
+   "share": "s/curated-inferrax-d268ed1a/",
+   "url": "https://dev.to/devtoaaron/inferrax-vs-mlx-vs-llamacpp-moe-models-on-apple-silicon-177p",
+   "urls": [
+    {
+     "name": "DEV Community",
+     "url": "https://dev.to/devtoaaron/inferrax-vs-mlx-vs-llamacpp-moe-models-on-apple-silicon-177p"
+    }
+   ]
   },
   {
    "id": "curated:glm-5-4-open-weights",
@@ -17099,7 +18457,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-glm-5-4-open-weights-6aeeb599/"
+   "share": "s/curated-glm-5-4-open-weights-6aeeb599/",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/zai-org/GLM-5.4"
+    }
+   ]
   },
   {
    "id": "curated:flashcua",
@@ -17136,7 +18501,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-flashcua-d8bb69dc/"
+   "share": "s/curated-flashcua-d8bb69dc/",
+   "url": "https://cmu-l3.github.io/blog/2026/flashcua/",
+   "urls": [
+    {
+     "name": "CMU L3 Lab",
+     "url": "https://cmu-l3.github.io/blog/2026/flashcua/"
+    }
+   ]
   },
   {
    "id": "curated:egouniverse",
@@ -17178,7 +18550,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-egouniverse-4a3cfbed/"
+   "share": "s/curated-egouniverse-4a3cfbed/",
+   "url": "https://arxiv.org/abs/2612.37754",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.37754"
+    }
+   ]
   },
   {
    "id": "curated:simon-humanoid-agent",
@@ -17215,7 +18594,14 @@
     "art_ok": "2026-12-24",
     "my_tries": 1
    },
-   "share": "s/curated-simon-humanoid-agent-1914f787/"
+   "share": "s/curated-simon-humanoid-agent-1914f787/",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "urls": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.35514"
+    }
+   ]
   },
   {
    "id": "curated:the-loop",
@@ -17250,7 +18636,14 @@
     "types_checked": true,
     "my_tries": 1
    },
-   "share": "s/curated-the-loop-7dc353c5/"
+   "share": "s/curated-the-loop-7dc353c5/",
+   "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+   "urls": [
+    {
+     "name": "Figure",
+     "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+    }
+   ]
   },
   {
    "id": "feed:afb5de3acfc7",
@@ -18377,7 +19770,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-ai-put-about-128-000-fake-citations-into-2025-papers-389e0e78/"
+   "share": "s/curated-ai-put-about-128-000-fake-citations-into-2025-papers-389e0e78/",
+   "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study"
+    }
+   ]
   },
   {
    "id": "curated:refineicl-2",
@@ -18413,7 +19813,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-refineicl-2-c4898147/"
+   "share": "s/curated-refineicl-2-c4898147/",
+   "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+   "urls": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2"
+    }
+   ]
   },
   {
    "id": "curated:openai-says-its-progress-sped-up-in-2026",
@@ -18449,7 +19856,14 @@
     "art_ok": "2026-12-27",
     "my_tries": 1
    },
-   "share": "s/curated-openai-says-its-progress-sped-up-in-2026-af70c69f/"
+   "share": "s/curated-openai-says-its-progress-sped-up-in-2026-af70c69f/",
+   "url": "https://cryptobriefing.com/openai-seven-unpublished-internal-models/",
+   "urls": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-seven-unpublished-internal-models/"
+    }
+   ]
   },
   {
    "id": "curated:spacex-is-reportedly-nvidia-s-biggest-customer",
@@ -18485,7 +19899,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-spacex-is-reportedly-nvidia-s-biggest-customer-1e25c382/"
+   "share": "s/curated-spacex-is-reportedly-nvidia-s-biggest-customer-1e25c382/",
+   "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt",
+   "urls": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+    }
+   ]
   },
   {
    "id": "curated:ai-agents-work-out-molecule-shapes-from-lab-data",
@@ -18521,7 +19942,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-ai-agents-work-out-molecule-shapes-from-lab-data-1bd0209f/"
+   "share": "s/curated-ai-agents-work-out-molecule-shapes-from-lab-data-1bd0209f/",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "urls": [
+    {
+     "name": "Google Research",
+     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+    }
+   ]
   },
   {
    "id": "curated:tensoraxiom",
@@ -18561,7 +19989,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-tensoraxiom-8e139df0/"
+   "share": "s/curated-tensoraxiom-8e139df0/",
+   "url": "https://pandaily.com/tensorworld-tensoraxiom-physics-foundation-model-industrial-simulation",
+   "urls": [
+    {
+     "name": "Pandaily",
+     "url": "https://pandaily.com/tensorworld-tensoraxiom-physics-foundation-model-industrial-simulation"
+    }
+   ]
   },
   {
    "id": "curated:cohere-and-aleph-alpha-are-now-one-company",
@@ -18597,7 +20032,14 @@
     "my_tries": 1,
     "art_ok": "2026-12-27"
    },
-   "share": "s/curated-cohere-and-aleph-alpha-are-now-one-company-38b807a0/"
+   "share": "s/curated-cohere-and-aleph-alpha-are-now-one-company-38b807a0/",
+   "url": "https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/",
+   "urls": [
+    {
+     "name": "TestingCatalog",
+     "url": "https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/"
+    }
+   ]
   }
  ]
 }

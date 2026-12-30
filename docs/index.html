@@ -292,6 +292,12 @@ main{padding:28px 0 64px;min-height:70vh}
 .facts dl{margin:0;display:grid;gap:10px}
 .facts dt{font-size:12px;color:var(--mute);font-weight:600}
 .facts dd{margin:0;font-weight:700;font-size:14.5px;overflow-wrap:anywhere}
+.facts dd a.srcl{color:var(--brand);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.srcrow{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 22px}
+.srcbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 14.5px var(--sans);max-width:100%}
+.srcbtn .sn{opacity:.72;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srcbtn .sn::before{content:"· "}
+.srcbtn:hover{filter:brightness(1.12)}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:12px;background:linear-gradient(90deg,var(--g1),var(--g2));color:#fff;font:700 15px var(--sans);margin-top:18px;box-shadow:0 8px 20px -8px var(--g2)}
 .btn:hover{filter:brightness(1.08)}
 @media(max-width:960px){.art{grid-template-columns:1fr;gap:24px}.facts{position:static}.hero-art{aspect-ratio:16/7}}
@@ -785,6 +791,9 @@ const CTXS=[[8192,"8K"],[32768,"32K"],[131072,"128K"]],RAMS=[16,32,64,128];
 const GIB=1024**3;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\/[^\s"'<>]+$/.test(u||"")?u:"";
+const SITE_NAMES={"huggingface.co":"Hugging Face","arxiv.org":"arXiv","github.com":"GitHub","openai.com":"OpenAI","anthropic.com":"Anthropic","x.com":"X","youtube.com":"YouTube","blog.google":"Google","deepmind.google":"Google DeepMind","nvidia.com":"NVIDIA","developer.nvidia.com":"NVIDIA","techcrunch.com":"TechCrunch","theverge.com":"The Verge","reuters.com":"Reuters","bloomberg.com":"Bloomberg"};
+const siteName=u=>{let h="";try{h=new URL(u).hostname.replace(/^www\./,"")}catch(e){return ""}return SITE_NAMES[h]||SITE_NAMES[h.split(".").slice(-2).join(".")]||h};
+const srcLinks=i=>{const many=(i.urls||[]).filter(x=>x&&safeUrl(x.url)).map(x=>({name:x.name||siteName(x.url),url:x.url}));if(many.length>1)return many;const u=safeUrl(i.url)||(many[0]&&many[0].url);return u?[{name:many[0]&&many[0].url===u?many[0].name:siteName(u),url:u}]:[]};
 const $=id=>document.getElementById(id);
 const pd=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
@@ -1342,6 +1351,11 @@ ${groups.map(([label,fn])=>{const ts=tiers().filter(fn);if(!ts.length)return "";
   return `<div class="tcard v-${j.v}${mine&&mine.tier===t.tier?" mine":""}"><span class="v">${UH(VLABEL[j.v])}</span><b>${esc(t.kind==="apple"?t.vram_gb+" GB Mac":t.tier)}</b><p>${j.best?`<strong>${PREC[j.best]}</strong>`:j.v==="tight"?"<strong>4-bit + RAM</strong>":UH("Needs more memory")}${mc?" · "+UH("up to {ctx} context",{ctx:fmtCtx(mc)}):""}</p><p>${EH(names)}</p></div>`}).join("")}</div></div>`}).join("")}
 ${f.notes&&f.notes.length?`<ul class="notes">${f.notes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</section>`;
 }
+function srcHtml(i){const L=srcLinks(i);if(!L.length)return "";
+  if(L.length>1)return L.map(x=>`<a class="srcl" href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.name)} ↗</a>`).join(", ");
+  return `<a class="srcl" href="${esc(L[0].url)}" rel="noopener" target="_blank">${esc(i.src||L[0].name)} ↗</a>`}
+function srcRow(i){const L=srcLinks(i);if(!L.length)return "";
+  return `<div class="srcrow">${L.map(x=>`<a class="srcbtn" href="${esc(x.url)}" rel="noopener" target="_blank">${UH("Read the source")}<span class="sn">${esc(x.name)}</span><span aria-hidden="true">↗</span></a>`).join("")}</div>`}
 function article(id){
   const i=D.items.find(x=>x.id===id);
   if(!i)return `<p class="empty">This story is no longer on the radar. <a href="${esc(savedCopy(id))}" style="color:var(--brand);font-weight:700">Read the saved copy</a> or go <a href="#/" style="color:var(--brand);font-weight:700">back to the front page</a>.</p>`;
@@ -1349,7 +1363,7 @@ function article(id){
   const body=bodyParas(i);
   const specs=[["From",o],["Published",longDate(i.date)],["Size",i.size],["License",i.license],
     f?["Parameters",`${f.params_b}B total${f.active_b<f.params_b*.9?`, ${f.active_b}B active`:""}`]:null,
-    f&&f.native_gb?["Download",`about ${f.native_gb} GB`]:null,f&&f.max_context?["Max context",`${fmtCtx(f.max_context)} tokens`]:null,["Source",i.src]].filter(x=>x&&x[1]);
+    f&&f.native_gb?["Download",`about ${f.native_gb} GB`]:null,f&&f.max_context?["Max context",`${fmtCtx(f.max_context)} tokens`]:null,["Source",i.src||(srcLinks(i)[0]||{}).name,srcHtml(i)]].filter(x=>x&&x[1]);
   const related=D.items.filter(x=>x!==i&&x.area===i.area).sort(byDate).slice(0,3);
   const r=runsInfo(i),sec=SECTION_AREAS.models.includes(i.area)?"models":HEX[i.area]?i.area:"all";
   return `<div style="${aVar(i)}">
@@ -1360,11 +1374,12 @@ ${shareBar({url:storyShareUrl(i),title:MY(i)?MY(i).title:i.title,kind:"story",id
 ${cover(i,"hero-art")}${hasPic(i)?`<p class="figcap">${esc(i.image.credit||"Image")}. Licence: ${esc(i.image.license)}.${safeUrl(i.image.source)&&/^https:\/\/(arxiv\.org|huggingface\.co)\//.test(i.image.source)?` <a href="${esc(i.image.source)}" rel="noopener" target="_blank">Source</a>`:""}</p>`:hasArt(i)?`<p class="figcap">${i.art_by==="reuse"?"Illustration made by AI (Grok Imagine Image 2.0) for an earlier story on a similar topic":`Illustration made by AI (${i.art_by==="grok"?"Grok Imagine Image 2.0":"FLUX.1 schnell"}) to go with this story`}. It is not a real photo or figure.</p>`:""}
 <div class="art"><div>
 ${MY(i)?`<div class="inshort"><b lang="my">အကျဉ်းချုပ်</b><ul lang="my">${MY(i).points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:i.points&&i.points.length?`<div class="inshort"><b>In short</b><ul>${i.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
+${srcRow(i)}
 ${i.why?`<div class="why"><b>${icon("frontier",14)}${UH("Why it matters")}</b><p>${esc(i.why)}</p></div>`:""}
 ${body.length&&!(i.points&&i.points.length)?`<div class="body">${body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:""}
 ${fitSection(i)}
 </div>
-<aside class="facts"><h3>${UH("Key facts")}</h3><dl>${specs.map(([k,v])=>`<div><dt>${UH(k)}</dt><dd>${EH(v)}</dd></div>`).join("")}</dl>${url?`<a class="btn" href="${esc(url)}" rel="noopener" target="_blank">${UH("Read the source")} <span aria-hidden="true">→</span></a>`:""}</aside>
+<aside class="facts"><h3>${UH("Key facts")}</h3><dl>${specs.map(([k,v,h])=>`<div><dt>${UH(k)}</dt><dd>${h||EH(v)}</dd></div>`).join("")}</dl></aside>
 </div>
 <section class="talk" id="talk" data-id="${esc(i.id)}" hidden aria-labelledby="talkh"></section>
 ${builtBy(true)}

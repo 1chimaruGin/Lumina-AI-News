@@ -92,3 +92,16 @@ def test_old_preview_pictures_in_day_folders_are_pruned(tmp_path):
     idx.write_text(json.dumps({"share/img/2026-11/01/a.jpg": "2026-11-01"}))
     assert share._prune_images(tmp_path, set(), "2026-12-30", idx) == 1
     assert not pic.exists() and not pic.parent.exists()
+
+
+def test_share_page_shows_named_source_links():
+    one = dict(ITEM, url="https://huggingface.co/x/one", src="Hugging Face model card")
+    html = share.story_page(one, "en", "")
+    assert "Read the source" in html and "· Hugging Face" in html
+    assert '<a href="https://huggingface.co/x/one" rel="noopener">Hugging Face model card</a>' in html
+    many = dict(
+        ITEM, urls=[{"name": "Card", "url": "https://a.example/1"}, {"name": "Paper", "url": "https://arxiv.org/abs/1"}]
+    )
+    html = share.story_page(many, "my", "")
+    assert html.count("မူရင်းကို ဖတ်ရန်") == 2 and "· Paper" in html
+    assert share.source_links(dict(ITEM, url="javascript:x")) == []
