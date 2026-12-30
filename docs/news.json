@@ -2295,6 +2295,58 @@
  ],
  "items": [
   {
+   "id": "curated:hackers-exploit-a-flaw-in-ui-tars-agent-tools",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Hackers exploit a flaw in UI-TARS agent tools",
+   "org": "ByteDance",
+   "src": "The Hacker News, citing Pluto Security and VulnCheck",
+   "area": "agents",
+   "what": "Attackers are using a top-severity flaw in helper servers from ByteDance's UI-TARS desktop agent project. In web mode the servers ask for no password, so a stranger who can reach one can run commands on the computer. The source code was fixed, but three npm packages still carry the flaw.",
+   "hot": true,
+   "seen": "2026-12-30",
+   "by": "curated"
+  },
+  {
+   "id": "curated:some-nvidia-sellers-report-more-cancelled-orders",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Some NVIDIA sellers report more cancelled orders",
+   "org": "NVIDIA",
+   "src": "Reuters, carried by BNN Bloomberg",
+   "area": "other",
+   "what": "Reuters reports that some NVIDIA distributors see more customers cancelling, and that buyers are more open to AMD and Google chips. NVIDIA says demand is still higher than supply and expects revenue to grow 75% in its next fiscal year.",
+   "seen": "2026-12-30",
+   "by": "curated"
+  },
+  {
+   "id": "curated:minimax-rebuilt-its-security-after-ai-attack-tests",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "MiniMax rebuilt its security after AI attack tests",
+   "org": "MiniMax",
+   "src": "The Next Web",
+   "area": "other",
+   "what": "The Chinese AI lab let AI attack its own network, and the tests got deep inside again and again. It then spent over two weeks redesigning its systems. It gave no figures, and no outsider has checked the result.",
+   "seen": "2026-12-30",
+   "by": "curated"
+  },
+  {
+   "id": "curated:hydenovo-1-0",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "HyDeNovo-1.0",
+   "org": "Tencent Hunyuan",
+   "src": "Tencent's GitHub release page and the New AI Models release log",
+   "area": "research",
+   "what": "A small open model that designs new proteins, both their building blocks and their 3D shape. The weights went up on December 26 and the team announced it on December 28. The download page gives no test results.",
+   "size": "About 500M parameters, 1.5 GB in all",
+   "pc": "yes",
+   "pcnote": "The weights are about 1.5 GB, far under your 16 GB.",
+   "seen": "2026-12-30",
+   "by": "curated"
+  },
+  {
    "id": "curated:sori",
    "kind": "post",
    "date": "2026-12-30",
