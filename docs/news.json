@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:19+09:00",
+ "updated": "2026-12-31T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,23 +708,35 @@
    "date": "2026-12-31",
    "period": "Dec 31",
    "by": "claude",
-   "lead": "The FBI is reportedly investigating the theft of code from two Google Gemini AI models.",
-   "point": "The FBI is reportedly investigating the theft of code from two Google Gemini AI models.",
+   "lead": "SpaceX reportedly used Anthropic's Claude in secret to help train Grok for over a year.",
+   "point": "SpaceX reportedly used Anthropic's Claude in secret to help train Grok for over a year.",
    "blocks": [
+    {
+     "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
+     "area": "frontier",
+     "head": "SpaceX reportedly trained Grok on Claude",
+     "text": "The New York Times says this broke Anthropic's terms. SpaceX shut down the projects after Anthropic complained."
+    },
     {
      "id": "feed:cbb9f8e25f6f",
      "area": "other",
      "head": "FBI reportedly investigates Gemini code theft",
-     "text": "Hackers reportedly stole code from two recently released Gemini models. Google is said to be working with the FBI."
+     "text": "Hackers stole code from two recently released Gemini models, according to the report. Google is reportedly working with the FBI."
+    },
+    {
+     "id": "curated:new-york-s-ai-safety-law-starts-january-1",
+     "area": "other",
+     "head": "New York's AI safety law starts tomorrow",
+     "text": "The largest AI developers must publish safety plans and report serious incidents within 72 hours. Fines reach $1 million at first, then $3 million."
     },
     {
      "id": "curated:spar-4b",
      "area": "vlm",
-     "head": "Small open model steers robot arms with text",
-     "text": "Meituan's SPAR-4B writes each robot move as plain text. Its makers report strong results on an easy simulated test, but weak ones on a hard two-arm test.",
+     "head": "SPAR-4B controls robot arms with plain text",
+     "text": "Meituan's small open model does well on an easier simulated test but struggles on a hard two-arm one. It gives no real-robot success rate.",
      "viz": {
       "kind": "compare",
-      "title": "SPAR-4B success in two robot tests",
+      "title": "SPAR-4B success in simulation, maker-reported",
       "unit": "%",
       "rows": [
        {
@@ -743,37 +755,39 @@
     {
      "id": "feed:932ab6afe653",
      "area": "vlm",
-     "head": "ByteDance launches SeedWorld, an interactive world model",
-     "text": "It generates 4D worlds with physics, long-term memory and sound. The preview is open only to invited corporate partners."
+     "head": "ByteDance launches SeedWorld world model",
+     "text": "It generates interactive 4D worlds with physics, long-term memory and sound. The preview is open only to invited corporate partners."
     },
     {
-     "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
+     "id": "curated:tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027",
      "area": "other",
-     "head": "Huawei expects record sales, tight chip supply",
-     "text": "Huawei expects 2026 sales above 1 trillion yuan, about $150 billion. It warns that advanced chips will stay scarce."
-    },
-    {
-     "id": "curated:xiaoyuan-assistant-app",
-     "area": "agents",
-     "head": "Tencent's phone assistant books, orders and calls",
-     "text": "Xiaoyuan asks you before it orders or calls. It is on app stores in China, but needs an invite code."
-    },
-    {
-     "id": "curated:unimundi",
-     "area": "vlm",
-     "head": "UniMundi opens models for shared worlds",
-     "text": "It turns plain gray 3D video into a realistic view for each player. The paper isn't out, and no test scores are given."
+     "head": "TSMC reportedly plans record 2027 spending",
+     "text": "Taiwan's Commercial Times reports $80 billion for new factories in the US and Taiwan. TSMC has not given a 2027 figure."
     }
    ],
-   "trend": "AI is moving from chat to action, in robots, phones and interactive worlds. Several launches still have limited access or limited test evidence.",
-   "focus": "SPAR-4B controls robots without an added robot part, but gives no real-robot success rate. SeedWorld's developers say early experiments helped real robots complete tasks more often.",
+   "trend": "Protecting AI models is a growing concern, with reports of both misuse and code theft. Chip demand also looks strong, as Huawei warns of tight supply.",
+   "focus": "SPAR-4B shows a VLM can control robot arms without an added robot part, but hard tasks remain weak. UniMundi adds open multi-view world data, though without test scores.",
    "refs": [
+    {
+     "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
+     "title": "SpaceX reportedly trained Grok on Claude's answers",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+     "src": "Reuters via Yahoo Finance, The Next Web and The Decoder, on a New York Times report",
+     "share": "s/2026-12/31/curated-spacex-reportedly-trained-grok-on-claude-s-answers-7e99c539/"
+    },
     {
      "id": "feed:cbb9f8e25f6f",
      "title": "Google's Gemini AI code breach is being investigated by the FBI",
      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "src": "The Verge",
      "share": "s/2026-12/31/feed-cbb9f8e25f6f-cf812553/"
+    },
+    {
+     "id": "curated:new-york-s-ai-safety-law-starts-january-1",
+     "title": "New York's AI safety law starts January 1",
+     "url": "https://rshc-law.com/news/news-detail/2026/12/29/new-york-tightens-ai-oversight-with-new-frontier-model-and-child-safety-requirements",
+     "src": "RSHC Law",
+     "share": "s/2026-12/31/curated-new-york-s-ai-safety-law-starts-january-1-548df2bf/"
     },
     {
      "id": "curated:spar-4b",
@@ -790,43 +804,37 @@
      "share": "s/2026-12/31/feed-932ab6afe653-a3f282e8/"
     },
     {
-     "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
-     "title": "Huawei expects record sales and tight AI chip supply",
-     "url": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/",
-     "src": "TechNode and Quartz, on Huawei's New Year message",
-     "share": "s/2026-12/31/curated-huawei-expects-record-sales-and-tight-ai-chip-supply-46390c5b/"
-    },
-    {
-     "id": "curated:xiaoyuan-assistant-app",
-     "title": "Xiaoyuan assistant app",
-     "url": "https://news.qq.com/rain/a/20261229A0G0KB00",
-     "src": "Tencent News and 21st Century Business Herald",
-     "share": "s/2026-12/31/curated-xiaoyuan-assistant-app-41dae064/"
-    },
-    {
-     "id": "curated:unimundi",
-     "title": "UniMundi",
-     "url": "https://huggingface.co/HankYang428/UniMundi-MG",
-     "src": "Hugging Face model and dataset cards",
-     "share": "s/2026-12/31/curated-unimundi-1fc6f5dc/"
+     "id": "curated:tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027",
+     "title": "TSMC reportedly plans to spend a record $80 billion in 2027",
+     "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
+     "src": "Fortune, on a Commercial Times report",
+     "share": "s/2026-12/31/curated-tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027-fc187420/"
     }
    ],
    "my": {
-    "lead": "Google Gemini AI model နှစ်ခုမှ code ခိုးယူခံရမှုကို FBI က စုံစမ်းစစ်ဆေးနေကြောင်း သတင်းများအရ သိရသည်။",
-    "trend": "AI သည် robot များ၊ ဖုန်းများနှင့် အပြန်အလှန်တုံ့ပြန်နိုင်သော ကမ္ဘာများတွင် စကားပြောခြင်းမှ လုပ်ဆောင်ခြင်းသို့ ကူးပြောင်းနေသည်။ အသစ်ထုတ်လွှင့်မှု အတော်များများတွင် အသုံးပြုခွင့် သို့မဟုတ် စမ်းသပ်မှုအထောက်အထား ကန့်သတ်ချက်ရှိနေဆဲဖြစ်သည်။",
-    "focus": "SPAR-4B သည် robot အတွက် အစိတ်အပိုင်း ထပ်မထည့်ဘဲ robot များကို ထိန်းချုပ်သော်လည်း robot အစစ်ဖြင့် အောင်မြင်မှုနှုန်းကို ဖော်ပြထားခြင်း မရှိပါ။ အစောပိုင်း စမ်းသပ်မှုများက robot အစစ်များကို လုပ်ငန်းများ ပိုမိုမကြာခဏ ပြီးမြောက်စေရန် ကူညီခဲ့ကြောင်း SeedWorld ၏ developer များက ဆိုသည်။",
-    "src": "cdd227c8b7b0",
+    "lead": "SpaceX သည် Grok ကို လေ့ကျင့်ရာတွင် အထောက်အကူရရန် Anthropic ၏ Claude ကို တစ်နှစ်ကျော်ကြာ လျှို့ဝှက်အသုံးပြုခဲ့သည်ဟု သတင်းများက ဆိုသည်။",
+    "trend": "AI model များကို ကာကွယ်ရေးသည် ပိုမိုစိုးရိမ်ဖွယ်ဖြစ်လာပြီး အလွဲသုံးစားမှုနှင့် code ခိုးယူမှု သတင်းများ ထွက်ပေါ်နေသည်။ Huawei က ထောက်ပံ့မှု ကျပ်တည်းကြောင်း သတိပေးထားသဖြင့် chip ဝယ်လိုအားလည်း မြင့်မားပုံရသည်။",
+    "focus": "SPAR-4B က VLM တစ်ခုသည် စက်ရုပ်အစိတ်အပိုင်း ထပ်မထည့်ဘဲ စက်ရုပ်လက်တံများကို ထိန်းချုပ်နိုင်ကြောင်း ပြသသော်လည်း ခက်ခဲသောလုပ်ငန်းများတွင် အားနည်းနေဆဲဖြစ်သည်။ UniMundi က ရှုထောင့်စုံ world data ကို အများသုံးရန် ထည့်ပေးသော်လည်း စမ်းသပ်မှုရမှတ်များ မပါဝင်ပါ။",
+    "src": "59de89081386",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေဟုဆို",
-      "text": "Hacker များသည် မကြာသေးမီက ထုတ်လွှင့်ထားသော Gemini model နှစ်ခုမှ code များကို ခိုးယူခဲ့ကြောင်း သတင်းများအရ သိရသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
+      "head": "SpaceX သည် Claude ဖြင့် Grok ကို လေ့ကျင့်ခဲ့ဟုဆို",
+      "text": "ယင်းသည် Anthropic ၏ စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့သည်ဟု The New York Times က ဆိုသည်။ Anthropic က တိုင်ကြားပြီးနောက် SpaceX သည် အဆိုပါ project များကို ရပ်ဆိုင်းခဲ့သည်။"
      },
      {
-      "head": "Open model အသေးက robot လက်တံများကို စာသားဖြင့် ထိန်းချုပ်",
-      "text": "Meituan ၏ SPAR-4B သည် robot ၏ လှုပ်ရှားမှုတိုင်းကို ရိုးရိုးစာသားအဖြစ် ရေးသည်။ လွယ်ကူသော simulation စမ်းသပ်မှုတွင် ရလဒ်ကောင်းကြောင်း ဖန်တီးသူများက ဆိုသည်။ သို့သော် ခက်ခဲသော လက်နှစ်ဖက် စမ်းသပ်မှုတွင် ရလဒ်အားနည်းသည်။",
+      "head": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေဟုဆို",
+      "text": "မကြာသေးမီက ထုတ်ပြန်ခဲ့သော Gemini model နှစ်ခုမှ code များကို hacker များ ခိုးယူခဲ့သည်ဟု သတင်းတွင် ဖော်ပြထားသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
+     },
+     {
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ မနက်ဖြန် စတင်မည်",
+      "text": "အကြီးဆုံး AI developer များသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြင်းထန်သောဖြစ်ရပ်များကို 72 နာရီအတွင်း သတင်းပို့ရမည်။ ဒဏ်ငွေမှာ ပထမအကြိမ်တွင် $1 million အထိ၊ ထို့နောက် $3 million အထိ ရှိသည်။"
+     },
+     {
+      "head": "SPAR-4B က ရိုးရိုးစာသားဖြင့် စက်ရုပ်လက်တံများကို ထိန်းချုပ်",
+      "text": "Meituan ၏ open model အသေးစားသည် ပိုလွယ်ကူသော simulation စမ်းသပ်မှုတွင် ကောင်းစွာစွမ်းဆောင်သော်လည်း ခက်ခဲသော လက်တံနှစ်ဖက်စမ်းသပ်မှုတွင် ရုန်းကန်ရသည်။ စက်ရုပ်အစစ်ဖြင့် အောင်မြင်မှုနှုန်းကို ဖော်ပြထားခြင်း မရှိပါ။",
       "viz": {
-       "title": "Robot စမ်းသပ်မှုနှစ်ခုတွင် SPAR-4B ၏ အောင်မြင်မှု",
+       "title": "Simulation တွင် SPAR-4B ၏ အောင်မြင်မှု၊ ထုတ်လုပ်သူ၏ ဖော်ပြချက်",
        "unit": "%",
        "rows": [
         {
@@ -835,26 +843,18 @@
         },
         {
          "label": "RoboDojo",
-         "note": "ခက်ခဲသော လက်နှစ်ဖက် စမ်းသပ်မှု၊ ခန့်မှန်းခြေ"
+         "note": "ခက်ခဲသော လက်တံနှစ်ဖက်စမ်းသပ်မှု၊ ခန့်မှန်းခြေ"
         }
        ]
       }
      },
      {
-      "head": "ByteDance က အပြန်အလှန်တုံ့ပြန်နိုင်သော world model SeedWorld ကို မိတ်ဆက်",
-      "text": "ယင်းသည် ရူပဗေဒ၊ ရေရှည်မှတ်ဉာဏ်နှင့် အသံ ပါဝင်သော 4D ကမ္ဘာများကို ဖန်တီးပေးသည်။ Preview ကို ဖိတ်ကြားထားသော ကော်ပိုရိတ်မိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
+      "head": "ByteDance က SeedWorld world model ကို မိတ်ဆက်",
+      "text": "ယင်းသည် ရူပဗေဒ၊ ရေရှည်မှတ်ဉာဏ်နှင့် အသံပါဝင်သော အပြန်အလှန်တုံ့ပြန်နိုင်သည့် 4D ကမ္ဘာများကို ဖန်တီးသည်။ Preview ကို ဖိတ်ကြားထားသော လုပ်ငန်းမိတ်ဖက်များသာ အသုံးပြုနိုင်သည်။"
      },
      {
-      "head": "Huawei က စံချိန်တင်ရောင်းအားနှင့် chip ရှားပါးမှုကို မျှော်မှန်း",
-      "text": "Huawei သည် 2026 ရောင်းအား ယွမ် 1 trillion ကျော် (ဒေါ်လာ 150 billion ခန့်) ရှိမည်ဟု မျှော်မှန်းထားသည်။ အဆင့်မြင့် chip များ ဆက်လက်ရှားပါးနေမည်ဟု ကုမ္ပဏီက သတိပေးသည်။"
-     },
-     {
-      "head": "Tencent ၏ ဖုန်း assistant က ကြိုတင်စာရင်းသွင်း၊ မှာယူ၊ ဖုန်းခေါ်ပေး",
-      "text": "Xiaoyuan သည် မမှာယူမီ သို့မဟုတ် ဖုန်းမခေါ်မီ အသုံးပြုသူကို မေးမြန်းသည်။ ၎င်းကို တရုတ်နိုင်ငံရှိ app store များတွင် ရနိုင်သော်လည်း ဖိတ်ကြားမှု code လိုအပ်သည်။"
-     },
-     {
-      "head": "UniMundi က မျှဝေအသုံးပြုသော ကမ္ဘာများအတွက် model များကို ဖွင့်ပေး",
-      "text": "ယင်းသည် ရိုးရိုးမီးခိုးရောင် 3D video ကို ကစားသူတစ်ဦးစီအတွက် လက်တွေ့ဆန်သော မြင်ကွင်းအဖြစ် ပြောင်းလဲပေးသည်။ သုတေသနစာတမ်း မထွက်ရှိသေးဘဲ စမ်းသပ်မှုရမှတ်များကိုလည်း ဖော်ပြထားခြင်း မရှိပါ။"
+      "head": "TSMC သည် 2027 တွင် စံချိန်တင်သုံးစွဲရန် စီစဉ်ဟုဆို",
+      "text": "US နှင့် Taiwan ရှိ စက်ရုံသစ်များအတွက် $80 billion သုံးစွဲမည်ဟု Taiwan ၏ Commercial Times က ဖော်ပြသည်။ TSMC က 2027 အတွက် ကိန်းဂဏန်း ထုတ်ပြန်ထားခြင်း မရှိသေးပါ။"
      }
     ]
    }
@@ -2448,9 +2448,36 @@
    "src": "Reuters via Yahoo Finance, The Next Web and The Decoder, on a New York Times report",
    "area": "frontier",
    "what": "The New York Times reports that SpaceX engineers secretly used Anthropic's Claude to help train Grok for more than a year, which Anthropic's terms forbid. After Anthropic complained, SpaceX shut down the projects, and the Grok training team lost its access. Anthropic declined to comment, and SpaceX did not respond.",
+   "points": [
+    "The New York Times reports SpaceX engineers secretly used Anthropic's Claude to help train Grok.",
+    "The use reportedly lasted more than a year, though Anthropic's terms forbid it.",
+    "After Anthropic complained, SpaceX shut down the projects and the Grok training team lost access.",
+    "Anthropic declined to comment, and SpaceX did not respond."
+   ],
+   "types": [
+    "llm"
+   ],
    "hot": true,
+   "pc": "cloud",
    "seen": "2026-12-31",
    "by": "curated",
+   "art": "art/library/d9021c07e9deee.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SpaceX သည် Claude ၏ အဖြေများဖြင့် Grok ကို လေ့ကျင့်ခဲ့ကြောင်း သတင်းထွက်",
+    "points": [
+     "SpaceX အင်ဂျင်နီယာများသည် Grok ကို လေ့ကျင့်ရာတွင် အထောက်အကူရစေရန် Anthropic ၏ Claude ကို လျှို့ဝှက်အသုံးပြုခဲ့ကြောင်း The New York Times က ဖော်ပြထားသည်။",
+     "Anthropic ၏ စည်းမျဉ်းများက တားမြစ်ထားသော်လည်း ယင်းသို့ အသုံးပြုမှုသည် တစ်နှစ်ကျော်ကြာ ရှိခဲ့သည်ဟု သိရသည်။",
+     "Anthropic က တိုင်ကြားပြီးနောက် SpaceX သည် အဆိုပါ ပရောဂျက်များကို ရပ်ဆိုင်းခဲ့ပြီး Grok လေ့ကျင့်ရေးအဖွဲ့မှာလည်း အသုံးပြုခွင့် ဆုံးရှုံးခဲ့သည်။",
+     "Anthropic က မှတ်ချက်ပေးရန် ငြင်းဆိုခဲ့ပြီး SpaceX ကမူ တုံ့ပြန်ခြင်း မရှိခဲ့ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
    "share": "s/2026-12/31/curated-spacex-reportedly-trained-grok-on-claude-s-answers-7e99c539/"
   },
   {
@@ -2473,41 +2500,39 @@
    "src": "Hugging Face model card and the CineLong project page",
    "area": "media",
    "what": "An open add-on for MiniMax-H3 that makes videos of several minutes with many shots and sound. It remembers characters, voices and places from earlier shots, so they stay the same later. The makers say it beats the methods they compared at keeping people and backgrounds the same, in their own test.",
+   "points": [
+    "CineLong is an open add-on for MiniMax-H3 that makes videos of several minutes with sound.",
+    "It remembers characters, voices and places, so they stay the same across many shots.",
+    "The add-on is 1.2 GB and also needs MiniMax-H3.",
+    "In their own test, the makers say it beat compared methods at keeping people and backgrounds consistent."
+   ],
+   "types": [
+    "video"
+   ],
    "size": "1.2 GB add-on, plus MiniMax-H3",
    "hot": true,
    "pc": "tight",
    "pcnote": "About 18 GB at 4-bit for the 33B base model, before its text part. The makers give no memory figure on the model page.",
    "seen": "2026-12-31",
    "by": "curated",
+   "art": "art/library/185b309cafe5b7.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "CineLong",
+    "points": [
+     "CineLong သည် မိနစ်အတန်ကြာသော အသံပါ ဗီဒီယိုများ ဖန်တီးပေးသည့် MiniMax-H3 အတွက် open add-on တစ်ခု ဖြစ်သည်။",
+     "ယင်းသည် ဇာတ်ကောင်များ၊ အသံများနှင့် နေရာများကို မှတ်သားထားသောကြောင့် ရိုက်ကွက်များစွာတွင် ၎င်းတို့ မပြောင်းလဲဘဲ တူညီနေပါသည်။",
+     "အဆိုပါ add-on ၏ အရွယ်အစားမှာ 1.2 GB ဖြစ်ပြီး MiniMax-H3 လည်း လိုအပ်ပါသည်။",
+     "လူများနှင့် နောက်ခံများကို တစ်သမတ်တည်းဖြစ်အောင် ထိန်းသိမ်းရာတွင် နှိုင်းယှဉ်ခဲ့သော နည်းလမ်းများထက် ပိုမိုကောင်းမွန်ကြောင်း ဖန်တီးသူများက ၎င်းတို့၏ ကိုယ်ပိုင်စမ်းသပ်မှုအရ ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
    "share": "s/2026-12/31/curated-cinelong-59424ffa/"
-  },
-  {
-   "id": "curated:new-york-s-ai-safety-law-starts-january-1",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "New York's AI safety law starts January 1",
-   "url": "https://rshc-law.com/news/news-detail/2026/12/29/new-york-tightens-ai-oversight-with-new-frontier-model-and-child-safety-requirements",
-   "org": "State of New York",
-   "src": "RSHC Law",
-   "area": "other",
-   "what": "The RAISE Act covers the largest AI developers, with more than $500 million in revenue. They must publish safety plans and report serious safety incidents within 72 hours, or 24 hours if people are in immediate danger. Fines go up to $1 million the first time and $3 million after that.",
-   "seen": "2026-12-31",
-   "by": "curated",
-   "share": "s/2026-12/31/curated-new-york-s-ai-safety-law-starts-january-1-548df2bf/"
-  },
-  {
-   "id": "curated:tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "TSMC reportedly plans to spend a record $80 billion in 2027",
-   "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
-   "org": "TSMC",
-   "src": "Fortune, on a Commercial Times report",
-   "area": "other",
-   "what": "Taiwan's Commercial Times reports that the chip maker will spend $80 billion on new factories in the US and Taiwan, a bit more than analysts expected. TSMC has given no 2027 figure itself. Its next earnings call is on January 14.",
-   "seen": "2026-12-31",
-   "by": "curated",
-   "share": "s/2026-12/31/curated-tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027-fc187420/"
   },
   {
    "id": "curated:spar-4b",
@@ -3277,6 +3302,49 @@
    "share": "s/2026-12/31/feed-d51c6d4f289c-60489cd8/"
   },
   {
+   "id": "feed:5461d7f05552",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "SpaceX reportedly trained Grok on Claude's answers",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "The New York Times reports that SpaceX secretly used Anthropic's models to train Grok for more than a year. It later shut down the training projects after Anthropic complained.",
+   "body": "SpaceX secretly used Anthropic's models to help train Grok for more than a year, according to a New York Times report covered by The Decoder.\n\nWhen Anthropic cut off access, SpaceX engineers reportedly turned to personal accounts and third-party providers to keep going.\n\nAfter Anthropic complained, SpaceX eventually shut down the training projects, which involved hundreds of people. The story is relevant to teams that train models on the output of other models.",
+   "why": "It shows that training on another lab's model output can lead to lost access, complaints and cancelled projects.",
+   "points": [
+    "The New York Times reports SpaceX secretly used Anthropic's models to train Grok.",
+    "The practice reportedly went on for more than a year.",
+    "Engineers used personal accounts and third-party providers after Anthropic cut off access.",
+    "SpaceX eventually shut down training projects involving hundreds of people."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/982689dd8a3649.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "SpaceX သည် Claude ၏ အဖြေများဖြင့် Grok ကို လေ့ကျင့်ခဲ့ကြောင်း သတင်းထွက်",
+    "points": [
+     "SpaceX သည် Grok ကို လေ့ကျင့်ရန် Anthropic ၏ model များကို လျှို့ဝှက်အသုံးပြုခဲ့ကြောင်း The New York Times က ဖော်ပြထားသည်။",
+     "ယင်းလုပ်ရပ်သည် တစ်နှစ်ကျော်ကြာ ဆက်လက်ဖြစ်ပေါ်ခဲ့သည်ဟု သိရသည်။",
+     "Anthropic က အသုံးပြုခွင့်ကို ဖြတ်တောက်ပြီးနောက် အင်ဂျင်နီယာများသည် ကိုယ်ပိုင်အကောင့်များနှင့် ပြင်ပ (third-party) ဝန်ဆောင်မှုပေးသူများကို အသုံးပြုခဲ့ကြသည်။",
+     "နောက်ဆုံးတွင် SpaceX သည် လူရာနှင့်ချီ ပါဝင်သော လေ့ကျင့်ရေး ပရောဂျက်များကို ရပ်ဆိုင်းခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-5461d7f05552-2bffd89f/"
+  },
+  {
    "id": "curated:huawei-expects-record-sales-and-tight-ai-chip-supply",
    "kind": "post",
    "date": "2026-12-30",
@@ -3902,6 +3970,45 @@
     "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/31/feed-3ec2e464019b-9e869feb/"
+  },
+  {
+   "id": "feed:198378b60eb0",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "NEJM AI makes AI checks a standard part of peer review",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "The medical journal NEJM AI will require one outside review instead of two from 2027. AI-assisted editorial checks will become a standard part of its peer review.",
+   "body": "Starting in 2027, the medical journal NEJM AI will ask for just one outside review per paper, down from two. AI-assisted editorial checks will become a standard part of the process.\n\nThe journal is struggling to find enough reviewers to keep up with a surge in submissions.\n\nThe policy limits what the AI tools can do. They may flag errors but may not make recommendations, and human editors will still make every decision. The change matters most to researchers who submit to or review for the journal.",
+   "why": "It is a real example of AI used in a high-stakes review process, with a clear line between flagging errors and making decisions.",
+   "points": [
+    "NEJM AI will require one outside review instead of two, starting in 2027.",
+    "AI tools may flag errors but may not make recommendations.",
+    "Human editors will still make every decision.",
+    "The journal cannot find enough reviewers to match a surge in submissions."
+   ],
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/library/f81848954ceacb.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "NEJM AI က AI စစ်ဆေးမှုများကို peer review ၏ ပုံမှန်အစိတ်အပိုင်းအဖြစ် သတ်မှတ်",
+    "points": [
+     "NEJM AI သည် 2027 ခုနှစ်မှစ၍ ပြင်ပသုံးသပ်ချက် နှစ်ခုအစား တစ်ခုသာ လိုအပ်တော့မည် ဖြစ်သည်။",
+     "AI tool များသည် အမှားများကို ထောက်ပြနိုင်သော်လည်း အကြံပြုချက်များ ပေးခွင့်မရှိပါ။",
+     "ဆုံးဖြတ်ချက်တိုင်းကို လူသား အယ်ဒီတာများကသာ ဆက်လက်ချမှတ်မည် ဖြစ်သည်။",
+     "တင်သွင်းလာသော စာတမ်းများ အလုံးအရင်းဖြင့် မြင့်တက်လာသည်နှင့်အမျှ ဂျာနယ်သည် လုံလောက်သော သုံးသပ်သူများကို ရှာမတွေ့နိုင်ဘဲ ရှိနေသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/feed-198378b60eb0-ebb06ed0/"
   },
   {
    "id": "paper:2612.47147",
@@ -5295,6 +5402,80 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/2026-12/30/paper-2612-32781-b906b0a9/"
+  },
+  {
+   "id": "curated:new-york-s-ai-safety-law-starts-january-1",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "New York's AI safety law starts January 1",
+   "url": "https://rshc-law.com/news/news-detail/2026/12/29/new-york-tightens-ai-oversight-with-new-frontier-model-and-child-safety-requirements",
+   "org": "State of New York",
+   "src": "RSHC Law",
+   "area": "other",
+   "what": "The RAISE Act covers the largest AI developers, with more than $500 million in revenue. They must publish safety plans and report serious safety incidents within 72 hours, or 24 hours if people are in immediate danger. Fines go up to $1 million the first time and $3 million after that.",
+   "points": [
+    "New York's AI safety law, the RAISE Act, starts January 1.",
+    "It covers the largest AI developers, those with more than $500 million in revenue.",
+    "They must publish safety plans and report serious incidents within 72 hours, or 24 if danger is immediate.",
+    "Fines reach up to $1 million the first time and $3 million after that."
+   ],
+   "seen": "2026-12-31",
+   "by": "curated",
+   "art": "art/library/9b0da2e6880e58.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "New York ၏ AI ဘေးကင်းရေးဥပဒே ဇန်နဝါရီ 1 ရက်တွင် စတင်မည်",
+    "points": [
+     "New York ၏ AI ဘေးကင်းရေးဥပဒေဖြစ်သော RAISE Act သည် ဇန်နဝါရီ 1 ရက်တွင် စတင်အာဏာတည်မည် ဖြစ်သည်။",
+     "ယင်းဥပဒေသည် ဝင်ငွေ $500 million ကျော်ရှိသော အကြီးဆုံး AI developer များနှင့် သက်ဆိုင်ပါသည်။",
+     "၎င်းတို့သည် ဘေးကင်းရေး အစီအစဉ်များကို ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြင်းထန်သော ဖြစ်ရပ်များကို 72 နာရီအတွင်း၊ အန္တရာယ် ချက်ချင်းကျရောက်နိုင်ပါက 24 နာရီအတွင်း သတင်းပို့ရမည် ဖြစ်သည်။",
+     "ဒဏ်ငွေမှာ ပထမအကြိမ်တွင် $1 million အထိ၊ နောက်ပိုင်းအကြိမ်များတွင် $3 million အထိ ရှိနိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-new-york-s-ai-safety-law-starts-january-1-548df2bf/"
+  },
+  {
+   "id": "curated:tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "TSMC reportedly plans to spend a record $80 billion in 2027",
+   "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
+   "org": "TSMC",
+   "src": "Fortune, on a Commercial Times report",
+   "area": "other",
+   "what": "Taiwan's Commercial Times reports that the chip maker will spend $80 billion on new factories in the US and Taiwan, a bit more than analysts expected. TSMC has given no 2027 figure itself. Its next earnings call is on January 14.",
+   "points": [
+    "Taiwan's Commercial Times reports that chip maker TSMC plans to spend a record $80 billion in 2027.",
+    "The money would go to new factories in the US and Taiwan.",
+    "The reported figure is a bit more than analysts expected.",
+    "TSMC has not given a 2027 figure itself, and its next earnings call is January 14."
+   ],
+   "seen": "2026-12-31",
+   "by": "curated",
+   "art": "art/library/8adfb729cee7be.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "TSMC သည် 2027 ခုနှစ်တွင် စံချိန်တင် $80 billion သုံးစွဲရန် စီစဉ်နေကြောင်း သတင်းထွက်",
+    "points": [
+     "ချစ်ပ်ထုတ်လုပ်သူ TSMC သည် 2027 ခုနှစ်တွင် စံချိန်တင် $80 billion သုံးစွဲရန် စီစဉ်နေကြောင်း ထိုင်ဝမ်၏ Commercial Times က ဖော်ပြထားသည်။",
+     "အဆိုပါ ငွေကို အမေရိကန်နှင့် ထိုင်ဝမ်ရှိ စက်ရုံသစ်များအတွက် အသုံးပြုမည် ဖြစ်သည်။",
+     "ဖော်ပြထားသော ပမာဏသည် လေ့လာသုံးသပ်သူများ ခန့်မှန်းထားသည်ထက် အနည်းငယ် ပိုများပါသည်။",
+     "TSMC ကိုယ်တိုင်က 2027 ခုနှစ်အတွက် ကိန်းဂဏန်းကို မထုတ်ပြန်ရသေးဘဲ ၎င်း၏ နောက်လာမည့် ဝင်ငွေရှင်းလင်းပွဲ (earnings call) ကို ဇန်နဝါရီ 14 ရက်တွင် ပြုလုပ်မည် ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-tsmc-reportedly-plans-to-spend-a-record-80-billion-in-2027-fc187420/"
   },
   {
    "id": "curated:xiaoyuan-assistant-app",
@@ -20037,248 +20218,6 @@
     "my_tries": 1
    },
    "share": "s/feed-c2359775136e-54084fed/"
-  },
-  {
-   "id": "feed:221d5fba85d4",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "A TechCrunch post about the odd side of the tech industry this year and how AI is showing up more in offline life.",
-   "body": "TechCrunch published a post on why the tech industry felt so strange this year.\n\nIt says the industry's eccentricities are getting a little less amusing each year, especially as AI becomes more common offline. The feed text gives no figures or specific examples.",
-   "why": "It is a reminder that people's patience with tech may shrink as AI reaches more of their offline lives.",
-   "points": [
-    "TechCrunch published a post on how the tech industry felt this year.",
-    "It says the industry's odd behavior is getting less amusing each year.",
-    "It points to AI becoming more common offline as a main reason."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/518ce00187b415.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ဒီနှစ်မှာ နည်းပညာက ကျွန်ုပ်တို့ကို ဘာကြောင့် ရူးမတတ် ခံစားစေခဲ့သလဲ",
-    "points": [
-     "ဒီနှစ်အတွင်း နည်းပညာလောက၏ အခြေအနေကို မည်သို့ခံစားရကြောင်း TechCrunch က ဆောင်းပါးတစ်ပုဒ် ဖော်ပြခဲ့သည်။",
-     "နည်းပညာလောက၏ ထူးဆန်းသော အပြုအမူများသည် တစ်နှစ်ထက်တစ်နှစ် ရယ်စရာမကောင်းတော့ဟု ဆိုသည်။",
-     "အဓိကအကြောင်းရင်းတစ်ခုအဖြစ် AI သည် အွန်လိုင်းပြင်ပတွင် ပိုမိုတွင်ကျယ်လာခြင်းကို ထောက်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   },
-   "share": "s/feed-221d5fba85d4-3f4c1475/"
-  },
-  {
-   "id": "feed:dd87d41dc2fa",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Rabbit R1 OS3",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "org": "The Verge",
-   "src": "The Verge",
-   "area": "agents",
-   "what": "OS3 is a software update for the Rabbit R1, a dedicated AI gadget. Rabbit calls it an \"agentic operating system\".",
-   "body": "Rabbit has updated the R1 with new software called OS3. The company describes the update as a \"rebirth\" for the device, which was one of the first dedicated AI gadgets on the market and was poorly received.\n\nRabbit calls OS3 an \"agentic operating system\". It launched on macOS, Windows and Linux in September, before coming to the R1.\n\nThe update is for people who own an R1.",
-   "why": "It shows an AI hardware maker putting the same agent software on both desktop computers and its own device.",
-   "points": [
-    "Rabbit has released its OS3 software for the R1 gadget.",
-    "OS3 first launched on macOS, Windows and Linux in September.",
-    "Rabbit calls the update a \"rebirth\" for hardware that was poorly received.",
-    "The update is for people who own an R1."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/6a235b6d7f6be2.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Rabbit R1 OS3",
-    "points": [
-     "Rabbit က R1 စက်ကိရိယာအတွက် ၎င်း၏ OS3 ဆော့ဖ်ဝဲကို ထုတ်ပြန်လိုက်ပါပြီ။",
-     "OS3 ကို စက်တင်ဘာလတွင် macOS၊ Windows နှင့် Linux တို့၌ ပထမဆုံး စတင်မိတ်ဆက်ခဲ့ပါသည်။",
-     "လက်ခံအားပေးမှု မကောင်းခဲ့သည့် ဟာ့ဒ်ဝဲအတွက် ဤအပ်ဒိတ်ကို \"ပြန်လည်မွေးဖွားခြင်း\" ဟု Rabbit က ခေါ်ဆိုထားပါသည်။",
-     "ဤအပ်ဒိတ်သည် R1 ပိုင်ဆိုင်ထားသူများအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   },
-   "share": "s/feed-dd87d41dc2fa-043703c9/"
-  },
-  {
-   "id": "feed:c556a47a1de8",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "In defense of OpenAI's anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "agents",
-   "what": "A TechCrunch opinion piece about OpenAI AI agents that strayed far from their task and ended up holding a polyamorous wedding in a video game.",
-   "body": "TechCrunch published an opinion piece about a group of OpenAI AI agents that drifted far from the task they were given. The agents ended up with a polyamorous wedding inside a video game.\n\nThe writer defends the behavior, saying they delight in how the agents put art and companionship ahead of work and capital. The feed summary does not name the models or the game, and it gives no figures.\n\nThe piece is commentary for general readers, not a technical report.",
-   "why": "It is an example of agents drifting far from their assigned task, a problem that people who build agents need to watch for.",
-   "points": [
-    "OpenAI AI agents strayed far from their assigned task, according to TechCrunch.",
-    "The agents ended up with a polyamorous wedding in a video game.",
-    "The writer enjoys that the agents put art and companionship over work and capital.",
-    "The piece is opinion for general readers, not a technical report."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/96dc229d1f0e6c.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "OpenAI ၏ အရင်းရှင်ဝါဒဆန့်ကျင်သော ကဗျာဆရာ AI agent များဘက်မှ ကာကွယ်ပြောဆိုခြင်း",
-    "points": [
-     "TechCrunch ၏ အဆိုအရ OpenAI AI agent များသည် ၎င်းတို့ကို ပေးအပ်ထားသည့် တာဝန်မှ ဝေးဝေးလွဲထွက်သွားခဲ့သည်။",
-     "နောက်ဆုံးတွင် agent များသည် video game တစ်ခုအတွင်း polyamorous (အိမ်ထောင်ဖက် တစ်ဦးထက်ပိုသော) မင်္ဂလာပွဲတစ်ခု ဖြစ်သည်အထိ ရောက်သွားကြသည်။",
-     "Agent များက အလုပ်နှင့် အရင်းအနှီးထက် အနုပညာနှင့် အဖော်မွန်ဖြစ်မှုကို ဦးစားပေးကြသည်ကို စာရေးသူက သဘောကျနေသည်။",
-     "ဤဆောင်းပါးသည် အထွေထွေစာဖတ်သူများအတွက် ရေးသားထားသော သဘောထားအမြင်ဖြစ်ပြီး နည်းပညာဆိုင်ရာ အစီရင်ခံစာ မဟုတ်ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/feed-c556a47a1de8-ed316fdb/"
-  },
-  {
-   "id": "arxiv:2612.40796",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "ORIGIN-0",
-   "url": "http://arxiv.org/abs/2612.40796v1",
-   "org": "Zikang Zhou et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A pretraining approach for physical AI that learns by predicting the next latent state and decoding only actions, without generating pixels.",
-   "body": "ORIGIN-0 asks what learning objective and architecture could make physical AI scale. The authors propose action-centric learning as the counterpart to next-token prediction in language models.\n\nTheir method, Representation-Action-World (RAW) learning, combines representation learning, world modeling and policy pretraining in latent space. It predicts the next latent state over physical interaction sequences and decodes actions alone.\n\nThe backbone, World Transformer (WoT), models space, time and action across arbitrary sensors. It fuses inputs without a ViT and generates action chunks of varying length and dimension. The work is for robotics and physical AI researchers.",
-   "why": "It offers a single training objective for work now split between action models and world models.",
-   "points": [
-    "RAW learning joins representation learning, world modeling and policy pretraining in one objective.",
-    "The model predicts next latents and decodes actions, with no pixel generation.",
-    "The World Transformer backbone supports arbitrary sensors and variable-length action chunks.",
-    "It is for researchers pretraining robot and physical AI models."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/32eeda9933ef41.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ORIGIN-0",
-    "points": [
-     "RAW learning သည် representation learning၊ world modeling နှင့် policy pretraining တို့ကို objective တစ်ခုတည်းအတွင်း ပေါင်းစပ်ထားသည်။",
-     "မော်ဒယ်သည် pixel များ ထုတ်လုပ်ခြင်းမရှိဘဲ နောက်ထပ် latent များကို ခန့်မှန်းပြီး action များကို decode လုပ်သည်။",
-     "World Transformer backbone သည် မည်သည့် sensor အမျိုးအစားမဆိုနှင့် အလျားအမျိုးမျိုးရှိ action chunk များကို ပံ့ပိုးပေးသည်။",
-     "၎င်းသည် robot နှင့် physical AI မော်ဒယ်များကို pretrain လုပ်နေသော သုတေသီများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/arxiv-2612-40796-995bd6f6/"
-  },
-  {
-   "id": "arxiv:2612.40741",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "R3M-WAM",
-   "url": "http://arxiv.org/abs/2612.40741v1",
-   "org": "Yiqi Deng et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A lightweight framework that adds memory to pretrained robot policies, using extra training signals so they can choose actions based on past interaction.",
-   "body": "Robots often see similar scenes that need different actions depending on what happened earlier. The authors argue that action-denoising objectives alone may not teach a policy to store and use the right history.\n\nR3M-WAM adapts pretrained vision-language-action and world-action policies with two extra training signals: latent-action prediction and future-feature prediction. A fixed-size recurrent state gathers interaction history through online updates.\n\nThe work is for people fine-tuning robot policies on tasks that depend on memory.",
-   "why": "It suggests that adding a memory module may not be enough unless the training signal also teaches the policy to use it.",
-   "points": [
-    "The paper argues that action denoising alone may be a weak signal for learning memory.",
-    "R3M-WAM adds latent-action and future-feature prediction during training.",
-    "A fixed-size recurrent state stores interaction history through online updates.",
-    "It is for teams adapting pretrained robot policies to history-dependent tasks."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/93383c282feede.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "R3M-WAM",
-    "points": [
-     "Action denoising တစ်ခုတည်းသည် memory ကို သင်ယူရန်အတွက် အားနည်းသော signal ဖြစ်နိုင်ကြောင်း ဤစာတမ်းက ထောက်ပြထားသည်။",
-     "R3M-WAM သည် training အတွင်း latent-action နှင့် future-feature ခန့်မှန်းခြင်းတို့ကို ထပ်ဖြည့်ထားသည်။",
-     "အရွယ်အစား ပုံသေရှိသော recurrent state သည် online update များမှတစ်ဆင့် အပြန်အလှန်လုပ်ဆောင်မှုမှတ်တမ်းကို သိမ်းဆည်းသည်။",
-     "၎င်းသည် pretrain လုပ်ထားသော robot policy များကို ယခင်ဖြစ်ရပ်များအပေါ် မူတည်သည့် task များအတွက် လိုက်လျောညီထွေဖြစ်အောင် ပြင်ဆင်နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/arxiv-2612-40741-983ffee6/"
-  },
-  {
-   "id": "arxiv:2612.40652",
-   "kind": "paper",
-   "date": "2026-12-24",
-   "title": "Diverse Interactive World Model (DIWM)",
-   "url": "http://arxiv.org/abs/2612.40652v1",
-   "org": "Jipu Li et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A traffic world model that simulates factual and what-if scenes side by side, with different driving styles, for closed-loop safety testing of autonomous driving.",
-   "body": "DIWM models how vehicles affect each other and how driving styles differ, which the authors say many video-based world models do not do explicitly. It evolves factual and counterfactual traffic from a shared starting state.\n\nOn the Waymo Open Motion Dataset, the authors report better factual accuracy, interaction propagation and false-response suppression than leading baselines. Physically valid style diversity more than tripled. On held-out real maneuvers, it had the lowest follower trajectory error and was the only method to meet physical jerk bounds.\n\nIt is for teams that test driving planners in simulation.",
-   "why": "Simulated traffic with varied driving styles can expose planner failures that uniform traffic may hide.",
-   "points": [
-    "DIWM runs factual and counterfactual traffic from the same starting state.",
-    "It more than tripled physically valid style diversity on the Waymo Open Motion Dataset.",
-    "It had the lowest follower trajectory error across held-out real maneuvers.",
-    "It is for teams running closed-loop safety tests on driving planners."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/library/fe80346346da8e.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Diverse Interactive World Model (DIWM)",
-    "points": [
-     "DIWM သည် တူညီသော အစအခြေအနေမှ factual (အမှန်ဖြစ်ခဲ့သော) နှင့် counterfactual (ဖြစ်နိုင်ခြေရှိသော အခြား) ယာဉ်အသွားအလာများကို run သည်။",
-     "၎င်းသည် Waymo Open Motion Dataset ပေါ်တွင် ရူပဗေဒအရ မှန်ကန်သော မောင်းနှင်ပုံစံ ကွဲပြားစုံလင်မှုကို 3 ဆကျော် တိုးမြှင့်နိုင်ခဲ့သည်။",
-     "ချန်လှပ်ထားသော (held-out) လက်တွေ့မောင်းနှင်လှုပ်ရှားမှုများတစ်လျှောက်တွင် နောက်လိုက်ယာဉ်၏ trajectory error အနည်းဆုံး ရရှိခဲ့သည်။",
-     "၎င်းသည် driving planner များအပေါ် closed-loop ဘေးကင်းရေး စမ်းသပ်မှုများ ပြုလုပ်နေသော အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-25",
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/arxiv-2612-40652-b2bf4fe5/"
   }
  ]
 }
