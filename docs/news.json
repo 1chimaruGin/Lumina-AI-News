@@ -2456,6 +2456,67 @@
  ],
  "items": [
   {
+   "id": "curated:grimoarena",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "GrimoArena",
+   "url": "https://huggingface.co/datasets/Sharpa-Robotics/GrimoArena",
+   "urls": [
+    {
+     "name": "Hugging Face dataset",
+     "url": "https://huggingface.co/datasets/Sharpa-Robotics/GrimoArena"
+    },
+    {
+     "name": "Hugging Face models",
+     "url": "https://huggingface.co/Sharpa-Robotics/GrimoArena-checkpoints"
+    }
+   ],
+   "org": "Sharpa Robotics",
+   "src": "Hugging Face dataset and model cards",
+   "area": "vlm",
+   "what": "Open training data and ready-trained models for a robot on wheels with two human-like hands. It has 2,400 demos of 24 simulated tasks, such as tidying a desk or moving a pan to the stove, with camera and touch data. The 14 trained entries include pi-0.5, GR00T N1.7 and TouchWAM, so you can compare VLAs and world action models on the same jobs. The pages we read give no scores.",
+   "size": "2,400 demos, 878 GB in all or 21 to 102 GB per task",
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-grimoarena-9dc5553e/"
+  },
+  {
+   "id": "curated:pocketrua-4b",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "PocketRUA-4B",
+   "url": "https://huggingface.co/Derekshiii/PocketRUA-4B",
+   "org": "Derekshiii",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A small open VLM that controls a robot arm by writing code, trained on just two RTX 4090 cards with 48 GB each. In the maker's own simulated tests it solved 83.9% of standard LIBERO tries and 81% on the harder LIBERO-PRO, against 63% there for the earlier Fast-RUA-4B. The model card shows no real-robot results.",
+   "size": "4.5B, built on Qwen3.5-4B; 0.8B and 2B versions too",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "About 2.5 GB at 4-bit, but the full test setup also needs SAM3 and a robot simulator.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-pocketrua-4b-fb0536ce/"
+  },
+  {
+   "id": "curated:manina-4b-hd-2-0",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Manina-4B-HD-2.0",
+   "url": "https://huggingface.co/manina-ai/Manina-4B-HD-2.0",
+   "org": "Manina AI",
+   "src": "Hugging Face model card",
+   "area": "agents",
+   "what": "A small open VLM that finds where to click on computer and phone screens, even in 4K. In the makers' own runs it got 73.6% on the OSWorld-G screen test in one look, up from 62% for plain Qwen3.5-4B, and 76.6% when it zooms in for a second look. It rarely notices when the thing you asked for isn't on the screen.",
+   "size": "4B, built on Qwen3.5-4B",
+   "pc": "yes",
+   "pcnote": "The makers' 4-bit file is 2.7 GB and works in Ollama and LM Studio.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-manina-4b-hd-2-0-b4b079c5/"
+  },
+  {
    "id": "curated:grok-5-beta-opens-to-a-few-users",
    "kind": "post",
    "date": "2026-12-31",
