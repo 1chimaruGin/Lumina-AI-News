@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:32+09:00",
+ "updated": "2026-12-31T16:24+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,8 +708,8 @@
    "date": "2026-12-31",
    "period": "Dec 31",
    "by": "claude",
-   "lead": "US AI rules tighten January 1, as Gemini code theft and attacks push labs toward security.",
-   "point": "US AI rules tighten January 1, as Gemini code theft and attacks push labs toward security.",
+   "lead": "US AI rules tighten January 1, with a chip export law and New York's safety law.",
+   "point": "US AI rules tighten January 1, with a chip export law and New York's safety law.",
    "blocks": [
     {
      "id": "curated:us-chip-export-law-starts-january-1",
@@ -718,22 +718,16 @@
      "text": "The US will stop licensing sales of advanced AI chips to China and some other countries. Less advanced chips, such as NVIDIA's H200, can still be sold."
     },
     {
-     "id": "feed:cbb9f8e25f6f",
-     "area": "other",
-     "head": "FBI reportedly investigates Gemini code theft",
-     "text": "Hackers reportedly stole code from two recently released Gemini models. Google is said to be working with the FBI."
+     "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
+     "area": "frontier",
+     "head": "SpaceX reportedly trained Grok on Claude's answers",
+     "text": "The New York Times reports this went on secretly for over a year, against Anthropic's terms. SpaceX shut the projects down after Anthropic complained."
     },
     {
      "id": "curated:anthropic-puts-security-first-in-2027",
      "area": "other",
-     "head": "Anthropic puts security first in 2027",
-     "text": "CEO Dario Amodei says Anthropic was attacked this week but not compromised. Security comes first in 2027, even if new models slow down."
-    },
-    {
-     "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
-     "area": "frontier",
-     "head": "SpaceX reportedly trained Grok using Claude",
-     "text": "The New York Times says this went on secretly for over a year, against Anthropic's terms. SpaceX shut the projects down after Anthropic complained."
+     "head": "Anthropic confirms attack, puts security first",
+     "text": "CEO Dario Amodei says Anthropic was targeted this week but avoided being compromised. Security comes first in 2027, even if new models slow down."
     },
     {
      "id": "curated:new-york-s-ai-safety-law-starts-january-1",
@@ -745,28 +739,34 @@
      "id": "curated:openlam",
      "area": "vlm",
      "head": "OpenLAM lifts real-robot success",
-     "text": "These open models learn motion between video frames to help train robots. In the makers' tests, average success for pi-0.5 on a real robot rose from 54% to 78%.",
+     "text": "These open models learn the motion between video frames to help train robots. In the makers' tests, pi-0.5's average success rose from 54% to 78%.",
      "viz": {
       "kind": "compare",
-      "title": "Average pi-0.5 success on a real robot",
+      "title": "pi-0.5 success on a real YAM robot",
       "unit": "%",
       "rows": [
        {
         "label": "Without OpenLAM",
         "value": 54,
-        "note": "makers' own test"
+        "note": "average success"
        },
        {
         "label": "With OpenLAM",
         "value": 78,
-        "note": "makers' own test"
+        "note": "average success, makers' own tests"
        }
       ]
      }
+    },
+    {
+     "id": "curated:1x-starts-delivering-neo-home-robots",
+     "area": "vlm",
+     "head": "1X delivers its first NEO home robots",
+     "text": "The first went to friends of the team who had pre-ordered. 1X says NEO works by itself using an onboard world model, though success varies by task."
     }
    ],
-   "trend": "Security and control are now central: governments are adding rules, while labs guard their code and models.",
-   "focus": "Look past easy simulated tests: SPAR-4B reports 99.55% on LIBERO but about 16% on RoboDojo. In another study, 27.0% of world-model \"successes\" failed when replayed in a simulator.",
+   "trend": "Security and control are moving to the center of AI. New laws, attacks and disputes over model use all point that way.",
+   "focus": "Be careful with simulated wins: 27% of world-model sequences marked successful failed on replay in LIBERO. SPAR-4B scored 99.55% on LIBERO but only about 16% on RoboDojo.",
    "refs": [
     {
      "id": "curated:us-chip-export-law-starts-january-1",
@@ -776,11 +776,11 @@
      "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
     },
     {
-     "id": "feed:cbb9f8e25f6f",
-     "title": "Google's Gemini AI code breach is being investigated by the FBI",
-     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-     "src": "The Verge",
-     "share": "s/2026-12/31/feed-cbb9f8e25f6f-cf812553/"
+     "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
+     "title": "SpaceX reportedly trained Grok on Claude's answers",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+     "src": "Reuters via Yahoo Finance, The Next Web and The Decoder, on a New York Times report",
+     "share": "s/2026-12/31/curated-spacex-reportedly-trained-grok-on-claude-s-answers-7e99c539/"
     },
     {
      "id": "curated:anthropic-puts-security-first-in-2027",
@@ -788,13 +788,6 @@
      "url": "https://www.benzinga.com/markets/tech/26/12/64522221/anthropic-ceo-dario-amodei-avoided-attacks-security-top-priority-new-year",
      "src": "Benzinga and CASRAI reports on Amodei's X post",
      "share": "s/2026-12/31/curated-anthropic-puts-security-first-in-2027-24a397a4/"
-    },
-    {
-     "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
-     "title": "SpaceX reportedly trained Grok on Claude's answers",
-     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
-     "src": "Reuters via Yahoo Finance, The Next Web and The Decoder, on a New York Times report",
-     "share": "s/2026-12/31/curated-spacex-reportedly-trained-grok-on-claude-s-answers-7e99c539/"
     },
     {
      "id": "curated:new-york-s-ai-safety-law-starts-january-1",
@@ -809,52 +802,59 @@
      "url": "https://primotion-ai.github.io/OpenLAM/",
      "src": "OpenLAM project page and Hugging Face model card",
      "share": "s/2026-12/31/curated-openlam-d3af4a89/"
+    },
+    {
+     "id": "curated:1x-starts-delivering-neo-home-robots",
+     "title": "1X starts delivering NEO home robots",
+     "url": "https://www.1x.tech/discover/1x-delivery-update",
+     "src": "1X delivery update",
+     "share": "s/2026-12/31/curated-1x-starts-delivering-neo-home-robots-4aa46867/"
     }
    ],
    "my": {
-    "lead": "Gemini code ခိုးယူမှုနှင့် တိုက်ခိုက်မှုများက AI ဓာတ်ခွဲခန်းများကို လုံခြုံရေးဘက်သို့ တွန်းပို့နေချိန်တွင် US ၏ AI စည်းမျဉ်းများသည် January 1 မှစ၍ တင်းကျပ်လာမည်ဖြစ်သည်။",
-    "trend": "လုံခြုံရေးနှင့် ထိန်းချုပ်မှုသည် ယခုအခါ အဓိကကျလာသည်။ အစိုးရများက စည်းမျဉ်းများ ထပ်တိုးနေပြီး ဓာတ်ခွဲခန်းများက ၎င်းတို့၏ code နှင့် model များကို ကာကွယ်နေကြသည်။",
-    "focus": "လွယ်ကူသော simulation စမ်းသပ်မှုများထက် ကျော်လွန်၍ ကြည့်ရန်လိုသည်။ SPAR-4B သည် LIBERO တွင် 99.55% ရသော်လည်း RoboDojo တွင် 16% ခန့်သာ ရကြောင်း ဖော်ပြသည်။ အခြားလေ့လာမှုတစ်ခုတွင် world-model ၏ \"အောင်မြင်မှုများ\" အနက် 27.0% သည် simulator တွင် ပြန်လည်စမ်းသပ်သောအခါ မအောင်မြင်ခဲ့ပါ။",
-    "src": "d2af9a35923c",
+    "lead": "ချစ်ပ်တင်ပို့မှုဥပဒေနှင့် New York ၏ ဘေးကင်းရေးဥပဒေတို့ဖြင့် US ၏ AI စည်းမျဉ်းများသည် ဇန်နဝါရီ 1 ရက်တွင် ပိုမိုတင်းကျပ်လာမည်ဖြစ်သည်။",
+    "trend": "လုံခြုံရေးနှင့် ထိန်းချုပ်မှုသည် AI ၏ အဓိကနေရာသို့ ရောက်ရှိလာနေသည်။ ဥပဒေသစ်များ၊ တိုက်ခိုက်မှုများနှင့် model အသုံးပြုမှုဆိုင်ရာ အငြင်းပွားမှုများက ယင်းအချက်ကို ညွှန်ပြနေသည်။",
+    "focus": "Simulation တွင်ရသော အောင်မြင်မှုများကို သတိထားရန်လိုသည်- LIBERO တွင် အောင်မြင်သည်ဟု သတ်မှတ်ခံရသော world-model sequence များ၏ 27% သည် ပြန်လည်စမ်းသပ်ရာ၌ မအောင်မြင်ခဲ့ပါ။ SPAR-4B သည် LIBERO တွင် 99.55% ရသော်လည်း RoboDojo တွင် 16% ခန့်သာ ရခဲ့သည်။",
+    "src": "0545dbf47e58",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "US ၏ chip တင်ပို့မှုဥပဒေ January 1 တွင် စတင်မည်",
-      "text": "US သည် အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်ထုတ်ပေးမှုကို ရပ်ဆိုင်းမည်ဖြစ်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်ပိုနိမ့်သော chip များကို ဆက်လက်ရောင်းချနိုင်သည်။"
+      "head": "US ၏ ချစ်ပ်တင်ပို့မှုဥပဒေ ဇန်နဝါရီ 1 ရက်တွင် စတင်မည်",
+      "text": "US သည် အဆင့်မြင့် AI ချစ်ပ်များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်ချပေးခြင်းကို ရပ်ဆိုင်းမည်ဖြစ်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော ချစ်ပ်များကိုမူ ရောင်းချနိုင်ဆဲဖြစ်သည်။"
      },
      {
-      "head": "Gemini code ခိုးယူမှုကို FBI စုံစမ်းနေဟုဆို",
-      "text": "Hacker များသည် မကြာသေးမီက ထုတ်ပြန်ထားသော Gemini model နှစ်ခုမှ code များကို ခိုးယူခဲ့ကြောင်း သိရသည်။ Google သည် FBI နှင့် ပူးပေါင်းဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
+      "head": "SpaceX သည် Claude ၏ အဖြေများဖြင့် Grok ကို လေ့ကျင့်ခဲ့သည်ဟုဆို",
+      "text": "ယင်းသို့ Anthropic ၏ စည်းကမ်းချက်များကို ဆန့်ကျင်ကာ တစ်နှစ်ကျော်ကြာ လျှို့ဝှက်လုပ်ဆောင်ခဲ့ကြောင်း The New York Times က ဖော်ပြသည်။ Anthropic ၏ တိုင်ကြားမှုအပြီးတွင် SpaceX က အဆိုပါ project များကို ရပ်ဆိုင်းခဲ့သည်။"
      },
      {
-      "head": "Anthropic က 2027 တွင် လုံခြုံရေးကို ဦးစားပေးမည်",
-      "text": "Anthropic သည် ယခုသီတင်းပတ်တွင် တိုက်ခိုက်ခံခဲ့ရသော်လည်း ထိုးဖောက်ခံရခြင်း မရှိကြောင်း CEO Dario Amodei က ပြောသည်။ Model အသစ်များ နှေးကွေးသွားစေကာမူ 2027 တွင် လုံခြုံရေးကို ပထမဦးစားပေးမည်ဖြစ်သည်။"
+      "head": "Anthropic က တိုက်ခိုက်ခံရမှုကို အတည်ပြု၊ လုံခြုံရေးကို ဦးစားပေးမည်",
+      "text": "Anthropic သည် ယခုအပတ်တွင် ပစ်မှတ်ထားခံခဲ့ရသော်လည်း ထိုးဖောက်ခံရခြင်းမှ ရှောင်ရှားနိုင်ခဲ့ကြောင်း CEO Dario Amodei က ဆိုသည်။ Model အသစ်များ နှေးကွေးသွားစေကာမူ 2027 တွင် လုံခြုံရေးကို ပထမဦးစားပေးမည်ဖြစ်သည်။"
      },
      {
-      "head": "SpaceX က Claude ကို သုံး၍ Grok ကို လေ့ကျင့်ခဲ့ဟုဆို",
-      "text": "ဤလုပ်ဆောင်မှုသည် Anthropic ၏ စည်းကမ်းချက်များကို ဆန့်ကျင်လျက် တစ်နှစ်ကျော်ကြာ လျှို့ဝှက်စွာ ဆက်လက်ဖြစ်ပေါ်ခဲ့ကြောင်း The New York Times က ဆိုသည်။ Anthropic က တိုင်ကြားပြီးနောက် SpaceX သည် အဆိုပါ project များကို ရပ်ဆိုင်းခဲ့သည်။"
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ ဇန်နဝါရီ 1 ရက်တွင် စတင်မည်",
+      "text": "အကြီးဆုံး AI developer များသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်။ ပြင်းထန်သော ဖြစ်ရပ်များကို 72 နာရီအတွင်း သတင်းပို့ရမည်ဖြစ်ပြီး လူများ ချက်ချင်းအန္တရာယ်ရှိပါက 24 နာရီအတွင်း ပို့ရမည်။"
      },
      {
-      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ January 1 တွင် စတင်မည်",
-      "text": "အကြီးဆုံး AI developer များသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်။ ပြင်းထန်သော ဖြစ်ရပ်များကို 72 နာရီအတွင်း၊ လူများ ချက်ချင်းအန္တရာယ်ရှိပါက 24 နာရီအတွင်း အစီရင်ခံရမည်။"
-     },
-     {
-      "head": "OpenLAM က စက်ရုပ်အစစ်၏ အောင်မြင်နှုန်းကို မြှင့်တင်",
-      "text": "ဤ open model များသည် စက်ရုပ်များ လေ့ကျင့်ရာတွင် အထောက်အကူဖြစ်စေရန် video frame များကြားရှိ လှုပ်ရှားမှုကို သင်ယူသည်။ ဖန်တီးသူများ၏ စမ်းသပ်မှုများတွင် စက်ရုပ်အစစ်ပေါ်ရှိ pi-0.5 ၏ ပျမ်းမျှအောင်မြင်နှုန်းသည် 54% မှ 78% သို့ မြင့်တက်ခဲ့သည်။",
+      "head": "OpenLAM က စက်ရုပ်အစစ်၏ အောင်မြင်မှုကို မြှင့်တင်",
+      "text": "ဤ open model များသည် စက်ရုပ်များ လေ့ကျင့်ရာတွင် အထောက်အကူဖြစ်စေရန် ဗီဒီယို frame များကြားရှိ လှုပ်ရှားမှုကို သင်ယူသည်။ ဖန်တီးသူများ၏ စမ်းသပ်မှုတွင် pi-0.5 ၏ ပျမ်းမျှအောင်မြင်မှုသည် 54% မှ 78% သို့ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "စက်ရုပ်အစစ်ပေါ်ရှိ pi-0.5 ၏ ပျမ်းမျှအောင်မြင်နှုန်း",
+       "title": "YAM စက်ရုပ်အစစ်ပေါ်ရှိ pi-0.5 ၏ အောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
          "label": "OpenLAM မပါဘဲ",
-         "note": "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
+         "note": "ပျမ်းမျှအောင်မြင်မှု"
         },
         {
          "label": "OpenLAM ဖြင့်",
-         "note": "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
+         "note": "ပျမ်းမျှအောင်မြင်မှု၊ ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
         }
        ]
       }
+     },
+     {
+      "head": "1X က ပထမဆုံး NEO အိမ်သုံးစက်ရုပ်များကို ပေးပို့",
+      "text": "ပထမဆုံးစက်ရုပ်များကို ကြိုတင်မှာယူထားသော အဖွဲ့၏ မိတ်ဆွေများထံ ပေးပို့ခဲ့သည်။ NEO သည် စက်တွင်းပါ world model ကို အသုံးပြု၍ ကိုယ်တိုင်အလုပ်လုပ်သည်ဟု 1X က ဆိုသော်လည်း အောင်မြင်မှုမှာ လုပ်ငန်းအလိုက် ကွဲပြားသည်။"
      }
     ]
    }
@@ -2463,8 +2463,8 @@
    "pcnote": "The mobile version is about 2.5 GB of files in all.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/b1e966df142d8c.webp",
-   "art_by": "reuse",
+   "art": "art/97eaed139fedab.webp",
+   "art_by": "flux",
    "my": {
     "title": "DreamLite2 open weights",
     "points": [
@@ -2501,8 +2501,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/8ce5c74ce04908.webp",
-   "art_by": "reuse",
+   "art": "art/5de68c769099ec.webp",
+   "art_by": "flux",
    "my": {
     "title": "အမေရိကန်၏ chip တင်ပို့မှုဥပဒေ January 1 တွင် စတင်မည်",
     "points": [
@@ -2545,8 +2545,8 @@
    "pcnote": "It runs in a current Chrome or Edge browser.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/a8fb1720d03e65.webp",
-   "art_by": "reuse",
+   "art": "art/1e7bfb8510ed7e.webp",
+   "art_by": "flux",
    "my": {
     "title": "Pocket Avatar",
     "points": [
@@ -2598,8 +2598,8 @@
    "pc": "cloud",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/ab2978832ef283.webp",
-   "art_by": "reuse",
+   "art": "art/cdd8faaa376ddc.webp",
+   "art_by": "flux",
    "my": {
     "title": "XeeVision-1-9B",
     "points": [
@@ -2642,8 +2642,8 @@
    "pcnote": "About 68 GB at 4-bit, more than your graphics card and memory hold together.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/f4d8dc6eae6a00.webp",
-   "art_by": "reuse",
+   "art": "art/554211db5cd874.webp",
+   "art_by": "flux",
    "my": {
     "title": "LLaDA3.0-Air-Preview",
     "points": [
@@ -2690,8 +2690,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/271937b4aba9a2.webp",
-   "art_by": "reuse",
+   "art": "art/65b02d63ce79fd.webp",
+   "art_by": "flux",
    "my": {
     "title": "Tesla က Anthropic နှင့် ရေရှည်သဘောတူညီချက် လက်မှတ်ရေးထိုးခဲ့ကြောင်း Musk ပြောကြား",
     "points": [
@@ -2738,8 +2738,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/89435cfed0ddc2.webp",
-   "art_by": "reuse",
+   "art": "art/5aa0457bd2472e.webp",
+   "art_by": "flux",
    "my": {
     "title": "Anthropic က ဖောက်ထွင်းဝင်ရောက်ရန် ကြိုးပမ်းမှုများကို တားဆီးခဲ့ကြောင်း သတင်းထွက်ပေါ်",
     "points": [
@@ -2794,8 +2794,8 @@
    "pc": "cloud",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/d9021c07e9deee.webp",
-   "art_by": "reuse",
+   "art": "art/83951168482cb9.webp",
+   "art_by": "flux",
    "my": {
     "title": "SpaceX သည် Claude ၏ အဖြေများဖြင့် Grok ကို လေ့ကျင့်ခဲ့ကြောင်း သတင်းထွက်",
     "points": [
@@ -2848,8 +2848,8 @@
    "pcnote": "About 18 GB at 4-bit for the 33B base model, before its text part. The makers give no memory figure on the model page.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/185b309cafe5b7.webp",
-   "art_by": "reuse",
+   "art": "art/2856dc1a5a7fb1.webp",
+   "art_by": "flux",
    "my": {
     "title": "CineLong",
     "points": [
@@ -2907,8 +2907,8 @@
    "pcnote": "The full file is about 9 GB, so it should fit your 16 GB. The makers' speed figures come from a bigger RTX 5090D.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/5bc10845d7c6a2.webp",
-   "art_by": "reuse",
+   "art": "art/e0f8dcc6a45d8a.webp",
+   "art_by": "flux",
    "my": {
     "title": "SPAR-4B",
     "points": [
@@ -3049,8 +3049,8 @@
    "pc": "cloud",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/8614640a826db8.webp",
-   "art_by": "reuse",
+   "art": "art/490bbd98178a16.webp",
+   "art_by": "flux",
    "my": {
     "title": "WeaveWAM",
     "points": [
@@ -3092,8 +3092,8 @@
    "pc": "cloud",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/fabbf810d2b0a5.webp",
-   "art_by": "reuse",
+   "art": "art/3b10d164bb470e.webp",
+   "art_by": "flux",
    "my": {
     "title": "VisionCoder",
     "points": [
@@ -3140,8 +3140,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/460ab338c8a638.webp",
-   "art_by": "reuse",
+   "art": "art/66410c9cb6cea5.webp",
+   "art_by": "flux",
    "my": {
     "title": "Anthropic က 2027 တွင် လုံခြုံရေးကို ဦးစားပေးမည်",
     "points": [
@@ -3194,8 +3194,8 @@
    "pcnote": "About 157 GB at 4-bit, far more than your PC can hold.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/c21d0e7d595436.webp",
-   "art_by": "reuse",
+   "art": "art/5c2fc0659d200e.webp",
+   "art_by": "flux",
    "my": {
     "title": "Xing4.1-Flash",
     "points": [
@@ -3248,8 +3248,8 @@
    "pcnote": "The pi-0.5 robot policies are about 14 GB each as stored, and smaller in lower precision.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/2136ed9354c035.webp",
-   "art_by": "reuse",
+   "art": "art/b2dad2fff06ce6.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenLAM",
     "points": [
@@ -3306,8 +3306,8 @@
    "pcnote": "About 3.5 GB at 4-bit, but the code to run it isn't out yet.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/f651b663bd024c.webp",
-   "art_by": "reuse",
+   "art": "art/13c5c4e69f3b11.webp",
+   "art_by": "flux",
    "my": {
     "title": "GRAM",
     "points": [
@@ -3365,8 +3365,8 @@
    "pcnote": "The main file is about 10 GB at half precision, plus a text encoder and a depth model. The maker tested it only on a data center GPU.",
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/df6afe9d35fcf7.webp",
-   "art_by": "reuse",
+   "art": "art/d40f40df5df275.webp",
+   "art_by": "flux",
    "my": {
     "title": "UniMundi",
     "points": [
@@ -4162,6 +4162,95 @@
     "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/31/paper-2612-48994-adfbfa26/"
+  },
+  {
+   "id": "paper:2612.47616",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+   "url": "https://huggingface.co/papers/2612.47616",
+   "src": "Hugging Face Papers",
+   "area": "media",
+   "what": "This paper presents a framework that generates the in-between frames for line-art drawings. It predicts sparse point paths with constrained endpoints to guide the motion.",
+   "body": "This paper describes a generative framework for line-art inbetweening, the task of filling in the frames between drawings.\n\nThe framework predicts sparse point trajectories that are constrained at their endpoints. It then uses motion sparse attention to keep strokes continuous while reducing computation. The summary gives no benchmark scores or speed figures.\n\nIt is for people who build animation and line-art tools.",
+   "why": "Keeping strokes continuous at lower compute cost could make generated in-between frames more practical in animation tools.",
+   "points": [
+    "The framework generates in-between frames for line art.",
+    "It predicts sparse point trajectories that are constrained at their endpoints.",
+    "Motion sparse attention keeps strokes continuous and reduces computation.",
+    "It is relevant to people who build animation tools."
+   ],
+   "types": [
+    "video"
+   ],
+   "score": 16,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/cb41abcd6edf32.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Generative Line-Art Inbetweening အတွက် ရွေ့လျားမှု ဆက်စပ်ကိုက်ညီခြင်းကို သင်ယူခြင်း",
+    "points": [
+     "ဤ framework သည် line art အတွက် ကြားခံ frame များကို ဖန်တီးပေးပါသည်။",
+     "၎င်းသည် အစွန်းမှတ်များတွင် ကန့်သတ်ထားသော sparse point trajectory (အမှတ်အနည်းငယ်၏ ရွေ့လျားလမ်းကြောင်း) များကို ခန့်မှန်းပါသည်။",
+     "Motion sparse attention သည် မျဉ်းကြောင်းများကို အဆက်မပြတ်စေရန် ထိန်းပေးပြီး တွက်ချက်မှုကို လျှော့ချပေးပါသည်။",
+     "၎င်းသည် animation ကိရိယာများ တည်ဆောက်သူများနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-31",
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-47616-49e7d652/"
+  },
+  {
+   "id": "paper:2612.48731",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "url": "https://huggingface.co/papers/2612.48731",
+   "org": "HexaFuture",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "VisionCoder is a multimodal model that watches a video of an object and writes a simulation program that rebuilds it as an interactive 3D object.",
+   "body": "VisionCoder learns about the physical world by turning video into code. It rebuilds an interactive 3D object as a simulation program, and a physics engine runs the program to check feasibility, appearance and dynamics.\n\nThe team built VisionCoder-Sim, with 6,311 interactive objects across 1,309 categories. They trained the model from Qwen4-35B-A3B with supervised fine-tuning and agentic reinforcement learning, keeping the vision encoder and projector frozen. Training needs no human labels, reference code or robot trajectories.\n\nThe authors say it transfers zero-shot beyond single-object reconstruction, its only training task. It is for researchers working on physical understanding in multimodal models.",
+   "why": "It offers a way to train physical understanding using 3D assets and a physics engine, without human labels or robot data.",
+   "points": [
+    "VisionCoder turns video of an object into a runnable simulation program.",
+    "The VisionCoder-Sim dataset has 6,311 interactive objects across 1,309 categories.",
+    "It is trained from Qwen4-35B-A3B with a frozen vision encoder and projector.",
+    "Training uses no human labels, reference code or robot trajectories."
+   ],
+   "types": [
+    "vlm",
+    "3d"
+   ],
+   "score": 10,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.48731v1/paradigm.png",
+    "credit": "Figure from the paper by HexaFuture, arXiv 2612.48731",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.48731"
+   },
+   "my": {
+    "title": "VisionCoder: ကမ္ဘာကို Run နိုင်သော Code အဖြစ် ပြန်လည်တည်ဆောက်ခြင်းဖြင့် ရူပဗေဒဆိုင်ရာ နားလည်မှုကို အားဖြည့်ခြင်း",
+    "points": [
+     "VisionCoder သည် အရာဝတ္ထုတစ်ခု၏ video ကို run နိုင်သော simulation program အဖြစ် ပြောင်းလဲပေးပါသည်။",
+     "VisionCoder-Sim dataset တွင် အမျိုးအစား 1,309 ခုမှ အပြန်အလှန်တုံ့ပြန်နိုင်သော အရာဝတ္ထု 6,311 ခု ပါဝင်ပါသည်။",
+     "၎င်းကို vision encoder နှင့် projector ကို ပုံသေထားလျက် Qwen4-35B-A3B မှ လေ့ကျင့်ထားပါသည်။",
+     "လေ့ကျင့်ရာတွင် လူသားများ သတ်မှတ်ပေးသော label၊ ကိုးကား code သို့မဟုတ် robot trajectory များကို အသုံးမပြုပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-48731-50a8fba9/"
   },
   {
    "id": "curated:india-warns-officials-about-foreign-ai-tools",
@@ -5797,6 +5886,51 @@
    "share": "s/2026-12/31/arxiv-2612-48327-aaa10e8a/"
   },
   {
+   "id": "paper:2612.47164",
+   "kind": "paper",
+   "date": "2026-12-29",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://huggingface.co/papers/2612.47164",
+   "org": "worv-ai",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "WoRV-0 is a 9B vision-language model that controls robots. It was trained in simulation and uses memory, reasoning and a method called Adaptive Keypose to act.",
+   "body": "WoRV-0 is a 9B vision-language model from worv-ai that controls robots directly. It was trained in simulation.\n\nThe model remembers, reasons and acts through a method called Adaptive Keypose. The authors report high robot-control success with far less training compute than PEAR. The summary does not give exact success rates or compute figures.\n\nIt is for people who work on robot control and want to train on simulated demonstrations.",
+   "why": "It suggests that a fairly small model trained in simulation can control robots well without a very large compute budget.",
+   "points": [
+    "worv-ai presents WoRV-0, a 9B vision-language model for robot control.",
+    "It was trained in simulation and acts through a method called Adaptive Keypose.",
+    "The authors report high success with far less training compute than PEAR.",
+    "It is aimed at robotics teams interested in simulated training data."
+   ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
+   "score": 55,
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/56114b9b40f8dd.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "WoRV-0: Simulation မှ နမူနာပြသချက်များဖြင့် မှတ်ဉာဏ်နှင့် ဆင်ခြင်တွေးခေါ်မှုပါဝင်သော Native Robot Control",
+    "points": [
+     "worv-ai သည် robot ထိန်းချုပ်ရန်အတွက် 9B vision-language model ဖြစ်သော WoRV-0 ကို မိတ်ဆက်ထားပါသည်။",
+     "၎င်းကို simulation အတွင်း လေ့ကျင့်ထားပြီး Adaptive Keypose ဟုခေါ်သော နည်းလမ်းဖြင့် လုပ်ဆောင်ပါသည်။",
+     "PEAR ထက် များစွာနည်းသော လေ့ကျင့်ရေး compute ကို အသုံးပြု၍ အောင်မြင်မှုနှုန်း မြင့်မားကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားပါသည်။",
+     "Simulation ဖြင့် ရရှိသော လေ့ကျင့်ရေးဒေတာကို စိတ်ဝင်စားသည့် robotics အဖွဲ့များအတွက် ရည်ရွယ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-31",
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-47164-b87ce4b6/"
+  },
+  {
    "id": "paper:2612.47147",
    "kind": "paper",
    "date": "2026-12-29",
@@ -7319,6 +7453,50 @@
     "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/31/paper-2612-46632-6636b125/"
+  },
+  {
+   "id": "paper:2612.47186",
+   "kind": "paper",
+   "date": "2026-12-29",
+   "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+   "url": "https://huggingface.co/papers/2612.47186",
+   "org": "ARC Lab, Tencent",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "WorldBind is a video world model with a memory that combines 3D surface patches and past keyframes, so scenes stay consistent when the viewpoint changes.",
+   "body": "WorldBind is a video world model from ARC Lab, Tencent. It aims to keep generated scenes consistent as the camera moves away and returns.\n\nIts memory joins 3D surface elements, called surfels, with textures from past keyframes. It tracks surfaces in 2D and updates the 3D geometry only when rays from several views agree. Appearance is tied to trusted earlier keyframes.\n\nThe authors tested corrupted memory, repeated revisits and long roaming. They report less drift, a compact memory and better results than existing explicit 3D and retrieval-based systems. The abstract gives no exact scores. It is for people working on world models.",
+   "why": "Scenes that stay the same when revisited are needed for world models used in long, interactive sessions.",
+   "points": [
+    "ARC Lab, Tencent presents WorldBind, a video world model with hybrid memory.",
+    "It combines 3D surfel geometry with textures from past keyframes.",
+    "Geometry is updated only when rays from multiple views are consistent.",
+    "The authors report better results than existing explicit 3D and retrieval-based systems."
+   ],
+   "types": [
+    "world",
+    "video"
+   ],
+   "score": 11,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/33e72c991dc9e2.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "WorldBind: ရေရှည်တည်မြဲသော ကမ္ဘာဖန်တီးမှုအတွက် Surfel-Anchored Memory",
+    "points": [
+     "Tencent ၏ ARC Lab သည် hybrid memory ပါဝင်သော video world model ဖြစ်သည့် WorldBind ကို မိတ်ဆက်ထားပါသည်။",
+     "၎င်းသည် 3D surfel geometry ကို ယခင် keyframe များမှ texture များနှင့် ပေါင်းစပ်ထားပါသည်။",
+     "ရှုထောင့်များစွာမှ ray များ ကိုက်ညီမှသာ geometry ကို update ပြုလုပ်ပါသည်။",
+     "လက်ရှိ explicit 3D စနစ်များနှင့် retrieval-based စနစ်များထက် ပိုမိုကောင်းမွန်သော ရလဒ်များ ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-31",
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-47186-3695aff6/"
   },
   {
    "id": "paper:2612.45943",
@@ -20042,195 +20220,6 @@
     "art_ok": "2026-12-25"
    },
    "share": "s/curated-neutrino-2-4b5e3f3c/"
-  },
-  {
-   "id": "curated:wall-wm-2-0-vga-35b",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "WALL-WM 2.0 VGA-35B",
-   "org": "X Square Robot",
-   "src": "Hugging Face model card and its change history",
-   "area": "vlm",
-   "what": "A robot world model that first imagines a short video of a whole task step, then plans the moves for both arms. X Square Robot added its weights to the WALL-WM 2.0 family, which also has three smaller models from Dec 15. The model page gives no test scores yet.",
-   "points": [
-    "X Square Robot added the weights for this robot world model to its WALL-WM 2.0 family.",
-    "It first imagines a short video of a whole task step, then plans moves for both arms.",
-    "The family also has three smaller models from Dec 15.",
-    "The model page gives no test scores yet."
-   ],
-   "types": [
-    "vla",
-    "world",
-    "video"
-   ],
-   "size": "35B: a 33B video model (MiniMax-H3) plus a 2B action part",
-   "hot": true,
-   "pc": "no",
-   "pcnote": "The makers say it peaks at about 144 GB of GPU memory. For VGA, one of the smaller models, they describe a 32 GB GPU setup.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/9ab0366c65490e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "WALL-WM 2.0 VGA-35B",
-    "points": [
-     "X Square Robot သည် ဤ robot world model ၏ weights များကို ၎င်း၏ WALL-WM 2.0 မိသားစုထဲသို့ ထည့်လိုက်သည်။",
-     "ဤ model သည် လုပ်ငန်းအဆင့်တစ်ခုလုံး၏ ဗီဒီယိုတိုကို ဦးစွာ စိတ်ကူးပုံဖော်ပြီးနောက် လက်နှစ်ဖက်စလုံးအတွက် လှုပ်ရှားမှုများကို စီစဉ်သည်။",
-     "ဤမိသားစုတွင် Dec 15 က ထွက်ထားသော ပိုသေးငယ်သည့် model သုံးခုလည်း ပါဝင်သည်။",
-     "Model စာမျက်နှာတွင် စမ်းသပ်မှုရမှတ်များ မဖော်ပြထားသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   },
-   "share": "s/curated-wall-wm-2-0-vga-35b-d9a22772/"
-  },
-  {
-   "id": "curated:jevbot",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "JevBot",
-   "url": "https://huggingface.co/papers/2612.38446",
-   "urls": [
-    {
-     "name": "Hugging Face Papers",
-     "url": "https://huggingface.co/papers/2612.38446"
-    }
-   ],
-   "org": "Maincode Research and Peking University",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "vlm",
-   "what": "A robot agent that writes no text. It answers eight multiple-choice questions about the arm's next position in one pass, in about a third of a second. It worked in 100 of 120 real robot trials with no real-robot training data.",
-   "points": [
-    "JevBot is a robot agent from Maincode Research and Peking University that writes no text.",
-    "It answers eight multiple-choice questions about the arm's next position in one pass.",
-    "Each pass takes about a third of a second.",
-    "It worked in 100 of 120 real robot trials with no real-robot training data."
-   ],
-   "types": [
-    "vla"
-   ],
-   "hot": true,
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/d4ba35463b3ac9.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "JevBot",
-    "points": [
-     "JevBot သည် Maincode Research နှင့် Peking University တို့က ထုတ်လုပ်ထားသော စာသားလုံးဝမရေးသည့် robot agent ဖြစ်သည်။",
-     "၎င်းသည် စက်လက်တံ၏ နောက်ထပ်တည်နေရာနှင့် ပတ်သက်သော ရွေးချယ်စရာပါ မေးခွန်း 8 ခုကို တစ်ကြိမ်တည်း လုပ်ဆောင်ရုံဖြင့် ဖြေဆိုသည်။",
-     "တစ်ကြိမ်လုပ်ဆောင်လျှင် တစ်စက္ကန့်၏ သုံးပုံတစ်ပုံခန့် ကြာသည်။",
-     "စက်ရုပ်အစစ်မှ ရယူထားသော training data မပါဘဲ စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်မှု 120 ကြိမ်တွင် 100 ကြိမ် အောင်မြင်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   },
-   "share": "s/curated-jevbot-5be16467/"
-  },
-  {
-   "id": "curated:hy4-1-flash",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Hy4.1 flash",
-   "url": "https://huggingface.co/tencent/Hy4.1-flash",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/tencent/Hy4.1-flash"
-    }
-   ],
-   "org": "Tencent Hunyuan",
-   "src": "Hugging Face model card and PANews",
-   "area": "open",
-   "what": "A new open model that reads text and images, with 1M context. Tencent says it is better than Hy4 flash at office work, web page building and using a computer, at the same price. Early reports say it is also 25% faster and uses over 30% fewer tokens.",
-   "points": [
-    "Tencent Hunyuan's Hy4.1 flash is a new open model that reads text and images, with 1M context.",
-    "Tencent says it beats Hy4 flash at office work, web page building and using a computer.",
-    "The price is the same as Hy4 flash.",
-    "Early reports say it is 25% faster and uses over 30% fewer tokens."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "220B MoE, about 12B active, 1M context",
-   "hot": true,
-   "pc": "no",
-   "pcnote": "About 120 GB at 4-bit, far more than your GPU and RAM together.",
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/e67544177f7238.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Hy4.1 flash",
-    "points": [
-     "Tencent Hunyuan ၏ Hy4.1 flash သည် စာသားနှင့် ပုံများကို ဖတ်နိုင်ပြီး 1M context ပါဝင်သည့် open model အသစ်ဖြစ်သည်။",
-     "ရုံးလုပ်ငန်း၊ ဝဘ်စာမျက်နှာ တည်ဆောက်ခြင်းနှင့် ကွန်ပျူတာအသုံးပြုခြင်းတို့တွင် Hy4 flash ထက် ပိုကောင်းကြောင်း Tencent က ဆိုသည်။",
-     "ဈေးနှုန်းမှာ Hy4 flash နှင့် အတူတူပင်ဖြစ်သည်။",
-     "ကနဦးသတင်းများအရ 25% ပိုမြန်ပြီး token အသုံးပြုမှု 30% ကျော် လျော့နည်းသည်ဟု သိရသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   },
-   "share": "s/curated-hy4-1-flash-bd62bc3f/"
-  },
-  {
-   "id": "curated:imagining",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Imagining",
-   "url": "https://arxiv.org/abs/2612.38500",
-   "urls": [
-    {
-     "name": "arXiv",
-     "url": "https://arxiv.org/abs/2612.38500"
-    }
-   ],
-   "org": "Alibaba and CUHK",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "omni",
-   "what": "A training method that teaches an omni model when to speak and when to stay silent while it watches live video, using only text dialogues. The tuned Qwen3-Omni beat four open streaming models on five of six tests, and the code is out.",
-   "points": [
-    "Alibaba and CUHK made Imagining, a training method for omni models that watch live video.",
-    "It teaches models when to speak and when to stay silent, using only text dialogues.",
-    "The tuned Qwen3-Omni beat four open streaming models on five of six tests.",
-    "The code is out."
-   ],
-   "types": [
-    "omni"
-   ],
-   "hot": true,
-   "seen": "2026-12-24",
-   "by": "curated",
-   "art": "art/de3190ccd7f65c.webp",
-   "art_by": "grok",
-   "my": {
-    "title": "Imagining",
-    "points": [
-     "Alibaba နှင့် CUHK တို့သည် တိုက်ရိုက်ဗီဒီယိုကို ကြည့်ရှုသော omni model များအတွက် Imagining ဟုခေါ်သည့် training နည်းလမ်းကို ဖန်တီးခဲ့သည်။",
-     "၎င်းသည် စာသားဖြင့် အပြန်အလှန်ပြောဆိုမှုများကိုသာ အသုံးပြုပြီး မည်သည့်အချိန်တွင် စကားပြောရမည်၊ မည်သည့်အချိန်တွင် တိတ်ဆိတ်စွာနေရမည်ကို model များအား သင်ပေးသည်။",
-     "ချိန်ညှိထားသော Qwen3-Omni သည် စမ်းသပ်မှု 6 ခုအနက် 5 ခုတွင် open streaming model 4 ခုကို ကျော်လွန်ခဲ့သည်။",
-     "Code ကို ထုတ်ပြန်ပြီးဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-24",
-    "my_tries": 1
-   },
-   "share": "s/curated-imagining-9270c484/"
   }
  ]
 }
