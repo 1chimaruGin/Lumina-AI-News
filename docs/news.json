@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:32+09:00",
+ "updated": "2027-01-01T08:54+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,35 +708,35 @@
    "date": "2027-01-01",
    "period": "Jan 1",
    "by": "claude",
-   "lead": "US officials named common encryption methods to replace after AI labs' models helped expose weaknesses.",
-   "point": "US officials named common encryption methods to replace after AI labs' models helped expose weaknesses.",
+   "lead": "US officials want widely used encryption replaced after AI lab tests exposed new weaknesses.",
+   "point": "US officials want widely used encryption replaced after AI lab tests exposed new weaknesses.",
    "blocks": [
     {
      "id": "curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
      "area": "other",
-     "head": "US names encryption most at risk",
-     "text": "Old DSA signatures and some outdated methods should be replaced first. The widely used P-256 and Ed25519 should be phased out quickly; P-384 and P-521 are still trusted."
+     "head": "US names encryption weakened by AI-linked math",
+     "text": "Officials say old DSA signatures and some outdated methods should be replaced first. Widely used P-256 and Ed25519 should go quickly too, while P-384 and P-521 remain trusted."
     },
     {
      "id": "curated:chatgpt-desktop-app-sent-local-code-to-openai-in-tests",
      "area": "agents",
      "head": "ChatGPT desktop app uploaded local code",
-     "text": "Controlled tests found it sent changed project files, even with analytics and training turned off. Files can include saved passwords, and reports found no OpenAI reply yet."
+     "text": "Controlled tests found it sent changed project files, even with analytics and training turned off. Those files can include saved passwords, and reports found no OpenAI reply yet."
     },
     {
      "id": "curated:two-users-sue-anthropic-over-the-hidden-device-check",
      "area": "other",
-     "head": "Two users sue Anthropic over device check",
+     "head": "Two users sue Anthropic over hidden check",
      "text": "They say Claude Desktop inspected computers without asking. Anthropic calls it a fraud test on under 10% of personal accounts, and no court has ruled."
     },
     {
      "id": "curated:kinvas-wam",
      "area": "vlm",
      "head": "Kinvas-WAM doubles pi-0.5 in robot arm tests",
-     "text": "The model draws the robot's body into each picture to learn arm position. It averaged 82% against 40%, but in the makers' own tests with 27 tries per model.",
+     "text": "The model draws the robot's body into each picture to learn arm position. The makers ran only 27 tries per model, and code is not out yet.",
      "viz": {
       "kind": "compare",
-      "title": "Average success on five real tasks",
+      "title": "Average success on five real robot tasks",
       "unit": "%",
       "rows": [
        {
@@ -755,8 +755,8 @@
     {
      "id": "curated:egocraft-4b",
      "area": "vlm",
-     "head": "EgoCraft-4B learns from first-person human video",
-     "text": "This VLA trained on over 100,000 hours of human video and robot data. In the makers' real-robot tests, it beat pi-0.5 with half the examples per task.",
+     "head": "EgoCraft-4B learns robot moves from human video",
+     "text": "It trained on over 100,000 hours of first-person human video and robot data. In the makers' real-robot tests, it beat pi-0.5 with half the examples.",
      "viz": {
       "kind": "compare",
       "title": "Average success in real-robot tests",
@@ -776,14 +776,14 @@
      }
     },
     {
-     "id": "curated:agnes-3-1-flash",
+     "id": "hf:riverai-org/River-1-Base",
      "area": "open",
-     "head": "Agnes 3.1 Flash is an open model",
-     "text": "It reads text, images and video, and beats Qwen4-35B-A3B on the maker's coding test. It also makes up answers far more often."
+     "head": "River-1 Base weights listed on Hugging Face",
+     "text": "The text model has 2.66 trillion parameters and a 1M-token context. Its files total 5.32 TB, so it needs large hardware."
     }
    ],
-   "trend": "Desktop AI apps face growing questions about what they collect from users' computers. Many new model results still come only from their makers.",
-   "focus": "Kinvas-WAM and EgoCraft-4B both report real-robot gains over pi-0.5. ViTAct shows a tiny VLA can be trained for about $6.60, though only simulated results are shown.",
+   "trend": "Desktop AI apps face questions about what they collect from users' computers. In robotics and open models, most scores still come from the makers themselves.",
+   "focus": "Kinvas-WAM and EgoCraft-4B both pair robot control with visual or future-scene prediction, and both report beating pi-0.5 on real robots. Wait for outside tests before relying on the gaps.",
    "refs": [
     {
      "id": "curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
@@ -821,42 +821,42 @@
      "share": "s/2027-01/01/curated-egocraft-4b-810b9df5/"
     },
     {
-     "id": "curated:agnes-3-1-flash",
-     "title": "Agnes 3.1 Flash",
-     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
-     "src": "Hugging Face model card, a community 4-bit version and Pasquale Pillitteri's site",
-     "share": "s/2027-01/01/curated-agnes-3-1-flash-425879a4/"
+     "id": "hf:riverai-org/River-1-Base",
+     "title": "River-1 Base",
+     "url": "https://huggingface.co/riverai-org/River-1-Base",
+     "src": "Hugging Face",
+     "share": "s/2027-01/01/hf-riverai-org-river-1-base-f67775b1/"
     }
    ],
    "my": {
-    "lead": "AI labs ၏ model များက အားနည်းချက်များ ဖော်ထုတ်ရာတွင် ကူညီပေးပြီးနောက် အစားထိုးရမည့် အသုံးများသော encryption နည်းလမ်းများကို US အရာရှိများက အမည်ဖော်ပြခဲ့သည်။",
-    "trend": "Desktop AI app များသည် အသုံးပြုသူများ၏ ကွန်ပျူတာမှ မည်သည့်အရာများ စုဆောင်းသည်ဟူသော မေးခွန်းများကို ပိုမိုရင်ဆိုင်နေရသည်။ Model ရလဒ်အသစ် အများအပြားသည် ထုတ်လုပ်သူများထံမှသာ ထွက်ပေါ်နေဆဲဖြစ်သည်။",
-    "focus": "Kinvas-WAM နှင့် EgoCraft-4B နှစ်ခုစလုံးက စက်ရုပ်အစစ်များတွင် pi-0.5 ထက် ပိုကောင်းကြောင်း ဖော်ပြထားသည်။ ViTAct က သေးငယ်သော VLA တစ်ခုကို $6.60 ခန့်ဖြင့် train နိုင်ကြောင်း ပြသသော်လည်း simulation ရလဒ်များကိုသာ ဖော်ပြထားသည်။",
-    "src": "dc3d0d7bbf2f",
+    "lead": "AI ဓာတ်ခွဲခန်းစမ်းသပ်မှုများက အားနည်းချက်အသစ်များကို ဖော်ထုတ်ပြီးနောက် US အရာရှိများက တွင်ကျယ်စွာသုံးနေသော encryption များကို အစားထိုးစေလိုကြသည်။",
+    "trend": "Desktop AI app များသည် အသုံးပြုသူ၏ ကွန်ပျူတာမှ မည်သည့်အရာများကို စုဆောင်းသည်ဟူသော မေးခွန်းများနှင့် ရင်ဆိုင်နေရသည်။ Robotics နှင့် open model များတွင် ရမှတ်အများစုသည် ထုတ်လုပ်သူများထံမှသာ လာနေဆဲဖြစ်သည်။",
+    "focus": "Kinvas-WAM နှင့် EgoCraft-4B နှစ်ခုစလုံးသည် robot ထိန်းချုပ်မှုကို ရုပ်ပုံ သို့မဟုတ် အနာဂတ်မြင်ကွင်း ခန့်မှန်းခြင်းနှင့် တွဲထားပြီး robot အစစ်များတွင် pi-0.5 ကို ကျော်လွန်ကြောင်း ဖော်ပြကြသည်။ ကွာဟချက်များကို အားမကိုးမီ ပြင်ပစမ်းသပ်မှုများကို စောင့်သင့်သည်။",
+    "src": "145b95011b24",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "အန္တရာယ်အများဆုံး encryption များကို US က အမည်ဖော်ပြ",
-      "text": "DSA signature ဟောင်းများနှင့် ခေတ်နောက်ကျနေသော နည်းလမ်းအချို့ကို ဦးစွာ အစားထိုးသင့်သည်။ ကျယ်ကျယ်ပြန့်ပြန့် သုံးနေသော P-256 နှင့် Ed25519 ကို အမြန် ရပ်ဆိုင်းသွားသင့်သည်။ P-384 နှင့် P-521 ကိုမူ ယုံကြည်ရဆဲဖြစ်သည်။"
+      "head": "AI ဆိုင်ရာ သင်္ချာကြောင့် အားနည်းသွားသော encryption များကို US ဖော်ပြ",
+      "text": "DSA လက်မှတ်ဟောင်းများနှင့် ခေတ်နောက်ကျသော နည်းလမ်းအချို့ကို ဦးစွာ အစားထိုးသင့်ကြောင်း အရာရှိများက ဆိုသည်။ တွင်ကျယ်စွာသုံးသော P-256 နှင့် Ed25519 ကိုလည်း မြန်မြန်ဖယ်ရှားသင့်ပြီး P-384 နှင့် P-521 ကိုမူ ယုံကြည်ရဆဲဖြစ်သည်။"
      },
      {
-      "head": "ChatGPT desktop app က local code များကို upload လုပ်ခဲ့",
-      "text": "Analytics နှင့် training ကို ပိတ်ထားသော်လည်း ပြောင်းလဲထားသော project ဖိုင်များကို ပေးပို့ကြောင်း ထိန်းချုပ်စမ်းသပ်မှုများက တွေ့ရှိခဲ့သည်။ ဖိုင်များတွင် သိမ်းထားသော password များ ပါဝင်နိုင်ပြီး OpenAI ၏ တုံ့ပြန်ချက် မရှိသေးကြောင်း သတင်းများတွင် ဖော်ပြထားသည်။"
+      "head": "ChatGPT desktop app က local code များကို upload တင်ခဲ့",
+      "text": "Analytics နှင့် training ကို ပိတ်ထားသော်လည်း ပြောင်းလဲထားသည့် project ဖိုင်များကို ပေးပို့ကြောင်း ထိန်းချုပ်စမ်းသပ်မှုများက တွေ့ရှိခဲ့သည်။ ထိုဖိုင်များတွင် သိမ်းထားသော password များ ပါဝင်နိုင်ပြီး OpenAI ၏ တုံ့ပြန်ချက်ကို မတွေ့ရသေးကြောင်း သတင်းများက ဆိုသည်။"
      },
      {
-      "head": "စက်ကို စစ်ဆေးမှုအတွက် အသုံးပြုသူနှစ်ဦးက Anthropic ကို တရားစွဲ",
-      "text": "Claude Desktop သည် ခွင့်မတောင်းဘဲ ကွန်ပျူတာများကို စစ်ဆေးခဲ့သည်ဟု ၎င်းတို့က ဆိုသည်။ Anthropic ကမူ ကိုယ်ရေးသုံး account များ၏ 10% အောက်တွင် ပြုလုပ်သော လိမ်လည်မှုစစ်ဆေးချက်ဟု ဆိုပြီး မည်သည့်တရားရုံးကမျှ မဆုံးဖြတ်ရသေးပါ။"
+      "head": "လျှို့ဝှက်စစ်ဆေးမှုအတွက် အသုံးပြုသူနှစ်ဦးက Anthropic ကို တရားစွဲ",
+      "text": "Claude Desktop သည် ခွင့်မတောင်းဘဲ ကွန်ပျူတာများကို စစ်ဆေးခဲ့ကြောင်း ၎င်းတို့က ဆိုသည်။ Anthropic ကမူ ကိုယ်ပိုင်အကောင့်များ၏ 10% အောက်တွင် ပြုလုပ်သော လိမ်လည်မှုစစ်ဆေးချက်ဟု ဆိုပြီး မည်သည့်တရားရုံးကမျှ မဆုံးဖြတ်ရသေးပါ။"
      },
      {
-      "head": "စက်ရုပ်လက်တံ စမ်းသပ်မှုများတွင် Kinvas-WAM က pi-0.5 ၏ နှစ်ဆ ရရှိ",
-      "text": "ဤ model သည် လက်တံ၏ အနေအထားကို သင်ယူရန် ပုံတိုင်းတွင် စက်ရုပ်ကိုယ်ထည်ကို ရေးဆွဲထည့်သွင်းသည်။ ၎င်းသည် ပျမ်းမျှ 82% ရပြီး pi-0.5 က 40% ရခဲ့သော်လည်း ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုဖြစ်ကာ model တစ်ခုလျှင် 27 ကြိမ်သာ စမ်းသပ်ထားသည်။",
+      "head": "Robot လက်တံ စမ်းသပ်မှုများတွင် Kinvas-WAM က pi-0.5 ၏ နှစ်ဆရရှိ",
+      "text": "ဤ model သည် လက်တံ၏ အနေအထားကို လေ့လာရန် ပုံတိုင်းတွင် robot ၏ ကိုယ်ထည်ကို ရေးဆွဲထည့်သည်။ ထုတ်လုပ်သူများသည် model တစ်ခုလျှင် 27 ကြိမ်သာ စမ်းသပ်ခဲ့ပြီး code ကို မထုတ်ပြန်သေးပါ။",
       "viz": {
-       "title": "လက်တွေ့လုပ်ငန်း ငါးခုတွင် ပျမ်းမျှအောင်မြင်မှု",
+       "title": "Robot အစစ်ဖြင့် လုပ်ငန်းငါးခုတွင် ပျမ်းမျှအောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
          "label": "Kinvas-WAM",
-         "note": "ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
+         "note": "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
         },
         {
          "label": "pi-0.5",
@@ -866,26 +866,26 @@
       }
      },
      {
-      "head": "EgoCraft-4B က လူ၏ ကိုယ်တိုင်မြင်ကွင်း video မှ သင်ယူ",
-      "text": "ဤ VLA ကို နာရီ 100,000 ကျော်ရှိသော လူသား video နှင့် စက်ရုပ် data ဖြင့် train ထားသည်။ ထုတ်လုပ်သူများ၏ စက်ရုပ်အစစ် စမ်းသပ်မှုများတွင် လုပ်ငန်းတစ်ခုစီအတွက် ဥပမာ တစ်ဝက်သာဖြင့် pi-0.5 ကို ကျော်လွန်ခဲ့သည်။",
+      "head": "EgoCraft-4B က လူသားဗီဒီယိုမှ robot လှုပ်ရှားမှုများကို သင်ယူ",
+      "text": "၎င်းကို ပထမလူရှုထောင့် လူသားဗီဒီယိုနှင့် robot ဒေတာ နာရီ 100,000 ကျော်ဖြင့် လေ့ကျင့်ထားသည်။ ထုတ်လုပ်သူများ၏ robot အစစ် စမ်းသပ်မှုများတွင် ၎င်းသည် နမူနာ ထက်ဝက်ဖြင့် pi-0.5 ကို ကျော်လွန်ခဲ့သည်။",
       "viz": {
-       "title": "စက်ရုပ်အစစ် စမ်းသပ်မှုများတွင် ပျမ်းမျှအောင်မြင်မှု",
+       "title": "Robot အစစ် စမ်းသပ်မှုများတွင် ပျမ်းမျှအောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
          "label": "EgoCraft-4B",
-         "note": "လုပ်ငန်းတစ်ခုလျှင် ဥပမာ 50"
+         "note": "လုပ်ငန်းတစ်ခုလျှင် နမူနာ 50"
         },
         {
          "label": "pi-0.5",
-         "note": "လုပ်ငန်းတစ်ခုလျှင် ဥပမာ 100"
+         "note": "လုပ်ငန်းတစ်ခုလျှင် နမူနာ 100"
         }
        ]
       }
      },
      {
-      "head": "Agnes 3.1 Flash သည် open model ဖြစ်",
-      "text": "၎င်းသည် စာသား၊ ရုပ်ပုံနှင့် video များကို ဖတ်နိုင်ပြီး ထုတ်လုပ်သူ၏ coding စမ်းသပ်မှုတွင် Qwen4-35B-A3B ကို ကျော်လွန်သည်။ သို့သော် အဖြေများကို လုပ်ကြံဖန်တီးမှုလည်း များစွာ ပိုမိုမကြာခဏ ပြုလုပ်သည်။"
+      "head": "River-1 Base weights ကို Hugging Face တွင် တင်ထား",
+      "text": "ဤ text model တွင် parameter 2.66 trillion နှင့် 1M-token context ရှိသည်။ ၎င်း၏ ဖိုင်များသည် စုစုပေါင်း 5.32 TB ရှိသဖြင့် ကြီးမားသော hardware လိုအပ်သည်။"
      }
     ]
    }
@@ -2539,6 +2539,82 @@
   }
  ],
  "items": [
+  {
+   "id": "hf:riverai-org/River-1-Base",
+   "kind": "model",
+   "date": "2026-12-31",
+   "title": "River-1 Base",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "org": "riverai-org",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "A pretrained Mixture-of-Experts text model with 2.66 trillion parameters, about 52.8 billion of them active per token, and a native 1M-token context.",
+   "body": "River-1 Base is a pretrained foundation model for text generation, with weights listed on Hugging Face. It has 2.66T total parameters, about 52.8B active per token, and a native 1M-token context. It was trained on 15.42T tokens.\n\nThe weights take up 5.32 TB across 254 safetensors shards. They are stored mostly in BF16, with a few parts in FP32. The team's own evaluations load these weights and apply low-precision formats, including NVFP4 and MXFP8, to selected layers on the fly.\n\nIt is a base model, so it suits teams with large hardware that want to study it or train it further. Some matrices use an [in, out] layout, which matters when writing loading code.",
+   "why": "Teams with enough hardware get a very large base model with long context to build on, but its 5.32 TB size and custom precision rules make it hard to run.",
+   "points": [
+    "River-1 Base weights are listed on Hugging Face as a pretrained text generation model.",
+    "It has 2.66T parameters, with about 52.8B active per token, and a 1M-token context.",
+    "Training used 15.42T tokens.",
+    "The files total 5.32 TB in 254 shards, so it is for teams with large hardware."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "2662B MoE, 53.2B active",
+   "license": "river-open-model-license",
+   "score": 156.0,
+   "hot": true,
+   "fit": {
+    "params_b": 2661.5,
+    "active_b": 53.23,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 4957.43,
+     "q8": 2633.64,
+     "q4": 1394.28
+    },
+    "kv_per_token_bytes": 507904,
+    "kv_window_bytes": 0,
+    "max_context": 1048576,
+    "native_gb": 4957.6,
+    "exact": true,
+    "notes": [],
+    "work_gb": 0.0
+   },
+   "pc": "no",
+   "pcnote": "About 1411 GB even at 4-bit: needs a bigger GPU or several.",
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/e291d6847eb100.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "River-1 Base",
+    "points": [
+     "River-1 Base ၏ weights များကို pretrained text generation model အဖြစ် Hugging Face တွင် ဖော်ပြထားပါသည်။",
+     "၎င်းတွင် parameters 2.66T ရှိပြီး token တစ်ခုလျှင် 52.8B ခန့် အလုပ်လုပ်ကာ 1M-token context ပါရှိပါသည်။",
+     "လေ့ကျင့်ရာတွင် 15.42T tokens ကို အသုံးပြုခဲ့ပါသည်။",
+     "ဖိုင်များသည် shards 254 ခုဖြင့် စုစုပေါင်း 5.32 TB ရှိသောကြောင့် ကြီးမားသော hardware ရှိသည့် အဖွဲ့များအတွက် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "river_1",
+     "text-generation",
+     "custom_code",
+     "license:other",
+     "region:us"
+    ],
+    "downloads": 0,
+    "my_tries": 1,
+    "image_checked": "2027-01-01",
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/hf-riverai-org-river-1-base-f67775b1/"
+  },
   {
    "id": "curated:chatgpt-desktop-app-sent-local-code-to-openai-in-tests",
    "kind": "post",
@@ -20305,51 +20381,6 @@
     "art_ok": "2026-12-29"
    },
    "share": "s/curated-hacker-reportedly-used-claude-code-against-korean-banks-b13304f8/"
-  },
-  {
-   "id": "curated:ideogram-4-6-layerize",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Ideogram 4.6 Layerize",
-   "url": "https://news.aibase.com/news/33119",
-   "urls": [
-    {
-     "name": "AIbase",
-     "url": "https://news.aibase.com/news/33119"
-    }
-   ],
-   "org": "Ideogram",
-   "src": "AIbase",
-   "area": "media",
-   "what": "Splits a flat poster or ad into about 20 separate see-through layers, so you can edit the text or move a product. Ideogram says a 2K image takes about 37 seconds on average.",
-   "points": [
-    "Ideogram 4.6 Layerize splits a flat poster or ad into about 20 separate see-through layers.",
-    "It is for people who want to edit the text or move a product in a finished image.",
-    "Ideogram says a 2K image takes about 37 seconds on average."
-   ],
-   "types": [
-    "image"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/library/c0454315648cb4.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Ideogram 4.6 Layerize",
-    "points": [
-     "Ideogram 4.6 Layerize က ပြားချပ်ချပ် ပိုစတာ သို့မဟုတ် ကြော်ငြာတစ်ခုကို နောက်ခံဖောက်ထွင်းမြင်ရသော သီးခြား layer 20 ခန့်အဖြစ် ခွဲထုတ်ပေးသည်။",
-     "ပြီးသားပုံတစ်ပုံထဲက စာသားကို ပြင်ချင်သူ သို့မဟုတ် ထုတ်ကုန်ကို နေရာရွှေ့ချင်သူများအတွက် ဖြစ်သည်။",
-     "2K ပုံတစ်ပုံအတွက် ပျမ်းမျှ 37 စက္ကန့်ခန့် ကြာကြောင်း Ideogram က ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-ideogram-4-6-layerize-31ce5f75/"
   }
  ]
 }
