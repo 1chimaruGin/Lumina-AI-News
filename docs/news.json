@@ -2456,6 +2456,117 @@
  ],
  "items": [
   {
+   "id": "curated:xeevision-1-9b",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "XeeVision-1-9B",
+   "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/XeeAGI/XeeVision-1-9B"
+    },
+    {
+     "name": "Sina Tech (Chinese)",
+     "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfytck8924883.shtml"
+    }
+   ],
+   "org": "XeeAGI (from a Tsinghua University lab)",
+   "src": "Hugging Face model card and Sina Tech report",
+   "area": "vlm",
+   "what": "This VLM looks closely only where there is small text or fast motion, and skims the rest. In the makers' demos on 4K video it used about 90% fewer visual tokens and started answering 6.8 times faster than Qwen3.5-9B. The weights, code and technical report aren't out yet.",
+   "size": "9B",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-xeevision-1-9b-86db86c5/"
+  },
+  {
+   "id": "curated:llada3-0-air-preview",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "LLaDA3.0-Air-Preview",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "This open model reads images and text, and drafts several words at once before checking them in one pass. Ant Group measured it about 3.3 times faster on general tasks than the same model writing one word at a time. It scored 73 on Terminal-Bench 2.1 in the makers' own test.",
+   "size": "124B total, 5.5B active, 262K context",
+   "hot": true,
+   "pc": "no",
+   "pcnote": "About 68 GB at 4-bit, more than your graphics card and memory hold together.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-llada3-0-air-preview-0e98b2b1/"
+  },
+  {
+   "id": "curated:uni-merge-qwen3-5-9b-embodied",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Uni-Merge Qwen3.5-9B Embodied",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "One open VLM made by blending nine specialist models, several of them built for robots, into Qwen3.5-9B with no new training. On the makers' six tests of robot-style seeing and spatial sense, its average rose from about 58% to 69%.",
+   "size": "9B",
+   "pc": "yes",
+   "pcnote": "The ready 4-bit file is about 6.6 GB, plus 0.9 GB for the vision part.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-uni-merge-qwen3-5-9b-embodied-cae3396b/"
+  },
+  {
+   "id": "curated:anthropic-puts-security-first-in-2027",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Anthropic puts security first in 2027",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64522221/anthropic-ceo-dario-amodei-avoided-attacks-security-top-priority-new-year",
+   "urls": [
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64522221/anthropic-ceo-dario-amodei-avoided-attacks-security-top-priority-new-year"
+    },
+    {
+     "name": "CASRAI",
+     "url": "https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026"
+    }
+   ],
+   "org": "Anthropic",
+   "src": "Benzinga and CASRAI reports on Amodei's X post",
+   "area": "other",
+   "what": "CEO Dario Amodei confirmed that Anthropic was a target of this week's attacks on AI companies and said it avoided being compromised. He says security will be its top priority in 2027, even if that slows new models. He also backs a law that ties how much computing power labs may use for AI research to how good their security is.",
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-anthropic-puts-security-first-in-2027-24a397a4/"
+  },
+  {
+   "id": "curated:agibot-world-2026-spatial-data",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "AGIBOT WORLD 2026 spatial data",
+   "url": "https://www.tech2ipo.com/kjyw/202612/548.html",
+   "urls": [
+    {
+     "name": "Tech2ipo (Chinese)",
+     "url": "https://www.tech2ipo.com/kjyw/202612/548.html"
+    },
+    {
+     "name": "Hugging Face dataset",
+     "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026"
+    }
+   ],
+   "org": "AgiBot",
+   "src": "Tech2ipo report and Hugging Face dataset card",
+   "area": "vlm",
+   "what": "The fifth part of AgiBot's open robot dataset is about understanding space. It covers more than 40 real indoor scenes recorded by its G2 robots and 180 simulated ones, with labels for tasks like depth, object detection and 3D reconstruction.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-agibot-world-2026-spatial-data-107fd4eb/"
+  },
+  {
    "id": "curated:musk-says-tesla-signed-a-long-term-deal-with-anthropic",
    "kind": "post",
    "date": "2026-12-31",
