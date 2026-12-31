@@ -2425,6 +2425,93 @@
  ],
  "items": [
   {
+   "id": "curated:grok-5-beta-opens-to-a-few-users",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Grok 5 beta opens to a few users",
+   "url": "https://businessupturn.com/technology/musk-opens-grok-5-to-a-select-few-but-keeps-the-scores-to-himself/",
+   "urls": [
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/technology/musk-opens-grok-5-to-a-select-few-but-keeps-the-scores-to-himself/"
+    },
+    {
+     "name": "AI Club (IT Home report)",
+     "url": "https://www.ai-club.cn/news-article/93706"
+    }
+   ],
+   "org": "SpaceX (xAI)",
+   "src": "Business Upturn and IT Home via AI Club, on Musk's post on X",
+   "area": "frontier",
+   "what": "Elon Musk says the next Grok will be called Grok 5, and a small chosen group can already try it. He claims it beats all public frontier models on some Tesla and SpaceX engineering tests, but he showed no scores. There is no date for everyone else.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-grok-5-beta-opens-to-a-few-users-682d1ce9/"
+  },
+  {
+   "id": "curated:skycua-27b",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "SkyCUA-27B",
+   "url": "https://huggingface.co/Accio-Lab/SkyCUA-27B",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/Accio-Lab/SkyCUA-27B"
+    },
+    {
+     "name": "Paper on Hugging Face",
+     "url": "https://huggingface.co/papers/2612.48821"
+    }
+   ],
+   "org": "Accio (Alibaba) and co-authors",
+   "src": "Hugging Face model card and arXiv paper",
+   "area": "agents",
+   "what": "An open computer-use agent that picks easy clicks in one quick pass and stops to think only on hard steps. In the makers' web test it finished about 63% of tasks, up from 54% when the same base model thinks before every step, in about a quarter of the time.",
+   "size": "27B, built on Qwen3.8-27B",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "About 15 GB at 4-bit, but the makers give no 4-bit version, and it needs their own Linux runtime.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-skycua-27b-5312428f/"
+  },
+  {
+   "id": "curated:youtu-vl-gui",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Youtu-VL-GUI",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "org": "Tencent",
+   "src": "arXiv paper on Hugging Face daily papers",
+   "area": "agents",
+   "what": "A compact agent that uses Mac, Windows and Ubuntu computers through the screen, mouse and keyboard alone. In the makers' tests it led the open models they compared on both Mac benchmarks, with 75.0% and 89.6%. Tencent says it will release the code and models.",
+   "size": "35B MoE, 3B active",
+   "pc": "cloud",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-youtu-vl-gui-b05ac5ca/"
+  },
+  {
+   "id": "curated:lastkv-qwen4-preview",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "LastKV-Qwen4-Preview",
+   "url": "https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview",
+   "org": "Zefan Cai",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "A changed Qwen4-35B-A3B whose main long-text memory takes about 10 times less space, for texts of up to 1M tokens. In the maker's own tests it stays within about 2 points of the original on the listed benchmarks, and serves long texts about twice as fast on a data-center GPU.",
+   "size": "35B MoE, 3B active, up to 1M context",
+   "pc": "tight",
+   "pcnote": "About 19 GB at 4-bit by size, but it needs the maker's own vLLM add-on, tested on an 80 GB GPU.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-lastkv-qwen4-preview-e5ea3cb1/"
+  },
+  {
    "id": "curated:dreamlite2-open-weights",
    "kind": "post",
    "date": "2026-12-31",
