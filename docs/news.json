@@ -2425,6 +2425,239 @@
  ],
  "items": [
   {
+   "id": "curated:dreamlite2-open-weights",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "DreamLite2 open weights",
+   "url": "https://huggingface.co/ByteDance/DreamLite2",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/ByteDance/DreamLite2"
+    },
+    {
+     "name": "DreamLite2 project page",
+     "url": "https://echrao.github.io/DreamLite2/"
+    },
+    {
+     "name": "Paper",
+     "url": "https://arxiv.org/html/2612.12225"
+    }
+   ],
+   "org": "ByteDance",
+   "src": "Hugging Face model card and DreamLite2 project page",
+   "area": "media",
+   "what": "A tiny model that makes and edits pictures right on a phone, and can combine up to four reference images. The makers measured about 2 seconds for a 1024 x 1024 picture on an iPhone 17 Pro, and 2.8 seconds for an edit with one reference. Four references took about 5 seconds there, but 45 seconds on a Xiaomi 15 Pro.",
+   "size": "0.39B, plus a small text encoder",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The mobile version is about 2.5 GB of files in all.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-dreamlite2-open-weights-8a97cd35/"
+  },
+  {
+   "id": "curated:weavewam",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "WeaveWAM",
+   "url": "https://guanjiechen118.github.io/WeaveWAM/",
+   "urls": [
+    {
+     "name": "WeaveWAM project page",
+     "url": "https://guanjiechen118.github.io/WeaveWAM/"
+    },
+    {
+     "name": "Paper page",
+     "url": "https://huggingface.co/papers/2612.48085"
+    }
+   ],
+   "org": "Riemann Dynamics, Shanghai Jiao Tong University and co-authors",
+   "src": "WeaveWAM project page and paper abstract",
+   "area": "vlm",
+   "what": "A world action model first trained only on public videos of people and robots, including more than 60,000 hours filmed from a person's own view. On a real two-arm robot it stacked cubes in 18 of 20 tries and tidied a desk in 16 of 20, running on one RTX 5090. On RoboDojo, a hard simulated test, it reached only about 29%. These are the makers' own tests.",
+   "size": "About 31B",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-weavewam-61b18954/"
+  },
+  {
+   "id": "curated:visioncoder",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "VisionCoder",
+   "url": "https://huggingface.co/papers/2612.48731",
+   "org": "Hongcheng Gao and co-authors",
+   "src": "Paper abstract",
+   "area": "vlm",
+   "what": "This VLM learns how things move by watching a video of an object and rebuilding it as code that runs in a physics simulator. It trained only on single objects, yet it also got better at spatial questions and at simulated robot tasks, by up to 5.2 points. It is built on Qwen4-35B-A3B.",
+   "size": "35B total, 3B active",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-visioncoder-bc237c52/"
+  },
+  {
+   "id": "curated:singguard-rsi-4b",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "SingGuard-RSI-4B",
+   "url": "https://huggingface.co/inclusionAI/SingGuard-RSI-4B",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card",
+   "area": "agents",
+   "what": "A small open safety checker for AI agents. It reads what an agent is about to do and says whether that breaks rules you write in plain words, usually in about 0.2 seconds per rule. It was right about 80% of the time across seven agent safety tests run by the makers.",
+   "size": "4.2B, built on Qwen3.5-4B",
+   "pc": "yes",
+   "pcnote": "About 10 GB at half precision, and about 3 GB at 4-bit.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-singguard-rsi-4b-f118cc11/"
+  },
+  {
+   "id": "curated:india-warns-officials-about-foreign-ai-tools",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "India warns officials about foreign AI tools",
+   "url": "https://www.business-standard.com/india-news/govt-warns-officials-against-sharing-sensitive-data-with-foreign-ai-models-126123100125_1.html",
+   "org": "Government of India",
+   "src": "Business Standard",
+   "area": "other",
+   "what": "The government told parliament that officials should not put confidential information into foreign AI tools such as ChatGPT or Claude. Doing so could bring action under the Official Secrets Act. It points them to Indian models that can run on government computers.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-india-warns-officials-about-foreign-ai-tools-27e616fd/"
+  },
+  {
+   "id": "curated:us-chip-export-law-starts-january-1",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "US chip export law starts January 1",
+   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+   "org": "US Congress and Commerce Department",
+   "src": "CBS News",
+   "area": "other",
+   "what": "The law stops US licenses for selling advanced AI chips to China and some other countries, and takes effect without Trump's signature. Less advanced chips such as NVIDIA's H200 can still be sold. Exported data center chips must have a way to check they weren't diverted, within one year.",
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
+  },
+  {
+   "id": "curated:altervla",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "AlterVLA",
+   "url": "https://huggingface.co/papers/2612.46243",
+   "org": "Beihang University and Hello Robotaxi",
+   "src": "Research paper",
+   "area": "vlm",
+   "what": "A self-driving VLA that predicts only what will change in the scene, not the whole future picture, and plans the path from that. With just one front camera it scored 90.94 on the NAVSIM v1 driving test, in the authors' own run.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-altervla-47f1268c/"
+  },
+  {
+   "id": "curated:goodrua",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "GoodRUA",
+   "url": "https://huggingface.co/papers/2612.44628",
+   "org": "AI² Robotics, The Chinese University of Hong Kong and Xi'an Jiaotong University",
+   "src": "Research paper",
+   "area": "vlm",
+   "what": "A training recipe for VLMs that control robots by writing code. It spends practice time on tasks the robot sometimes gets right, and a teacher helps with the ones it always fails. Training ran about 2.4 times faster than an earlier method, and it reached 98.5% on the simulated LIBERO test.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-goodrua-776c46b4/"
+  },
+  {
+   "id": "curated:openai-doesn-t-rule-out-its-own-chip-factory",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "OpenAI doesn't rule out its own chip factory",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
+   "urls": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html"
+    },
+    {
+     "name": "AI Brief",
+     "url": "https://dailyaibrief.com/news/openai-richard-ho-does-not-rule-out-own-chip-plant-semafor-5hyGm34U"
+    }
+   ],
+   "org": "OpenAI",
+   "src": "Yahoo Finance and AI Brief, on a Semafor interview",
+   "area": "other",
+   "what": "Hardware head Richard Ho told Semafor that OpenAI could one day go as far as making its own chips in its own plant. The reports describe no plan, budget or date. Its Ohio data center, due in 2028, is set to use its Jalapeño chips.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-openai-doesn-t-rule-out-its-own-chip-factory-3ffec732/"
+  },
+  {
+   "id": "curated:lawsuit-says-an-nvidia-inspector-was-paid-off",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Lawsuit says an NVIDIA inspector was paid off",
+   "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
+   "org": "Super Micro and NVIDIA",
+   "src": "CBS News",
+   "area": "other",
+   "what": "Super Micro shareholders claim an NVIDIA employee was paid to pass data center checks while restricted servers went to China. The claim comes from a former Super Micro sales director and isn't proven. Super Micro denies wrongdoing, and NVIDIA declined to comment.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-lawsuit-says-an-nvidia-inspector-was-paid-off-9f4f5076/"
+  },
+  {
+   "id": "curated:ai-brings-a-flood-of-graph-theory-proofs",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "AI brings a flood of graph theory proofs",
+   "url": "https://aiweekly.co/alerts/wsj-ai-pushes-prof-delavias-graph-theory-proofs-from-2-a-year-to-200-in-2026",
+   "org": "Ermelinda DeLaViña",
+   "src": "AI Weekly, on a Wall Street Journal report",
+   "area": "research",
+   "what": "A math professor who keeps a list of more than 500 open graph theory guesses got about 200 proofs in 2026, up from one or two a year. The Wall Street Journal says researchers used models from OpenAI and Anthropic.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-ai-brings-a-flood-of-graph-theory-proofs-161c2291/"
+  },
+  {
+   "id": "curated:no-claude-license-drops-anthropic-s-name",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "\"No Claude\" license drops Anthropic's name",
+   "url": "https://thenewstack.io/no-claude-license-mitnc/",
+   "org": "Mladen Lotar",
+   "src": "The New Stack",
+   "area": "other",
+   "what": "Version 1.1 now shuts out any lab that limits public research while keeping a freer model for itself, instead of naming Anthropic. One index counted at least 3,080 projects using the license. A co-author of the open source definition says it breaks the rules for open source.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-no-claude-license-drops-anthropic-s-name-05002a49/"
+  },
+  {
+   "id": "curated:pocket-avatar",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Pocket Avatar",
+   "url": "https://huggingface.co/darlow/pocket-avatar",
+   "org": "Steve Darlow",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "Turns one photo into a talking face right in your browser, with no server or upload. The part that draws the face is only 2.1 MB. It comes with 38 invented characters and 41 voices.",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "It runs in a current Chrome or Edge browser.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-pocket-avatar-c916be9b/"
+  },
+  {
    "id": "curated:xeevision-1-9b",
    "kind": "post",
    "date": "2026-12-31",
