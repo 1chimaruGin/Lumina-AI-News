@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:32+09:00",
+ "updated": "2027-01-01T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -699,6 +699,162 @@
      {
       "head": "OneFlow က ပိုမိုပေါ့ပါးသော robot policy များကို ဦးတည်",
       "text": "OneFlow သည် နှောင့်နှေးမှု လျှော့ချခြင်း သို့မဟုတ် pretrained model များကို ပြန်လည် train ရန် အနည်းငယ်သာလို၍ဖြစ်စေ၊ လုံးဝမလိုဘဲဖြစ်စေ လိုက်လျောညီထွေပြုပြင်ခြင်းဆိုင်ရာ robot policy လုပ်ငန်းလှိုင်း၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်။"
+     }
+    ]
+   }
+  },
+  {
+   "type": "daily",
+   "date": "2027-01-01",
+   "period": "Jan 1",
+   "by": "claude",
+   "lead": "A reported Claude-made proof of the Riemann hypothesis leads the day, but no independent check is cited.",
+   "point": "A reported Claude-made proof of the Riemann hypothesis leads the day, but no independent check is cited.",
+   "blocks": [
+    {
+     "id": "feed:b48775e7142e",
+     "area": "other",
+     "head": "Claude reportedly helps prove the Riemann hypothesis",
+     "text": "The Decoder says Anthropic's Levent Alpöge proved it with Claude. The text we have gives no proof details or independent check."
+    },
+    {
+     "id": "curated:kinvas-wam",
+     "area": "vlm",
+     "head": "Robot model Kinvas-WAM beats pi-0.5 in tests",
+     "text": "It draws the robot's body into each picture to learn arm position in 3D. The makers ran only 27 tries per model.",
+     "viz": {
+      "kind": "compare",
+      "title": "Average success on five real robot tasks",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "Kinvas-WAM",
+        "value": 82,
+        "note": "No extra training in their lab"
+       },
+       {
+        "label": "pi-0.5",
+        "value": 40,
+        "note": "Same five tasks"
+       }
+      ]
+     }
+    },
+    {
+     "id": "curated:dofiavatar",
+     "area": "media",
+     "head": "ByteDance makes single pictures talk live",
+     "text": "DofiAvatar's smaller model makes 480p video at 24 frames per second on one Huawei chip. No downloadable weights are mentioned."
+    },
+    {
+     "id": "feed:0a0f45cb7279",
+     "area": "other",
+     "head": "Experts dispute Claude's biology hypothesis",
+     "text": "Critics say Claude ignored biological and spatial constraints. The hypothesis came from a $100 million research funding program."
+    },
+    {
+     "id": "feed:9a29288387ce",
+     "area": "other",
+     "head": "One word flips an AI detector's verdict",
+     "text": "Changing \"Claude\" to \"Chrome\" moved Pangram's score from 100 percent AI to 100 percent human. Its CEO says improvements are coming."
+    },
+    {
+     "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
+     "area": "other",
+     "head": "Tiger Robot raises nearly 1 billion yuan",
+     "text": "The Chinese firm makes ready-made robot joints. Its Shanghai line finishes one every 90 seconds."
+    }
+   ],
+   "trend": "AI is taking on harder science, but checking its claims remains a weak spot. Robotics is moving on both models and parts.",
+   "focus": "Kinvas-WAM suggests that showing a model the robot's body and camera view helps control. Wait for the code and larger tests; GoodRUA is also worth a look for faster robot post-training.",
+   "refs": [
+    {
+     "id": "feed:b48775e7142e",
+     "title": "Frontier Radar 6: Thinking in the age of its technological reproducibility",
+     "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+     "src": "The Decoder",
+     "share": "s/2027-01/01/feed-b48775e7142e-cc111906/"
+    },
+    {
+     "id": "curated:kinvas-wam",
+     "title": "Kinvas-WAM",
+     "url": "https://wrchen530.github.io/kinvas/",
+     "src": "Project page and arXiv paper",
+     "share": "s/2027-01/01/curated-kinvas-wam-0cf06c3b/"
+    },
+    {
+     "id": "curated:dofiavatar",
+     "title": "DofiAvatar",
+     "url": "https://dofiavatar.github.io/",
+     "src": "Project page and arXiv paper",
+     "share": "s/2027-01/01/curated-dofiavatar-d1d2e2d8/"
+    },
+    {
+     "id": "feed:0a0f45cb7279",
+     "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+     "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+     "src": "The Decoder",
+     "share": "s/2027-01/01/feed-0a0f45cb7279-de5a6117/"
+    },
+    {
+     "id": "feed:9a29288387ce",
+     "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+     "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+     "src": "The Decoder",
+     "share": "s/2027-01/01/feed-9a29288387ce-790d0a18/"
+    },
+    {
+     "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
+     "title": "Tiger Robot raises nearly 1 billion yuan",
+     "url": "https://eu.36kr.com/en/p/4132952452146689",
+     "src": "36Kr",
+     "share": "s/2027-01/01/curated-tiger-robot-raises-nearly-1-billion-yuan-e31922b3/"
+    }
+   ],
+   "my": {
+    "lead": "Claude ဖြင့် ပြုလုပ်ထားသည်ဟု ဆိုသော Riemann hypothesis သက်သေပြချက်သည် ယနေ့၏ ထိပ်တန်းသတင်းဖြစ်သော်လည်း သီးခြားလွတ်လပ်သော စစ်ဆေးမှုကို ကိုးကားဖော်ပြထားခြင်း မရှိပါ။",
+    "trend": "AI သည် ပိုမိုခက်ခဲသော သိပ္પံပညာရပ်များကို ကိုင်တွယ်လာသော်လည်း ၎င်း၏ အဆိုများကို စစ်ဆေးခြင်းမှာ အားနည်းချက်အဖြစ် ရှိနေဆဲဖြစ်သည်။ Robotics သည် model များနှင့် အစိတ်အပိုင်းများ နှစ်ဖက်စလုံးတွင် ရှေ့သို့ တိုးနေသည်။",
+    "focus": "Kinvas-WAM ၏ ရလဒ်အရ model ကို robot ၏ ကိုယ်ထည်နှင့် camera မြင်ကွင်း ပြသပေးခြင်းသည် ထိန်းချုပ်မှုကို အထောက်အကူပြုနိုင်သည်။ code နှင့် ပိုကြီးသော စမ်းသပ်မှုများကို စောင့်ကြည့်သင့်သည်။ ပိုမြန်သော robot post-training အတွက် GoodRUA ကိုလည်း လေ့လာသင့်သည်။",
+    "src": "1fdc89145823",
+    "by": "claude-sonnet-5-6",
+    "blocks": [
+     {
+      "head": "Claude က Riemann hypothesis ကို သက်သေပြရာတွင် ကူညီခဲ့သည်ဟု ဆို",
+      "text": "Anthropic ၏ Levent Alpöge သည် Claude ဖြင့် ၎င်းကို သက်သေပြခဲ့သည်ဟု The Decoder က ဆိုသည်။ ကျွန်ုပ်တို့ရရှိသော စာသားတွင် သက်သေပြချက် အသေးစိတ် သို့မဟုတ် သီးခြားလွတ်လပ်သော စစ်ဆေးမှု မပါရှိပါ။"
+     },
+     {
+      "head": "Robot model Kinvas-WAM က စမ်းသပ်မှုများတွင် pi-0.5 ကို ကျော်",
+      "text": "၎င်းသည် လက်တံ၏ အနေအထားကို 3D ဖြင့် သိရှိရန် ပုံတိုင်းတွင် robot ၏ ကိုယ်ထည်ကို ရေးဆွဲထည့်သွင်းသည်။ ဖန်တီးသူများသည် model တစ်ခုလျှင် 27 ကြိမ်သာ စမ်းသပ်ခဲ့သည်။",
+      "viz": {
+       "title": "လက်တွေ့ robot လုပ်ငန်း ငါးခုတွင် ပျမ်းမျှ အောင်မြင်မှု",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "Kinvas-WAM",
+         "note": "၎င်းတို့၏ lab တွင် ထပ်မံ training မလုပ်ထားပါ"
+        },
+        {
+         "label": "pi-0.5",
+         "note": "တူညီသော လုပ်ငန်း ငါးခု"
+        }
+       ]
+      }
+     },
+     {
+      "head": "ByteDance က ပုံတစ်ပုံတည်းကို တိုက်ရိုက် စကားပြောစေ",
+      "text": "DofiAvatar ၏ ပိုသေးသော model သည် Huawei chip တစ်ခုတည်းပေါ်တွင် 480p video ကို တစ်စက္ကန့်လျှင် 24 frames ဖြင့် ထုတ်လုပ်သည်။ download ရယူနိုင်သော weights များကို ဖော်ပြထားခြင်း မရှိပါ။"
+     },
+     {
+      "head": "Claude ၏ ဇီဝဗေဒ hypothesis ကို ကျွမ်းကျင်သူများ စောဒကတက်",
+      "text": "Claude သည် ဇီဝဗေဒဆိုင်ရာနှင့် နေရာအနေအထားဆိုင်ရာ ကန့်သတ်ချက်များကို လျစ်လျူရှုခဲ့သည်ဟု ဝေဖန်သူများက ဆိုသည်။ ထို hypothesis သည် $100 million တန် သုတေသန ရန်ပုံငွေ အစီအစဉ်တစ်ခုမှ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။"
+     },
+     {
+      "head": "စကားလုံးတစ်လုံးကြောင့် AI detector ၏ ဆုံးဖြတ်ချက် ပြောင်းပြန်ဖြစ်",
+      "text": "\"Claude\" ကို \"Chrome\" သို့ ပြောင်းလိုက်ရာ Pangram ၏ ရမှတ်သည် 100 ရာခိုင်နှုန်း AI မှ 100 ရာခိုင်နှုန်း လူသား သို့ ပြောင်းသွားခဲ့သည်။ ၎င်း၏ CEO က တိုးတက်ကောင်းမွန်မှုများ လာမည်ဟု ဆိုသည်။"
+     },
+     {
+      "head": "Tiger Robot က 1 billion yuan နီးပါး ရန်ပုံငွေ ရရှိ",
+      "text": "ထိုတရုတ်ကုမ္ပဏီသည် အသင့်သုံး robot အဆစ်များကို ထုတ်လုပ်သည်။ ၎င်း၏ Shanghai ထုတ်လုပ်ရေးလိုင်းသည် 90 စက္ကန့်တိုင်း အဆစ်တစ်ခု ပြီးစီးသည်။"
      }
     ]
    }
@@ -2349,148 +2505,9 @@
      }
     ]
    }
-  },
-  {
-   "type": "daily",
-   "date": "2026-12-17",
-   "period": "Dec 17",
-   "by": "claude",
-   "lead": "Mistral released a preview of Mistral 5 Nano, a model that takes text and images.",
-   "trend": "Many items are about testing and running agents rather than new models. Several others cover smaller or local use.",
-   "focus": "Check WorldAtlas, ARC-AGI-3D, Molmo 3 and Mistral 5 Nano. No item is directly about VLA models.",
-   "refs": [],
-   "point": "Mistral released a preview of Mistral 5 Nano, a model that takes text and images.",
-   "blocks": [
-    {
-     "id": "",
-     "area": "",
-     "head": "Mistral previews Mistral 5 Nano",
-     "text": "It is a mixture-of-experts model with 95.2B total and 6.7B active parameters. It is described as running on one GPU, but the feed's fit check says no."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "WorldAtlas compares world models",
-     "text": "It tests video, 3D, 4D and interactive world models under one shared setup."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "ARC-AGI-3D tests agents in 3D",
-     "text": "It checks whether agents can work out and carry out abstract goals in simulated 3D scenes."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Molmo 3 features in vLLM",
-     "text": "For vision-language work, see its segmentation and text-free pointing."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Smaller and local uses",
-     "text": "EmbeddingGemma is applied to biomedicine. ESPA aims to run very large models on consumer devices."
-    }
-   ],
-   "my": {
-    "lead": "Mistral သည် စာသားနှင့် ပုံများကို လက်ခံသော model ဖြစ်သည့် Mistral 5 Nano ၏ preview ကို ထုတ်ပြန်ခဲ့သည်။",
-    "trend": "သတင်းအများအပြားသည် model အသစ်များထက် agent များကို စမ်းသပ်ခြင်းနှင့် run ခြင်းအကြောင်း ဖြစ်သည်။ အခြားသတင်းအတော်များများက အသေးစား သို့မဟုတ် local အသုံးပြုမှုကို ဖော်ပြထားသည်။",
-    "focus": "WorldAtlas၊ ARC-AGI-3D၊ Molmo 3 နှင့် Mistral 5 Nano တို့ကို ကြည့်ရှုပါ။ မည်သည့်သတင်းမျှ VLA model များနှင့် တိုက်ရိုက်မသက်ဆိုင်ပါ။",
-    "src": "bd4c24fa15a1",
-    "by": "claude-sonnet-5-6",
-    "blocks": [
-     {
-      "head": "Mistral က Mistral 5 Nano ကို preview ပြသ",
-      "text": "၎င်းသည် စုစုပေါင်း parameter 95.2B နှင့် active parameter 6.7B ပါသော mixture-of-experts model ဖြစ်သည်။ GPU တစ်ခုတည်းပေါ်တွင် run နိုင်သည်ဟု ဖော်ပြထားသော်လည်း feed ၏ fit check က မရဟု ဆိုသည်။"
-     },
-     {
-      "head": "WorldAtlas က world model များကို နှိုင်းယှဉ်",
-      "text": "၎င်းသည် video၊ 3D၊ 4D နှင့် interactive world model များကို တူညီသော setup တစ်ခုအောက်တွင် စမ်းသပ်သည်။"
-     },
-     {
-      "head": "ARC-AGI-3D က agent များကို 3D တွင် စမ်းသပ်",
-      "text": "Agent များသည် simulated 3D scene များတွင် abstract ပန်းတိုင်များကို အဖြေရှာပြီး အကောင်အထည်ဖော်နိုင်ခြင်း ရှိမရှိ စစ်ဆေးသည်။"
-     },
-     {
-      "head": "vLLM ရှိ Molmo 3 ၏ လုပ်ဆောင်ချက်များ",
-      "text": "Vision-language လုပ်ငန်းအတွက် ၎င်း၏ segmentation နှင့် text-free pointing ကို ကြည့်ပါ။"
-     },
-     {
-      "head": "အသေးစားနှင့် local အသုံးပြုမှုများ",
-      "text": "EmbeddingGemma ကို ဇီဝဆေးပညာတွင် အသုံးချထားသည်။ ESPA သည် အလွန်ကြီးမားသော model များကို သုံးစွဲသူသုံး စက်ပစ္စည်းများပေါ်တွင် run ရန် ရည်ရွယ်သည်။"
-     }
-    ]
-   }
   }
  ],
  "items": [
-  {
-   "id": "curated:kinvas-wam",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Kinvas-WAM",
-   "url": "https://wrchen530.github.io/kinvas/",
-   "urls": [
-    {
-     "name": "Project page",
-     "url": "https://wrchen530.github.io/kinvas/"
-    },
-    {
-     "name": "arXiv paper",
-     "url": "https://arxiv.org/abs/2612.44926"
-    }
-   ],
-   "org": "Meta and Technical University of Munich",
-   "src": "Project page and arXiv paper",
-   "area": "vlm",
-   "what": "A world action model that draws the robot's own body and camera view into each picture, so it learns where its arm is in 3D space. In the makers' real robot arm tests on five tasks, with no extra training in their lab, it averaged 82% success, against 40% for pi-0.5. That was only 27 tries per model. The project page says the code is coming soon.",
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-kinvas-wam-0cf06c3b/"
-  },
-  {
-   "id": "curated:dofiavatar",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "DofiAvatar",
-   "url": "https://dofiavatar.github.io/",
-   "urls": [
-    {
-     "name": "Project page",
-     "url": "https://dofiavatar.github.io/"
-    },
-    {
-     "name": "arXiv paper",
-     "url": "https://arxiv.org/abs/2612.47762"
-    }
-   ],
-   "org": "ByteDance (Douyin)",
-   "src": "Project page and arXiv paper",
-   "area": "media",
-   "what": "Makes one picture of a person, cartoon character or animal talk or sing, guided by voice and text. The smaller model makes 480p video live at 24 frames per second on one Huawei chip, for an estimated half a US cent per minute. The pages we read don't mention any weights to download.",
-   "size": "5B for live video, 14B for offline video",
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-dofiavatar-d1d2e2d8/"
-  },
-  {
-   "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "Tiger Robot raises nearly 1 billion yuan",
-   "url": "https://eu.36kr.com/en/p/4132952452146689",
-   "org": "Tiger Robot",
-   "src": "36Kr",
-   "area": "other",
-   "what": "The Chinese maker of ready-made robot joints raised the money over several rounds, with SenseTime's investment arm and China Mobile's fund among the backers. Its Shanghai line finishes one joint every 90 seconds, and it says it works with more than 100 customers.",
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-tiger-robot-raises-nearly-1-billion-yuan-e31922b3/"
-  },
   {
    "id": "curated:grimoarena",
    "kind": "post",
@@ -3238,6 +3255,86 @@
    "share": "s/2026-12/31/feed-e1b61e887c84-f228f08b/"
   },
   {
+   "id": "feed:b48775e7142e",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Frontier Radar 6: Thinking in the age of its technological reproducibility",
+   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "An article from The Decoder on what AI-made mathematical proofs mean for human thinking, built around a reported proof of the Riemann hypothesis with Claude.",
+   "body": "The Decoder reports that Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude. He describes the achievement as \"a loss of a principal guiding light.\"\n\nThe article argues that mathematical proofs, after art and code, are now a prompt away. It looks at why this is causing a crisis of purpose and who will still be able to afford time to think.\n\nThe feed text does not describe the proof or say whether it has been independently checked.",
+   "why": "If the reported proof holds up, it would change what builders can expect from AI on hard reasoning work.",
+   "points": [
+    "The Decoder says Levent Alpöge of Anthropic proved the Riemann hypothesis with Claude.",
+    "Alpöge calls the result \"a loss of a principal guiding light.\"",
+    "The article asks who will still be able to afford time to think.",
+    "The feed text gives no details on the proof or any independent check."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/60c0dd207acfae.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Frontier Radar 6: နည်းပညာဖြင့် ပြန်လည်ထုတ်လုပ်နိုင်သော ခေတ်ကာလရှိ တွေးခေါ်ခြင်း",
+    "points": [
+     "Anthropic မှ Levent Alpöge သည် Claude ကို အသုံးပြု၍ Riemann hypothesis ကို သက်သေပြခဲ့သည်ဟု The Decoder က ဆိုသည်။",
+     "Alpöge က ယင်းရလဒ်ကို \"အဓိက လမ်းပြအလင်းတန်းတစ်ခု ဆုံးရှုံးခြင်း\" ဟု ခေါ်ဆိုသည်။",
+     "တွေးခေါ်ရန် အချိန်ကို မည်သူများက ဆက်လက် တတ်နိုင်ဦးမည်နည်းဟု ဆောင်းပါးက မေးခွန်းထုတ်ထားသည်။",
+     "feed ပါ စာသားတွင် သက်သေပြချက် သို့မဟုတ် သီးခြားလွတ်လပ်သော စစ်ဆေးအတည်ပြုမှုနှင့် ပတ်သက်သည့် အသေးစိတ်ကို ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/feed-b48775e7142e-cc111906/"
+  },
+  {
+   "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Tiger Robot raises nearly 1 billion yuan",
+   "url": "https://eu.36kr.com/en/p/4132952452146689",
+   "org": "Tiger Robot",
+   "src": "36Kr",
+   "area": "other",
+   "what": "The Chinese maker of ready-made robot joints raised the money over several rounds, with SenseTime's investment arm and China Mobile's fund among the backers. Its Shanghai line finishes one joint every 90 seconds, and it says it works with more than 100 customers.",
+   "points": [
+    "Tiger Robot, a Chinese maker of ready-made robot joints, raised nearly 1 billion yuan over several rounds.",
+    "Backers include SenseTime's investment arm and China Mobile's fund.",
+    "Its Shanghai line finishes one joint every 90 seconds.",
+    "The company says it works with more than 100 customers."
+   ],
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/library/8ce5c74ce04908.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Tiger Robot က ယွမ် 1 billion နီးပါး ရန်ပုံငွေ ရရှိ",
+    "points": [
+     "အသင့်သုံး ရိုဘော့အဆစ်များကို ထုတ်လုပ်သော တရုတ်ကုမ္ပဏီ Tiger Robot သည် ရန်ပုံငွေရှာဖွေမှု အဆင့်များစွာမှတစ်ဆင့် ယွမ် 1 billion နီးပါး ရရှိခဲ့သည်။",
+     "ရင်းနှီးမြှုပ်နှံသူများတွင် SenseTime ၏ ရင်းနှီးမြှုပ်နှံမှုလက်တံနှင့် China Mobile ၏ ရန်ပုံငွေတို့ ပါဝင်သည်။",
+     "ကုမ္ပဏီ၏ Shanghai ထုတ်လုပ်ရေးလိုင်းသည် 90 စက္ကန့်တိုင်း အဆစ်တစ်ခုကို အပြီးသတ် ထုတ်လုပ်သည်။",
+     "ကုမ္ပဏီသည် ဖောက်သည် 100 ကျော်နှင့် လုပ်ကိုင်ဆောင်ရွက်နေသည်ဟု ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-tiger-robot-raises-nearly-1-billion-yuan-e31922b3/"
+  },
+  {
    "id": "curated:manina-4b-hd-2-0",
    "kind": "post",
    "date": "2026-12-31",
@@ -3445,6 +3542,140 @@
     "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/31/feed-c3abe531a5a6-b832632f/"
+  },
+  {
+   "id": "feed:0a0f45cb7279",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "A report on experts who question a biology hypothesis generated by Claude as part of a $100 million research funding program.",
+   "body": "Experts are questioning another \"Claude Conjecture,\" a hypothesis generated by AI. It comes from a $100 million research funding program.\n\nThe critics say Claude ignored biological and spatial constraints. They also say it relied on a series of questionable analogies to build a highly speculative case.\n\nThe Decoder says the criticism raises broader questions about using generative AI in science. The story is relevant to people who use AI models for research.",
+   "why": "It shows why AI-generated hypotheses need checks by domain experts and against real-world constraints.",
+   "points": [
+    "Experts are disputing a biology hypothesis that Claude generated.",
+    "The hypothesis comes from a $100 million research funding program.",
+    "Critics say Claude ignored biological and spatial constraints and used questionable analogies.",
+    "The case raises wider questions about generative AI in science."
+   ],
+   "types": [
+    "llm"
+   ],
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/460ab338c8a638.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Claude သည် ဇီဝဗေဒပြဿနာတစ်ခုကို လိုအပ်သည်ထက် ပိုမိုရှုပ်ထွေးစေခဲ့ဟု ဝေဖန်သူများ ဆို",
+    "points": [
+     "Claude ထုတ်ပေးခဲ့သော ဇီဝဗေဒ အဆိုကြမ်း (hypothesis) တစ်ခုကို ကျွမ်းကျင်သူများက အငြင်းပွားနေကြသည်။",
+     "ယင်းအဆိုကြမ်းသည် ဒေါ်လာ 100 million တန် သုတေသန ရန်ပုံငွေ အစီအစဉ်တစ်ခုမှ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+     "Claude သည် ဇီဝဗေဒနှင့် နေရာအနေအထားဆိုင်ရာ ကန့်သတ်ချက်များကို လျစ်လျူရှုခဲ့ပြီး မေးခွန်းထုတ်ဖွယ် နှိုင်းယှဉ်ချက်များကို အသုံးပြုခဲ့သည်ဟု ဝေဖန်သူများက ဆိုသည်။",
+     "ဤဖြစ်ရပ်သည် သိပ္ပံနယ်ပယ်ရှိ generative AI နှင့် ပတ်သက်၍ ပိုမိုကျယ်ပြန့်သော မေးခွန်းများကို ပေါ်ပေါက်စေသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/feed-0a0f45cb7279-de5a6117/"
+  },
+  {
+   "id": "feed:9a29288387ce",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "A report that swapping one word in a post changed the AI detector Pangram's verdict from 100 percent AI to 100 percent human.",
+   "body": "Replacing the word \"Claude\" with \"Chrome\" in one post changed the verdict of AI detector Pangram. The result went from 100 percent AI to 100 percent human.\n\nCEO Max Spero says improvements are in the works. The Decoder reports that Pangram remains a black box even to its own team.\n\nThe example covers a single post. It is relevant to anyone who relies on AI detectors to judge text.",
+   "why": "Builders who use AI detectors should not treat a single score as proof, since a small edit can reverse it.",
+   "points": [
+    "Changing \"Claude\" to \"Chrome\" in one post reversed Pangram's verdict.",
+    "The score moved from 100 percent AI to 100 percent human.",
+    "CEO Max Spero says improvements are in the works.",
+    "The detector is reported to be a black box even to its own team."
+   ],
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/fdbdbb00a56004.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "စကားလုံးတစ်လုံး ပြောင်းရုံဖြင့် AI detector Pangram ၏ ဆုံးဖြတ်ချက်သည် 100 percent AI မှ လူသားရေးသားမှု အပြည့်အဝအဖြစ် ပြောင်းလဲသွား",
+    "points": [
+     "post တစ်ခုတွင် \"Claude\" ကို \"Chrome\" ဟု ပြောင်းလိုက်ခြင်းက Pangram ၏ ဆုံးဖြတ်ချက်ကို ပြောင်းပြန်ဖြစ်သွားစေခဲ့သည်။",
+     "ရမှတ်သည် 100 percent AI မှ 100 percent လူသားအဖြစ်သို့ ပြောင်းလဲသွားခဲ့သည်။",
+     "တိုးတက်ကောင်းမွန်အောင် ပြုလုပ်မှုများကို ဆောင်ရွက်နေသည်ဟု CEO Max Spero က ဆိုသည်။",
+     "ယင်း detector သည် ၎င်း၏ အဖွဲ့အတွက်ပင် black box (အတွင်းပိုင်း လုပ်ဆောင်ပုံကို မသိနိုင်သောအရာ) ဖြစ်နေသည်ဟု သတင်းများအရ သိရသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/feed-9a29288387ce-790d0a18/"
+  },
+  {
+   "id": "curated:dofiavatar",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "DofiAvatar",
+   "url": "https://dofiavatar.github.io/",
+   "urls": [
+    {
+     "name": "Project page",
+     "url": "https://dofiavatar.github.io/"
+    },
+    {
+     "name": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.47762"
+    }
+   ],
+   "org": "ByteDance (Douyin)",
+   "src": "Project page and arXiv paper",
+   "area": "media",
+   "what": "Makes one picture of a person, cartoon character or animal talk or sing, guided by voice and text. The smaller model makes 480p video live at 24 frames per second on one Huawei chip, for an estimated half a US cent per minute. The pages we read don't mention any weights to download.",
+   "points": [
+    "ByteDance's DofiAvatar makes one picture of a person, cartoon character or animal talk or sing.",
+    "Voice and text guide the result, with a 5B model for live video and 14B for offline.",
+    "The 5B model makes live 480p video at 24 frames per second on one Huawei chip.",
+    "Running it live costs an estimated half a US cent per minute; no downloadable weights are mentioned."
+   ],
+   "types": [
+    "video"
+   ],
+   "size": "5B for live video, 14B for offline video",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/library/bc493a6d20ce5b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "DofiAvatar",
+    "points": [
+     "ByteDance ၏ DofiAvatar သည် လူ၊ ကာတွန်းဇာတ်ကောင် သို့မဟုတ် တိရစ္ဆာန်၏ ပုံတစ်ပုံကို စကားပြောစေခြင်း သို့မဟုတ် သီချင်းဆိုစေခြင်း ပြုလုပ်ပေးနိုင်သည်။",
+     "အသံနှင့် စာသားတို့က ရလဒ်ကို လမ်းညွှန်ပေးပြီး live ဗီဒီယိုအတွက် 5B model ကို၊ offline အတွက် 14B model ကို အသုံးပြုသည်။",
+     "5B model သည် Huawei chip တစ်ခုတည်းပေါ်တွင် တစ်စက္కန့်လျှင် 24 frames နှုန်းရှိ 480p live ဗီဒီယိုကို ထုတ်လုပ်ပေးသည်။",
+     "ယင်းကို live အသုံးပြုရန် ကုန်ကျစရိတ်မှာ တစ်မိနစ်လျှင် အမေရိကန်ဆင့်ဝက်ခန့် ရှိမည်ဟု ခန့်မှန်းထားပြီး download ရယူနိုင်သော weights များကိုမူ ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-dofiavatar-d1d2e2d8/"
   },
   {
    "id": "curated:weavewam",
@@ -8321,6 +8552,51 @@
    "share": "s/2026-12/31/paper-2612-46239-2eae0478/"
   },
   {
+   "id": "paper:2612.46912",
+   "kind": "paper",
+   "date": "2026-12-29",
+   "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+   "url": "https://huggingface.co/papers/2612.46912",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A method for generating open-ended video from reference inputs, where references can be added or removed while the video is being made.",
+   "body": "StreamingR2V is a method for reference-to-video generation with no fixed end point. Users can add or remove references as generation goes on.\n\nIt uses two main parts: a reference reflective value gate and a virtual rollout error chain. The authors say these improve long-term consistency and how well the video follows user interactions.\n\nThe work is relevant to people building long or interactive video tools. The summary gives no benchmark scores or model size.",
+   "why": "Changing references during generation could let builders make interactive video tools that are not limited to short, fixed clips.",
+   "points": [
+    "StreamingR2V generates open-ended video guided by references.",
+    "References can be added or removed during generation.",
+    "A value gate and a virtual rollout error chain aim to keep long videos consistent.",
+    "It is relevant to people working on long or interactive video generation."
+   ],
+   "types": [
+    "video"
+   ],
+   "score": 10,
+   "seen": "2027-01-01",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.46912v1/sr2v_method_revised.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.46912",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.46912"
+   },
+   "my": {
+    "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+    "points": [
+     "StreamingR2V သည် reference (ကိုးကားရင်းမြစ်) များ၏ လမ်းညွှန်မှုဖြင့် အဆုံးသတ် ကန့်သတ်မထားသော ဗီဒီယိုကို ထုတ်လုပ်ပေးသည်။",
+     "ဗီဒီယို ထုတ်လုပ်နေစဉ်အတွင်း reference များကို ထည့်သွင်းခြင်း သို့မဟုတ် ဖယ်ရှားခြင်း ပြုလုပ်နိုင်သည်။",
+     "value gate နှင့် virtual rollout error chain တို့သည် ရှည်လျားသော ဗီဒီယိုများ၏ တသမတ်တည်းရှိမှုကို ထိန်းသိမ်းရန် ရည်ရွယ်သည်။",
+     "ယင်းသည် ရှည်လျားသော သို့မဟုတ် အပြန်အလှန်တုံ့ပြန်နိုင်သော ဗီဒီယိုထုတ်လုပ်မှုဆိုင်ရာ လုပ်ငန်းများကို လုပ်ကိုင်နေသူများနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2027-01-01"
+   },
+   "share": "s/2027-01/01/paper-2612-46912-97c0c7fe/"
+  },
+  {
    "id": "curated:altervla",
    "kind": "post",
    "date": "2026-12-29",
@@ -10422,6 +10698,59 @@
    "share": "s/2026-12/30/paper-2612-44245-b4459345/"
   },
   {
+   "id": "curated:kinvas-wam",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Kinvas-WAM",
+   "url": "https://wrchen530.github.io/kinvas/",
+   "urls": [
+    {
+     "name": "Project page",
+     "url": "https://wrchen530.github.io/kinvas/"
+    },
+    {
+     "name": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.44926"
+    }
+   ],
+   "org": "Meta and Technical University of Munich",
+   "src": "Project page and arXiv paper",
+   "area": "vlm",
+   "what": "A world action model that draws the robot's own body and camera view into each picture, so it learns where its arm is in 3D space. In the makers' real robot arm tests on five tasks, with no extra training in their lab, it averaged 82% success, against 40% for pi-0.5. That was only 27 tries per model. The project page says the code is coming soon.",
+   "points": [
+    "Meta and the Technical University of Munich made Kinvas-WAM, a world action model for robots.",
+    "It draws the robot's body and camera view into each picture to learn arm position in 3D.",
+    "In the makers' five real robot arm tasks, it averaged 82% success, against 40% for pi-0.5.",
+    "Each model got only 27 tries, and the project page says code is coming soon."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/library/f651b663bd024c.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Kinvas-WAM",
+    "points": [
+     "Meta နှင့် Technical University of Munich တို့သည် ရိုဘော့များအတွက် world action model တစ်ခုဖြစ်သော Kinvas-WAM ကို ဖန်တီးခဲ့ကြသည်။",
+     "ယင်းသည် လက်မောင်း၏ အနေအထားကို 3D ဖြင့် သင်ယူနိုင်ရန် ပုံတစ်ပုံစီတွင် ရိုဘော့၏ ကိုယ်ထည်နှင့် ကင်မရာမြင်ကွင်းကို ရေးဆွဲထည့်သွင်းသည်။",
+     "ဖန်တီးသူများ၏ တကယ့်ရိုဘော့လက်မောင်း လုပ်ငန်းငါးခုတွင် ယင်းသည် ပျမ်းမျှ အောင်မြင်မှုနှုန်း 82% ရရှိခဲ့ပြီး pi-0.5 မှာမူ 40% သာ ရရှိခဲ့သည်။",
+     "model တစ်ခုစီသည် ကြိုးစားခွင့် 27 ကြိမ်သာ ရရှိခဲ့ပြီး code ကို မကြာမီ ထုတ်ပေးမည်ဟု project စာမျက်နှာတွင် ဖော်ပြထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-kinvas-wam-0cf06c3b/"
+  },
+  {
    "id": "curated:open-pen-spinning-skill-for-the-dex5-s-robot-hand",
    "kind": "post",
    "date": "2026-12-28",
@@ -12499,6 +12828,50 @@
     "image_checked": "2026-12-31"
    },
    "share": "s/2026-12/31/paper-2612-44936-bb83ad8e/"
+  },
+  {
+   "id": "paper:2612.44628",
+   "kind": "paper",
+   "date": "2026-12-28",
+   "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.44628",
+   "org": "Xi'an Jiaotong University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A post-training recipe for robot-use agents that aims to make online training faster and raise success rates on manipulation tasks.",
+   "body": "GoodRUA is a recipe for post-training robot-use agents, from Xi'an Jiaotong University.\n\nIt has three parts. It gives more of the rollout budget to informative groups, uses corrective on-policy distillation to help exploration, and applies visual augmentation that stays consistent within each group.\n\nThe authors report faster online training and higher manipulation success rates. The summary does not give exact figures. The work is aimed at people who train robot agents.",
+   "why": "Rollouts take up training budget, so spending them on informative cases could help teams improve robot agents with less training time.",
+   "points": [
+    "GoodRUA is a post-training recipe for robot-use agents from Xi'an Jiaotong University.",
+    "It directs rollout budgets to the groups that are most informative.",
+    "It adds corrective on-policy distillation and group-consistent visual augmentation.",
+    "The authors report faster online training and higher manipulation success rates."
+   ],
+   "types": [
+    "vla"
+   ],
+   "score": 10,
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/f9b7bf2f2c5098.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "points": [
+     "GoodRUA သည် Xi'an Jiaotong University မှ robot-use agent များအတွက် post-training နည်းလမ်းတစ်ခု ဖြစ်သည်။",
+     "ယင်းသည် rollout budget များကို အချက်အလက် အများဆုံးပေးနိုင်သော အုပ်စုများထံ ဦးတည်ခွဲဝေပေးသည်။",
+     "ယင်းသည် corrective on-policy distillation နှင့် group-consistent visual augmentation တို့ကို ပေါင်းထည့်ထားသည်။",
+     "online training ပိုမိုမြန်ဆန်လာပြီး ကိုင်တွယ်လုပ်ဆောင်မှု (manipulation) အောင်မြင်နှုန်း ပိုမိုမြင့်မားလာသည်ဟု စာတမ်းရေးသူများက ဖော်ပြထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2027-01-01",
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/paper-2612-44628-87eb204c/"
   },
   {
    "id": "curated:goodrua",
@@ -19879,322 +20252,6 @@
     "art_ok": "2026-12-26"
    },
    "share": "s/curated-openhumaniom-base-81b808a5/"
-  },
-  {
-   "id": "curated:softbank-reportedly-pauses-its-ai-data-center-listing",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "SoftBank reportedly pauses its AI data center listing",
-   "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
-   "urls": [
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
-    }
-   ],
-   "org": "SoftBank",
-   "src": "Investing.com and AI Weekly, on a Bloomberg report",
-   "area": "other",
-   "what": "Bloomberg reports that SoftBank put the stock listing of SB Energy on hold, as doubts grow about paying for AI data centers. SB Energy is building a huge campus in Ohio for OpenAI. The report says NVIDIA's $105B credit support is now in doubt too.",
-   "points": [
-    "SoftBank has put the stock listing of SB Energy on hold, Bloomberg reports.",
-    "The pause comes as doubts grow about paying for AI data centers.",
-    "SB Energy is building a huge campus in Ohio for OpenAI.",
-    "The report says NVIDIA's $105B credit support is now in doubt too."
-   ],
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/4ac9c812034e86.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "SoftBank က ၎င်း၏ AI data center စတော့စာရင်းဝင်မည့် အစီအစဉ်ကို ခေတ္တရပ်ထားဟုဆို",
-    "points": [
-     "SoftBank က SB Energy ကို စတော့ဈေးကွက်တွင် စာရင်းသွင်းမည့် အစီအစဉ်အား ဆိုင်းငံ့ထားကြောင်း Bloomberg က ဖော်ပြသည်။",
-     "AI data center များအတွက် ငွေကြေးထောက်ပံ့နိုင်မှုအပေါ် သံသယများ ကြီးထွားလာချိန်တွင် ယခုလို ရပ်နားခြင်း ဖြစ်သည်။",
-     "SB Energy သည် OpenAI အတွက် Ohio တွင် ဧရာမ campus တစ်ခုကို တည်ဆောက်နေသည်။",
-     "NVIDIA ၏ $105B credit support သည်လည်း ယခုအခါ မသေချာတော့ကြောင်း အဆိုပါ သတင်းတွင် ဖော်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-softbank-reportedly-pauses-its-ai-data-center-listing-c357fdd4/"
-  },
-  {
-   "id": "feed:23b3088b2063",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Omni-CoWork",
-   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "agents",
-   "what": "Alibaba researchers used Omni-CoWork to test whether AI agents can watch a meeting video and make the discussed changes to files on their own.",
-   "body": "Alibaba researchers used Omni-CoWork to test AI agents on a common office job: watch a meeting, then make the file changes that participants discussed.\n\nEven the best models failed almost every time, while humans completed most of the tasks. The researchers say agents are still a long way from being reliable enough for everyday office work.\n\nThe findings are relevant to teams building office agents that work from meeting recordings.",
-   "why": "Builders should not yet count on agents to turn meeting recordings into correct file edits without human review.",
-   "points": [
-    "Alibaba researchers tested agents on turning meeting videos into finished file edits.",
-    "Even the best models failed almost every time.",
-    "Humans completed most of the same tasks.",
-    "The results matter to teams building agents for office work."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/d4b590eb9a3d3a.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Omni-CoWork",
-    "points": [
-     "Alibaba သုတေသီများသည် အစည်းအဝေးဗီဒီယိုများမှ အပြီးသတ် ဖိုင်တည်းဖြတ်မှုများအထိ လုပ်ဆောင်နိုင်ရန် agent များကို စမ်းသပ်ခဲ့သည်။",
-     "အကောင်းဆုံး model များပင် အကြိမ်တိုင်းနီးပါး မအောင်မြင်ခဲ့ပါ။",
-     "လူသားများကမူ ထိုလုပ်ငန်းအများစုကို ပြီးမြောက်အောင် လုပ်နိုင်ခဲ့သည်။",
-     "ဤရလဒ်များသည် ရုံးလုပ်ငန်းသုံး agent များ တည်ဆောက်နေသော အဖွဲ့များအတွက် အရေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/feed-23b3088b2063-2c16bdd2/"
-  },
-  {
-   "id": "feed:8ff300d6f933",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Slashy Labs and EcoGPT text models for AI detection",
-   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "other",
-   "what": "Slashy Labs and EcoGPT have three new models: two rewrite AI-generated text to sound human, and one tries to detect such text.",
-   "body": "Slashy Labs and EcoGPT have introduced three new models tied to AI text detection. Two rewrite AI-generated text so that it sounds like a person wrote it. The third tries to catch that kind of text.\n\nEcoGPT is working on both sides of the problem. Both companies report high success rates, but none of these have been independently confirmed.\n\nThe news is relevant to people who use or build AI text detectors.",
-   "why": "Anyone who relies on AI text detectors should know that models are being built to get past them, though the claims are unconfirmed.",
-   "points": [
-    "Slashy Labs and EcoGPT are behind three new text models.",
-    "Two models rewrite AI text to sound human, and the third tries to detect it.",
-    "The companies' reported success rates have not been independently confirmed.",
-    "The news matters to people who use or build AI text detectors."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/4eebe1ba9b9996.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "AI စာသား ခွဲခြားစစ်ဆေးမှုနှင့်ဆိုင်သည့် Slashy Labs နှင့် EcoGPT ၏ text model များ",
-    "points": [
-     "Text model အသစ်သုံးခု၏ နောက်ကွယ်တွင် Slashy Labs နှင့် EcoGPT တို့ ရှိသည်။",
-     "Model နှစ်ခုက AI ရေးသော စာသားကို လူရေးသကဲ့သို့ ဖြစ်အောင် ပြန်ရေးပေးပြီး တတိယ model က ၎င်းကို ဖော်ထုတ်ရန် ကြိုးစားသည်။",
-     "ကုမ္ပဏီများ ထုတ်ပြန်ထားသော အောင်မြင်မှုနှုန်းများကို သီးခြားလွတ်လပ်စွာ အတည်မပြုရသေးပါ။",
-     "ဤသတင်းသည် AI စာသား စစ်ဆေးရေးကိရိယာများကို အသုံးပြုသူ သို့မဟုတ် တည်ဆောက်သူများအတွက် အရေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/feed-8ff300d6f933-615f16bd/"
-  },
-  {
-   "id": "feed:c1091c55604d",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "org": "The Verge",
-   "src": "The Verge",
-   "area": "other",
-   "what": "An opinion piece in The Verge that criticizes the Nvidia board for putting Jensen Huang back in charge after he resigned.",
-   "body": "The Verge has published an opinion piece about Jensen Huang's return to the top job at Nvidia. The writer calls it a transparently bad idea and says they were surprised the board did it.\n\nAccording to the piece, Huang wanted to return. The writer says his post about being willing to come back signaled regret at resigning.\n\nThe available text is only an excerpt and cuts off before the full argument. It is for readers who follow Nvidia's leadership.",
-   "why": "Many AI teams rely on Nvidia hardware, so who leads the company may matter to them, though this is one writer's opinion.",
-   "points": [
-    "The Verge piece argues that putting Huang back in charge of Nvidia was a bad idea.",
-    "The writer says they were surprised that the board went ahead with it.",
-    "Huang had posted that he was willing to come back after resigning.",
-    "It is for readers who follow Nvidia's leadership."
-   ],
-   "seen": "2026-12-25",
-   "by": "claude",
-   "art": "art/5bc64d7c491a93.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Jensen Huang နှင့် တည်ထောင်သူ ဒဏ္ဍာရီ၏ အမှောင်ဘက်ခြမ်း",
-    "points": [
-     "Huang ကို Nvidia ၏ ခေါင်းဆောင်နေရာတွင် ပြန်ခန့်ခြင်းသည် မကောင်းသည့် အကြံဖြစ်ကြောင်း The Verge ဆောင်းပါးက စောဒကတက်ထားသည်။",
-     "ဘုတ်အဖွဲ့က ယင်းကို ဆက်လက်အကောင်အထည်ဖော်ခဲ့သည့်အတွက် အံ့သြမိကြောင်း ဆောင်းပါးရေးသူက ဆိုသည်။",
-     "Huang သည် နုတ်ထွက်ပြီးနောက် ပြန်လာရန် ဆန္ဒရှိကြောင်း post တင်ခဲ့သည်။",
-     "Nvidia ၏ ခေါင်းဆောင်ပိုင်းကို စောင့်ကြည့်နေသည့် စာဖတ်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/feed-c1091c55604d-c4bef62e/"
-  },
-  {
-   "id": "feed:305b6cba958e",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "other",
-   "what": "OpenAI has explained how personal data affects ChatGPT web search, including cases where the user has turned off Memory.",
-   "body": "OpenAI has explained how personal data shapes what ChatGPT finds on the web. Search results can be personalized even when Memory is turned off.\n\nLocation, earlier messages and other search engines can all affect which sources ChatGPT uses and how it answers.\n\nUsers who want neutral answers need to use a temporary chat. This matters to anyone who uses ChatGPT for research or compares its search answers.",
-   "why": "People who test or compare ChatGPT search answers may see different results for different users, so they should use temporary chats.",
-   "points": [
-    "ChatGPT can personalize search results even with Memory turned off.",
-    "Location, earlier messages and other search engines can influence sources and answers.",
-    "A temporary chat is needed for neutral answers.",
-    "This is useful for people who rely on ChatGPT for web research."
-   ],
-   "seen": "2026-12-26",
-   "by": "claude",
-   "art": "art/ee5e94d1e8f260.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ChatGPT က web ပေါ်တွင် ရှာတွေ့သည့်အရာများအပေါ် သင့်ကိုယ်ရေးအချက်အလက်များ မည်သို့ သက်ရောက်ကြောင်း OpenAI ရှင်းပြ",
-    "points": [
-     "Memory ကို ပိတ်ထားလျှင်ပင် ChatGPT သည် ရှာဖွေမှုရလဒ်များကို အသုံးပြုသူအလိုက် ချိန်ညှိပေးနိုင်သည်။",
-     "တည်နေရာ၊ ယခင်ပို့ထားသော message များနှင့် အခြား search engine များသည် ရင်းမြစ်များနှင့် အဖြေများအပေါ် လွှမ်းမိုးနိုင်သည်။",
-     "ဘက်မလိုက်သော အဖြေများ ရရှိရန် temporary chat (ယာယီ chat) ကို သုံးရန် လိုအပ်သည်။",
-     "web ပေါ်တွင် သုတေသနပြုရန် ChatGPT ကို အားကိုးသူများအတွက် ဤအချက်က အသုံးဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/feed-305b6cba958e-7aa00c12/"
-  },
-  {
-   "id": "feed:c606270bcd8c",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "nano-code2video",
-   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "agents",
-   "what": "An open-source code-to-video agent from Nvidia's Nanolize team. It creates editable 3D scenes in Blender.",
-   "body": "Nvidia's Nanolize team has open-sourced nano-code2video, an agent that turns code into 3D scenes in Blender. The scenes stay editable after they are made.\n\nOne demo shows rally racing with tire physics. It took 515 agents, 33 hours and about $4,500 to produce. A new \"nano-skill\" is meant to bring those AI costs down, but the source gives no figures for the savings.\n\nThe agent is relevant to engineers and 3D artists who work in Blender and want scenes they can change later.",
-   "why": "It gives builders an open example of a large multi-agent job, with real time and cost figures for making editable 3D scenes.",
-   "points": [
-    "Nvidia's Nanolize team open-sourced an agent that builds editable 3D scenes in Blender.",
-    "A rally racing demo with tire physics used 515 agents, 33 hours and about $4,500.",
-    "A new \"nano-skill\" aims to lower the AI costs of this kind of work.",
-    "It is relevant to engineers and artists who make 3D scenes or video with code."
-   ],
-   "seen": "2026-12-26",
-   "by": "claude",
-   "art": "art/d1d495aeadb24e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "nano-code2video",
-    "points": [
-     "Nvidia ၏ Nanolize အဖွဲ့သည် Blender တွင် တည်းဖြတ်ပြင်ဆင်နိုင်သော 3D မြင်ကွင်းများ ဖန်တီးပေးသည့် agent တစ်ခုကို open-source အဖြစ် ထုတ်ပေးလိုက်သည်။",
-     "တာယာ physics ပါဝင်သော rally ကားပြိုင်ပွဲ demo တစ်ခုအတွက် agent 515 ခု၊ 33 နာရီနှင့် ခန့်မှန်းခြေ $4,500 အသုံးပြုခဲ့သည်။",
-     "\"nano-skill\" အသစ်တစ်ခုသည် ဤကဲ့သို့သော လုပ်ငန်းများအတွက် AI ကုန်ကျစရိတ်ကို လျှော့ချရန် ရည်ရွယ်သည်။",
-     "code ဖြင့် 3D မြင်ကွင်းများ သို့မဟုတ် ဗီဒီယိုများ ဖန်တီးသည့် အင်ဂျင်နီယာများနှင့် အနုပညာရှင်များအတွက် အသုံးဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/feed-c606270bcd8c-da435ce5/"
-  },
-  {
-   "id": "feed:8544511bf901",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "FlashCUA",
-   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "agents",
-   "what": "An open-source toolkit from Carnegie Mellon University researchers that turns open models into agents that can operate a computer in real time, without specialized training.",
-   "body": "Researchers at Carnegie Mellon University have released FlashCUA, an open-source toolkit for computer use. It turns open models into agents that can operate a computer in real time, with no specialized training.\n\nWith FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU. The Decoder reports that this is roughly twice as fast as OpenAI's Skydive.\n\nThe toolkit is for developers who want to build computer-use agents on open models.",
-   "why": "Developers can build fast computer-use agents on open models without training a special model first.",
-   "points": [
-    "Carnegie Mellon researchers introduced an open-source toolkit for computer-use agents.",
-    "It works with open models and needs no specialized training.",
-    "Qwen4-35B-A3B takes about 100 milliseconds per step on one B300 GPU.",
-    "That is reported as roughly twice as fast as OpenAI's Skydive."
-   ],
-   "seen": "2026-12-26",
-   "by": "claude",
-   "art": "art/cf9831f6b44740.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "FlashCUA",
-    "points": [
-     "Carnegie Mellon မှ သုတေသီများသည် computer-use agent (ကွန်ပျူတာကို ကိုယ်တိုင်အသုံးပြုသည့် AI) များအတွက် open-source toolkit တစ်ခုကို မိတ်ဆက်ခဲ့သည်။",
-     "၎င်းသည် open မော်ဒယ်များနှင့် တွဲဖက်အလုပ်လုပ်ပြီး အထူး training ပြုလုပ်ရန် မလိုအပ်ပါ။",
-     "Qwen4-35B-A3B သည် B300 GPU တစ်ခုပေါ်တွင် အဆင့်တစ်ဆင့်လျှင် 100 မီလီစက္ကန့်ခန့် ကြာသည်။",
-     "ယင်းသည် OpenAI ၏ Skydive ထက် နှစ်ဆခန့် ပိုမြန်သည်ဟု ဖော်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/feed-8544511bf901-9f5ac8b5/"
-  },
-  {
-   "id": "feed:a8120882957d",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "A TechCrunch article on AI researchers who are quitting over fears that AI development is moving faster than safety work.",
-   "body": "TechCrunch reports on what it calls \"pace-quitting\": AI researchers leaving over fears that development is outstripping safety.\n\nThe article says this is adding to a growing push for regulation. It says that push could reshape the race toward superintelligence in 2027 and beyond.",
-   "why": "New regulation driven by these safety concerns could affect how AI models are developed from 2027 onward.",
-   "points": [
-    "Some AI researchers are quitting because they fear development is moving faster than safety.",
-    "TechCrunch says the trend is fueling a growing push for AI regulation.",
-    "The article says regulation could reshape the race toward superintelligence in 2027 and beyond."
-   ],
-   "seen": "2026-12-26",
-   "by": "claude",
-   "art": "art/14b60d47dec472.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "2026 သည် AI pace-quitting (AI အရှိန်ကြောင့် အလုပ်ထွက်ခြင်း) ပေါ်ပေါက်လာသည့်နှစ် ဖြစ်ခဲ့",
-    "points": [
-     "AI ဖွံ့ဖြိုးတိုးတက်မှုက ဘေးကင်းလုံခြုံရေးထက် ပိုမြန်နေသည်ကို စိုးရိမ်သောကြောင့် AI သုတေသီအချို့ အလုပ်ထွက်နေကြပါသည်။",
-     "ဤအလားအလာက AI ကို စည်းမျဉ်းဖြင့် ထိန်းကျောင်းရန် တောင်းဆိုမှုများ ပိုမိုကြီးထွားလာစေရန် တွန်းအားပေးနေသည်ဟု TechCrunch က ဆိုပါသည်။",
-     "စည်းမျဉ်းထိန်းကျောင်းမှုသည် 2027 နှင့် ထို့နောက်ပိုင်းတွင် superintelligence ဆီသို့ ပြိုင်ဆိုင်မှုကို ပုံစံပြောင်းသွားစေနိုင်ကြောင်း ဆောင်းပါးတွင် ဆိုထားပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/feed-a8120882957d-f0fcfb90/"
   }
  ]
 }
