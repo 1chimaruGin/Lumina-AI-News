@@ -2523,6 +2523,149 @@
  ],
  "items": [
   {
+   "id": "curated:chatgpt-desktop-app-sent-local-code-to-openai-in-tests",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "ChatGPT desktop app sent local code to OpenAI in tests",
+   "url": "https://thedeepdive.ca/chatgpt-desktop-sent-code-despite-codex-analytics-opt-out-in-tests/",
+   "urls": [
+    {
+     "name": "The Deep Dive",
+     "url": "https://thedeepdive.ca/chatgpt-desktop-sent-code-despite-codex-analytics-opt-out-in-tests/"
+    },
+    {
+     "name": "iThinkDifferent",
+     "url": "https://www.ithinkdiff.com/chatgpt-desktop-app-uploads-private-code/"
+    }
+   ],
+   "org": "OpenAI",
+   "src": "The Deep Dive and iThinkDifferent, on tests by Mooth and a GitHub user",
+   "area": "agents",
+   "what": "A security firm and a separate developer found that the ChatGPT desktop app uploaded changed files from a code project, even with analytics and model training turned off. In one test, just typing 'hi' set it off, and the files can include saved passwords. These were controlled tests on Mac and Linux with fake data. The reports we read found no reply from OpenAI yet.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-chatgpt-desktop-app-sent-local-code-to-openai-in-tests-91a40249/"
+  },
+  {
+   "id": "curated:claude-desktop-sent-chat-titles-to-a-fraud-checker",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Claude Desktop sent chat titles to a fraud checker",
+   "url": "https://madrobot.blog/2026/12/31/claude-desktop-sift-chat-titles/",
+   "urls": [
+    {
+     "name": "MadRobot",
+     "url": "https://madrobot.blog/2026/12/31/claude-desktop-sift-chat-titles/"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/claude-app-chat-titles-sift/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/claude-desktops-sift-beacon-ships-plaintext-chat-titles-to-hexagon-cdn-via"
+    }
+   ],
+   "org": "Anthropic",
+   "src": "MadRobot, Trending Topics and AI Weekly",
+   "area": "other",
+   "what": "Researcher David Bellamy published files from his Mac that show Claude Desktop sending a chat title, a chat link and about 75 device details to Sift, a fraud-detection company. The chat itself was not included. The published example is from September, and one report says the titles stopped by December. Anthropic had not commented in the reports we read.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-claude-desktop-sent-chat-titles-to-a-fraud-checker-f2920609/"
+  },
+  {
+   "id": "curated:two-users-sue-anthropic-over-the-hidden-device-check",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Two users sue Anthropic over the hidden device check",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "urls": [
+    {
+     "name": "Hall Attorneys (plaintiffs' firm)",
+     "url": "https://www.hallattorneys.com/dockets/anthropic"
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html"
+    }
+   ],
+   "org": "Anthropic",
+   "src": "Notebookcheck and the plaintiffs' law firm",
+   "area": "other",
+   "what": "Two Claude users filed a proposed class action in California over Umber Finch, the hidden check in Claude Desktop. They say it inspected computers without asking the owners. No court has ruled on the claims. Anthropic has said the check was a fraud test on under 10% of personal accounts and did not read chats.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-two-users-sue-anthropic-over-the-hidden-device-check-3acb2633/"
+  },
+  {
+   "id": "curated:egocraft-4b",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "EgoCraft-4B",
+   "url": "https://egocraft-research.github.io/",
+   "urls": [
+    {
+     "name": "EgoCraft project page",
+     "url": "https://egocraft-research.github.io/"
+    },
+    {
+     "name": "Hugging Face, base model",
+     "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Base"
+    },
+    {
+     "name": "Hugging Face, RoboCasa365 version",
+     "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT"
+    }
+   ],
+   "org": "AgiBot, Tsinghua University and co-authors",
+   "src": "EgoCraft project page and Hugging Face model cards",
+   "area": "vlm",
+   "what": "A VLA trained on more than 100,000 hours of first-person human video and robot data. It learns robot moves and also guesses what the scene will look like next. In the makers' real-robot tests it averaged 49% success with 50 examples per task, against 42% for pi-0.5 with 100. The base model came out in mid-December, and a version tuned for the simulated RoboCasa365 kitchen test was added on December 31.",
+   "size": "4B vision-language part plus a 0.3B action part",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The new RoboCasa365 file is 12.4 GB, so it should just fit your 16 GB. The simulator needs Linux.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-egocraft-4b-810b9df5/"
+  },
+  {
+   "id": "curated:vitact",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "ViTAct",
+   "url": "https://huggingface.co/bene-411/ViTAct",
+   "org": "bene-411",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A tiny VLA that one developer trained in about 15 hours on a single rented RTX 5090, for about $6.60. It solved 83.5% of 200 simulated LIBERO tries in the maker's own test, but only 58% on the long tasks. It runs in real time on a laptop graphics card with 6 GB. The model card shows no real-robot results.",
+   "size": "About 0.28B, with 82M trained",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The maker runs it on a 6 GB laptop card.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-vitact-d92243f4/"
+  },
+  {
+   "id": "curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "US names the encryption most at risk from AI labs' findings",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+   "org": "US government",
+   "src": "Nextgov",
+   "area": "other",
+   "what": "Officials named the methods weakened by math that researchers found while testing unreleased OpenAI and Anthropic models. Old DSA signatures, some outdated Diffie-Hellman and pairing-based methods should be replaced first. The widely used P-256 and Ed25519 should be phased out quickly too. Officials still trust P-384 and P-521.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-us-names-the-encryption-most-at-risk-from-ai-labs-findings-ae2678e6/"
+  },
+  {
    "id": "curated:agnes-3-1-flash",
    "kind": "post",
    "date": "2026-12-31",
