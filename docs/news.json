@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:24+09:00",
+ "updated": "2026-12-31T18:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,8 +708,8 @@
    "date": "2026-12-31",
    "period": "Dec 31",
    "by": "claude",
-   "lead": "US AI rules tighten January 1, with a chip export law and New York's safety law.",
-   "point": "US AI rules tighten January 1, with a chip export law and New York's safety law.",
+   "lead": "New US rules on AI chip exports and AI safety take effect on January 1.",
+   "point": "New US rules on AI chip exports and AI safety take effect on January 1.",
    "blocks": [
     {
      "id": "curated:us-chip-export-law-starts-january-1",
@@ -718,55 +718,72 @@
      "text": "The US will stop licensing sales of advanced AI chips to China and some other countries. Less advanced chips, such as NVIDIA's H200, can still be sold."
     },
     {
+     "id": "curated:new-york-s-ai-safety-law-starts-january-1",
+     "area": "other",
+     "head": "New York's AI safety law also starts",
+     "text": "The largest AI developers must publish safety plans. They must report serious incidents within 72 hours, or 24 if people are in immediate danger."
+    },
+    {
      "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
      "area": "frontier",
-     "head": "SpaceX reportedly trained Grok on Claude's answers",
-     "text": "The New York Times reports this went on secretly for over a year, against Anthropic's terms. SpaceX shut the projects down after Anthropic complained."
+     "head": "SpaceX reportedly trained Grok on Claude",
+     "text": "The New York Times reports the secret use lasted over a year, against Anthropic's terms. SpaceX shut the projects down after Anthropic complained."
     },
     {
      "id": "curated:anthropic-puts-security-first-in-2027",
      "area": "other",
-     "head": "Anthropic confirms attack, puts security first",
-     "text": "CEO Dario Amodei says Anthropic was targeted this week but avoided being compromised. Security comes first in 2027, even if new models slow down."
-    },
-    {
-     "id": "curated:new-york-s-ai-safety-law-starts-january-1",
-     "area": "other",
-     "head": "New York's AI safety law starts January 1",
-     "text": "The largest AI developers must publish safety plans. They must report serious incidents within 72 hours, or 24 if people are in immediate danger."
+     "head": "Anthropic puts security first in 2027",
+     "text": "Its CEO confirmed it was a target of this week's attacks but says it avoided compromise. Security comes first, even if new models slow down."
     },
     {
      "id": "curated:openlam",
      "area": "vlm",
      "head": "OpenLAM lifts real-robot success",
-     "text": "These open models learn the motion between video frames to help train robots. In the makers' tests, pi-0.5's average success rose from 54% to 78%.",
+     "text": "These open models learn motion between video frames to help train robots. In the makers' tests, average success on a real robot rose from 54% to 78%.",
      "viz": {
       "kind": "compare",
-      "title": "pi-0.5 success on a real YAM robot",
+      "title": "Average success on a real YAM robot",
       "unit": "%",
       "rows": [
        {
-        "label": "Without OpenLAM",
+        "label": "pi-0.5 alone",
         "value": 54,
-        "note": "average success"
+        "note": "Makers' own test"
        },
        {
-        "label": "With OpenLAM",
+        "label": "pi-0.5 with OpenLAM",
         "value": 78,
-        "note": "average success, makers' own tests"
+        "note": "Makers' own test"
        }
       ]
      }
     },
     {
-     "id": "curated:1x-starts-delivering-neo-home-robots",
-     "area": "vlm",
-     "head": "1X delivers its first NEO home robots",
-     "text": "The first went to friends of the team who had pre-ordered. 1X says NEO works by itself using an onboard world model, though success varies by task."
+     "id": "curated:skycua-27b",
+     "area": "agents",
+     "head": "Open computer-use agent thinks only when needed",
+     "text": "SkyCUA-27B does easy clicks in one quick pass. In the makers' web test it finished about 63% of tasks, up from 54%.",
+     "viz": {
+      "kind": "compare",
+      "title": "Web tasks finished, same base model",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "Thinks before every step",
+        "value": 54,
+        "note": "About four times as long"
+       },
+       {
+        "label": "SkyCUA-27B",
+        "value": 63,
+        "note": "Thinks only on hard steps"
+       }
+      ]
+     }
     }
    ],
-   "trend": "Security and control are moving to the center of AI. New laws, attacks and disputes over model use all point that way.",
-   "focus": "Be careful with simulated wins: 27% of world-model sequences marked successful failed on replay in LIBERO. SPAR-4B scored 99.55% on LIBERO but only about 16% on RoboDojo.",
+   "trend": "Security and control are tightening around AI, from chip exports to model access. Meanwhile, open models for robots and computer use keep arriving, mostly with makers' own test scores.",
+   "focus": "Be careful with simulated scores: SPAR-4B reports 99.55% on LIBERO but only about 16% on RoboDojo. In another study, 27% of world-model rollouts marked successful failed when replayed in a simulator.",
    "refs": [
     {
      "id": "curated:us-chip-export-law-starts-january-1",
@@ -774,6 +791,13 @@
      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
      "src": "CBS News",
      "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
+    },
+    {
+     "id": "curated:new-york-s-ai-safety-law-starts-january-1",
+     "title": "New York's AI safety law starts January 1",
+     "url": "https://rshc-law.com/news/news-detail/2026/12/29/new-york-tightens-ai-oversight-with-new-frontier-model-and-child-safety-requirements",
+     "src": "RSHC Law",
+     "share": "s/2026-12/31/curated-new-york-s-ai-safety-law-starts-january-1-548df2bf/"
     },
     {
      "id": "curated:spacex-reportedly-trained-grok-on-claude-s-answers",
@@ -790,13 +814,6 @@
      "share": "s/2026-12/31/curated-anthropic-puts-security-first-in-2027-24a397a4/"
     },
     {
-     "id": "curated:new-york-s-ai-safety-law-starts-january-1",
-     "title": "New York's AI safety law starts January 1",
-     "url": "https://rshc-law.com/news/news-detail/2026/12/29/new-york-tightens-ai-oversight-with-new-frontier-model-and-child-safety-requirements",
-     "src": "RSHC Law",
-     "share": "s/2026-12/31/curated-new-york-s-ai-safety-law-starts-january-1-548df2bf/"
-    },
-    {
      "id": "curated:openlam",
      "title": "OpenLAM",
      "url": "https://primotion-ai.github.io/OpenLAM/",
@@ -804,57 +821,71 @@
      "share": "s/2026-12/31/curated-openlam-d3af4a89/"
     },
     {
-     "id": "curated:1x-starts-delivering-neo-home-robots",
-     "title": "1X starts delivering NEO home robots",
-     "url": "https://www.1x.tech/discover/1x-delivery-update",
-     "src": "1X delivery update",
-     "share": "s/2026-12/31/curated-1x-starts-delivering-neo-home-robots-4aa46867/"
+     "id": "curated:skycua-27b",
+     "title": "SkyCUA-27B",
+     "url": "https://huggingface.co/Accio-Lab/SkyCUA-27B",
+     "src": "Hugging Face model card and arXiv paper",
+     "share": "s/2026-12/31/curated-skycua-27b-5312428f/"
     }
    ],
    "my": {
-    "lead": "ချစ်ပ်တင်ပို့မှုဥပဒေနှင့် New York ၏ ဘေးကင်းရေးဥပဒေတို့ဖြင့် US ၏ AI စည်းမျဉ်းများသည် ဇန်နဝါရီ 1 ရက်တွင် ပိုမိုတင်းကျပ်လာမည်ဖြစ်သည်။",
-    "trend": "လုံခြုံရေးနှင့် ထိန်းချုပ်မှုသည် AI ၏ အဓိကနေရာသို့ ရောက်ရှိလာနေသည်။ ဥပဒေသစ်များ၊ တိုက်ခိုက်မှုများနှင့် model အသုံးပြုမှုဆိုင်ရာ အငြင်းပွားမှုများက ယင်းအချက်ကို ညွှန်ပြနေသည်။",
-    "focus": "Simulation တွင်ရသော အောင်မြင်မှုများကို သတိထားရန်လိုသည်- LIBERO တွင် အောင်မြင်သည်ဟု သတ်မှတ်ခံရသော world-model sequence များ၏ 27% သည် ပြန်လည်စမ်းသပ်ရာ၌ မအောင်မြင်ခဲ့ပါ။ SPAR-4B သည် LIBERO တွင် 99.55% ရသော်လည်း RoboDojo တွင် 16% ခန့်သာ ရခဲ့သည်။",
-    "src": "0545dbf47e58",
+    "lead": "AI chip တင်ပို့မှုနှင့် AI ဘေးကင်းရေးဆိုင်ရာ US စည်းမျဉ်းသစ်များသည် ဇန်နဝါရီ 1 ရက်တွင် အာဏာသက်ရောက်မည်ဖြစ်သည်။",
+    "trend": "Chip တင်ပို့မှုမှ model အသုံးပြုခွင့်အထိ AI ဆိုင်ရာ လုံခြုံရေးနှင့် ထိန်းချုပ်မှုများ တင်းကျပ်လာနေသည်။ တစ်ချိန်တည်းတွင် robot နှင့် computer အသုံးပြုမှုအတွက် open model များ ဆက်လက်ထွက်ရှိနေပြီး အများစုမှာ ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်ရမှတ်များဖြင့် ဖြစ်သည်။",
+    "focus": "Simulation ရမှတ်များကို သတိထားရန် လိုသည်။ SPAR-4B သည် LIBERO တွင် 99.55% ရကြောင်း ဖော်ပြသော်လည်း RoboDojo တွင် 16% ခန့်သာ ရသည်။ အခြားလေ့လာမှုတစ်ခုတွင် အောင်မြင်သည်ဟု သတ်မှတ်ထားသော world-model rollout များ၏ 27% သည် simulator တွင် ပြန်လည်စမ်းသပ်သောအခါ မအောင်မြင်ခဲ့ပါ။",
+    "src": "39aed5070a84",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "US ၏ ချစ်ပ်တင်ပို့မှုဥပဒေ ဇန်နဝါရီ 1 ရက်တွင် စတင်မည်",
-      "text": "US သည် အဆင့်မြင့် AI ချစ်ပ်များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်ချပေးခြင်းကို ရပ်ဆိုင်းမည်ဖြစ်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော ချစ်ပ်များကိုမူ ရောင်းချနိုင်ဆဲဖြစ်သည်။"
+      "head": "US chip တင်ပို့မှုဥပဒေ ဇန်နဝါရီ 1 ရက်တွင် စတင်မည်",
+      "text": "US သည် အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်ထုတ်ပေးခြင်းကို ရပ်တန့်မည်ဖြစ်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကို ဆက်လက်ရောင်းချနိုင်သည်။"
      },
      {
-      "head": "SpaceX သည် Claude ၏ အဖြေများဖြင့် Grok ကို လေ့ကျင့်ခဲ့သည်ဟုဆို",
-      "text": "ယင်းသို့ Anthropic ၏ စည်းကမ်းချက်များကို ဆန့်ကျင်ကာ တစ်နှစ်ကျော်ကြာ လျှို့ဝှက်လုပ်ဆောင်ခဲ့ကြောင်း The New York Times က ဖော်ပြသည်။ Anthropic ၏ တိုင်ကြားမှုအပြီးတွင် SpaceX က အဆိုပါ project များကို ရပ်ဆိုင်းခဲ့သည်။"
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေလည်း စတင်မည်",
+      "text": "အကြီးဆုံး AI developer များသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်။ ပြင်းထန်သော ဖြစ်ရပ်များကို 72 နာရီအတွင်း အစီရင်ခံရမည်ဖြစ်ပြီး လူများ ချက်ချင်းအန္တရာယ်ရှိပါက 24 နာရီအတွင်း အစီရင်ခံရမည်။"
      },
      {
-      "head": "Anthropic က တိုက်ခိုက်ခံရမှုကို အတည်ပြု၊ လုံခြုံရေးကို ဦးစားပေးမည်",
-      "text": "Anthropic သည် ယခုအပတ်တွင် ပစ်မှတ်ထားခံခဲ့ရသော်လည်း ထိုးဖောက်ခံရခြင်းမှ ရှောင်ရှားနိုင်ခဲ့ကြောင်း CEO Dario Amodei က ဆိုသည်။ Model အသစ်များ နှေးကွေးသွားစေကာမူ 2027 တွင် လုံခြုံရေးကို ပထမဦးစားပေးမည်ဖြစ်သည်။"
+      "head": "SpaceX သည် Claude ဖြင့် Grok ကို လေ့ကျင့်ခဲ့ကြောင်း သတင်းထွက်",
+      "text": "ယင်းလျှို့ဝှက်အသုံးပြုမှုသည် Anthropic ၏ စည်းကမ်းချက်များကို ဆန့်ကျင်လျက် တစ်နှစ်ကျော်ကြာခဲ့ကြောင်း The New York Times က ဖော်ပြသည်။ Anthropic ၏ တိုင်ကြားမှုအပြီးတွင် SpaceX သည် ထို project များကို ပိတ်သိမ်းခဲ့သည်။"
      },
      {
-      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ ဇန်နဝါရီ 1 ရက်တွင် စတင်မည်",
-      "text": "အကြီးဆုံး AI developer များသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်။ ပြင်းထန်သော ဖြစ်ရပ်များကို 72 နာရီအတွင်း သတင်းပို့ရမည်ဖြစ်ပြီး လူများ ချက်ချင်းအန္တရာယ်ရှိပါက 24 နာရီအတွင်း ပို့ရမည်။"
+      "head": "Anthropic သည် 2027 တွင် လုံခြုံရေးကို ဦးစားပေးမည်",
+      "text": "ယခုသီတင်းပတ် တိုက်ခိုက်မှုများ၏ ပစ်မှတ်တစ်ခု ဖြစ်ခဲ့ကြောင်း ၎င်း၏ CEO က အတည်ပြုသော်လည်း ထိုးဖောက်ခံရခြင်း မရှိဟု ဆိုသည်။ Model အသစ်များ နှေးကွေးသွားစေကာမူ လုံခြုံရေးကို ပထမထားမည်ဖြစ်သည်။"
      },
      {
-      "head": "OpenLAM က စက်ရုပ်အစစ်၏ အောင်မြင်မှုကို မြှင့်တင်",
-      "text": "ဤ open model များသည် စက်ရုပ်များ လေ့ကျင့်ရာတွင် အထောက်အကူဖြစ်စေရန် ဗီဒီယို frame များကြားရှိ လှုပ်ရှားမှုကို သင်ယူသည်။ ဖန်တီးသူများ၏ စမ်းသပ်မှုတွင် pi-0.5 ၏ ပျမ်းမျှအောင်မြင်မှုသည် 54% မှ 78% သို့ မြင့်တက်ခဲ့သည်။",
+      "head": "OpenLAM က robot အစစ်၏ အောင်မြင်မှုနှုန်းကို မြှင့်တင်",
+      "text": "ဤ open model များသည် robot လေ့ကျင့်ရာတွင် အထောက်အကူဖြစ်စေရန် video frame များကြားရှိ လှုပ်ရှားမှုကို သင်ယူသည်။ ထုတ်လုပ်သူများ၏ စမ်းသပ်မှုတွင် robot အစစ်၏ ပျမ်းမျှအောင်မြင်မှုသည် 54% မှ 78% သို့ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "YAM စက်ရုပ်အစစ်ပေါ်ရှိ pi-0.5 ၏ အောင်မြင်မှု",
+       "title": "YAM robot အစစ်ပေါ်ရှိ ပျမ်းမျှအောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
-         "label": "OpenLAM မပါဘဲ",
-         "note": "ပျမ်းမျှအောင်မြင်မှု"
+         "label": "pi-0.5 သီးသန့်",
+         "note": "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
         },
         {
-         "label": "OpenLAM ဖြင့်",
-         "note": "ပျမ်းမျှအောင်မြင်မှု၊ ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
+         "label": "OpenLAM ပါဝင်သော pi-0.5",
+         "note": "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှု"
         }
        ]
       }
      },
      {
-      "head": "1X က ပထမဆုံး NEO အိမ်သုံးစက်ရုပ်များကို ပေးပို့",
-      "text": "ပထမဆုံးစက်ရုပ်များကို ကြိုတင်မှာယူထားသော အဖွဲ့၏ မိတ်ဆွေများထံ ပေးပို့ခဲ့သည်။ NEO သည် စက်တွင်းပါ world model ကို အသုံးပြု၍ ကိုယ်တိုင်အလုပ်လုပ်သည်ဟု 1X က ဆိုသော်လည်း အောင်မြင်မှုမှာ လုပ်ငန်းအလိုက် ကွဲပြားသည်။"
+      "head": "လိုအပ်မှသာ စဉ်းစားသော open computer-use agent",
+      "text": "SkyCUA-27B သည် လွယ်ကူသော click များကို အဆင့်တစ်ခုတည်းဖြင့် အမြန်လုပ်ဆောင်သည်။ ထုတ်လုပ်သူများ၏ web စမ်းသပ်မှုတွင် လုပ်ငန်းများ၏ 63% ခန့်ကို ပြီးမြောက်ခဲ့ပြီး ယခင် 54% ထက် မြင့်တက်လာသည်။",
+      "viz": {
+       "title": "ပြီးမြောက်သော web လုပ်ငန်းများ၊ base model တူ",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "အဆင့်တိုင်းမတိုင်မီ စဉ်းစားသည်",
+         "note": "အချိန် 4 ဆခန့် ပိုကြာသည်"
+        },
+        {
+         "label": "SkyCUA-27B",
+         "note": "ခက်ခဲသော အဆင့်များတွင်သာ စဉ်းစားသည်"
+        }
+       ]
+      }
      }
     ]
    }
@@ -2444,10 +2475,36 @@
    "src": "Business Upturn and IT Home via AI Club, on Musk's post on X",
    "area": "frontier",
    "what": "Elon Musk says the next Grok will be called Grok 5, and a small chosen group can already try it. He claims it beats all public frontier models on some Tesla and SpaceX engineering tests, but he showed no scores. There is no date for everyone else.",
+   "points": [
+    "Elon Musk says the next Grok will be called Grok 5.",
+    "A small chosen group can already try it, but there is no date for everyone else.",
+    "Musk claims it beats all public frontier models on some Tesla and SpaceX engineering tests.",
+    "He showed no scores to support that claim."
+   ],
+   "types": [
+    "llm"
+   ],
    "hot": true,
    "pc": "cloud",
    "seen": "2026-12-31",
    "by": "curated",
+   "art": "art/19fb91cedb58d9.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Grok 5 beta ကို အသုံးပြုသူ အနည်းငယ်အတွက် ဖွင့်ပေးလိုက်ပြီ",
+    "points": [
+     "နောက်ထွက်မည့် Grok ကို Grok 5 ဟု ခေါ်မည်ဖြစ်ကြောင်း Elon Musk က ပြောကြားသည်။",
+     "ရွေးချယ်ထားသော အုပ်စုငယ်တစ်စုသည် ယခုပင် စမ်းသုံးနိုင်ပြီဖြစ်သော်လည်း ကျန်သူများအတွက် ရက်စွဲ မသတ်မှတ်ရသေးပါ။",
+     "Tesla နှင့် SpaceX ၏ အင်ဂျင်နီယာဆိုင်ရာ စမ်းသပ်မှုအချို့တွင် ၎င်းသည် အများသုံး frontier model အားလုံးထက် သာလွန်သည်ဟု Musk က ဆိုသည်။",
+     "ထိုပြောဆိုချက်ကို ထောက်ခံသည့် ရမှတ်များကိုမူ သူ ထုတ်ပြခဲ့ခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
    "share": "s/2026-12/31/curated-grok-5-beta-opens-to-a-few-users-682d1ce9/"
   },
   {
@@ -2470,46 +2527,39 @@
    "src": "Hugging Face model card and arXiv paper",
    "area": "agents",
    "what": "An open computer-use agent that picks easy clicks in one quick pass and stops to think only on hard steps. In the makers' web test it finished about 63% of tasks, up from 54% when the same base model thinks before every step, in about a quarter of the time.",
+   "points": [
+    "Accio (Alibaba) and co-authors made SkyCUA-27B, an open computer-use agent built on Qwen3.8-27B.",
+    "It picks easy clicks in one quick pass and stops to think only on hard steps.",
+    "In the makers' web test, it finished about 63% of tasks.",
+    "The same base model, thinking before every step, finished 54% and took about four times as long."
+   ],
+   "types": [
+    "vlm"
+   ],
    "size": "27B, built on Qwen3.8-27B",
    "hot": true,
    "pc": "tight",
    "pcnote": "About 15 GB at 4-bit, but the makers give no 4-bit version, and it needs their own Linux runtime.",
    "seen": "2026-12-31",
    "by": "curated",
+   "art": "art/bc83d80efbf218.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "SkyCUA-27B",
+    "points": [
+     "Accio (Alibaba) နှင့် ပူးတွဲရေးသားသူများသည် Qwen3.8-27B ကို အခြေခံ၍ ကွန်ပျူတာ အသုံးပြုပေးသည့် open agent ဖြစ်သော SkyCUA-27B ကို ဖန်တီးခဲ့သည်။",
+     "၎င်းသည် လွယ်ကူသော click များကို အဆင့်တစ်ကြိမ်တည်းဖြင့် အမြန်ရွေးချယ်ပြီး ခက်ခဲသော အဆင့်များတွင်သာ ရပ်၍ စဉ်းစားသည်။",
+     "ဖန်တီးသူများ၏ web စမ်းသပ်မှုတွင် ၎င်းသည် လုပ်ငန်းများ၏ 63% ခန့်ကို ပြီးမြောက်အောင် လုပ်ဆောင်နိုင်ခဲ့သည်။",
+     "အဆင့်တိုင်း မလုပ်ဆောင်မီ စဉ်းစားသော တူညီသည့် အခြေခံ model သည် 54% ကို ပြီးမြောက်ခဲ့ပြီး အချိန် လေးဆခန့် ပိုကြာခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
    "share": "s/2026-12/31/curated-skycua-27b-5312428f/"
-  },
-  {
-   "id": "curated:youtu-vl-gui",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "Youtu-VL-GUI",
-   "url": "https://huggingface.co/papers/2612.48633",
-   "org": "Tencent",
-   "src": "arXiv paper on Hugging Face daily papers",
-   "area": "agents",
-   "what": "A compact agent that uses Mac, Windows and Ubuntu computers through the screen, mouse and keyboard alone. In the makers' tests it led the open models they compared on both Mac benchmarks, with 75.0% and 89.6%. Tencent says it will release the code and models.",
-   "size": "35B MoE, 3B active",
-   "pc": "cloud",
-   "seen": "2026-12-31",
-   "by": "curated",
-   "share": "s/2026-12/31/curated-youtu-vl-gui-b05ac5ca/"
-  },
-  {
-   "id": "curated:lastkv-qwen4-preview",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "LastKV-Qwen4-Preview",
-   "url": "https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview",
-   "org": "Zefan Cai",
-   "src": "Hugging Face model card",
-   "area": "open",
-   "what": "A changed Qwen4-35B-A3B whose main long-text memory takes about 10 times less space, for texts of up to 1M tokens. In the maker's own tests it stays within about 2 points of the original on the listed benchmarks, and serves long texts about twice as fast on a data-center GPU.",
-   "size": "35B MoE, 3B active, up to 1M context",
-   "pc": "tight",
-   "pcnote": "About 19 GB at 4-bit by size, but it needs the maker's own vLLM add-on, tested on an 80 GB GPU.",
-   "seen": "2026-12-31",
-   "by": "curated",
-   "share": "s/2026-12/31/curated-lastkv-qwen4-preview-e5ea3cb1/"
   },
   {
    "id": "curated:dreamlite2-open-weights",
@@ -3504,8 +3554,8 @@
    "pc": "cloud",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/05fa84d7e8268a.webp",
-   "art_by": "reuse",
+   "art": "art/592136bbe3acfd.webp",
+   "art_by": "flux",
    "my": {
     "title": "Xiaomi-Robotics-2",
     "points": [
@@ -3519,7 +3569,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-30"
+    "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/30/curated-xiaomi-robotics-2-7da8ca5d/"
   },
@@ -3556,8 +3606,8 @@
    "pc": "cloud",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/fe394c5628904c.webp",
-   "art_by": "reuse",
+   "art": "art/e7e0898df4a95b.webp",
+   "art_by": "flux",
    "my": {
     "title": "Qwen-Image-3.5",
     "points": [
@@ -3571,7 +3621,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-30"
+    "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/30/curated-qwen-image-3-5-e24bd3c0/"
   },
@@ -3664,8 +3714,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/84b9ab2b95baad.webp",
-   "art_by": "reuse",
+   "art": "art/94efce105a3e93.webp",
+   "art_by": "flux",
    "my": {
     "title": "Munich ယာဉ်မောင်းနှင်မှု ဖြစ်စဉ်များနှင့် မြေပုံများ",
     "points": [
@@ -3679,7 +3729,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-30"
+    "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/30/curated-munich-driving-scenarios-and-maps-2027b913/"
   },
@@ -3935,8 +3985,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/60c0dd207acfae.webp",
-   "art_by": "reuse",
+   "art": "art/ecc7255e8747ff.webp",
+   "art_by": "flux",
    "my": {
     "title": "Anthropic က Claude Opus 5.6 အတွက် Zero Data Retention ကို ကန့်သတ်",
     "points": [
@@ -3949,7 +3999,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-30"
+    "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/30/feed-73ef723175a8-72d5d444/"
   },
@@ -3977,8 +4027,8 @@
    "hot": true,
    "seen": "2026-12-30",
    "by": "claude",
-   "art": "art/library/bedd5a9c67c262.webp",
-   "art_by": "reuse",
+   "art": "art/87879f27ea80e1.webp",
+   "art_by": "flux",
    "my": {
     "title": "Google တွင် Gemini 4 code ခိုးယူခံရ",
     "points": [
@@ -3992,7 +4042,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-30"
+    "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/30/feed-a72ab4bb1dfd-27f35d5d/"
   },
@@ -4017,8 +4067,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "claude",
-   "art": "art/library/8cab488f745f27.webp",
-   "art_by": "reuse",
+   "art": "art/bee3bda686a61a.webp",
+   "art_by": "flux",
    "my": {
     "title": "Google ၏ Gemini AI code ခိုးယူခံရမှုကို FBI က စုံစမ်းစစ်ဆေးနေ",
     "points": [
@@ -4060,8 +4110,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "claude",
-   "art": "art/library/cc4db2d1dadb39.webp",
-   "art_by": "reuse",
+   "art": "art/746478f924955d.webp",
+   "art_by": "flux",
    "my": {
     "title": "SeedWorld",
     "points": [
@@ -4102,8 +4152,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "claude",
-   "art": "art/library/bc493a6d20ce5b.webp",
-   "art_by": "reuse",
+   "art": "art/d26db2ad01123b.webp",
+   "art_by": "flux",
    "my": {
     "title": "Qwen-Image-3.5",
     "points": [
@@ -4144,8 +4194,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "claude",
-   "art": "art/library/982689dd8a3649.webp",
-   "art_by": "reuse",
+   "art": "art/6d30d0eb99156a.webp",
+   "art_by": "flux",
    "my": {
     "title": "SpaceX သည် Claude ၏ အဖြေများဖြင့် Grok ကို လေ့ကျင့်ခဲ့ကြောင်း သတင်းထွက်",
     "points": [
@@ -4208,6 +4258,92 @@
     "image_checked": "2026-12-31"
    },
    "share": "s/2026-12/31/paper-2612-47620-d5ef6e7b/"
+  },
+  {
+   "id": "paper:2612.48633",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "Youtu-VL-GUI",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "org": "Tencent",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "An open computer-use agent from Tencent with a compact model that controls macOS, Windows and Ubuntu using only screenshots, a mouse and a keyboard.",
+   "body": "Tencent presents Youtu-VL-GUI, an open agent that operates computers through the screen alone. It works on macOS, Windows and Ubuntu, and does not use shells or application APIs.\n\nThe team built tasks whose results a program can check. They fine-tuned the model on selected turns from verified demonstrations, moving from short to long contexts. They then used reinforcement learning on live desktops, with prefix trees to assign credit to individual turns.\n\nThe authors say open models still trail closed systems under GUI-only control. The work is for people building desktop agents that users can watch, interrupt and correct.",
+   "why": "It offers builders an open, compact option for automating software that has a screen interface but no API or command line.",
+   "points": [
+    "Tencent presents an open computer-use agent built on a compact model.",
+    "It controls macOS, Windows and Ubuntu with screenshots, mouse and keyboard only.",
+    "Training combines fine-tuning on verified demonstrations with reinforcement learning on live desktops.",
+    "It suits teams building desktop agents that users can watch and correct."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "score": 25,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/86f17603787332.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Youtu-VL-GUI",
+    "points": [
+     "Tencent သည် ကျစ်လျစ်သော model ကို အခြေခံ၍ တည်ဆောက်ထားသည့် ကွန်ပျူတာအသုံးပြု open agent ကို တင်ဆက်ထားသည်။",
+     "၎င်းသည် screenshot၊ mouse နှင့် keyboard တို့ဖြင့်သာ macOS၊ Windows နှင့် Ubuntu ကို ထိန်းချုပ်သည်။",
+     "လေ့ကျင့်မှုတွင် စစ်ဆေးအတည်ပြုထားသော သရုပ်ပြမှုများဖြင့် fine-tuning ပြုလုပ်ခြင်းနှင့် တကယ့် desktop များပေါ်တွင် reinforcement learning ပြုလုပ်ခြင်းကို ပေါင်းစပ်ထားသည်။",
+     "အသုံးပြုသူများ စောင့်ကြည့်ပြင်ဆင်နိုင်သော desktop agent များ တည်ဆောက်နေသည့် အဖွဲ့များနှင့် သင့်လျော်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-31",
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-48633-620c6800/"
+  },
+  {
+   "id": "paper:2612.48821",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "SkyCUA",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "org": "Accio",
+   "src": "Hugging Face Papers",
+   "area": "agents",
+   "what": "A computer-use agent framework that pairs a fast policy, which predicts clicks without written reasoning, with a slower reasoning model for difficult steps.",
+   "body": "SkyCUA, from Accio, targets the delay caused when computer-use agents write out reasoning before every click. It uses two speeds on a shared frozen backbone.\n\nThe fast policy predicts clicks in one forward pass, using learned thinking slots and structured heads. It is trained to match the slow model's hidden state just before an action. Hard steps go to the frozen model, which acts and leaves a short plan for the next fast steps.\n\nThe authors report lower inference time across desktop, web and mobile web tasks, and better results than native reasoning on most multi-step benchmarks. It is for people building agents that must respond quickly.",
+   "why": "It shows a way to cut agent delay by saving full reasoning for the steps that need it.",
+   "points": [
+    "Accio introduces a framework with fast and slow modes on one shared frozen backbone.",
+    "The fast policy predicts clicks in one forward pass without writing out reasoning.",
+    "It beats native reasoning on most multi-step benchmarks while reducing inference time, the authors report.",
+    "It is for builders of agents that need quick responses, including in real-time games."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "score": 23,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "art": "art/81266d648ae952.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "SkyCUA",
+    "points": [
+     "Accio သည် မျှဝေသုံးစွဲသော frozen backbone တစ်ခုတည်းပေါ်တွင် အမြန်နှင့် အနှေး mode များပါဝင်သည့် framework တစ်ခုကို မိတ်ဆက်ထားသည်။",
+     "အမြန် policy သည် ဆင်ခြင်တွေးခေါ်ပုံကို ရေးထုတ်ခြင်းမရှိဘဲ forward pass တစ်ကြိမ်တည်းဖြင့် click များကို ခန့်မှန်းသည်။",
+     "၎င်းသည် အဆင့်များစွာပါသော benchmark အများစုတွင် inference အချိန်ကို လျှော့ချရင်း မူလ reasoning ထက် သာလွန်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "၎င်းသည် real-time ဂိမ်းများအပါအဝင် အမြန်တုံ့ပြန်ရန် လိုအပ်သော agent များကို တည်ဆောက်သူများအတွက် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2026-12-31",
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-48821-d542a9dd/"
   },
   {
    "id": "paper:2612.48994",
@@ -4293,6 +4429,54 @@
    "share": "s/2026-12/31/paper-2612-47616-49e7d652/"
   },
   {
+   "id": "paper:2612.48479",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "url": "https://huggingface.co/papers/2612.48479",
+   "org": "KAIST AI",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A diffusion transformer design that reuses the same Transformer blocks several times, so recursion depth becomes another way to scale compute.",
+   "body": "Researchers at KAIST AI present the Recursive Diffusion Transformer, or R-DiT. It shares Transformer blocks and runs them repeatedly, which adds recursion depth as a way to scale compute.\n\nThe amount of recursion adapts to the diffusion time step. The authors report better trade-offs between quality, compute and parameter count across image, language and molecular diffusion.\n\nThe work is aimed at people who design or train diffusion models. The summary does not give specific scores or model sizes.",
+   "why": "It gives diffusion model builders a way to spend more compute through recursion on shared blocks, not only through a larger model.",
+   "points": [
+    "KAIST AI adds recursion depth as a way to scale compute in diffusion transformers.",
+    "Shared Transformer blocks are reused, and recursion adapts to the time step.",
+    "The authors report better quality, compute and parameter trade-offs on image, language and molecular tasks.",
+    "It is for people who design or train diffusion models."
+   ],
+   "types": [
+    "llm",
+    "image"
+   ],
+   "score": 15,
+   "seen": "2026-12-31",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.48479v1/rdit_fig1a_v2.png",
+    "credit": "Figure from the paper by KAIST AI, arXiv 2612.48479",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.48479"
+   },
+   "my": {
+    "title": "R-DiT: Recursive Diffusion Transformers",
+    "points": [
+     "KAIST AI သည် diffusion transformer များတွင် compute ကို ချဲ့ထွင်ရန် နည်းလမ်းတစ်ခုအဖြစ် recursion depth (ထပ်ခါတလဲလဲ တွက်ချက်သည့် အနက်) ကို ထည့်သွင်းထားသည်။",
+     "မျှဝေသုံးစွဲသော Transformer block များကို ပြန်လည်အသုံးပြုပြီး recursion သည် time step အလိုက် လိုက်လျောပြောင်းလဲသည်။",
+     "ရုပ်ပုံ၊ ဘာသာစကားနှင့် မော်လီကျူးဆိုင်ရာ လုပ်ငန်းများတွင် အရည်အသွေး၊ compute နှင့် parameter အကြား ပိုမိုကောင်းမွန်သော အပေးအယူမျှတမှု ရရှိကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
+     "၎င်းသည် diffusion model များကို ဒီဇိုင်းဆွဲသူ သို့မဟုတ် လေ့ကျင့်ပေးသူများအတွက် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2026-12-31"
+   },
+   "share": "s/2026-12/31/paper-2612-48479-8df05b28/"
+  },
+  {
    "id": "paper:2612.48731",
    "kind": "paper",
    "date": "2026-12-30",
@@ -4338,6 +4522,91 @@
     "image_checked": "2026-12-31"
    },
    "share": "s/2026-12/31/paper-2612-48731-50a8fba9/"
+  },
+  {
+   "id": "curated:youtu-vl-gui",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Youtu-VL-GUI",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "org": "Tencent",
+   "src": "arXiv paper on Hugging Face daily papers",
+   "area": "agents",
+   "what": "A compact agent that uses Mac, Windows and Ubuntu computers through the screen, mouse and keyboard alone. In the makers' tests it led the open models they compared on both Mac benchmarks, with 75.0% and 89.6%. Tencent says it will release the code and models.",
+   "points": [
+    "Tencent's Youtu-VL-GUI is an agent that uses Mac, Windows and Ubuntu computers.",
+    "It works through the screen, mouse and keyboard alone.",
+    "The compact 35B mixture-of-experts model has 3B active parameters.",
+    "In Tencent's tests, it led the compared open models on two Mac benchmarks, with 75.0% and 89.6%."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "35B MoE, 3B active",
+   "pc": "cloud",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "art": "art/22d7e10336a263.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Youtu-VL-GUI",
+    "points": [
+     "Tencent ၏ Youtu-VL-GUI သည် Mac၊ Windows နှင့် Ubuntu ကွန်ပျူတာများကို အသုံးပြုသည့် agent ဖြစ်သည်။",
+     "၎င်းသည် screen၊ mouse နှင့် keyboard တို့ဖြင့်သာ အလုပ်လုပ်သည်။",
+     "ကျစ်လျစ်သော 35B mixture-of-experts model တွင် active parameter 3B ပါဝင်သည်။",
+     "Tencent ၏ စမ်းသပ်မှုများတွင် ၎င်းသည် Mac benchmark နှစ်ခု၌ 75.0% နှင့် 89.6% ဖြင့် နှိုင်းယှဉ်ခံ open model များထက် ဦးဆောင်ခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-youtu-vl-gui-b05ac5ca/"
+  },
+  {
+   "id": "curated:lastkv-qwen4-preview",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "LastKV-Qwen4-Preview",
+   "url": "https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview",
+   "org": "Zefan Cai",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "A changed Qwen4-35B-A3B whose main long-text memory takes about 10 times less space, for texts of up to 1M tokens. In the maker's own tests it stays within about 2 points of the original on the listed benchmarks, and serves long texts about twice as fast on a data-center GPU.",
+   "points": [
+    "Zefan Cai changed Qwen4-35B-A3B so its main long-text memory takes about 10 times less space.",
+    "The 35B model has 3B active parameters and handles texts of up to 1M tokens.",
+    "In the maker's own tests, it stays within about 2 points of the original on listed benchmarks.",
+    "It serves long texts about twice as fast on a data-center GPU, the maker's tests show."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "35B MoE, 3B active, up to 1M context",
+   "pc": "tight",
+   "pcnote": "About 19 GB at 4-bit by size, but it needs the maker's own vLLM add-on, tested on an 80 GB GPU.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "art": "art/cb840f308e35d4.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "LastKV-Qwen4-Preview",
+    "points": [
+     "Zefan Cai သည် Qwen4-35B-A3B ကို ပြောင်းလဲခဲ့ရာ ရှည်လျားသော စာသားများအတွက် အဓိက memory သည် နေရာ 10 ဆခန့် လျော့၍ ယူတော့သည်။",
+     "35B model တွင် active parameter 3B ပါဝင်ပြီး token 1M အထိရှိသော စာသားများကို ကိုင်တွယ်နိုင်သည်။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ ဖော်ပြထားသော benchmark များတွင် ၎င်းသည် မူရင်း model နှင့် 2 မှတ်ခန့်အတွင်းသာ ကွာခြားသည်။",
+     "data-center GPU ပေါ်တွင် ရှည်လျားသော စာသားများကို နှစ်ဆခန့် ပိုမြန်စွာ ဆောင်ရွက်ပေးနိုင်ကြောင်း ဖန်တီးသူ၏ စမ်းသပ်မှုများက ပြသသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2026-12-31"
+   },
+   "share": "s/2026-12/31/curated-lastkv-qwen4-preview-e5ea3cb1/"
   },
   {
    "id": "curated:india-warns-officials-about-foreign-ai-tools",
@@ -6095,8 +6364,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/fe80346346da8e.webp",
-   "art_by": "reuse",
+   "art": "art/9a0002c6d796bb.webp",
+   "art_by": "flux",
    "my": {
     "title": "1X က NEO အိမ်သုံး robot များကို စတင်ပို့ဆောင်",
     "points": [
@@ -6138,8 +6407,8 @@
    "pcnote": "Tiny enough to run without a graphics card.",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/b990b2c5ad90fc.webp",
-   "art_by": "reuse",
+   "art": "art/e1b30e9dae1d81.webp",
+   "art_by": "flux",
    "my": {
     "title": "Kanti Tiny",
     "points": [
@@ -6152,7 +6421,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-30"
+    "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/30/curated-kanti-tiny-0c9515c3/"
   },
@@ -6498,8 +6767,8 @@
    "pcnote": "About 16 GB at full size, so it needs shrinking or some offloading to fit your card. The authors used a bigger RTX 4090.",
    "seen": "2026-12-30",
    "by": "curated",
-   "art": "art/library/c5344df7fe41b2.webp",
-   "art_by": "reuse",
+   "art": "art/69346899611fca.webp",
+   "art_by": "flux",
    "my": {
     "title": "Gamma-Zero",
     "points": [
@@ -6513,7 +6782,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-30"
+    "art_ok": "2026-12-31"
    },
    "share": "s/curated-gamma-zero-2ec128b7/"
   },
@@ -10996,8 +11265,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "claude",
-   "art": "art/library/701328a99ab5fa.webp",
-   "art_by": "reuse",
+   "art": "art/cb1323ceb836b0.webp",
+   "art_by": "flux",
    "my": {
     "title": "အမေရိကန် chip တင်ပို့မှု ထိန်းချုပ်ချက်များ တင်းကျပ်ခြင်းကို Trump သတိပေး",
     "points": [
@@ -11011,7 +11280,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-31"
    },
    "share": "s/feed-88071725d5e9-a4a3f484/"
   },
@@ -14308,8 +14577,8 @@
    "pc": "cloud",
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/e291d6847eb100.webp",
-   "art_by": "reuse",
+   "art": "art/14939f3fc25d2e.webp",
+   "art_by": "flux",
    "my": {
     "title": "Grok 4.8 ၏ စောစီးစွာ ထွက်ပေါ်လာသော ရမှတ်",
     "points": [
@@ -14323,7 +14592,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-28"
+    "art_ok": "2026-12-31"
    },
    "share": "s/curated-grok-4-8-early-score-eb062bab/"
   },
@@ -19964,349 +20233,6 @@
     "art_ok": "2026-12-26"
    },
    "share": "s/curated-chotu-tts-v0-3-3b949a95/"
-  },
-  {
-   "id": "curated:human-venus",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Human-Venus",
-   "url": "https://huggingface.co/AntResearch/Human-Venus",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/AntResearch/Human-Venus"
-    }
-   ],
-   "org": "Ant Group",
-   "src": "Hugging Face model card and arXiv paper",
-   "area": "vlm",
-   "what": "An open VLM made to understand people in images and video. It keeps track of who is who, then explains each person's pose, actions, contact with others and likely intent. In the makers' own tests it ranks first on seven of eight public tests about people.",
-   "points": [
-    "Human-Venus is an open VLM from Ant Group, made to understand people in images and video.",
-    "It keeps track of who is who across a scene.",
-    "It explains each person's pose, actions, contact with others and likely intent.",
-    "It ranks first on seven of eight public tests about people, in the makers' own testing."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "27B, built on Qwen3.5-27B",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "About 15 GB at 4-bit by size, so some layers may need to go in RAM. The makers' smallest copy is 8-bit, at about 31 GB.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/a03ed19a864eda.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Human-Venus",
-    "points": [
-     "Human-Venus သည် ရုပ်ပုံနှင့် ဗီဒီယိုများထဲရှိ လူများကို နားလည်ရန် Ant Group က ပြုလုပ်ထားသော open VLM တစ်ခု ဖြစ်သည်။",
-     "မြင်ကွင်းတစ်လျှောက်တွင် မည်သူက မည်သူဖြစ်သည်ကို မှတ်သားထားနိုင်သည်။",
-     "လူတစ်ဦးချင်း၏ ကိုယ်ဟန်အနေအထား၊ လုပ်ဆောင်ချက်၊ အခြားသူများနှင့် ထိတွေ့မှုနှင့် ဖြစ်နိုင်ခြေရှိသော ရည်ရွယ်ချက်တို့ကို ရှင်းပြပေးသည်။",
-     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုအရ လူများနှင့်ပတ်သက်သော အများသုံး စမ်းသပ်မှု ရှစ်ခုအနက် ခုနစ်ခုတွင် ပထမ ရသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-human-venus-9f544d02/"
-  },
-  {
-   "id": "curated:mora-world",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "MoRA-World",
-   "url": "https://arxiv.org/abs/2612.40964",
-   "urls": [
-    {
-     "name": "arXiv",
-     "url": "https://arxiv.org/abs/2612.40964"
-    }
-   ],
-   "org": "MORPHI",
-   "src": "arXiv paper and Hugging Face model card",
-   "area": "vlm",
-   "what": "A robot world model that mixes 3D simulation with realistic video, so robots can practice in it. It shows matching head and wrist camera views, and runs live at 24 frames per second. In the paper, average real-robot success over five tasks rose from 18% to 66% after training on its data.",
-   "points": [
-    "MoRA-World is a robot world model that mixes 3D simulation with realistic video for robot practice.",
-    "It shows matching head and wrist camera views, running live at 24 frames per second.",
-    "Average real-robot success over five tasks rose from 18% to 66% after training on its data."
-   ],
-   "types": [
-    "world"
-   ],
-   "size": "About 5 to 6 GB add-on for the 33B MiniMax-H3 video model",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "About 24 GB at 4-bit for the base model plus the add-on, by size. Expect slow runs. The makers give no memory figure.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/c48abc9b7b0e18.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "MoRA-World",
-    "points": [
-     "MoRA-World သည် ရိုဘော့များ လေ့ကျင့်ရန်အတွက် 3D simulation နှင့် လက်တွေ့ဆန်သော ဗီဒီယိုကို ပေါင်းစပ်ထားသည့် robot world model တစ်ခု ဖြစ်သည်။",
-     "၎င်းသည် ဦးခေါင်းနှင့် လက်ကောက်ဝတ် ကင်မရာတို့၏ ကိုက်ညီသော မြင်ကွင်းများကို တစ်စက္ကန့်လျှင် 24 frame ဖြင့် တိုက်ရိုက် ပြသပေးသည်။",
-     "၎င်း၏ ဒေတာဖြင့် လေ့ကျင့်ပြီးနောက် လုပ်ငန်းငါးခုတွင် ရိုဘော့အစစ်၏ ပျမ်းမျှ အောင်မြင်နှုန်းသည် 18% မှ 66% သို့ မြင့်တက်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-mora-world-973c0b25/"
-  },
-  {
-   "id": "curated:spatial-coding-first-exam",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Spatial Coding First Exam",
-   "url": "https://huggingface.co/papers/2612.39846",
-   "urls": [
-    {
-     "name": "Hugging Face Papers",
-     "url": "https://huggingface.co/papers/2612.39846"
-    }
-   ],
-   "org": "Shanghai AI Laboratory and co-authors",
-   "src": "arXiv paper and Hugging Face daily papers",
-   "area": "vlm",
-   "what": "A test where VLMs rebuild real photos as 3D scenes in Blender code, at real-world scale, for driving, indoor and tabletop scenes. GPT-6.3 Astra came first of 12 setups. From one photo, its average depth was more accurate than all five special depth models tested, including Depth Anything 3.",
-   "points": [
-    "This test asks VLMs to rebuild real photos as 3D scenes in Blender code, at real-world scale.",
-    "It covers driving, indoor and tabletop scenes.",
-    "GPT-6.3 Astra came first of 12 setups.",
-    "From one photo, its average depth was more accurate than all five special depth models tested."
-   ],
-   "hot": true,
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/6981aca56ef25a.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Spatial Coding First Exam",
-    "points": [
-     "ဤစမ်းသပ်မှုသည် ဓာတ်ပုံအစစ်များကို Blender code ဖြင့် လက်တွေ့အရွယ်အစားအတိုင်း 3D မြင်ကွင်းများအဖြစ် ပြန်လည်တည်ဆောက်ရန် VLM များကို ခိုင်းစေသည်။",
-     "ကားမောင်းခြင်း၊ အိမ်တွင်းနှင့် စားပွဲပေါ် မြင်ကွင်းများ ပါဝင်သည်။",
-     "setup 12 ခုအနက် GPT-6.3 Astra က ပထမ ရခဲ့သည်။",
-     "ဓာတ်ပုံတစ်ပုံတည်းမှ ၎င်း၏ ပျမ်းမျှ depth (အနက်) ခန့်မှန်းချက်သည် စမ်းသပ်ခဲ့သော အထူး depth model ငါးခုလုံးထက် ပိုမိုတိကျသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-spatial-coding-first-exam-68ed6b49/"
-  },
-  {
-   "id": "curated:llava-onevision-2-5",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "LLaVA-OneVision-2.5",
-   "url": "https://arxiv.org/abs/2612.38897",
-   "urls": [
-    {
-     "name": "arXiv",
-     "url": "https://arxiv.org/abs/2612.38897"
-    }
-   ],
-   "org": "Glint Lab and MVP Lab (LMMs-Lab)",
-   "src": "arXiv paper and Hugging Face model card",
-   "area": "vlm",
-   "what": "An open VLM that can follow live video at up to 30 frames per second, and keeps watching while it answers. It uses the motion data already inside a video file to pick the parts worth looking at. In the makers' own tests the 9B beats Qwen3.5-9B on 22 of 23 video tests, and also on pointing to places for robots.",
-   "points": [
-    "LLaVA-OneVision-2.5 is an open vision-language model from Glint Lab and MVP Lab.",
-    "It follows live video at up to 30 frames per second and keeps watching while it answers.",
-    "It uses motion data already inside a video file to pick the parts worth looking at.",
-    "In the makers' own tests, the 9B version beats Qwen3.5-9B on 22 of 23 video tests."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "4B and 9B, up to 262K context",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The 9B is about 5 GB at 4-bit by size. Full precision is about 19 GB, a bit over your 16 GB, but the 4B should fit in full.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/80c8f9bfb288fc.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "LLaVA-OneVision-2.5",
-    "points": [
-     "LLaVA-OneVision-2.5 သည် Glint Lab နှင့် MVP Lab တို့၏ open vision-language model တစ်ခုဖြစ်သည်။",
-     "၎င်းသည် တိုက်ရိုက်ဗီဒီယိုကို တစ်စက္ကန့်လျှင် 30 frames အထိ လိုက်ကြည့်နိုင်ပြီး အဖြေပေးနေစဉ်မှာပင် ဆက်ကြည့်နေသည်။",
-     "ကြည့်ရှုသင့်သည့် အပိုင်းများကို ရွေးရန် ဗီဒီယိုဖိုင်အတွင်း ရှိပြီးသား motion data (လှုပ်ရှားမှုဒေတာ) ကို အသုံးပြုသည်။",
-     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် 9B ဗားရှင်းသည် ဗီဒီယိုစမ်းသပ်မှု 23 ခုအနက် 22 ခု၌ Qwen3.5-9B ထက် သာလွန်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-llava-onevision-2-5-860da799/"
-  },
-  {
-   "id": "curated:worldverse",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "WorldVerse",
-   "url": "https://arxiv.org/abs/2612.39578",
-   "urls": [
-    {
-     "name": "arXiv",
-     "url": "https://arxiv.org/abs/2612.39578"
-    }
-   ],
-   "org": "Chinese Academy of Sciences and Tencent Hunyuan",
-   "src": "arXiv paper and Hugging Face model card",
-   "area": "vlm",
-   "what": "An open world model that turns one or a few images into a 3D scene you can move through on camera paths you choose. It aims to keep a place looking the same when you come back to it. A second version needs only 4 steps and streams long walks through a scene.",
-   "points": [
-    "WorldVerse is an open world model from the Chinese Academy of Sciences and Tencent Hunyuan.",
-    "It turns one or a few images into a 3D scene you can explore on chosen camera paths.",
-    "It aims to keep a place looking the same when you come back to it.",
-    "A second version needs only 4 steps and streams long walks through a scene."
-   ],
-   "types": [
-    "world",
-    "3d"
-   ],
-   "size": "About 17B by file size, built on Wan2.1 14B",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "The download is about 83 GB in full precision. It would need a smaller 4-bit or 8-bit copy, and the makers don't offer one yet.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/eccc52d46699e9.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "WorldVerse",
-    "points": [
-     "WorldVerse သည် Chinese Academy of Sciences နှင့် Tencent Hunyuan တို့၏ open world model တစ်ခုဖြစ်သည်။",
-     "၎င်းသည် ပုံတစ်ပုံ သို့မဟုတ် ပုံအနည်းငယ်ကို ရွေးချယ်ထားသော ကင်မရာလမ်းကြောင်းများအတိုင်း လှည့်လည်ကြည့်ရှုနိုင်သည့် 3D မြင်ကွင်းအဖြစ် ပြောင်းပေးသည်။",
-     "နေရာတစ်ခုသို့ ပြန်လာသည့်အခါ ယခင်ပုံစံအတိုင်း ရှိနေစေရန် ရည်ရွယ်သည်။",
-     "ဒုတိယဗားရှင်းတစ်ခုသည် 4 steps သာ လိုအပ်ပြီး မြင်ကွင်းတစ်ခုအတွင်း ရှည်လျားစွာ လျှောက်ကြည့်မှုများကို stream လုပ်ပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-worldverse-4d8cc58c/"
-  },
-  {
-   "id": "curated:uni-merge-qwen3-5",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Uni-Merge Qwen3.5",
-   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1"
-    }
-   ],
-   "org": "inclusionAI (Ant Group)",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "One open VLM made by blending 16 specialist models built on Qwen3.5, with no retraining. The 9B covers coding, math, screen reading, translation, medicine and robot spatial skills. In the makers' own tests it clearly beats plain Qwen3.5-9B on math and spatial questions, but gains little on document reading and medical images. The merging tool is public too.",
-   "points": [
-    "inclusionAI, part of Ant Group, released an open vision-language model blended from 16 specialist Qwen3.5 models without retraining.",
-    "The 9B model covers coding, math, screen reading, translation, medicine and robot spatial skills.",
-    "In the makers' own tests, it clearly beats plain Qwen3.5-9B on math and spatial questions.",
-    "Gains are small on document reading and medical images, and the merging tool is also public."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "0.8B, 2B, 4B and 9B",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The 9B is about 5 GB at 4-bit by size. Full precision is about 19 GB, a bit over your 16 GB.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/c35270575a13ec.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Uni-Merge Qwen3.5",
-    "points": [
-     "Ant Group ၏ အစိတ်အပိုင်းဖြစ်သော inclusionAI သည် အထူးပြု Qwen3.5 model 16 ခုကို ပြန်လည် train စရာမလိုဘဲ ပေါင်းစပ်ထားသည့် open vision-language model တစ်ခုကို ထုတ်ပြန်လိုက်သည်။",
-     "ဤ 9B model သည် coding၊ သင်္ချာ၊ screen ဖတ်ခြင်း၊ ဘာသာပြန်ခြင်း၊ ဆေးပညာနှင့် robot များ၏ spatial (နေရာအနေအထားဆိုင်ရာ) စွမ်းရည်များကို လုပ်ဆောင်နိုင်သည်။",
-     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်ချက်များအရ သင်္ချာနှင့် spatial မေးခွန်းများတွင် ရိုးရိုး Qwen3.5-9B ထက် သိသိသာသာ ပိုကောင်းသည်။",
-     "စာရွက်စာတမ်းဖတ်ခြင်းနှင့် ဆေးဘက်ဆိုင်ရာ ပုံရိပ်များတွင်မူ တိုးတက်မှု အနည်းငယ်သာရှိပြီး ပေါင်းစပ်ရာတွင် သုံးသည့် tool ကိုလည်း အများသုံးနိုင်ရန် ဖြန့်ချိထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-uni-merge-qwen3-5-18049b9f/"
-  },
-  {
-   "id": "curated:neutrino-2",
-   "kind": "post",
-   "date": "2026-12-24",
-   "title": "Neutrino-2",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/FermionResearch/Neutrino-2"
-    }
-   ],
-   "org": "Fermion Research",
-   "src": "Hugging Face model card and Fermion Research release post",
-   "area": "open",
-   "what": "Thinking Machines' Inkling-2-Mini reasoning model squeezed to a 4.8 GB file. In the maker's own tests it keeps 98.8% of the original's average score, but drops more on hard science questions. It is trending on Hugging Face.",
-   "points": [
-    "Fermion Research's Neutrino-2 squeezes Thinking Machines' Inkling-2-Mini reasoning model into a 4.8 GB file.",
-    "It keeps 98.8% of the original's average score in the maker's own tests.",
-    "Scores drop more on hard science questions.",
-    "The model is trending on Hugging Face."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "26.4B, 131K context, text only",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "Only 4.8 GB. The maker lists RTX 50 cards and Windows as supported, and says 16 GB holds the full context. It needs the maker's own runner.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/920132625f1aa9.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Neutrino-2",
-    "points": [
-     "Fermion Research ၏ Neutrino-2 သည် Thinking Machines ၏ Inkling-2-Mini reasoning model (ဆင်ခြင်တွေးခေါ်သည့် မော်ဒယ်) ကို 4.8 GB ဖိုင်တစ်ခုအဖြစ် ချုံ့ထားသည်။",
-     "ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ မူရင်းမော်ဒယ်၏ ပျမ်းမျှရမှတ် 98.8% ကို ထိန်းထားနိုင်သည်။",
-     "ခက်ခဲသော သိပ္ပံမေးခွန်းများတွင်မူ ရမှတ်များ ပိုမိုကျဆင်းသည်။",
-     "ဤမော်ဒယ်သည် Hugging Face တွင် လူစိတ်ဝင်စားမှု မြင့်တက်နေသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-25"
-   },
-   "share": "s/curated-neutrino-2-4b5e3f3c/"
   }
  ]
 }
