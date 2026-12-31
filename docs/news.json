@@ -2425,6 +2425,73 @@
  ],
  "items": [
   {
+   "id": "curated:kinvas-wam",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "Kinvas-WAM",
+   "url": "https://wrchen530.github.io/kinvas/",
+   "urls": [
+    {
+     "name": "Project page",
+     "url": "https://wrchen530.github.io/kinvas/"
+    },
+    {
+     "name": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.44926"
+    }
+   ],
+   "org": "Meta and Technical University of Munich",
+   "src": "Project page and arXiv paper",
+   "area": "vlm",
+   "what": "A world action model that draws the robot's own body and camera view into each picture, so it learns where its arm is in 3D space. In the makers' real robot arm tests on five tasks, with no extra training in their lab, it averaged 82% success, against 40% for pi-0.5. That was only 27 tries per model. The project page says the code is coming soon.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-kinvas-wam-0cf06c3b/"
+  },
+  {
+   "id": "curated:dofiavatar",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "DofiAvatar",
+   "url": "https://dofiavatar.github.io/",
+   "urls": [
+    {
+     "name": "Project page",
+     "url": "https://dofiavatar.github.io/"
+    },
+    {
+     "name": "arXiv paper",
+     "url": "https://arxiv.org/abs/2612.47762"
+    }
+   ],
+   "org": "ByteDance (Douyin)",
+   "src": "Project page and arXiv paper",
+   "area": "media",
+   "what": "Makes one picture of a person, cartoon character or animal talk or sing, guided by voice and text. The smaller model makes 480p video live at 24 frames per second on one Huawei chip, for an estimated half a US cent per minute. The pages we read don't mention any weights to download.",
+   "size": "5B for live video, 14B for offline video",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-dofiavatar-d1d2e2d8/"
+  },
+  {
+   "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Tiger Robot raises nearly 1 billion yuan",
+   "url": "https://eu.36kr.com/en/p/4132952452146689",
+   "org": "Tiger Robot",
+   "src": "36Kr",
+   "area": "other",
+   "what": "The Chinese maker of ready-made robot joints raised the money over several rounds, with SenseTime's investment arm and China Mobile's fund among the backers. Its Shanghai line finishes one joint every 90 seconds, and it says it works with more than 100 customers.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-tiger-robot-raises-nearly-1-billion-yuan-e31922b3/"
+  },
+  {
    "id": "curated:grimoarena",
    "kind": "post",
    "date": "2026-12-31",
