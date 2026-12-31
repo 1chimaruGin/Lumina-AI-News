@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:31+09:00",
+ "updated": "2027-01-01T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,65 +708,76 @@
    "date": "2027-01-01",
    "period": "Jan 1",
    "by": "claude",
-   "lead": "A reported Claude-made proof of the Riemann hypothesis leads the day, but no independent check is cited.",
-   "point": "A reported Claude-made proof of the Riemann hypothesis leads the day, but no independent check is cited.",
+   "lead": "A reported Riemann hypothesis proof with Claude leads the day, but no independent check is cited.",
+   "point": "A reported Riemann hypothesis proof with Claude leads the day, but no independent check is cited.",
    "blocks": [
     {
      "id": "feed:b48775e7142e",
      "area": "other",
-     "head": "Claude reportedly helps prove the Riemann hypothesis",
-     "text": "The Decoder says Anthropic's Levent Alpöge proved it with Claude. The text we have gives no proof details or independent check."
+     "head": "Riemann hypothesis reportedly proved with Claude",
+     "text": "The Decoder says Levent Alpöge of Anthropic proved it using Claude. The text we saw gives no proof details or independent check."
     },
     {
      "id": "curated:kinvas-wam",
      "area": "vlm",
-     "head": "Robot model Kinvas-WAM beats pi-0.5 in tests",
-     "text": "It draws the robot's body into each picture to learn arm position in 3D. The makers ran only 27 tries per model.",
+     "head": "Kinvas-WAM beats pi-0.5 on real robot arms",
+     "text": "The Meta and TU Munich model draws the robot's body into each picture. It averaged 82% success against 40%, but with only 27 tries per model.",
      "viz": {
       "kind": "compare",
-      "title": "Average success on five real robot tasks",
+      "title": "Average success, makers' real robot tests",
       "unit": "%",
       "rows": [
        {
         "label": "Kinvas-WAM",
         "value": 82,
-        "note": "No extra training in their lab"
+        "note": "Five tasks, 27 tries"
        },
        {
         "label": "pi-0.5",
         "value": 40,
-        "note": "Same five tasks"
+        "note": "Same tasks, 27 tries"
        }
       ]
      }
     },
     {
-     "id": "curated:dofiavatar",
-     "area": "media",
-     "head": "ByteDance makes single pictures talk live",
-     "text": "DofiAvatar's smaller model makes 480p video at 24 frames per second on one Huawei chip. No downloadable weights are mentioned."
+     "id": "curated:agnes-3-1-flash",
+     "area": "open",
+     "head": "Agnes 3.1 Flash: open model for coding",
+     "text": "It scored 73.5 on DeepSWE in the maker's own tests, against 61.8 for Qwen4-35B-A3B. It also makes up answers far more often.",
+     "viz": {
+      "kind": "compare",
+      "title": "DeepSWE coding score, maker's own tests",
+      "unit": "",
+      "rows": [
+       {
+        "label": "Agnes 3.1 Flash",
+        "value": 73.5,
+        "note": "About 4.4B active parameters"
+       },
+       {
+        "label": "Qwen4-35B-A3B",
+        "value": 61.8,
+        "note": "Makes up answers far less often"
+       }
+      ]
+     }
     },
     {
-     "id": "feed:0a0f45cb7279",
-     "area": "other",
-     "head": "Experts dispute Claude's biology hypothesis",
-     "text": "Critics say Claude ignored biological and spatial constraints. The hypothesis came from a $100 million research funding program."
+     "id": "curated:physbrain-1-6-9b-preview",
+     "area": "vlm",
+     "head": "Open 9B model controls robots with code",
+     "text": "PhysBrain 1.6 checks the camera after acting and corrects itself. It finished 57% of simulated tasks, with no real-robot results shown."
     },
     {
-     "id": "feed:9a29288387ce",
-     "area": "other",
-     "head": "One word flips an AI detector's verdict",
-     "text": "Changing \"Claude\" to \"Chrome\" moved Pangram's score from 100 percent AI to 100 percent human. Its CEO says improvements are coming."
-    },
-    {
-     "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
-     "area": "other",
-     "head": "Tiger Robot raises nearly 1 billion yuan",
-     "text": "The Chinese firm makes ready-made robot joints. Its Shanghai line finishes one every 90 seconds."
+     "id": "curated:optimus-gen-3-autonomy-video",
+     "area": "vlm",
+     "head": "Tesla shows Optimus robots working without a driver",
+     "text": "Gen 3 robots play soccer and carry a couch together. Tesla gives no count of failed tries, and nobody outside has checked."
     }
    ],
-   "trend": "AI is taking on harder science, but checking its claims remains a weak spot. Robotics is moving on both models and parts.",
-   "focus": "Kinvas-WAM suggests that showing a model the robot's body and camera view helps control. Wait for the code and larger tests; GoodRUA is also worth a look for faster robot post-training.",
+   "trend": "Many of today's big claims come from the makers themselves. Outside checks are mostly missing.",
+   "focus": "Kinvas-WAM is the one to watch: it shows real-arm gains from drawing the robot's body into its pictures. Its code is still to come, while PhysBrain 9B is already open.",
    "refs": [
     {
      "id": "feed:b48775e7142e",
@@ -783,78 +794,81 @@
      "share": "s/2027-01/01/curated-kinvas-wam-0cf06c3b/"
     },
     {
-     "id": "curated:dofiavatar",
-     "title": "DofiAvatar",
-     "url": "https://dofiavatar.github.io/",
-     "src": "Project page and arXiv paper",
-     "share": "s/2027-01/01/curated-dofiavatar-d1d2e2d8/"
+     "id": "curated:agnes-3-1-flash",
+     "title": "Agnes 3.1 Flash",
+     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+     "src": "Hugging Face model card, a community 4-bit version and Pasquale Pillitteri's site",
+     "share": "s/2027-01/01/curated-agnes-3-1-flash-425879a4/"
     },
     {
-     "id": "feed:0a0f45cb7279",
-     "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-     "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-     "src": "The Decoder",
-     "share": "s/2027-01/01/feed-0a0f45cb7279-de5a6117/"
+     "id": "curated:physbrain-1-6-9b-preview",
+     "title": "PhysBrain 1.6 9B Preview",
+     "url": "https://huggingface.co/DeepCybo/PhysBrain1.6-9B-Preview",
+     "src": "Hugging Face model card",
+     "share": "s/2027-01/01/curated-physbrain-1-6-9b-preview-3380dc07/"
     },
     {
-     "id": "feed:9a29288387ce",
-     "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-     "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-     "src": "The Decoder",
-     "share": "s/2027-01/01/feed-9a29288387ce-790d0a18/"
-    },
-    {
-     "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
-     "title": "Tiger Robot raises nearly 1 billion yuan",
-     "url": "https://eu.36kr.com/en/p/4132952452146689",
-     "src": "36Kr",
-     "share": "s/2027-01/01/curated-tiger-robot-raises-nearly-1-billion-yuan-e31922b3/"
+     "id": "curated:optimus-gen-3-autonomy-video",
+     "title": "Optimus Gen 3 autonomy video",
+     "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+     "src": "Teslarati",
+     "share": "s/2027-01/01/curated-optimus-gen-3-autonomy-video-ccd55112/"
     }
    ],
    "my": {
-    "lead": "Claude ဖြင့် ပြုလုပ်ထားသည်ဟု ဆိုသော Riemann hypothesis သက်သေပြချက်သည် ယနေ့၏ ထိပ်တန်းသတင်းဖြစ်သော်လည်း သီးခြားလွတ်လပ်သော စစ်ဆေးမှုကို ကိုးကားဖော်ပြထားခြင်း မရှိပါ။",
-    "trend": "AI သည် ပိုမိုခက်ခဲသော သိပ္પံပညာရပ်များကို ကိုင်တွယ်လာသော်လည်း ၎င်း၏ အဆိုများကို စစ်ဆေးခြင်းမှာ အားနည်းချက်အဖြစ် ရှိနေဆဲဖြစ်သည်။ Robotics သည် model များနှင့် အစိတ်အပိုင်းများ နှစ်ဖက်စလုံးတွင် ရှေ့သို့ တိုးနေသည်။",
-    "focus": "Kinvas-WAM ၏ ရလဒ်အရ model ကို robot ၏ ကိုယ်ထည်နှင့် camera မြင်ကွင်း ပြသပေးခြင်းသည် ထိန်းချုပ်မှုကို အထောက်အကူပြုနိုင်သည်။ code နှင့် ပိုကြီးသော စမ်းသပ်မှုများကို စောင့်ကြည့်သင့်သည်။ ပိုမြန်သော robot post-training အတွက် GoodRUA ကိုလည်း လေ့လာသင့်သည်။",
-    "src": "1fdc89145823",
+    "lead": "Claude ဖြင့် Riemann hypothesis ကို သက်သေပြနိုင်ခဲ့သည်ဟူသော သတင်းသည် ယနေ့၏ ထိပ်တန်းသတင်းဖြစ်သော်လည်း သီးခြားလွတ်လပ်သော စစ်ဆေးမှုကို ကိုးကားဖော်ပြထားခြင်း မရှိပါ။",
+    "trend": "ယနေ့၏ ကြီးမားသော ပြောဆိုချက်များစွာသည် ထုတ်လုပ်သူများကိုယ်တိုင်ထံမှ ဖြစ်သည်။ ပြင်ပစစ်ဆေးမှုများ အများအားဖြင့် မရှိပါ။",
+    "focus": "Kinvas-WAM သည် စောင့်ကြည့်ရမည့်အရာဖြစ်သည်။ ၎င်း၏ ရုပ်ပုံများထဲတွင် စက်ရုပ်ကိုယ်ထည်ကို ရေးဆွဲထည့်ခြင်းဖြင့် တကယ့်စက်ရုပ်လက်တံတွင် တိုးတက်မှုရကြောင်း ပြသထားသည်။ ၎င်း၏ code မထွက်ရှိသေးသော်လည်း PhysBrain 9B ကိုမူ ဖွင့်ပေးထားပြီး ဖြစ်သည်။",
+    "src": "0b68bfe7d436",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Claude က Riemann hypothesis ကို သက်သေပြရာတွင် ကူညီခဲ့သည်ဟု ဆို",
-      "text": "Anthropic ၏ Levent Alpöge သည် Claude ဖြင့် ၎င်းကို သက်သေပြခဲ့သည်ဟု The Decoder က ဆိုသည်။ ကျွန်ုပ်တို့ရရှိသော စာသားတွင် သက်သေပြချက် အသေးစိတ် သို့မဟုတ် သီးခြားလွတ်လပ်သော စစ်ဆေးမှု မပါရှိပါ။"
+      "head": "Claude ဖြင့် Riemann hypothesis ကို သက်သေပြနိုင်ခဲ့ကြောင်း သတင်းထွက်",
+      "text": "Anthropic မှ Levent Alpöge သည် Claude ကို အသုံးပြု၍ သက်သေပြခဲ့သည်ဟု The Decoder က ဆိုသည်။ ကျွန်ုပ်တို့ တွေ့ရှိသော စာသားတွင် သက်သေပြချက်အသေးစိတ် သို့မဟုတ် သီးခြားစစ်ဆေးမှု မပါရှိပါ။"
      },
      {
-      "head": "Robot model Kinvas-WAM က စမ်းသပ်မှုများတွင် pi-0.5 ကို ကျော်",
-      "text": "၎င်းသည် လက်တံ၏ အနေအထားကို 3D ဖြင့် သိရှိရန် ပုံတိုင်းတွင် robot ၏ ကိုယ်ထည်ကို ရေးဆွဲထည့်သွင်းသည်။ ဖန်တီးသူများသည် model တစ်ခုလျှင် 27 ကြိမ်သာ စမ်းသပ်ခဲ့သည်။",
+      "head": "Kinvas-WAM က တကယ့်စက်ရုပ်လက်တံများတွင် pi-0.5 ကို ကျော်လွန်",
+      "text": "Meta နှင့် TU Munich ၏ model သည် ရုပ်ပုံတိုင်းထဲတွင် စက်ရုပ်ကိုယ်ထည်ကို ရေးဆွဲထည့်သည်။ ၎င်း၏ ပျမ်းမျှအောင်မြင်မှုမှာ 82% ဖြစ်ပြီး နှိုင်းယှဉ်ဖက်မှာ 40% ဖြစ်သည်။ သို့သော် model တစ်ခုလျှင် 27 ကြိမ်သာ စမ်းသပ်ခဲ့သည်။",
       "viz": {
-       "title": "လက်တွေ့ robot လုပ်ငန်း ငါးခုတွင် ပျမ်းမျှ အောင်မြင်မှု",
+       "title": "ပျမ်းမျှအောင်မြင်မှု၊ ထုတ်လုပ်သူ၏ တကယ့်စက်ရုပ်စမ်းသပ်ချက်များ",
        "unit": "%",
        "rows": [
         {
          "label": "Kinvas-WAM",
-         "note": "၎င်းတို့၏ lab တွင် ထပ်မံ training မလုပ်ထားပါ"
+         "note": "လုပ်ငန်း 5 ခု၊ 27 ကြိမ်"
         },
         {
          "label": "pi-0.5",
-         "note": "တူညီသော လုပ်ငန်း ငါးခု"
+         "note": "တူညီသောလုပ်ငန်းများ၊ 27 ကြိမ်"
         }
        ]
       }
      },
      {
-      "head": "ByteDance က ပုံတစ်ပုံတည်းကို တိုက်ရိုက် စကားပြောစေ",
-      "text": "DofiAvatar ၏ ပိုသေးသော model သည် Huawei chip တစ်ခုတည်းပေါ်တွင် 480p video ကို တစ်စက္ကန့်လျှင် 24 frames ဖြင့် ထုတ်လုပ်သည်။ download ရယူနိုင်သော weights များကို ဖော်ပြထားခြင်း မရှိပါ။"
+      "head": "Agnes 3.1 Flash - coding အတွက် open model",
+      "text": "ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်ချက်များအရ ၎င်းသည် DeepSWE တွင် 73.5 ရမှတ်ရခဲ့ပြီး Qwen4-35B-A3B မှာ 61.8 ရခဲ့သည်။ ၎င်းသည် အဖြေများကို လုပ်ကြံဖန်တီးခြင်းလည်း ပို၍ များစွာ မကြာခဏ ပြုလုပ်သည်။",
+      "viz": {
+       "title": "DeepSWE coding ရမှတ်၊ ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်ချက်များ",
+       "unit": "",
+       "rows": [
+        {
+         "label": "Agnes 3.1 Flash",
+         "note": "active parameters 4.4B ခန့်"
+        },
+        {
+         "label": "Qwen4-35B-A3B",
+         "note": "အဖြေလုပ်ကြံမှု များစွာ ပိုနည်းသည်"
+        }
+       ]
+      }
      },
      {
-      "head": "Claude ၏ ဇီဝဗေဒ hypothesis ကို ကျွမ်းကျင်သူများ စောဒကတက်",
-      "text": "Claude သည် ဇီဝဗေဒဆိုင်ရာနှင့် နေရာအနေအထားဆိုင်ရာ ကန့်သတ်ချက်များကို လျစ်လျူရှုခဲ့သည်ဟု ဝေဖန်သူများက ဆိုသည်။ ထို hypothesis သည် $100 million တန် သုတေသန ရန်ပုံငွေ အစီအစဉ်တစ်ခုမှ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။"
+      "head": "Code ဖြင့် စက်ရုပ်များကို ထိန်းချုပ်သည့် open 9B model",
+      "text": "PhysBrain 1.6 သည် လုပ်ဆောင်ပြီးနောက် ကင်မရာကို စစ်ဆေး၍ မိမိဘာသာ ပြင်ဆင်သည်။ ၎င်းသည် simulation လုပ်ငန်းများ၏ 57% ကို ပြီးမြောက်ခဲ့ပြီး တကယ့်စက်ရုပ်ရလဒ်များ ပြသထားခြင်း မရှိပါ။"
      },
      {
-      "head": "စကားလုံးတစ်လုံးကြောင့် AI detector ၏ ဆုံးဖြတ်ချက် ပြောင်းပြန်ဖြစ်",
-      "text": "\"Claude\" ကို \"Chrome\" သို့ ပြောင်းလိုက်ရာ Pangram ၏ ရမှတ်သည် 100 ရာခိုင်နှုန်း AI မှ 100 ရာခိုင်နှုန်း လူသား သို့ ပြောင်းသွားခဲ့သည်။ ၎င်း၏ CEO က တိုးတက်ကောင်းမွန်မှုများ လာမည်ဟု ဆိုသည်။"
-     },
-     {
-      "head": "Tiger Robot က 1 billion yuan နီးပါး ရန်ပုံငွေ ရရှိ",
-      "text": "ထိုတရုတ်ကုမ္ပဏီသည် အသင့်သုံး robot အဆစ်များကို ထုတ်လုပ်သည်။ ၎င်း၏ Shanghai ထုတ်လုပ်ရေးလိုင်းသည် 90 စက္ကန့်တိုင်း အဆစ်တစ်ခု ပြီးစီးသည်။"
+      "head": "ယာဉ်မောင်းမပါဘဲ အလုပ်လုပ်နေသော Optimus စက်ရုပ်များကို Tesla ပြသ",
+      "text": "Gen 3 စက်ရုပ်များသည် ဘောလုံးကစားကြပြီး ဆိုဖာကို အတူတကွ သယ်ကြသည်။ Tesla သည် မအောင်မြင်သော ကြိုးပမ်းမှု အရေအတွက်ကို ဖော်ပြမထားဘဲ ပြင်ပမှ မည်သူမျှလည်း စစ်ဆေးထားခြင်း မရှိပါ။"
      }
     ]
    }
@@ -2532,40 +2546,39 @@
    "src": "Hugging Face model card, a community 4-bit version and Pasquale Pillitteri's site",
    "area": "open",
    "what": "An open model from Singapore that reads text, images and video, made for coding and agent work. In the maker's own tests it scored 73.5 on the DeepSWE coding test, against 61.8 for Qwen4-35B-A3B. It also makes up answers far more often than Qwen4 does, and no outside lab had checked the scores at launch.",
+   "points": [
+    "Agnes AI of Singapore released an open model that reads text, images and video for coding and agent work.",
+    "It has about 42B parameters, 4.4B active, plus a 20B lookup table kept in system RAM.",
+    "The maker reports 73.5 on the DeepSWE coding test, against 61.8 for Qwen4-35B-A3B.",
+    "It makes up answers far more often than Qwen4, and no outside lab had checked scores at launch."
+   ],
+   "types": [
+    "vlm"
+   ],
    "size": "About 42B, 4.4B active, plus a 20B lookup table kept in system RAM",
    "hot": true,
    "pc": "tight",
    "pcnote": "A community 4-bit file is about 38 GB, so most of it sits in your system RAM.",
    "seen": "2027-01-01",
    "by": "curated",
+   "art": "art/library/e67544177f7238.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Agnes 3.1 Flash",
+    "points": [
+     "စင်ကာပူမှ Agnes AI သည် coding နှင့် agent လုပ်ငန်းများအတွက် စာသား၊ ရုပ်ပုံနှင့် ဗီဒီယိုများကို ဖတ်နိုင်သော open model တစ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
+     "၎င်းတွင် parameter 42B ခန့်ရှိပြီး 4.4B သာ active ဖြစ်ကာ system RAM တွင် ထားရှိသော 20B lookup table (ရှာဖွေရန်ဇယား) လည်း ပါဝင်သည်။",
+     "ထုတ်လုပ်သူ၏ ဖော်ပြချက်အရ DeepSWE coding စမ်းသပ်မှုတွင် 73.5 ရရှိပြီး Qwen4-35B-A3B က 61.8 ရရှိသည်။",
+     "၎င်းသည် Qwen4 ထက် အဖြေများကို လုပ်ကြံဖြေဆိုမှု များစွာ ပိုမိုမကြာခဏ ဖြစ်ပြီး ထုတ်ပြန်ချိန်တွင် ပြင်ပ lab တစ်ခုမျှ ရမှတ်များကို စစ်ဆေးထားခြင်း မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
    "share": "s/2027-01/01/curated-agnes-3-1-flash-425879a4/"
-  },
-  {
-   "id": "curated:agnes-3-1-pro",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "Agnes 3.1 Pro",
-   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
-   "urls": [
-    {
-     "name": "Hugging Face model card",
-     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
-    },
-    {
-     "name": "Pasquale Pillitteri",
-     "url": "https://pasqualepillitteri.it/en/news/50990/agnes-3-1-pro-flash-open-weights"
-    }
-   ],
-   "org": "Agnes AI (Sapiens AI)",
-   "src": "Hugging Face model card and Pasquale Pillitteri's site",
-   "area": "open",
-   "what": "The bigger open model in the Agnes 3.1 pair, which can also build 3D scenes by writing code. In the maker's own tests it scored 79.6 on the DeepSWE coding test, ahead of Kimi K3.1 Pro at 75.5, but came last of six on Terminal-Bench 4.1. Its license file is Qwen's, which suggests that it is built on a Qwen model, though the model card doesn't say so.",
-   "size": "About 198B in all; the language model is 147B, 8.3B active",
-   "pc": "no",
-   "pcnote": "About 109 GB at 4-bit, far over your PC's memory.",
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-agnes-3-1-pro-a937958d/"
   },
   {
    "id": "curated:physbrain-1-6-9b-preview",
@@ -2577,12 +2590,39 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "An open VLM that understands scenes and controls robots by writing code, then checks the camera and corrects itself. In the makers' own simulated tests it finished 57% of robot tasks, against 78.9% for its 27B sister, whose weights we did not find. The model card shows no real-robot results.",
+   "points": [
+    "DeepCybo's open 9B vision model, built on Qwen3.5-9B, controls robots by writing code.",
+    "It checks the camera after acting and corrects its own mistakes.",
+    "In the makers' simulated tests, it finished 57% of robot tasks, against 78.9% for its 27B sister.",
+    "The model card shows no real-robot results, and the 27B version's weights were not found."
+   ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
    "size": "9B, built on Qwen3.5-9B",
    "hot": true,
    "pc": "yes",
    "pcnote": "About 5 GB at 4-bit.",
    "seen": "2027-01-01",
    "by": "curated",
+   "art": "art/library/8614640a826db8.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "PhysBrain 1.6 9B Preview",
+    "points": [
+     "Qwen3.5-9B ကို အခြေခံထားသော DeepCybo ၏ open 9B vision model သည် code ရေးသားခြင်းဖြင့် စက်ရုပ်များကို ထိန်းချုပ်သည်။",
+     "၎င်းသည် လုပ်ဆောင်ပြီးနောက် ကင်မရာကို စစ်ဆေးကာ မိမိ၏ အမှားများကို ပြန်လည်ပြင်ဆင်သည်။",
+     "ထုတ်လုပ်သူများ၏ simulation စမ်းသပ်မှုများတွင် ၎င်းသည် စက်ရုပ်လုပ်ငန်းများ၏ 57% ကို ပြီးမြောက်ခဲ့ပြီး ၎င်း၏ 27B ဗားရှင်းမှာမူ 78.9% ပြီးမြောက်ခဲ့သည်။",
+     "Model card တွင် စက်ရုပ်အစစ်ဖြင့် ရရှိသော ရလဒ်များ ဖော်ပြထားခြင်း မရှိသကဲ့သို့ 27B ဗားရှင်း၏ weights များကိုလည်း ရှာမတွေ့ခဲ့ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
    "share": "s/2027-01/01/curated-physbrain-1-6-9b-preview-3380dc07/"
   },
   {
@@ -2595,9 +2635,30 @@
    "src": "Teslarati",
    "area": "vlm",
    "what": "Tesla's new video shows Optimus Gen 3 robots playing soccer, carrying a couch together and sorting groceries. Tesla says that no person was steering them and that they used only their own cameras and computer. It is Tesla's own video, with no count of failed tries and no outside check.",
+   "points": [
+    "Tesla's new video shows Optimus Gen 3 robots playing soccer, carrying a couch together and sorting groceries.",
+    "Tesla says no person steered the robots, which used only their own cameras and computer.",
+    "The video comes from Tesla itself, with no count of failed tries and no outside check."
+   ],
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
+   "art": "art/library/cd2dd301d89a8e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Optimus Gen 3 ၏ အလိုအလျောက် လုပ်ဆောင်နိုင်မှု ဗီဒီယို",
+    "points": [
+     "Tesla ၏ ဗီဒီယိုသစ်တွင် Optimus Gen 3 စက်ရုပ်များ ဘောလုံးကစားခြင်း၊ ဆိုဖာကို အတူတကွ သယ်ယူခြင်းနှင့် ကုန်စုံပစ္စည်းများ ခွဲခြားခြင်းတို့ကို ပြသထားသည်။",
+     "Tesla ၏ ပြောကြားချက်အရ စက်ရုပ်များကို မည်သူမျှ ထိန်းကျောင်းခြင်း မရှိဘဲ ၎င်းတို့သည် ကိုယ်ပိုင်ကင်မရာများနှင့် ကွန်ပျူတာကိုသာ အသုံးပြုခဲ့သည်။",
+     "ဤဗီဒီယိုသည် Tesla ကိုယ်တိုင် ထုတ်ပြန်ခြင်းဖြစ်ပြီး မအောင်မြင်ခဲ့သော ကြိုးပမ်းမှုအရေအတွက်ကို ဖော်ပြထားခြင်းနှင့် ပြင်ပမှ စစ်ဆေးအတည်ပြုခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
    "share": "s/2027-01/01/curated-optimus-gen-3-autonomy-video-ccd55112/"
   },
   {
@@ -3390,6 +3451,148 @@
    "share": "s/2027-01/01/feed-b48775e7142e-cc111906/"
   },
   {
+   "id": "hf:Agnes-AI/Agnes-3.1-Flash",
+   "kind": "model",
+   "date": "2026-12-31",
+   "title": "Agnes 3.1 Flash",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "org": "Agnes-AI",
+   "src": "Hugging Face",
+   "area": "open",
+   "what": "A sparse mixture-of-experts model that takes text, images and video and answers in text. It supports a context of about 1 million tokens, selectable reasoning effort and native tool calling.",
+   "body": "Agnes-AI has released Agnes 3.1 Flash, a vision-language model shipped with its model code, tokenizer, chat encoder, and image and video processors.\n\nThe language model has about 42B parameters, with about 4.4B active per token. The package adds a 20B n-gram embedding table that sits in host memory at inference time, a 0.9B multi-token-prediction module and a 0.45B vision encoder.\n\nThe model card covers eleven benchmarks, with 73.5 on DeepSWE 1.1, 23.8 on HLE-Diamond and 85.9 on GPQA-Diamond. It is for developers who need long context, image or video input, and tool calling.",
+   "why": "Few active parameters per token and an embedding table kept in host memory can lower the accelerator compute and memory needed to run a long-context model with tool calling.",
+   "points": [
+    "Agnes-AI released the model with its code, tokenizer, chat encoder and image/video processors.",
+    "The language model has about 42B parameters, with about 4.4B active per token.",
+    "It reports 73.5 on DeepSWE 1.1, 23.8 on HLE-Diamond and 85.9 on GPQA-Diamond.",
+    "It suits developers who need a 1,048,576-token context, image or video input, and tool calling."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "63.6B MoE, 5.7B active",
+   "license": "apache-2.0",
+   "score": 115.0,
+   "fit": {
+    "params_b": 63.62,
+    "active_b": 5.75,
+    "param_source": "safetensors",
+    "weights_gb": {
+     "fp16": 118.51,
+     "q8": 62.96,
+     "q4": 33.33
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 1048576,
+    "native_gb": 118.5,
+    "exact": true,
+    "notes": [
+     "48 of 48 layers use linear attention or Mamba with a fixed-size state.",
+     "Has n-gram embedding tables: the parameter count includes large lookup tables."
+    ],
+    "work_gb": 0.0
+   },
+   "pc": "tight",
+   "pcnote": "About 34.3 GB at 4-bit, 18.8 GB over your VRAM. Runs with layers in RAM; still usable since 5.8B of 63.6B are active.",
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/c2edb58284fd32.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Agnes 3.1 Flash",
+    "points": [
+     "Agnes-AI သည် model ကို ၎င်း၏ code၊ tokenizer၊ chat encoder နှင့် ရုပ်ပုံ/ဗီဒီယို processor များနှင့်အတူ ထုတ်ပြန်ခဲ့သည်။",
+     "Language model တွင် parameter 42B ခန့်ရှိပြီး token တစ်ခုလျှင် 4.4B ခန့် active ဖြစ်သည်။",
+     "၎င်းသည် DeepSWE 1.1 တွင် 73.5၊ HLE-Diamond တွင် 23.8 နှင့် GPQA-Diamond တွင် 85.9 ရရှိကြောင်း ဖော်ပြထားသည်။",
+     "၎င်းသည် 1,048,576-token context၊ ရုပ်ပုံ သို့မဟုတ် ဗီဒီယို input နှင့် tool calling လိုအပ်သော developer များအတွက် သင့်တော်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "image-text-to-text",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "agnes_moe",
+     "text-generation",
+     "agnes-ai",
+     "conversational",
+     "reasoning",
+     "coding",
+     "agentic",
+     "multimodal",
+     "long-context",
+     "mixture-of-experts",
+     "custom_code",
+     "image-text-to-text",
+     "en",
+     "zh",
+     "license:apache-2.0",
+     "region:us"
+    ],
+    "downloads": 0,
+    "my_tries": 1,
+    "image_checked": "2027-01-01",
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/hf-agnes-ai-agnes-3-1-flash-1b618fd3/"
+  },
+  {
+   "id": "curated:agnes-3-1-pro",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Agnes 3.1 Pro",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+    },
+    {
+     "name": "Pasquale Pillitteri",
+     "url": "https://pasqualepillitteri.it/en/news/50990/agnes-3-1-pro-flash-open-weights"
+    }
+   ],
+   "org": "Agnes AI (Sapiens AI)",
+   "src": "Hugging Face model card and Pasquale Pillitteri's site",
+   "area": "open",
+   "what": "The bigger open model in the Agnes 3.1 pair, which can also build 3D scenes by writing code. In the maker's own tests it scored 79.6 on the DeepSWE coding test, ahead of Kimi K3.1 Pro at 75.5, but came last of six on Terminal-Bench 4.1. Its license file is Qwen's, which suggests that it is built on a Qwen model, though the model card doesn't say so.",
+   "points": [
+    "Agnes 3.1 Pro is the larger open model in its pair and can build 3D scenes by writing code.",
+    "It totals about 198B, including a 147B language model with 8.3B active.",
+    "In the maker's tests, it scored 79.6 on DeepSWE but came last of six on Terminal-Bench 4.1.",
+    "Its Qwen license file suggests a Qwen base, though the model card does not say so."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "About 198B in all; the language model is 147B, 8.3B active",
+   "pc": "no",
+   "pcnote": "About 109 GB at 4-bit, far over your PC's memory.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/library/c21d0e7d595436.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Agnes 3.1 Pro",
+    "points": [
+     "Agnes 3.1 Pro သည် ၎င်းတို့၏ model နှစ်ခုအနက် ပိုကြီးသော open model ဖြစ်ပြီး code ရေးသားခြင်းဖြင့် 3D မြင်ကွင်းများကို တည်ဆောက်နိုင်သည်။",
+     "၎င်း၏ စုစုပေါင်းပမာဏမှာ 198B ခန့်ဖြစ်ပြီး 8.3B active ဖြစ်သော 147B language model တစ်ခု ပါဝင်သည်။",
+     "ထုတ်လုပ်သူ၏ စမ်းသပ်မှုများတွင် DeepSWE ၌ 79.6 ရရှိခဲ့သော်လည်း Terminal-Bench 4.1 ၌ ခြောက်ခုအနက် နောက်ဆုံးနေရာတွင် ရှိခဲ့သည်။",
+     "၎င်း၏ Qwen license ဖိုင်အရ Qwen ကို အခြေခံထားဟန်ရှိသော်လည်း model card တွင်မူ ထိုသို့ ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-agnes-3-1-pro-a937958d/"
+  },
+  {
    "id": "curated:tiger-robot-raises-nearly-1-billion-yuan",
    "kind": "post",
    "date": "2026-12-31",
@@ -3715,6 +3918,45 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/feed-9a29288387ce-790d0a18/"
+  },
+  {
+   "id": "feed:787488f77b6e",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A running TechCrunch list of AI projects and startups that shut down or fell short of expectations.",
+   "body": "TechCrunch is keeping a running list of AI projects and startups that shut down or missed expectations.\n\nExamples include Apple's Siri AI, which has been delayed repeatedly, and OpenAI's \"super app\", whose launch the article calls messy.\n\nThe list is for readers who want to follow which AI efforts did not work out.",
+   "why": "It reminds people who build with AI that products can be delayed or shut down, even at large companies, which matters when choosing what to depend on.",
+   "points": [
+    "TechCrunch is tracking AI projects and startups that shut down or missed expectations.",
+    "Apple's Siri AI is included after repeated delays.",
+    "OpenAI's \"super app\" is listed for a messy launch.",
+    "It is for readers following which AI efforts did not work out."
+   ],
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/fd069bed98e729.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI သင်္ချိုင်း- မအောင်မြင်ခဲ့သော project များနှင့် startup များ၏ ဆက်လက်ဖြည့်စွက်နေသည့် စာရင်း",
+    "points": [
+     "TechCrunch သည် ပိတ်သိမ်းသွားသော သို့မဟုတ် မျှော်မှန်းချက် မပြည့်မီခဲ့သော AI project များနှင့် startup များကို စောင့်ကြည့်မှတ်တမ်းတင်လျက်ရှိသည်။",
+     "အကြိမ်ကြိမ် နှောင့်နှေးမှုများကြောင့် Apple ၏ Siri AI ကို စာရင်းတွင် ထည့်သွင်းထားသည်။",
+     "OpenAI ၏ \"super app\" ကို ကမောက်ကမဖြစ်ခဲ့သော မိတ်ဆက်မှုကြောင့် စာရင်းသွင်းထားသည်။",
+     "မည်သည့် AI ကြိုးပမ်းမှုများ မအောင်မြင်ခဲ့သည်ကို စောင့်ကြည့်နေသော စာဖတ်သူများအတွက် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/feed-787488f77b6e-1d7e3ab6/"
   },
   {
    "id": "curated:dofiavatar",
@@ -5184,6 +5426,47 @@
     "art_ok": "2026-12-31"
    },
    "share": "s/2026-12/31/paper-2612-48085-e66bd887/"
+  },
+  {
+   "id": "paper:2612.47867",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "OCR Without Neural Nets",
+   "url": "https://huggingface.co/papers/2612.47867",
+   "org": "Fudan University",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper from Fudan University on a text reader built with classical image processing instead of deep learning. It uses character shapes and the spaces between them, with fonts as its only training data.",
+   "body": "Researchers at Fudan University built an optical character recognition system that uses no neural networks. It relies on the shapes of characters and the spaces between them to decide what each character is and where it ends.\n\nFonts are its only training data. It beats Tesseract on 16 of 35 tasks across three public benchmarks, though Tesseract leads overall.\n\nUsers can trace a transcription back to the image and test different explanations for an error. The authors released the full implementation and a browser demo for anyone who wants to study the system or build on it.",
+   "why": "It gives builders an OCR method whose errors can be traced and explained, though its overall accuracy is behind Tesseract.",
+   "points": [
+    "The system reads text using classical image processing, with fonts as its only training data.",
+    "It beats Tesseract on 16 of 35 tasks across three public benchmarks, but Tesseract leads overall.",
+    "Each transcription can be traced back to the image to help explain errors.",
+    "The full code and a browser demo are available for people who want to study it."
+   ],
+   "score": 10,
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/130cd88916c1dc.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Neural Net များ မပါသော OCR",
+    "points": [
+     "ဤစနစ်သည် font များကိုသာ တစ်ခုတည်းသော training data အဖြစ် အသုံးပြုကာ ရိုးရာ image processing နည်းလမ်းဖြင့် စာသားများကို ဖတ်သည်။",
+     "၎င်းသည် အများသုံး benchmark သုံးခုရှိ task 35 ခုအနက် 16 ခုတွင် Tesseract ထက် သာလွန်သော်လည်း ခြုံငုံကြည့်လျှင် Tesseract က ဦးဆောင်နေဆဲဖြစ်သည်။",
+     "အမှားများကို ရှင်းလင်းနိုင်ရန် ကူညီသည့်အနေဖြင့် ကူးရေးထားသော စာသားတိုင်းကို မူရင်းရုပ်ပုံသို့ ပြန်လည်ခြေရာခံနိုင်ပါသည်။",
+     "လေ့လာလိုသူများအတွက် code အပြည့်အစုံနှင့် browser demo ကို ရယူနိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2027-01-01",
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/paper-2612-47867-cd72d1e4/"
   },
   {
    "id": "curated:youtu-vl-gui",
@@ -20032,318 +20315,6 @@
     "art_ok": "2026-12-27"
    },
    "share": "s/curated-grok-3-6t-training-run-and-grok-4-8-beta-plan-69f2b113/"
-  },
-  {
-   "id": "curated:sherryomni-1-0",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "SherryOmni 1.0",
-   "url": "https://huggingface.co/valendra/sherryomni-1.0",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/valendra/sherryomni-1.0"
-    }
-   ],
-   "org": "Valendra",
-   "src": "Valendra's Hugging Face model card",
-   "area": "omni",
-   "what": "An open voice assistant from a two-person team in Spain, built on Qwen4-35B-A3B. It hears speech directly, answers aloud while still writing, and can call tools. Spanish and English are the best tested.",
-   "points": [
-    "Valendra, a two-person team in Spain, built SherryOmni 1.0, an open voice assistant.",
-    "It is built on Qwen4-35B-A3B and can call tools.",
-    "It hears speech directly and answers aloud while still writing.",
-    "Spanish and English are its best-tested languages."
-   ],
-   "types": [
-    "omni"
-   ],
-   "size": "Built on a 35B MoE (3B active)",
-   "pc": "no",
-   "pcnote": "The smallest official version is about 56 GB, more than your 16 GB GPU and 32 GB RAM together.",
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/5c807e280ed352.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "SherryOmni 1.0",
-    "points": [
-     "စပိန်နိုင်ငံရှိ လူနှစ်ဦးပါအဖွဲ့ Valendra သည် open voice assistant တစ်ခုဖြစ်သော SherryOmni 1.0 ကို တည်ဆောက်ခဲ့ပါသည်။",
-     "၎င်းကို Qwen4-35B-A3B အပေါ် အခြေခံ၍ တည်ဆောက်ထားပြီး tool များကို ခေါ်သုံးနိုင်ပါသည်။",
-     "၎င်းသည် စကားသံကို တိုက်ရိုက်နားထောင်ပြီး စာရေးနေဆဲမှာပင် အသံဖြင့် ပြန်ဖြေပါသည်။",
-     "စပိန်နှင့် အင်္ဂလိပ်ဘာသာတို့သည် ၎င်းကို အကောင်းဆုံး စမ်းသပ်ထားသော ဘာသာစကားများ ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-sherryomni-1-0-bf860f76/"
-  },
-  {
-   "id": "curated:japan-approves-a-160-trillion-yen-growth-plan",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Japan approves a 160 trillion yen growth plan",
-   "url": "https://unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan",
-   "urls": [
-    {
-     "name": "Unite.AI",
-     "url": "https://unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan"
-    }
-   ],
-   "org": "Japan's government",
-   "src": "Seoul Economic Daily and Unite.AI",
-   "area": "other",
-   "what": "The cabinet approved a five-year plan that counts on public and private money across 17 industries. It expects 39.4 trillion yen for chips and 4.6 trillion yen for physical AI, such as robots and the models that run them.",
-   "points": [
-    "Japan's cabinet approved a five-year growth plan worth 160 trillion yen.",
-    "The plan counts on both public and private money across 17 industries.",
-    "It expects 39.4 trillion yen for chips.",
-    "Another 4.6 trillion yen is expected for physical AI, such as robots and the models that run them."
-   ],
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/7fcb99f2c8c4f1.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ဂျပန်က ယန်း 160 ထရီလီယံ စီးပွားရေးတိုးတက်မှု အစီအစဉ်ကို အတည်ပြု",
-    "points": [
-     "ဂျပန်အစိုးရအဖွဲ့သည် ယန်း 160 ထရီလီယံ တန်ဖိုးရှိ ငါးနှစ် တိုးတက်မှုအစီအစဉ်ကို အတည်ပြုခဲ့ပါသည်။",
-     "ဤအစီအစဉ်သည် စက်မှုကဏ္ဍ 17 ခုတွင် အစိုးရနှင့် ပုဂ္ဂလိက ရန်ပုံငွေ နှစ်မျိုးလုံးကို အားကိုးထားပါသည်။",
-     "chip များအတွက် ယန်း 39.4 ထရီလီယံ ရှိလာမည်ဟု မျှော်မှန်းထားပါသည်။",
-     "စက်ရုပ်များနှင့် ၎င်းတို့ကို မောင်းနှင်သည့် model များကဲ့သို့သော physical AI အတွက် နောက်ထပ် ယန်း 4.6 ထရီလီယံ မျှော်မှန်းထားပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-japan-approves-a-160-trillion-yen-growth-plan-da31e0fd/"
-  },
-  {
-   "id": "curated:suspected-ai-hack-hits-korea-s-customs-site",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Suspected AI hack hits Korea's customs site",
-   "url": "https://www.ctvnews.ca/sci-tech/article/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
-   "urls": [
-    {
-     "name": "CTV News (Reuters)",
-     "url": "https://www.ctvnews.ca/sci-tech/article/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/"
-    }
-   ],
-   "org": "Korea Customs Service",
-   "src": "Reuters, carried by CTV News",
-   "area": "other",
-   "what": "South Korea's customs agency says a suspected AI-powered hack broke into its online declaration system for travellers. It estimates that the personal data of about 860,000 people was exposed.",
-   "points": [
-    "South Korea's customs agency says a suspected AI-powered hack broke into one of its online systems.",
-    "The system that was hit handles online declarations for travellers.",
-    "The agency estimates that the personal data of about 860,000 people was exposed."
-   ],
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/2ef2dc699937be.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ကိုရီးယား အကောက်ခွန်ဝဘ်ဆိုက် AI ဖြင့် hack ခံရသည်ဟု သံသယရှိ",
-    "points": [
-     "AI ကို အသုံးပြုထားသည်ဟု သံသယရှိသော hack တိုက်ခိုက်မှုတစ်ခုက ၎င်း၏ online system တစ်ခုအတွင်းသို့ ဖောက်ဝင်ခဲ့ကြောင်း တောင်ကိုရီးယား အကောက်ခွန်ဌာနက ပြောပါသည်။",
-     "တိုက်ခိုက်ခံရသော system သည် ခရီးသွားများ၏ online ကြေညာလွှာများကို ကိုင်တွယ်သည့် system ဖြစ်ပါသည်။",
-     "လူ 860,000 ခန့်၏ ကိုယ်ရေးအချက်အလက်များ ပေါက်ကြားခဲ့သည်ဟု ဌာနက ခန့်မှန်းထားပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-suspected-ai-hack-hits-korea-s-customs-site-9e8ba7c3/"
-  },
-  {
-   "id": "curated:amazon-may-let-in-openai-and-meta-shopping-agents",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Amazon may let in OpenAI and Meta shopping agents",
-   "url": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms",
-   "urls": [
-    {
-     "name": "AI Weekly",
-     "url": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms"
-    }
-   ],
-   "org": "Amazon",
-   "src": "AI Weekly, citing the Financial Times",
-   "area": "agents",
-   "what": "Amazon is reportedly in talks to let AI shopping agents from OpenAI and Meta use its store, after more than a year of resisting. The talks are said to be slow, and nothing is agreed.",
-   "points": [
-    "Amazon is reportedly in talks to let AI shopping agents from OpenAI and Meta use its store.",
-    "The move would follow more than a year of Amazon resisting such agents.",
-    "The talks are said to be slow, and nothing is agreed."
-   ],
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/5d603623138dca.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Amazon က OpenAI နှင့် Meta ၏ ဈေးဝယ် agent များကို ဝင်ခွင့်ပြုနိုင်",
-    "points": [
-     "OpenAI နှင့် Meta တို့၏ AI ဈေးဝယ် agent များကို ၎င်း၏ အွန်လိုင်းစတိုးတွင် အသုံးပြုခွင့်ပေးရန် Amazon က ဆွေးနွေးနေကြောင်း သိရသည်။",
-     "ဤသို့ခွင့်ပြုပါက Amazon က ထိုကဲ့သို့သော agent များကို တစ်နှစ်ကျော် ခုခံငြင်းဆန်ခဲ့ပြီးနောက် ဖြစ်လာမည့် ပြောင်းလဲမှုဖြစ်သည်။",
-     "ဆွေးနွေးမှုများသည် နှေးကွေးနေပြီး မည်သည့်အရာကိုမျှ သဘောတူထားခြင်း မရှိသေးဟု ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-amazon-may-let-in-openai-and-meta-shopping-agents-ed4f1fba/"
-  },
-  {
-   "id": "curated:xiaoda-work-assistant",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Xiaoda work assistant",
-   "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
-   "urls": [
-    {
-     "name": "TechNode",
-     "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
-    }
-   ],
-   "org": "Baidu",
-   "src": "AI Weekly, citing TechNode",
-   "area": "agents",
-   "what": "An AI assistant for office work that Baidu says can run several tasks at once and keep going without repeated instructions. A desktop version is in beta testing.",
-   "points": [
-    "Baidu has an AI assistant called Xiaoda, made for office work.",
-    "Baidu says it can run several tasks at once and keep going without repeated instructions.",
-    "A desktop version is in beta testing."
-   ],
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/a1d8e91f0ed25c.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Xiaoda အလုပ်သုံး assistant",
-    "points": [
-     "Baidu တွင် ရုံးလုပ်ငန်းများအတွက် ပြုလုပ်ထားသော Xiaoda ဟုခေါ်သည့် AI assistant တစ်ခု ရှိသည်။",
-     "၎င်းသည် အလုပ်များစွာကို တစ်ပြိုင်နက် လုပ်ဆောင်နိုင်ပြီး ထပ်ခါထပ်ခါ ညွှန်ကြားစရာမလိုဘဲ ဆက်လက်လုပ်ကိုင်နိုင်သည်ဟု Baidu က ဆိုသည်။",
-     "Desktop ဗားရှင်းကို beta စမ်းသပ်နေဆဲ ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-xiaoda-work-assistant-f37020b8/"
-  },
-  {
-   "id": "curated:happyshrimp-2-0",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "HappyShrimp 2.0",
-   "url": "https://tech.ifeng.com/c/8z9L1eQ4dbp",
-   "urls": [
-    {
-     "name": "Ifeng Tech",
-     "url": "https://tech.ifeng.com/c/8z9L1eQ4dbp"
-    }
-   ],
-   "org": "Alibaba",
-   "src": "Ifeng Tech and FreshWeights",
-   "area": "media",
-   "what": "A music model that makes songs up to 10 minutes long, copies a singing voice, and mixes ideas from up to three audio clips. You can change one lyric or part of the melody and keep the rest. It's open now in China on the web, Android and an API.",
-   "points": [
-    "Alibaba's HappyShrimp 2.0 is a music model that makes songs up to 10 minutes long.",
-    "It can copy a singing voice and mix ideas from up to three audio clips.",
-    "Users can change one lyric or part of the melody and keep the rest of the song.",
-    "It is open now in China on the web, Android and an API."
-   ],
-   "types": [
-    "audio"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-26",
-   "by": "curated",
-   "art": "art/46275816cadfe5.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "HappyShrimp 2.0",
-    "points": [
-     "Alibaba ၏ HappyShrimp 2.0 သည် 10 မိနစ်အထိ ရှည်သော သီချင်းများ ဖန်တီးနိုင်သည့် ဂီတ model ဖြစ်သည်။",
-     "၎င်းသည် သီဆိုသံကို ပုံတူကူးနိုင်ပြီး audio clip 3 ခုအထိမှ အိုင်ဒီယာများကို ပေါင်းစပ်နိုင်သည်။",
-     "အသုံးပြုသူများသည် စာသားတစ်ကြောင်း သို့မဟုတ် တေးသွားတစ်စိတ်တစ်ပိုင်းကို ပြောင်းပြီး သီချင်း၏ ကျန်အပိုင်းများကို မူလအတိုင်း ထားနိုင်သည်။",
-     "ယခုအခါ တရုတ်နိုင်ငံတွင် web၊ Android နှင့် API တို့မှတစ်ဆင့် အသုံးပြုနိုင်ပြီဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-happyshrimp-2-0-1ab99440/"
-  },
-  {
-   "id": "curated:openhumaniom-base",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "OpenHumaniom-base",
-   "url": "https://huggingface.co/jasonzhango/OpenHumaniom-base",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/jasonzhango/OpenHumaniom-base"
-    }
-   ],
-   "org": "Logos Intelligence Team",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "An open base model for humanoid robots, dexterous hands and two-armed robots. It takes language, camera views and robot state, then predicts both future video and actions. You must tune it on your own robot data first, and the makers give no control test score for this base.",
-   "points": [
-    "Logos Intelligence Team has an open base model called OpenHumaniom-base for controlling robots.",
-    "It is meant for humanoid robots, dexterous hands and two-armed robots.",
-    "It takes language, camera views and robot state, then predicts future video and actions.",
-    "Users must first tune it on their own robot data, and no control test score is given."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "size": "About 11 GB of weights",
-   "pc": "yes",
-   "pcnote": "The weights are about 11 GB, so loading should fit in 16 GB. Tuning it will likely need more memory.",
-   "seen": "2026-12-25",
-   "by": "curated",
-   "art": "art/87703bba06acac.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "OpenHumaniom-base",
-    "points": [
-     "Logos Intelligence Team တွင် စက်ရုပ်များကို ထိန်းချုပ်ရန်အတွက် OpenHumaniom-base ဟုခေါ်သော open base model တစ်ခု ရှိသည်။",
-     "၎င်းကို လူသားပုံစံစက်ရုပ်များ၊ လက်ချောင်းများဖြင့် ကျွမ်းကျင်စွာ ကိုင်တွယ်နိုင်သော စက်ရုပ်လက်များနှင့် လက်နှစ်ဖက်ပါ စက်ရုပ်များအတွက် ရည်ရွယ်ထားသည်။",
-     "၎င်းသည် ဘာသာစကား၊ ကင်မရာမြင်ကွင်းများနှင့် စက်ရုပ်၏ အခြေအနေ (state) ကို လက်ခံပြီး နောက်ဆက်ဖြစ်မည့် ဗီဒီယိုနှင့် လုပ်ဆောင်ချက်များကို ခန့်မှန်းသည်။",
-     "အသုံးပြုသူများသည် မိမိတို့၏ စက်ရုပ်ဒေတာဖြင့် ဦးစွာ tune လုပ်ရမည်ဖြစ်ပြီး ထိန်းချုပ်မှုစမ်းသပ်ချက် ရမှတ်ကို ဖော်ပြထားခြင်း မရှိပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-26"
-   },
-   "share": "s/curated-openhumaniom-base-81b808a5/"
   }
  ]
 }
