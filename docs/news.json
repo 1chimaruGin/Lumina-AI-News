@@ -2456,6 +2456,163 @@
  ],
  "items": [
   {
+   "id": "curated:xing4-1-flash",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Xing4.1-Flash",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+    },
+    {
+     "name": "AI Brief",
+     "url": "https://dailyaibrief.com/news/china-telecom-xing4-1-flash-open-weight-agentic-coding-model-lW6IDvuZ"
+    }
+   ],
+   "org": "China Telecom (TeleAI)",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "An open model for coding and long agent jobs, trained on 8,192 Huawei Ascend chips. Its model card lists 50 on Terminal-Bench 4.1, against 40.9 for GLM-5.3 and 32.3 for an October version of DeepSeek V4.1 Flash. Many of its other scores are China Telecom's own tests.",
+   "size": "285B total, 17B active, 1M context",
+   "hot": true,
+   "pc": "no",
+   "pcnote": "About 157 GB at 4-bit, far more than your PC can hold.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-xing4-1-flash-dc6c3ad6/"
+  },
+  {
+   "id": "curated:openlam",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "OpenLAM",
+   "url": "https://primotion-ai.github.io/OpenLAM/",
+   "urls": [
+    {
+     "name": "OpenLAM project page",
+     "url": "https://primotion-ai.github.io/OpenLAM/"
+    },
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/primotion-ai/OpenLAM"
+    }
+   ],
+   "org": "Primotion and Zhejiang University",
+   "src": "OpenLAM project page and Hugging Face model card",
+   "area": "vlm",
+   "what": "These open models learn the motion between two video frames, and use it to help train robot policies. With it, average success for pi-0.5 on a real YAM robot rose from 54% to 78%, and from 28% to 53% when the scene changed. These are the makers' own tests.",
+   "size": "1B, 3B, 7B and 14B, plus ready robot policies",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The pi-0.5 robot policies are about 14 GB each as stored, and smaller in lower precision.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-openlam-d3af4a89/"
+  },
+  {
+   "id": "curated:1x-starts-delivering-neo-home-robots",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "1X starts delivering NEO home robots",
+   "url": "https://www.1x.tech/discover/1x-delivery-update",
+   "urls": [
+    {
+     "name": "1X",
+     "url": "https://www.1x.tech/discover/1x-delivery-update"
+    },
+    {
+     "name": "Humanoids Daily",
+     "url": "https://www.humanoidsdaily.com/news/1x-neo-update-hints-bornich-christmas-present"
+    }
+   ],
+   "org": "1X",
+   "src": "1X delivery update",
+   "area": "vlm",
+   "what": "The first NEO humanoids went to friends of the 1X team who had pre-ordered, in the San Francisco Bay Area. 1X says NEO now works by itself with its world model running onboard, though success still varies by task. Developers come next in 2027, and there is no date yet for everyone else.",
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-1x-starts-delivering-neo-home-robots-4aa46867/"
+  },
+  {
+   "id": "curated:musk-says-tesla-signed-a-long-term-deal-with-anthropic",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Musk says Tesla signed a long-term deal with Anthropic",
+   "url": "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324",
+   "urls": [
+    {
+     "name": "Reuters via MarketScreener",
+     "url": "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/musk-discloses-teslas-long-term-anthropic-deal-after-data-clash/"
+    }
+   ],
+   "org": "Tesla and Anthropic",
+   "src": "Reuters via MarketScreener",
+   "area": "other",
+   "what": "Elon Musk says he briefly cut off Anthropic's AI at SpaceX and Tesla in a dispute over data rights, then restored it within a few days. He says Tesla signed a long-term agreement last week. Anthropic did not respond to Reuters.",
+   "hot": true,
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-musk-says-tesla-signed-a-long-term-deal-with-anthropic-d1493a48/"
+  },
+  {
+   "id": "curated:south-korea-funds-a-new-frontier-ai-company",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "South Korea funds a new frontier AI company",
+   "url": "https://www.kmib.co.kr/en/article/20261230501904",
+   "urls": [
+    {
+     "name": "The Kukmin Daily",
+     "url": "https://www.kmib.co.kr/en/article/20261230501904"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
+    }
+   ],
+   "org": "South Korea's Ministry of Science and ICT",
+   "src": "The Kukmin Daily",
+   "area": "other",
+   "what": "The government will put 4.645 trillion won into frontier AI in 2027, nearly all of it for a new company that private firms will control. Bidders must plan a model with at least 2 trillion parameters. Bids close March 30, and the company should start in July.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-south-korea-funds-a-new-frontier-ai-company-dfbe0784/"
+  },
+  {
+   "id": "curated:marlin-4b",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Marlin-4B",
+   "url": "https://huggingface.co/SimeronAI/Marlin-4B",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/SimeronAI/Marlin-4B"
+    },
+    {
+     "name": "GitHub",
+     "url": "https://github.com/simeronAI/marlin"
+    }
+   ],
+   "org": "Simeron Technologies",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "A small open model that thinks silently and then gives very short answers, so it replies fast. In the makers' own six tests it averaged 66%, about level with the 24B Devstral Small 2 but behind Gemma 4 12B at 78%.",
+   "size": "4B, built on Qwen3.5-4B",
+   "pc": "yes",
+   "pcnote": "Only 2.6 GB at 4-bit.",
+   "seen": "2026-12-31",
+   "by": "curated",
+   "share": "s/2026-12/31/curated-marlin-4b-b7e64da3/"
+  },
+  {
    "id": "curated:anthropic-reportedly-blocked-break-in-attempts",
    "kind": "post",
    "date": "2026-12-31",
