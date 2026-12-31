@@ -2509,6 +2509,98 @@
  ],
  "items": [
   {
+   "id": "curated:agnes-3-1-flash",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Agnes 3.1 Flash",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
+    },
+    {
+     "name": "Community 4-bit version",
+     "url": "https://huggingface.co/analogalok/Agnes-3.1-Flash-GGUF"
+    },
+    {
+     "name": "Pasquale Pillitteri",
+     "url": "https://pasqualepillitteri.it/en/news/50990/agnes-3-1-pro-flash-open-weights"
+    }
+   ],
+   "org": "Agnes AI (Sapiens AI)",
+   "src": "Hugging Face model card, a community 4-bit version and Pasquale Pillitteri's site",
+   "area": "open",
+   "what": "An open model from Singapore that reads text, images and video, made for coding and agent work. In the maker's own tests it scored 73.5 on the DeepSWE coding test, against 61.8 for Qwen4-35B-A3B. It also makes up answers far more often than Qwen4 does, and no outside lab had checked the scores at launch.",
+   "size": "About 42B, 4.4B active, plus a 20B lookup table kept in system RAM",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "A community 4-bit file is about 38 GB, so most of it sits in your system RAM.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-agnes-3-1-flash-425879a4/"
+  },
+  {
+   "id": "curated:agnes-3-1-pro",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Agnes 3.1 Pro",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+    },
+    {
+     "name": "Pasquale Pillitteri",
+     "url": "https://pasqualepillitteri.it/en/news/50990/agnes-3-1-pro-flash-open-weights"
+    }
+   ],
+   "org": "Agnes AI (Sapiens AI)",
+   "src": "Hugging Face model card and Pasquale Pillitteri's site",
+   "area": "open",
+   "what": "The bigger open model in the Agnes 3.1 pair, which can also build 3D scenes by writing code. In the maker's own tests it scored 79.6 on the DeepSWE coding test, ahead of Kimi K3.1 Pro at 75.5, but came last of six on Terminal-Bench 4.1. Its license file is Qwen's, which suggests that it is built on a Qwen model, though the model card doesn't say so.",
+   "size": "About 198B in all; the language model is 147B, 8.3B active",
+   "pc": "no",
+   "pcnote": "About 109 GB at 4-bit, far over your PC's memory.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-agnes-3-1-pro-a937958d/"
+  },
+  {
+   "id": "curated:physbrain-1-6-9b-preview",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "PhysBrain 1.6 9B Preview",
+   "url": "https://huggingface.co/DeepCybo/PhysBrain1.6-9B-Preview",
+   "org": "DeepCybo",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "An open VLM that understands scenes and controls robots by writing code, then checks the camera and corrects itself. In the makers' own simulated tests it finished 57% of robot tasks, against 78.9% for its 27B sister, whose weights we did not find. The model card shows no real-robot results.",
+   "size": "9B, built on Qwen3.5-9B",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "About 5 GB at 4-bit.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-physbrain-1-6-9b-preview-3380dc07/"
+  },
+  {
+   "id": "curated:optimus-gen-3-autonomy-video",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Optimus Gen 3 autonomy video",
+   "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+   "org": "Tesla",
+   "src": "Teslarati",
+   "area": "vlm",
+   "what": "Tesla's new video shows Optimus Gen 3 robots playing soccer, carrying a couch together and sorting groceries. Tesla says that no person was steering them and that they used only their own cameras and computer. It is Tesla's own video, with no count of failed tries and no outside check.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-optimus-gen-3-autonomy-video-ccd55112/"
+  },
+  {
    "id": "curated:grimoarena",
    "kind": "post",
    "date": "2026-12-31",
