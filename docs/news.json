@@ -2558,6 +2558,104 @@
  ],
  "items": [
   {
+   "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "European banks limit online services as AI attack fears grow",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "urls": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139"
+    }
+   ],
+   "org": "European banks",
+   "src": "The Record and Newsweek",
+   "area": "other",
+   "what": "At least 18 banks in six countries have restricted online services, The Record reports. In Italy, CSE, which runs systems for more than 200 banks, took online services down until January 4 to fix weak spots that it says AI now makes easy to find. CSE blames AI for a Christmas Eve attack and says no customer money or data was stolen. No authority has linked the problems in the different countries.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-european-banks-limit-online-services-as-ai-attack-fears-grow-53dbd9d0/"
+  },
+  {
+   "id": "curated:roboitt",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "RoboITT",
+   "url": "https://huggingface.co/papers/2612.51119",
+   "org": "Zengyi Wo and co-authors",
+   "src": "Research paper, on Hugging Face Papers",
+   "area": "vlm",
+   "what": "A way to teach a robot model from its own failed tries. The robot replays a failure, then a person or the model takes over twice: once just before the mistake, to prevent it, and once just after, to recover. On five real two-arm tasks with 20 tries each, pi-0.5 went from 14% to 84% success after two rounds. In simulation the gain was smaller, from about 71% to 83% in normal scenes.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-roboitt-e796890c/"
+  },
+  {
+   "id": "curated:rivet",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "RIVET",
+   "url": "https://huggingface.co/lumicero/rivet",
+   "org": "lumicero",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A tiny open model for a simulated robot arm that follows typed English instructions. In the maker's test of 100 new scenes per task, it fetched the right object 99 times, sorted correctly 95 times and tidied the bench 72 times. It mostly fails on objects it hasn't seen, and it isn't meant for a real robot.",
+   "size": "About 8 million parameters",
+   "pc": "yes",
+   "pcnote": "The maker says a normal processor is enough, with no graphics card.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-rivet-216fc81b/"
+  },
+  {
+   "id": "curated:mir-11b-preview",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "mir 11B preview",
+   "url": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model",
+   "urls": [
+    {
+     "name": "Lablup press release",
+     "url": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model"
+    },
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/lablup-mir-diffusion-language-model-research-previews"
+    }
+   ],
+   "org": "Lablup",
+   "src": "Lablup press release and AI.info",
+   "area": "open",
+   "what": "A Korean company trained this diffusion language model from scratch. It drafts several words at once and then checks them, which made code completion 3.4 times faster than writing one word at a time in the maker's test. It is an early preview with weak scores, such as 28.9% on a Korean knowledge test, and no safety tuning.",
+   "size": "About 11.9B",
+   "pc": "yes",
+   "pcnote": "About 7 GB at 4-bit, but the maker has only tested it on data center GPUs.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-mir-11b-preview-6344137f/"
+  },
+  {
+   "id": "curated:cube-sandbox-1-0-preview",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Cube Sandbox 1.0 preview",
+   "url": "https://www.prnewswire.co.uk/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975792.html",
+   "org": "Tencent Cloud",
+   "src": "Tencent Cloud press release",
+   "area": "agents",
+   "what": "An open-source tool that gives each AI agent its own small, closed-off computer to work in. Tencent says one starts in under 60 milliseconds on average. The new version can pause an idle workspace and pick it up again later. There is no date for the final release yet.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-cube-sandbox-1-0-preview-3dfede34/"
+  },
+  {
    "id": "curated:plaud-says-an-intruder-reached-customer-recordings",
    "kind": "post",
    "date": "2027-01-01",
