@@ -2540,6 +2540,92 @@
  ],
  "items": [
   {
+   "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "OpenAI turns off the code uploads in its Codex app",
+   "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/",
+   "urls": [
+    {
+     "name": "Sulat",
+     "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/"
+    },
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/"
+    }
+   ],
+   "org": "OpenAI",
+   "src": "MLQ and Sulat, on Thibault Sottiaux's posts on X",
+   "area": "agents",
+   "what": "OpenAI's Thibault Sottiaux confirmed that a bug from June sent local code changes to its servers even with analytics off. The feature is now disabled. Sottiaux says the data went unused and promised to delete it, but the reports we read don't confirm the deletion. One report advises changing any passwords or keys that were in unsaved project changes since June.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-openai-turns-off-the-code-uploads-in-its-codex-app-6e469904/"
+  },
+  {
+   "id": "curated:grok-5-gets-its-first-outside-scores",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Grok 5 gets its first outside scores",
+   "url": "https://artificialanalysis.ai/models/grok-5",
+   "urls": [
+    {
+     "name": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/grok-5"
+    },
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/grok-5-spacex-new-number-3-ai/"
+    }
+   ],
+   "org": "SpaceX (xAI)",
+   "src": "Artificial Analysis, 9to5Mac and Trending Topics",
+   "area": "frontier",
+   "what": "The testing company Artificial Analysis gives Grok 5 a score of 60 on its main index, up from 34 for Grok 4.7. That is just behind GPT-6.3 Astra at 61 and further behind Claude Opus 5.6 at 65. The beta is now open to people on the $200 a month Ultra plan and to invited testers.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-grok-5-gets-its-first-outside-scores-248efc88/"
+  },
+  {
+   "id": "curated:weldpoint-4b",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "WeldPoint-4B",
+   "url": "https://huggingface.co/qcdatabase/WeldPoint-4B",
+   "org": "QCDatabase.AI",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A small open VLM that reads pipe drawings and marks where every weld goes. In the maker's own test it counted the welds correctly on all 60 drawings, but all of them were computer-made, so results on real drawings are unknown.",
+   "size": "4B, built on Qwen3.5-4B",
+   "pc": "yes",
+   "pcnote": "About 9 GB at full size, less when shrunk.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-weldpoint-4b-5995ddc6/"
+  },
+  {
+   "id": "curated:gw-hvla-preview",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "GW-HVLA-Preview",
+   "url": "https://huggingface.co/SuhangXia/GW-HVLA-Preview",
+   "org": "GewuAI",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A small add-on for robot arms that fits recorded motions to the new scene, and lets a ready-made VLA called Hi3R-VLA take over when that plan fails. In the makers' own tests it solved about 94% of 10,000 simulated RoboTwin tries. It hasn't been tested on a real robot, and it is tuned to one robot and its cameras.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-gw-hvla-preview-620dd4f6/"
+  },
+  {
    "id": "hf:riverai-org/River-1-Base",
    "kind": "model",
    "date": "2026-12-31",
