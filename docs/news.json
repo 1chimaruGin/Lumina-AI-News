@@ -2913,6 +2913,97 @@
  ],
  "items": [
   {
+   "id": "curated:bytehand",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "ByteHand",
+   "url": "https://aiweekly.co/alerts/snus-bytehand-packs-2d-hand-pose-estimator-into-1017-bytes",
+   "org": "Seoul National University",
+   "src": "AI Weekly, on the arXiv paper",
+   "area": "research",
+   "what": "A hand pose model whose code and weights together take only 1,017 bytes, less than a short email. It finds 21 hand joints in a small 64 x 64 picture, but only about a third of them land close enough on the FreiHAND test. A bigger 16 KB version reaches about 55%, though it takes almost 2 seconds per run on a processor. It hasn't been tested on wearables yet.",
+   "size": "1,017 bytes, or 16,374 bytes for the bigger version",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The tiny version takes about 1 thousandth of a second on a processor, with no graphics card.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-bytehand-7e59a27a/"
+  },
+  {
+   "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "New York's AI safety law is now in effect",
+   "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+   "org": "State of New York",
+   "src": "New York State Department of Financial Services",
+   "area": "other",
+   "what": "The RAISE Act started on January 1, and the state named six companies registered as large AI developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX's AI company. They must publish safety plans and send the state a risk report every three months. Anyone can now report a suspected serious AI incident on a state website.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-new-york-s-ai-safety-law-is-now-in-effect-2c2fe6e4/"
+  },
+  {
+   "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Google reportedly expects as many AI chips as NVIDIA in 2027",
+   "url": "https://theinference.org/article/google-expects-its-2027-chip-production-to-roughly-match-nvidia-s",
+   "org": "Google",
+   "src": "The Inference, on earlier reports",
+   "area": "other",
+   "what": "A report citing two people who know Google's plans says chip factories will build roughly as many AI chips for Google as for NVIDIA this year. JPMorgan expects about 9.5 million for Google and 10.3 million for NVIDIA. NVIDIA's newest chip is still listed as much faster per chip. Google declined to comment.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027-033d9831/"
+  },
+  {
+   "id": "curated:hexposure",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Hexposure",
+   "url": "https://huggingface.co/Apostate-Research/hexposure",
+   "org": "Apostate Research",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "An open Android app that makes pictures and videos on the phone's own AI chip, using open models such as Wan 2.2 and FLUX.2 Klein. On a OnePlus 15, a 5-second Wan 2.2 video took under 3 and a half minutes. That is the only video the maker has timed on a real phone, and the sample clips were made on a server.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-hexposure-e877d0b2/"
+  },
+  {
+   "id": "curated:dropout-forcing",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Dropout Forcing",
+   "url": "https://huggingface.co/papers/2612.49296",
+   "urls": [
+    {
+     "name": "Hugging Face paper page",
+     "url": "https://huggingface.co/papers/2612.49296"
+    },
+    {
+     "name": "Project page",
+     "url": "https://zanue.github.io/dropout-forcing/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/dropout-forcing-slows-240s-video-drift-cuts-111-latency"
+    }
+   ],
+   "org": "Shanghai Jiao Tong University and Alibaba",
+   "src": "Hugging Face paper page, project page and AI Weekly",
+   "area": "media",
+   "what": "A training trick that keeps long AI videos from slowly falling apart. It teaches the model not to lean too hard on its own earlier frames, so small mistakes don't build up. In the authors' tests on 4-minute videos, the main subject drifted 26% to 40% less. The code is public, but no trained weights were linked.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-dropout-forcing-a87dc6d1/"
+  },
+  {
    "id": "curated:dino-mp4",
    "kind": "post",
    "date": "2027-01-01",
