@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:32+09:00",
+ "updated": "2027-01-02T02:44+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,26 +333,26 @@
    "date": "2027-01-02",
    "period": "Dec 26 – Jan 2",
    "by": "claude",
-   "lead": "Privacy failures hit Anthropic, OpenAI and Plaud, while robot models learned from their own mistakes.",
-   "point": "Privacy failures hit Anthropic, OpenAI and Plaud, while robot models learned from their own mistakes.",
+   "lead": "OpenAI and Anthropic both admitted their apps sent user data where it should not have gone.",
+   "point": "OpenAI and Anthropic both admitted their apps sent user data where it should not have gone.",
    "blocks": [
-    {
-     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
-     "area": "other",
-     "head": "Anthropic apologizes for sharing Claude user data",
-     "text": "It mistakenly sent chat titles, some page addresses and limited phone location data to fraud checker Sift. Anthropic says full chats were not shared."
-    },
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "area": "agents",
-     "head": "OpenAI stops unwanted code uploads",
-     "text": "A June bug in the Codex app uploaded local code changes even with analytics off. OpenAI promises deletion, but reports don't confirm it happened."
+     "head": "OpenAI stops Codex app's code uploads",
+     "text": "A June bug sent local code changes to OpenAI even with analytics off. OpenAI disabled it and promised deletion, but that isn't confirmed."
+    },
+    {
+     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
+     "area": "other",
+     "head": "Anthropic apologizes for sharing Claude data",
+     "text": "Some products mistakenly sent chat titles and, in limited cases, phone location to fraud checker Sift since June 2024. Anthropic says full chats were not shared."
     },
     {
      "id": "curated:grok-5-gets-its-first-outside-scores",
      "area": "frontier",
-     "head": "Grok 5 nears the top models",
-     "text": "Artificial Analysis scored it 60, up from 34 for Grok 4.7. GPT-6.3 Astra has 61 and Claude Opus 5.6 has 65.",
+     "head": "Grok 5 nearly catches the leaders",
+     "text": "Artificial Analysis scored Grok 5 at 60, up from 34 for Grok 4.7. The beta is open to Ultra subscribers and invited testers.",
      "viz": {
       "kind": "compare",
       "title": "Artificial Analysis main index",
@@ -371,7 +371,7 @@
        {
         "label": "Grok 5",
         "value": 60,
-        "note": "Now in beta"
+        "note": "Beta"
        },
        {
         "label": "Grok 4.7",
@@ -382,24 +382,42 @@
      }
     },
     {
+     "id": "curated:us-chip-export-law-starts-january-1",
+     "area": "other",
+     "head": "US chip export law takes effect",
+     "text": "The law stops licenses for selling advanced AI chips to China and some other countries. Less advanced chips like NVIDIA's H200 can still be sold."
+    },
+    {
+     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
+     "area": "other",
+     "head": "China publishes its full draft AI law",
+     "text": "Regulators could order dangerous AI systems shut down or destroyed. The draft is open for comments until January 29 and is not law yet."
+    },
+    {
+     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
+     "area": "other",
+     "head": "European banks limit services over AI fears",
+     "text": "At least 18 banks in six countries have restricted online services, The Record reports. No authority has linked the problems across countries."
+    },
+    {
      "id": "curated:roboitt",
      "area": "vlm",
-     "head": "Robots learn from replayed failures",
-     "text": "RoboITT adds takeovers just before and after a mistake. On five real two-arm tasks, pi-0.5 rose from 14% to 84% success.",
+     "head": "Robots learn from their own failed tries",
+     "text": "RoboITT replays failures and adds takeovers just before and after the mistake. On five real two-arm tasks, pi-0.5 improved sharply after two rounds.",
      "viz": {
       "kind": "compare",
-      "title": "pi-0.5 success on real tasks",
+      "title": "pi-0.5 success on real two-arm tasks",
       "unit": "%",
       "rows": [
        {
-        "label": "Before RoboITT",
+        "label": "Before",
         "value": 14,
         "note": ""
        },
        {
         "label": "After two rounds",
         "value": 84,
-        "note": "Five tasks, 20 tries each"
+        "note": "20 tries per task"
        }
       ]
      }
@@ -407,60 +425,30 @@
     {
      "id": "curated:dreamone",
      "area": "vlm",
-     "head": "Robot model trains on imagined videos",
-     "text": "DreamOne imagines unseen tasks and learns from the best videos. Real-arm success rose from about 29% to 69% in the makers' tests.",
+     "head": "DreamOne trains on its own imagined videos",
+     "text": "The robot model picks imagined videos that look right and trains on them. Real-arm success on 11 unseen tasks rose with no new robot data.",
      "viz": {
-      "kind": "steps",
-      "title": "How DreamOne learns a new task",
-      "unit": "",
+      "kind": "compare",
+      "title": "Success on 11 unseen tasks",
+      "unit": "%",
       "rows": [
        {
-        "label": "Imagine task videos",
-        "value": 0,
-        "note": ""
+        "label": "Before",
+        "value": 29,
+        "note": "Approximate, makers' tests"
        },
        {
-        "label": "Pick ones that look right",
-        "value": 0,
-        "note": ""
-       },
-       {
-        "label": "Train on those videos",
-        "value": 0,
-        "note": "No new robot data"
+        "label": "After",
+        "value": 69,
+        "note": "10 tries per task"
        }
       ]
      }
-    },
-    {
-     "id": "curated:us-chip-export-law-starts-january-1",
-     "area": "other",
-     "head": "US chip export law takes effect",
-     "text": "It stops licenses for selling advanced AI chips to China and some other countries. Less advanced chips like NVIDIA's H200 can still be sold."
-    },
-    {
-     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
-     "area": "other",
-     "head": "European banks limit online services",
-     "text": "At least 18 banks in six countries restricted services as AI attack fears grew. No authority has linked the problems across countries."
-    },
-    {
-     "id": "curated:plaud-says-an-intruder-reached-customer-recordings",
-     "area": "other",
-     "head": "Intruder reached Plaud customer recordings",
-     "text": "Some transcripts and AI summaries were also accessed. Plaud hasn't said how many people are affected, and reports no misuse so far."
     }
    ],
-   "trend": "AI tools are exposing private data through both mistakes and break-ins. Robot research is shifting toward learning from failures and imagined practice.",
-   "focus": "RoboITT and DreamOne both report large real-robot gains without relying only on fresh demonstrations. Many other VLA releases this week show only simulated scores, so compare them with care.",
+   "trend": "AI companies face more pressure over data handling and security. Governments are also tightening rules on chips and AI systems.",
+   "focus": "RoboITT and DreamOne both improve robots after training, using failures or imagined video. Many other small VLAs this week showed only simulated scores, so treat those with care.",
    "refs": [
-    {
-     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
-     "title": "Anthropic confirms the Claude data mistake and apologizes",
-     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-     "src": "Anthropic support notice, Business Standard, Unite.AI",
-     "share": "s/2027-01/01/curated-anthropic-confirms-the-claude-data-mistake-and-apologizes-60b56048/"
-    },
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "title": "OpenAI turns off the code uploads in its Codex app",
@@ -469,11 +457,39 @@
      "share": "s/2027-01/01/curated-openai-turns-off-the-code-uploads-in-its-codex-app-6e469904/"
     },
     {
+     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
+     "title": "Anthropic confirms the Claude data mistake and apologizes",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+     "src": "Anthropic support notice, Business Standard, Unite.AI",
+     "share": "s/2027-01/01/curated-anthropic-confirms-the-claude-data-mistake-and-apologizes-60b56048/"
+    },
+    {
      "id": "curated:grok-5-gets-its-first-outside-scores",
      "title": "Grok 5 gets its first outside scores",
      "url": "https://artificialanalysis.ai/models/grok-5",
      "src": "Artificial Analysis, 9to5Mac and Trending Topics",
      "share": "s/2027-01/01/curated-grok-5-gets-its-first-outside-scores-248efc88/"
+    },
+    {
+     "id": "curated:us-chip-export-law-starts-january-1",
+     "title": "US chip export law starts January 1",
+     "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+     "src": "CBS News",
+     "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
+    },
+    {
+     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
+     "title": "China publishes the full text of its draft AI law",
+     "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
+     "src": "The National Law Review and The Eastern Herald",
+     "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
+    },
+    {
+     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
+     "title": "European banks limit online services as AI attack fears grow",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "src": "The Record and Newsweek",
+     "share": "s/2027-01/01/curated-european-banks-limit-online-services-as-ai-attack-fears-grow-53dbd9d0/"
     },
     {
      "id": "curated:roboitt",
@@ -488,49 +504,28 @@
      "url": "https://projects.thelabone.org/dreamone/",
      "src": "Project page and paper",
      "share": "s/2027-01/01/curated-dreamone-45e8d904/"
-    },
-    {
-     "id": "curated:us-chip-export-law-starts-january-1",
-     "title": "US chip export law starts January 1",
-     "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
-     "src": "CBS News",
-     "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
-    },
-    {
-     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
-     "title": "European banks limit online services as AI attack fears grow",
-     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-     "src": "The Record and Newsweek",
-     "share": "s/2027-01/01/curated-european-banks-limit-online-services-as-ai-attack-fears-grow-53dbd9d0/"
-    },
-    {
-     "id": "curated:plaud-says-an-intruder-reached-customer-recordings",
-     "title": "Plaud says an intruder reached customer recordings",
-     "url": "https://security.plaud.ai/notice",
-     "src": "Plaud's security notice and Sulat",
-     "share": "s/2027-01/01/curated-plaud-says-an-intruder-reached-customer-recordings-98aafec1/"
     }
    ],
    "my": {
-    "lead": "Anthropic၊ OpenAI နှင့် Plaud တို့တွင် ကိုယ်ရေးအချက်အလက် ကာကွယ်မှု ချို့ယွင်းချက်များ ဖြစ်ပွားခဲ့ပြီး ရိုဘော့ model များကမူ ၎င်းတို့၏ အမှားများမှ သင်ယူခဲ့ကြသည်။",
-    "trend": "AI tool များသည် အမှားများနှင့် ဖောက်ထွင်းဝင်ရောက်မှုများ နှစ်မျိုးလုံးကြောင့် ကိုယ်ရေးဒေတာများကို ပေါက်ကြားစေလျက်ရှိသည်။ ရိုဘော့ သုတေသနသည် ကျရှုံးမှုများနှင့် စိတ်ကူးပုံဖော် လေ့ကျင့်မှုများမှ သင်ယူခြင်းဆီသို့ ပြောင်းလဲလျက်ရှိသည်။",
-    "focus": "RoboITT နှင့် DreamOne နှစ်ခုစလုံးက သရုပ်ပြမှုအသစ်များကိုသာ အားမကိုးဘဲ ရိုဘော့အစစ်တွင် များစွာ တိုးတက်ကြောင်း ဖော်ပြထားသည်။ ယခုအပတ် ထွက်ရှိသော အခြား VLA အများအပြားသည် simulation ရမှတ်များကိုသာ ပြသသဖြင့် သတိဖြင့် နှိုင်းယှဉ်ပါ။",
-    "src": "2d7a248c0fcd",
+    "lead": "OpenAI နှင့် Anthropic နှစ်ခုစလုံးက ၎င်းတို့၏ app များသည် အသုံးပြုသူ data များကို မပို့သင့်သည့်နေရာသို့ ပို့ခဲ့ကြောင်း ဝန်ခံခဲ့သည်။",
+    "trend": "AI ကုမ္ပဏီများသည် data ကိုင်တွယ်မှုနှင့် လုံခြုံရေးအတွက် ဖိအားပိုများ ရင်ဆိုင်နေရသည်။ အစိုးရများကလည်း chip နှင့် AI စနစ်ဆိုင်ရာ စည်းမျဉ်းများကို တင်းကျပ်လျက်ရှိသည်။",
+    "focus": "RoboITT နှင့် DreamOne နှစ်ခုစလုံးသည် မအောင်မြင်မှုများ သို့မဟုတ် စိတ်ကူးပုံဖော်ထားသော video ကို အသုံးပြု၍ training ပြီးနောက် robot များကို ပိုကောင်းစေသည်။ ယခုအပတ်ရှိ အခြား VLA ငယ်များစွာသည် simulation ရမှတ်များသာ ပြသထားသဖြင့် သတိဖြင့် ယူဆသင့်သည်။",
+    "src": "ba87ad5fea05",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Claude အသုံးပြုသူဒေတာ မျှဝေမိသည့်အတွက် Anthropic တောင်းပန်",
-      "text": "ယင်းသည် chat ခေါင်းစဉ်များ၊ စာမျက်နှာလိပ်စာအချို့နှင့် ဖုန်းတည်နေရာဒေတာ အကန့်အသတ်ဖြင့် လိမ်လည်မှုစစ်ဆေးသူ Sift ထံ မှားယွင်းပေးပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ကြောင်း Anthropic က ဆိုသည်။"
+      "head": "OpenAI က Codex app ၏ code upload များကို ရပ်တန့်",
+      "text": "ဇွန်လက bug တစ်ခုကြောင့် analytics ပိတ်ထားသော်လည်း local code အပြောင်းအလဲများ OpenAI သို့ ရောက်ရှိခဲ့သည်။ OpenAI က ယင်းကို ပိတ်ပြီး ဖျက်ပေးမည်ဟု ကတိပြုသော်လည်း အတည်မပြုနိုင်သေးပါ။"
      },
      {
-      "head": "မလိုလားအပ်သော code upload များကို OpenAI ရပ်တန့်",
-      "text": "Codex app ရှိ ဇွန်လက bug တစ်ခုသည် analytics ပိတ်ထားသော်လည်း local code အပြောင်းအလဲများကို upload လုပ်ခဲ့သည်။ OpenAI က ဖျက်ပေးမည်ဟု ကတိပြုသော်လည်း ဖျက်ပြီးကြောင်း သတင်းများက အတည်မပြုပါ။"
+      "head": "Claude data မျှဝေမိသည့်အတွက် Anthropic တောင်းပန်",
+      "text": "အချို့ product များသည် 2024 ခုနှစ် ဇွန်လမှစ၍ chat ခေါင်းစဉ်များနှင့် အကန့်အသတ်ရှိသော ကိစ္စများတွင် ဖုန်းတည်နေရာကို လိမ်လည်မှုစစ်ဆေးရေး Sift သို့ မှားယွင်းပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ကြောင်း Anthropic က ဆိုသည်။"
      },
      {
-      "head": "Grok 5 ထိပ်တန်း model များအနီးသို့ ရောက်လာ",
-      "text": "Artificial Analysis က ယင်းကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်မှ မြင့်တက်လာသည်။ GPT-6.3 Astra သည် 61 မှတ်၊ Claude Opus 5.6 သည် 65 မှတ် ရရှိထားသည်။",
+      "head": "Grok 5 က ဦးဆောင်သူများကို မီလုနီးပါးဖြစ်လာ",
+      "text": "Artificial Analysis က Grok 5 ကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်ထက် မြင့်တက်လာသည်။ beta ကို Ultra subscriber များနှင့် ဖိတ်ကြားထားသော စမ်းသပ်သူများ အသုံးပြုနိုင်သည်။",
       "viz": {
-       "title": "Artificial Analysis ပင်မအညွှန်းကိန်း",
+       "title": "Artificial Analysis ပင်မ index",
        "unit": "",
        "rows": [
         {
@@ -543,66 +538,62 @@
         },
         {
          "label": "Grok 5",
-         "note": "ယခု beta အဆင့်"
+         "note": "Beta"
         },
         {
          "label": "Grok 4.7",
-         "note": "ယခင်ဗားရှင်း"
-        }
-       ]
-      }
-     },
-     {
-      "head": "ရိုဘော့များ ပြန်ဖွင့်ပြသော ကျရှုံးမှုများမှ သင်ယူ",
-      "text": "RoboITT သည် အမှားမဖြစ်မီနှင့် ဖြစ်ပြီးချိန်လေးတွင် လူက ဝင်ထိန်းချုပ်မှုများကို ထည့်ပေးသည်။ လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်း ငါးခုတွင် pi-0.5 ၏ အောင်မြင်မှုသည် 14% မှ 84% သို့ မြင့်တက်ခဲ့သည်။",
-      "viz": {
-       "title": "လက်တွေ့လုပ်ငန်းများတွင် pi-0.5 ၏ အောင်မြင်မှု",
-       "unit": "%",
-       "rows": [
-        {
-         "label": "RoboITT မတိုင်မီ",
-         "note": ""
-        },
-        {
-         "label": "နှစ်ကျော့ အပြီး",
-         "note": "လုပ်ငန်း ငါးခု၊ တစ်ခုလျှင် အကြိမ် 20"
-        }
-       ]
-      }
-     },
-     {
-      "head": "ရိုဘော့ model က စိတ်ကူးပုံဖော် ဗီဒီယိုများဖြင့် လေ့ကျင့်",
-      "text": "DreamOne သည် မမြင်ဖူးသော လုပ်ငန်းများကို စိတ်ကူးပုံဖော်ပြီး အကောင်းဆုံး ဗီဒီယိုများမှ သင်ယူသည်။ ဖန်တီးသူများ၏ စမ်းသပ်မှုများတွင် ရိုဘော့လက်အစစ်၏ အောင်မြင်မှုသည် 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
-      "viz": {
-       "title": "DreamOne က လုပ်ငန်းသစ်ကို သင်ယူပုံ",
-       "unit": "",
-       "rows": [
-        {
-         "label": "လုပ်ငန်းဗီဒီယိုများ စိတ်ကူးပုံဖော်",
-         "note": ""
-        },
-        {
-         "label": "မှန်ကန်ပုံရသည်များကို ရွေးချယ်",
-         "note": ""
-        },
-        {
-         "label": "ထိုဗီဒီယိုများဖြင့် လေ့ကျင့်",
-         "note": "ရိုဘော့ဒေတာအသစ် မလို"
+         "note": "ယခင် model"
         }
        ]
       }
      },
      {
       "head": "US chip တင်ပို့မှုဥပဒေ အာဏာတည်",
-      "text": "ယင်းဥပဒေသည် အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်များ ထုတ်ပေးခြင်းကို ရပ်တန့်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကို ရောင်းချနိုင်ဆဲ ဖြစ်သည်။"
+      "text": "ယင်းဥပဒေသည် အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် license ထုတ်ပေးခြင်းကို ရပ်တန့်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကို ရောင်းချနိုင်ဆဲဖြစ်သည်။"
      },
      {
-      "head": "ဥရောပဘဏ်များ အွန်လိုင်းဝန်ဆောင်မှုများ ကန့်သတ်",
-      "text": "AI တိုက်ခိုက်မှု စိုးရိမ်ချက်များ မြင့်တက်လာသဖြင့် ခြောက်နိုင်ငံမှ အနည်းဆုံး ဘဏ် 18 ခုက ဝန်ဆောင်မှုများကို ကန့်သတ်ခဲ့သည်။ နိုင်ငံအလိုက် ပြဿနာများ ဆက်စပ်နေကြောင်း မည်သည့်အာဏာပိုင်ကမျှ မဆိုထားပါ။"
+      "head": "China က AI ဥပဒေကြမ်း အပြည့်အစုံကို ထုတ်ပြန်",
+      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်ရန် သို့မဟုတ် ဖျက်ဆီးရန် အမိန့်ပေးနိုင်မည်ဖြစ်သည်။ ဥပဒေကြမ်းကို ဇန်နဝါရီ 29 ရက်အထိ အကြံပြုနိုင်ပြီး ဥပဒေ မဖြစ်သေးပါ။"
      },
      {
-      "head": "ကျူးကျော်သူ Plaud ဖောက်သည်များ၏ အသံဖိုင်များထံ ရောက်ရှိ",
-      "text": "transcript အချို့နှင့် AI အနှစ်ချုပ်များကိုလည်း ဝင်ရောက်ကြည့်ရှုခံခဲ့ရသည်။ လူမည်မျှ ထိခိုက်သည်ကို Plaud က မပြောသေးဘဲ ယခုအထိ အလွဲသုံးမှု မရှိကြောင်း ဆိုသည်။"
+      "head": "AI စိုးရိမ်မှုကြောင့် Europe ဘဏ်များ ဝန်ဆောင်မှုများ ကန့်သတ်",
+      "text": "နိုင်ငံ ခြောက်ခုရှိ အနည်းဆုံး ဘဏ် 18 ခုသည် online ဝန်ဆောင်မှုများကို ကန့်သတ်ထားကြောင်း The Record က ဖော်ပြသည်။ နိုင်ငံအလိုက် ဖြစ်ပေါ်သော ပြဿနာများကို ဆက်စပ်ကြောင်း မည်သည့်အာဏာပိုင်ကမျှ မဆိုထားပါ။"
+     },
+     {
+      "head": "Robot များ ၎င်းတို့၏ မအောင်မြင်သော ကြိုးပမ်းမှုများမှ သင်ယူ",
+      "text": "RoboITT သည် မအောင်မြင်မှုများကို ပြန်လည်ဖွင့်ပြီး အမှားမဖြစ်မီနှင့် ဖြစ်ပြီးစတွင် ဝင်ရောက်ထိန်းချုပ်မှုများ ထည့်ပေးသည်။ လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်း ငါးခုတွင် pi-0.5 သည် နှစ်ကျော့အပြီး သိသိသာသာ တိုးတက်ခဲ့သည်။",
+      "viz": {
+       "title": "လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်းများတွင် pi-0.5 ၏ အောင်မြင်မှု",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "မတိုင်မီ",
+         "note": ""
+        },
+        {
+         "label": "နှစ်ကျော့အပြီး",
+         "note": "လုပ်ငန်းတစ်ခုလျှင် 20 ကြိမ်"
+        }
+       ]
+      }
+     },
+     {
+      "head": "DreamOne က ၎င်း၏ စိတ်ကူးပုံဖော် video များဖြင့် train",
+      "text": "ဤ robot model သည် မှန်ကန်ပုံရသော စိတ်ကူးပုံဖော် video များကို ရွေးပြီး ယင်းတို့ဖြင့် train သည်။ robot data အသစ်မပါဘဲ မမြင်ဖူးသော လုပ်ငန်း 11 ခုတွင် လက်တွေ့ robot လက်၏ အောင်မြင်မှု မြင့်တက်ခဲ့သည်။",
+      "viz": {
+       "title": "မမြင်ဖူးသော လုပ်ငန်း 11 ခုတွင် အောင်မြင်မှု",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "မတိုင်မီ",
+         "note": "ခန့်မှန်းခြေ၊ ထုတ်လုပ်သူ၏ စမ်းသပ်မှု"
+        },
+        {
+         "label": "ပြီးနောက်",
+         "note": "လုပ်ငန်းတစ်ခုလျှင် 10 ကြိမ်"
+        }
+       ]
+      }
      }
     ]
    }
@@ -987,8 +978,8 @@
    "date": "2027-01-02",
    "period": "Jan 2",
    "by": "claude",
-   "lead": "Grok 5 launches in beta, narrowing the gap to OpenAI and Anthropic, which still lead.",
-   "point": "Grok 5 launches in beta, narrowing the gap to OpenAI and Anthropic, which still lead.",
+   "lead": "Grok 5 launches in beta and narrows the gap to OpenAI and Anthropic, which still lead.",
+   "point": "Grok 5 launches in beta and narrows the gap to OpenAI and Anthropic, which still lead.",
    "blocks": [
     {
      "id": "feed:02e246413791",
@@ -997,67 +988,50 @@
      "text": "SpaceXSI's new flagship targets coding, engineering and knowledge work. Independent tests show big gains over its predecessor, but OpenAI and Anthropic still lead."
     },
     {
+     "id": "feed:953292800cf8",
+     "area": "other",
+     "head": "Anthropic shared Claude chat titles by mistake",
+     "text": "Chat titles and location data went to fraud prevention platform Sift for more than two years. Anthropic says the data should not all have been sent."
+    },
+    {
      "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
      "area": "other",
      "head": "China publishes its full draft AI law",
-     "text": "Regulators could order dangerous AI systems shut down, with fines up to 10 million yuan. It is not law yet, and comments close January 29."
-    },
-    {
-     "id": "feed:c6fd94d5401c",
-     "area": "other",
-     "head": "New US state AI laws take effect",
-     "text": "Frontier AI companies face new transparency demands in some states. Other rules cover deepfakes and children's social media feeds."
-    },
-    {
-     "id": "curated:dino-mp4",
-     "area": "research",
-     "head": "Tiny vision model hidden in a video file",
-     "text": "Playing the file in FFmpeg does the model's math, so it can outline objects and guess depth. Its maker calls it a small experiment.",
-     "viz": {
-      "kind": "compare",
-      "title": "Score on an outdoor outlining test",
-      "unit": "%",
-      "rows": [
-       {
-        "label": "DINO.mp4",
-        "value": 55.9,
-        "note": "About 0.65M parameters"
-       },
-       {
-        "label": "DINOv3 Small",
-        "value": 73.1,
-        "note": "Much bigger model"
-       }
-      ]
-     }
+     "text": "Regulators could order dangerous AI systems shut down or destroyed. It is not law yet, and public comments are open until January 29, 2027."
     },
     {
      "id": "curated:code-vision",
      "area": "research",
-     "head": "Coding agent takes on computer vision",
-     "text": "Using only its own code, it beat specialist models overall on five of nine tasks. The test is small, and most leads are uncertain."
+     "head": "Coding agent takes on computer vision tasks",
+     "text": "Writing its own code, a GPT-6.3 Astra agent beat specialist models on five of nine tasks. The test is small, and most leads are uncertain."
     },
     {
      "id": "curated:robometrics",
      "area": "vlm",
-     "head": "New test challenges humanoid robot AI",
+     "head": "New humanoid robot test stumps frontier AI",
      "text": "Robometrics has 150 simulated tasks on thinking, communication and movement. Even a frontier model scored only 54%.",
      "viz": {
       "kind": "stat",
-      "title": "Robometrics result",
+      "title": "Frontier model score on Robometrics",
       "unit": "%",
       "rows": [
        {
-        "label": "Frontier model's score",
+        "label": "Frontier model score",
         "value": 54,
-        "note": "Across 150 simulated tasks"
+        "note": "150 simulated tasks"
        }
       ]
      }
+    },
+    {
+     "id": "feed:08aac68ad429",
+     "area": "other",
+     "head": "AI makes cyberattacks cheaper to run",
+     "text": "Dozens of attacks hit businesses and government agencies over the holidays. Microsoft research shows one attacker can run AI agents for days for as little as $30."
     }
    ],
-   "trend": "Governments are setting firmer AI rules. Meanwhile, researchers are finding unusual ways to do computer vision.",
-   "focus": "Robometrics shows that humanoid control is still hard for frontier models. ZYT-MoBoT-0.5 offers two VLMs for long robot trips, but its summary gives no numbers.",
+   "trend": "AI rules are growing: China has a draft law, and new US state laws have taken effect. Data sharing and cheap attacks show why oversight matters.",
+   "focus": "Robometrics shows humanoid control is still hard for frontier models. ZYT-MoBoT-0.5 offers two VLMs for robot navigation, but its claimed leading results come without numbers in the summary.",
    "refs": [
     {
      "id": "feed:02e246413791",
@@ -1067,25 +1041,18 @@
      "share": "s/2027-01/02/feed-02e246413791-235bd0a5/"
     },
     {
+     "id": "feed:953292800cf8",
+     "title": "Anthropic says it unintentionally sent Claude chat titles and location data to Sift",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "src": "The Verge",
+     "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
+    },
+    {
      "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
      "title": "China publishes the full text of its draft AI law",
      "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
      "src": "The National Law Review and The Eastern Herald",
      "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
-    },
-    {
-     "id": "feed:c6fd94d5401c",
-     "title": "New US state tech laws of 2027",
-     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-     "src": "The Verge",
-     "share": "s/2027-01/02/feed-c6fd94d5401c-b595003c/"
-    },
-    {
-     "id": "curated:dino-mp4",
-     "title": "DINO.mp4",
-     "url": "https://github.com/dimentary/dino-mp4",
-     "src": "The maker's GitHub page",
-     "share": "s/2027-01/02/curated-dino-mp4-57984b67/"
     },
     {
      "id": "curated:code-vision",
@@ -1100,62 +1067,55 @@
      "url": "https://arcxiv.org/abs/2612.50307",
      "src": "A copy of the arXiv summary page, and AI Weekly",
      "share": "s/2027-01/02/curated-robometrics-dcc67216/"
+    },
+    {
+     "id": "feed:08aac68ad429",
+     "title": "AI made holiday cyberattacks cheaper and easier to automate",
+     "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+     "src": "The Decoder",
+     "share": "s/2027-01/02/feed-08aac68ad429-2cce65e0/"
     }
    ],
    "my": {
-    "lead": "Grok 5 ကို beta အဖြစ် မိတ်ဆက်လိုက်ပြီး ဦးဆောင်နေဆဲဖြစ်သော OpenAI နှင့် Anthropic တို့နှင့် ကွာဟချက်ကို ကျဉ်းစေခဲ့သည်။",
-    "trend": "အစိုးရများသည် ပိုမိုတင်းကျပ်သော AI စည်းမျဉ်းများ ချမှတ်လျက်ရှိသည်။ တစ်ချိန်တည်းတွင် သုတေသီများသည် computer vision ကို ဆောင်ရွက်ရန် ထူးခြားသော နည်းလမ်းများ ရှာဖွေတွေ့ရှိလျက်ရှိသည်။",
-    "focus": "Humanoid ထိန်းချုပ်မှုသည် frontier model များအတွက် ခက်ခဲဆဲဖြစ်ကြောင်း Robometrics က ပြသသည်။ ZYT-MoBoT-0.5 သည် ရိုဘော့ ခရီးရှည်များအတွက် VLM နှစ်ခု ပေးထားသော်လည်း ၎င်း၏ အနှစ်ချုပ်တွင် ကိန်းဂဏန်း မပါရှိပါ။",
-    "src": "a32eccbc1a01",
+    "lead": "Grok 5 ကို beta အဖြစ် စတင်ထုတ်ဖြန့်ခဲ့ပြီး ဦးဆောင်နေဆဲဖြစ်သော OpenAI နှင့် Anthropic တို့နှင့် ကွာဟချက်ကို ကျဉ်းမြောင်းစေသည်။",
+    "trend": "AI စည်းမျဉ်းများ တိုးပွားလျက်ရှိပြီး China တွင် ဥပဒေကြမ်းရှိကာ US ပြည်နယ်ဥပဒေသစ်များ အာဏာတည်ခဲ့သည်။ data မျှဝေမှုနှင့် ကုန်ကျစရိတ်နည်းသော တိုက်ခိုက်မှုများက ကြီးကြပ်မှု အရေးကြီးပုံကို ပြသသည်။",
+    "focus": "Robometrics က humanoid ထိန်းချုပ်မှုသည် frontier model များအတွက် ခက်ခဲဆဲဖြစ်ကြောင်း ပြသသည်။ ZYT-MoBoT-0.5 သည် robot လမ်းညွှန်ရန် VLM နှစ်ခု ပေးထားသော်လည်း ဦးဆောင်ရလဒ်ရသည်ဟူသော ဆိုချက်အတွက် အကျဉ်းချုပ်တွင် ကိန်းဂဏန်းများ မပါရှိပါ။",
+    "src": "3230f280b67b",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Grok 5 ကို beta အဖြစ် မိတ်ဆက်",
-      "text": "SpaceXSI ၏ flagship အသစ်သည် coding၊ အင်ဂျင်နီယာနှင့် အသိပညာဆိုင်ရာ လုပ်ငန်းများကို ပစ်မှတ်ထားသည်။ လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင်ဗားရှင်းထက် များစွာ တိုးတက်သော်လည်း OpenAI နှင့် Anthropic က ဦးဆောင်နေဆဲ ဖြစ်သည်။"
+      "head": "Grok 5 ကို beta အဖြစ် စတင်ထုတ်ဖြန့်",
+      "text": "SpaceXSI ၏ flagship model သစ်သည် coding၊ engineering နှင့် အသိပညာလုပ်ငန်းများကို ဦးတည်သည်။ လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင် model ထက် များစွာတိုးတက်သော်လည်း OpenAI နှင့် Anthropic က ဦးဆောင်နေဆဲဖြစ်သည်။"
      },
      {
-      "head": "China က AI ဥပဒေကြမ်း အပြည့်အစုံ ထုတ်ပြန်",
-      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်ရန် အမိန့်ပေးနိုင်ပြီး ဒဏ်ငွေ 10 million yuan အထိ ချမှတ်နိုင်မည် ဖြစ်သည်။ ယင်းသည် ဥပဒေ မဖြစ်သေးဘဲ သဘောထားမှတ်ချက် လက်ခံမှုကို ဇန်နဝါရီ 29 တွင် ပိတ်မည် ဖြစ်သည်။"
+      "head": "Anthropic က Claude chat ခေါင်းစဉ်များကို မှားယွင်းမျှဝေခဲ့",
+      "text": "chat ခေါင်းစဉ်များနှင့် တည်နေရာ data များသည် လိမ်လည်မှုကာကွယ်ရေး platform Sift သို့ နှစ်နှစ်ကျော်ကြာ ရောက်ရှိခဲ့သည်။ ယင်း data အားလုံးကို မပို့သင့်ခဲ့ကြောင်း Anthropic က ဆိုသည်။"
      },
      {
-      "head": "US ပြည်နယ်များ၏ AI ဥပဒေသစ်များ အာဏာတည်",
-      "text": "Frontier AI ကုမ္ပဏီများသည် ပြည်နယ်အချို့တွင် ပွင့်လင်းမြင်သာမှုဆိုင်ရာ လိုအပ်ချက်သစ်များကို ရင်ဆိုင်ရသည်။ အခြားစည်းမျဉ်းများတွင် deepfake များနှင့် ကလေးများ၏ social media feed များ ပါဝင်သည်။"
+      "head": "China က AI ဥပဒေကြမ်း အပြည့်အစုံကို ထုတ်ပြန်",
+      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်ရန် သို့မဟုတ် ဖျက်ဆီးရန် အမိန့်ပေးနိုင်မည်ဖြစ်သည်။ ဥပဒေ မဖြစ်သေးဘဲ 2027 ခုနှစ် ဇန်နဝါရီ 29 ရက်အထိ အများပြည်သူ အကြံပြုနိုင်သည်။"
      },
      {
-      "head": "ဗီဒီယိုဖိုင်ထဲ ဝှက်ထားသော vision model အသေးစား",
-      "text": "ဖိုင်ကို FFmpeg တွင် ဖွင့်ခြင်းဖြင့် model ၏ သင်္ချာတွက်ချက်မှုကို လုပ်ဆောင်သဖြင့် ယင်းသည် အရာဝတ္ထုများ၏ ဘောင်ကို ရေးဆွဲနိုင်ပြီး အနက်ကို ခန့်မှန်းနိုင်သည်။ ဖန်တီးသူက ယင်းကို စမ်းသပ်မှုငယ်တစ်ခုဟု ဆိုသည်။",
+      "head": "Coding agent က computer vision လုပ်ငန်းများကို ကိုင်တွယ်",
+      "text": "ကိုယ်ပိုင် code ရေးသားသော GPT-6.3 Astra agent တစ်ခုသည် လုပ်ငန်း ကိုးခုအနက် ငါးခုတွင် အထူးပြု model များကို ကျော်လွန်ခဲ့သည်။ စမ်းသပ်မှုသည် သေးငယ်ပြီး အသာစီးရမှု အများစုမှာ မသေချာပါ။"
+     },
+     {
+      "head": "Humanoid robot စမ်းသပ်မှုသစ်တွင် frontier AI အခက်တွေ့",
+      "text": "Robometrics တွင် တွေးခေါ်မှု၊ ဆက်သွယ်မှုနှင့် လှုပ်ရှားမှုဆိုင်ရာ simulation လုပ်ငန်း 150 ပါဝင်သည်။ frontier model တစ်ခုပင်လျှင် 54% သာ ရရှိခဲ့သည်။",
       "viz": {
-       "title": "ပြင်ပမြင်ကွင်း ဘောင်ရေးဆွဲမှု စမ်းသပ်ချက် ရမှတ်",
+       "title": "Robometrics တွင် frontier model ရမှတ်",
        "unit": "%",
        "rows": [
         {
-         "label": "DINO.mp4",
-         "note": "parameter 0.65M ခန့်"
-        },
-        {
-         "label": "DINOv3 Small",
-         "note": "များစွာ ပိုကြီးသော model"
+         "label": "Frontier model ရမှတ်",
+         "note": "simulation လုပ်ငန်း 150"
         }
        ]
       }
      },
      {
-      "head": "Coding agent က computer vision ကို ကိုင်တွယ်",
-      "text": "ယင်းသည် ကိုယ်ပိုင် code ကိုသာ သုံး၍ လုပ်ငန်း ကိုးခုအနက် ငါးခုတွင် အထူးပြု model များကို ခြုံငုံရမှတ်ဖြင့် ကျော်လွန်ခဲ့သည်။ စမ်းသပ်မှုမှာ သေးငယ်ပြီး အသာရမှု အများစုမှာ မသေချာပါ။"
-     },
-     {
-      "head": "စမ်းသပ်ချက်သစ်က humanoid ရိုဘော့ AI ကို စိန်ခေါ်",
-      "text": "Robometrics တွင် တွေးခေါ်မှု၊ ဆက်သွယ်ရေးနှင့် လှုပ်ရှားမှုဆိုင်ရာ simulation လုပ်ငန်း 150 ပါဝင်သည်။ frontier model တစ်ခုပင်လျှင် 54% သာ ရမှတ်ရခဲ့သည်။",
-      "viz": {
-       "title": "Robometrics ရလဒ်",
-       "unit": "%",
-       "rows": [
-        {
-         "label": "Frontier model ၏ ရမှတ်",
-         "note": "simulation လုပ်ငန်း 150 တွင်"
-        }
-       ]
-      }
+      "head": "AI ကြောင့် cyber တိုက်ခိုက်မှုများ ကုန်ကျစရိတ် သက်သာလာ",
+      "text": "အားလပ်ရက်များအတွင်း လုပ်ငန်းများနှင့် အစိုးရအေဂျင်စီများသည် တိုက်ခိုက်မှု ဒါဇင်ပေါင်းများစွာ ခံခဲ့ရသည်။ တိုက်ခိုက်သူတစ်ဦးသည် $30 မျှဖြင့် AI agent များကို ရက်ပေါင်းများစွာ run နိုင်ကြောင်း Microsoft ၏ သုတေသနက ပြသသည်။"
      }
     ]
    }
@@ -3355,6 +3315,46 @@
    "share": "s/2027-01/02/feed-02e246413791-235bd0a5/"
   },
   {
+   "id": "feed:953292800cf8",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Anthropic says it unintentionally sent Claude chat titles and location data to Sift",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "Anthropic said it unintentionally sent Claude chat titles and location data to Sift, a third-party fraud prevention platform, for more than two years.",
+   "body": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to Sift, a third-party fraud prevention platform. This went on for more than two years.\n\nIn an update on Friday, the company wrote that \"Sift doesn't need all this data, and we shouldn't have sent it.\" Axios and Business Insider reported the news earlier.\n\nThe story matters to people who use Claude and to teams that share user data with outside services.",
+   "why": "Teams that send user data to outside vendors can see here how extra fields may be shared for years by mistake.",
+   "points": [
+    "Anthropic sent Claude chat titles and location data to the fraud prevention platform Sift.",
+    "The data sharing lasted for more than two years.",
+    "Anthropic said Sift does not need all this data and it should not have been sent.",
+    "The news is relevant to Claude users and teams that handle user data."
+   ],
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "claude",
+   "art": "art/library/60c0dd207acfae.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Claude ၏ chat ခေါင်းစဉ်များနှင့် တည်နေရာဒေတာများကို Sift ထံ မရည်ရွယ်ဘဲ ပေးပို့မိခဲ့ကြောင်း Anthropic ပြောကြား",
+    "points": [
+     "Anthropic သည် Claude ၏ chat ခေါင်းစဉ်များနှင့် တည်နေရာဒေတာများကို လိမ်လည်မှုကာကွယ်ရေး platform ဖြစ်သော Sift ထံ ပေးပို့ခဲ့ပါသည်။",
+     "ထိုဒေတာမျှဝေမှုသည် နှစ်နှစ်ကျော်ကြာ ဖြစ်ပေါ်ခဲ့ပါသည်။",
+     "Sift သည် ဤဒေတာအားလုံးကို မလိုအပ်ကြောင်းနှင့် ၎င်းတို့ကို မပေးပို့သင့်ခဲ့ကြောင်း Anthropic က ပြောကြားခဲ့ပါသည်။",
+     "ဤသတင်းသည် Claude အသုံးပြုသူများနှင့် အသုံးပြုသူဒေတာကို ကိုင်တွယ်သည့် အဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
+  },
+  {
    "id": "curated:rivet",
    "kind": "post",
    "date": "2027-01-01",
@@ -3738,6 +3738,45 @@
     "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/02/feed-c6fd94d5401c-b595003c/"
+  },
+  {
+   "id": "feed:08aac68ad429",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "AI made holiday cyberattacks cheaper and easier to automate",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "A report on dozens of holiday cyberattacks against businesses and government agencies, and on Microsoft research into how attackers can use AI agents at low cost.",
+   "body": "Dozens of cyberattacks hit businesses and government agencies over the holidays. French authorities had to shut down public services, and several US states made emergency declarations.\n\nMicrosoft's research shows that a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need.\n\nThe report is useful for security teams and for engineers who run public services or business systems.",
+   "why": "Low-cost AI agents can exploit known flaws, so leaving software unpatched is a greater risk for teams that run online systems.",
+   "points": [
+    "Dozens of cyberattacks hit businesses and government agencies over the holidays.",
+    "France shut down some public services, and several US states made emergency declarations.",
+    "Microsoft's research shows one attacker can run AI agents for days for as little as $30.",
+    "Most attacks need only known security flaws, which matters to security teams and system operators."
+   ],
+   "seen": "2027-01-02",
+   "by": "claude",
+   "art": "art/library/cb4d1117cdabf3.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI ကြောင့် အားလပ်ရက်ကာလ ဆိုက်ဘာတိုက်ခိုက်မှုများကို ကုန်ကျစရိတ်ပိုသက်သာစွာနှင့် ပိုမိုလွယ်ကူစွာ အလိုအလျောက်လုပ်ဆောင်နိုင်လာ",
+    "points": [
+     "အားလပ်ရက်များအတွင်း ဆိုက်ဘာတိုက်ခိုက်မှု ဒါဇင်နှင့်ချီ၍ စီးပွားရေးလုပ်ငန်းများနှင့် အစိုးရအေဂျင်စီများကို ထိခိုက်ခဲ့ပါသည်။",
+     "ပြင်သစ်နိုင်ငံသည် အများပြည်သူဝန်ဆောင်မှုအချို့ကို ပိတ်ခဲ့ပြီး အမေရိကန်ပြည်နယ်အချို့က အရေးပေါ်အခြေအနေ ကြေညာခဲ့ကြပါသည်။",
+     "တိုက်ခိုက်သူတစ်ဦးသည် $30 မျှသာ အကုန်အကျခံ၍ AI agent များကို ရက်ပေါင်းများစွာ run နိုင်ကြောင်း Microsoft ၏ သုတေသနက ဖော်ပြပါသည်။",
+     "တိုက်ခိုက်မှုအများစုသည် သိရှိပြီးသား လုံခြုံရေးအားနည်းချက်များကိုသာ လိုအပ်သဖြင့် လုံခြုံရေးအဖွဲ့များနှင့် စနစ်စီမံလည်ပတ်သူများအတွက် အရေးကြီးပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/feed-08aac68ad429-2cce65e0/"
   },
   {
    "id": "hf:riverai-org/River-1-Base",
@@ -20807,100 +20846,6 @@
     "my_tries": 1
    },
    "share": "s/curated-byd-plans-to-buy-more-of-horizon-robotics-73be9564/"
-  },
-  {
-   "id": "curated:superintelligence-1",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Superintelligence 1",
-   "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
-   "urls": [
-    {
-     "name": "MarkTechPost",
-     "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
-    }
-   ],
-   "org": "CyberTofue",
-   "src": "MarkTechPost and Hugging Face model card",
-   "area": "open",
-   "what": "A tiny open reasoning model with a very big name. In the maker's own tests it gets about 19% of school math problems right, good for its size but far below normal models. Much of its training used the same kind of problems. It is best as a small example of how a reasoning model is trained.",
-   "points": [
-    "CyberTofue made Superintelligence 1, a tiny open reasoning model with 72.9M size and 2K context, text only.",
-    "It gets about 19% of school math problems right in the maker's own tests.",
-    "That is good for its size but far below normal models, and much training used similar problems.",
-    "It works best as a small example of how a reasoning model is trained."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "72.9M, 2K context, text only",
-   "pc": "yes",
-   "pcnote": "The 4-bit file is only about 51 MB.",
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/0cf47e3434e8b4.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Superintelligence 1",
-    "points": [
-     "CyberTofue က 72.9M အရွယ်အစားနှင့် 2K context ရှိသော၊ စာသားသီးသန့် open reasoning model အသေးလေး Superintelligence 1 ကို ပြုလုပ်ခဲ့သည်။",
-     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ကျောင်းသင်္ချာပုစ္ဆာများ၏ 19% ခန့်ကို မှန်အောင် ဖြေနိုင်သည်။",
-     "ဤရလဒ်သည် ၎င်း၏ အရွယ်အစားနှင့်ဆိုလျှင် ကောင်းသော်လည်း သာမန်မော်ဒယ်များထက် များစွာနိမ့်ပြီး၊ လေ့ကျင့်မှုအများအပြားတွင် အလားတူပုစ္ဆာများကို အသုံးပြုထားသည်။",
-     "reasoning model တစ်ခုကို မည်သို့လေ့ကျင့်သည်ကို ပြသသည့် နမူနာငယ်အဖြစ် အသုံးအဝင်ဆုံး ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-superintelligence-1-d8b30915/"
-  },
-  {
-   "id": "curated:gemini-gets-limits-on-code-breaking",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Gemini gets limits on code-breaking",
-   "url": "https://testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini",
-   "urls": [
-    {
-     "name": "TestingCatalog",
-     "url": "https://testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini"
-    }
-   ],
-   "org": "Google DeepMind",
-   "src": "TestingCatalog, on Google DeepMind's announcement",
-   "area": "frontier",
-   "what": "Gemini Carbon and Neon are starting to refuse help with breaking widely used encryption. Defensive security work and normal study stay allowed, though Google says some fair requests may be refused by mistake.",
-   "points": [
-    "Google DeepMind's Gemini Carbon and Neon are starting to refuse help with breaking widely used encryption.",
-    "People doing defensive security work or normal study can still get help.",
-    "Google says some fair requests may be refused by mistake."
-   ],
-   "types": [
-    "llm"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/9b2c7d923625ef.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "ကုဒ်ဖောက်ခြင်းနှင့် ပတ်သက်၍ Gemini ကို ကန့်သတ်",
-    "points": [
-     "Google DeepMind ၏ Gemini Carbon နှင့် Neon တို့သည် တွင်ကျယ်စွာ အသုံးပြုနေသော encryption များကို ဖောက်ရန် အကူအညီပေးခြင်းကို စတင် ငြင်းဆိုနေပြီ ဖြစ်သည်။",
-     "ခုခံကာကွယ်ရေးဆိုင်ရာ လုံခြုံရေးလုပ်ငန်း လုပ်ဆောင်သူများနှင့် ပုံမှန်လေ့လာသင်ယူသူများမှာမူ အကူအညီ ရနိုင်ဆဲ ဖြစ်သည်။",
-     "တရားမျှတသော တောင်းဆိုမှုအချို့လည်း မှားယွင်း၍ ငြင်းပယ်ခံရနိုင်သည်ဟု Google က ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-gemini-gets-limits-on-code-breaking-29b885f7/"
   }
  ]
 }
