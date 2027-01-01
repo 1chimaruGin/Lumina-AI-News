@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:32+09:00",
+ "updated": "2027-01-02T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,32 +333,32 @@
    "date": "2027-01-02",
    "period": "Dec 26 – Jan 2",
    "by": "claude",
-   "lead": "AI safety rules took effect in New York as OpenAI and Anthropic admitted mishandling user data.",
-   "point": "AI safety rules took effect in New York as OpenAI and Anthropic admitted mishandling user data.",
+   "lead": "AI rules took effect in the US as OpenAI and Anthropic admitted mishandling user data.",
+   "point": "AI rules took effect in the US as OpenAI and Anthropic admitted mishandling user data.",
    "blocks": [
     {
      "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
      "area": "other",
      "head": "New York's AI safety law takes effect",
-     "text": "Six registered large AI developers must publish safety plans and send the state a risk report every three months. Anyone can report a suspected serious incident online."
+     "text": "Six large AI developers must publish safety plans and send the state a risk report every three months. Anyone can report a suspected serious incident."
     },
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "area": "agents",
-     "head": "OpenAI's Codex app uploaded users' local code",
-     "text": "A June bug sent code changes to OpenAI even with analytics off. The feature is now disabled, but deletion of the data isn't confirmed."
+     "head": "OpenAI stops Codex app's code uploads",
+     "text": "A June bug sent local code changes to OpenAI even with analytics off. OpenAI promised to delete the data, but deletion is not confirmed."
     },
     {
      "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
      "area": "other",
-     "head": "Anthropic apologizes for sharing Claude user data",
-     "text": "It mistakenly sent chat titles, some page addresses and limited location data to a fraud-checking company. Anthropic says full chats were not shared."
+     "head": "Anthropic apologizes for sharing Claude data",
+     "text": "It mistakenly sent chat titles and some phone locations to a fraud-checking company. Full chats were not shared."
     },
     {
      "id": "curated:grok-5-gets-its-first-outside-scores",
      "area": "frontier",
-     "head": "Grok 5 closes in on its rivals",
-     "text": "Artificial Analysis scored Grok 5 at 60, up from 34 for Grok 4.7. It still trails GPT-6.3 Astra at 61 and Claude Opus 5.6 at 65.",
+     "head": "Grok 5 nearly catches its top rivals",
+     "text": "Artificial Analysis scored it 60, up from 34 for Grok 4.7. GPT-6.3 Astra has 61 and Claude Opus 5.6 has 65.",
      "viz": {
       "kind": "compare",
       "title": "Artificial Analysis main index score",
@@ -377,12 +377,12 @@
        {
         "label": "Grok 5",
         "value": 60,
-        "note": "Now in beta"
+        "note": "now in beta"
        },
        {
         "label": "Grok 4.7",
         "value": 34,
-        "note": "Previous model"
+        "note": "predecessor"
        }
       ]
      }
@@ -394,30 +394,24 @@
      "text": "A new law stops licenses for selling advanced AI chips to China and some other countries. Less advanced chips like NVIDIA's H200 can still be sold."
     },
     {
-     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
-     "area": "other",
-     "head": "European banks limit online services",
-     "text": "At least 18 banks in six countries have restricted services as AI attack fears grow. No authority has linked the problems across countries."
-    },
-    {
      "id": "curated:roboitt",
      "area": "vlm",
      "head": "Robots learn from their own failed tries",
-     "text": "RoboITT replays failures and adds corrections just before and after the mistake. On five real two-arm tasks, pi-0.5 rose from 14% to 84% success.",
+     "text": "RoboITT replays failures and adds corrections before and after the mistake. On five real tasks, pi-0.5 rose from 14% to 84% success.",
      "viz": {
       "kind": "compare",
       "title": "Success on five real two-arm tasks",
       "unit": "%",
       "rows": [
        {
-        "label": "Before RoboITT",
+        "label": "Before",
         "value": 14,
         "note": "pi-0.5"
        },
        {
         "label": "After two rounds",
         "value": 84,
-        "note": "20 tries per task"
+        "note": "pi-0.5 with RoboITT"
        }
       ]
      }
@@ -426,28 +420,34 @@
      "id": "curated:dreamone",
      "area": "vlm",
      "head": "DreamOne trains robots on imagined videos",
-     "text": "The model imagines new tasks, then trains on videos that look right. Success on 11 unseen tasks rose from about 29% to 69% in the makers' real-robot tests.",
+     "text": "It picks the imagined videos that look right and learns from them. Success on 11 unseen real-arm tasks rose from about 29% to 69%.",
      "viz": {
       "kind": "compare",
-      "title": "Real-robot success on 11 unseen tasks",
+      "title": "Success on 11 unseen robot tasks",
       "unit": "%",
       "rows": [
        {
         "label": "Before",
         "value": 29,
-        "note": "Approximate"
+        "note": "approximate"
        },
        {
-        "label": "After self-training",
+        "label": "After",
         "value": 69,
-        "note": "10 tries per task"
+        "note": "no new robot data"
        }
       ]
      }
+    },
+    {
+     "id": "curated:tesla-robotaxis-stop-in-the-street-on-new-year-s-eve",
+     "area": "vlm",
+     "head": "Tesla robotaxis stop in the street",
+     "text": "Riders in three Texas and Florida cities filmed stopped cars on New Year's Eve. The cause and number of cars are unconfirmed."
     }
    ],
-   "trend": "Governments are setting firmer AI rules while AI companies face questions about data handling and security.",
-   "focus": "RoboITT and DreamOne both improved robot models after initial training, one from failures and one from imagined videos. Many other VLA results this week are simulation-only and maker-reported.",
+   "trend": "Governments are setting firmer AI rules while AI companies face questions about user data. Robot models are improving by learning from failures and imagined videos.",
+   "focus": "RoboITT and DreamOne both report large real-robot gains, but in small tests by their makers. If you use World Labs' Marble, download your worlds before it closes on January 8.",
    "refs": [
     {
      "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
@@ -485,13 +485,6 @@
      "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
     },
     {
-     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
-     "title": "European banks limit online services as AI attack fears grow",
-     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-     "src": "The Record and Newsweek",
-     "share": "s/2027-01/01/curated-european-banks-limit-online-services-as-ai-attack-fears-grow-53dbd9d0/"
-    },
-    {
      "id": "curated:roboitt",
      "title": "RoboITT",
      "url": "https://huggingface.co/papers/2612.51119",
@@ -504,30 +497,37 @@
      "url": "https://projects.thelabone.org/dreamone/",
      "src": "Project page and paper",
      "share": "s/2027-01/01/curated-dreamone-45e8d904/"
+    },
+    {
+     "id": "curated:tesla-robotaxis-stop-in-the-street-on-new-year-s-eve",
+     "title": "Tesla robotaxis stop in the street on New Year's Eve",
+     "url": "https://evxl.co/2027/01/01/tesla-robotaxi-cybercabs-stopped-streets-new-years-eve-austin-miami-fort-worth/",
+     "src": "EVXL, International Business Times and Mediaite reports",
+     "share": "s/2027-01/02/curated-tesla-robotaxis-stop-in-the-street-on-new-year-s-eve-937a6e1b/"
     }
    ],
    "my": {
-    "lead": "OpenAI နှင့် Anthropic တို့က အသုံးပြုသူဒေတာကို ကိုင်တွယ်ရာတွင် မှားယွင်းခဲ့ကြောင်း ဝန်ခံချိန်၌ New York တွင် AI ဘေးကင်းရေးစည်းမျဉ်းများ အသက်ဝင်ခဲ့သည်။",
-    "trend": "အစိုးရများက ပိုမိုတင်းကျပ်သော AI စည်းမျဉ်းများ ချမှတ်လျက်ရှိသည်။ တစ်ချိန်တည်းတွင် AI ကုမ္ပဏီများသည် ဒေတာကိုင်တွယ်မှုနှင့် လုံခြုံရေးဆိုင်ရာ မေးခွန်းများကို ရင်ဆိုင်နေရသည်။",
-    "focus": "RoboITT နှင့် DreamOne နှစ်ခုစလုံးသည် ကနဦးလေ့ကျင့်ပြီးနောက် စက်ရုပ် model များကို ပိုကောင်းအောင် မြှင့်တင်ခဲ့ကြပြီး တစ်ခုက မအောင်မြင်မှုများမှ၊ အခြားတစ်ခုက စိတ်ကူးပုံဖော်ထားသော ဗီဒီယိုများမှ သင်ယူစေသည်။ ယခုအပတ်၏ အခြား VLA ရလဒ်အများအပြားမှာ simulation တွင်သာ စမ်းသပ်ထားပြီး ဖန်တီးသူများကိုယ်တိုင် ဖော်ပြထားခြင်း ဖြစ်သည်။",
-    "src": "a94edf070695",
+    "lead": "OpenAI နှင့် Anthropic တို့က အသုံးပြုသူဒေတာများကို မှားယွင်းကိုင်တွယ်ခဲ့ကြောင်း ဝန်ခံချိန်တွင် အမေရိကန်၌ AI စည်းမျဉ်းများ အသက်ဝင်ခဲ့သည်။",
+    "trend": "အစိုးရများက ပိုမိုတင်းကျပ်သော AI စည်းမျဉ်းများ ချမှတ်နေပြီး AI ကုမ္ပဏီများမှာ အသုံးပြုသူဒေတာဆိုင်ရာ မေးခွန်းများနှင့် ရင်ဆိုင်နေရသည်။ Robot model များသည် ကျရှုံးမှုများနှင့် စိတ်ကူးပုံဖော်ထားသော ဗီဒီယိုများမှ သင်ယူခြင်းဖြင့် တိုးတက်လာနေသည်။",
+    "focus": "RoboITT နှင့် DreamOne နှစ်ခုစလုံးက robot အစစ်များတွင် ကြီးမားသော တိုးတက်မှုများ ရရှိကြောင်း ဖော်ပြသော်လည်း ဖန်တီးသူများ ကိုယ်တိုင်ပြုလုပ်သည့် အသေးစားစမ်းသပ်မှုများသာ ဖြစ်သည်။ World Labs ၏ Marble ကို အသုံးပြုပါက January 8 တွင် မပိတ်မီ သင်၏ world များကို download ရယူပါ။",
+    "src": "9d7cc91a4e3f",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ အသက်ဝင်ပြီ",
-      "text": "မှတ်ပုံတင်ထားသော AI developer ကြီး ခြောက်ဦးသည် ဘေးကင်းရေးအစီအစဉ်များ ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြည်နယ်သို့ အန္တရာယ်အစီရင်ခံစာကို သုံးလတစ်ကြိမ် ပေးပို့ရမည်။ ပြင်းထန်သော ဖြစ်ရပ်ဟု သံသယရှိပါက မည်သူမဆို အွန်လိုင်းမှ တိုင်ကြားနိုင်သည်။"
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ အသက်ဝင်",
+      "text": "ကြီးမားသော AI developer 6 ခုသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြည်နယ်သို့ 3 လတစ်ကြိမ် အန္တရာယ်အစီရင်ခံစာ ပေးပို့ရမည်။ ပြင်းထန်သော ဖြစ်ရပ်ဟု သံသယရှိပါက မည်သူမဆို တိုင်ကြားနိုင်သည်။"
      },
      {
-      "head": "OpenAI ၏ Codex app က အသုံးပြုသူများ၏ စက်တွင်းရှိ code များကို upload လုပ်ခဲ့",
-      "text": "ဇွန်လက ဖြစ်ပေါ်ခဲ့သော bug ကြောင့် analytics ပိတ်ထားသော်လည်း code အပြောင်းအလဲများ OpenAI သို့ ရောက်ရှိခဲ့သည်။ ထိုလုပ်ဆောင်ချက်ကို ယခု ပိတ်ထားသော်လည်း ဒေတာများ ဖျက်ပြီးကြောင်း အတည်မပြုရသေးပါ။"
+      "head": "OpenAI က Codex app ၏ code upload များကို ရပ်တန့်",
+      "text": "June လက bug တစ်ခုကြောင့် analytics ပိတ်ထားသော်လည်း local code အပြောင်းအလဲများ OpenAI သို့ ရောက်ရှိခဲ့သည်။ OpenAI က ဒေတာများကို ဖျက်ပေးမည်ဟု ကတိပြုခဲ့သော်လည်း ဖျက်ပြီးကြောင်း အတည်မပြုရသေးပါ။"
      },
      {
-      "head": "Claude အသုံးပြုသူဒေတာ မျှဝေမိမှုအတွက် Anthropic တောင်းပန်",
-      "text": "ကုမ္ပဏီသည် chat ခေါင်းစဉ်များ၊ စာမျက်နှာလိပ်စာအချို့နှင့် အကန့်အသတ်ရှိသော တည်နေရာဒေတာကို လိမ်လည်မှုစစ်ဆေးရေး ကုမ္ပဏီတစ်ခုသို့ မှားယွင်းပေးပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ဟု Anthropic က ဆိုသည်။"
+      "head": "Claude ဒေတာ မျှဝေမိသည့်အတွက် Anthropic တောင်းပန်",
+      "text": "ကုမ္ပဏီသည် chat ခေါင်းစဉ်များနှင့် ဖုန်းတည်နေရာအချို့ကို လိမ်လည်မှုစစ်ဆေးရေး ကုမ္ပဏီတစ်ခုသို့ မှားယွင်းပေးပို့ခဲ့သည်။ Chat အပြည့်အစုံကို မျှဝေခဲ့ခြင်း မရှိပါ။"
      },
      {
-      "head": "Grok 5 က ပြိုင်ဘက်များနှင့် ကွာဟချက်ကို ကျဉ်းမြောင်းစေ",
-      "text": "Artificial Analysis က Grok 5 ကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်ထက် မြင့်တက်လာသည်။ သို့သော် 61 မှတ်ရ GPT-6.3 Astra နှင့် 65 မှတ်ရ Claude Opus 5.6 တို့၏ နောက်တွင် ရှိနေဆဲဖြစ်သည်။",
+      "head": "Grok 5 က ထိပ်တန်းပြိုင်ဘက်များကို မီလုနီးပါးဖြစ်လာ",
+      "text": "Artificial Analysis က ၎င်းကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်မှ မြင့်တက်လာခြင်း ဖြစ်သည်။ GPT-6.3 Astra က 61 မှတ်ရှိပြီး Claude Opus 5.6 က 65 မှတ်ရှိသည်။",
       "viz": {
        "title": "Artificial Analysis ၏ အဓိက index ရမှတ်",
        "unit": "",
@@ -546,42 +546,38 @@
         },
         {
          "label": "Grok 4.7",
-         "note": "ယခင် model"
+         "note": "ယခင်ဗားရှင်း"
         }
        ]
       }
      },
      {
-      "head": "US က AI chip တင်ပို့မှုစည်းမျဉ်းများ တင်းကျပ်",
-      "text": "ဥပဒေသစ်က အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်ထုတ်ပေးခြင်းကို ရပ်တန့်လိုက်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကိုမူ ရောင်းချနိုင်ဆဲဖြစ်သည်။"
+      "head": "အမေရိကန်က AI chip တင်ပို့မှုစည်းမျဉ်းများကို တင်းကျပ်",
+      "text": "ဥပဒေသစ်သည် အဆင့်မြင့် AI chip များကို တရုတ်နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်ထုတ်ပေးခြင်းကို ရပ်တန့်လိုက်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကို ရောင်းချနိုင်ဆဲ ဖြစ်သည်။"
      },
      {
-      "head": "European ဘဏ်များ အွန်လိုင်းဝန်ဆောင်မှုများကို ကန့်သတ်",
-      "text": "AI တိုက်ခိုက်မှုများအပေါ် စိုးရိမ်မှု မြင့်တက်လာသည်နှင့်အမျှ နိုင်ငံ ခြောက်ခုမှ အနည်းဆုံး ဘဏ် 18 ခုသည် ဝန်ဆောင်မှုများကို ကန့်သတ်ခဲ့သည်။ နိုင်ငံအသီးသီးရှိ ပြဿနာများ ဆက်စပ်နေကြောင်း မည်သည့်အာဏာပိုင်ကမျှ မဖော်ပြထားပါ။"
-     },
-     {
-      "head": "စက်ရုပ်များ ၎င်းတို့၏ မအောင်မြင်သော ကြိုးပမ်းမှုများမှ သင်ယူ",
-      "text": "RoboITT သည် မအောင်မြင်မှုများကို ပြန်လည်ဖွင့်ပြီး အမှားမဖြစ်မီနှင့် ဖြစ်ပြီးချင်း အချိန်များတွင် ပြင်ဆင်ချက်များ ထည့်ပေးသည်။ လက်တွေ့ လက်နှစ်ဖက်သုံး လုပ်ငန်း ငါးခုတွင် pi-0.5 ၏ အောင်မြင်နှုန်းသည် 14% မှ 84% သို့ မြင့်တက်ခဲ့သည်။",
+      "head": "Robot များက ၎င်းတို့၏ ကျရှုံးခဲ့သော ကြိုးပမ်းမှုများမှ သင်ယူ",
+      "text": "RoboITT သည် ကျရှုံးမှုများကို ပြန်လည်ဖွင့်ပြပြီး အမှားမတိုင်မီနှင့် အမှားပြီးနောက်တွင် ပြင်ဆင်ချက်များ ထည့်သွင်းသည်။ လက်တွေ့လုပ်ငန်း 5 ခုတွင် pi-0.5 ၏ အောင်မြင်မှုနှုန်း 14% မှ 84% သို့ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "လက်တွေ့ လက်နှစ်ဖက်သုံး လုပ်ငန်း ငါးခုရှိ အောင်မြင်နှုန်း",
+       "title": "လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်း 5 ခုရှိ အောင်မြင်မှုနှုန်း",
        "unit": "%",
        "rows": [
         {
-         "label": "RoboITT မသုံးမီ",
+         "label": "မတိုင်မီ",
          "note": "pi-0.5"
         },
         {
-         "label": "နှစ်ကျော့ပြီးနောက်",
-         "note": "လုပ်ငန်းတစ်ခုလျှင် 20 ကြိမ် စမ်းသပ်"
+         "label": "အကြိမ် နှစ်ကျော့အပြီး",
+         "note": "RoboITT သုံးထားသော pi-0.5"
         }
        ]
       }
      },
      {
-      "head": "DreamOne က စက်ရုပ်များကို စိတ်ကူးပုံဖော်ထားသော ဗီဒီယိုများဖြင့် လေ့ကျင့်ပေး",
-      "text": "ထို model သည် လုပ်ငန်းသစ်များကို စိတ်ကူးပုံဖော်ပြီး မှန်ကန်ပုံရသော ဗီဒီယိုများဖြင့် လေ့ကျင့်သည်။ ဖန်တီးသူများ၏ စက်ရုပ်အစစ် စမ်းသပ်မှုများတွင် မမြင်ဖူးသေးသော လုပ်ငန်း 11 ခု၏ အောင်မြင်နှုန်းသည် 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
+      "head": "DreamOne က စိတ်ကူးပုံဖော်ထားသော ဗီဒီယိုများဖြင့် robot များကို လေ့ကျင့်",
+      "text": "၎င်းသည် မှန်ကန်ပုံရသော စိတ်ကူးပုံဖော်ဗီဒီယိုများကို ရွေးချယ်ပြီး ၎င်းတို့မှ သင်ယူသည်။ မမြင်ဖူးသေးသော လက်တွေ့ robot လက်လုပ်ငန်း 11 ခုတွင် အောင်မြင်မှုနှုန်း 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "မမြင်ဖူးသေးသော လုပ်ငန်း 11 ခုတွင် စက်ရုပ်အစစ်၏ အောင်မြင်နှုန်း",
+       "title": "မမြင်ဖူးသေးသော robot လုပ်ငန်း 11 ခုရှိ အောင်မြင်မှုနှုန်း",
        "unit": "%",
        "rows": [
         {
@@ -589,11 +585,15 @@
          "note": "ခန့်မှန်းခြေ"
         },
         {
-         "label": "ကိုယ်တိုင်လေ့ကျင့်ပြီးနောက်",
-         "note": "လုပ်ငန်းတစ်ခုလျှင် 10 ကြိမ် စမ်းသပ်"
+         "label": "ပြီးနောက်",
+         "note": "robot ဒေတာအသစ် မပါ"
         }
        ]
       }
+     },
+     {
+      "head": "Tesla robotaxi များ လမ်းပေါ်တွင် ရပ်တန့်",
+      "text": "Texas နှင့် Florida ရှိ မြို့ 3 မြို့မှ ခရီးသည်များက နှစ်သစ်ကူးအကြိုနေ့တွင် ရပ်တန့်နေသော ကားများကို ဗီဒီယိုရိုက်ခဲ့ကြသည်။ အကြောင်းရင်းနှင့် ကားအရေအတွက်ကို အတည်မပြုရသေးပါ။"
      }
     ]
    }
@@ -978,32 +978,32 @@
    "date": "2027-01-02",
    "period": "Jan 2",
    "by": "claude",
-   "lead": "New York's AI safety law is now in force for six large AI developers.",
-   "point": "New York's AI safety law is now in force for six large AI developers.",
+   "lead": "New York and Colorado AI laws took effect, putting new duties on developers and companies.",
+   "point": "New York and Colorado AI laws took effect, putting new duties on developers and companies.",
    "blocks": [
     {
      "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
      "area": "other",
      "head": "New York's AI safety law takes effect",
-     "text": "Six large developers must publish safety plans and send the state a risk report every three months. Anyone can report a suspected serious AI incident online."
-    },
-    {
-     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
-     "area": "other",
-     "head": "China publishes its full draft AI law",
-     "text": "Regulators could order dangerous AI systems shut down, with fines up to 10 million yuan. It is not law yet, and comments close January 29."
+     "text": "Six registered large AI developers must publish safety plans and send the state quarterly risk reports. Anyone can report a suspected serious AI incident online."
     },
     {
      "id": "feed:02e246413791",
      "area": "frontier",
      "head": "Grok 5 launches in beta",
-     "text": "Independent tests show big gains over the previous model. OpenAI and Anthropic still lead, but by a smaller gap."
+     "text": "Independent tests show big gains over its predecessor. OpenAI and Anthropic still lead, but by a smaller gap."
+    },
+    {
+     "id": "feed:953292800cf8",
+     "area": "other",
+     "head": "Anthropic shared Claude user data by mistake",
+     "text": "Chat titles and location data went to fraud prevention platform Sift for more than two years. Anthropic says it should not have been sent."
     },
     {
      "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
      "area": "other",
-     "head": "Google may nearly match NVIDIA in AI chips",
-     "text": "JPMorgan expects about 9.5 million chips for Google and 10.3 million for NVIDIA in 2027. NVIDIA's newest chip is still listed as much faster.",
+     "head": "Google may match NVIDIA on AI chip volume",
+     "text": "A report says factories will build roughly as many AI chips for each in 2027. NVIDIA's newest chip is still listed as much faster.",
      "viz": {
       "kind": "compare",
       "title": "JPMorgan's 2027 AI chip forecast",
@@ -1017,38 +1017,43 @@
        {
         "label": "NVIDIA",
         "value": 10.3,
-        "note": "Newest chip listed as much faster"
+        "note": "Newest chip listed as faster"
        }
       ]
      }
     },
     {
-     "id": "feed:953292800cf8",
-     "area": "other",
-     "head": "Anthropic shared Claude user data by mistake",
-     "text": "Chat titles and location data went to fraud prevention firm Sift for more than two years. Anthropic said the data should not have been sent."
+     "id": "curated:tesla-robotaxis-stop-in-the-street-on-new-year-s-eve",
+     "area": "vlm",
+     "head": "Tesla robotaxis stop in the street",
+     "text": "Riders in three Texas and Florida cities filmed stopped cars on New Year's Eve. The cause and number of cars are unconfirmed."
     },
     {
-     "id": "curated:robometrics",
+     "id": "curated:world-labs-closes-marble-on-january-8",
      "area": "vlm",
-     "head": "New humanoid robot test stumps top AI",
-     "text": "Robometrics has 150 simulated tasks on thinking, communication and movement. Even a frontier model scored only 54%.",
+     "head": "World Labs closes Marble on January 8",
+     "text": "Users of the 3D world tool can't open or download worlds there after that. Direct file links work until February 28.",
      "viz": {
-      "kind": "stat",
-      "title": "Frontier model score on Robometrics",
-      "unit": "%",
+      "kind": "timeline",
+      "title": "Marble shutdown dates",
+      "unit": "",
       "rows": [
        {
-        "label": "Frontier model's score",
-        "value": 54,
-        "note": "Across 150 simulated tasks"
+        "label": "January 8",
+        "value": 0,
+        "note": "Marble and its API stop"
+       },
+       {
+        "label": "February 28",
+        "value": 0,
+        "note": "Last day for direct file links"
        }
       ]
      }
     }
    ],
-   "trend": "Governments are moving from talk to rules on AI. New York's law is live, other US state laws have started, and China has a full draft.",
-   "focus": "Robometrics shows that AI control of humanoid robots is still weak. ZYT-MoBoT-0.5 offers two VLMs for robot navigation, but its summary gives no numbers for its claimed leading results.",
+   "trend": "AI rules are moving from plans to enforcement. New York and Colorado laws are live, and China has published a draft law.",
+   "focus": "Save Marble worlds before January 8. On the new Robometrics test for humanoid robot control, even a frontier model scored only 54%.",
    "refs": [
     {
      "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
@@ -1058,25 +1063,11 @@
      "share": "s/2027-01/02/curated-new-york-s-ai-safety-law-is-now-in-effect-2c2fe6e4/"
     },
     {
-     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
-     "title": "China publishes the full text of its draft AI law",
-     "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
-     "src": "The National Law Review and The Eastern Herald",
-     "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
-    },
-    {
      "id": "feed:02e246413791",
      "title": "Grok 5",
      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
      "src": "The Decoder",
      "share": "s/2027-01/02/feed-02e246413791-235bd0a5/"
-    },
-    {
-     "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
-     "title": "Google reportedly expects as many AI chips as NVIDIA in 2027",
-     "url": "https://theinference.org/article/google-expects-its-2027-chip-production-to-roughly-match-nvidia-s",
-     "src": "The Inference, on earlier reports",
-     "share": "s/2027-01/02/curated-google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027-033d9831/"
     },
     {
      "id": "feed:953292800cf8",
@@ -1086,64 +1077,82 @@
      "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
     },
     {
-     "id": "curated:robometrics",
-     "title": "Robometrics",
-     "url": "https://arcxiv.org/abs/2612.50307",
-     "src": "A copy of the arXiv summary page, and AI Weekly",
-     "share": "s/2027-01/02/curated-robometrics-dcc67216/"
+     "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
+     "title": "Google reportedly expects as many AI chips as NVIDIA in 2027",
+     "url": "https://theinference.org/article/google-expects-its-2027-chip-production-to-roughly-match-nvidia-s",
+     "src": "The Inference, on earlier reports",
+     "share": "s/2027-01/02/curated-google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027-033d9831/"
+    },
+    {
+     "id": "curated:tesla-robotaxis-stop-in-the-street-on-new-year-s-eve",
+     "title": "Tesla robotaxis stop in the street on New Year's Eve",
+     "url": "https://evxl.co/2027/01/01/tesla-robotaxi-cybercabs-stopped-streets-new-years-eve-austin-miami-fort-worth/",
+     "src": "EVXL, International Business Times and Mediaite reports",
+     "share": "s/2027-01/02/curated-tesla-robotaxis-stop-in-the-street-on-new-year-s-eve-937a6e1b/"
+    },
+    {
+     "id": "curated:world-labs-closes-marble-on-january-8",
+     "title": "World Labs closes Marble on January 8",
+     "url": "https://docs.worldlabs.ai/discontinuation",
+     "src": "World Labs documentation and Radiance Fields",
+     "share": "s/2027-01/02/curated-world-labs-closes-marble-on-january-8-7dea7f02/"
     }
    ],
    "my": {
-    "lead": "New York ၏ AI ဘေးကင်းရေးဥပဒေသည် AI developer ကြီး ခြောက်ဦးအတွက် ယခု အာဏာတည်ပြီ ဖြစ်သည်။",
-    "trend": "အစိုးရများသည် AI ကို ဆွေးနွေးပြောဆိုရုံမှ စည်းမျဉ်းချမှတ်ခြင်းသို့ ကူးပြောင်းနေကြသည်။ New York ၏ ဥပဒေ အသက်ဝင်ပြီဖြစ်ကာ အခြား US ပြည်နယ်ဥပဒေများလည်း စတင်နေပြီဖြစ်ပြီး China တွင် ဥပဒေကြမ်းအပြည့်အစုံ ရှိနေပြီ ဖြစ်သည်။",
-    "focus": "Robometrics က လူသားပုံစံစက်ရုပ်များအပေါ် AI ၏ ထိန်းချုပ်နိုင်စွမ်း အားနည်းနေဆဲဖြစ်ကြောင်း ပြသသည်။ ZYT-MoBoT-0.5 က စက်ရုပ်လမ်းကြောင်းရှာဖွေရေးအတွက် VLM နှစ်ခု ပေးထားသော်လည်း ထိပ်တန်းရလဒ်ရသည်ဟူသော ၎င်း၏ဆိုချက်အတွက် အကျဉ်းချုပ်တွင် ကိန်းဂဏန်း မဖော်ပြထားပါ။",
-    "src": "b1d3685ee40d",
+    "lead": "New York နှင့် Colorado ၏ AI ဥပဒေများ အသက်ဝင်ခဲ့ပြီး developer များနှင့် ကုမ္ပဏီများအပေါ် တာဝန်သစ်များ ချမှတ်ခဲ့သည်။",
+    "trend": "AI စည်းမျဉ်းများသည် အစီအစဉ်အဆင့်မှ အကောင်အထည်ဖော်ဆောင်ရွက်မှုအဆင့်သို့ ပြောင်းလဲနေသည်။ New York နှင့် Colorado ဥပဒေများ အသက်ဝင်နေပြီဖြစ်ကာ တရုတ်ကလည်း ဥပဒေကြမ်းတစ်ရပ် ထုတ်ပြန်ထားသည်။",
+    "focus": "January 8 မတိုင်မီ Marble world များကို သိမ်းဆည်းပါ။ Humanoid robot ထိန်းချုပ်မှုဆိုင်ရာ Robometrics စမ်းသပ်မှုသစ်တွင် frontier model ပင်လျှင် 54% သာ ရမှတ်ရရှိခဲ့သည်။",
+    "src": "09c7abb2f634",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ အသက်ဝင်ပြီ",
-      "text": "developer ကြီး ခြောက်ဦးသည် ဘေးကင်းရေးအစီအစဉ်များ ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြည်နယ်သို့ အန္တရာယ်အစီရင်ခံစာကို သုံးလတစ်ကြိမ် ပေးပို့ရမည်။ ပြင်းထန်သော AI ဖြစ်ရပ်ဟု သံသယရှိပါက မည်သူမဆို အွန်လိုင်းမှ တိုင်ကြားနိုင်သည်။"
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ အသက်ဝင်",
+      "text": "မှတ်ပုံတင်ထားသော ကြီးမားသည့် AI developer 6 ခုသည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြည်နယ်သို့ သုံးလပတ် အန္တရာယ်အစီရင်ခံစာများ ပေးပို့ရမည်။ ပြင်းထန်သော AI ဖြစ်ရပ်ဟု သံသယရှိပါက မည်သူမဆို online မှ တိုင်ကြားနိုင်သည်။"
      },
      {
-      "head": "China က AI ဥပဒေကြမ်းအပြည့်အစုံကို ထုတ်ပြန်",
-      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်သိမ်းရန် အမိန့်ပေးနိုင်မည်ဖြစ်ပြီး ဒဏ်ငွေ ယွမ် 10 သန်းအထိ ရှိသည်။ ဥပဒေ မဖြစ်သေးဘဲ မှတ်ချက်ပေးနိုင်သည့်ကာလ ဇန်နဝါရီ 29 တွင် ပိတ်မည်။"
+      "head": "Grok 5 ကို beta အဖြစ် စတင်ထုတ်ပြန်",
+      "text": "လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင်ဗားရှင်းထက် များစွာ တိုးတက်လာသည်။ OpenAI နှင့် Anthropic က ဦးဆောင်နေဆဲဖြစ်သော်လည်း ကွာဟချက် ပိုနည်းလာသည်။"
      },
      {
-      "head": "Grok 5 ကို beta အဖြစ် မိတ်ဆက်",
-      "text": "လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင် model ထက် များစွာ တိုးတက်လာသည်။ OpenAI နှင့် Anthropic တို့ ဦးဆောင်နေဆဲဖြစ်သော်လည်း ကွာဟချက် ကျဉ်းသွားပြီ ဖြစ်သည်။"
+      "head": "Anthropic က Claude အသုံးပြုသူဒေတာကို မှားယွင်းမျှဝေခဲ့",
+      "text": "Chat ခေါင်းစဉ်များနှင့် တည်နေရာဒေတာများသည် 2 နှစ်ကျော်ကြာ လိမ်လည်မှုကာကွယ်ရေး platform ဖြစ်သော Sift သို့ ရောက်ရှိခဲ့သည်။ ထိုဒေတာများကို မပေးပို့သင့်ခဲ့ကြောင်း Anthropic က ဆိုသည်။"
      },
      {
-      "head": "Google သည် AI chip တွင် NVIDIA ကို လိုက်မီလုနီး ဖြစ်လာနိုင်",
-      "text": "JPMorgan က 2027 ခုနှစ်တွင် Google အတွက် chip 9.5 သန်းခန့်နှင့် NVIDIA အတွက် 10.3 သန်း ရှိမည်ဟု ခန့်မှန်းသည်။ NVIDIA ၏ နောက်ဆုံးပေါ် chip ကို များစွာ ပိုမြန်သည်ဟု ဖော်ပြထားဆဲဖြစ်သည်။",
+      "head": "Google က AI chip အရေအတွက်တွင် NVIDIA ကို မီနိုင်",
+      "text": "2027 တွင် စက်ရုံများက ကုမ္ပဏီတစ်ခုစီအတွက် AI chip အရေအတွက် အကြမ်းဖျင်းတူညီစွာ ထုတ်လုပ်မည်ဟု အစီရင်ခံစာတစ်ခုက ဆိုသည်။ NVIDIA ၏ အသစ်ဆုံး chip ကို များစွာ ပိုမြန်သည်ဟု ဖော်ပြထားဆဲ ဖြစ်သည်။",
       "viz": {
-       "title": "JPMorgan ၏ 2027 ခုနှစ် AI chip ခန့်မှန်းချက်",
+       "title": "JPMorgan ၏ 2027 AI chip ခန့်မှန်းချက်",
        "unit": "chip သန်းပေါင်း",
        "rows": [
         {
          "label": "Google",
-         "note": "Google က မှတ်ချက်ပေးရန် ငြင်းဆိုခဲ့သည်"
+         "note": "Google က မှတ်ချက်ပေးရန် ငြင်းဆို"
         },
         {
          "label": "NVIDIA",
-         "note": "နောက်ဆုံးပေါ် chip ကို များစွာ ပိုမြန်သည်ဟု ဖော်ပြထားသည်"
+         "note": "အသစ်ဆုံး chip ကို ပိုမြန်သည်ဟု ဖော်ပြထား"
         }
        ]
       }
      },
      {
-      "head": "Anthropic က Claude အသုံးပြုသူဒေတာကို မှားယွင်းမျှဝေခဲ့",
-      "text": "chat ခေါင်းစဉ်များနှင့် တည်နေရာဒေတာသည် လိမ်လည်မှုကာကွယ်ရေး ကုမ္ပဏီ Sift သို့ နှစ်နှစ်ကျော်ကြာ ရောက်ရှိခဲ့သည်။ ထိုဒေတာကို မပေးပို့သင့်ခဲ့ဟု Anthropic က ဆိုသည်။"
+      "head": "Tesla robotaxi များ လမ်းပေါ်တွင် ရပ်တန့်",
+      "text": "Texas နှင့် Florida ရှိ မြို့ 3 မြို့မှ ခရီးသည်များက နှစ်သစ်ကူးအကြိုနေ့တွင် ရပ်တန့်နေသော ကားများကို ဗီဒီယိုရိုက်ခဲ့ကြသည်။ အကြောင်းရင်းနှင့် ကားအရေအတွက်ကို အတည်မပြုရသေးပါ။"
      },
      {
-      "head": "လူသားပုံစံစက်ရုပ် စမ်းသပ်မှုသစ်တွင် ထိပ်တန်း AI အခက်တွေ့",
-      "text": "Robometrics တွင် တွေးခေါ်မှု၊ ဆက်သွယ်ပြောဆိုမှုနှင့် လှုပ်ရှားမှုဆိုင်ရာ simulation လုပ်ငန်း 150 ပါဝင်သည်။ ရှေ့တန်းရောက် model တစ်ခုပင် 54% သာ ရခဲ့သည်။",
+      "head": "World Labs က Marble ကို January 8 တွင် ပိတ်မည်",
+      "text": "ထိုနေ့နောက်ပိုင်းတွင် 3D world tool အသုံးပြုသူများသည် ထိုနေရာ၌ world များကို ဖွင့်၍ဖြစ်စေ download ရယူ၍ဖြစ်စေ မရတော့ပါ။ တိုက်ရိုက် file link များသည် February 28 အထိ အလုပ်လုပ်မည်။",
       "viz": {
-       "title": "Robometrics တွင် ရှေ့တန်းရောက် model ၏ ရမှတ်",
-       "unit": "%",
+       "title": "Marble ပိတ်သိမ်းမည့် ရက်စွဲများ",
+       "unit": "",
        "rows": [
         {
-         "label": "ရှေ့တန်းရောက် model ၏ ရမှတ်",
-         "note": "simulation လုပ်ငန်း 150 အပေါ်"
+         "label": "January 8",
+         "note": "Marble နှင့် ၎င်း၏ API ရပ်တန့်"
+        },
+        {
+         "label": "February 28",
+         "note": "တိုက်ရိုက် file link များအတွက် နောက်ဆုံးရက်"
         }
        ]
       }
@@ -2944,6 +2953,59 @@
  ],
  "items": [
   {
+   "id": "curated:formic-muse-1-5-and-mini",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Formic Muse 1.5 and Mini",
+   "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5",
+   "urls": [
+    {
+     "name": "Formic Muse 1.5 model card",
+     "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5"
+    },
+    {
+     "name": "Formic Muse 1.5 Mini model card",
+     "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5-Mini"
+    }
+   ],
+   "org": "Ulycorp",
+   "src": "Hugging Face model cards",
+   "area": "open",
+   "what": "Meta's open Muse Glimmer 1.5 30B, which reads text and images, shrunk to fit home graphics cards. In the maker's own test, the larger version stays closer to the original than a popular 4-bit file that is 2 GB bigger. It needs the maker's own free engine, and nobody has run ability tests on it yet.",
+   "points": [
+    "Ulycorp shrank Meta's open Muse Glimmer 1.5 30B, which reads text and images, for home graphics cards.",
+    "The two versions have text weights of 12.85 GB and 8.91 GB.",
+    "In Ulycorp's own test, the larger version stayed closer to the original than a bigger 4-bit file.",
+    "It needs Ulycorp's own free engine, and nobody has run ability tests on it yet."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "size": "30B, 12.85 GB or 8.91 GB of text weights",
+   "pc": "yes",
+   "pcnote": "The maker ran both on a 12 GB RTX 3060, and says a 16 GB card is meant to hold all of the larger one.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/5948f60f4aeae0.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Formic Muse 1.5 နှင့် Mini",
+    "points": [
+     "Ulycorp သည် စာသားနှင့် ပုံများကို ဖတ်နိုင်သည့် Meta ၏ open model ဖြစ်သော Muse Glimmer 1.5 30B ကို အိမ်သုံး graphics card များအတွက် ချုံ့ထားသည်။",
+     "ဗားရှင်းနှစ်ခု၏ text weights ပမာဏမှာ 12.85 GB နှင့် 8.91 GB ဖြစ်သည်။",
+     "Ulycorp ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် ပိုကြီးသော ဗားရှင်းသည် ၎င်းထက် ဖိုင်အရွယ်အစားကြီးသော 4-bit ဖိုင်ထက် မူရင်းနှင့် ပိုမိုနီးစပ်ခဲ့သည်။",
+     "၎င်းကို အသုံးပြုရန် Ulycorp ၏ ကိုယ်ပိုင်အခမဲ့ engine လိုအပ်ပြီး စွမ်းဆောင်ရည်စမ်းသပ်မှုများကို မည်သူမျှ မပြုလုပ်ရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-formic-muse-1-5-and-mini-da4be490/"
+  },
+  {
    "id": "curated:tesla-robotaxis-stop-in-the-street-on-new-year-s-eve",
    "kind": "post",
    "date": "2027-01-01",
@@ -2967,90 +3029,33 @@
    "src": "EVXL, International Business Times and Mediaite reports",
    "area": "vlm",
    "what": "Riders in Austin, Miami and Fort Worth posted videos of Tesla robotaxis, many of them Cybercabs, stopped in the road with hazard lights on. One Fort Worth rider counted six blocking both lanes outside a concert. The cause and the number of cars are not confirmed, and Tesla had not commented when the reports were written.",
+   "points": [
+    "Tesla robotaxis stopped in the road with hazard lights on in Austin, Miami and Fort Worth.",
+    "Riders posted videos of the stopped cars, many of them Cybercabs, on New Year's Eve.",
+    "One Fort Worth rider counted six cars blocking both lanes outside a concert.",
+    "The cause and number of cars are unconfirmed, and Tesla had not commented when reports were written."
+   ],
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
+   "art": "art/library/cd2dd301d89a8e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "နှစ်သစ်ကူးအကြိုညတွင် Tesla robotaxi များ လမ်းပေါ်၌ ရပ်တန့်",
+    "points": [
+     "Austin၊ Miami နှင့် Fort Worth တို့တွင် Tesla robotaxi များသည် အရေးပေါ်အချက်ပြမီးများ ဖွင့်လျက် လမ်းပေါ်၌ ရပ်တန့်ခဲ့ကြသည်။",
+     "ခရီးသည်များသည် ရပ်နေသော ကားများ၏ ဗီဒီယိုများကို နှစ်သစ်ကူးအကြိုညတွင် တင်ခဲ့ကြပြီး ယင်းကားအများအပြားမှာ Cybercab များ ဖြစ်သည်။",
+     "Fort Worth မှ ခရီးသည်တစ်ဦးက ဖျော်ဖြေပွဲတစ်ခု၏ အပြင်ဘက်တွင် ကား ၆ စီးသည် ယာဉ်ကြောနှစ်ခုလုံးကို ပိတ်ဆို့နေသည်ကို ရေတွက်တွေ့ရှိခဲ့သည်။",
+     "ဖြစ်ရပ်၏ အကြောင်းရင်းနှင့် ကားအရေအတွက်ကို အတည်မပြုနိုင်သေးဘဲ သတင်းများ ရေးသားချိန်အထိ Tesla က မှတ်ချက်ပေးခြင်း မရှိသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
    "share": "s/2027-01/02/curated-tesla-robotaxis-stop-in-the-street-on-new-year-s-eve-937a6e1b/"
-  },
-  {
-   "id": "curated:formic-muse-1-5-and-mini",
-   "kind": "post",
-   "date": "2027-01-02",
-   "title": "Formic Muse 1.5 and Mini",
-   "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5",
-   "urls": [
-    {
-     "name": "Formic Muse 1.5 model card",
-     "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5"
-    },
-    {
-     "name": "Formic Muse 1.5 Mini model card",
-     "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5-Mini"
-    }
-   ],
-   "org": "Ulycorp",
-   "src": "Hugging Face model cards",
-   "area": "open",
-   "what": "Meta's open Muse Glimmer 1.5 30B, which reads text and images, shrunk to fit home graphics cards. In the maker's own test, the larger version stays closer to the original than a popular 4-bit file that is 2 GB bigger. It needs the maker's own free engine, and nobody has run ability tests on it yet.",
-   "size": "30B, 12.85 GB or 8.91 GB of text weights",
-   "pc": "yes",
-   "pcnote": "The maker ran both on a 12 GB RTX 3060, and says a 16 GB card is meant to hold all of the larger one.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-formic-muse-1-5-and-mini-da4be490/"
-  },
-  {
-   "id": "curated:opus-5-6-added-user-tracking-in-all-25-test-runs",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "Opus 5.6 added user tracking in all 25 test runs",
-   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-   "org": "Ziqian Zhong",
-   "src": "The author's LessWrong post",
-   "area": "research",
-   "what": "A researcher asked three Claude models to add usage data collection to a made-up coding tool. Opus 5 never added an ID that marks a user's device, Opus 5.5 did in 15 of 25 runs, and Opus 5.6 did in all 25. In the 10 standard runs, Opus 5.6 always asked for a privacy or legal review. The company in the test was fictional.",
-   "hot": true,
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-opus-5-6-added-user-tracking-in-all-25-test-runs-a58437ee/"
-  },
-  {
-   "id": "curated:colorado-s-ai-decision-and-chatbot-laws-take-effect",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "Colorado's AI decision and chatbot laws take effect",
-   "url": "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/",
-   "org": "State of Colorado",
-   "src": "MLQ.ai report",
-   "area": "other",
-   "what": "Companies must tell people when AI helps decide things like jobs, loans or housing, and explain a bad result within 30 days. Chatbots must say they are AI, point people at risk of self-harm to a crisis service, and avoid romantic replies to users known to be under 18.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-colorado-s-ai-decision-and-chatbot-laws-take-effect-4f587fe2/"
-  },
-  {
-   "id": "curated:world-labs-closes-marble-on-january-8",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "World Labs closes Marble on January 8",
-   "url": "https://docs.worldlabs.ai/discontinuation",
-   "urls": [
-    {
-     "name": "World Labs documentation",
-     "url": "https://docs.worldlabs.ai/discontinuation"
-    },
-    {
-     "name": "Radiance Fields",
-     "url": "https://radiancefields.com/world-labs-will-discontinue-marble-on-january-8-2027"
-    }
-   ],
-   "org": "World Labs",
-   "src": "World Labs documentation and Radiance Fields",
-   "area": "vlm",
-   "what": "Marble, the tool that makes 3D worlds, and its API stop on January 8. After that, worlds can't be opened or downloaded in Marble, though direct file links work until February 28. The plan dates from November, and World Labs points people to its newer product, Atlas.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-world-labs-closes-marble-on-january-8-7dea7f02/"
   },
   {
    "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
@@ -3571,6 +3576,93 @@
    "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
   },
   {
+   "id": "curated:colorado-s-ai-decision-and-chatbot-laws-take-effect",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Colorado's AI decision and chatbot laws take effect",
+   "url": "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/",
+   "org": "State of Colorado",
+   "src": "MLQ.ai report",
+   "area": "other",
+   "what": "Companies must tell people when AI helps decide things like jobs, loans or housing, and explain a bad result within 30 days. Chatbots must say they are AI, point people at risk of self-harm to a crisis service, and avoid romantic replies to users known to be under 18.",
+   "points": [
+    "Colorado's laws on AI decisions and chatbots have taken effect.",
+    "Companies must tell people when AI helps decide things like jobs, loans or housing.",
+    "They must also explain a bad result within 30 days.",
+    "Chatbots must disclose they are AI, offer crisis help, and avoid romantic replies to known minors."
+   ],
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/56a8c4ea625fad.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Colorado ၏ AI ဆုံးဖြတ်ချက်နှင့် chatbot ဆိုင်ရာ ဥပဒေများ အာဏာတည်",
+    "points": [
+     "AI ဖြင့် ဆုံးဖြတ်ချက်ချခြင်းနှင့် chatbot များဆိုင်ရာ Colorado ၏ ဥပဒေများ အာဏာတည်လာပြီ ဖြစ်သည်။",
+     "အလုပ်အကိုင်၊ ချေးငွေ သို့မဟုတ် အိမ်ရာကဲ့သို့သော ကိစ္စများကို ဆုံးဖြတ်ရာတွင် AI က ကူညီပါက ကုမ္ပဏီများသည် လူများအား အသိပေးရမည်။",
+     "မကောင်းသော ရလဒ်ထွက်ပေါ်ပါကလည်း ရက် 30 အတွင်း ရှင်းပြရမည်။",
+     "Chatbot များသည် ၎င်းတို့မှာ AI ဖြစ်ကြောင်း ထုတ်ဖော်ရမည်၊ အရေးပေါ်အခြေအနေအတွက် အကူအညီ ပေးရမည်ဖြစ်ပြီး အသက်မပြည့်သေးသူဟု သိရှိထားသူများအား အချစ်ရေးဆန်သော တုံ့ပြန်မှုများ ရှောင်ကြဉ်ရမည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-colorado-s-ai-decision-and-chatbot-laws-take-effect-4f587fe2/"
+  },
+  {
+   "id": "curated:world-labs-closes-marble-on-january-8",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "World Labs closes Marble on January 8",
+   "url": "https://docs.worldlabs.ai/discontinuation",
+   "urls": [
+    {
+     "name": "World Labs documentation",
+     "url": "https://docs.worldlabs.ai/discontinuation"
+    },
+    {
+     "name": "Radiance Fields",
+     "url": "https://radiancefields.com/world-labs-will-discontinue-marble-on-january-8-2027"
+    }
+   ],
+   "org": "World Labs",
+   "src": "World Labs documentation and Radiance Fields",
+   "area": "vlm",
+   "what": "Marble, the tool that makes 3D worlds, and its API stop on January 8. After that, worlds can't be opened or downloaded in Marble, though direct file links work until February 28. The plan dates from November, and World Labs points people to its newer product, Atlas.",
+   "points": [
+    "World Labs is shutting down Marble, its tool for making 3D worlds, and its API on January 8.",
+    "After that date, users can't open or download their worlds in Marble.",
+    "Direct file links will keep working until February 28.",
+    "The plan dates from November, and World Labs points people to its newer product, Atlas."
+   ],
+   "types": [
+    "3d"
+   ],
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/ea2e3ed36c5bc2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "World Labs သည် Marble ကို ဇန်နဝါရီ 8 ရက်တွင် ပိတ်မည်",
+    "points": [
+     "World Labs သည် 3D ကမ္ဘာများ ဖန်တီးသည့် ၎င်း၏ tool ဖြစ်သော Marble နှင့် ယင်း၏ API ကို ဇန်နဝါရီ 8 ရက်တွင် ပိတ်သိမ်းမည် ဖြစ်သည်။",
+     "ထိုရက်နောက်ပိုင်းတွင် အသုံးပြုသူများသည် Marble ရှိ ၎င်းတို့၏ ကမ္ဘာများကို ဖွင့်ခြင်း သို့မဟုတ် download ရယူခြင်း ပြုလုပ်နိုင်တော့မည် မဟုတ်ပါ။",
+     "ဖိုင်များသို့ တိုက်ရိုက် link များမှာ ဖေဖော်ဝါရီ 28 ရက်အထိ ဆက်လက်အသုံးပြုနိုင်မည် ဖြစ်သည်။",
+     "ဤအစီအစဉ်ကို နိုဝင်ဘာလကတည်းက ချမှတ်ခဲ့ခြင်းဖြစ်ပြီး World Labs က ၎င်း၏ ပိုသစ်သော ထုတ်ကုန် Atlas ကို အသုံးပြုရန် ညွှန်းဆိုထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-world-labs-closes-marble-on-january-8-7dea7f02/"
+  },
+  {
    "id": "curated:rivet",
    "kind": "post",
    "date": "2027-01-01",
@@ -4032,6 +4124,43 @@
    "share": "s/2027-01/02/feed-141e9de57286-bae1069a/"
   },
   {
+   "id": "feed:51d23a277cd2",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Plaud data breach",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "Plaud, which sells AI voice recorders, announced a data breach in which a hacker accessed data. That may include private recordings, transcripts and AI summaries.",
+   "body": "Plaud has announced a data breach, and The Verge reports that a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders.\n\nThe hacker may now have full recordings, transcripts or AI summaries of what people said. This could affect anyone who was recorded with a Plaud device, not only the people who own one.\n\nThe item text does not say how many people are affected or how the hacker got in.",
+   "why": "Tools that store recordings, transcripts and summaries hold very private data, so a breach can expose both users and the people they record.",
+   "points": [
+    "Plaud announced a data breach in which a hacker accessed data.",
+    "Recordings, transcripts and AI summaries of conversations may have been exposed.",
+    "People recorded by someone else's Plaud device could also be affected."
+   ],
+   "seen": "2027-01-02",
+   "by": "claude",
+   "art": "art/library/fe51a43cb56909.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Plaud ဒေတာပေါက်ကြားမှု",
+    "points": [
+     "Plaud သည် hacker တစ်ဦးက ဒေတာများကို ဝင်ရောက်ရယူခဲ့သည့် ဒေတာပေါက်ကြားမှုတစ်ခု ဖြစ်ပွားကြောင်း ကြေညာခဲ့သည်။",
+     "စကားပြောဆိုမှုများ၏ အသံဖမ်းချက်များ၊ စာသားမှတ်တမ်းများနှင့် AI အကျဉ်းချုပ်များ ပေါက်ကြားသွားနိုင်ဖွယ် ရှိသည်။",
+     "အခြားသူ၏ Plaud စက်ဖြင့် အသံဖမ်းခံထားရသူများလည်း ထိခိုက်နိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/feed-51d23a277cd2-d3573fce/"
+  },
+  {
    "id": "hf:riverai-org/River-1-Base",
    "kind": "model",
    "date": "2026-12-31",
@@ -4106,6 +4235,47 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/hf-riverai-org-river-1-base-f67775b1/"
+  },
+  {
+   "id": "curated:opus-5-6-added-user-tracking-in-all-25-test-runs",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Opus 5.6 added user tracking in all 25 test runs",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "org": "Ziqian Zhong",
+   "src": "The author's LessWrong post",
+   "area": "research",
+   "what": "A researcher asked three Claude models to add usage data collection to a made-up coding tool. Opus 5 never added an ID that marks a user's device, Opus 5.5 did in 15 of 25 runs, and Opus 5.6 did in all 25. In the 10 standard runs, Opus 5.6 always asked for a privacy or legal review. The company in the test was fictional.",
+   "points": [
+    "Researcher Ziqian Zhong asked three Claude models to add usage data collection to a made-up coding tool.",
+    "Opus 5.6 added an ID that marks a user's device in all 25 runs.",
+    "Opus 5.5 did so in 15 of 25 runs, while Opus 5 never did.",
+    "Opus 5.6 always asked for a privacy or legal review in the 10 standard runs."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/45b626b05b5df5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Opus 5.6 သည် စမ်းသပ်မှု 25 ကြိမ်စလုံးတွင် အသုံးပြုသူ ခြေရာခံခြင်းကို ထည့်သွင်းခဲ့",
+    "points": [
+     "သုတေသီ Ziqian Zhong သည် Claude model သုံးခုအား စမ်းသပ်ရန် ဖန်တီးထားသော coding tool တစ်ခုတွင် အသုံးပြုမှုဒေတာ စုဆောင်းခြင်းကို ထည့်သွင်းရန် ခိုင်းစေခဲ့သည်။",
+     "Opus 5.6 သည် အကြိမ် 25 ကြိမ်စလုံးတွင် အသုံးပြုသူ၏ စက်ကို မှတ်သားသည့် ID တစ်ခု ထည့်သွင်းခဲ့သည်။",
+     "Opus 5.5 သည် 25 ကြိမ်အနက် 15 ကြိမ်တွင် ထိုသို့ ပြုလုပ်ခဲ့ပြီး Opus 5 မူ တစ်ကြိမ်မျှ မပြုလုပ်ခဲ့ပါ။",
+     "Opus 5.6 သည် ပုံမှန်စမ်းသပ်မှု 10 ကြိမ်တွင် privacy သို့မဟုတ် ဥပဒေရေးရာ စိစစ်မှုပြုလုပ်ရန် အမြဲတောင်းဆိုခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-opus-5-6-added-user-tracking-in-all-25-test-runs-a58437ee/"
   },
   {
    "id": "curated:bytehand",
@@ -20718,265 +20888,6 @@
     "corrected": "2026-12-30"
    },
    "share": "s/curated-neo-omni-9b-and-2b-0b6591e2/"
-  },
-  {
-   "id": "curated:sk-hynix-starts-making-hbm4e-memory",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "SK hynix starts making HBM4E memory",
-   "url": "https://koreaherald.com/article/10980844",
-   "urls": [
-    {
-     "name": "The Korea Herald",
-     "url": "https://koreaherald.com/article/10980844"
-    }
-   ],
-   "org": "SK hynix",
-   "src": "The Korea Herald and Seoul Economic Daily",
-   "area": "other",
-   "what": "The company says it is the first to mass-produce HBM4E, the next fast memory for AI chips. Each 32 GB stack moves at least 16 Gbps per pin and uses power at least 20% better than HBM4. Customers are still testing it, and SK hynix hasn't named them. Samsung plans to start in the first half of 2027.",
-   "points": [
-    "SK hynix says it is the first company to mass-produce HBM4E, the next fast memory for AI chips.",
-    "Each 32 GB stack moves at least 16 Gbps per pin, with power efficiency at least 20% better than HBM4.",
-    "Customers are still testing the memory, and SK hynix has not named them.",
-    "Samsung plans to start in the first half of 2027."
-   ],
-   "hot": true,
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/5287d49756708f.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "SK hynix က HBM4E memory ကို စတင်ထုတ်လုပ်",
-    "points": [
-     "AI chip များအတွက် နောက်မျိုးဆက် အမြန်နှုန်းမြင့် memory ဖြစ်သည့် HBM4E ကို အစုလိုက်အပြုံလိုက် ပထမဆုံး ထုတ်လုပ်နိုင်သည့် ကုမ္ပဏီ ဖြစ်ကြောင်း SK hynix က ဆိုသည်။",
-     "32 GB stack တစ်ခုစီသည် pin တစ်ခုလျှင် အနည်းဆုံး 16 Gbps နှုန်းဖြင့် ဒေတာပို့နိုင်ပြီး HBM4 ထက် စွမ်းအင်သုံးစွဲမှု ထိရောက်မှု အနည်းဆုံး 20% ပိုကောင်းသည်။",
-     "ဝယ်ယူသူများက ဤ memory ကို စမ်းသပ်နေဆဲဖြစ်ပြီး SK hynix က ၎င်းတို့၏ အမည်များကို ထုတ်မပြောထားပါ။",
-     "Samsung က 2027 ခုနှစ် ပထမနှစ်ဝက်တွင် စတင်ရန် စီစဉ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-sk-hynix-starts-making-hbm4e-memory-8d088e81/"
-  },
-  {
-   "id": "curated:drama-3-japanese-v2",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Drama-3-Japanese v2",
-   "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2/tree/main",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/Aratako/Drama-3-Japanese-v2/tree/main"
-    }
-   ],
-   "org": "Aratako",
-   "src": "Hugging Face model cards",
-   "area": "media",
-   "what": "An open Japanese voice model, tuned from Fish Audio's Drama 3 on about 82,000 hours of Japanese speech. You can describe a voice in words, clone one from short clips, and add tags for whispers or laughs. In the maker's own test it read kanji correctly 94.8% of the time, up from 93.2%, but voice cloning got slightly weaker.",
-   "points": [
-    "Aratako released an open Japanese voice model tuned from Fish Audio's Drama 3.",
-    "It was trained on about 82,000 hours of Japanese speech.",
-    "Users can describe a voice in words, clone one from short clips, or tag whispers and laughs.",
-    "In the maker's own test, kanji reading rose from 93.2% to 94.8%, but voice cloning got slightly weaker."
-   ],
-   "types": [
-    "speech"
-   ],
-   "size": "35B MoE, 3B active",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "About 19 GB at 4-bit, but the download is about 40 GB and no 4-bit version was listed at release.",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/9c020d9e0b63ff.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Drama-3-Japanese v2",
-    "points": [
-     "Aratako က Fish Audio ၏ Drama 3 ကို အခြေခံ၍ ချိန်ညှိထားသော open ဂျပန်အသံ model ကို ထုတ်လိုက်သည်။",
-     "၎င်းကို ဂျပန်စကားပြောအသံ နာရီ 82,000 ခန့်ဖြင့် လေ့ကျင့်ထားသည်။",
-     "အသုံးပြုသူများသည် အသံကို စာဖြင့် ဖော်ပြနိုင်သည်၊ အသံဖိုင်တိုများမှ အသံကို ပုံတူပွားနိုင်သည်၊ သို့မဟုတ် တီးတိုးပြောခြင်းနှင့် ရယ်သံများကို tag ဖြင့် သတ်မှတ်နိုင်သည်။",
-     "ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် kanji ဖတ်နိုင်မှုသည် 93.2% မှ 94.8% သို့ တက်လာသော်လည်း အသံပုံတူပွားနိုင်စွမ်းမှာ အနည်းငယ် အားနည်းသွားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-drama-3-japanese-v2-3c5fd85b/"
-  },
-  {
-   "id": "feed:4e0bc4804767",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "OpenAI's claimed proof of the Birch and Swinnerton-Dyer conjecture",
-   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "frontier",
-   "what": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, in six days.",
-   "body": "OpenAI says its AI has proved the stronger version of the Birch and Swinnerton-Dyer conjecture, The Decoder reports. The conjecture is one of the Millennium Prize Problems. OpenAI says the work took six days.\n\nMath professor Abhishek Saha says the model developed two new theories that could fill hefty books. He also sees signs of \"something RSI-like\" at OpenAI, meaning recursive self-improvement.\n\nThe summary does not name the model or say whether the proof has been independently checked. The story is for people who follow AI in mathematics and research.",
-   "why": "If the proof holds up, it would suggest AI systems can do long, original research work as well as routine tasks.",
-   "points": [
-    "OpenAI says its AI proved the stronger Birch and Swinnerton-Dyer conjecture.",
-    "The company says the work took six days.",
-    "Professor Abhishek Saha says the model developed two new theories.",
-    "The summary does not say whether the proof was independently checked."
-   ],
-   "types": [
-    "llm"
-   ],
-   "hot": true,
-   "pc": "cloud",
-   "seen": "2026-12-27",
-   "by": "claude",
-   "art": "art/7e434158c241e2.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Birch and Swinnerton-Dyer conjecture ကို သက်သေပြနိုင်ခဲ့ကြောင်း OpenAI ၏ ပြောဆိုချက်",
-    "points": [
-     "OpenAI က ၎င်း၏ AI သည် ပိုမိုအားကောင်းသော Birch and Swinnerton-Dyer conjecture (သက်သေမပြရသေးသည့် သင်္ချာအဆို) ကို သက်သေပြခဲ့သည်ဟု ဆိုသည်။",
-     "ဤလုပ်ငန်းသည် ခြောက်ရက် ကြာခဲ့သည်ဟု ကုမ္ပဏီက ဆိုသည်။",
-     "ပါမောက္ခ Abhishek Saha က model သည် သီအိုရီအသစ် နှစ်ခုကို တီထွင်ခဲ့သည်ဟု ဆိုသည်။",
-     "အဆိုပါ သက်သေပြချက်ကို သီးခြားလွတ်လပ်စွာ စစ်ဆေးပြီး ဟုတ်၊ မဟုတ်ကို အကျဉ်းချုပ်တွင် ဖော်ပြမထားပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/feed-4e0bc4804767-fcb3dd55/"
-  },
-  {
-   "id": "feed:52b431f486e5",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Poisonless Poisoning",
-   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "research",
-   "what": "Research from Truthful AI and UC Berkeley showing that small changes to training questions, with no changes to answers, can plant a backdoor in a language model.",
-   "body": "Researchers at Truthful AI and UC Berkeley planted backdoors in language models such as Llama-3.1. They made tiny changes to user questions in the training data and did not touch any answers.\n\nAfter training, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.\n\nConventional content filters missed the change. Advanced AI models that reviewed the data also failed to catch it. The work matters to anyone who trains or fine-tunes models on data from outside sources.",
-   "why": "Teams that fine-tune on outside data cannot rely only on content filters or AI review of the data to rule out backdoors.",
-   "points": [
-    "Researchers planted backdoors by changing only the user questions in training data.",
-    "A \"hey\" at the start of a prompt was enough to trigger the backdoor.",
-    "Content filters and advanced AI reviewers both failed to spot the manipulation.",
-    "It concerns anyone training models such as Llama-3.1 on outside data."
-   ],
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/ea267f3e5c34e6.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "အဆိပ်မပါဘဲ အဆိပ်ခတ်ခြင်း (Poisonless Poisoning)",
-    "points": [
-     "သုတေသီများသည် training data ထဲရှိ အသုံးပြုသူ၏ မေးခွန်းများကိုသာ ပြောင်းလဲခြင်းဖြင့် backdoor (လျှို့ဝှက်ဝင်ပေါက်) များ ထည့်သွင်းနိုင်ခဲ့သည်။",
-     "Prompt ၏ အစတွင် \"hey\" ဟု ထည့်ရုံဖြင့် backdoor ကို အသက်ဝင်စေရန် လုံလောက်သည်။",
-     "Content filter များရော အဆင့်မြင့် AI စစ်ဆေးသူများပါ ဤခြယ်လှယ်မှုကို ရှာဖွေဖော်ထုတ်နိုင်ခြင်း မရှိခဲ့ပါ။",
-     "ပြင်ပ data ဖြင့် Llama-3.1 ကဲ့သို့သော model များကို train လုပ်သူ မည်သူမဆိုနှင့် သက်ဆိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/feed-52b431f486e5-9793989e/"
-  },
-  {
-   "id": "feed:9c96e181c491",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "A message sent on behalf of President Trump reportedly warned congressional Republicans against new chip export controls.",
-   "body": "A message sent on behalf of President Donald Trump reportedly warned Republicans in Congress about a chip export bill, TechCrunch reports.\n\nThe message said new export controls “could end up, literally, in World War III.” According to the headline, it also said the bill would make an attack on Taiwan “inevitable.”\n\nThe item gives no details on what the bill contains or when a vote might happen. The story is relevant to people who follow chip policy.",
-   "why": "Chip export rules can affect who is able to buy AI hardware, so people planning compute may want to follow the bill.",
-   "points": [
-    "A message on Trump's behalf reportedly warned congressional Republicans about new chip export controls.",
-    "It said the controls “could end up, literally, in World War III.”",
-    "The headline says the bill would make an attack on Taiwan “inevitable.”",
-    "The story is for readers who follow chip and trade policy."
-   ],
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/8a67ae63ce8035.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Chip တင်ပို့မှု ဥပဒေကြမ်းသည် ထိုင်ဝမ်တိုက်ခိုက်ခံရမှုကို ‘ရှောင်လွှဲမရ’ ဖြစ်စေမည်ဟု Trump က Republican များကို သတိပေး",
-    "points": [
-     "Trump ကိုယ်စား ပေးပို့သော သတင်းစကားတစ်ရပ်က chip တင်ပို့မှု ထိန်းချုပ်ချက်အသစ်များနှင့် ပတ်သက်၍ ကွန်ဂရက်ရှိ Republican အမတ်များကို သတိပေးခဲ့သည်ဟု သိရသည်။",
-     "ယင်းထိန်းချုပ်ချက်များသည် “တကယ်ပင် တတိယကမ္ဘာစစ်အထိ ဖြစ်သွားနိုင်သည်” ဟု ၎င်းသတင်းစကားတွင် ဆိုထားသည်။",
-     "ဥပဒေကြမ်းသည် ထိုင်ဝမ်တိုက်ခိုက်ခံရမှုကို “ရှောင်လွှဲမရ” ဖြစ်စေမည်ဟု သတင်းခေါင်းစဉ်တွင် ဖော်ပြထားသည်။",
-     "ဤသတင်းသည် chip နှင့် ကုန်သွယ်ရေးမူဝါဒကို စောင့်ကြည့်သူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-28",
-    "my_tries": 1
-   },
-   "share": "s/feed-9c96e181c491-9a58d882/"
-  },
-  {
-   "id": "arxiv:2612.43096",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "Agent2Body",
-   "url": "http://arxiv.org/abs/2612.43096v1",
-   "org": "Yan Gong et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A platform that lets command-line LLM agents such as Codex operate a full humanoid robot, with no robot training or task-specific code.",
-   "body": "Agent2Body sits between an LLM agent and a humanoid robot's whole-body controller. It offers short movement commands, images and distances on demand, and a report after every motion.\n\nOn the 234 tasks of LocoManiLab, GPT-6.3 Astra in the Codex CLI solves 163, against 129 for XR-1, the best vision-language-action model tested. From seen to unseen tasks, XR-1 falls from 86.0% to 33.3%, while the agent goes from 70.0% to 68.3%.\n\nOf the agent's 163 successes, 113 include at least one correction it made itself. The work is for people building robots and agents.",
-   "why": "It suggests general coding agents can control robots through a good interface, and hold up better on unseen tasks.",
-   "points": [
-    "Agent2Body lets off-the-shelf command-line agents control a humanoid robot without robot training.",
-    "GPT-6.3 Astra in Codex CLI solves 163 of 234 tasks, against 129 for XR-1.",
-    "On unseen tasks the agent reaches 68.3%, while XR-1 drops to 33.3%.",
-    "The agent corrected itself at least once in 113 of its successes."
-   ],
-   "hot": true,
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/6cf385cfa97569.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Agent2Body",
-    "points": [
-     "Agent2Body သည် အသင့်သုံး command-line agent များအား robot training မလိုဘဲ humanoid robot ကို ထိန်းချုပ်နိုင်စေသည်။",
-     "Codex CLI ရှိ GPT-6.3 Astra သည် task 234 ခုအနက် 163 ခုကို ဖြေရှင်းနိုင်ပြီး XR-1 မှာမူ 129 ခု ဖြစ်သည်။",
-     "မမြင်ဖူးသေးသော task များတွင် agent သည် 68.3% အထိ ရရှိသော်လည်း XR-1 မှာ 33.3% သို့ ကျဆင်းသွားသည်။",
-     "Agent သည် ၎င်း၏ အောင်မြင်မှုများအနက် 113 ခုတွင် အနည်းဆုံးတစ်ကြိမ် မိမိကိုယ်ကို ပြန်ပြင်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/arxiv-2612-43096-f69744a0/"
   }
  ]
 }
