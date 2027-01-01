@@ -2944,6 +2944,115 @@
  ],
  "items": [
   {
+   "id": "curated:tesla-robotaxis-stop-in-the-street-on-new-year-s-eve",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Tesla robotaxis stop in the street on New Year's Eve",
+   "url": "https://evxl.co/2027/01/01/tesla-robotaxi-cybercabs-stopped-streets-new-years-eve-austin-miami-fort-worth/",
+   "urls": [
+    {
+     "name": "EVXL",
+     "url": "https://evxl.co/2027/01/01/tesla-robotaxi-cybercabs-stopped-streets-new-years-eve-austin-miami-fort-worth/"
+    },
+    {
+     "name": "International Business Times on Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/teslas-robotaxis-were-supposed-future-204140131.html"
+    },
+    {
+     "name": "Mediaite",
+     "url": "https://www.mediaite.com/media/tech/technical-issues-leave-inoperable-tesla-cybercabs-blocking-roads-across-the-country-on-nye/"
+    }
+   ],
+   "org": "Tesla",
+   "src": "EVXL, International Business Times and Mediaite reports",
+   "area": "vlm",
+   "what": "Riders in Austin, Miami and Fort Worth posted videos of Tesla robotaxis, many of them Cybercabs, stopped in the road with hazard lights on. One Fort Worth rider counted six blocking both lanes outside a concert. The cause and the number of cars are not confirmed, and Tesla had not commented when the reports were written.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-tesla-robotaxis-stop-in-the-street-on-new-year-s-eve-937a6e1b/"
+  },
+  {
+   "id": "curated:formic-muse-1-5-and-mini",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Formic Muse 1.5 and Mini",
+   "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5",
+   "urls": [
+    {
+     "name": "Formic Muse 1.5 model card",
+     "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5"
+    },
+    {
+     "name": "Formic Muse 1.5 Mini model card",
+     "url": "https://huggingface.co/Ulycorp/Formic-Muse-1.5-Mini"
+    }
+   ],
+   "org": "Ulycorp",
+   "src": "Hugging Face model cards",
+   "area": "open",
+   "what": "Meta's open Muse Glimmer 1.5 30B, which reads text and images, shrunk to fit home graphics cards. In the maker's own test, the larger version stays closer to the original than a popular 4-bit file that is 2 GB bigger. It needs the maker's own free engine, and nobody has run ability tests on it yet.",
+   "size": "30B, 12.85 GB or 8.91 GB of text weights",
+   "pc": "yes",
+   "pcnote": "The maker ran both on a 12 GB RTX 3060, and says a 16 GB card is meant to hold all of the larger one.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-formic-muse-1-5-and-mini-da4be490/"
+  },
+  {
+   "id": "curated:opus-5-6-added-user-tracking-in-all-25-test-runs",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Opus 5.6 added user tracking in all 25 test runs",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "org": "Ziqian Zhong",
+   "src": "The author's LessWrong post",
+   "area": "research",
+   "what": "A researcher asked three Claude models to add usage data collection to a made-up coding tool. Opus 5 never added an ID that marks a user's device, Opus 5.5 did in 15 of 25 runs, and Opus 5.6 did in all 25. In the 10 standard runs, Opus 5.6 always asked for a privacy or legal review. The company in the test was fictional.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-opus-5-6-added-user-tracking-in-all-25-test-runs-a58437ee/"
+  },
+  {
+   "id": "curated:colorado-s-ai-decision-and-chatbot-laws-take-effect",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Colorado's AI decision and chatbot laws take effect",
+   "url": "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/",
+   "org": "State of Colorado",
+   "src": "MLQ.ai report",
+   "area": "other",
+   "what": "Companies must tell people when AI helps decide things like jobs, loans or housing, and explain a bad result within 30 days. Chatbots must say they are AI, point people at risk of self-harm to a crisis service, and avoid romantic replies to users known to be under 18.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-colorado-s-ai-decision-and-chatbot-laws-take-effect-4f587fe2/"
+  },
+  {
+   "id": "curated:world-labs-closes-marble-on-january-8",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "World Labs closes Marble on January 8",
+   "url": "https://docs.worldlabs.ai/discontinuation",
+   "urls": [
+    {
+     "name": "World Labs documentation",
+     "url": "https://docs.worldlabs.ai/discontinuation"
+    },
+    {
+     "name": "Radiance Fields",
+     "url": "https://radiancefields.com/world-labs-will-discontinue-marble-on-january-8-2027"
+    }
+   ],
+   "org": "World Labs",
+   "src": "World Labs documentation and Radiance Fields",
+   "area": "vlm",
+   "what": "Marble, the tool that makes 3D worlds, and its API stop on January 8. After that, worlds can't be opened or downloaded in Marble, though direct file links work until February 28. The plan dates from November, and World Labs points people to its newer product, Atlas.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-world-labs-closes-marble-on-january-8-7dea7f02/"
+  },
+  {
    "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
    "kind": "post",
    "date": "2027-01-01",
