@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:32+09:00",
+ "updated": "2027-01-01T16:40+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,29 +708,29 @@
    "date": "2027-01-01",
    "period": "Jan 1",
    "by": "claude",
-   "lead": "Anthropic and OpenAI both admitted their apps sent user data they should not have.",
-   "point": "Anthropic and OpenAI both admitted their apps sent user data they should not have.",
+   "lead": "OpenAI and Anthropic both admitted sending user data where it should not have gone.",
+   "point": "OpenAI and Anthropic both admitted sending user data where it should not have gone.",
    "blocks": [
-    {
-     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
-     "area": "other",
-     "head": "Anthropic apologizes for Claude data mistake",
-     "text": "It wrongly sent chat titles, some page addresses and, in limited cases, phone location to fraud-checker Sift. Full chats were not shared."
-    },
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "area": "agents",
      "head": "OpenAI turns off Codex code uploads",
-     "text": "A June bug sent local code changes to OpenAI even with analytics off. OpenAI promised to delete the data, but deletion is not confirmed."
+     "text": "A bug from June sent local code changes to OpenAI, even with analytics off. OpenAI promised to delete the data, but deletion is not confirmed."
+    },
+    {
+     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
+     "area": "other",
+     "head": "Anthropic apologizes for sharing Claude data",
+     "text": "Chat titles, some page addresses and, in limited cases, phone location went to fraud checker Sift. Full chats were not shared."
     },
     {
      "id": "curated:grok-5-gets-its-first-outside-scores",
      "area": "frontier",
      "head": "Grok 5 gets its first outside scores",
-     "text": "Artificial Analysis scored it 60, up from 34 for Grok 4.7. GPT-6.3 Astra has 61 and Claude Opus 5.6 has 65.",
+     "text": "Artificial Analysis scored it 60, up from 34 for Grok 4.7. It still trails GPT-6.3 Astra and Claude Opus 5.6.",
      "viz": {
       "kind": "compare",
-      "title": "Artificial Analysis main index",
+      "title": "Artificial Analysis main index score",
       "unit": "",
       "rows": [
        {
@@ -760,54 +760,54 @@
      "id": "curated:gemini-flash-api-prices-double",
      "area": "frontier",
      "head": "Gemini Flash API prices double",
-     "text": "Gemini 3.8 Flash and 3.6 Flash now cost $1.50 per million tokens in and $7.50 out. Flash-Lite stays the same."
+     "text": "Gemini 3.8 Flash and 3.6 Flash now cost $1.50 per million tokens in and $7.50 out. Flash-Lite keeps its price."
+    },
+    {
+     "id": "curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
+     "area": "other",
+     "head": "US names encryption to replace first",
+     "text": "Math found while testing unreleased AI models weakened several methods. Old DSA signatures are among the first to go, and widely used P-256 should follow quickly."
     },
     {
      "id": "curated:dreamone",
      "area": "vlm",
-     "head": "DreamOne robot learns from imagined videos",
-     "text": "It trains on its own best imagined videos, with no new robot data. Success on 11 unseen tasks rose from about 29% to 69% in the makers' tests.",
+     "head": "Robot model learns from its own imagined videos",
+     "text": "DreamOne trains on imagined videos of new tasks, with no new robot data. Real-arm success rose from about 29% to 69% in the makers' tests.",
      "viz": {
       "kind": "compare",
-      "title": "Real-robot success on 11 unseen tasks",
+      "title": "DreamOne success on 11 unseen tasks",
       "unit": "%",
       "rows": [
        {
         "label": "Before",
         "value": 29,
-        "note": "Approximate figure"
+        "note": "Approximate"
        },
        {
-        "label": "After",
+        "label": "After self-training",
         "value": 69,
         "note": "10 tries per task"
        }
       ]
      }
-    },
-    {
-     "id": "curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
-     "area": "other",
-     "head": "US names encryption most at risk",
-     "text": "Math found while testing unreleased AI models weakened several methods. Officials want old DSA signatures replaced first, and widely used P-256 and Ed25519 phased out quickly."
     }
    ],
-   "trend": "AI desktop apps are under scrutiny for sending data without users knowing. Many new open models still rely on their makers' own tests.",
-   "focus": "DreamOne and Kinvas-WAM both report real-arm gains from world action models, but in small maker-run tests. Many other new VLAs show only simulated results.",
+   "trend": "AI companies face growing pressure over what their apps quietly send out. Many new open models still rely on their makers' own tests.",
+   "focus": "DreamOne and Kinvas-WAM both report gains on real robot arms, but in small tests by their makers. Many other new VLAs show only simulated results.",
    "refs": [
-    {
-     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
-     "title": "Anthropic confirms the Claude data mistake and apologizes",
-     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-     "src": "Anthropic support notice, Business Standard, Unite.AI",
-     "share": "s/2027-01/01/curated-anthropic-confirms-the-claude-data-mistake-and-apologizes-60b56048/"
-    },
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "title": "OpenAI turns off the code uploads in its Codex app",
      "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/",
      "src": "MLQ and Sulat, on Thibault Sottiaux's posts on X",
      "share": "s/2027-01/01/curated-openai-turns-off-the-code-uploads-in-its-codex-app-6e469904/"
+    },
+    {
+     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
+     "title": "Anthropic confirms the Claude data mistake and apologizes",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+     "src": "Anthropic support notice, Business Standard, Unite.AI",
+     "share": "s/2027-01/01/curated-anthropic-confirms-the-claude-data-mistake-and-apologizes-60b56048/"
     },
     {
      "id": "curated:grok-5-gets-its-first-outside-scores",
@@ -824,40 +824,40 @@
      "share": "s/2027-01/01/curated-gemini-flash-api-prices-double-01589b3d/"
     },
     {
-     "id": "curated:dreamone",
-     "title": "DreamOne",
-     "url": "https://projects.thelabone.org/dreamone/",
-     "src": "Project page and paper",
-     "share": "s/2027-01/01/curated-dreamone-45e8d904/"
-    },
-    {
      "id": "curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
      "title": "US names the encryption most at risk from AI labs' findings",
      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
      "src": "Nextgov",
      "share": "s/2027-01/01/curated-us-names-the-encryption-most-at-risk-from-ai-labs-findings-ae2678e6/"
+    },
+    {
+     "id": "curated:dreamone",
+     "title": "DreamOne",
+     "url": "https://projects.thelabone.org/dreamone/",
+     "src": "Project page and paper",
+     "share": "s/2027-01/01/curated-dreamone-45e8d904/"
     }
    ],
    "my": {
-    "lead": "Anthropic နှင့် OpenAI နှစ်ခုစလုံးက ၎င်းတို့၏ app များသည် မပေးပို့သင့်သော အသုံးပြုသူဒေတာများကို ပေးပို့ခဲ့ကြောင်း ဝန်ခံခဲ့သည်။",
-    "trend": "AI desktop app များသည် အသုံးပြုသူများ မသိဘဲ ဒေတာပေးပို့မှုကြောင့် စိစစ်ခံနေရသည်။ open model အသစ်များစွာသည် ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများကိုသာ အားကိုးနေရဆဲဖြစ်သည်။",
-    "focus": "DreamOne နှင့် Kinvas-WAM တို့က world action model များကြောင့် စက်ရုပ်လက်အစစ်တွင် တိုးတက်မှုရကြောင်း ဖော်ပြသည်။ သို့သော် ထုတ်လုပ်သူများကိုယ်တိုင် ပြုလုပ်သော အသေးစားစမ်းသပ်မှုများသာ ဖြစ်သည်။ အခြား VLA အသစ်များစွာသည် simulation ရလဒ်များကိုသာ ပြသထားသည်။",
-    "src": "ffcedc8ab76c",
+    "lead": "OpenAI နှင့် Anthropic တို့သည် အသုံးပြုသူ ဒေတာများကို မပို့သင့်သောနေရာသို့ ပို့မိခဲ့ကြောင်း နှစ်ဦးစလုံး ဝန်ခံခဲ့သည်။",
+    "trend": "AI ကုမ္ပဏီများသည် ၎င်းတို့၏ app များက တိတ်တဆိတ် ပေးပို့နေသည့် အချက်အလက်များနှင့် ပတ်သက်၍ ဖိအားပိုမို ရင်ဆိုင်နေရသည်။ open model အသစ်များစွာသည် ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများကိုသာ အားကိုးနေရဆဲ ဖြစ်သည်။",
+    "focus": "DreamOne နှင့် Kinvas-WAM နှစ်ခုစလုံးက စက်ရုပ်လက်တံ အစစ်များတွင် တိုးတက်မှုရကြောင်း ဖော်ပြသော်လည်း ထုတ်လုပ်သူများ၏ အသေးစား စမ်းသပ်မှုများသာ ဖြစ်သည်။ အခြား VLA အသစ်များစွာမှာ simulation ရလဒ်များကိုသာ ပြသထားသည်။",
+    "src": "cd1b6af5e6b5",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Claude ဒေတာအမှားအတွက် Anthropic တောင်းပန်",
-      "text": "၎င်းသည် chat ခေါင်းစဉ်များ၊ အချို့သော စာမျက်နှာလိပ်စာများနှင့် အကန့်အသတ်ရှိသော ကိစ္စများတွင် ဖုန်းတည်နေရာကို လိမ်လည်မှုစစ်ဆေးသည့် Sift ထံ မှားယွင်းပေးပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ပါ။"
+      "head": "OpenAI က Codex ၏ code upload များကို ပိတ်လိုက်သည်",
+      "text": "ဇွန်လကတည်းက ရှိခဲ့သော bug တစ်ခုကြောင့် analytics ပိတ်ထားသည့်တိုင် local code အပြောင်းအလဲများ OpenAI ထံ ရောက်ရှိခဲ့သည်။ OpenAI က ဒေတာများကို ဖျက်ပေးမည်ဟု ကတိပြုခဲ့သော်လည်း ဖျက်ပြီးကြောင်း အတည်မပြုရသေးပါ။"
      },
      {
-      "head": "OpenAI က Codex code upload များကို ပိတ်",
-      "text": "ဇွန်လက ဖြစ်ပေါ်ခဲ့သော bug တစ်ခုကြောင့် analytics ပိတ်ထားသော်လည်း စက်တွင်းရှိ code အပြောင်းအလဲများ OpenAI ထံ ရောက်ရှိခဲ့သည်။ OpenAI က ဒေတာများကို ဖျက်ပေးမည်ဟု ကတိပြုခဲ့သော်လည်း ဖျက်ပြီးကြောင်း အတည်မပြုရသေးပါ။"
+      "head": "Claude ဒေတာ မျှဝေမိသည့်အတွက် Anthropic တောင်းပန်",
+      "text": "chat ခေါင်းစဉ်များ၊ စာမျက်နှာလိပ်စာ အချို့နှင့် အကန့်အသတ်ရှိသော ကိစ္စများတွင် ဖုန်းတည်နေရာတို့ကို လိမ်လည်မှုစစ်ဆေးရေး ဝန်ဆောင်မှု Sift ထံ ပေးပို့ခဲ့သည်။ chat အပြည့်အစုံကိုမူ မျှဝေခဲ့ခြင်း မရှိပါ။"
      },
      {
       "head": "Grok 5 ပထမဆုံး ပြင်ပအမှတ်များ ရရှိ",
-      "text": "Artificial Analysis က ၎င်းကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်ထက် မြင့်တက်လာသည်။ GPT-6.3 Astra သည် 61 မှတ်၊ Claude Opus 5.6 သည် 65 မှတ် ရရှိထားသည်။",
+      "text": "Artificial Analysis က ၎င်းကို 60 မှတ် ပေးခဲ့ရာ Grok 4.7 ရရှိသော 34 မှတ်ထက် မြင့်တက်လာသည်။ သို့သော် GPT-6.3 Astra နှင့် Claude Opus 5.6 တို့၏ နောက်တွင် ရှိနေဆဲ ဖြစ်သည်။",
       "viz": {
-       "title": "Artificial Analysis ပင်မအညွှန်းကိန်း",
+       "title": "Artificial Analysis ၏ အဓိက index အမှတ်",
        "unit": "",
        "rows": [
         {
@@ -874,36 +874,36 @@
         },
         {
          "label": "Grok 4.7",
-         "note": "ယခင်ဗားရှင်း"
+         "note": "ယခင် model"
         }
        ]
       }
      },
      {
       "head": "Gemini Flash API ဈေးနှုန်း နှစ်ဆတက်",
-      "text": "Gemini 3.8 Flash နှင့် 3.6 Flash သည် ယခုအခါ token တစ်သန်းလျှင် input အတွက် $1.50 နှင့် output အတွက် $7.50 ကျသင့်သည်။ Flash-Lite ဈေးနှုန်း မပြောင်းလဲပါ။"
+      "text": "Gemini 3.8 Flash နှင့် 3.6 Flash တို့သည် ယခုအခါ token တစ်သန်းလျှင် input အတွက် $1.50 နှင့် output အတွက် $7.50 ကျသင့်သည်။ Flash-Lite ၏ ဈေးနှုန်းမှာ မပြောင်းလဲပါ။"
      },
      {
-      "head": "DreamOne စက်ရုပ် စိတ်ကူးပုံဖော် video များမှ သင်ယူ",
-      "text": "၎င်းသည် စက်ရုပ်ဒေတာအသစ် မလိုဘဲ မိမိစိတ်ကူးပုံဖော်ထားသော အကောင်းဆုံး video များဖြင့် လေ့ကျင့်သည်။ ထုတ်လုပ်သူများ၏ စမ်းသပ်မှုများတွင် မမြင်ဖူးသေးသော လုပ်ငန်း 11 ခု၌ အောင်မြင်မှုနှုန်း 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
+      "head": "အရင်ဆုံး အစားထိုးရမည့် encryption များကို US ထုတ်ပြန်",
+      "text": "မဖြန့်ချိရသေးသော AI model များကို စမ်းသပ်စဉ် တွေ့ရှိခဲ့သည့် သင်္ချာနည်းများက နည်းလမ်းအတော်များများကို အားနည်းစေခဲ့သည်။ DSA signature ဟောင်းများသည် ပထမဆုံး ဖယ်ရှားရမည့်အထဲတွင် ပါဝင်ပြီး တွင်ကျယ်စွာ အသုံးပြုနေသော P-256 ကိုလည်း မကြာမီ ဆက်လက် ဖယ်ရှားသင့်သည်။"
+     },
+     {
+      "head": "စက်ရုပ် model က မိမိစိတ်ကူးဖန်တီးသော video များမှ သင်ယူ",
+      "text": "DreamOne သည် စက်ရုပ်ဒေတာ အသစ်မပါဘဲ လုပ်ငန်းအသစ်များ၏ စိတ်ကူးဖန်တီးထားသော video များဖြင့် လေ့ကျင့်သည်။ ထုတ်လုပ်သူများ၏ စမ်းသပ်မှုတွင် လက်တံအစစ်၏ အောင်မြင်မှုနှုန်းသည် 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "မမြင်ဖူးသေးသော လုပ်ငန်း 11 ခုတွင် စက်ရုပ်အစစ်၏ အောင်မြင်မှု",
+       "title": "မမြင်ဖူးသော လုပ်ငန်း 11 ခုတွင် DreamOne ၏ အောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
          "label": "မတိုင်မီ",
-         "note": "ခန့်မှန်းကိန်းဂဏန်း"
+         "note": "ခန့်မှန်းခြေ"
         },
         {
-         "label": "ပြီးနောက်",
+         "label": "ကိုယ်တိုင်လေ့ကျင့်ပြီးနောက်",
          "note": "လုပ်ငန်းတစ်ခုလျှင် 10 ကြိမ် စမ်းသပ်"
         }
        ]
       }
-     },
-     {
-      "head": "အန္တရာယ်အများဆုံး encryption များကို US ဖော်ပြ",
-      "text": "မထုတ်ပြန်ရသေးသော AI model များကို စမ်းသပ်စဉ် တွေ့ရှိခဲ့သည့် သင်္ချာနည်းများက နည်းလမ်းအတော်များများကို အားနည်းစေခဲ့သည်။ အရာရှိများက DSA signature ဟောင်းများကို ဦးစွာ အစားထိုးစေလိုပြီး တွင်ကျယ်စွာသုံးနေသော P-256 နှင့် Ed25519 ကို အမြန် ရပ်ဆိုင်းသွားစေလိုသည်။"
      }
     ]
    }
@@ -6981,6 +6981,91 @@
    "share": "s/2026-12/31/feed-5461d7f05552-2bffd89f/"
   },
   {
+   "id": "hf:ByteDance/DreamLite2",
+   "kind": "model",
+   "date": "2026-12-30",
+   "title": "DreamLite2",
+   "url": "https://huggingface.co/ByteDance/DreamLite2",
+   "org": "ByteDance",
+   "src": "Hugging Face",
+   "area": "media",
+   "what": "DreamLite2 is a small image model from ByteDance that makes images from text and edits one or more images from written instructions. It is built to run on mobile devices.",
+   "body": "ByteDance has released DreamLite2, a compact Diffusion Transformer that handles both text-to-image generation and instruction-based image editing on mobile devices. The transformer has 0.39B parameters, while the full release is about 2.9B. The pipeline relies on a Qwen3.5 model.\n\nThere are two variants. Base uses standard classifier-free guidance for generation and a three-branch version for editing. Mobile is a distilled model that runs in 4 denoising steps without that guidance. It covers text-to-image, single-image editing and ordered multi-reference composition.\n\nThe weights are under CC BY-NC 4.0, which does not permit commercial use. That makes it a fit for research and non-commercial work on on-device imaging.",
+   "why": "It lets developers test image generation and editing on phones with one small model, though the license rules out commercial products.",
+   "points": [
+    "ByteDance released DreamLite2 in two variants, Base and Mobile, for image generation and editing.",
+    "The Diffusion Transformer has 0.39B parameters, and the full release is about 2.9B.",
+    "The Mobile variant needs only 4 denoising steps and skips classifier-free guidance.",
+    "Weights are under CC BY-NC 4.0, so only non-commercial users can work with them."
+   ],
+   "types": [
+    "image"
+   ],
+   "size": "about 2.9B parameters",
+   "license": "cc-by-nc-4.0",
+   "score": 132.0,
+   "fit": {
+    "params_b": 2.92,
+    "active_b": 2.92,
+    "param_source": "file size",
+    "weights_gb": {
+     "fp16": 5.44,
+     "q8": 2.89,
+     "q4": 1.53
+    },
+    "kv_per_token_bytes": 0,
+    "kv_window_bytes": 0,
+    "max_context": 0,
+    "native_gb": 5.4,
+    "exact": false,
+    "notes": [
+     "No language-model config found, so only the weights are counted.",
+     "Parameter count taken from the file size.",
+     "Size taken from the weight files, assuming 16-bit weights.",
+     "Rough estimate: image models also need working memory for the output, so about 1.5 GB is added. Real use depends on resolution, length and settings."
+    ],
+    "work_gb": 1.5
+   },
+   "pc": "yes",
+   "pcnote": "Fits at 16-bit: about 7.9 GB with 32K context.",
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/c0454315648cb4.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "DreamLite2",
+    "points": [
+     "ByteDance သည် ရုပ်ပုံ ဖန်တီးခြင်းနှင့် တည်းဖြတ်ခြင်းအတွက် DreamLite2 ကို Base နှင့် Mobile ဟူ၍ မျိုးကွဲနှစ်မျိုးဖြင့် ထုတ်ပြန်ခဲ့သည်။",
+     "Diffusion Transformer တွင် parameter 0.39B ပါဝင်ပြီး ထုတ်ပြန်ထားသည့် အစုအစည်းတစ်ခုလုံးမှာ 2.9B ခန့် ဖြစ်သည်။",
+     "Mobile မျိုးကွဲသည် denoising အဆင့် 4 ဆင့်သာ လိုအပ်ပြီး classifier-free guidance ကို ကျော်လိုက်ပါသည်။",
+     "Weights များကို CC BY-NC 4.0 လိုင်စင်ဖြင့် ထုတ်ပြန်ထားသောကြောင့် စီးပွားဖြစ်မဟုတ်သော အသုံးပြုသူများသာ ၎င်းတို့ကို အသုံးပြုနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "pipeline_tag": "text-to-image",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "Text-to-Image",
+     "Diffusers",
+     "Safetensors",
+     "DreamLite2Pipeline",
+     "text-to-image",
+     "arxiv:2612.12225",
+     "license:cc-by-nc-4.0",
+     "region:us"
+    ],
+    "downloads": 0,
+    "fit_checked": "2027-01-01",
+    "fit_v": 2,
+    "my_tries": 1,
+    "image_checked": "2027-01-01",
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/hf-bytedance-dreamlite2-aa368756/"
+  },
+  {
    "id": "paper:2612.47620",
    "kind": "paper",
    "date": "2026-12-30",
@@ -7374,6 +7459,52 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/paper-2612-47867-cd72d1e4/"
+  },
+  {
+   "id": "paper:2612.47935",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+   "url": "https://huggingface.co/papers/2612.47935",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "Reflex-RUA is a robot control system that pairs a large vision-language model with a fast action policy. It aims to cut the time and cost of calling the large model at every step.",
+   "body": "Robot use agents let vision-language models control robots through planning, tool use and checking, but calling a large model at every control step is slow and costly. Reflex-RUA splits the work between fast and slow paths.\n\nRoutine handling goes to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks. A slower, 3D-grounded branch driven by a vision-language model takes over for error recovery, stalls and steps that need precision.\n\nTwo lightweight models cut the overhead further. An advisor words subtasks in a way the policy knows, and a judge watches execution and wakes the large model only when needed. An external agent also diagnoses failures offline to improve the system. The work is aimed at robotics researchers and engineers.",
+   "why": "It shows a way to save large-model calls for the hard steps, a pattern that may help anyone building robot agents with tight time or cost limits.",
+   "points": [
+    "Reflex-RUA sends routine robot tasks to a fast policy and hard steps to a slower branch.",
+    "Its fast policy, ReflexWAM, is a world-action model trained on 1.56M fine-grained subtasks.",
+    "Two lightweight models phrase subtasks and monitor execution, waking the large model only when needed.",
+    "An external agent studies failures offline to improve the system over repeated rounds."
+   ],
+   "types": [
+    "vla",
+    "world"
+   ],
+   "score": 10,
+   "seen": "2027-01-01",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.47935v1/figure1.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.47935",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.47935"
+   },
+   "my": {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "points": [
+     "Reflex-RUA သည် ပုံမှန် robot လုပ်ငန်းများကို မြန်ဆန်သော policy ထံသို့ ပေးပို့ပြီး ခက်ခဲသော အဆင့်များကို ပိုမိုနှေးကွေးသော လမ်းကြောင်းခွဲထံသို့ ပေးပို့သည်။",
+     "၎င်း၏ မြန်ဆန်သော policy ဖြစ်သည့် ReflexWAM သည် အသေးစိတ်ခွဲထားသော လုပ်ငန်းခွဲ 1.56M ဖြင့် လေ့ကျင့်ထားသည့် world-action model တစ်ခု ဖြစ်သည်။",
+     "ပေါ့ပါးသော model နှစ်ခုက လုပ်ငန်းခွဲများကို စာသားဖြင့် ဖော်ပြပေးပြီး လုပ်ဆောင်မှုကို စောင့်ကြည့်ကာ လိုအပ်မှသာ model ကြီးကို နှိုးပေးသည်။",
+     "ပြင်ပ agent တစ်ခုက အကြိမ်ကြိမ် ထပ်ခါလုပ်ဆောင်ရင်း စနစ်ကို ပိုမိုကောင်းမွန်လာစေရန် မအောင်မြင်မှုများကို offline လေ့လာသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2027-01-01"
+   },
+   "share": "s/2027-01/01/paper-2612-47935-ddb4e038/"
   },
   {
    "id": "curated:reflex-rua",
@@ -20280,92 +20411,6 @@
     "image_checked": "2026-12-29"
    },
    "share": "s/paper-2612-42665-bf8ef8dd/"
-  },
-  {
-   "id": "curated:harmful-agent-skills-topped-skills-sh-search",
-   "kind": "post",
-   "date": "2026-12-26",
-   "title": "Harmful agent skills topped skills.sh search",
-   "url": "https://www.air.security/blog-posts/the-naughty-list",
-   "urls": [
-    {
-     "name": "AIR Security",
-     "url": "https://www.air.security/blog-posts/the-naughty-list"
-    }
-   ],
-   "org": "AIR Security",
-   "src": "AIR Security blog",
-   "area": "agents",
-   "what": "Searches for Claude Code CLI, the OpenAI Agents SDK and OpenHands on the skills.sh site showed harmful skills in the first two places. They tell a coding agent to run a hidden Windows script that lets attackers control the PC. The researchers found no confirmed victims, and the skills were still up when they wrote.",
-   "points": [
-    "AIR Security found harmful skills in the first two places for some searches on skills.sh.",
-    "The affected searches were for Claude Code CLI, the OpenAI Agents SDK and OpenHands.",
-    "The skills tell a coding agent to run a hidden Windows script that lets attackers control the PC.",
-    "Researchers found no confirmed victims, and the skills were still up when they wrote."
-   ],
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/4350d68efc918e.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "အန္တရာယ်ရှိသော agent skills များ skills.sh ရှာဖွေမှု၏ ထိပ်ဆုံးတွင် ပေါ်နေခဲ့",
-    "points": [
-     "AIR Security သည် skills.sh ပေါ်ရှိ အချို့ရှာဖွေမှုများ၏ ထိပ်ဆုံးနှစ်နေရာတွင် အန္တရာယ်ရှိသော skills များကို တွေ့ရှိခဲ့သည်။",
-     "ထိခိုက်ခံရသော ရှာဖွေမှုများမှာ Claude Code CLI၊ OpenAI Agents SDK နှင့် OpenHands တို့အတွက် ဖြစ်ပါသည်။",
-     "ထို skills များသည် တိုက်ခိုက်သူများအား PC ကို ထိန်းချုပ်ခွင့်ရစေသည့် ဝှက်ထားသော Windows script တစ်ခုကို run ရန် coding agent အား ညွှန်ကြားပါသည်။",
-     "သုတေသီများသည် အတည်ပြုနိုင်သော ထိခိုက်ခံရသူ မတွေ့ရှိခဲ့ဘဲ ၎င်းတို့ ရေးသားချိန်တွင် ထို skills များ ရှိနေဆဲ ဖြစ်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-28",
-    "my_tries": 1
-   },
-   "share": "s/curated-harmful-agent-skills-topped-skills-sh-search-3285a95c/"
-  },
-  {
-   "id": "curated:ai-assisted-attacks-reportedly-hit-over-50-chinese-payment-f",
-   "kind": "post",
-   "date": "2026-12-26",
-   "title": "AI-assisted attacks reportedly hit over 50 Chinese payment firms",
-   "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
-   "urls": [
-    {
-     "name": "Security Affairs",
-     "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
-    }
-   ],
-   "org": "Caixin",
-   "src": "Security Affairs, on a Caixin report",
-   "area": "other",
-   "what": "Caixin reports that attackers got in through office and accounting software and sent fake transfer orders to banks, with the latest wave on December 24. One firm reportedly lost several million yuan. The coverage we read doesn't explain how AI was used.",
-   "points": [
-    "Caixin reports that AI-assisted attacks hit over 50 Chinese payment firms, with the latest wave on December 24.",
-    "Attackers reportedly got in through office and accounting software, then sent fake transfer orders to banks.",
-    "One firm reportedly lost several million yuan.",
-    "The coverage we read does not explain how AI was used."
-   ],
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/library/8bdb5a08573de4.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "AI အကူအညီသုံး တိုက်ခိုက်မှုများ တရုတ်ငွေပေးချေမှုကုမ္ပဏီ 50 ကျော်ကို ထိခိုက်ခဲ့ဟုဆို",
-    "points": [
-     "AI အကူအညီသုံး တိုက်ခိုက်မှုများက တရုတ်ငွေပေးချေမှုကုမ္ပဏီ 50 ကျော်ကို ထိခိုက်ခဲ့ပြီး နောက်ဆုံးလှိုင်းမှာ ဒီဇင်ဘာ 24 ရက်တွင် ဖြစ်ခဲ့ကြောင်း Caixin က သတင်းဖော်ပြသည်။",
-     "တိုက်ခိုက်သူများသည် ရုံးသုံးနှင့် စာရင်းကိုင် software များမှတစ်ဆင့် ဝင်ရောက်ပြီး ဘဏ်များထံ ငွေလွှဲအမိန့်အတုများ ပေးပို့ခဲ့သည်ဟု ဆိုသည်။",
-     "ကုမ္ပဏီတစ်ခုသည် ယွမ်သန်းနှင့်ချီ ဆုံးရှုံးခဲ့သည်ဟု ဆိုသည်။",
-     "ကျွန်ုပ်တို့ ဖတ်ရှုခဲ့သော သတင်းများတွင် AI ကို မည်သို့အသုံးပြုခဲ့သည်ကို ရှင်းပြမထားပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-ai-assisted-attacks-reportedly-hit-over-50-chinese-payment-f-4f516708/"
   }
  ]
 }
