@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:32+09:00",
+ "updated": "2027-01-01T21:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -708,31 +708,31 @@
    "date": "2027-01-01",
    "period": "Jan 1",
    "by": "claude",
-   "lead": "OpenAI and Anthropic both admitted their apps sent user data where it shouldn't have gone.",
-   "point": "OpenAI and Anthropic both admitted their apps sent user data where it shouldn't have gone.",
+   "lead": "AI apps from OpenAI and Anthropic sent user data where it should not have gone.",
+   "point": "AI apps from OpenAI and Anthropic sent user data where it should not have gone.",
    "blocks": [
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "area": "agents",
-     "head": "OpenAI turns off Codex code uploads",
-     "text": "A June bug sent local code changes to OpenAI even with analytics off. One report advises changing passwords or keys that were in unsaved project changes."
+     "head": "OpenAI disables code uploads in Codex app",
+     "text": "A June bug sent local code changes to OpenAI even with analytics off. OpenAI promises to delete the data, but deletion is not confirmed."
     },
     {
      "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
      "area": "other",
      "head": "Anthropic apologizes for sharing Claude data",
-     "text": "It mistakenly sent chat titles and some page addresses to fraud-checking company Sift, for some products since June 2024. It says full chats were not shared."
+     "text": "It mistakenly sent chat titles, some page addresses and, in limited cases, phone location to a fraud-checking company. Anthropic says full chats were not shared."
     },
     {
      "id": "curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
      "area": "other",
-     "head": "US names encryption most at risk",
-     "text": "Math found while testing unreleased AI models weakened several methods. Officials want old DSA signatures replaced first, and the widely used P-256 and Ed25519 phased out quickly."
+     "head": "US names encryption weakened by AI-lab findings",
+     "text": "Old DSA signatures and some outdated methods should be replaced first. The widely used P-256 and Ed25519 should also be phased out quickly."
     },
     {
      "id": "curated:grok-5-gets-its-first-outside-scores",
      "area": "frontier",
-     "head": "Grok 5 nears the top in outside test",
+     "head": "Grok 5 gets its first outside scores",
      "text": "Artificial Analysis scored it 60, up from 34 for Grok 4.7. It still trails GPT-6.3 Astra and Claude Opus 5.6.",
      "viz": {
       "kind": "compare",
@@ -752,7 +752,7 @@
        {
         "label": "Grok 5",
         "value": 60,
-        "note": "Beta"
+        "note": "Now in beta"
        },
        {
         "label": "Grok 4.7",
@@ -769,31 +769,31 @@
      "text": "Gemini 3.8 Flash and 3.6 Flash now cost $1.50 per million tokens in and $7.50 out. Flash-Lite keeps its price."
     },
     {
-     "id": "curated:dreamone",
+     "id": "curated:roboitt",
      "area": "vlm",
-     "head": "Robot model learns from imagined videos",
-     "text": "DreamOne trains on its own best imagined videos, with no new robot data. Success on 11 unseen real-arm tasks more than doubled in the makers' tests.",
+     "head": "Robots learn from replaying their own failures",
+     "text": "RoboITT adds takeovers just before and after a replayed mistake. Success on five real two-arm tasks rose sharply after two rounds.",
      "viz": {
       "kind": "compare",
-      "title": "DreamOne success on 11 unseen tasks",
+      "title": "pi-0.5 success on real two-arm tasks",
       "unit": "%",
       "rows": [
        {
         "label": "Before",
-        "value": 29,
-        "note": "Approximate figure"
+        "value": 14,
+        "note": ""
        },
        {
-        "label": "After",
-        "value": 69,
-        "note": "10 tries per task"
+        "label": "After two rounds",
+        "value": 84,
+        "note": "20 tries per task"
        }
       ]
      }
     }
    ],
-   "trend": "Privacy was the day's main problem: Plaud also confirmed that an intruder reached some customers' recordings. Many new model scores still come only from their makers.",
-   "focus": "World action models are showing real-arm gains: Kinvas-WAM averaged 82% against 40% for pi-0.5. That was the makers' own test, with only 27 tries per model.",
+   "trend": "Privacy problems came from the apps around AI models, not the models themselves. Many new model scores still come only from their makers.",
+   "focus": "RoboITT learns from replayed failures, and DreamOne from its own imagined videos. DreamOne rose from about 29% to 69% on unseen real-robot tasks, in its makers' tests.",
    "refs": [
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
@@ -831,37 +831,37 @@
      "share": "s/2027-01/01/curated-gemini-flash-api-prices-double-01589b3d/"
     },
     {
-     "id": "curated:dreamone",
-     "title": "DreamOne",
-     "url": "https://projects.thelabone.org/dreamone/",
-     "src": "Project page and paper",
-     "share": "s/2027-01/01/curated-dreamone-45e8d904/"
+     "id": "curated:roboitt",
+     "title": "RoboITT",
+     "url": "https://huggingface.co/papers/2612.51119",
+     "src": "Research paper, on Hugging Face Papers",
+     "share": "s/2027-01/01/curated-roboitt-e796890c/"
     }
    ],
    "my": {
-    "lead": "OpenAI နှင့် Anthropic နှစ်ခုစလုံးက ၎င်းတို့၏ app များသည် အသုံးပြုသူဒေတာများကို မပို့သင့်သောနေရာသို့ ပို့ခဲ့ကြောင်း ဝန်ခံခဲ့သည်။",
-    "trend": "ယနေ့၏ အဓိကပြဿနာမှာ ကိုယ်ရေးအချက်အလက်လုံခြုံရေး ဖြစ်သည်။ ကျူးကျော်ဝင်ရောက်သူတစ်ဦးသည် ဖောက်သည်အချို့၏ အသံဖမ်းဖိုင်များကို ရယူသွားကြောင်း Plaud ကလည်း အတည်ပြုခဲ့သည်။ model အသစ်များ၏ ရမှတ်အများအပြားမှာ ထုတ်လုပ်သူများထံမှသာ ထွက်ပေါ်နေဆဲ ဖြစ်သည်။",
-    "focus": "World action model များသည် စက်ရုပ်လက်အစစ်ဖြင့် စမ်းသပ်မှုတွင် တိုးတက်မှုများ ပြသနေသည်။ Kinvas-WAM သည် ပျမ်းမျှ 82% ရရှိပြီး pi-0.5 မှာ 40% ရရှိခဲ့သည်။ ယင်းမှာ ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုဖြစ်ပြီး model တစ်ခုလျှင် 27 ကြိမ်သာ စမ်းသပ်ထားသည်။",
-    "src": "29a354d16bb0",
+    "lead": "OpenAI နှင့် Anthropic တို့၏ AI app များသည် အသုံးပြုသူဒေတာများကို မပို့သင့်သောနေရာသို့ ပို့ခဲ့သည်။",
+    "trend": "ကိုယ်ရေးအချက်အလက် ပြဿနာများသည် AI model များကြောင့်မဟုတ်ဘဲ ၎င်းတို့ပတ်လည်ရှိ app များကြောင့် ဖြစ်ခဲ့သည်။ model ရမှတ်အသစ်များစွာသည် ထုတ်လုပ်သူများထံမှသာ ရရှိထားဆဲ ဖြစ်သည်။",
+    "focus": "RoboITT သည် ပြန်လည်ပြသထားသော အမှားများမှ သင်ယူပြီး DreamOne သည် မိမိစိတ်ကူးဖန်တီးထားသော video များမှ သင်ယူသည်။ ထုတ်လုပ်သူများ၏ စမ်းသပ်မှုများတွင် DreamOne သည် မမြင်ဖူးသော real-robot လုပ်ငန်းများ၌ 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
+    "src": "d9d51d12d3f3",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "OpenAI က Codex ၏ code upload ကို ပိတ်လိုက်သည်",
-      "text": "ဇွန်လက ဖြစ်ပေါ်ခဲ့သော bug ကြောင့် analytics ပိတ်ထားသော်လည်း local code အပြောင်းအလဲများ OpenAI သို့ ရောက်ရှိခဲ့သည်။ မသိမ်းရသေးသော project အပြောင်းအလဲများတွင် ပါဝင်ခဲ့သည့် password သို့မဟုတ် key များကို ပြောင်းလဲရန် အစီရင်ခံစာတစ်ခုက အကြံပြုထားသည်။"
+      "head": "OpenAI က Codex app တွင် code upload ကို ပိတ်လိုက်သည်",
+      "text": "June လက bug တစ်ခုကြောင့် analytics ပိတ်ထားသော်လည်း local code အပြောင်းအလဲများ OpenAI သို့ ရောက်ခဲ့သည်။ OpenAI က ဒေတာကို ဖျက်ပေးမည်ဟု ကတိပြုထားသော်လည်း ဖျက်ပြီးကြောင်း အတည်မပြုရသေးပါ။"
      },
      {
       "head": "Anthropic က Claude ဒေတာ မျှဝေမိသည့်အတွက် တောင်းပန်သည်",
-      "text": "၎င်းသည် 2024 ခုနှစ် ဇွန်လမှစ၍ ထုတ်ကုန်အချို့တွင် chat ခေါင်းစဉ်များနှင့် စာမျက်နှာလိပ်စာအချို့ကို လိမ်လည်မှုစစ်ဆေးရေးကုမ္ပဏီ Sift သို့ မှားယွင်းပေးပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ကြောင်း ဆိုသည်။"
+      "text": "၎င်းသည် chat ခေါင်းစဉ်များ၊ စာမျက်နှာလိပ်စာအချို့နှင့် အကန့်အသတ်ရှိသော ကိစ္စများတွင် ဖုန်းတည်နေရာကို လိမ်လည်မှုစစ်ဆေးရေး ကုမ္ပဏီတစ်ခုသို့ မှားယွင်းပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ကြောင်း Anthropic က ဆိုသည်။"
      },
      {
-      "head": "အန္တရာယ်အရှိဆုံး encryption များကို US က ဖော်ပြသည်",
-      "text": "မထုတ်ပြန်ရသေးသော AI model များကို စမ်းသပ်စဉ် တွေ့ရှိခဲ့သည့် သင်္ချာနည်းများက နည်းလမ်းအချို့ကို အားနည်းစေခဲ့သည်။ DSA signature ဟောင်းများကို ဦးစွာ အစားထိုးရန်နှင့် တွင်ကျယ်စွာ သုံးနေသော P-256 နှင့် Ed25519 တို့ကို အမြန် ရပ်စဲသွားရန် တာဝန်ရှိသူများက လိုလားသည်။"
+      "head": "AI-lab တွေ့ရှိချက်များကြောင့် အားနည်းသွားသော encryption များကို US က ဖော်ပြသည်",
+      "text": "DSA signature အဟောင်းများနှင့် ခေတ်နောက်ကျသော နည်းလမ်းအချို့ကို ဦးစွာ အစားထိုးသင့်သည်။ တွင်ကျယ်စွာ သုံးနေသော P-256 နှင့် Ed25519 ကိုလည်း အမြန် ရပ်ဆိုင်းသွားသင့်သည်။"
      },
      {
-      "head": "Grok 5 သည် ပြင်ပစမ်းသပ်မှုတွင် ထိပ်ဆုံးနားသို့ ရောက်လာသည်",
-      "text": "Artificial Analysis က ၎င်းကို 60 မှတ် ပေးခဲ့ရာ Grok 4.7 ၏ 34 မှတ်ထက် မြင့်တက်လာသည်။ သို့သော် GPT-6.3 Astra နှင့် Claude Opus 5.6 တို့၏ နောက်တွင် ရှိနေဆဲ ဖြစ်သည်။",
+      "head": "Grok 5 ပထမဆုံး ပြင်ပရမှတ်များ ရရှိ",
+      "text": "Artificial Analysis က ၎င်းကို 60 ပေးခဲ့ပြီး Grok 4.7 ၏ 34 ထက် မြင့်သည်။ သို့သော် GPT-6.3 Astra နှင့် Claude Opus 5.6 ကို မမီသေးပါ။",
       "viz": {
-       "title": "Artificial Analysis ၏ အဓိက index ရမှတ်",
+       "title": "Artificial Analysis အဓိက index ရမှတ်",
        "unit": "",
        "rows": [
         {
@@ -874,33 +874,33 @@
         },
         {
          "label": "Grok 5",
-         "note": "Beta"
+         "note": "ယခု beta အဆင့်"
         },
         {
          "label": "Grok 4.7",
-         "note": "ယခင်မျိုးဆက်"
+         "note": "ယခင် model"
         }
        ]
       }
      },
      {
-      "head": "Gemini Flash API ဈေးနှုန်း နှစ်ဆ တက်သည်",
-      "text": "Gemini 3.8 Flash နှင့် 3.6 Flash တို့သည် ယခုအခါ token တစ်သန်းလျှင် input အတွက် $1.50 နှင့် output အတွက် $7.50 ကျသင့်သည်။ Flash-Lite ၏ ဈေးနှုန်းမှာ မပြောင်းလဲပါ။"
+      "head": "Gemini Flash API ဈေးနှုန်း နှစ်ဆတက်",
+      "text": "Gemini 3.8 Flash နှင့် 3.6 Flash သည် ယခုအခါ token တစ်သန်းလျှင် အဝင် $1.50 နှင့် အထွက် $7.50 ကျသင့်သည်။ Flash-Lite ၏ ဈေးနှုန်းမှာ မပြောင်းလဲပါ။"
      },
      {
-      "head": "စက်ရုပ် model က စိတ်ကူးပုံဖော်ထားသော ဗီဒီယိုများမှ သင်ယူသည်",
-      "text": "DreamOne သည် စက်ရုပ်ဒေတာအသစ် မလိုဘဲ ၎င်း၏ အကောင်းဆုံး စိတ်ကူးပုံဖော်ဗီဒီယိုများဖြင့် လေ့ကျင့်သည်။ ထုတ်လုပ်သူများ၏ စမ်းသပ်မှုတွင် မမြင်ဖူးသေးသော စက်ရုပ်လက်အစစ် လုပ်ငန်း 11 ခု၌ အောင်မြင်မှုနှုန်း နှစ်ဆကျော် မြင့်တက်ခဲ့သည်။",
+      "head": "Robot များ မိမိအမှားများကို ပြန်ကြည့်၍ သင်ယူ",
+      "text": "RoboITT သည် ပြန်လည်ပြသသော အမှားတစ်ခု၏ မတိုင်မီနှင့် အပြီးတွင် လူက ဝင်ရောက်ထိန်းချုပ်မှုများကို ထည့်ပေးသည်။ လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်း 5 ခုတွင် အကြိမ် 2 ကျော့အပြီး အောင်မြင်မှု သိသိသာသာ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "မမြင်ဖူးသေးသော လုပ်ငန်း 11 ခုတွင် DreamOne ၏ အောင်မြင်မှု",
+       "title": "လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်းများတွင် pi-0.5 ၏ အောင်မြင်မှု",
        "unit": "%",
        "rows": [
         {
          "label": "မတိုင်မီ",
-         "note": "ခန့်မှန်းကိန်းဂဏန်း"
+         "note": ""
         },
         {
-         "label": "ပြီးနောက်",
-         "note": "လုပ်ငန်းတစ်ခုလျှင် 10 ကြိမ် စမ်းသပ်"
+         "label": "2 ကျော့အပြီး",
+         "note": "လုပ်ငန်းတစ်ခုလျှင် 20 ကြိမ် စမ်းသပ်"
         }
        ]
       }
@@ -2558,31 +2558,6 @@
  ],
  "items": [
   {
-   "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "European banks limit online services as AI attack fears grow",
-   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-   "urls": [
-    {
-     "name": "The Record",
-     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
-    },
-    {
-     "name": "Newsweek",
-     "url": "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139"
-    }
-   ],
-   "org": "European banks",
-   "src": "The Record and Newsweek",
-   "area": "other",
-   "what": "At least 18 banks in six countries have restricted online services, The Record reports. In Italy, CSE, which runs systems for more than 200 banks, took online services down until January 4 to fix weak spots that it says AI now makes easy to find. CSE blames AI for a Christmas Eve attack and says no customer money or data was stolen. No authority has linked the problems in the different countries.",
-   "hot": true,
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-european-banks-limit-online-services-as-ai-attack-fears-grow-53dbd9d0/"
-  },
-  {
    "id": "curated:roboitt",
    "kind": "post",
    "date": "2027-01-01",
@@ -2592,68 +2567,36 @@
    "src": "Research paper, on Hugging Face Papers",
    "area": "vlm",
    "what": "A way to teach a robot model from its own failed tries. The robot replays a failure, then a person or the model takes over twice: once just before the mistake, to prevent it, and once just after, to recover. On five real two-arm tasks with 20 tries each, pi-0.5 went from 14% to 84% success after two rounds. In simulation the gain was smaller, from about 71% to 83% in normal scenes.",
+   "points": [
+    "RoboITT, from Zengyi Wo and co-authors, teaches a robot model from its own failed tries.",
+    "A person or the model takes over just before a replayed mistake, then again just after it.",
+    "On five real two-arm tasks, pi-0.5 rose from 14% to 84% success after two rounds.",
+    "The gain was smaller in simulation, from about 71% to 83% in normal scenes."
+   ],
+   "types": [
+    "vla"
+   ],
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
+   "art": "art/library/3f677344546487.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "RoboITT",
+    "points": [
+     "Zengyi Wo နှင့် ပူးတွဲစာရေးသူများ၏ RoboITT သည် ရိုဘော့ model တစ်ခုကို ၎င်း၏ မအောင်မြင်ခဲ့သော ကြိုးပမ်းမှုများမှ သင်ယူစေသည်။",
+     "ပြန်လည်ပြသသော အမှားမဖြစ်မီလေးတွင် လူ သို့မဟုတ် model က ဝင်ရောက်ထိန်းချုပ်ပြီး၊ အမှားဖြစ်ပြီးနောက်လေးတွင် ထပ်မံဝင်ရောက်ထိန်းချုပ်သည်။",
+     "လက်တွေ့ကမ္ဘာရှိ လက်နှစ်ဖက်သုံး လုပ်ငန်း 5 ခုတွင် pi-0.5 ၏ အောင်မြင်မှုနှုန်းသည် အကြိမ် 2 ကျော့အပြီး၌ 14% မှ 84% သို့ မြင့်တက်ခဲ့သည်။",
+     "Simulation (အတုယူစမ်းသပ်မှု) တွင်မူ တိုးတက်မှု ပိုနည်းပြီး၊ ပုံမှန်မြင်ကွင်းများ၌ 71% ခန့်မှ 83% သို့ တိုးခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
    "share": "s/2027-01/01/curated-roboitt-e796890c/"
-  },
-  {
-   "id": "curated:rivet",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "RIVET",
-   "url": "https://huggingface.co/lumicero/rivet",
-   "org": "lumicero",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "A tiny open model for a simulated robot arm that follows typed English instructions. In the maker's test of 100 new scenes per task, it fetched the right object 99 times, sorted correctly 95 times and tidied the bench 72 times. It mostly fails on objects it hasn't seen, and it isn't meant for a real robot.",
-   "size": "About 8 million parameters",
-   "pc": "yes",
-   "pcnote": "The maker says a normal processor is enough, with no graphics card.",
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-rivet-216fc81b/"
-  },
-  {
-   "id": "curated:mir-11b-preview",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "mir 11B preview",
-   "url": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model",
-   "urls": [
-    {
-     "name": "Lablup press release",
-     "url": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model"
-    },
-    {
-     "name": "AI.info",
-     "url": "https://ai.info/news/lablup-mir-diffusion-language-model-research-previews"
-    }
-   ],
-   "org": "Lablup",
-   "src": "Lablup press release and AI.info",
-   "area": "open",
-   "what": "A Korean company trained this diffusion language model from scratch. It drafts several words at once and then checks them, which made code completion 3.4 times faster than writing one word at a time in the maker's test. It is an early preview with weak scores, such as 28.9% on a Korean knowledge test, and no safety tuning.",
-   "size": "About 11.9B",
-   "pc": "yes",
-   "pcnote": "About 7 GB at 4-bit, but the maker has only tested it on data center GPUs.",
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-mir-11b-preview-6344137f/"
-  },
-  {
-   "id": "curated:cube-sandbox-1-0-preview",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "Cube Sandbox 1.0 preview",
-   "url": "https://www.prnewswire.co.uk/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975792.html",
-   "org": "Tencent Cloud",
-   "src": "Tencent Cloud press release",
-   "area": "agents",
-   "what": "An open-source tool that gives each AI agent its own small, closed-off computer to work in. Tencent says one starts in under 60 milliseconds on average. The new version can pause an idle workspace and pick it up again later. There is no date for the final release yet.",
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-cube-sandbox-1-0-preview-3dfede34/"
   },
   {
    "id": "curated:plaud-says-an-intruder-reached-customer-recordings",
@@ -2886,6 +2829,49 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/feed-c425ac571b67-37f5eea7/"
+  },
+  {
+   "id": "curated:rivet",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "RIVET",
+   "url": "https://huggingface.co/lumicero/rivet",
+   "org": "lumicero",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A tiny open model for a simulated robot arm that follows typed English instructions. In the maker's test of 100 new scenes per task, it fetched the right object 99 times, sorted correctly 95 times and tidied the bench 72 times. It mostly fails on objects it hasn't seen, and it isn't meant for a real robot.",
+   "points": [
+    "RIVET is an open model from lumicero with about 8 million parameters.",
+    "It controls a simulated robot arm that follows typed English instructions, and isn't meant for real robots.",
+    "In 100 new scenes per task, it fetched correctly 99 times, sorted 95 and tidied 72.",
+    "Most of its failures involve objects it hasn't seen."
+   ],
+   "types": [
+    "vla"
+   ],
+   "size": "About 8 million parameters",
+   "pc": "yes",
+   "pcnote": "The maker says a normal processor is enough, with no graphics card.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/3877b282887e17.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "RIVET",
+    "points": [
+     "RIVET သည် parameter 8 million ခန့်ပါဝင်သော lumicero ၏ open model တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် စာရိုက်ထည့်ပေးသော အင်္ဂလိပ်ညွှန်ကြားချက်များကို လိုက်နာသည့် simulation ရိုဘော့လက်တံကို ထိန်းချုပ်ပြီး၊ ရိုဘော့အစစ်များအတွက် ရည်ရွယ်ထားခြင်း မဟုတ်ပါ။",
+     "လုပ်ငန်းတစ်ခုစီအတွက် မြင်ကွင်းသစ် 100 တွင် ၎င်းသည် ပစ္စည်းယူခြင်းကို 99 ကြိမ်၊ အမျိုးအစားခွဲခြင်းကို 95 ကြိမ်နှင့် ရှင်းလင်းသိမ်းဆည်းခြင်းကို 72 ကြိမ် မှန်ကန်စွာ ဆောင်ရွက်နိုင်ခဲ့သည်။",
+     "၎င်း၏ မအောင်မြင်မှု အများစုသည် ယခင်က မမြင်ဖူးသော အရာဝတ္ထုများနှင့် သက်ဆိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-rivet-216fc81b/"
   },
   {
    "id": "curated:medhue-4b-and-2b",
@@ -3152,6 +3138,45 @@
    "share": "s/2027-01/01/feed-dc3b2e8f675e-4bf739b7/"
   },
   {
+   "id": "feed:b9e991443f39",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "org": "Ars Technica",
+   "src": "Ars Technica",
+   "area": "other",
+   "what": "An Ars Technica article on trends in physical AI, covering work, war and robotics supply chains, and signs that growth may slow.",
+   "body": "Ars Technica looks at the trends to watch in physical AI after a big year for the field. The article says these trends are remaking work, war and robotics supply chains.\n\nThe headline also points to warning signs of a possible slowdown. The short feed text does not say what those signs are and gives no figures.\n\nIt is useful for readers who follow robotics as a business or plan to build in this area.",
+   "why": "People building robotics products may need to plan for supply chain changes and a possible slowdown in the field.",
+   "points": [
+    "Ars Technica reviews physical AI trends after a big year for the field.",
+    "The trends cover work, war and robotics supply chains.",
+    "The headline warns of a possible slowdown, but the feed text gives no details.",
+    "It suits readers who follow or build in robotics."
+   ],
+   "seen": "2027-01-01",
+   "by": "claude",
+   "art": "art/library/d1205603b92d6d.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Physical AI ၏ ထူးခြားအောင်မြင်သောနှစ်နှင့်အတူ နှေးကွေးသွားနိုင်ခြေ၏ သတိပေးလက္ခဏာများ ပေါ်ထွက်",
+    "points": [
+     "Ars Technica သည် physical AI နယ်ပယ်အတွက် ထူးခြားအောင်မြင်သောနှစ်အပြီးတွင် ယင်းနယ်ပယ်၏ trend များကို သုံးသပ်ထားသည်။",
+     "ယင်း trend များတွင် လုပ်ငန်းခွင်၊ စစ်ပွဲနှင့် ရိုဘော့နည်းပညာ ထောက်ပံ့ရေးကွင်းဆက်များ ပါဝင်သည်။",
+     "ခေါင်းစဉ်တွင် နှေးကွေးသွားနိုင်ခြေကို သတိပေးထားသော်လည်း feed ပါ စာသားတွင် အသေးစိတ် ဖော်ပြထားခြင်း မရှိပါ။",
+     "ရိုဘော့နည်းပညာကို စောင့်ကြည့်လေ့လာသူများ သို့မဟုတ် တည်ဆောက်နေသူများအတွက် သင့်လျော်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/feed-b9e991443f39-2b9047cd/"
+  },
+  {
    "id": "hf:riverai-org/River-1-Base",
    "kind": "model",
    "date": "2026-12-31",
@@ -3226,6 +3251,54 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/hf-riverai-org-river-1-base-f67775b1/"
+  },
+  {
+   "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "European banks limit online services as AI attack fears grow",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "urls": [
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139"
+    }
+   ],
+   "org": "European banks",
+   "src": "The Record and Newsweek",
+   "area": "other",
+   "what": "At least 18 banks in six countries have restricted online services, The Record reports. In Italy, CSE, which runs systems for more than 200 banks, took online services down until January 4 to fix weak spots that it says AI now makes easy to find. CSE blames AI for a Christmas Eve attack and says no customer money or data was stolen. No authority has linked the problems in the different countries.",
+   "points": [
+    "At least 18 banks in six countries have restricted online services, The Record reports.",
+    "Italy's CSE, which runs systems for over 200 banks, took online services down until January 4.",
+    "CSE is fixing weak spots it says AI makes easy to find, and blames AI for a Christmas Eve attack.",
+    "CSE says no customer money or data was stolen, and no authority has linked the countries' problems."
+   ],
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/c888c1ff9fd559.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "AI တိုက်ခိုက်မှုဆိုင်ရာ စိုးရိမ်မှုများ မြင့်တက်လာသဖြင့် ဥရောပဘဏ်များက အွန်လိုင်းဝန်ဆောင်မှုများကို ကန့်သတ်",
+    "points": [
+     "နိုင်ငံ 6 ခုရှိ အနည်းဆုံး ဘဏ် 18 ခုသည် အွန်လိုင်းဝန်ဆောင်မှုများကို ကန့်သတ်ထားကြောင်း The Record က ဖော်ပြသည်။",
+     "ဘဏ် 200 ကျော်အတွက် စနစ်များကို လည်ပတ်ပေးနေသော အီတလီနိုင်ငံ၏ CSE သည် အွန်လိုင်းဝန်ဆောင်မှုများကို January 4 ရက်အထိ ရပ်ဆိုင်းခဲ့သည်။",
+     "CSE သည် AI ကြောင့် ရှာဖွေရ လွယ်ကူလာသည်ဟု ၎င်းကဆိုသော အားနည်းချက်များကို ပြင်ဆင်နေပြီး ခရစ္စမတ်အကြိုနေ့က တိုက်ခိုက်မှုအတွက် AI ကို အပြစ်တင်ထားသည်။",
+     "ဖောက်သည်များ၏ ငွေကြေး သို့မဟုတ် အချက်အလက်များ ခိုးယူခံရခြင်း မရှိကြောင်း CSE က ဆိုပြီး၊ နိုင်ငံအသီးသီးရှိ ပြဿနာများ ဆက်စပ်နေသည်ဟု မည်သည့်အာဏာပိုင်ကမျှ ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-european-banks-limit-online-services-as-ai-attack-fears-grow-53dbd9d0/"
   },
   {
    "id": "curated:ajax-9b",
@@ -3709,8 +3782,8 @@
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/b94874bf388e0f.webp",
-   "art_by": "reuse",
+   "art": "art/b6806db68a9b6c.webp",
+   "art_by": "flux",
    "my": {
     "title": "စမ်းသပ်မှုများတွင် ChatGPT desktop app က စက်တွင်းရှိ ကုဒ်များကို OpenAI သို့ ပေးပို့ခဲ့",
     "points": [
@@ -3761,8 +3834,8 @@
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/bedd5a9c67c262.webp",
-   "art_by": "reuse",
+   "art": "art/0039b102d9d71e.webp",
+   "art_by": "flux",
    "my": {
     "title": "Claude Desktop က chat ခေါင်းစဉ်များကို လိမ်လည်မှုစစ်ဆေးသည့် ကုမ္ပဏီထံ ပေးပို့ခဲ့",
     "points": [
@@ -3820,8 +3893,8 @@
    "pcnote": "The new RoboCasa365 file is 12.4 GB, so it should just fit your 16 GB. The simulator needs Linux.",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/ea2e3ed36c5bc2.webp",
-   "art_by": "reuse",
+   "art": "art/9c269b175b691f.webp",
+   "art_by": "flux",
    "my": {
     "title": "EgoCraft-4B",
     "points": [
@@ -3922,8 +3995,8 @@
    "pcnote": "A community 4-bit file is about 38 GB, so most of it sits in your system RAM.",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/e67544177f7238.webp",
-   "art_by": "reuse",
+   "art": "art/2d6ef01bee880d.webp",
+   "art_by": "flux",
    "my": {
     "title": "Agnes 3.1 Flash",
     "points": [
@@ -3967,8 +4040,8 @@
    "pcnote": "About 5 GB at 4-bit.",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/8614640a826db8.webp",
-   "art_by": "reuse",
+   "art": "art/ebf0c7f3849657.webp",
+   "art_by": "flux",
    "my": {
     "title": "PhysBrain 1.6 9B Preview",
     "points": [
@@ -4004,8 +4077,8 @@
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/cd2dd301d89a8e.webp",
-   "art_by": "reuse",
+   "art": "art/fe7d1bb258a35a.webp",
+   "art_by": "flux",
    "my": {
     "title": "Optimus Gen 3 ၏ အလိုအလျောက် လုပ်ဆောင်နိုင်မှု ဗီဒီယို",
     "points": [
@@ -4056,8 +4129,8 @@
    "hot": true,
    "seen": "2026-12-31",
    "by": "curated",
-   "art": "art/library/fe80346346da8e.webp",
-   "art_by": "reuse",
+   "art": "art/88bfde8190d5bc.webp",
+   "art_by": "flux",
    "my": {
     "title": "GrimoArena",
     "points": [
@@ -4071,7 +4144,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2026-12-31"
+    "art_ok": "2027-01-01"
    },
    "share": "s/2026-12/31/curated-grimoarena-9dc5553e/"
   },
@@ -4792,8 +4865,8 @@
    "hot": true,
    "seen": "2027-01-01",
    "by": "claude",
-   "art": "art/library/60c0dd207acfae.webp",
-   "art_by": "reuse",
+   "art": "art/582959447f0329.webp",
+   "art_by": "flux",
    "my": {
     "title": "Frontier Radar 6: နည်းပညာဖြင့် ပြန်လည်ထုတ်လုပ်နိုင်သော ခေတ်ကာလရှိ တွေးခေါ်ခြင်း",
     "points": [
@@ -5030,6 +5103,88 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/paper-2612-51192-4e2e381a/"
+  },
+  {
+   "id": "paper:2612.51119",
+   "kind": "paper",
+   "date": "2026-12-31",
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "url": "https://huggingface.co/papers/2612.51119",
+   "src": "Hugging Face Papers",
+   "area": "vlm",
+   "what": "A paper on RoboITT, a method that improves vision-language-action robot policies by replaying failed trials and adding takeovers during the replay.",
+   "body": "RoboITT is a method for improving vision-language-action policies, the models that control robots from images and language. It starts from trials where the robot failed and replays them.\n\nDuring replay, it uses two kinds of takeover: proactive and reactive. The policy is then trained on masked action and defect segments from these trials.\n\nThe summary says this increases success in both simulated and physical tasks, but gives no figures. It is for people who train robot policies and want to make use of failed runs.",
+   "why": "Teams that train robot policies often have many failed runs, and this work shows a way to turn them into training data.",
+   "points": [
+    "RoboITT replays failed robot trials and adds proactive and reactive takeovers.",
+    "Training uses masked action and defect segments.",
+    "The authors report higher success in simulated and physical tasks.",
+    "It is aimed at people training vision-language-action policies for robots."
+   ],
+   "types": [
+    "vla"
+   ],
+   "score": 18,
+   "seen": "2027-01-01",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.51119v1/full_method_compact.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.51119",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.51119"
+   },
+   "my": {
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "points": [
+     "RoboITT သည် ရိုဘော့၏ မအောင်မြင်ခဲ့သော စမ်းသပ်မှုများကို ပြန်လည်ပြသပြီး ကြိုတင်ဝင်ရောက်ထိန်းချုပ်မှု (proactive takeover) နှင့် တုံ့ပြန်ဝင်ရောက်ထိန်းချုပ်မှု (reactive takeover) များကို ထည့်သွင်းသည်။",
+     "လေ့ကျင့်မှုတွင် ဖုံးကွယ်ထားသော (masked) လုပ်ဆောင်ချက်နှင့် ချို့ယွင်းချက် အပိုင်းများကို အသုံးပြုသည်။",
+     "Simulation နှင့် လက်တွေ့လုပ်ငန်းများတွင် အောင်မြင်မှု ပိုမိုမြင့်မားကြောင်း စာရေးသူများက ဖော်ပြထားသည်။",
+     "ရိုဘော့များအတွက် vision-language-action policy များကို လေ့ကျင့်ပေးနေသူများအတွက် ရည်ရွယ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2027-01-01"
+   },
+   "share": "s/2027-01/01/paper-2612-51119-4541b1a7/"
+  },
+  {
+   "id": "curated:cube-sandbox-1-0-preview",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Cube Sandbox 1.0 preview",
+   "url": "https://www.prnewswire.co.uk/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975792.html",
+   "org": "Tencent Cloud",
+   "src": "Tencent Cloud press release",
+   "area": "agents",
+   "what": "An open-source tool that gives each AI agent its own small, closed-off computer to work in. Tencent says one starts in under 60 milliseconds on average. The new version can pause an idle workspace and pick it up again later. There is no date for the final release yet.",
+   "points": [
+    "Tencent Cloud has a 1.0 preview of Cube Sandbox, an open-source tool for running AI agents.",
+    "Each agent gets its own small, closed-off computer, which Tencent says starts in under 60 milliseconds on average.",
+    "The new version can pause an idle workspace and pick it up again later.",
+    "There is no date yet for the final release."
+   ],
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/655ed00edcb741.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Cube Sandbox 1.0 preview",
+    "points": [
+     "Tencent Cloud သည် AI agent များကို လည်ပတ်ရန်အတွက် open-source ကိရိယာဖြစ်သော Cube Sandbox ၏ 1.0 preview ကို ထုတ်ထားသည်။",
+     "Agent တစ်ခုစီသည် သီးခြားပိတ်ထားသော ကွန်ပျူတာငယ်တစ်ခုစီ ရရှိပြီး၊ ယင်းသည် ပျမ်းမျှ 60 milliseconds အောက်အတွင်း စတင်နိုင်သည်ဟု Tencent က ဆိုသည်။",
+     "ဗားရှင်းသစ်သည် အသုံးမပြုဘဲရှိနေသော workspace ကို ခေတ္တရပ်ထားနိုင်ပြီး နောက်မှ ပြန်လည်ဆက်လုပ်နိုင်သည်။",
+     "အပြီးသတ်ဗားရှင်း ထုတ်ဝေမည့်ရက်ကို မသတ်မှတ်ရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-cube-sandbox-1-0-preview-3dfede34/"
   },
   {
    "id": "curated:nvidia-reportedly-puts-6-8-billion-into-chip-part-factories",
@@ -6268,8 +6423,8 @@
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/de3190ccd7f65c.webp",
-   "art_by": "reuse",
+   "art": "art/0451b250a5ab62.webp",
+   "art_by": "flux",
    "my": {
     "title": "UniPR",
     "points": [
@@ -6306,8 +6461,8 @@
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/ab56baa78669c5.webp",
-   "art_by": "reuse",
+   "art": "art/1a1b75b60061a9.webp",
+   "art_by": "flux",
    "my": {
     "title": "AI lab များ၏ တွေ့ရှိချက်များကြောင့် အန္တရာယ်အရှိဆုံး encryption များကို အမေရိကန်က ဖော်ထုတ်ကြေညာ",
     "points": [
@@ -6359,8 +6514,8 @@
    "pc": "cloud",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/bc493a6d20ce5b.webp",
-   "art_by": "reuse",
+   "art": "art/676fa85982ce0a.webp",
+   "art_by": "flux",
    "my": {
     "title": "DofiAvatar",
     "points": [
@@ -7965,6 +8120,59 @@
     "image_checked": "2027-01-01"
    },
    "share": "s/2027-01/01/paper-2612-47935-ddb4e038/"
+  },
+  {
+   "id": "curated:mir-11b-preview",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "mir 11B preview",
+   "url": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model",
+   "urls": [
+    {
+     "name": "Lablup press release",
+     "url": "https://www.lablup.com/press/2026-12-lablup-mir-diffusion-language-model"
+    },
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/lablup-mir-diffusion-language-model-research-previews"
+    }
+   ],
+   "org": "Lablup",
+   "src": "Lablup press release and AI.info",
+   "area": "open",
+   "what": "A Korean company trained this diffusion language model from scratch. It drafts several words at once and then checks them, which made code completion 3.4 times faster than writing one word at a time in the maker's test. It is an early preview with weak scores, such as 28.9% on a Korean knowledge test, and no safety tuning.",
+   "points": [
+    "Korean company Lablup trained this diffusion language model of about 11.9B from scratch.",
+    "It drafts several words at once and then checks them, instead of writing one at a time.",
+    "That made code completion 3.4 times faster in the maker's own test.",
+    "This early preview has no safety tuning and scored just 28.9% on a Korean knowledge test."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "About 11.9B",
+   "pc": "yes",
+   "pcnote": "About 7 GB at 4-bit, but the maker has only tested it on data center GPUs.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/f75d4f6a98624e.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "mir 11B preview",
+    "points": [
+     "ကိုရီးယားကုမ္ပဏီ Lablup သည် 11.9B ခန့်ရှိသော ဤ diffusion language model ကို အစမှစ၍ လေ့ကျင့်ခဲ့သည်။",
+     "၎င်းသည် စကားလုံးတစ်လုံးချင်း ရေးမည့်အစား စကားလုံးအများအပြားကို တစ်ပြိုင်နက် အကြမ်းရေးပြီးနောက် ပြန်လည်စစ်ဆေးသည်။",
+     "ထိုနည်းလမ်းကြောင့် ထုတ်လုပ်သူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် code ဖြည့်စွက်ခြင်းသည် 3.4 ဆ ပိုမြန်ခဲ့သည်။",
+     "ဤအစောပိုင်း preview တွင် ဘေးကင်းရေးဆိုင်ရာ ချိန်ညှိမှု (safety tuning) မပါရှိဘဲ ကိုရီးယား အသိပညာစစ်ဆေးမှုတစ်ခု၌ 28.9% သာ ရရှိခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-mir-11b-preview-6344137f/"
   },
   {
    "id": "curated:groovamusic-producer",
@@ -20289,308 +20497,6 @@
     "my_tries": 1
    },
    "share": "s/feed-8e170930ce66-6f673fb6/"
-  },
-  {
-   "id": "feed:ee8c86c5cccd",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Google DeepMind adds Gemini safeguards on encryption",
-   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "other",
-   "what": "Google DeepMind is rolling out safeguards to stop its latest Gemini models, Carbon and Neon, from helping break encryption. It also plans to update its usage policy.",
-   "body": "Google DeepMind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, The Decoder reports. The goal is to stop them from helping people break encryption. The company also plans to update its usage policy.\n\nGoogle DeepMind says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster move to quantum-resistant encryption.\n\nThe change matters most to developers and security teams who use Gemini for work on encryption.",
-   "why": "Teams using Gemini for security work should watch for the policy update, and those relying on common encryption have another reason to plan upgrades.",
-   "points": [
-    "Google DeepMind is adding safeguards to its Gemini Carbon and Neon models.",
-    "The company plans to update its usage policy.",
-    "It says AI is raising the risk of attacks on widely used encryption.",
-    "The NSA and CISA have called for a faster shift to quantum-resistant encryption."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/library/67fcbdf24b876d.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Google DeepMind က encryption အတွက် Gemini တွင် အကာအကွယ်များ ထပ်ထည့်",
-    "points": [
-     "Google DeepMind သည် ၎င်း၏ Gemini Carbon နှင့် Neon မော်ဒယ်များတွင် အကာအကွယ်များ ထည့်သွင်းလျက်ရှိသည်။",
-     "ကုမ္ပဏီသည် ၎င်း၏ အသုံးပြုမှုမူဝါဒကို update လုပ်ရန် စီစဉ်ထားသည်။",
-     "AI ကြောင့် ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုနေသော encryption များ တိုက်ခိုက်ခံရနိုင်ခြေ မြင့်တက်လာကြောင်း ကုမ္ပဏီက ဆိုသည်။",
-     "NSA နှင့် CISA တို့က quantum ဒဏ်ခံနိုင်သော encryption သို့ ပိုမိုမြန်ဆန်စွာ ကူးပြောင်းရန် တိုက်တွန်းထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-28",
-    "my_tries": 1
-   },
-   "share": "s/feed-ee8c86c5cccd-12ee6f05/"
-  },
-  {
-   "id": "arxiv:2612.43639",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "PointmapVLA",
-   "url": "http://arxiv.org/abs/2612.43639v1",
-   "org": "Dongyoon Hwang et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A vision-language-action model for robots, pretrained with 3D point maps centered on the robot so it can better judge positions and distances.",
-   "body": "PointmapVLA is a robot control model pretrained on robot-centric pointmaps, which give it metric 3D geometry that plain images lack. The authors say it is the first such model pretrained this way at scale.\n\nTraining combined 210.3K robot demonstrations with 10.7M 3D spatial question-and-answer examples. It scores 99.0% on LIBERO, 92.4% on LIBERO-Plus and 78.2% on RoboCasa.\n\nIn real-world tests it beat all compared baselines on every task, including with unseen target heights, lighting and camera viewpoints. It is for robotics researchers working on precise manipulation.",
-   "why": "It suggests that adding 3D geometry during pretraining helps robot models with precise work and changed conditions.",
-   "points": [
-    "PointmapVLA is pretrained on robot-centric pointmaps for 3D understanding and control.",
-    "Training data includes 210.3K robot demonstrations and 10.7M spatial question-and-answer examples.",
-    "It scores 99.0% on LIBERO, 92.4% on LIBERO-Plus and 78.2% on RoboCasa.",
-    "It beat all compared baselines on every real-world task."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/7c817b72d1d515.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "PointmapVLA",
-    "points": [
-     "PointmapVLA ကို 3D နားလည်မှုနှင့် ထိန်းချုပ်မှုအတွက် robot ကို ဗဟိုပြုသော pointmap များပေါ်တွင် ကြိုတင်လေ့ကျင့်ထားသည်။",
-     "Training data တွင် robot သရုပ်ပြမှု 210.3K နှင့် နေရာအနေအထားဆိုင်ရာ အမေးအဖြေ နမူနာ 10.7M ပါဝင်သည်။",
-     "၎င်းသည် LIBERO တွင် 99.0%၊ LIBERO-Plus တွင် 92.4% နှင့် RoboCasa တွင် 78.2% ရမှတ်ရရှိသည်။",
-     "လက်တွေ့ကမ္ဘာရှိ task တိုင်းတွင် နှိုင်းယှဉ်ထားသော baseline အားလုံးကို အနိုင်ရခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/arxiv-2612-43639-8b6759a9/"
-  },
-  {
-   "id": "arxiv:2612.43532",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "FARVLA",
-   "url": "http://arxiv.org/abs/2612.43532v1",
-   "org": "Jiawei Gu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A training pipeline that improves force-aware robot models in simulation, then runs them on real robots.",
-   "body": "FARVLA trains a correction policy for force-aware robot models entirely in simulation. It replays real demonstrations in simulation and trains encoders to align force trends between the two.\n\nThe main model is adapted on data from both domains and then frozen. A residual policy predicts a pose correction and a weight for how strongly to step in.\n\nAcross four primary tasks, mean success is 86.0% in simulation and 72.0% on a real robot. That beats the strongest baseline, TA-VLA, by 22.5 and 6.0 percentage points. It is for researchers working on contact-heavy manipulation.",
-   "why": "It offers a way to refine contact-heavy robot skills without costly reinforcement learning on real hardware.",
-   "points": [
-    "FARVLA trains a residual correction policy entirely in simulation.",
-    "Mean success on four primary tasks is 86.0% in simulation and 72.0% on a real robot.",
-    "It beats TA-VLA by 22.5 points in simulation and 6.0 points on the robot.",
-    "It is for researchers working on contact-heavy robot tasks."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.43532v1/FARVLA_Introduction.png",
-    "credit": "Figure from the paper by Jiawei Gu et al., arXiv 2612.43532",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.43532"
-   },
-   "my": {
-    "title": "FARVLA",
-    "points": [
-     "FARVLA သည် residual correction policy (ကျန်ရှိသောအမှားကို ပြင်ပေးသည့် policy) ကို simulation ထဲတွင်သာ လုံးလုံးလေ့ကျင့်သည်။",
-     "အဓိက task လေးခုတွင် ပျမ်းမျှအောင်မြင်မှုမှာ simulation ၌ 86.0% နှင့် တကယ့် robot ပေါ်တွင် 72.0% ဖြစ်သည်။",
-     "၎င်းသည် TA-VLA ထက် simulation တွင် 22.5 မှတ်နှင့် robot ပေါ်တွင် 6.0 မှတ် ပိုသာသည်။",
-     "ထိတွေ့မှုများစွာပါဝင်သော robot task များကို လုပ်ကိုင်နေသည့် သုတေသီများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-29"
-   },
-   "share": "s/arxiv-2612-43532-4368c345/"
-  },
-  {
-   "id": "arxiv:2612.43483",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "Ananke-WorldModel",
-   "url": "http://arxiv.org/abs/2612.43483v1",
-   "org": "Zhongping Ji",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A world model for visual planning that represents image features as points in hyperbolic space and predicts how actions move them.",
-   "body": "Ananke-WorldModel targets a problem in visual planning: predictions over long rollouts can become very uneven across directions. In the author's tests, covariance condition numbers of baseline models ranged from 10^5 to nearly 10^7 at step 50.\n\nThe model places visual features on a product of hyperboloids. A causal Transformer uses recent observations and actions to predict a rotation and a Lorentz boost for each four-dimensional block.\n\nThe paper studies how the choice of embedding affects planning in planar pushing, navigation through a doorway and two-joint reaching. It is for world model and planning researchers.",
-   "why": "It explores a geometric way to handle uneven long-range predictions, which matter to planners that rely on learned dynamics.",
-   "points": [
-    "The model represents visual features as points on a product of hyperboloids.",
-    "Baseline condition numbers ranged from 10^5 to nearly 10^7 at step 50.",
-    "A causal Transformer predicts a rotation and Lorentz boost for each block.",
-    "Tests cover planar pushing, doorway navigation and two-joint reaching."
-   ],
-   "types": [
-    "world"
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/b3ad1fea238223.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Ananke-WorldModel",
-    "points": [
-     "ဤ model သည် visual feature များကို hyperboloid များ၏ product ပေါ်ရှိ အမှတ်များအဖြစ် ကိုယ်စားပြုသည်။",
-     "Step 50 တွင် baseline ၏ condition number များသည် 10^5 မှ 10^7 နီးပါးအထိ ရှိခဲ့သည်။",
-     "Causal Transformer တစ်ခုက block တစ်ခုစီအတွက် rotation နှင့် Lorentz boost ကို ခန့်မှန်းသည်။",
-     "စမ်းသပ်မှုများတွင် မျက်နှာပြင်ပေါ် တွန်းရွှေ့ခြင်း၊ တံခါးပေါက်ဖြတ် သွားလာခြင်းနှင့် အဆစ်နှစ်ခုဖြင့် လှမ်းယူခြင်းတို့ ပါဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/arxiv-2612-43483-bf0cf0aa/"
-  },
-  {
-   "id": "arxiv:2612.43260",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "DexTacMimic",
-   "url": "http://arxiv.org/abs/2612.43260v1",
-   "org": "Yibiao Hu et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A framework for two-handed robot manipulation that combines vision and touch to correct grasps and track progress through long tasks.",
-   "body": "DexTacMimic adds touch to robot policies that learn from demonstrations. Changes in fingertip force can reveal a slip before the object visibly moves, which gives the hand time to respond.\n\nOne part, the Visuotactile Action Policy, adjusts wrist and finger commands at every control step using forces at the palms and fingertips. A Hierarchical Touch World Model estimates grasp stability and task progress, then predicts the next subgoal.\n\nOn the LiftTray task with reduced friction, it raises success by 16 percentage points over a vision-only version. It is for researchers working on dexterous robot hands.",
-   "why": "It shows that touch can help robot hands catch slips that cameras miss during long tasks.",
-   "points": [
-    "DexTacMimic uses palm and fingertip forces to correct grasps at every control step.",
-    "A touch world model estimates grasp stability and predicts the next subgoal.",
-    "Success on low-friction LiftTray rises 16 percentage points over a vision-only version.",
-    "It is for researchers working on two-handed dexterous manipulation."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/a6728e4873ef1d.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "DexTacMimic",
-    "points": [
-     "DexTacMimic သည် control step တိုင်းတွင် ဆုပ်ကိုင်မှုကို ပြင်ဆင်ရန် လက်ဖဝါးနှင့် လက်ချောင်းထိပ်မှ အားများကို အသုံးပြုသည်။",
-     "Touch world model တစ်ခုက ဆုပ်ကိုင်မှု တည်ငြိမ်ခြင်း ရှိမရှိကို အကဲဖြတ်ပြီး နောက်ထပ် subgoal ကို ခန့်မှန်းသည်။",
-     "ပွတ်တိုက်အားနည်းသော LiftTray တွင် အောင်မြင်မှုသည် အမြင်ကိုသာ အသုံးပြုသည့် version ထက် ရာခိုင်နှုန်းမှတ် 16 မှတ် မြင့်တက်သည်။",
-     "လက်နှစ်ဖက်ဖြင့် ကျွမ်းကျင်စွာ ကိုင်တွယ်ခြင်းကို လေ့လာနေသည့် သုတေသီများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/arxiv-2612-43260-54d8fb8f/"
-  },
-  {
-   "id": "curated:litchi-world",
-   "kind": "post",
-   "date": "2026-12-26",
-   "title": "Litchi World",
-   "url": "https://www.globenewswire.com/news-release/2026/12/26/3427481/0/en/litchi-world-white-paper-reports-real-world-robot-validation-of-simulation-trained-policies.html",
-   "urls": [
-    {
-     "name": "GlobeNewswire",
-     "url": "https://www.globenewswire.com/news-release/2026/12/26/3427481/0/en/litchi-world-white-paper-reports-real-world-robot-validation-of-simulation-trained-policies.html"
-    }
-   ],
-   "org": "LITCHI",
-   "src": "LITCHI's press release on GlobeNewswire",
-   "area": "vlm",
-   "what": "A Beijing company's robot simulator, where coding agents help build the training scenes. Skills trained only in simulation then ran on a real robot: turning a lemon in the hand worked in 30 of 30 tries, peeling a cucumber in 19 of 20 and scanning a barcode in 8 of 10. These are the company's own results, and it plans to open the code in stages.",
-   "points": [
-    "Beijing company LITCHI has a robot simulator where coding agents help build the training scenes.",
-    "Skills trained only in simulation then ran on a real robot.",
-    "It turned a lemon in 30 of 30 tries, peeled cucumbers in 19 of 20, scanned barcodes in 8 of 10.",
-    "These are the company's own results, and it plans to open the code in stages."
-   ],
-   "hot": true,
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/5a3ee8902eed5b.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Litchi World",
-    "points": [
-     "ဘေဂျင်းအခြေစိုက် ကုမ္ပဏီ LITCHI တွင် coding agent များက training မြင်ကွင်းများ တည်ဆောက်ရာ၌ ကူညီပေးသည့် robot simulator တစ်ခု ရှိသည်။",
-     "Simulation ထဲတွင်သာ လေ့ကျင့်ထားသော စွမ်းရည်များကို ထို့နောက် robot အစစ်ပေါ်တွင် လုပ်ဆောင်စေခဲ့သည်။",
-     "ရှောက်သီးလှည့်ခြင်းကို အကြိမ် 30 တွင် 30 ကြိမ်၊ သခွားသီးအခွံနွှာခြင်းကို 20 တွင် 19 ကြိမ်၊ barcode scan ဖတ်ခြင်းကို 10 တွင် 8 ကြိမ် အောင်မြင်ခဲ့သည်။",
-     "ဤရလဒ်များမှာ ကုမ္ပဏီ၏ ကိုယ်ပိုင်ရလဒ်များဖြစ်ပြီး code ကို အဆင့်လိုက် ဖွင့်ပေးရန် စီစဉ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-31"
-   },
-   "share": "s/curated-litchi-world-28ffd61d/"
-  },
-  {
-   "id": "curated:viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m",
-   "kind": "post",
-   "date": "2026-12-26",
-   "title": "Viral OpenFrontier-10K dataset made a small model worse at math",
-   "url": "https://huggingface.co/empero-ai/OpenFrontier-4B-Qwen3.5-SFT",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/empero-ai/OpenFrontier-4B-Qwen3.5-SFT"
-    }
-   ],
-   "org": "Empero",
-   "src": "Empero's model card on Hugging Face",
-   "area": "research",
-   "what": "Empero trained Qwen3.5-4B on a popular new reasoning dataset and measured the result. The original model got 449 of 500 math problems right, and the trained one got 333. Empero says most of the dataset's reasoning is incomplete, so models learn to answer too soon. It is one math test with one training run per setting.",
-   "points": [
-    "Empero trained Qwen3.5-4B on the popular OpenFrontier-10K reasoning dataset, and its math results got worse.",
-    "The original model got 449 of 500 math problems right, while the trained one got 333.",
-    "Empero says most of the dataset's reasoning is incomplete, so models learn to answer too soon.",
-    "The finding rests on one math test, with one training run per setting."
-   ],
-   "hot": true,
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/50d31818e22d0e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "လူကြိုက်များနေသော OpenFrontier-10K dataset ကြောင့် မော်ဒယ်ငယ်တစ်ခု၏ သင်္ချာစွမ်းရည် ကျဆင်း",
-    "points": [
-     "Empero သည် Qwen3.5-4B ကို လူကြိုက်များသော OpenFrontier-10K reasoning dataset ဖြင့် လေ့ကျင့်ခဲ့ရာ ၎င်း၏ သင်္ချာရလဒ်များ ကျဆင်းသွားခဲ့သည်။",
-     "မူလမော်ဒယ်သည် သင်္ချာပုစ္ဆာ 500 တွင် 449 ပုဒ် မှန်ခဲ့ပြီး လေ့ကျင့်ပြီးသော မော်ဒယ်မှာမူ 333 ပုဒ်သာ မှန်ခဲ့သည်။",
-     "Dataset ပါ reasoning (ဆင်ခြင်တွေးတောမှု) အများစုသည် မပြည့်စုံသဖြင့် မော်ဒယ်များက စောလွန်းစွာ အဖြေပေးတတ်လာကြောင်း Empero က ဆိုသည်။",
-     "ဤတွေ့ရှိချက်သည် setting တစ်ခုလျှင် လေ့ကျင့်မှုတစ်ကြိမ်သာ ပြုလုပ်ထားသော သင်္ချာစမ်းသပ်မှုတစ်ခုတည်းအပေါ် အခြေခံထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-28",
-    "my_tries": 1
-   },
-   "share": "s/curated-viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m-f0982078/"
   }
  ]
 }
