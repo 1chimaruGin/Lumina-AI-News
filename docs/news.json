@@ -2540,6 +2540,92 @@
  ],
  "items": [
   {
+   "id": "curated:uni-merge-qwen3-8-27b",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Uni-Merge Qwen3.8-27B",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "One open VLM made by blending 10 specialist models into Qwen3.8-27B, with no new training. In the makers' own tests it beat plain Qwen3.8-27B on 23 of 24 benchmarks, with the biggest jumps in hard science questions, math and coding. Nobody outside has checked the scores yet.",
+   "size": "27B",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "The ready 4-bit file is about 17.7 GB, plus 0.9 GB for the vision part, a bit over your 16 GB.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-uni-merge-qwen3-8-27b-5e760d96/"
+  },
+  {
+   "id": "curated:big-ai-companies-hire-outside-safety-auditors",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Big AI companies hire outside safety auditors",
+   "url": "https://letsdatascience.com/news/semafor-ai-labs-hire-outside-safety-auditors-under-white-hou-820c52fc",
+   "urls": [
+    {
+     "name": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/semafor-ai-labs-hire-outside-safety-auditors-under-white-hou-820c52fc"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
+    }
+   ],
+   "org": "White House and eight AI companies",
+   "src": "Let's Data Science and AI Weekly, on a Semafor report",
+   "area": "other",
+   "what": "US intelligence chief Jay Clayton told Semafor that the companies in a White House AI safety deal met its December 31 deadline to hire outside auditors. They include OpenAI, Anthropic, Google, Meta, SpaceX, NVIDIA, Amazon and Microsoft. The deal is voluntary, the auditors were not named, and there is no agreed test yet for what counts as safe.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-big-ai-companies-hire-outside-safety-auditors-a49bdf28/"
+  },
+  {
+   "id": "curated:gemini-flash-api-prices-double",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Gemini Flash API prices double",
+   "url": "https://ai.google.dev/pricing",
+   "urls": [
+    {
+     "name": "Google Gemini API pricing",
+     "url": "https://ai.google.dev/pricing"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027"
+    }
+   ],
+   "org": "Google",
+   "src": "Google's Gemini API pricing page and AI Weekly",
+   "area": "frontier",
+   "what": "From January 1, Gemini 3.8 Flash and 3.6 Flash cost developers twice as much: $1.50 per million tokens in and $7.50 out on the standard tier. Google had listed the change in advance, and the cheaper Flash-Lite stays the same.",
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-gemini-flash-api-prices-double-01589b3d/"
+  },
+  {
+   "id": "curated:lfm2-5-350m-tiny-image",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "LFM2.5-350M Tiny Image",
+   "url": "https://huggingface.co/m3at/LFM2.5-350M-Tiny-Image-Exp",
+   "org": "m3at",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A tiny picture model that is fast enough to redraw the image on every key you press. It takes about 34 thousandths of a second on a MacBook-class M4 Pro chip. Pictures are small, 256 x 256, and the maker calls it a quick personal experiment built on a Liquid AI language model.",
+   "size": "About 0.95B",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The download is only about 1.8 GB, and the card includes steps for NVIDIA GPUs.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-lfm2-5-350m-tiny-image-8cde51ef/"
+  },
+  {
    "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
    "kind": "post",
    "date": "2027-01-01",
