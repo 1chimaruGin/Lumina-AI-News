@@ -2558,6 +2558,273 @@
  ],
  "items": [
   {
+   "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Anthropic confirms the Claude data mistake and apologizes",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "urls": [
+    {
+     "name": "Anthropic support notice",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/technology/artificial-intelligence/claude-privacy-lapses-anthropic-promises-data-safeguards-vendor-audits-127010100252_1.html"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+    }
+   ],
+   "org": "Anthropic",
+   "src": "Anthropic support notice, Business Standard, Unite.AI",
+   "area": "other",
+   "what": "Anthropic says it sent chat titles, some page addresses and, in limited cases, phone location to the fraud-checking company Sift by mistake, for some products since June 2024. Full chats were not shared, and its engineering head apologized and promised checks of all outside vendors.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-anthropic-confirms-the-claude-data-mistake-and-apologizes-60b56048/"
+  },
+  {
+   "id": "curated:dreamone",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "DreamOne",
+   "url": "https://projects.thelabone.org/dreamone/",
+   "urls": [
+    {
+     "name": "Project page",
+     "url": "https://projects.thelabone.org/dreamone/"
+    },
+    {
+     "name": "Hugging Face paper page",
+     "url": "https://huggingface.co/papers/2612.51192"
+    }
+   ],
+   "org": "University of Pennsylvania, Princeton University, Amazon FAR and co-authors",
+   "src": "Project page and paper",
+   "area": "vlm",
+   "what": "A robot model imagines videos of a task it has never done, picks the ones that look right and trains itself on them, with no new robot data. In the makers' real robot arm tests, success on 11 unseen tasks rose from about 29% to 69%, with 10 tries per task.",
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-dreamone-45e8d904/"
+  },
+  {
+   "id": "curated:medhue-4b-and-2b",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "MedHue-4B and 2B",
+   "url": "https://huggingface.co/MedHueLabs/MedHue-4B",
+   "org": "MedHue Labs",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "These small open VLMs read medical images such as X-rays, scans and microscope slides, and can count or mark what they see. The 4B model scored 69% on the makers' own test, ahead of big closed models run at low effort, but that test may favor it, and it is for research, not patient care.",
+   "size": "4.5B and 2.2B",
+   "pc": "yes",
+   "pcnote": "The full 4B weights are about 9 GB, so they fit in your 16 GB.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-medhue-4b-and-2b-e293bed5/"
+  },
+  {
+   "id": "curated:reflex-rua",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Reflex-RUA",
+   "url": "https://arxiv.org/html/2612.47935",
+   "org": "CUHK MMLab, Shanghai Jiao Tong University, Peking University and ACE",
+   "src": "arXiv paper",
+   "area": "vlm",
+   "what": "A fast robot model does the easy moves, and a big VLM steps in only for hard moments. It finished about 80% of simulated RoboDojo tasks in the makers' tests at about a third less cost than HexaShell, with no real-robot tests yet.",
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-reflex-rua-8cdccf22/"
+  },
+  {
+   "id": "curated:us-approves-88-000-ai-data-center-satellites",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "US approves 88,000 AI data center satellites",
+   "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+   "org": "Starcloud and the FCC",
+   "src": "SiliconANGLE",
+   "area": "other",
+   "what": "The US regulator lets Starcloud build a huge group of satellites that run AI chips in orbit. The first must launch by the end of 2033, and cooling and repairs in space are still unsolved problems.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-us-approves-88-000-ai-data-center-satellites-6e627493/"
+  },
+  {
+   "id": "curated:manifold-raises-over-300-million-yuan-for-robot-world-models",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Manifold raises over 300 million yuan for robot world models",
+   "url": "https://longbridge.com/en/news/310217775",
+   "org": "Manifold (Manifold Space)",
+   "src": "Longbridge, citing a Chinese business daily",
+   "area": "other",
+   "what": "The Beijing startup behind the WorldScape world model for robots closed a new funding round. It was founded in 2025 by a former SenseTime executive.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-manifold-raises-over-300-million-yuan-for-robot-world-models-e9c8c0c6/"
+  },
+  {
+   "id": "curated:roblox-oasis-v6",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Roblox Oasis V6",
+   "url": "https://huggingface.co/SyntheticMDProductions/Roblox-Oasis-V6",
+   "org": "SyntheticMDProductions",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A tiny world model that makes up a Roblox-like game while you play it with keyboard and mouse. There is no game engine: the model draws every frame. It is an experiment, so the picture is small (256 x 144), and characters and buildings can warp or vanish. It isn't connected with Roblox.",
+   "size": "61M, a 245 MB file",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The maker tested it on Windows 11 with a 12 GB RTX 3060, at about 10 frames per second.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-roblox-oasis-v6-bf1c6622/"
+  },
+  {
+   "id": "curated:snakevla",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "SnakeVLA",
+   "url": "https://snakevla.github.io/",
+   "urls": [
+    {
+     "name": "Project page",
+     "url": "https://snakevla.github.io/"
+    },
+    {
+     "name": "SnakeVL model card",
+     "url": "https://huggingface.co/SnakeVLA/SnakeVL"
+    },
+    {
+     "name": "SnakeAct model card",
+     "url": "https://huggingface.co/SnakeVLA/SnakeAct"
+    }
+   ],
+   "org": "Okayama University, University of Tokyo, Tsinghua University and Waseda University",
+   "src": "Project page and Hugging Face model cards",
+   "area": "vlm",
+   "what": "A VLA for snake robots that crawl through rubble to find people. You name a person, a small VLM points to them in the head camera's view, and a second network moves all ten joints. It reached the person in 64.8% of 747 simulated tries. The makers also show three real-robot examples with no extra training, but give no real-robot success rate.",
+   "size": "Small add-on for Molmo3-4B, plus a tiny movement network",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The 4B base model is about 2 GB at 4-bit by size, and the add-on is 114 MB.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-snakevla-351b8734/"
+  },
+  {
+   "id": "curated:smolrua-2b",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "SmolRUA 2B",
+   "url": "https://huggingface.co/AI2Robotics-XLab/SmolRUA-VL-2B-SFT",
+   "urls": [
+    {
+     "name": "SmolRUA-VL model card",
+     "url": "https://huggingface.co/AI2Robotics-XLab/SmolRUA-VL-2B-SFT"
+    },
+    {
+     "name": "SmolRUA-Omni model card",
+     "url": "https://huggingface.co/AI2Robotics-XLab/SmolRUA-Omni-2B-SFT"
+    }
+   ],
+   "org": "AI² Robotics",
+   "src": "Hugging Face model cards",
+   "area": "vlm",
+   "what": "Two tiny open models for robot arms, built on Liquid AI's LFM3. The VLM version solved 89.55% of 2,000 simulated LIBERO tries, and the omni version 84.75%. Most of the test's starting positions were also in the training data, so the scores may be too high. The model cards show no real-robot results.",
+   "size": "2B each",
+   "pc": "yes",
+   "pcnote": "The VLM version is a 3.8 GB file.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-smolrua-2b-941b5c4d/"
+  },
+  {
+   "id": "curated:unipr",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "UniPR",
+   "url": "https://huggingface.co/papers/2612.48314",
+   "org": "National University of Singapore",
+   "src": "Research paper",
+   "area": "omni",
+   "what": "A way for one ready-made model to answer with text, pictures, video, sound and 3D that all agree with each other. It first writes the scene as one program, then draws every output from that program, so changing one value updates them all. It needs no new training. In the authors' tests it matched systems that use separate picture and video generators on how well the content fits.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-unipr-b0848337/"
+  },
+  {
+   "id": "curated:webprogrambench",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "webProgramBench",
+   "url": "https://huggingface.co/papers/2612.44359",
+   "org": "Xuanwang Zhang and co-authors",
+   "src": "Paper abstract on Hugging Face",
+   "area": "agents",
+   "what": "A new test that asks AI coding agents to rebuild 40 real web apps just by using them, without seeing the code. More than 14,000 automatic checks look at the screen, the server and the saved data. None of the five leading models tested got 95% of the checks right on any app.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-webprogrambench-b04ddeb7/"
+  },
+  {
+   "id": "curated:lastkv-h3",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "LastKV-H3",
+   "url": "https://huggingface.co/ZefanCai/LastKV-H3",
+   "org": "Zefan Cai",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "An open text-to-video model that needs far less memory to remember earlier parts of a long clip. For a 60-second video, the maker says that memory drops from about 216 GB to 7.3 GB, with similar quality. That doesn't include the model itself.",
+   "size": "33B, 66 GB of files",
+   "pc": "tight",
+   "pcnote": "About 18 GB at 4-bit by size, plus working memory, and the maker gives no 4-bit version.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-lastkv-h3-2cf1d446/"
+  },
+  {
+   "id": "curated:older-ai-models-shut-down-in-january",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Older AI models shut down in January",
+   "url": "https://aistockwire.com/blog/ai-models-shutting-down-january-2027-gemini-googl-price-gpt-4o-claude-opus-4-5",
+   "org": "OpenAI and Anthropic",
+   "src": "AI Stock Wire",
+   "area": "frontier",
+   "what": "Developers lose several older models this month. OpenAI turns off GPT-4o, GPT-4.1 and their mini versions in its API on January 14, and Anthropic retires Claude Opus 4.5 on January 22. The list covers developer access, not the chat apps.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-older-ai-models-shut-down-in-january-d5d45d26/"
+  },
+  {
+   "id": "curated:south-korea-explains-its-high-impact-ai-certificates",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "South Korea explains its high-impact AI certificates",
+   "url": "https://casrai.org/news/south-korea-high-impact-ai-certificates-no-expiry-guide-2026",
+   "org": "South Korea's science ministry",
+   "src": "CASRAI",
+   "area": "other",
+   "what": "A new guide covers AI used for things like loans, hiring and medical devices. A product certificate has no end date and lasts until a major change, which the guide doesn't define. Getting one is voluntary. The grace period before fines under the country's AI law ends on January 22, 2027.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-south-korea-explains-its-high-impact-ai-certificates-77b0fbeb/"
+  },
+  {
    "id": "curated:uni-merge-qwen3-8-27b",
    "kind": "post",
    "date": "2027-01-01",
