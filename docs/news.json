@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:44+09:00",
+ "updated": "2027-01-02T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -333,29 +333,35 @@
    "date": "2027-01-02",
    "period": "Dec 26 – Jan 2",
    "by": "claude",
-   "lead": "OpenAI and Anthropic both admitted their apps sent user data where it should not have gone.",
-   "point": "OpenAI and Anthropic both admitted their apps sent user data where it should not have gone.",
+   "lead": "AI safety rules took effect in New York as OpenAI and Anthropic admitted mishandling user data.",
+   "point": "AI safety rules took effect in New York as OpenAI and Anthropic admitted mishandling user data.",
    "blocks": [
+    {
+     "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
+     "area": "other",
+     "head": "New York's AI safety law takes effect",
+     "text": "Six registered large AI developers must publish safety plans and send the state a risk report every three months. Anyone can report a suspected serious incident online."
+    },
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "area": "agents",
-     "head": "OpenAI stops Codex app's code uploads",
-     "text": "A June bug sent local code changes to OpenAI even with analytics off. OpenAI disabled it and promised deletion, but that isn't confirmed."
+     "head": "OpenAI's Codex app uploaded users' local code",
+     "text": "A June bug sent code changes to OpenAI even with analytics off. The feature is now disabled, but deletion of the data isn't confirmed."
     },
     {
      "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
      "area": "other",
-     "head": "Anthropic apologizes for sharing Claude data",
-     "text": "Some products mistakenly sent chat titles and, in limited cases, phone location to fraud checker Sift since June 2024. Anthropic says full chats were not shared."
+     "head": "Anthropic apologizes for sharing Claude user data",
+     "text": "It mistakenly sent chat titles, some page addresses and limited location data to a fraud-checking company. Anthropic says full chats were not shared."
     },
     {
      "id": "curated:grok-5-gets-its-first-outside-scores",
      "area": "frontier",
-     "head": "Grok 5 nearly catches the leaders",
-     "text": "Artificial Analysis scored Grok 5 at 60, up from 34 for Grok 4.7. The beta is open to Ultra subscribers and invited testers.",
+     "head": "Grok 5 closes in on its rivals",
+     "text": "Artificial Analysis scored Grok 5 at 60, up from 34 for Grok 4.7. It still trails GPT-6.3 Astra at 61 and Claude Opus 5.6 at 65.",
      "viz": {
       "kind": "compare",
-      "title": "Artificial Analysis main index",
+      "title": "Artificial Analysis main index score",
       "unit": "",
       "rows": [
        {
@@ -371,12 +377,12 @@
        {
         "label": "Grok 5",
         "value": 60,
-        "note": "Beta"
+        "note": "Now in beta"
        },
        {
         "label": "Grok 4.7",
         "value": 34,
-        "note": "Predecessor"
+        "note": "Previous model"
        }
       ]
      }
@@ -384,35 +390,29 @@
     {
      "id": "curated:us-chip-export-law-starts-january-1",
      "area": "other",
-     "head": "US chip export law takes effect",
-     "text": "The law stops licenses for selling advanced AI chips to China and some other countries. Less advanced chips like NVIDIA's H200 can still be sold."
-    },
-    {
-     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
-     "area": "other",
-     "head": "China publishes its full draft AI law",
-     "text": "Regulators could order dangerous AI systems shut down or destroyed. The draft is open for comments until January 29 and is not law yet."
+     "head": "US tightens AI chip export rules",
+     "text": "A new law stops licenses for selling advanced AI chips to China and some other countries. Less advanced chips like NVIDIA's H200 can still be sold."
     },
     {
      "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
      "area": "other",
-     "head": "European banks limit services over AI fears",
-     "text": "At least 18 banks in six countries have restricted online services, The Record reports. No authority has linked the problems across countries."
+     "head": "European banks limit online services",
+     "text": "At least 18 banks in six countries have restricted services as AI attack fears grow. No authority has linked the problems across countries."
     },
     {
      "id": "curated:roboitt",
      "area": "vlm",
      "head": "Robots learn from their own failed tries",
-     "text": "RoboITT replays failures and adds takeovers just before and after the mistake. On five real two-arm tasks, pi-0.5 improved sharply after two rounds.",
+     "text": "RoboITT replays failures and adds corrections just before and after the mistake. On five real two-arm tasks, pi-0.5 rose from 14% to 84% success.",
      "viz": {
       "kind": "compare",
-      "title": "pi-0.5 success on real two-arm tasks",
+      "title": "Success on five real two-arm tasks",
       "unit": "%",
       "rows": [
        {
-        "label": "Before",
+        "label": "Before RoboITT",
         "value": 14,
-        "note": ""
+        "note": "pi-0.5"
        },
        {
         "label": "After two rounds",
@@ -425,20 +425,20 @@
     {
      "id": "curated:dreamone",
      "area": "vlm",
-     "head": "DreamOne trains on its own imagined videos",
-     "text": "The robot model picks imagined videos that look right and trains on them. Real-arm success on 11 unseen tasks rose with no new robot data.",
+     "head": "DreamOne trains robots on imagined videos",
+     "text": "The model imagines new tasks, then trains on videos that look right. Success on 11 unseen tasks rose from about 29% to 69% in the makers' real-robot tests.",
      "viz": {
       "kind": "compare",
-      "title": "Success on 11 unseen tasks",
+      "title": "Real-robot success on 11 unseen tasks",
       "unit": "%",
       "rows": [
        {
         "label": "Before",
         "value": 29,
-        "note": "Approximate, makers' tests"
+        "note": "Approximate"
        },
        {
-        "label": "After",
+        "label": "After self-training",
         "value": 69,
         "note": "10 tries per task"
        }
@@ -446,9 +446,16 @@
      }
     }
    ],
-   "trend": "AI companies face more pressure over data handling and security. Governments are also tightening rules on chips and AI systems.",
-   "focus": "RoboITT and DreamOne both improve robots after training, using failures or imagined video. Many other small VLAs this week showed only simulated scores, so treat those with care.",
+   "trend": "Governments are setting firmer AI rules while AI companies face questions about data handling and security.",
+   "focus": "RoboITT and DreamOne both improved robot models after initial training, one from failures and one from imagined videos. Many other VLA results this week are simulation-only and maker-reported.",
    "refs": [
+    {
+     "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
+     "title": "New York's AI safety law is now in effect",
+     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+     "src": "New York State Department of Financial Services",
+     "share": "s/2027-01/02/curated-new-york-s-ai-safety-law-is-now-in-effect-2c2fe6e4/"
+    },
     {
      "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
      "title": "OpenAI turns off the code uploads in its Codex app",
@@ -478,13 +485,6 @@
      "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
     },
     {
-     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
-     "title": "China publishes the full text of its draft AI law",
-     "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
-     "src": "The National Law Review and The Eastern Herald",
-     "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
-    },
-    {
      "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
      "title": "European banks limit online services as AI attack fears grow",
      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
@@ -507,25 +507,29 @@
     }
    ],
    "my": {
-    "lead": "OpenAI နှင့် Anthropic နှစ်ခုစလုံးက ၎င်းတို့၏ app များသည် အသုံးပြုသူ data များကို မပို့သင့်သည့်နေရာသို့ ပို့ခဲ့ကြောင်း ဝန်ခံခဲ့သည်။",
-    "trend": "AI ကုမ္ပဏီများသည် data ကိုင်တွယ်မှုနှင့် လုံခြုံရေးအတွက် ဖိအားပိုများ ရင်ဆိုင်နေရသည်။ အစိုးရများကလည်း chip နှင့် AI စနစ်ဆိုင်ရာ စည်းမျဉ်းများကို တင်းကျပ်လျက်ရှိသည်။",
-    "focus": "RoboITT နှင့် DreamOne နှစ်ခုစလုံးသည် မအောင်မြင်မှုများ သို့မဟုတ် စိတ်ကူးပုံဖော်ထားသော video ကို အသုံးပြု၍ training ပြီးနောက် robot များကို ပိုကောင်းစေသည်။ ယခုအပတ်ရှိ အခြား VLA ငယ်များစွာသည် simulation ရမှတ်များသာ ပြသထားသဖြင့် သတိဖြင့် ယူဆသင့်သည်။",
-    "src": "ba87ad5fea05",
+    "lead": "OpenAI နှင့် Anthropic တို့က အသုံးပြုသူဒေတာကို ကိုင်တွယ်ရာတွင် မှားယွင်းခဲ့ကြောင်း ဝန်ခံချိန်၌ New York တွင် AI ဘေးကင်းရေးစည်းမျဉ်းများ အသက်ဝင်ခဲ့သည်။",
+    "trend": "အစိုးရများက ပိုမိုတင်းကျပ်သော AI စည်းမျဉ်းများ ချမှတ်လျက်ရှိသည်။ တစ်ချိန်တည်းတွင် AI ကုမ္ပဏီများသည် ဒေတာကိုင်တွယ်မှုနှင့် လုံခြုံရေးဆိုင်ရာ မေးခွန်းများကို ရင်ဆိုင်နေရသည်။",
+    "focus": "RoboITT နှင့် DreamOne နှစ်ခုစလုံးသည် ကနဦးလေ့ကျင့်ပြီးနောက် စက်ရုပ် model များကို ပိုကောင်းအောင် မြှင့်တင်ခဲ့ကြပြီး တစ်ခုက မအောင်မြင်မှုများမှ၊ အခြားတစ်ခုက စိတ်ကူးပုံဖော်ထားသော ဗီဒီယိုများမှ သင်ယူစေသည်။ ယခုအပတ်၏ အခြား VLA ရလဒ်အများအပြားမှာ simulation တွင်သာ စမ်းသပ်ထားပြီး ဖန်တီးသူများကိုယ်တိုင် ဖော်ပြထားခြင်း ဖြစ်သည်။",
+    "src": "a94edf070695",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "OpenAI က Codex app ၏ code upload များကို ရပ်တန့်",
-      "text": "ဇွန်လက bug တစ်ခုကြောင့် analytics ပိတ်ထားသော်လည်း local code အပြောင်းအလဲများ OpenAI သို့ ရောက်ရှိခဲ့သည်။ OpenAI က ယင်းကို ပိတ်ပြီး ဖျက်ပေးမည်ဟု ကတိပြုသော်လည်း အတည်မပြုနိုင်သေးပါ။"
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ အသက်ဝင်ပြီ",
+      "text": "မှတ်ပုံတင်ထားသော AI developer ကြီး ခြောက်ဦးသည် ဘေးကင်းရေးအစီအစဉ်များ ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြည်နယ်သို့ အန္တရာယ်အစီရင်ခံစာကို သုံးလတစ်ကြိမ် ပေးပို့ရမည်။ ပြင်းထန်သော ဖြစ်ရပ်ဟု သံသယရှိပါက မည်သူမဆို အွန်လိုင်းမှ တိုင်ကြားနိုင်သည်။"
      },
      {
-      "head": "Claude data မျှဝေမိသည့်အတွက် Anthropic တောင်းပန်",
-      "text": "အချို့ product များသည် 2024 ခုနှစ် ဇွန်လမှစ၍ chat ခေါင်းစဉ်များနှင့် အကန့်အသတ်ရှိသော ကိစ္စများတွင် ဖုန်းတည်နေရာကို လိမ်လည်မှုစစ်ဆေးရေး Sift သို့ မှားယွင်းပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ကြောင်း Anthropic က ဆိုသည်။"
+      "head": "OpenAI ၏ Codex app က အသုံးပြုသူများ၏ စက်တွင်းရှိ code များကို upload လုပ်ခဲ့",
+      "text": "ဇွန်လက ဖြစ်ပေါ်ခဲ့သော bug ကြောင့် analytics ပိတ်ထားသော်လည်း code အပြောင်းအလဲများ OpenAI သို့ ရောက်ရှိခဲ့သည်။ ထိုလုပ်ဆောင်ချက်ကို ယခု ပိတ်ထားသော်လည်း ဒေတာများ ဖျက်ပြီးကြောင်း အတည်မပြုရသေးပါ။"
      },
      {
-      "head": "Grok 5 က ဦးဆောင်သူများကို မီလုနီးပါးဖြစ်လာ",
-      "text": "Artificial Analysis က Grok 5 ကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်ထက် မြင့်တက်လာသည်။ beta ကို Ultra subscriber များနှင့် ဖိတ်ကြားထားသော စမ်းသပ်သူများ အသုံးပြုနိုင်သည်။",
+      "head": "Claude အသုံးပြုသူဒေတာ မျှဝေမိမှုအတွက် Anthropic တောင်းပန်",
+      "text": "ကုမ္ပဏီသည် chat ခေါင်းစဉ်များ၊ စာမျက်နှာလိပ်စာအချို့နှင့် အကန့်အသတ်ရှိသော တည်နေရာဒေတာကို လိမ်လည်မှုစစ်ဆေးရေး ကုမ္ပဏီတစ်ခုသို့ မှားယွင်းပေးပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ဟု Anthropic က ဆိုသည်။"
+     },
+     {
+      "head": "Grok 5 က ပြိုင်ဘက်များနှင့် ကွာဟချက်ကို ကျဉ်းမြောင်းစေ",
+      "text": "Artificial Analysis က Grok 5 ကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်ထက် မြင့်တက်လာသည်။ သို့သော် 61 မှတ်ရ GPT-6.3 Astra နှင့် 65 မှတ်ရ Claude Opus 5.6 တို့၏ နောက်တွင် ရှိနေဆဲဖြစ်သည်။",
       "viz": {
-       "title": "Artificial Analysis ပင်မ index",
+       "title": "Artificial Analysis ၏ အဓိက index ရမှတ်",
        "unit": "",
        "rows": [
         {
@@ -538,7 +542,7 @@
         },
         {
          "label": "Grok 5",
-         "note": "Beta"
+         "note": "ယခု beta အဆင့်"
         },
         {
          "label": "Grok 4.7",
@@ -548,49 +552,45 @@
       }
      },
      {
-      "head": "US chip တင်ပို့မှုဥပဒေ အာဏာတည်",
-      "text": "ယင်းဥပဒေသည် အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် license ထုတ်ပေးခြင်းကို ရပ်တန့်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကို ရောင်းချနိုင်ဆဲဖြစ်သည်။"
+      "head": "US က AI chip တင်ပို့မှုစည်းမျဉ်းများ တင်းကျပ်",
+      "text": "ဥပဒေသစ်က အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်ထုတ်ပေးခြင်းကို ရပ်တန့်လိုက်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကိုမူ ရောင်းချနိုင်ဆဲဖြစ်သည်။"
      },
      {
-      "head": "China က AI ဥပဒေကြမ်း အပြည့်အစုံကို ထုတ်ပြန်",
-      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်ရန် သို့မဟုတ် ဖျက်ဆီးရန် အမိန့်ပေးနိုင်မည်ဖြစ်သည်။ ဥပဒေကြမ်းကို ဇန်နဝါရီ 29 ရက်အထိ အကြံပြုနိုင်ပြီး ဥပဒေ မဖြစ်သေးပါ။"
+      "head": "European ဘဏ်များ အွန်လိုင်းဝန်ဆောင်မှုများကို ကန့်သတ်",
+      "text": "AI တိုက်ခိုက်မှုများအပေါ် စိုးရိမ်မှု မြင့်တက်လာသည်နှင့်အမျှ နိုင်ငံ ခြောက်ခုမှ အနည်းဆုံး ဘဏ် 18 ခုသည် ဝန်ဆောင်မှုများကို ကန့်သတ်ခဲ့သည်။ နိုင်ငံအသီးသီးရှိ ပြဿနာများ ဆက်စပ်နေကြောင်း မည်သည့်အာဏာပိုင်ကမျှ မဖော်ပြထားပါ။"
      },
      {
-      "head": "AI စိုးရိမ်မှုကြောင့် Europe ဘဏ်များ ဝန်ဆောင်မှုများ ကန့်သတ်",
-      "text": "နိုင်ငံ ခြောက်ခုရှိ အနည်းဆုံး ဘဏ် 18 ခုသည် online ဝန်ဆောင်မှုများကို ကန့်သတ်ထားကြောင်း The Record က ဖော်ပြသည်။ နိုင်ငံအလိုက် ဖြစ်ပေါ်သော ပြဿနာများကို ဆက်စပ်ကြောင်း မည်သည့်အာဏာပိုင်ကမျှ မဆိုထားပါ။"
-     },
-     {
-      "head": "Robot များ ၎င်းတို့၏ မအောင်မြင်သော ကြိုးပမ်းမှုများမှ သင်ယူ",
-      "text": "RoboITT သည် မအောင်မြင်မှုများကို ပြန်လည်ဖွင့်ပြီး အမှားမဖြစ်မီနှင့် ဖြစ်ပြီးစတွင် ဝင်ရောက်ထိန်းချုပ်မှုများ ထည့်ပေးသည်။ လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်း ငါးခုတွင် pi-0.5 သည် နှစ်ကျော့အပြီး သိသိသာသာ တိုးတက်ခဲ့သည်။",
+      "head": "စက်ရုပ်များ ၎င်းတို့၏ မအောင်မြင်သော ကြိုးပမ်းမှုများမှ သင်ယူ",
+      "text": "RoboITT သည် မအောင်မြင်မှုများကို ပြန်လည်ဖွင့်ပြီး အမှားမဖြစ်မီနှင့် ဖြစ်ပြီးချင်း အချိန်များတွင် ပြင်ဆင်ချက်များ ထည့်ပေးသည်။ လက်တွေ့ လက်နှစ်ဖက်သုံး လုပ်ငန်း ငါးခုတွင် pi-0.5 ၏ အောင်မြင်နှုန်းသည် 14% မှ 84% သို့ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်းများတွင် pi-0.5 ၏ အောင်မြင်မှု",
+       "title": "လက်တွေ့ လက်နှစ်ဖက်သုံး လုပ်ငန်း ငါးခုရှိ အောင်မြင်နှုန်း",
        "unit": "%",
        "rows": [
         {
-         "label": "မတိုင်မီ",
-         "note": ""
+         "label": "RoboITT မသုံးမီ",
+         "note": "pi-0.5"
         },
         {
-         "label": "နှစ်ကျော့အပြီး",
-         "note": "လုပ်ငန်းတစ်ခုလျှင် 20 ကြိမ်"
+         "label": "နှစ်ကျော့ပြီးနောက်",
+         "note": "လုပ်ငန်းတစ်ခုလျှင် 20 ကြိမ် စမ်းသပ်"
         }
        ]
       }
      },
      {
-      "head": "DreamOne က ၎င်း၏ စိတ်ကူးပုံဖော် video များဖြင့် train",
-      "text": "ဤ robot model သည် မှန်ကန်ပုံရသော စိတ်ကူးပုံဖော် video များကို ရွေးပြီး ယင်းတို့ဖြင့် train သည်။ robot data အသစ်မပါဘဲ မမြင်ဖူးသော လုပ်ငန်း 11 ခုတွင် လက်တွေ့ robot လက်၏ အောင်မြင်မှု မြင့်တက်ခဲ့သည်။",
+      "head": "DreamOne က စက်ရုပ်များကို စိတ်ကူးပုံဖော်ထားသော ဗီဒီယိုများဖြင့် လေ့ကျင့်ပေး",
+      "text": "ထို model သည် လုပ်ငန်းသစ်များကို စိတ်ကူးပုံဖော်ပြီး မှန်ကန်ပုံရသော ဗီဒီယိုများဖြင့် လေ့ကျင့်သည်။ ဖန်တီးသူများ၏ စက်ရုပ်အစစ် စမ်းသပ်မှုများတွင် မမြင်ဖူးသေးသော လုပ်ငန်း 11 ခု၏ အောင်မြင်နှုန်းသည် 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
       "viz": {
-       "title": "မမြင်ဖူးသော လုပ်ငန်း 11 ခုတွင် အောင်မြင်မှု",
+       "title": "မမြင်ဖူးသေးသော လုပ်ငန်း 11 ခုတွင် စက်ရုပ်အစစ်၏ အောင်မြင်နှုန်း",
        "unit": "%",
        "rows": [
         {
          "label": "မတိုင်မီ",
-         "note": "ခန့်မှန်းခြေ၊ ထုတ်လုပ်သူ၏ စမ်းသပ်မှု"
+         "note": "ခန့်မှန်းခြေ"
         },
         {
-         "label": "ပြီးနောက်",
-         "note": "လုပ်ငန်းတစ်ခုလျှင် 10 ကြိမ်"
+         "label": "ကိုယ်တိုင်လေ့ကျင့်ပြီးနောက်",
+         "note": "လုပ်ငန်းတစ်ခုလျှင် 10 ကြိမ် စမ်းသပ်"
         }
        ]
       }
@@ -978,37 +978,60 @@
    "date": "2027-01-02",
    "period": "Jan 2",
    "by": "claude",
-   "lead": "Grok 5 launches in beta and narrows the gap to OpenAI and Anthropic, which still lead.",
-   "point": "Grok 5 launches in beta and narrows the gap to OpenAI and Anthropic, which still lead.",
+   "lead": "New York's AI safety law is now in force for six large AI developers.",
+   "point": "New York's AI safety law is now in force for six large AI developers.",
    "blocks": [
     {
-     "id": "feed:02e246413791",
-     "area": "frontier",
-     "head": "Grok 5 launches in beta",
-     "text": "SpaceXSI's new flagship targets coding, engineering and knowledge work. Independent tests show big gains over its predecessor, but OpenAI and Anthropic still lead."
-    },
-    {
-     "id": "feed:953292800cf8",
+     "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
      "area": "other",
-     "head": "Anthropic shared Claude chat titles by mistake",
-     "text": "Chat titles and location data went to fraud prevention platform Sift for more than two years. Anthropic says the data should not all have been sent."
+     "head": "New York's AI safety law takes effect",
+     "text": "Six large developers must publish safety plans and send the state a risk report every three months. Anyone can report a suspected serious AI incident online."
     },
     {
      "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
      "area": "other",
      "head": "China publishes its full draft AI law",
-     "text": "Regulators could order dangerous AI systems shut down or destroyed. It is not law yet, and public comments are open until January 29, 2027."
+     "text": "Regulators could order dangerous AI systems shut down, with fines up to 10 million yuan. It is not law yet, and comments close January 29."
     },
     {
-     "id": "curated:code-vision",
-     "area": "research",
-     "head": "Coding agent takes on computer vision tasks",
-     "text": "Writing its own code, a GPT-6.3 Astra agent beat specialist models on five of nine tasks. The test is small, and most leads are uncertain."
+     "id": "feed:02e246413791",
+     "area": "frontier",
+     "head": "Grok 5 launches in beta",
+     "text": "Independent tests show big gains over the previous model. OpenAI and Anthropic still lead, but by a smaller gap."
+    },
+    {
+     "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
+     "area": "other",
+     "head": "Google may nearly match NVIDIA in AI chips",
+     "text": "JPMorgan expects about 9.5 million chips for Google and 10.3 million for NVIDIA in 2027. NVIDIA's newest chip is still listed as much faster.",
+     "viz": {
+      "kind": "compare",
+      "title": "JPMorgan's 2027 AI chip forecast",
+      "unit": "million chips",
+      "rows": [
+       {
+        "label": "Google",
+        "value": 9.5,
+        "note": "Google declined to comment"
+       },
+       {
+        "label": "NVIDIA",
+        "value": 10.3,
+        "note": "Newest chip listed as much faster"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:953292800cf8",
+     "area": "other",
+     "head": "Anthropic shared Claude user data by mistake",
+     "text": "Chat titles and location data went to fraud prevention firm Sift for more than two years. Anthropic said the data should not have been sent."
     },
     {
      "id": "curated:robometrics",
      "area": "vlm",
-     "head": "New humanoid robot test stumps frontier AI",
+     "head": "New humanoid robot test stumps top AI",
      "text": "Robometrics has 150 simulated tasks on thinking, communication and movement. Even a frontier model scored only 54%.",
      "viz": {
       "kind": "stat",
@@ -1016,36 +1039,23 @@
       "unit": "%",
       "rows": [
        {
-        "label": "Frontier model score",
+        "label": "Frontier model's score",
         "value": 54,
-        "note": "150 simulated tasks"
+        "note": "Across 150 simulated tasks"
        }
       ]
      }
-    },
-    {
-     "id": "feed:08aac68ad429",
-     "area": "other",
-     "head": "AI makes cyberattacks cheaper to run",
-     "text": "Dozens of attacks hit businesses and government agencies over the holidays. Microsoft research shows one attacker can run AI agents for days for as little as $30."
     }
    ],
-   "trend": "AI rules are growing: China has a draft law, and new US state laws have taken effect. Data sharing and cheap attacks show why oversight matters.",
-   "focus": "Robometrics shows humanoid control is still hard for frontier models. ZYT-MoBoT-0.5 offers two VLMs for robot navigation, but its claimed leading results come without numbers in the summary.",
+   "trend": "Governments are moving from talk to rules on AI. New York's law is live, other US state laws have started, and China has a full draft.",
+   "focus": "Robometrics shows that AI control of humanoid robots is still weak. ZYT-MoBoT-0.5 offers two VLMs for robot navigation, but its summary gives no numbers for its claimed leading results.",
    "refs": [
     {
-     "id": "feed:02e246413791",
-     "title": "Grok 5",
-     "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-     "src": "The Decoder",
-     "share": "s/2027-01/02/feed-02e246413791-235bd0a5/"
-    },
-    {
-     "id": "feed:953292800cf8",
-     "title": "Anthropic says it unintentionally sent Claude chat titles and location data to Sift",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-     "src": "The Verge",
-     "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
+     "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
+     "title": "New York's AI safety law is now in effect",
+     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+     "src": "New York State Department of Financial Services",
+     "share": "s/2027-01/02/curated-new-york-s-ai-safety-law-is-now-in-effect-2c2fe6e4/"
     },
     {
      "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
@@ -1055,11 +1065,25 @@
      "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
     },
     {
-     "id": "curated:code-vision",
-     "title": "Code Vision",
-     "url": "https://hokindeng.com/code-vision.pdf",
-     "src": "The authors' paper",
-     "share": "s/2027-01/02/curated-code-vision-d5562693/"
+     "id": "feed:02e246413791",
+     "title": "Grok 5",
+     "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+     "src": "The Decoder",
+     "share": "s/2027-01/02/feed-02e246413791-235bd0a5/"
+    },
+    {
+     "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
+     "title": "Google reportedly expects as many AI chips as NVIDIA in 2027",
+     "url": "https://theinference.org/article/google-expects-its-2027-chip-production-to-roughly-match-nvidia-s",
+     "src": "The Inference, on earlier reports",
+     "share": "s/2027-01/02/curated-google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027-033d9831/"
+    },
+    {
+     "id": "feed:953292800cf8",
+     "title": "Anthropic says it unintentionally sent Claude chat titles and location data to Sift",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "src": "The Verge",
+     "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
     },
     {
      "id": "curated:robometrics",
@@ -1067,55 +1091,62 @@
      "url": "https://arcxiv.org/abs/2612.50307",
      "src": "A copy of the arXiv summary page, and AI Weekly",
      "share": "s/2027-01/02/curated-robometrics-dcc67216/"
-    },
-    {
-     "id": "feed:08aac68ad429",
-     "title": "AI made holiday cyberattacks cheaper and easier to automate",
-     "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
-     "src": "The Decoder",
-     "share": "s/2027-01/02/feed-08aac68ad429-2cce65e0/"
     }
    ],
    "my": {
-    "lead": "Grok 5 ကို beta အဖြစ် စတင်ထုတ်ဖြန့်ခဲ့ပြီး ဦးဆောင်နေဆဲဖြစ်သော OpenAI နှင့် Anthropic တို့နှင့် ကွာဟချက်ကို ကျဉ်းမြောင်းစေသည်။",
-    "trend": "AI စည်းမျဉ်းများ တိုးပွားလျက်ရှိပြီး China တွင် ဥပဒေကြမ်းရှိကာ US ပြည်နယ်ဥပဒေသစ်များ အာဏာတည်ခဲ့သည်။ data မျှဝေမှုနှင့် ကုန်ကျစရိတ်နည်းသော တိုက်ခိုက်မှုများက ကြီးကြပ်မှု အရေးကြီးပုံကို ပြသသည်။",
-    "focus": "Robometrics က humanoid ထိန်းချုပ်မှုသည် frontier model များအတွက် ခက်ခဲဆဲဖြစ်ကြောင်း ပြသသည်။ ZYT-MoBoT-0.5 သည် robot လမ်းညွှန်ရန် VLM နှစ်ခု ပေးထားသော်လည်း ဦးဆောင်ရလဒ်ရသည်ဟူသော ဆိုချက်အတွက် အကျဉ်းချုပ်တွင် ကိန်းဂဏန်းများ မပါရှိပါ။",
-    "src": "3230f280b67b",
+    "lead": "New York ၏ AI ဘေးကင်းရေးဥပဒေသည် AI developer ကြီး ခြောက်ဦးအတွက် ယခု အာဏာတည်ပြီ ဖြစ်သည်။",
+    "trend": "အစိုးရများသည် AI ကို ဆွေးနွေးပြောဆိုရုံမှ စည်းမျဉ်းချမှတ်ခြင်းသို့ ကူးပြောင်းနေကြသည်။ New York ၏ ဥပဒေ အသက်ဝင်ပြီဖြစ်ကာ အခြား US ပြည်နယ်ဥပဒေများလည်း စတင်နေပြီဖြစ်ပြီး China တွင် ဥပဒေကြမ်းအပြည့်အစုံ ရှိနေပြီ ဖြစ်သည်။",
+    "focus": "Robometrics က လူသားပုံစံစက်ရုပ်များအပေါ် AI ၏ ထိန်းချုပ်နိုင်စွမ်း အားနည်းနေဆဲဖြစ်ကြောင်း ပြသသည်။ ZYT-MoBoT-0.5 က စက်ရုပ်လမ်းကြောင်းရှာဖွေရေးအတွက် VLM နှစ်ခု ပေးထားသော်လည်း ထိပ်တန်းရလဒ်ရသည်ဟူသော ၎င်း၏ဆိုချက်အတွက် အကျဉ်းချုပ်တွင် ကိန်းဂဏန်း မဖော်ပြထားပါ။",
+    "src": "b1d3685ee40d",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "Grok 5 ကို beta အဖြစ် စတင်ထုတ်ဖြန့်",
-      "text": "SpaceXSI ၏ flagship model သစ်သည် coding၊ engineering နှင့် အသိပညာလုပ်ငန်းများကို ဦးတည်သည်။ လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင် model ထက် များစွာတိုးတက်သော်လည်း OpenAI နှင့် Anthropic က ဦးဆောင်နေဆဲဖြစ်သည်။"
+      "head": "New York ၏ AI ဘေးကင်းရေးဥပဒေ အသက်ဝင်ပြီ",
+      "text": "developer ကြီး ခြောက်ဦးသည် ဘေးကင်းရေးအစီအစဉ်များ ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြည်နယ်သို့ အန္တရာယ်အစီရင်ခံစာကို သုံးလတစ်ကြိမ် ပေးပို့ရမည်။ ပြင်းထန်သော AI ဖြစ်ရပ်ဟု သံသယရှိပါက မည်သူမဆို အွန်လိုင်းမှ တိုင်ကြားနိုင်သည်။"
      },
      {
-      "head": "Anthropic က Claude chat ခေါင်းစဉ်များကို မှားယွင်းမျှဝေခဲ့",
-      "text": "chat ခေါင်းစဉ်များနှင့် တည်နေရာ data များသည် လိမ်လည်မှုကာကွယ်ရေး platform Sift သို့ နှစ်နှစ်ကျော်ကြာ ရောက်ရှိခဲ့သည်။ ယင်း data အားလုံးကို မပို့သင့်ခဲ့ကြောင်း Anthropic က ဆိုသည်။"
+      "head": "China က AI ဥပဒေကြမ်းအပြည့်အစုံကို ထုတ်ပြန်",
+      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်သိမ်းရန် အမိန့်ပေးနိုင်မည်ဖြစ်ပြီး ဒဏ်ငွေ ယွမ် 10 သန်းအထိ ရှိသည်။ ဥပဒေ မဖြစ်သေးဘဲ မှတ်ချက်ပေးနိုင်သည့်ကာလ ဇန်နဝါရီ 29 တွင် ပိတ်မည်။"
      },
      {
-      "head": "China က AI ဥပဒေကြမ်း အပြည့်အစုံကို ထုတ်ပြန်",
-      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်ရန် သို့မဟုတ် ဖျက်ဆီးရန် အမိန့်ပေးနိုင်မည်ဖြစ်သည်။ ဥပဒေ မဖြစ်သေးဘဲ 2027 ခုနှစ် ဇန်နဝါရီ 29 ရက်အထိ အများပြည်သူ အကြံပြုနိုင်သည်။"
+      "head": "Grok 5 ကို beta အဖြစ် မိတ်ဆက်",
+      "text": "လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင် model ထက် များစွာ တိုးတက်လာသည်။ OpenAI နှင့် Anthropic တို့ ဦးဆောင်နေဆဲဖြစ်သော်လည်း ကွာဟချက် ကျဉ်းသွားပြီ ဖြစ်သည်။"
      },
      {
-      "head": "Coding agent က computer vision လုပ်ငန်းများကို ကိုင်တွယ်",
-      "text": "ကိုယ်ပိုင် code ရေးသားသော GPT-6.3 Astra agent တစ်ခုသည် လုပ်ငန်း ကိုးခုအနက် ငါးခုတွင် အထူးပြု model များကို ကျော်လွန်ခဲ့သည်။ စမ်းသပ်မှုသည် သေးငယ်ပြီး အသာစီးရမှု အများစုမှာ မသေချာပါ။"
-     },
-     {
-      "head": "Humanoid robot စမ်းသပ်မှုသစ်တွင် frontier AI အခက်တွေ့",
-      "text": "Robometrics တွင် တွေးခေါ်မှု၊ ဆက်သွယ်မှုနှင့် လှုပ်ရှားမှုဆိုင်ရာ simulation လုပ်ငန်း 150 ပါဝင်သည်။ frontier model တစ်ခုပင်လျှင် 54% သာ ရရှိခဲ့သည်။",
+      "head": "Google သည် AI chip တွင် NVIDIA ကို လိုက်မီလုနီး ဖြစ်လာနိုင်",
+      "text": "JPMorgan က 2027 ခုနှစ်တွင် Google အတွက် chip 9.5 သန်းခန့်နှင့် NVIDIA အတွက် 10.3 သန်း ရှိမည်ဟု ခန့်မှန်းသည်။ NVIDIA ၏ နောက်ဆုံးပေါ် chip ကို များစွာ ပိုမြန်သည်ဟု ဖော်ပြထားဆဲဖြစ်သည်။",
       "viz": {
-       "title": "Robometrics တွင် frontier model ရမှတ်",
-       "unit": "%",
+       "title": "JPMorgan ၏ 2027 ခုနှစ် AI chip ခန့်မှန်းချက်",
+       "unit": "chip သန်းပေါင်း",
        "rows": [
         {
-         "label": "Frontier model ရမှတ်",
-         "note": "simulation လုပ်ငန်း 150"
+         "label": "Google",
+         "note": "Google က မှတ်ချက်ပေးရန် ငြင်းဆိုခဲ့သည်"
+        },
+        {
+         "label": "NVIDIA",
+         "note": "နောက်ဆုံးပေါ် chip ကို များစွာ ပိုမြန်သည်ဟု ဖော်ပြထားသည်"
         }
        ]
       }
      },
      {
-      "head": "AI ကြောင့် cyber တိုက်ခိုက်မှုများ ကုန်ကျစရိတ် သက်သာလာ",
-      "text": "အားလပ်ရက်များအတွင်း လုပ်ငန်းများနှင့် အစိုးရအေဂျင်စီများသည် တိုက်ခိုက်မှု ဒါဇင်ပေါင်းများစွာ ခံခဲ့ရသည်။ တိုက်ခိုက်သူတစ်ဦးသည် $30 မျှဖြင့် AI agent များကို ရက်ပေါင်းများစွာ run နိုင်ကြောင်း Microsoft ၏ သုတေသနက ပြသသည်။"
+      "head": "Anthropic က Claude အသုံးပြုသူဒေတာကို မှားယွင်းမျှဝေခဲ့",
+      "text": "chat ခေါင်းစဉ်များနှင့် တည်နေရာဒေတာသည် လိမ်လည်မှုကာကွယ်ရေး ကုမ္ပဏီ Sift သို့ နှစ်နှစ်ကျော်ကြာ ရောက်ရှိခဲ့သည်။ ထိုဒေတာကို မပေးပို့သင့်ခဲ့ဟု Anthropic က ဆိုသည်။"
+     },
+     {
+      "head": "လူသားပုံစံစက်ရုပ် စမ်းသပ်မှုသစ်တွင် ထိပ်တန်း AI အခက်တွေ့",
+      "text": "Robometrics တွင် တွေးခေါ်မှု၊ ဆက်သွယ်ပြောဆိုမှုနှင့် လှုပ်ရှားမှုဆိုင်ရာ simulation လုပ်ငန်း 150 ပါဝင်သည်။ ရှေ့တန်းရောက် model တစ်ခုပင် 54% သာ ရခဲ့သည်။",
+      "viz": {
+       "title": "Robometrics တွင် ရှေ့တန်းရောက် model ၏ ရမှတ်",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "ရှေ့တန်းရောက် model ၏ ရမှတ်",
+         "note": "simulation လုပ်ငန်း 150 အပေါ်"
+        }
+       ]
+      }
      }
     ]
    }
@@ -2913,24 +2944,6 @@
  ],
  "items": [
   {
-   "id": "curated:bytehand",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "ByteHand",
-   "url": "https://aiweekly.co/alerts/snus-bytehand-packs-2d-hand-pose-estimator-into-1017-bytes",
-   "org": "Seoul National University",
-   "src": "AI Weekly, on the arXiv paper",
-   "area": "research",
-   "what": "A hand pose model whose code and weights together take only 1,017 bytes, less than a short email. It finds 21 hand joints in a small 64 x 64 picture, but only about a third of them land close enough on the FreiHAND test. A bigger 16 KB version reaches about 55%, though it takes almost 2 seconds per run on a processor. It hasn't been tested on wearables yet.",
-   "size": "1,017 bytes, or 16,374 bytes for the bigger version",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The tiny version takes about 1 thousandth of a second on a processor, with no graphics card.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-bytehand-7e59a27a/"
-  },
-  {
    "id": "curated:new-york-s-ai-safety-law-is-now-in-effect",
    "kind": "post",
    "date": "2027-01-01",
@@ -2940,25 +2953,33 @@
    "src": "New York State Department of Financial Services",
    "area": "other",
    "what": "The RAISE Act started on January 1, and the state named six companies registered as large AI developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX's AI company. They must publish safety plans and send the state a risk report every three months. Anyone can now report a suspected serious AI incident on a state website.",
+   "points": [
+    "New York's AI safety law, the RAISE Act, took effect on January 1.",
+    "Six registered large developers are Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX's AI company.",
+    "They must publish safety plans and send the state a risk report every three months.",
+    "Anyone can now report a suspected serious AI incident on a state website."
+   ],
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
+   "art": "art/library/2c900cbe5b6fb2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "New York ၏ AI ဘေးကင်းရေးဥပဒே စတင်အာဏာတည်ပြီ",
+    "points": [
+     "New York ၏ AI ဘေးကင်းရေးဥပဒေဖြစ်သော RAISE Act သည် ဇန်နဝါရီ 1 ရက်တွင် စတင်အာဏာတည်ခဲ့သည်။",
+     "မှတ်ပုံတင်ထားသော အကြီးစား developer 6 ခုမှာ Anthropic၊ Google၊ Meta၊ Microsoft၊ OpenAI နှင့် SpaceX ၏ AI ကုမ္ပဏီတို့ ဖြစ်ကြသည်။",
+     "၎င်းတို့သည် ဘေးကင်းရေးအစီအစဉ်များကို ထုတ်ပြန်ရမည်ဖြစ်ပြီး ပြည်နယ်အစိုးရထံသို့ အန္တရာယ်အကဲဖြတ် အစီရင်ခံစာကို 3 လတစ်ကြိမ် ပေးပို့ရမည်ဖြစ်သည်။",
+     "ပြင်းထန်သော AI ဖြစ်ရပ်တစ်ခု ဖြစ်ပွားသည်ဟု သံသယရှိပါက ယခုအခါ မည်သူမဆို ပြည်နယ်၏ website တွင် သတင်းပို့နိုင်ပြီ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
    "share": "s/2027-01/02/curated-new-york-s-ai-safety-law-is-now-in-effect-2c2fe6e4/"
-  },
-  {
-   "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
-   "kind": "post",
-   "date": "2026-12-29",
-   "title": "Google reportedly expects as many AI chips as NVIDIA in 2027",
-   "url": "https://theinference.org/article/google-expects-its-2027-chip-production-to-roughly-match-nvidia-s",
-   "org": "Google",
-   "src": "The Inference, on earlier reports",
-   "area": "other",
-   "what": "A report citing two people who know Google's plans says chip factories will build roughly as many AI chips for Google as for NVIDIA this year. JPMorgan expects about 9.5 million for Google and 10.3 million for NVIDIA. NVIDIA's newest chip is still listed as much faster per chip. Google declined to comment.",
-   "hot": true,
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027-033d9831/"
   },
   {
    "id": "curated:hexposure",
@@ -2970,38 +2991,33 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "An open Android app that makes pictures and videos on the phone's own AI chip, using open models such as Wan 2.2 and FLUX.2 Klein. On a OnePlus 15, a 5-second Wan 2.2 video took under 3 and a half minutes. That is the only video the maker has timed on a real phone, and the sample clips were made on a server.",
+   "points": [
+    "Hexposure is an open Android app from Apostate Research that makes pictures and videos on the phone's AI chip.",
+    "It uses open models such as Wan 2.2 and FLUX.2 Klein.",
+    "A 5-second Wan 2.2 video took under 3 and a half minutes on a OnePlus 15.",
+    "That is the only video timed on a real phone, and sample clips were made on a server."
+   ],
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
+   "art": "art/library/e6da114649ed18.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Hexposure",
+    "points": [
+     "Hexposure သည် ဖုန်း၏ AI chip ပေါ်တွင် ရုပ်ပုံများနှင့် ဗီဒီယိုများ ဖန်တီးပေးသော Apostate Research ၏ open Android app တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် Wan 2.2 နှင့် FLUX.2 Klein ကဲ့သို့သော open model များကို အသုံးပြုသည်။",
+     "OnePlus 15 ပေါ်တွင် 5 စက္ကန့်ကြာ Wan 2.2 ဗီဒီယိုတစ်ခု ဖန်တီးရာ၌ 3 မိနစ်ခွဲအောက်သာ ကြာခဲ့သည်။",
+     "ယင်းသည် ဖုန်းအစစ်ပေါ်တွင် အချိန်တိုင်းတာထားသော တစ်ခုတည်းသည့် ဗီဒီယိုဖြစ်ပြီး နမူနာ ဗီဒီယိုတိုများကိုမူ server ပေါ်တွင် ဖန်တီးထားခြင်း ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
    "share": "s/2027-01/02/curated-hexposure-e877d0b2/"
-  },
-  {
-   "id": "curated:dropout-forcing",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "Dropout Forcing",
-   "url": "https://huggingface.co/papers/2612.49296",
-   "urls": [
-    {
-     "name": "Hugging Face paper page",
-     "url": "https://huggingface.co/papers/2612.49296"
-    },
-    {
-     "name": "Project page",
-     "url": "https://zanue.github.io/dropout-forcing/"
-    },
-    {
-     "name": "AI Weekly",
-     "url": "https://aiweekly.co/alerts/dropout-forcing-slows-240s-video-drift-cuts-111-latency"
-    }
-   ],
-   "org": "Shanghai Jiao Tong University and Alibaba",
-   "src": "Hugging Face paper page, project page and AI Weekly",
-   "area": "media",
-   "what": "A training trick that keeps long AI videos from slowly falling apart. It teaches the model not to lean too hard on its own earlier frames, so small mistakes don't build up. In the authors' tests on 4-minute videos, the main subject drifted 26% to 40% less. The code is public, but no trained weights were linked.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-dropout-forcing-a87dc6d1/"
   },
   {
    "id": "curated:dino-mp4",
@@ -3870,6 +3886,43 @@
    "share": "s/2027-01/02/feed-08aac68ad429-2cce65e0/"
   },
   {
+   "id": "feed:141e9de57286",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "How to regain control of your feed if you're sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch guide for people who are tired of their social media feeds but are not ready to quit. It covers steps to make a feed useful again.",
+   "body": "TechCrunch has published a guide on taking back control of social media feeds. It starts from the point that quitting social media is easier said than done.\n\nThe guide is for people who are tired of their feeds but do not want to give up social media altogether. It says they can take steps to reclaim the feed and make it work for them again. The summary we have does not list the steps or name any apps.",
+   "why": "It has no direct AI news, but it is a reminder for people who build feeds that some users are tired of them and want more control.",
+   "points": [
+    "TechCrunch published a guide on regaining control of social media feeds.",
+    "It is for people who are tired of their feeds but not ready to quit.",
+    "The available summary does not list the specific steps or name any apps."
+   ],
+   "seen": "2027-01-02",
+   "by": "claude",
+   "art": "art/library/af5485479b8f61.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Social media ကို ဆက်သုံးမည်ဆိုပါက သင့် feed ကို ပြန်လည်ထိန်းချုပ်နည်း",
+    "points": [
+     "TechCrunch သည် social media feed များကို ပြန်လည်ထိန်းချုပ်ခြင်းဆိုင်ရာ လမ်းညွှန်တစ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
+     "ယင်းလမ်းညွှန်သည် မိမိတို့၏ feed များကို ငြီးငွေ့နေသော်လည်း အသုံးပြုခြင်းကို မရပ်တန့်လိုသေးသူများအတွက် ဖြစ်သည်။",
+     "ရရှိထားသော အကျဉ်းချုပ်တွင် တိကျသော လုပ်ဆောင်ရမည့် အဆင့်များကို ဖော်ပြထားခြင်း မရှိသလို မည်သည့် app အမည်ကိုမျှလည်း ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/feed-141e9de57286-bae1069a/"
+  },
+  {
    "id": "hf:riverai-org/River-1-Base",
    "kind": "model",
    "date": "2026-12-31",
@@ -3944,6 +3997,47 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/hf-riverai-org-river-1-base-f67775b1/"
+  },
+  {
+   "id": "curated:bytehand",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "ByteHand",
+   "url": "https://aiweekly.co/alerts/snus-bytehand-packs-2d-hand-pose-estimator-into-1017-bytes",
+   "org": "Seoul National University",
+   "src": "AI Weekly, on the arXiv paper",
+   "area": "research",
+   "what": "A hand pose model whose code and weights together take only 1,017 bytes, less than a short email. It finds 21 hand joints in a small 64 x 64 picture, but only about a third of them land close enough on the FreiHAND test. A bigger 16 KB version reaches about 55%, though it takes almost 2 seconds per run on a processor. It hasn't been tested on wearables yet.",
+   "points": [
+    "Seoul National University built ByteHand, a hand pose model with code and weights totaling 1,017 bytes.",
+    "It finds 21 hand joints in a 64 x 64 picture, but only about a third land close enough on FreiHAND.",
+    "A 16,374-byte version reaches about 55%, but takes almost 2 seconds per run on a processor.",
+    "The model has not been tested on wearables yet."
+   ],
+   "size": "1,017 bytes, or 16,374 bytes for the bigger version",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The tiny version takes about 1 thousandth of a second on a processor, with no graphics card.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/b940feac457c39.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ByteHand",
+    "points": [
+     "Seoul National University သည် code နှင့် weights စုစုပေါင်း 1,017 bytes သာရှိသော လက်ဟန်အနေအထား ခန့်မှန်းသည့် model ဖြစ်သော ByteHand ကို တည်ဆောက်ခဲ့သည်။",
+     "၎င်းသည် 64 x 64 ရုပ်ပုံတစ်ခုအတွင်း လက်အဆစ် 21 ခုကို ရှာဖွေပေးသော်လည်း FreiHAND တွင် သုံးပုံတစ်ပုံခန့်သာ လုံလောက်အောင် နီးစပ်သည့် နေရာသို့ ကျရောက်သည်။",
+     "16,374-byte ဗားရှင်းသည် 55% ခန့်အထိ ရောက်ရှိသော်လည်း processor ပေါ်တွင် တစ်ကြိမ် run လျှင် 2 စက္ကန့်နီးပါး ကြာသည်။",
+     "ယင်း model ကို wearables (ဝတ်ဆင်နိုင်သော စက်ပစ္စည်းများ) ပေါ်တွင် မစမ်းသပ်ရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-bytehand-7e59a27a/"
   },
   {
    "id": "curated:code-vision",
@@ -9040,6 +9134,60 @@
    "share": "s/2027-01/01/paper-2612-47935-ddb4e038/"
   },
   {
+   "id": "curated:dropout-forcing",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Dropout Forcing",
+   "url": "https://huggingface.co/papers/2612.49296",
+   "urls": [
+    {
+     "name": "Hugging Face paper page",
+     "url": "https://huggingface.co/papers/2612.49296"
+    },
+    {
+     "name": "Project page",
+     "url": "https://zanue.github.io/dropout-forcing/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/dropout-forcing-slows-240s-video-drift-cuts-111-latency"
+    }
+   ],
+   "org": "Shanghai Jiao Tong University and Alibaba",
+   "src": "Hugging Face paper page, project page and AI Weekly",
+   "area": "media",
+   "what": "A training trick that keeps long AI videos from slowly falling apart. It teaches the model not to lean too hard on its own earlier frames, so small mistakes don't build up. In the authors' tests on 4-minute videos, the main subject drifted 26% to 40% less. The code is public, but no trained weights were linked.",
+   "points": [
+    "Shanghai Jiao Tong University and Alibaba made a training trick that keeps long AI videos from falling apart.",
+    "It teaches the model to rely less on its own earlier frames, so small mistakes don't build up.",
+    "In the authors' tests on 4-minute videos, the main subject drifted 26% to 40% less.",
+    "The code is public, but no trained weights were linked."
+   ],
+   "types": [
+    "video"
+   ],
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/bc493a6d20ce5b.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Dropout Forcing",
+    "points": [
+     "Shanghai Jiao Tong University နှင့် Alibaba တို့သည် ရှည်လျားသော AI ဗီဒီယိုများ ပုံပျက်ယွင်းမသွားစေရန် ထိန်းပေးသည့် လေ့ကျင့်ရေးနည်းလမ်းတစ်ခုကို ဖန်တီးခဲ့ကြသည်။",
+     "ယင်းနည်းလမ်းသည် model ကို ၎င်း၏ ယခင် frame များအပေါ် မှီခိုမှု လျှော့ချရန် သင်ကြားပေးသဖြင့် အမှားငယ်များ စုပုံမလာတော့ပါ။",
+     "စာတမ်းရေးသူများ၏ 4 မိနစ်ကြာ ဗီဒီယိုများဖြင့် စမ်းသပ်မှုများတွင် အဓိကအရာဝတ္ထု၏ ပုံစံသွေဖည်မှုသည် 26% မှ 40% အထိ လျော့နည်းခဲ့သည်။",
+     "Code ကို အများသုံးနိုင်ရန် ထုတ်ပြန်ထားသော်လည်း လေ့ကျင့်ပြီးသား weights များအတွက် link ချိတ်ပေးထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-dropout-forcing-a87dc6d1/"
+  },
+  {
    "id": "curated:mir-11b-preview",
    "kind": "post",
    "date": "2026-12-30",
@@ -11417,6 +11565,44 @@
     "image_checked": "2026-12-30"
    },
    "share": "s/2026-12/30/paper-2612-47147-37779c75/"
+  },
+  {
+   "id": "curated:google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Google reportedly expects as many AI chips as NVIDIA in 2027",
+   "url": "https://theinference.org/article/google-expects-its-2027-chip-production-to-roughly-match-nvidia-s",
+   "org": "Google",
+   "src": "The Inference, on earlier reports",
+   "area": "other",
+   "what": "A report citing two people who know Google's plans says chip factories will build roughly as many AI chips for Google as for NVIDIA this year. JPMorgan expects about 9.5 million for Google and 10.3 million for NVIDIA. NVIDIA's newest chip is still listed as much faster per chip. Google declined to comment.",
+   "points": [
+    "Chip factories will reportedly build roughly as many AI chips for Google as for NVIDIA in 2027.",
+    "The report cites two people who know Google's plans, and Google declined to comment.",
+    "JPMorgan expects about 9.5 million chips for Google and 10.3 million for NVIDIA.",
+    "NVIDIA's newest chip is still listed as much faster per chip."
+   ],
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/10156f23755fd5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Google သည် 2027 ခုနှစ်တွင် NVIDIA နှင့်အမျှ AI chip အရေအတွက် ရရှိရန် မျှော်လင့်ထားဟုဆို",
+    "points": [
+     "Chip စက်ရုံများသည် 2027 ခုနှစ်တွင် Google အတွက် AI chip များကို NVIDIA အတွက်နှင့် အရေအတွက် အကြမ်းဖျင်းတူညီစွာ ထုတ်လုပ်ပေးမည်ဟု သိရသည်။",
+     "အစီရင်ခံစာတွင် Google ၏ အစီအစဉ်များကို သိရှိသူ 2 ဦးကို ကိုးကားထားပြီး Google က မှတ်ချက်ပေးရန် ငြင်းဆိုခဲ့သည်။",
+     "JPMorgan က Google အတွက် chip 9.5 million ခန့်နှင့် NVIDIA အတွက် 10.3 million ခန့် ရှိမည်ဟု ခန့်မှန်းထားသည်။",
+     "NVIDIA ၏ အသစ်ဆုံး chip ကို chip တစ်ခုချင်းအလိုက် များစွာ ပိုမိုမြန်ဆန်သည်ဟု ဖော်ပြထားဆဲ ဖြစ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-google-reportedly-expects-as-many-ai-chips-as-nvidia-in-2027-033d9831/"
   },
   {
    "id": "curated:tinyasr-can-now-go-in-closed-paid-apps",
@@ -20682,261 +20868,6 @@
     "art_ok": "2026-12-29"
    },
    "share": "s/arxiv-2612-43096-f69744a0/"
-  },
-  {
-   "id": "paper:2612.43752",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "One Trajectory, Many Worlds",
-   "url": "https://huggingface.co/papers/2612.43752",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A screening method for generated robot videos that removes examples whose visuals do not fit the robot's actions.",
-   "body": "This paper looks at scaling robot video-action data through generative re-rendering. Generated videos can end up incompatible with the actions they are paired with, so the method screens them and filters out bad examples.\n\nThe authors report better manipulation success across visual shifts and different robot bodies. The source text gives no exact figures. The work is relevant to teams that train robot policies on generated data.",
-   "why": "Generated robot data is only useful if the video matches the actions, so filtering matters when scaling training sets.",
-   "points": [
-    "The method screens generated robot videos for compatibility with their actions.",
-    "Incompatible examples are filtered out.",
-    "Manipulation success improved across visual shifts and robot embodiments.",
-    "It is relevant to teams training robot policies on generated video."
-   ],
-   "score": 17,
-   "seen": "2026-12-30",
-   "by": "claude",
-   "art": "art/library/fbf98c3ff40297.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "One Trajectory, Many Worlds",
-    "points": [
-     "ဤနည်းလမ်းသည် ဖန်တီးထားသော စက်ရုပ်ဗီဒီယိုများ ၎င်းတို့၏ လုပ်ဆောင်ချက်များနှင့် ကိုက်ညီမှု ရှိ၊ မရှိ စစ်ဆေးပါသည်။",
-     "ကိုက်ညီမှုမရှိသော နမူနာများကို ဖယ်ထုတ်ပါသည်။",
-     "မြင်ကွင်းပြောင်းလဲမှုများနှင့် စက်ရုပ်ခန္ဓာပုံစံ အမျိုးမျိုးတွင် ကိုင်တွယ်လုပ်ဆောင်မှု အောင်မြင်နှုန်း တိုးတက်လာခဲ့ပါသည်။",
-     "ဖန်တီးထားသော ဗီဒီယိုဖြင့် စက်ရုပ် policy များကို train နေသော အဖွဲ့များအတွက် သက်ဆိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-30",
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/2026-12/30/paper-2612-43752-e0f59a45/"
-  },
-  {
-   "id": "paper:2612.43788",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-   "url": "https://huggingface.co/papers/2612.43788",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A plug-in validation framework for self-improving agents. It decides how many evaluation tasks each candidate needs, based on score differences and evaluation noise.",
-   "body": "Self-improving agents need to tell real gains from random noise in test scores. Fixed evaluation budgets handle this poorly because noise varies widely across models and benchmarks.\n\nRuler-SI rejects weak candidates early. A learned gate stops comparisons when more testing is unlikely to change the decision, which leaves more budget for close calls.\n\nAcross four optimizers, four benchmarks and two backbone models, it cut evaluation tokens by 35% with test-set gains comparable to native validation. At matched budgets, it beat fixed-budget evaluation by 21 percentage points in retaining potential performance gains.",
-   "why": "Teams that tune agents automatically can spend fewer tokens on evaluation while keeping similar gains.",
-   "points": [
-    "Ruler-SI adapts the evaluation budget to score differences and noise.",
-    "It used 35% fewer evaluation tokens with gains comparable to native validation.",
-    "At matched budgets, it beat fixed-budget evaluation by 21 percentage points on retained gains.",
-    "It is for teams building agents that improve themselves."
-   ],
-   "score": 15,
-   "seen": "2026-12-30",
-   "by": "claude",
-   "art": "art/library/8919f44421a774.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-    "points": [
-     "Ruler-SI သည် အကဲဖြတ်မှုအတွက် သုံးစွဲနိုင်သည့် ပမာဏကို ရမှတ်ကွာခြားချက်များနှင့် noise အလိုက် ချိန်ညှိပေးပါသည်။",
-     "ယင်းသည် မူရင်း validation နှင့် နှိုင်းယှဉ်နိုင်သော တိုးတက်မှုများ ရရှိရင်း အကဲဖြတ်မှု token များကို 35% လျှော့၍ အသုံးပြုခဲ့ပါသည်။",
-     "သုံးစွဲနိုင်သည့် ပမာဏ တူညီစွာ ထားရှိသောအခါ ထိန်းသိမ်းနိုင်ခဲ့သည့် တိုးတက်မှုများတွင် ပုံသေပမာဏသုံး အကဲဖြတ်မှုထက် ရာခိုင်နှုန်းမှတ် 21 မှတ် သာလွန်ခဲ့ပါသည်။",
-     "ယင်းသည် မိမိကိုယ်ကို တိုးတက်အောင် ပြုလုပ်သော agent များ တည်ဆောက်နေသည့် အဖွဲ့များအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-30",
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/2026-12/30/paper-2612-43788-68fd2c22/"
-  },
-  {
-   "id": "paper:2612.43775",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-   "url": "https://huggingface.co/papers/2612.43775",
-   "org": "CUHK",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "DesignX is a visual design agent that works from recommendations. It creates designs and splits flat images into editable raster, vector and text elements.",
-   "body": "Researchers from CUHK present DesignX, an agent for visual design based on recommendations. It can create professional designs and also break a raster image into parts that can be edited.\n\nThe system combines three components: a vision-language model, a diffusion transformer that works with RGBA images, and a predictor for text attributes. The output elements can be raster, vector or text.\n\nThe work is relevant to people building design tools that need editable output. The source text gives no test scores or model sizes.",
-   "why": "Editable layers and text are easier to use in design tools than a single flat image, which is what many image generators return.",
-   "points": [
-    "CUHK researchers present an agent that creates visual designs based on recommendations.",
-    "It splits raster images into editable raster, vector and text elements.",
-    "It uses a vision-language model, an RGBA diffusion transformer and a text-attribute predictor.",
-    "It is relevant to engineers building design and image editing tools."
-   ],
-   "types": [
-    "image"
-   ],
-   "score": 12,
-   "seen": "2026-12-31",
-   "by": "claude",
-   "art": "art/library/45b626b05b5df5.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-    "points": [
-     "CUHK မှ သုတေသီများသည် အကြံပြုချက်များကို အခြေခံ၍ visual design များ ဖန်တီးပေးသော agent တစ်ခုကို တင်ပြထားသည်။",
-     "၎င်းသည် raster ပုံများကို တည်းဖြတ်နိုင်သော raster၊ vector နှင့် စာသား element များအဖြစ် ခွဲထုတ်ပေးသည်။",
-     "၎င်းသည် vision-language model၊ RGBA diffusion transformer နှင့် text-attribute predictor တို့ကို အသုံးပြုထားသည်။",
-     "ဒီဇိုင်းနှင့် ပုံတည်းဖြတ်ရေး tool များ တည်ဆောက်နေသော အင်ဂျင်နီယာများအတွက် အသုံးဝင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-31",
-    "art_ok": "2026-12-31"
-   },
-   "share": "s/2026-12/31/paper-2612-43775-edf1318e/"
-  },
-  {
-   "id": "paper:2612.43785",
-   "kind": "paper",
-   "date": "2026-12-27",
-   "title": "Multi-Model Neyman Allocation",
-   "url": "https://huggingface.co/papers/2612.43785",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A three-stage sampling method for LLM evaluation, based on item response theory. It lowers the variance of results when only a small number of samples is affordable.",
-   "body": "Multi-Model Neyman Allocation decides how to spend a limited sampling budget when evaluating language models. It has three stages and is based on item response theory (IRT).\n\nThe method improves variance estimates and balances the weights within each test item. This lowers the variance of the evaluation while keeping the estimate unbiased.\n\nIt is for people who run LLM evaluations on tight budgets.",
-   "why": "Lower variance makes model comparisons more reliable without needing a larger sampling budget.",
-   "points": [
-    "The method splits evaluation sampling into three stages using item response theory.",
-    "It improves variance estimation and balances weights within each item.",
-    "Results stay unbiased while variance goes down.",
-    "It is for people running LLM evaluations on tight sampling budgets."
-   ],
-   "score": 10,
-   "seen": "2026-12-31",
-   "by": "claude",
-   "art": "art/library/43d3e8ba1c88ed.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Multi-Model Neyman Allocation",
-    "points": [
-     "ယင်းနည်းလမ်းသည် item response theory ကို အသုံးပြု၍ အကဲဖြတ်ရန် နမူနာယူခြင်းကို အဆင့်သုံးဆင့် ခွဲထားသည်။",
-     "၎င်းသည် variance ခန့်မှန်းမှုကို ပိုမိုကောင်းမွန်စေပြီး item တစ်ခုချင်းအတွင်းရှိ weight များကို ဟန်ချက်ညီစေသည်။",
-     "ရလဒ်များသည် ဘက်လိုက်မှု ကင်းနေဆဲဖြစ်ပြီး variance မှာ ကျဆင်းသွားသည်။",
-     "နမူနာယူရန် budget အကန့်အသတ်ရှိသော အခြေအနေတွင် LLM အကဲဖြတ်မှုများ ပြုလုပ်သူများအတွက် ရည်ရွယ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-31",
-    "art_ok": "2026-12-31"
-   },
-   "share": "s/2026-12/31/paper-2612-43785-6dfd3401/"
-  },
-  {
-   "id": "curated:flexvlm-4b-and-9b",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "FlexVLM 4B and 9B",
-   "url": "https://huggingface.co/xpeng-robotics/FlexVLM-9B",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/xpeng-robotics/FlexVLM-9B"
-    }
-   ],
-   "org": "XPeng Robotics",
-   "src": "Hugging Face model cards",
-   "area": "vlm",
-   "what": "These open models describe a video while it plays, and can change what they are saying when something new happens. The 9B model changed course correctly about 75% of the time on the makers' own test, but only about 22% on a different set of videos.",
-   "points": [
-    "XPeng Robotics has open models that describe a video while it plays.",
-    "They can change what they are saying when something new happens in the video.",
-    "The models come in 4B and 9B sizes, both built on Qwen3.5.",
-    "The 9B model changed course correctly about 75% on the makers' test, but about 22% on other videos."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "4B and 9B, built on Qwen3.5",
-   "pc": "yes",
-   "pcnote": "About 5 GB at 4-bit for the 9B model.",
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/library/22113da53c2fc0.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "FlexVLM 4B နှင့် 9B",
-    "points": [
-     "XPeng Robotics တွင် ဗီဒီယို ဖွင့်နေစဉ်မှာပင် အကြောင်းအရာကို ဖော်ပြပေးသည့် open model များ ရှိပါသည်။",
-     "ဗီဒီယိုထဲတွင် အသစ်တစ်ခုခု ဖြစ်ပေါ်လာသည့်အခါ ၎င်းတို့သည် ပြောနေသည့်အရာကို ပြောင်းလဲနိုင်ပါသည်။",
-     "မော်ဒယ်များကို 4B နှင့် 9B အရွယ်အစားဖြင့် ရရှိနိုင်ပြီး နှစ်ခုစလုံးကို Qwen3.5 ပေါ်တွင် တည်ဆောက်ထားပါသည်။",
-     "9B မော်ဒယ်သည် ထုတ်လုပ်သူ၏ စမ်းသပ်မှုတွင် 75% ခန့် မှန်ကန်စွာ လမ်းကြောင်းပြောင်းနိုင်သော်လည်း အခြားဗီဒီယိုများတွင် 22% ခန့်သာ ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-flexvlm-4b-and-9b-331549e0/"
-  },
-  {
-   "id": "curated:byd-plans-to-buy-more-of-horizon-robotics",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "BYD plans to buy more of Horizon Robotics",
-   "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties",
-   "urls": [
-    {
-     "name": "CnEVPost",
-     "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties"
-    }
-   ],
-   "org": "BYD and Horizon Robotics",
-   "src": "CnEVPost",
-   "area": "other",
-   "what": "BYD agreed to buy about HK$390 million of new shares in Horizon Robotics, which makes the driving chip in BYD's entry-level system. Warrants could take the total to about HK$780 million. The two also signed a five-year plan that covers driving chips and robots, but Horizon's shareholders still have to approve the share sale.",
-   "points": [
-    "BYD agreed to buy about HK$390 million of new shares in Horizon Robotics.",
-    "Warrants could take the total to about HK$780 million.",
-    "Horizon makes the driving chip in BYD's entry-level system, and a five-year plan covers chips and robots.",
-    "Horizon's shareholders still have to approve the share sale."
-   ],
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/library/fe51a43cb56909.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "BYD က Horizon Robotics ၏ ရှယ်ယာများ ထပ်မံဝယ်ယူရန် စီစဉ်",
-    "points": [
-     "BYD သည် Horizon Robotics ၏ HK$390 million ခန့်တန်ဖိုးရှိ ရှယ်ယာအသစ်များကို ဝယ်ယူရန် သဘောတူခဲ့သည်။",
-     "Warrant (သတ်မှတ်ဈေးဖြင့် ရှယ်ယာဝယ်ခွင့်) များကြောင့် စုစုပေါင်းပမာဏသည် HK$780 million ခန့်အထိ ရှိလာနိုင်သည်။",
-     "Horizon သည် BYD ၏ အခြေခံအဆင့်စနစ်တွင် သုံးသော မောင်းနှင်မှု chip ကို ထုတ်လုပ်ပြီး 5 နှစ်စီမံကိန်းတစ်ရပ်တွင် chip များနှင့် စက်ရုပ်များ ပါဝင်သည်။",
-     "ရှယ်ယာရောင်းချမှုကို Horizon ၏ ရှယ်ယာရှင်များက အတည်ပြုပေးရန် လိုအပ်နေဆဲဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-28",
-    "my_tries": 1
-   },
-   "share": "s/curated-byd-plans-to-buy-more-of-horizon-robotics-73be9564/"
   }
  ]
 }
