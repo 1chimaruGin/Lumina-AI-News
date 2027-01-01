@@ -2558,6 +2558,164 @@
  ],
  "items": [
   {
+   "id": "curated:ajax-9b",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Ajax 9B",
+   "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/pewdsiepie/Ajax-9B"
+    },
+    {
+     "name": "wpnews",
+     "url": "https://wpnews.pro/news/pewdiepie-releases-ajax-a-9b-local-agent-built-on-qwen"
+    },
+    {
+     "name": "Sulat",
+     "url": "https://news.sulat.com/2027/01/01/pewdiepie-ajax-model/"
+    }
+   ],
+   "org": "PewDiePie",
+   "src": "Hugging Face model card, wpnews and Sulat",
+   "area": "agents",
+   "what": "The YouTuber PewDiePie released an open model that searches the web and does agent tasks on a home PC. In the maker's own tests it scored 54.7% on GAIA, a test of everyday assistant jobs, against 39.7% for the same base model before training. It was made for PewDiePie's free app Odysseus and isn't recommended in other apps. Most of its refusals were removed, and one report says it often makes things up when it doesn't search.",
+   "size": "9.4B, built on Qwen3.5-9B",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The smallest 4-bit file is 5.8 GB. The maker's recommended NVIDIA version is 11.9 GB.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-ajax-9b-e897c945/"
+  },
+  {
+   "id": "curated:spacetimer",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Spacetimer",
+   "url": "https://huggingface.co/facebook/spacetimer-nano",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/facebook/spacetimer-nano"
+    },
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/meta-spacetimer-video-reshooting-31b"
+    }
+   ],
+   "org": "Meta",
+   "src": "Hugging Face model card and AI.info",
+   "area": "media",
+   "what": "Takes a video you already have and films it again with a new camera path and new timing, such as bullet time, a freeze, slow motion or reverse. It is built on NVIDIA's Cosmos 3 world model. Clips are 81 frames at 480p, and it can invent wrong details in places the first camera never saw.",
+   "size": "Nano version built on the 16B Cosmos3-Nano, plus a larger one",
+   "hot": true,
+   "pc": "no",
+   "pcnote": "Even the small Nano version needs a GPU with 40 GB or more.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-spacetimer-daf033f6/"
+  },
+  {
+   "id": "curated:groovamusic-producer",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "GroovaMusic Producer",
+   "url": "https://huggingface.co/inclusionAI/GroovaMusic",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/inclusionAI/GroovaMusic"
+    },
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/ant-group-groovamusic-song-model-weights"
+    }
+   ],
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card and AI.info",
+   "area": "media",
+   "what": "Makes a full song with singing from a short style note and your lyrics, in 48 kHz stereo. Only the part that makes the sound is open. The part that writes lyrics and plans the song is not. The model card gives no test scores yet.",
+   "size": "About 12 GB of files",
+   "pc": "yes",
+   "pcnote": "About 12 GB at full size, and community versions go down to about 2.5 GB.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-groovamusic-producer-0a28b953/"
+  },
+  {
+   "id": "curated:tinyasr-can-now-go-in-closed-paid-apps",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "TinyASR can now go in closed, paid apps",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+     "name": "The New Stack",
+     "url": "https://thenewstack.io/telegram-tinyasr-apache-license/"
+    },
+    {
+     "name": "XenoSpectrum",
+     "url": "https://xenospectrum.com/en/telegram-tinyasr-apache-japanese-transcription/"
+    }
+   ],
+   "org": "Telegram",
+   "src": "Hugging Face model card, The New Stack and XenoSpectrum",
+   "area": "media",
+   "what": "Telegram changed the license of its tiny speech-to-text models from GPL 3.0 to Apache 2.0, so developers no longer have to publish their app's source code to use them. It covers 75 languages, including Burmese and Japanese, and is the top trending model on Hugging Face today.",
+   "size": "About 30 to 38 MB per language pack",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "Uses about 100 MB of memory and doesn't need a GPU.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-tinyasr-can-now-go-in-closed-paid-apps-997398a5/"
+  },
+  {
+   "id": "curated:plaud-says-an-intruder-reached-customer-recordings",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Plaud says an intruder reached customer recordings",
+   "url": "https://security.plaud.ai/notice",
+   "urls": [
+    {
+     "name": "Plaud security notice",
+     "url": "https://security.plaud.ai/notice"
+    },
+    {
+     "name": "Sulat",
+     "url": "https://news.sulat.com/2027/01/01/plaud-data-breach/"
+    }
+   ],
+   "org": "Plaud",
+   "src": "Plaud's security notice and Sulat",
+   "area": "other",
+   "what": "The maker of AI note-taking recorders says someone got into part of its cloud storage and reached some customers' recordings, transcripts and AI summaries. It noticed the activity on December 15 and confirmed on December 31 that customer files were affected. It hasn't said how many people are affected, and says it has seen no misuse so far.",
+   "hot": true,
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-plaud-says-an-intruder-reached-customer-recordings-98aafec1/"
+  },
+  {
+   "id": "curated:nvidia-reportedly-puts-6-8-billion-into-chip-part-factories",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "NVIDIA reportedly puts $6.8 billion into chip part factories",
+   "url": "https://mlq.ai/news/nvidia-reportedly-to-invest-68b-in-samsung-electro-mechanics-plants/",
+   "org": "NVIDIA and Samsung Electro-Mechanics",
+   "src": "MLQ, on a KED Global report",
+   "area": "other",
+   "what": "The Korea Economic Daily's English service reports that NVIDIA will put about 9 trillion won into two Korean plants that make the base layers AI chips sit on. Both companies had already announced the funding in November without a figure. Neither has confirmed this amount.",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "share": "s/2027-01/01/curated-nvidia-reportedly-puts-6-8-billion-into-chip-part-factories-78e8cb27/"
+  },
+  {
    "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
    "kind": "post",
    "date": "2027-01-01",
