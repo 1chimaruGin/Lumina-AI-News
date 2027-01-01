@@ -55,6 +55,7 @@
   "chatgptdesktopappsentlocalcodetoopenaiintests": "added:curated:chatgpt-desktop-app-sent-local-code-to-openai-in-tests",
   "chatgptforfinancialservices": "dup:feed:aeb6ccc70b9b",
   "chinaplansfasterrulesforaitrainingdata": "added:curated:china-plans-faster-rules-for-ai-training-data",
+  "chinapublishesthefulltextofitsdraftailaw": "added:curated:china-publishes-the-full-text-of-its-draft-ai-law",
   "chinasexportlicenceruleforleggedrobotstakeseffect": "added:curated:china-s-export-licence-rule-for-legged-robots-takes-effect",
   "chinasfirstnationalailawgetsitsfirstreading": "added:curated:china-s-first-national-ai-law-gets-its-first-reading",
   "chinaweighsrareearthcurbsoverchipbills": "dup:curated:china-weighs-rare-earth-curbs-over-chip-bills",
@@ -72,6 +73,7 @@
   "claudeshiddendevicecheckreachedunder10ofpersonalusers": "added:curated:claude-s-hidden-device-check-reached-under-10-of-personal-us",
   "claudespotsalikelynucleartestinanapollo8photo": "added:curated:claude-spots-a-likely-nuclear-test-in-an-apollo-8-photo",
   "claudewrittenmathprooflibrary": "added:curated:claude-written-math-proof-library",
+  "codevision": "added:curated:code-vision",
   "codewmrl": "added:curated:codewm-rl",
   "codexcloudpreviewsiphoneappsinthebrowser": "dup:feed:dbeef7effb92",
   "codingagentteamswithnoboss": "dup:feed:4cbadad64a6e",
@@ -89,6 +91,7 @@
   "deepseeksearchapiaddsimagesearch": "added:curated:deepseek-search-api-adds-image-search",
   "deixis": "dup:arxiv:2612.46275",
   "dexwla": "dup:curated:dexwla",
+  "dinomp4": "added:curated:dino-mp4",
   "dm1flash": "added:curated:dm1-flash",
   "dofiavatar": "added:curated:dofiavatar",
   "dotaworldmodelv4": "added:curated:dota-world-model-v4",
@@ -328,6 +331,7 @@
   "robbyantraises6billionyuanforrobotai": "added:curated:robbyant-raises-6-billion-yuan-for-robot-ai",
   "robloxoasisv6": "added:curated:roblox-oasis-v6",
   "roboitt": "added:curated:roboitt",
+  "robometrics": "added:curated:robometrics",
   "roboncap": "dup:arxiv:2612.44596",
   "robotapd": "added:curated:robota-pd",
   "robotdlssdistilled": "added:curated:robotdlss-distilled",
@@ -416,6 +420,7 @@
   "uschipexportbillsgotothepresident": "dup:curated:us-chip-export-bills-go-to-the-president",
   "uschipexportlawstartsjanuary1": "added:curated:us-chip-export-law-starts-january-1",
   "ushousesetsahearingwithfiveaicompanyheads": "added:curated:us-house-sets-a-hearing-with-five-ai-company-heads",
+  "uslawblocksmostchineseconnectedcars": "added:curated:us-law-blocks-most-chinese-connected-cars",
   "usnamestheencryptionmostatriskfromailabsfindings": "added:curated:us-names-the-encryption-most-at-risk-from-ai-labs-findings",
   "uspace": "added:curated:uspace",
   "viralopenfrontier10kdatasetmadeasmallmodelworseatmath": "added:curated:viral-openfrontier-10k-dataset-made-a-small-model-worse-at-m",
@@ -456,6 +461,7 @@
   "yuzuttsnano": "added:curated:yuzu-tts-nano",
   "zdtaichu514b": "added:curated:zdtaichu5-1-4b",
   "zhipusharesfallover19inhongkong": "added:curated:zhipu-shares-fall-over-19-in-hong-kong",
-  "zonos3small": "dup:curated:zonos3-small"
+  "zonos3small": "dup:curated:zonos3-small",
+  "zytmobot05": "added:curated:zyt-mobot-0-5"
  }
 }

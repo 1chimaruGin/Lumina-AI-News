@@ -2558,6 +2558,127 @@
  ],
  "items": [
   {
+   "id": "curated:code-vision",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Code Vision",
+   "url": "https://hokindeng.com/code-vision.pdf",
+   "org": "Carnegie Mellon University and co-authors",
+   "src": "The authors' paper",
+   "area": "research",
+   "what": "A coding agent powered by GPT-6.3 Astra solved computer vision tasks just by writing and fixing its own code, with no trained vision model to call. It had better overall scores than specialist models on five of nine tasks, including depth and point tracking, but lost clearly on optical flow and tracking many objects. The test has only 303 samples, and most of the leads are too small to be sure of.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-code-vision-d5562693/"
+  },
+  {
+   "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "China publishes the full text of its draft AI law",
+   "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
+   "urls": [
+    {
+     "name": "The National Law Review",
+     "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open"
+    },
+    {
+     "name": "The Eastern Herald",
+     "url": "https://easternherald.com/2027/01/01/china-draft-artificial-intelligence-law-fines-critical-ai-shutdown"
+    }
+   ],
+   "org": "National People's Congress Standing Committee",
+   "src": "The National Law Review and The Eastern Herald",
+   "area": "other",
+   "what": "The 81-article draft is open for public comments until January 29, 2027. Regulators could order a dangerous AI system shut down or destroyed, and fines go up to 10 million yuan. Open-source developers who explain their model's risks would mostly be protected from damage claims. It is not law yet.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
+  },
+  {
+   "id": "curated:dino-mp4",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "DINO.mp4",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "org": "Dmitry Hrybov",
+   "src": "The maker's GitHub page",
+   "area": "research",
+   "what": "A tiny vision model hidden inside a normal video file. When the free tool FFmpeg plays the file, the decoding itself does the model's math, so it can outline objects, guess depth and track a target. It scored 55.9% on an outdoor outlining test, against 73.1% for the much bigger DINOv3 Small, and the maker calls it a small experiment.",
+   "size": "about 0.65M parameters",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "It is tiny and runs on the processor, with no graphics card needed.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-dino-mp4-57984b67/"
+  },
+  {
+   "id": "curated:zyt-mobot-0-5",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "ZYT-MoBoT-0.5",
+   "url": "https://aiweekly.co/alerts/zyt-ai-team-posts-mobot-05-flash-and-lite-navigation-models",
+   "urls": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/zyt-ai-team-posts-mobot-05-flash-and-lite-navigation-models"
+    },
+    {
+     "name": "AI Wiki",
+     "url": "https://aiwiki.equalexperts.ai/entries/zyt-mobot-05-a-generalist-robot-mobility-system"
+    }
+   ],
+   "org": "ZYT AI",
+   "src": "AI Weekly and AI Wiki, on the arXiv paper",
+   "area": "vlm",
+   "what": "Two VLMs, Flash and Lite, that guide different kinds of robots through indoor and outdoor places over long trips. They learned from about 10,000 simulated scenes plus web and driving data. The makers claim leading results on several navigation tests, but the summary gives no numbers.",
+   "pc": "cloud",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-zyt-mobot-0-5-32746363/"
+  },
+  {
+   "id": "curated:robometrics",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Robometrics",
+   "url": "https://arcxiv.org/abs/2612.50307",
+   "urls": [
+    {
+     "name": "arcXiv",
+     "url": "https://arcxiv.org/abs/2612.50307"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/robometrics-finds-frontier-humanoid-agents-score-only-54-on-150-tasks"
+    }
+   ],
+   "org": "Yuzhe Gu and co-authors",
+   "src": "A copy of the arXiv summary page, and AI Weekly",
+   "area": "vlm",
+   "what": "A new test for AI that controls humanoid robots, based on an established check of early human development. It has 150 simulated tasks on thinking, communication and movement. Even a frontier model scored only 54%.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-robometrics-dcc67216/"
+  },
+  {
+   "id": "curated:us-law-blocks-most-chinese-connected-cars",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "US law blocks most Chinese connected cars",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+   "org": "US government",
+   "src": "Al Jazeera",
+   "area": "other",
+   "what": "President Trump signed a law that keeps most internet-connected cars, and car software and parts, from China and other rival countries out of the US market. Makers with more than 25% Chinese ownership are barred through 2029, and the limit drops to 20% from 2030. China rejects the law.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-us-law-blocks-most-chinese-connected-cars-ad487d11/"
+  },
+  {
    "id": "curated:roboitt",
    "kind": "post",
    "date": "2027-01-01",
