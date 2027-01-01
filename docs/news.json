@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:32+09:00",
+ "updated": "2027-01-02T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -328,6 +328,285 @@
  ],
  "focus_label": "For VLM, VLA and world models",
  "digests": [
+  {
+   "type": "weekly",
+   "date": "2027-01-02",
+   "period": "Dec 26 – Jan 2",
+   "by": "claude",
+   "lead": "Privacy failures hit Anthropic, OpenAI and Plaud, while robot models learned from their own mistakes.",
+   "point": "Privacy failures hit Anthropic, OpenAI and Plaud, while robot models learned from their own mistakes.",
+   "blocks": [
+    {
+     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
+     "area": "other",
+     "head": "Anthropic apologizes for sharing Claude user data",
+     "text": "It mistakenly sent chat titles, some page addresses and limited phone location data to fraud checker Sift. Anthropic says full chats were not shared."
+    },
+    {
+     "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
+     "area": "agents",
+     "head": "OpenAI stops unwanted code uploads",
+     "text": "A June bug in the Codex app uploaded local code changes even with analytics off. OpenAI promises deletion, but reports don't confirm it happened."
+    },
+    {
+     "id": "curated:grok-5-gets-its-first-outside-scores",
+     "area": "frontier",
+     "head": "Grok 5 nears the top models",
+     "text": "Artificial Analysis scored it 60, up from 34 for Grok 4.7. GPT-6.3 Astra has 61 and Claude Opus 5.6 has 65.",
+     "viz": {
+      "kind": "compare",
+      "title": "Artificial Analysis main index",
+      "unit": "",
+      "rows": [
+       {
+        "label": "Claude Opus 5.6",
+        "value": 65,
+        "note": ""
+       },
+       {
+        "label": "GPT-6.3 Astra",
+        "value": 61,
+        "note": ""
+       },
+       {
+        "label": "Grok 5",
+        "value": 60,
+        "note": "Now in beta"
+       },
+       {
+        "label": "Grok 4.7",
+        "value": 34,
+        "note": "Predecessor"
+       }
+      ]
+     }
+    },
+    {
+     "id": "curated:roboitt",
+     "area": "vlm",
+     "head": "Robots learn from replayed failures",
+     "text": "RoboITT adds takeovers just before and after a mistake. On five real two-arm tasks, pi-0.5 rose from 14% to 84% success.",
+     "viz": {
+      "kind": "compare",
+      "title": "pi-0.5 success on real tasks",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "Before RoboITT",
+        "value": 14,
+        "note": ""
+       },
+       {
+        "label": "After two rounds",
+        "value": 84,
+        "note": "Five tasks, 20 tries each"
+       }
+      ]
+     }
+    },
+    {
+     "id": "curated:dreamone",
+     "area": "vlm",
+     "head": "Robot model trains on imagined videos",
+     "text": "DreamOne imagines unseen tasks and learns from the best videos. Real-arm success rose from about 29% to 69% in the makers' tests.",
+     "viz": {
+      "kind": "steps",
+      "title": "How DreamOne learns a new task",
+      "unit": "",
+      "rows": [
+       {
+        "label": "Imagine task videos",
+        "value": 0,
+        "note": ""
+       },
+       {
+        "label": "Pick ones that look right",
+        "value": 0,
+        "note": ""
+       },
+       {
+        "label": "Train on those videos",
+        "value": 0,
+        "note": "No new robot data"
+       }
+      ]
+     }
+    },
+    {
+     "id": "curated:us-chip-export-law-starts-january-1",
+     "area": "other",
+     "head": "US chip export law takes effect",
+     "text": "It stops licenses for selling advanced AI chips to China and some other countries. Less advanced chips like NVIDIA's H200 can still be sold."
+    },
+    {
+     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
+     "area": "other",
+     "head": "European banks limit online services",
+     "text": "At least 18 banks in six countries restricted services as AI attack fears grew. No authority has linked the problems across countries."
+    },
+    {
+     "id": "curated:plaud-says-an-intruder-reached-customer-recordings",
+     "area": "other",
+     "head": "Intruder reached Plaud customer recordings",
+     "text": "Some transcripts and AI summaries were also accessed. Plaud hasn't said how many people are affected, and reports no misuse so far."
+    }
+   ],
+   "trend": "AI tools are exposing private data through both mistakes and break-ins. Robot research is shifting toward learning from failures and imagined practice.",
+   "focus": "RoboITT and DreamOne both report large real-robot gains without relying only on fresh demonstrations. Many other VLA releases this week show only simulated scores, so compare them with care.",
+   "refs": [
+    {
+     "id": "curated:anthropic-confirms-the-claude-data-mistake-and-apologizes",
+     "title": "Anthropic confirms the Claude data mistake and apologizes",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+     "src": "Anthropic support notice, Business Standard, Unite.AI",
+     "share": "s/2027-01/01/curated-anthropic-confirms-the-claude-data-mistake-and-apologizes-60b56048/"
+    },
+    {
+     "id": "curated:openai-turns-off-the-code-uploads-in-its-codex-app",
+     "title": "OpenAI turns off the code uploads in its Codex app",
+     "url": "https://news.sulat.com/2027/01/01/codex-app-git-diffs/",
+     "src": "MLQ and Sulat, on Thibault Sottiaux's posts on X",
+     "share": "s/2027-01/01/curated-openai-turns-off-the-code-uploads-in-its-codex-app-6e469904/"
+    },
+    {
+     "id": "curated:grok-5-gets-its-first-outside-scores",
+     "title": "Grok 5 gets its first outside scores",
+     "url": "https://artificialanalysis.ai/models/grok-5",
+     "src": "Artificial Analysis, 9to5Mac and Trending Topics",
+     "share": "s/2027-01/01/curated-grok-5-gets-its-first-outside-scores-248efc88/"
+    },
+    {
+     "id": "curated:roboitt",
+     "title": "RoboITT",
+     "url": "https://huggingface.co/papers/2612.51119",
+     "src": "Research paper, on Hugging Face Papers",
+     "share": "s/2027-01/01/curated-roboitt-e796890c/"
+    },
+    {
+     "id": "curated:dreamone",
+     "title": "DreamOne",
+     "url": "https://projects.thelabone.org/dreamone/",
+     "src": "Project page and paper",
+     "share": "s/2027-01/01/curated-dreamone-45e8d904/"
+    },
+    {
+     "id": "curated:us-chip-export-law-starts-january-1",
+     "title": "US chip export law starts January 1",
+     "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+     "src": "CBS News",
+     "share": "s/2026-12/31/curated-us-chip-export-law-starts-january-1-ee31cc21/"
+    },
+    {
+     "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
+     "title": "European banks limit online services as AI attack fears grow",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "src": "The Record and Newsweek",
+     "share": "s/2027-01/01/curated-european-banks-limit-online-services-as-ai-attack-fears-grow-53dbd9d0/"
+    },
+    {
+     "id": "curated:plaud-says-an-intruder-reached-customer-recordings",
+     "title": "Plaud says an intruder reached customer recordings",
+     "url": "https://security.plaud.ai/notice",
+     "src": "Plaud's security notice and Sulat",
+     "share": "s/2027-01/01/curated-plaud-says-an-intruder-reached-customer-recordings-98aafec1/"
+    }
+   ],
+   "my": {
+    "lead": "Anthropic၊ OpenAI နှင့် Plaud တို့တွင် ကိုယ်ရေးအချက်အလက် ကာကွယ်မှု ချို့ယွင်းချက်များ ဖြစ်ပွားခဲ့ပြီး ရိုဘော့ model များကမူ ၎င်းတို့၏ အမှားများမှ သင်ယူခဲ့ကြသည်။",
+    "trend": "AI tool များသည် အမှားများနှင့် ဖောက်ထွင်းဝင်ရောက်မှုများ နှစ်မျိုးလုံးကြောင့် ကိုယ်ရေးဒေတာများကို ပေါက်ကြားစေလျက်ရှိသည်။ ရိုဘော့ သုတေသနသည် ကျရှုံးမှုများနှင့် စိတ်ကူးပုံဖော် လေ့ကျင့်မှုများမှ သင်ယူခြင်းဆီသို့ ပြောင်းလဲလျက်ရှိသည်။",
+    "focus": "RoboITT နှင့် DreamOne နှစ်ခုစလုံးက သရုပ်ပြမှုအသစ်များကိုသာ အားမကိုးဘဲ ရိုဘော့အစစ်တွင် များစွာ တိုးတက်ကြောင်း ဖော်ပြထားသည်။ ယခုအပတ် ထွက်ရှိသော အခြား VLA အများအပြားသည် simulation ရမှတ်များကိုသာ ပြသသဖြင့် သတိဖြင့် နှိုင်းယှဉ်ပါ။",
+    "src": "2d7a248c0fcd",
+    "by": "claude-sonnet-5-6",
+    "blocks": [
+     {
+      "head": "Claude အသုံးပြုသူဒေတာ မျှဝေမိသည့်အတွက် Anthropic တောင်းပန်",
+      "text": "ယင်းသည် chat ခေါင်းစဉ်များ၊ စာမျက်နှာလိပ်စာအချို့နှင့် ဖုန်းတည်နေရာဒေတာ အကန့်အသတ်ဖြင့် လိမ်လည်မှုစစ်ဆေးသူ Sift ထံ မှားယွင်းပေးပို့ခဲ့သည်။ chat အပြည့်အစုံကို မမျှဝေခဲ့ကြောင်း Anthropic က ဆိုသည်။"
+     },
+     {
+      "head": "မလိုလားအပ်သော code upload များကို OpenAI ရပ်တန့်",
+      "text": "Codex app ရှိ ဇွန်လက bug တစ်ခုသည် analytics ပိတ်ထားသော်လည်း local code အပြောင်းအလဲများကို upload လုပ်ခဲ့သည်။ OpenAI က ဖျက်ပေးမည်ဟု ကတိပြုသော်လည်း ဖျက်ပြီးကြောင်း သတင်းများက အတည်မပြုပါ။"
+     },
+     {
+      "head": "Grok 5 ထိပ်တန်း model များအနီးသို့ ရောက်လာ",
+      "text": "Artificial Analysis က ယင်းကို 60 မှတ် ပေးခဲ့ပြီး Grok 4.7 ၏ 34 မှတ်မှ မြင့်တက်လာသည်။ GPT-6.3 Astra သည် 61 မှတ်၊ Claude Opus 5.6 သည် 65 မှတ် ရရှိထားသည်။",
+      "viz": {
+       "title": "Artificial Analysis ပင်မအညွှန်းကိန်း",
+       "unit": "",
+       "rows": [
+        {
+         "label": "Claude Opus 5.6",
+         "note": ""
+        },
+        {
+         "label": "GPT-6.3 Astra",
+         "note": ""
+        },
+        {
+         "label": "Grok 5",
+         "note": "ယခု beta အဆင့်"
+        },
+        {
+         "label": "Grok 4.7",
+         "note": "ယခင်ဗားရှင်း"
+        }
+       ]
+      }
+     },
+     {
+      "head": "ရိုဘော့များ ပြန်ဖွင့်ပြသော ကျရှုံးမှုများမှ သင်ယူ",
+      "text": "RoboITT သည် အမှားမဖြစ်မီနှင့် ဖြစ်ပြီးချိန်လေးတွင် လူက ဝင်ထိန်းချုပ်မှုများကို ထည့်ပေးသည်။ လက်နှစ်ဖက်သုံး လက်တွေ့လုပ်ငန်း ငါးခုတွင် pi-0.5 ၏ အောင်မြင်မှုသည် 14% မှ 84% သို့ မြင့်တက်ခဲ့သည်။",
+      "viz": {
+       "title": "လက်တွေ့လုပ်ငန်းများတွင် pi-0.5 ၏ အောင်မြင်မှု",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "RoboITT မတိုင်မီ",
+         "note": ""
+        },
+        {
+         "label": "နှစ်ကျော့ အပြီး",
+         "note": "လုပ်ငန်း ငါးခု၊ တစ်ခုလျှင် အကြိမ် 20"
+        }
+       ]
+      }
+     },
+     {
+      "head": "ရိုဘော့ model က စိတ်ကူးပုံဖော် ဗီဒီယိုများဖြင့် လေ့ကျင့်",
+      "text": "DreamOne သည် မမြင်ဖူးသော လုပ်ငန်းများကို စိတ်ကူးပုံဖော်ပြီး အကောင်းဆုံး ဗီဒီယိုများမှ သင်ယူသည်။ ဖန်တီးသူများ၏ စမ်းသပ်မှုများတွင် ရိုဘော့လက်အစစ်၏ အောင်မြင်မှုသည် 29% ခန့်မှ 69% သို့ မြင့်တက်ခဲ့သည်။",
+      "viz": {
+       "title": "DreamOne က လုပ်ငန်းသစ်ကို သင်ယူပုံ",
+       "unit": "",
+       "rows": [
+        {
+         "label": "လုပ်ငန်းဗီဒီယိုများ စိတ်ကူးပုံဖော်",
+         "note": ""
+        },
+        {
+         "label": "မှန်ကန်ပုံရသည်များကို ရွေးချယ်",
+         "note": ""
+        },
+        {
+         "label": "ထိုဗီဒီယိုများဖြင့် လေ့ကျင့်",
+         "note": "ရိုဘော့ဒေတာအသစ် မလို"
+        }
+       ]
+      }
+     },
+     {
+      "head": "US chip တင်ပို့မှုဥပဒေ အာဏာတည်",
+      "text": "ယင်းဥပဒေသည် အဆင့်မြင့် AI chip များကို China နှင့် အခြားနိုင်ငံအချို့သို့ ရောင်းချရန် လိုင်စင်များ ထုတ်ပေးခြင်းကို ရပ်တန့်သည်။ NVIDIA ၏ H200 ကဲ့သို့ အဆင့်နိမ့်သော chip များကို ရောင်းချနိုင်ဆဲ ဖြစ်သည်။"
+     },
+     {
+      "head": "ဥရောပဘဏ်များ အွန်လိုင်းဝန်ဆောင်မှုများ ကန့်သတ်",
+      "text": "AI တိုက်ခိုက်မှု စိုးရိမ်ချက်များ မြင့်တက်လာသဖြင့် ခြောက်နိုင်ငံမှ အနည်းဆုံး ဘဏ် 18 ခုက ဝန်ဆောင်မှုများကို ကန့်သတ်ခဲ့သည်။ နိုင်ငံအလိုက် ပြဿနာများ ဆက်စပ်နေကြောင်း မည်သည့်အာဏာပိုင်ကမျှ မဆိုထားပါ။"
+     },
+     {
+      "head": "ကျူးကျော်သူ Plaud ဖောက်သည်များ၏ အသံဖိုင်များထံ ရောက်ရှိ",
+      "text": "transcript အချို့နှင့် AI အနှစ်ချုပ်များကိုလည်း ဝင်ရောက်ကြည့်ရှုခံခဲ့ရသည်။ လူမည်မျှ ထိခိုက်သည်ကို Plaud က မပြောသေးဘဲ ယခုအထိ အလွဲသုံးမှု မရှိကြောင်း ဆိုသည်။"
+     }
+    ]
+   }
+  },
   {
    "type": "weekly",
    "date": "2026-12-26",
@@ -699,6 +978,184 @@
      {
       "head": "OneFlow က ပိုမိုပေါ့ပါးသော robot policy များကို ဦးတည်",
       "text": "OneFlow သည် နှောင့်နှေးမှု လျှော့ချခြင်း သို့မဟုတ် pretrained model များကို ပြန်လည် train ရန် အနည်းငယ်သာလို၍ဖြစ်စေ၊ လုံးဝမလိုဘဲဖြစ်စေ လိုက်လျောညီထွေပြုပြင်ခြင်းဆိုင်ရာ robot policy လုပ်ငန်းလှိုင်း၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်။"
+     }
+    ]
+   }
+  },
+  {
+   "type": "daily",
+   "date": "2027-01-02",
+   "period": "Jan 2",
+   "by": "claude",
+   "lead": "Grok 5 launches in beta, narrowing the gap to OpenAI and Anthropic, which still lead.",
+   "point": "Grok 5 launches in beta, narrowing the gap to OpenAI and Anthropic, which still lead.",
+   "blocks": [
+    {
+     "id": "feed:02e246413791",
+     "area": "frontier",
+     "head": "Grok 5 launches in beta",
+     "text": "SpaceXSI's new flagship targets coding, engineering and knowledge work. Independent tests show big gains over its predecessor, but OpenAI and Anthropic still lead."
+    },
+    {
+     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
+     "area": "other",
+     "head": "China publishes its full draft AI law",
+     "text": "Regulators could order dangerous AI systems shut down, with fines up to 10 million yuan. It is not law yet, and comments close January 29."
+    },
+    {
+     "id": "feed:c6fd94d5401c",
+     "area": "other",
+     "head": "New US state AI laws take effect",
+     "text": "Frontier AI companies face new transparency demands in some states. Other rules cover deepfakes and children's social media feeds."
+    },
+    {
+     "id": "curated:dino-mp4",
+     "area": "research",
+     "head": "Tiny vision model hidden in a video file",
+     "text": "Playing the file in FFmpeg does the model's math, so it can outline objects and guess depth. Its maker calls it a small experiment.",
+     "viz": {
+      "kind": "compare",
+      "title": "Score on an outdoor outlining test",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "DINO.mp4",
+        "value": 55.9,
+        "note": "About 0.65M parameters"
+       },
+       {
+        "label": "DINOv3 Small",
+        "value": 73.1,
+        "note": "Much bigger model"
+       }
+      ]
+     }
+    },
+    {
+     "id": "curated:code-vision",
+     "area": "research",
+     "head": "Coding agent takes on computer vision",
+     "text": "Using only its own code, it beat specialist models overall on five of nine tasks. The test is small, and most leads are uncertain."
+    },
+    {
+     "id": "curated:robometrics",
+     "area": "vlm",
+     "head": "New test challenges humanoid robot AI",
+     "text": "Robometrics has 150 simulated tasks on thinking, communication and movement. Even a frontier model scored only 54%.",
+     "viz": {
+      "kind": "stat",
+      "title": "Robometrics result",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "Frontier model's score",
+        "value": 54,
+        "note": "Across 150 simulated tasks"
+       }
+      ]
+     }
+    }
+   ],
+   "trend": "Governments are setting firmer AI rules. Meanwhile, researchers are finding unusual ways to do computer vision.",
+   "focus": "Robometrics shows that humanoid control is still hard for frontier models. ZYT-MoBoT-0.5 offers two VLMs for long robot trips, but its summary gives no numbers.",
+   "refs": [
+    {
+     "id": "feed:02e246413791",
+     "title": "Grok 5",
+     "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+     "src": "The Decoder",
+     "share": "s/2027-01/02/feed-02e246413791-235bd0a5/"
+    },
+    {
+     "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
+     "title": "China publishes the full text of its draft AI law",
+     "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
+     "src": "The National Law Review and The Eastern Herald",
+     "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
+    },
+    {
+     "id": "feed:c6fd94d5401c",
+     "title": "New US state tech laws of 2027",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "src": "The Verge",
+     "share": "s/2027-01/02/feed-c6fd94d5401c-b595003c/"
+    },
+    {
+     "id": "curated:dino-mp4",
+     "title": "DINO.mp4",
+     "url": "https://github.com/dimentary/dino-mp4",
+     "src": "The maker's GitHub page",
+     "share": "s/2027-01/02/curated-dino-mp4-57984b67/"
+    },
+    {
+     "id": "curated:code-vision",
+     "title": "Code Vision",
+     "url": "https://hokindeng.com/code-vision.pdf",
+     "src": "The authors' paper",
+     "share": "s/2027-01/02/curated-code-vision-d5562693/"
+    },
+    {
+     "id": "curated:robometrics",
+     "title": "Robometrics",
+     "url": "https://arcxiv.org/abs/2612.50307",
+     "src": "A copy of the arXiv summary page, and AI Weekly",
+     "share": "s/2027-01/02/curated-robometrics-dcc67216/"
+    }
+   ],
+   "my": {
+    "lead": "Grok 5 ကို beta အဖြစ် မိတ်ဆက်လိုက်ပြီး ဦးဆောင်နေဆဲဖြစ်သော OpenAI နှင့် Anthropic တို့နှင့် ကွာဟချက်ကို ကျဉ်းစေခဲ့သည်။",
+    "trend": "အစိုးရများသည် ပိုမိုတင်းကျပ်သော AI စည်းမျဉ်းများ ချမှတ်လျက်ရှိသည်။ တစ်ချိန်တည်းတွင် သုတေသီများသည် computer vision ကို ဆောင်ရွက်ရန် ထူးခြားသော နည်းလမ်းများ ရှာဖွေတွေ့ရှိလျက်ရှိသည်။",
+    "focus": "Humanoid ထိန်းချုပ်မှုသည် frontier model များအတွက် ခက်ခဲဆဲဖြစ်ကြောင်း Robometrics က ပြသသည်။ ZYT-MoBoT-0.5 သည် ရိုဘော့ ခရီးရှည်များအတွက် VLM နှစ်ခု ပေးထားသော်လည်း ၎င်း၏ အနှစ်ချုပ်တွင် ကိန်းဂဏန်း မပါရှိပါ။",
+    "src": "a32eccbc1a01",
+    "by": "claude-sonnet-5-6",
+    "blocks": [
+     {
+      "head": "Grok 5 ကို beta အဖြစ် မိတ်ဆက်",
+      "text": "SpaceXSI ၏ flagship အသစ်သည် coding၊ အင်ဂျင်နီယာနှင့် အသိပညာဆိုင်ရာ လုပ်ငန်းများကို ပစ်မှတ်ထားသည်။ လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင်ဗားရှင်းထက် များစွာ တိုးတက်သော်လည်း OpenAI နှင့် Anthropic က ဦးဆောင်နေဆဲ ဖြစ်သည်။"
+     },
+     {
+      "head": "China က AI ဥပဒေကြမ်း အပြည့်အစုံ ထုတ်ပြန်",
+      "text": "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်များကို ပိတ်ရန် အမိန့်ပေးနိုင်ပြီး ဒဏ်ငွေ 10 million yuan အထိ ချမှတ်နိုင်မည် ဖြစ်သည်။ ယင်းသည် ဥပဒေ မဖြစ်သေးဘဲ သဘောထားမှတ်ချက် လက်ခံမှုကို ဇန်နဝါရီ 29 တွင် ပိတ်မည် ဖြစ်သည်။"
+     },
+     {
+      "head": "US ပြည်နယ်များ၏ AI ဥပဒေသစ်များ အာဏာတည်",
+      "text": "Frontier AI ကုမ္ပဏီများသည် ပြည်နယ်အချို့တွင် ပွင့်လင်းမြင်သာမှုဆိုင်ရာ လိုအပ်ချက်သစ်များကို ရင်ဆိုင်ရသည်။ အခြားစည်းမျဉ်းများတွင် deepfake များနှင့် ကလေးများ၏ social media feed များ ပါဝင်သည်။"
+     },
+     {
+      "head": "ဗီဒီယိုဖိုင်ထဲ ဝှက်ထားသော vision model အသေးစား",
+      "text": "ဖိုင်ကို FFmpeg တွင် ဖွင့်ခြင်းဖြင့် model ၏ သင်္ချာတွက်ချက်မှုကို လုပ်ဆောင်သဖြင့် ယင်းသည် အရာဝတ္ထုများ၏ ဘောင်ကို ရေးဆွဲနိုင်ပြီး အနက်ကို ခန့်မှန်းနိုင်သည်။ ဖန်တီးသူက ယင်းကို စမ်းသပ်မှုငယ်တစ်ခုဟု ဆိုသည်။",
+      "viz": {
+       "title": "ပြင်ပမြင်ကွင်း ဘောင်ရေးဆွဲမှု စမ်းသပ်ချက် ရမှတ်",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "DINO.mp4",
+         "note": "parameter 0.65M ခန့်"
+        },
+        {
+         "label": "DINOv3 Small",
+         "note": "များစွာ ပိုကြီးသော model"
+        }
+       ]
+      }
+     },
+     {
+      "head": "Coding agent က computer vision ကို ကိုင်တွယ်",
+      "text": "ယင်းသည် ကိုယ်ပိုင် code ကိုသာ သုံး၍ လုပ်ငန်း ကိုးခုအနက် ငါးခုတွင် အထူးပြု model များကို ခြုံငုံရမှတ်ဖြင့် ကျော်လွန်ခဲ့သည်။ စမ်းသပ်မှုမှာ သေးငယ်ပြီး အသာရမှု အများစုမှာ မသေချာပါ။"
+     },
+     {
+      "head": "စမ်းသပ်ချက်သစ်က humanoid ရိုဘော့ AI ကို စိန်ခေါ်",
+      "text": "Robometrics တွင် တွေးခေါ်မှု၊ ဆက်သွယ်ရေးနှင့် လှုပ်ရှားမှုဆိုင်ရာ simulation လုပ်ငန်း 150 ပါဝင်သည်။ frontier model တစ်ခုပင်လျှင် 54% သာ ရမှတ်ရခဲ့သည်။",
+      "viz": {
+       "title": "Robometrics ရလဒ်",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "Frontier model ၏ ရမှတ်",
+         "note": "simulation လုပ်ငန်း 150 တွင်"
+        }
+       ]
+      }
      }
     ]
    }
@@ -2492,111 +2949,9 @@
      }
     ]
    }
-  },
-  {
-   "type": "daily",
-   "date": "2026-12-18",
-   "period": "Dec 18",
-   "by": "claude",
-   "lead": "OpenAI's GPT-Live 1.2 brings full-duplex video to ChatGPT and the API.",
-   "trend": "Several releases target coding and long agent tasks with open or efficient models. Inference cost and speed is a second thread.",
-   "focus": "Innata-0-Hand and Delta3R could aid robot learning and spatial modeling. No item is a VLA or world model release.",
-   "refs": [],
-   "point": "OpenAI's GPT-Live 1.2 brings full-duplex video to ChatGPT and the API.",
-   "blocks": [
-    {
-     "id": "",
-     "area": "",
-     "head": "GPT-Live 1.2 adds live video",
-     "text": "The model can see what you share. It does this while it listens and responds."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Muse Glimmer 1.5 aims to run locally",
-     "text": "The 30B model takes image and video input. Fitting it on a GPU is tight."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Innata-0-Hand tracks hands from video",
-     "text": "The 3B model recovers hand pose and camera position. This could help robot learning."
-    },
-    {
-     "id": "",
-     "area": "",
-     "head": "Delta3R builds 3D scenes from streams",
-     "text": "It does streaming 3D reconstruction with bounded memory. This could be useful for spatial modeling."
-    }
-   ],
-   "my": {
-    "lead": "OpenAI ၏ GPT-Live 1.2 သည် ChatGPT နှင့် API သို့ full-duplex video ကို ယူဆောင်လာသည်။",
-    "trend": "ထုတ်ပြန်မှုအတော်များများသည် open သို့မဟုတ် ထိရောက်သော model များဖြင့် coding နှင့် ရေရှည် agent လုပ်ငန်းများကို ဦးတည်ထားသည်။ Inference ကုန်ကျစရိတ်နှင့် အမြန်နှုန်းသည် ဒုတိယအကြောင်းအရာဖြစ်သည်။",
-    "focus": "Innata-0-Hand နှင့် Delta3R တို့သည် robot သင်ယူမှုနှင့် spatial modeling ကို အထောက်အကူပြုနိုင်သည်။ မည်သည့်သတင်းမျှ VLA သို့မဟုတ် world model ထုတ်ပြန်မှု မဟုတ်ပါ။",
-    "src": "ea264918350b",
-    "by": "claude-sonnet-5-6",
-    "blocks": [
-     {
-      "head": "GPT-Live 1.2 က live video ထပ်ထည့်",
-      "text": "သင်မျှဝေသည်များကို model က မြင်နိုင်သည်။ နားထောင်ပြီး တုံ့ပြန်နေစဉ်မှာပင် ထိုသို့ လုပ်ဆောင်သည်။"
-     },
-     {
-      "head": "Muse Glimmer 1.5 က local တွင် run ရန် ရည်ရွယ်",
-      "text": "30B model သည် ပုံနှင့် video input ကို လက်ခံသည်။ GPU တစ်ခုပေါ်တွင် ဆံ့အောင်ထည့်ရန် ကျပ်တည်းသည်။"
-     },
-     {
-      "head": "Innata-0-Hand က video မှ လက်များကို ခြေရာခံ",
-      "text": "3B model သည် လက်၏ အနေအထားနှင့် camera တည်နေရာကို ပြန်လည်ဖော်ထုတ်သည်။ ၎င်းသည် robot သင်ယူမှုကို ကူညီနိုင်သည်။"
-     },
-     {
-      "head": "Delta3R က stream များမှ 3D scene များ တည်ဆောက်",
-      "text": "၎င်းသည် ကန့်သတ်ထားသော memory ဖြင့် streaming 3D reconstruction ကို လုပ်ဆောင်သည်။ ၎င်းသည် spatial modeling အတွက် အသုံးဝင်နိုင်သည်။"
-     }
-    ]
-   }
   }
  ],
  "items": [
-  {
-   "id": "curated:code-vision",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "Code Vision",
-   "url": "https://hokindeng.com/code-vision.pdf",
-   "org": "Carnegie Mellon University and co-authors",
-   "src": "The authors' paper",
-   "area": "research",
-   "what": "A coding agent powered by GPT-6.3 Astra solved computer vision tasks just by writing and fixing its own code, with no trained vision model to call. It had better overall scores than specialist models on five of nine tasks, including depth and point tracking, but lost clearly on optical flow and tracking many objects. The test has only 303 samples, and most of the leads are too small to be sure of.",
-   "hot": true,
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-code-vision-d5562693/"
-  },
-  {
-   "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "China publishes the full text of its draft AI law",
-   "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
-   "urls": [
-    {
-     "name": "The National Law Review",
-     "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open"
-    },
-    {
-     "name": "The Eastern Herald",
-     "url": "https://easternherald.com/2027/01/01/china-draft-artificial-intelligence-law-fines-critical-ai-shutdown"
-    }
-   ],
-   "org": "National People's Congress Standing Committee",
-   "src": "The National Law Review and The Eastern Herald",
-   "area": "other",
-   "what": "The 81-article draft is open for public comments until January 29, 2027. Regulators could order a dangerous AI system shut down or destroyed, and fines go up to 10 million yuan. Open-source developers who explain their model's risks would mostly be protected from damage claims. It is not law yet.",
-   "hot": true,
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
-  },
   {
    "id": "curated:dino-mp4",
    "kind": "post",
@@ -2607,76 +2962,39 @@
    "src": "The maker's GitHub page",
    "area": "research",
    "what": "A tiny vision model hidden inside a normal video file. When the free tool FFmpeg plays the file, the decoding itself does the model's math, so it can outline objects, guess depth and track a target. It scored 55.9% on an outdoor outlining test, against 73.1% for the much bigger DINOv3 Small, and the maker calls it a small experiment.",
+   "points": [
+    "Dmitry Hrybov hid a tiny vision model of about 0.65M parameters inside a normal video file.",
+    "When the free tool FFmpeg plays the file, the decoding itself does the model's math.",
+    "It can outline objects, guess depth and track a target, though its maker calls it a small experiment.",
+    "It scored 55.9% on an outdoor outlining test, against 73.1% for the much bigger DINOv3 Small."
+   ],
+   "types": [
+    "embedding"
+   ],
    "size": "about 0.65M parameters",
    "hot": true,
    "pc": "yes",
    "pcnote": "It is tiny and runs on the processor, with no graphics card needed.",
    "seen": "2027-01-02",
    "by": "curated",
+   "art": "art/998e9418fc01de.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "DINO.mp4",
+    "points": [
+     "Dmitry Hrybov သည် parameter 0.65M ခန့်ရှိသော သေးငယ်သည့် vision model တစ်ခုကို သာမန် ဗီဒီယိုဖိုင်တစ်ခုအတွင်း ဝှက်ထည့်ခဲ့သည်။",
+     "အခမဲ့ tool ဖြစ်သော FFmpeg က ယင်းဖိုင်ကို ဖွင့်သည့်အခါ decoding လုပ်ငန်းစဉ်ကိုယ်တိုင်က model ၏ သင်္ချာတွက်ချက်မှုများကို လုပ်ဆောင်ပါသည်။",
+     "၎င်းသည် အရာဝတ္ထုများ၏ ဘောင်ကို ဖော်ထုတ်ခြင်း၊ အနက်အကွာအဝေးကို ခန့်မှန်းခြင်းနှင့် ပစ်မှတ်ကို ခြေရာခံခြင်းတို့ ပြုလုပ်နိုင်သော်လည်း ဖန်တီးသူက ၎င်းကို စမ်းသပ်မှုငယ်တစ်ခုဟု ဆိုပါသည်။",
+     "၎င်းသည် ပြင်ပမြင်ကွင်း ဘောင်ဖော်ထုတ်ခြင်း စမ်းသပ်မှုတွင် 55.9% ရရှိခဲ့ပြီး များစွာပိုကြီးသော DINOv3 Small မှာမူ 73.1% ရရှိခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
    "share": "s/2027-01/02/curated-dino-mp4-57984b67/"
-  },
-  {
-   "id": "curated:zyt-mobot-0-5",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "ZYT-MoBoT-0.5",
-   "url": "https://aiweekly.co/alerts/zyt-ai-team-posts-mobot-05-flash-and-lite-navigation-models",
-   "urls": [
-    {
-     "name": "AI Weekly",
-     "url": "https://aiweekly.co/alerts/zyt-ai-team-posts-mobot-05-flash-and-lite-navigation-models"
-    },
-    {
-     "name": "AI Wiki",
-     "url": "https://aiwiki.equalexperts.ai/entries/zyt-mobot-05-a-generalist-robot-mobility-system"
-    }
-   ],
-   "org": "ZYT AI",
-   "src": "AI Weekly and AI Wiki, on the arXiv paper",
-   "area": "vlm",
-   "what": "Two VLMs, Flash and Lite, that guide different kinds of robots through indoor and outdoor places over long trips. They learned from about 10,000 simulated scenes plus web and driving data. The makers claim leading results on several navigation tests, but the summary gives no numbers.",
-   "pc": "cloud",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-zyt-mobot-0-5-32746363/"
-  },
-  {
-   "id": "curated:robometrics",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "Robometrics",
-   "url": "https://arcxiv.org/abs/2612.50307",
-   "urls": [
-    {
-     "name": "arcXiv",
-     "url": "https://arcxiv.org/abs/2612.50307"
-    },
-    {
-     "name": "AI Weekly",
-     "url": "https://aiweekly.co/alerts/robometrics-finds-frontier-humanoid-agents-score-only-54-on-150-tasks"
-    }
-   ],
-   "org": "Yuzhe Gu and co-authors",
-   "src": "A copy of the arXiv summary page, and AI Weekly",
-   "area": "vlm",
-   "what": "A new test for AI that controls humanoid robots, based on an established check of early human development. It has 150 simulated tasks on thinking, communication and movement. Even a frontier model scored only 54%.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-robometrics-dcc67216/"
-  },
-  {
-   "id": "curated:us-law-blocks-most-chinese-connected-cars",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "US law blocks most Chinese connected cars",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
-   "org": "US government",
-   "src": "Al Jazeera",
-   "area": "other",
-   "what": "President Trump signed a law that keeps most internet-connected cars, and car software and parts, from China and other rival countries out of the US market. Makers with more than 25% Chinese ownership are barred through 2029, and the limit drops to 20% from 2030. China rejects the law.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-us-law-blocks-most-chinese-connected-cars-ad487d11/"
   },
   {
    "id": "curated:roboitt",
@@ -2700,8 +3018,8 @@
    "hot": true,
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/3f677344546487.webp",
-   "art_by": "reuse",
+   "art": "art/f573994e99ace5.webp",
+   "art_by": "flux",
    "my": {
     "title": "RoboITT",
     "points": [
@@ -2715,7 +3033,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-01"
+    "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/01/curated-roboitt-e796890c/"
   },
@@ -2952,6 +3270,91 @@
    "share": "s/2027-01/01/feed-c425ac571b67-37f5eea7/"
   },
   {
+   "id": "feed:2fb550db409c",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "River-1",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "open",
+   "what": "River-1 is a 2.66-trillion-parameter AI model from US startup River AI, built as a first step toward more efficient AI training.",
+   "body": "River AI, a US startup, has introduced River-1, a model with 2.66 trillion parameters. The company says it beat every open model it tested.\n\nThe headline figures are four people, a few weeks and under $8 million in hardware. CEO Igor Babuschkin, who co-founded xAI, sees faster and cheaper training as the key to competing with AI labs that keep their models closed.\n\nThe story is for people who follow large model training and its costs. The performance claim comes from the company, and the summary does not name the tests used.",
+   "why": "If the company's claims hold up, small teams may be able to train very large models at lower cost.",
+   "points": [
+    "River AI introduced River-1, a model with 2.66 trillion parameters.",
+    "The work is described as taking four people, a few weeks and under $8 million in hardware.",
+    "The company says River-1 beat every open model it tested.",
+    "It is of interest to teams that follow training cost and efficiency."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "claude",
+   "art": "art/3ac50cb17aa61a.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "River-1",
+    "points": [
+     "River AI သည် parameter 2.66 trillion ပါရှိသော model ဖြစ်သည့် River-1 ကို မိတ်ဆက်ခဲ့သည်။",
+     "ယင်းလုပ်ငန်းကို လူလေးဦး၊ ရက်သတ္တပတ်အနည်းငယ်နှင့် $8 million အောက် တန်ဖိုးရှိ hardware တို့ဖြင့် ဆောင်ရွက်ခဲ့သည်ဟု ဖော်ပြထားသည်။",
+     "River-1 သည် စမ်းသပ်ခဲ့သမျှ open model အားလုံးကို ကျော်လွန်ခဲ့သည်ဟု ကုမ္ပဏီက ဆိုပါသည်။",
+     "လေ့ကျင့်မှုကုန်ကျစရိတ်နှင့် ထိရောက်မှုကို စောင့်ကြည့်လေ့လာသော အဖွဲ့များအတွက် စိတ်ဝင်စားဖွယ် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/feed-2fb550db409c-96f7a867/"
+  },
+  {
+   "id": "feed:02e246413791",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Grok 5",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "frontier",
+   "what": "Grok 5 is SpaceXSI's new flagship AI model for coding, engineering and knowledge work, now launching in beta.",
+   "body": "SpaceXSI is launching Grok 5 in beta. It is the new flagship AI model on SpaceX's platform.\n\nIndependent tests show big gains over the model it replaces. OpenAI and Anthropic are still ahead, though the gap is smaller. The summary does not give scores or prices.\n\nThe model is meant for people who do coding, engineering and knowledge work.",
+   "why": "Developers get another flagship model to compare for coding and engineering work, though independent tests still put OpenAI and Anthropic ahead.",
+   "points": [
+    "SpaceXSI is launching Grok 5 in beta as its new flagship model.",
+    "Independent tests show big gains over its predecessor.",
+    "OpenAI and Anthropic still lead, but by a smaller gap.",
+    "It is aimed at coding, engineering and knowledge work."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-02",
+   "by": "claude",
+   "art": "art/f7b1ebc424fd75.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Grok 5",
+    "points": [
+     "SpaceXSI သည် ၎င်း၏ အဓိက model သစ်အဖြစ် Grok 5 ကို beta အနေဖြင့် စတင်ဖြန့်ချိလျက်ရှိသည်။",
+     "လွတ်လပ်သော စမ်းသပ်မှုများအရ ယခင် model ထက် များစွာ တိုးတက်လာကြောင်း တွေ့ရသည်။",
+     "OpenAI နှင့် Anthropic တို့က ဦးဆောင်နေဆဲဖြစ်သော်လည်း ကွာဟချက်မှာ ပိုမိုကျဉ်းမြောင်းလာသည်။",
+     "၎င်းကို coding၊ အင်ဂျင်နီယာလုပ်ငန်းနှင့် အသိပညာအခြေပြု လုပ်ငန်းများအတွက် ရည်ရွယ်ထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/feed-02e246413791-235bd0a5/"
+  },
+  {
    "id": "curated:rivet",
    "kind": "post",
    "date": "2027-01-01",
@@ -3018,8 +3421,8 @@
    "pcnote": "The full 4B weights are about 9 GB, so they fit in your 16 GB.",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/f4d8dc6eae6a00.webp",
-   "art_by": "reuse",
+   "art": "art/b593350d7d1b05.webp",
+   "art_by": "flux",
    "my": {
     "title": "MedHue-4B နှင့် 2B",
     "points": [
@@ -3033,7 +3436,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-01"
+    "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/01/curated-medhue-4b-and-2b-e293bed5/"
   },
@@ -3119,8 +3522,8 @@
    "pc": "cloud",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/03d2d084855820.webp",
-   "art_by": "reuse",
+   "art": "art/00415d444954c0.webp",
+   "art_by": "flux",
    "my": {
     "title": "Gemini Flash API ဈေးနှုန်းများ နှစ်ဆမြင့်တက်",
     "points": [
@@ -3134,7 +3537,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-01"
+    "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/01/curated-gemini-flash-api-prices-double-01589b3d/"
   },
@@ -3162,8 +3565,8 @@
    "pcnote": "About 9 GB at full size, less when shrunk.",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/ab2978832ef283.webp",
-   "art_by": "reuse",
+   "art": "art/421660acf5af9d.webp",
+   "art_by": "flux",
    "my": {
     "title": "WeldPoint-4B",
     "points": [
@@ -3177,7 +3580,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-01"
+    "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/01/curated-weldpoint-4b-5995ddc6/"
   },
@@ -3202,8 +3605,8 @@
    ],
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/5bc10845d7c6a2.webp",
-   "art_by": "reuse",
+   "art": "art/5a5a284e9cb5d1.webp",
+   "art_by": "flux",
    "my": {
     "title": "GW-HVLA-Preview",
     "points": [
@@ -3217,7 +3620,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-01"
+    "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/01/curated-gw-hvla-preview-620dd4f6/"
   },
@@ -3298,6 +3701,45 @@
    "share": "s/2027-01/01/feed-b9e991443f39-2b9047cd/"
   },
   {
+   "id": "feed:c6fd94d5401c",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "New US state tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "org": "The Verge",
+   "src": "The Verge",
+   "area": "other",
+   "what": "A Verge roundup of state laws now in effect that cover AI and social media, including rules on deepfakes, children's feeds and frontier AI transparency.",
+   "body": "New rules for AI and social media are now in force in many US states. They aim to limit online mental health harms, rising energy costs and AI deepfakes that are not disclosed.\n\nThe laws include bans on algorithmic social media feeds for kids and demands for transparency from companies that make frontier AI models. The summary also mentions restrictions related to AI, but the text is cut off before giving details.\n\nThe roundup is useful for people who run or use AI and social media products in the affected states.",
+   "why": "Teams that ship AI or social products in the US may need to check which state rules now apply to them.",
+   "points": [
+    "New state laws on AI and social media have taken effect in many US states.",
+    "Some laws ban algorithmic social media feeds for kids.",
+    "Frontier AI model companies face new transparency demands.",
+    "Other targets include rising energy costs and undisclosed AI deepfakes."
+   ],
+   "seen": "2027-01-02",
+   "by": "claude",
+   "art": "art/b936daf61bae83.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "2027 ခုနှစ်၏ အမေရိကန်ပြည်နယ် နည်းပညာဥပဒေသစ်များ",
+    "points": [
+     "AI နှင့် social media ဆိုင်ရာ ပြည်နယ်ဥပဒေသစ်များသည် အမေရိကန်ပြည်နယ် အများအပြားတွင် အာဏာသက်ရောက်လာပြီ ဖြစ်သည်။",
+     "အချို့ဥပဒေများက ကလေးများအတွက် algorithm အခြေပြု social media feed များကို ပိတ်ပင်ထားသည်။",
+     "Frontier AI model ကုမ္ပဏီများသည် ပွင့်လင်းမြင်သာမှုဆိုင်ရာ လိုအပ်ချက်သစ်များနှင့် ရင်ဆိုင်ရလျက်ရှိသည်။",
+     "အခြားပစ်မှတ်များတွင် မြင့်တက်လာသော စွမ်းအင်ကုန်ကျစရိတ်နှင့် ထုတ်ဖော်အသိပေးခြင်းမရှိသော AI deepfake များ ပါဝင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/feed-c6fd94d5401c-b595003c/"
+  },
+  {
    "id": "hf:riverai-org/River-1-Base",
    "kind": "model",
    "date": "2026-12-31",
@@ -3372,6 +3814,95 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/hf-riverai-org-river-1-base-f67775b1/"
+  },
+  {
+   "id": "curated:code-vision",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Code Vision",
+   "url": "https://hokindeng.com/code-vision.pdf",
+   "org": "Carnegie Mellon University and co-authors",
+   "src": "The authors' paper",
+   "area": "research",
+   "what": "A coding agent powered by GPT-6.3 Astra solved computer vision tasks just by writing and fixing its own code, with no trained vision model to call. It had better overall scores than specialist models on five of nine tasks, including depth and point tracking, but lost clearly on optical flow and tracking many objects. The test has only 303 samples, and most of the leads are too small to be sure of.",
+   "points": [
+    "A coding agent powered by GPT-6.3 Astra solved computer vision tasks by writing and fixing its own code.",
+    "It had no trained vision model to call, yet beat specialist models overall on five of nine tasks.",
+    "Its wins included depth and point tracking, but it lost clearly on optical flow and tracking many objects.",
+    "The test has only 303 samples, and most of the leads are too small to be sure of."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/b68a1cc0e5c119.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Code Vision",
+    "points": [
+     "GPT-6.3 Astra ဖြင့် အလုပ်လုပ်သော coding agent တစ်ခုသည် ကိုယ်ပိုင် code ကို ရေးသားပြင်ဆင်ခြင်းဖြင့် computer vision လုပ်ငန်းများကို ဖြေရှင်းခဲ့သည်။",
+     "၎င်းတွင် ခေါ်ယူအသုံးပြုရန် လေ့ကျင့်ထားသော vision model မရှိသော်လည်း လုပ်ငန်း ကိုးခုအနက် ငါးခုတွင် အထူးပြု model များကို ခြုံငုံရလဒ်အရ ကျော်လွန်နိုင်ခဲ့သည်။",
+     "၎င်းအနိုင်ရသည့် လုပ်ငန်းများတွင် depth နှင့် point tracking ပါဝင်သော်လည်း optical flow နှင့် အရာဝတ္ထုများစွာကို ခြေရာခံခြင်းတွင်မူ ပြတ်ပြတ်သားသား ရှုံးနိမ့်ခဲ့သည်။",
+     "စမ်းသပ်မှုတွင် နမူနာ 303 ခုသာ ပါဝင်ပြီး အသာရမှု အများစုမှာ သေချာစွာ ကောက်ချက်ချရန် သေးငယ်လွန်းပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-code-vision-d5562693/"
+  },
+  {
+   "id": "curated:china-publishes-the-full-text-of-its-draft-ai-law",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "China publishes the full text of its draft AI law",
+   "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open",
+   "urls": [
+    {
+     "name": "The National Law Review",
+     "url": "https://natlawreview.com/article/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open"
+    },
+    {
+     "name": "The Eastern Herald",
+     "url": "https://easternherald.com/2027/01/01/china-draft-artificial-intelligence-law-fines-critical-ai-shutdown"
+    }
+   ],
+   "org": "National People's Congress Standing Committee",
+   "src": "The National Law Review and The Eastern Herald",
+   "area": "other",
+   "what": "The 81-article draft is open for public comments until January 29, 2027. Regulators could order a dangerous AI system shut down or destroyed, and fines go up to 10 million yuan. Open-source developers who explain their model's risks would mostly be protected from damage claims. It is not law yet.",
+   "points": [
+    "China published its 81-article draft AI law, which is open for public comments until January 29, 2027.",
+    "Regulators could order a dangerous AI system shut down or destroyed, with fines up to 10 million yuan.",
+    "Open-source developers who explain their model's risks would mostly be protected from damage claims.",
+    "The draft is not law yet."
+   ],
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/894212295d0659.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "တရုတ်နိုင်ငံ AI ဥပဒေကြမ်း အပြည့်အစုံကို ထုတ်ပြန်",
+    "points": [
+     "တရုတ်နိုင်ငံသည် ပုဒ်မ 81 ခုပါ AI ဥပဒေကြမ်းကို ထုတ်ပြန်ခဲ့ပြီး 2027 ခုနှစ် ဇန်နဝါရီ 29 ရက်အထိ အများပြည်သူ၏ အကြံပြုချက်များကို လက်ခံမည်ဖြစ်သည်။",
+     "ကြီးကြပ်ရေးအာဏာပိုင်များသည် အန္တရာယ်ရှိသော AI စနစ်ကို ပိတ်သိမ်းရန် သို့မဟုတ် ဖျက်ဆီးရန် အမိန့်ပေးနိုင်ပြီး ဒဏ်ငွေ 10 million ယွမ်အထိ ချမှတ်နိုင်သည်။",
+     "မိမိတို့ model ၏ အန္တရာယ်များကို ရှင်းလင်းဖော်ပြသော open-source developer များသည် နစ်နာကြေးတောင်းဆိုမှုများမှ အများအားဖြင့် ကာကွယ်ခံရမည်ဖြစ်သည်။",
+     "ယင်းဥပဒေကြမ်းသည် ဥပဒေအဖြစ် အတည်မဖြစ်သေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-china-publishes-the-full-text-of-its-draft-ai-law-5fb5d4eb/"
   },
   {
    "id": "curated:european-banks-limit-online-services-as-ai-attack-fears-grow",
@@ -4058,8 +4589,8 @@
    "pcnote": "The maker runs it on a 6 GB laptop card.",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/d4ba35463b3ac9.webp",
-   "art_by": "reuse",
+   "art": "art/97ed8376dbe99a.webp",
+   "art_by": "flux",
    "my": {
     "title": "ViTAct",
     "points": [
@@ -4073,7 +4604,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-01"
+    "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/01/curated-vitact-d92243f4/"
   },
@@ -5269,6 +5800,142 @@
     "image_checked": "2027-01-01"
    },
    "share": "s/2027-01/01/paper-2612-51119-4541b1a7/"
+  },
+  {
+   "id": "curated:zyt-mobot-0-5",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "ZYT-MoBoT-0.5",
+   "url": "https://aiweekly.co/alerts/zyt-ai-team-posts-mobot-05-flash-and-lite-navigation-models",
+   "urls": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/zyt-ai-team-posts-mobot-05-flash-and-lite-navigation-models"
+    },
+    {
+     "name": "AI Wiki",
+     "url": "https://aiwiki.equalexperts.ai/entries/zyt-mobot-05-a-generalist-robot-mobility-system"
+    }
+   ],
+   "org": "ZYT AI",
+   "src": "AI Weekly and AI Wiki, on the arXiv paper",
+   "area": "vlm",
+   "what": "Two VLMs, Flash and Lite, that guide different kinds of robots through indoor and outdoor places over long trips. They learned from about 10,000 simulated scenes plus web and driving data. The makers claim leading results on several navigation tests, but the summary gives no numbers.",
+   "points": [
+    "ZYT AI's ZYT-MoBoT-0.5 comes as two vision-language models, called Flash and Lite.",
+    "They guide different kinds of robots through indoor and outdoor places over long trips.",
+    "The models learned from about 10,000 simulated scenes plus web and driving data.",
+    "The makers claim leading results on several navigation tests, but the summary gives no numbers."
+   ],
+   "types": [
+    "vlm",
+    "vla"
+   ],
+   "pc": "cloud",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/5bc10845d7c6a2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "ZYT-MoBoT-0.5",
+    "points": [
+     "ZYT AI ၏ ZYT-MoBoT-0.5 ကို Flash နှင့် Lite ဟုခေါ်သော vision-language model နှစ်မျိုးဖြင့် ထုတ်လုပ်ထားသည်။",
+     "၎င်းတို့သည် စက်ရုပ်အမျိုးအစား အမျိုးမျိုးကို အဆောက်အအုံတွင်းနှင့် ပြင်ပနေရာများတွင် ခရီးရှည် သွားလာနိုင်ရန် လမ်းညွှန်ပေးသည်။",
+     "ယင်း model များသည် simulation ဖြင့် ဖန်တီးထားသော မြင်ကွင်း 10,000 ခန့်အပြင် web နှင့် ယာဉ်မောင်းနှင်မှု data များမှ သင်ယူထားသည်။",
+     "ဖန်တီးသူများက လမ်းကြောင်းရှာဖွေသွားလာမှု စမ်းသပ်ချက်အတော်များများတွင် ထိပ်တန်းရလဒ်များ ရရှိသည်ဟု ဆိုသော်လည်း အကျဉ်းချုပ်တွင် ကိန်းဂဏန်းများ ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-zyt-mobot-0-5-32746363/"
+  },
+  {
+   "id": "curated:robometrics",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Robometrics",
+   "url": "https://arcxiv.org/abs/2612.50307",
+   "urls": [
+    {
+     "name": "arcXiv",
+     "url": "https://arcxiv.org/abs/2612.50307"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/robometrics-finds-frontier-humanoid-agents-score-only-54-on-150-tasks"
+    }
+   ],
+   "org": "Yuzhe Gu and co-authors",
+   "src": "A copy of the arXiv summary page, and AI Weekly",
+   "area": "vlm",
+   "what": "A new test for AI that controls humanoid robots, based on an established check of early human development. It has 150 simulated tasks on thinking, communication and movement. Even a frontier model scored only 54%.",
+   "points": [
+    "Robometrics is a new test for AI that controls humanoid robots, from Yuzhe Gu and co-authors.",
+    "It is based on an established check of early human development.",
+    "The test has 150 simulated tasks on thinking, communication and movement.",
+    "Even a frontier model scored only 54%."
+   ],
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/fe80346346da8e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Robometrics",
+    "points": [
+     "Robometrics သည် Yuzhe Gu နှင့် ပူးတွဲရေးသားသူများ တင်ပြသည့်၊ လူသားပုံစံ စက်ရုပ်များကို ထိန်းချုပ်သော AI အတွက် စမ်းသပ်ချက်သစ်တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် လူသား၏ အစောပိုင်း ဖွံ့ဖြိုးမှုကို စစ်ဆေးသည့် အသိအမှတ်ပြုထားပြီးသော နည်းလမ်းတစ်ခုကို အခြေခံထားသည်။",
+     "ယင်းစမ်းသပ်ချက်တွင် တွေးခေါ်မှု၊ ဆက်သွယ်ပြောဆိုမှုနှင့် လှုပ်ရှားမှုဆိုင်ရာ simulation လုပ်ငန်း 150 ပါဝင်သည်။",
+     "Frontier model တစ်ခုပင်လျှင် 54% သာ ရမှတ်ရရှိခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-robometrics-dcc67216/"
+  },
+  {
+   "id": "curated:us-law-blocks-most-chinese-connected-cars",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "US law blocks most Chinese connected cars",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+   "org": "US government",
+   "src": "Al Jazeera",
+   "area": "other",
+   "what": "President Trump signed a law that keeps most internet-connected cars, and car software and parts, from China and other rival countries out of the US market. Makers with more than 25% Chinese ownership are barred through 2029, and the limit drops to 20% from 2030. China rejects the law.",
+   "points": [
+    "President Trump signed a law keeping most Chinese internet-connected cars out of the US market.",
+    "It also covers car software and parts, and applies to other rival countries too.",
+    "Makers with more than 25% Chinese ownership are barred through 2029, with the limit dropping to 20% from 2030.",
+    "China rejects the law."
+   ],
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/bedd5a9c67c262.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "အမေရိကန်ဥပဒေက တရုတ် အင်တာနက်ချိတ်ဆက်ကား အများစုကို ပိတ်ပင်",
+    "points": [
+     "သမ္မတ Trump သည် တရုတ်နိုင်ငံ၏ အင်တာနက်ချိတ်ဆက်ကား အများစုကို အမေရိကန်ဈေးကွက်သို့ ဝင်ရောက်ခွင့် ပိတ်ပင်သည့် ဥပဒေကို လက်မှတ်ရေးထိုးခဲ့သည်။",
+     "ယင်းဥပဒေသည် ကား software နှင့် အစိတ်အပိုင်းများလည်း အကျုံးဝင်ပြီး အခြားပြိုင်ဘက်နိုင်ငံများနှင့်လည်း သက်ဆိုင်ပါသည်။",
+     "တရုတ်ပိုင်ဆိုင်မှု 25% ထက်ကျော်လွန်သော ထုတ်လုပ်သူများကို 2029 ခုနှစ်အထိ ပိတ်ပင်ထားပြီး 2030 ခုနှစ်မှစ၍ ကန့်သတ်ချက်ကို 20% သို့ လျှော့ချမည်ဖြစ်သည်။",
+     "တရုတ်နိုင်ငံက ယင်းဥပဒေကို ကန့်ကွက်ပယ်ချထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-us-law-blocks-most-chinese-connected-cars-ad487d11/"
   },
   {
    "id": "curated:cube-sandbox-1-0-preview",
@@ -19325,8 +19992,8 @@
    "hot": true,
    "seen": "2026-12-28",
    "by": "curated",
-   "art": "art/library/c4d1830f5cabab.webp",
-   "art_by": "reuse",
+   "art": "art/1a09467deabf08.webp",
+   "art_by": "flux",
    "my": {
     "title": "BYD က ကား 3 million ခန့်သို့ မြို့တွင်း ကိုယ်တိုင်မောင်း အကူစနစ် ထည့်သွင်းပေး",
     "points": [
@@ -19339,7 +20006,7 @@
    },
    "extra": {
     "types_checked": true,
-    "art_ok": "2026-12-28",
+    "art_ok": "2027-01-02",
     "my_tries": 1,
     "corrected": "2026-12-30"
    },
@@ -20234,390 +20901,6 @@
     "art_ok": "2026-12-28"
    },
    "share": "s/curated-gemini-gets-limits-on-code-breaking-29b885f7/"
-  },
-  {
-   "id": "curated:korean-humanoid-robots-head-to-ces-2027",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Korean humanoid robots head to CES 2027",
-   "url": "https://www.koreaherald.com/article/10980937",
-   "urls": [
-    {
-     "name": "The Korea Herald",
-     "url": "https://www.koreaherald.com/article/10980937"
-    }
-   ],
-   "org": "Samsung, LG and Kia",
-   "src": "The Korea Herald",
-   "area": "vlm",
-   "what": "Industry sources say Samsung will show its first two humanoids on Jan 4, a human-sized one for factories and a smaller one for research. LG plans to show a two-legged CLOiD on Jan 5, and Kia a new robot the same day.",
-   "points": [
-    "Samsung will show its first two humanoid robots at CES 2027 on Jan 4, industry sources say.",
-    "One Samsung robot is human-sized and meant for factories, while a smaller one is for research.",
-    "LG plans to show a two-legged CLOiD robot on Jan 5.",
-    "Kia also plans to show a new robot on the same day as LG."
-   ],
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/f1a1331ae540ea.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ကိုရီးယား လူသားပုံစံ စက်ရုပ်များ CES 2027 သို့ ထွက်လာမည်",
-    "points": [
-     "Samsung သည် ၎င်း၏ ပထမဆုံး လူသားပုံစံ စက်ရုပ် နှစ်မျိုးကို Jan 4 တွင် CES 2027 ၌ ပြသမည်ဟု လုပ်ငန်းနယ်ပယ် သတင်းရင်းမြစ်များက ဆိုသည်။",
-     "Samsung စက်ရုပ်တစ်မျိုးမှာ လူအရွယ်အစားရှိပြီး စက်ရုံများအတွက် ရည်ရွယ်ကာ ပိုသေးသည့် စက်ရုပ်မှာ သုတေသနအတွက် ဖြစ်သည်။",
-     "LG က ခြေနှစ်ချောင်းပါ CLOiD စက်ရုပ်ကို Jan 5 တွင် ပြသရန် စီစဉ်ထားသည်။",
-     "Kia ကလည်း LG နှင့် တစ်ရက်တည်းတွင် စက်ရုပ်အသစ်တစ်ခု ပြသရန် စီစဉ်ထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-korean-humanoid-robots-head-to-ces-2027-4b5c7d24/"
-  },
-  {
-   "id": "curated:singapore-says-hackers-used-ai-agents-in-recent-data-breache",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Singapore says hackers used AI agents in recent data breaches",
-   "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
-   "urls": [
-    {
-     "name": "Malay Mail",
-     "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
-    }
-   ],
-   "org": "Singapore Police Force and Cyber Security Agency",
-   "src": "Malay Mail, on a joint police and Cyber Security Agency statement",
-   "area": "other",
-   "what": "Singapore's police and cyber agency say overseas criminals used AI attack agents, including one called ARTEX, in recent breaches. One breach at the health group NHG Health exposed data on about 1.1 million people. Police have identified some people linked to specific attacks.",
-   "points": [
-    "Singapore's police and cyber agency say overseas criminals used AI attack agents in recent data breaches.",
-    "One of the AI agents named by the authorities is called ARTEX.",
-    "A breach at the health group NHG Health exposed data on about 1.1 million people.",
-    "Police have identified some people linked to specific attacks."
-   ],
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/library/cb4d1117cdabf3.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "မကြာသေးမီက ဒေတာပေါက်ကြားမှုများတွင် ဟက်ကာများ AI agent များ သုံးခဲ့ကြောင်း စင်ကာပူ ပြောကြား",
-    "points": [
-     "မကြာသေးမီက ဒေတာပေါက်ကြားမှုများတွင် ပြည်ပရှိ ရာဇဝတ်သားများက AI တိုက်ခိုက်ရေး agent များကို အသုံးပြုခဲ့ကြောင်း စင်ကာပူ ရဲတပ်ဖွဲ့နှင့် ဆိုက်ဘာအေဂျင်စီက ပြောသည်။",
-     "အာဏာပိုင်များ အမည်ဖော်ပြခဲ့သည့် AI agent များထဲမှ တစ်ခုမှာ ARTEX ဖြစ်သည်။",
-     "ကျန်းမာရေးအုပ်စု NHG Health တွင် ဖြစ်ပွားသော ပေါက်ကြားမှုကြောင့် လူ 1.1 million ခန့်၏ ဒေတာများ ပေါက်ကြားခဲ့သည်။",
-     "သီးခြားတိုက်ခိုက်မှုအချို့နှင့် ဆက်စပ်နေသူ အချို့ကို ရဲက ဖော်ထုတ်နိုင်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-singapore-says-hackers-used-ai-agents-in-recent-data-breache-0515e148/"
-  },
-  {
-   "id": "curated:uni-merge-qwen4-35b-a3b",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Uni-Merge Qwen4-35B-A3B",
-   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/b20861ebb5ecebb80a0de91c27eef11001f91f72/README.md",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/b20861ebb5ecebb80a0de91c27eef11001f91f72/README.md"
-    }
-   ],
-   "org": "inclusionAI (Ant Group)",
-   "src": "Hugging Face model card",
-   "area": "vlm",
-   "what": "One open VLM made by blending 10 specialist models into Qwen4-35B-A3B, with no retraining. In the makers' own tests it beats plain Qwen4 on 14 of 22 benchmarks, mostly security, Chinese knowledge and coding. It drops on one hard math test, and image scores barely change.",
-   "points": [
-    "inclusionAI, part of Ant Group, blended 10 specialist models into Qwen4-35B-A3B without any retraining.",
-    "In the makers' own tests, the open vision-language model beats plain Qwen4 on 14 of 22 benchmarks.",
-    "The gains are mostly in security, Chinese knowledge and coding.",
-    "It drops on one hard math test, and image scores barely change."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "35B MoE, 3B active",
-   "pc": "no",
-   "pcnote": "The makers' 4-bit file is about 44 GB, which leaves almost no room in your 16 GB GPU plus 32 GB RAM.",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/library/fb478fbf511bf2.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Uni-Merge Qwen4-35B-A3B",
-    "points": [
-     "Ant Group ၏ အစိတ်အပိုင်းဖြစ်သော inclusionAI သည် အထူးပြု model 10 ခုကို ပြန်လည် training လုပ်စရာမလိုဘဲ Qwen4-35B-A3B ထဲသို့ ပေါင်းစပ်ထည့်သွင်းခဲ့သည်။",
-     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများအရ ဤ open vision-language model သည် benchmark 22 ခုအနက် 14 ခုတွင် မူရင်း Qwen4 ထက် သာလွန်သည်။",
-     "တိုးတက်မှုအများစုမှာ လုံခြုံရေး၊ တရုတ်ဘာသာဆိုင်ရာ ဗဟုသုတနှင့် coding ပိုင်းတို့တွင် ဖြစ်သည်။",
-     "ခက်ခဲသော သင်္ချာစမ်းသပ်မှုတစ်ခုတွင် ရမှတ်ကျသွားပြီး ရုပ်ပုံဆိုင်ရာ ရမှတ်များမှာ မပြောင်းလဲသလောက်ပင် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-uni-merge-qwen4-35b-a3b-56dbf40c/"
-  },
-  {
-   "id": "curated:finch-14b-and-finch-27b",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Finch-14B and Finch-27B",
-   "url": "https://huggingface.co/minnesotanlp/Finch-27B",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/minnesotanlp/Finch-27B"
-    }
-   ],
-   "org": "Minnesota NLP",
-   "src": "Hugging Face model cards",
-   "area": "open",
-   "what": "Two open models trained to improve a program step by step. You give one a program, its score and feedback from earlier tries, and it writes a new version to test. The makers have not published test scores for these two sizes yet, only for the smaller Finch models from June.",
-   "points": [
-    "Minnesota NLP released two open models, Finch-14B and Finch-27B, trained to improve programs step by step.",
-    "You provide a program, its score and earlier feedback, and the model writes a new version to test.",
-    "The makers have not yet published test scores for these two sizes.",
-    "Scores are available only for the smaller Finch models from June."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "14.8B and 27.4B, built on Qwen3-14B and Qwen3.5-27B",
-   "pc": "yes",
-   "pcnote": "The 14B is about 8 GB at 4-bit. The 27B is about 15 GB, so it is tight.",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/library/4563406f0647bb.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Finch-14B နှင့် Finch-27B",
-    "points": [
-     "Minnesota NLP က ပရိုဂရမ်များကို တစ်ဆင့်ချင်း ပိုကောင်းလာအောင် ပြင်ဆင်ရန် လေ့ကျင့်ထားသည့် open model နှစ်ခုဖြစ်သော Finch-14B နှင့် Finch-27B ကို ထုတ်ပြန်လိုက်သည်။",
-     "သင်က ပရိုဂရမ်တစ်ခု၊ ၎င်း၏ ရမှတ်နှင့် ယခင်အကြံပြုချက်များကို ပေးလိုက်ရင် model က စမ်းသပ်ရန် ဗားရှင်းအသစ်ကို ရေးပေးသည်။",
-     "ဖန်တီးသူများသည် ဤအရွယ်အစားနှစ်ခုအတွက် စမ်းသပ်ရမှတ်များကို မထုတ်ပြန်ရသေးပါ။",
-     "ဇွန်လက ထွက်ခဲ့သည့် ပိုသေးသော Finch model များအတွက်သာ ရမှတ်များ ရရှိနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/curated-finch-14b-and-finch-27b-46c1a15c/"
-  },
-  {
-   "id": "feed:633cd20443bd",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Hy World 3",
-   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "media",
-   "what": "A Tencent model that turns text or images into 3D scenes you can walk through and edit.",
-   "body": "Tencent's Hy World 3 makes 3D scenes from text or images, The Decoder reports. Users can walk through the scenes and edit them. A coding agent lets them move individual objects around.\n\nIn a comparison published by Tencent, the model beat rivals from World Labs and Nvidia. However, its geometry fell short of the company's own standard for usability.\n\nThe model may interest people who make or work with 3D scenes, though the geometry result is a limit to keep in mind.",
-   "why": "Scenes with objects that can be moved one by one are easier to adapt, but the geometry may still need work before use.",
-   "points": [
-    "Tencent's Hy World 3 makes walkable 3D scenes from text or images.",
-    "A coding agent lets users move individual objects in a scene.",
-    "It beat World Labs and Nvidia rivals in Tencent's own comparison.",
-    "Its geometry did not meet Tencent's own standard for usability."
-   ],
-   "types": [
-    "world",
-    "3d"
-   ],
-   "seen": "2026-12-27",
-   "by": "claude",
-   "art": "art/library/e6da114649ed18.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Hy World 3",
-    "points": [
-     "Tencent ၏ Hy World 3 သည် စာသား သို့မဟုတ် ပုံများမှ လမ်းလျှောက်ကြည့်ရှုနိုင်သော 3D မြင်ကွင်းများကို ဖန်တီးပေးသည်။",
-     "Coding agent တစ်ခုက အသုံးပြုသူများကို မြင်ကွင်းအတွင်းရှိ အရာဝတ္ထုတစ်ခုချင်းစီကို ရွှေ့နိုင်စေသည်။",
-     "Tencent ၏ ကိုယ်ပိုင် နှိုင်းယှဉ်စမ်းသပ်မှုတွင် ၎င်းသည် ပြိုင်ဘက် World Labs နှင့် Nvidia တို့ကို အနိုင်ရခဲ့သည်။",
-     "၎င်း၏ geometry (3D ပုံသဏ္ဌာန်တည်ဆောက်ပုံ) သည် အသုံးပြုနိုင်မှုအတွက် Tencent ၏ ကိုယ်ပိုင်စံနှုန်းကို မမီခဲ့ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/feed-633cd20443bd-2e86cc55/"
-  },
-  {
-   "id": "feed:2b8a3daa8fee",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Pangram AI detector test",
-   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "other",
-   "what": "Weeks of testing by an XDA Developers editor found that the Pangram AI detector flagged human dictation as AI and passed some ChatGPT text as human.",
-   "body": "XDA Developers editor Adam Conway spent weeks testing Pangram, a tool that judges whether text was written by AI. The Decoder reports that he found errors in both directions.\n\nPangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed as human writing.\n\nThe article says schools, news outlets and others who rely only on Pangram, or on its percentage scores, need to rethink that approach.",
-   "why": "Anyone building checks for AI-written text should not treat a detector score as proof on its own.",
-   "points": [
-    "Adam Conway of XDA Developers tested Pangram over several weeks.",
-    "His dictated text was rated 100 percent AI-generated, even after hand editing.",
-    "ChatGPT text in a 2001 style passed as human writing.",
-    "The findings matter for schools and newsrooms that rely only on detector scores."
-   ],
-   "seen": "2026-12-27",
-   "by": "claude",
-   "art": "art/library/2c900cbe5b6fb2.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Pangram AI detector စမ်းသပ်ချက်",
-    "points": [
-     "XDA Developers မှ Adam Conway သည် Pangram ကို ရက်သတ္တပတ် အတန်ကြာ စမ်းသပ်ခဲ့သည်။",
-     "သူ နှုတ်ဖြင့်ပြောပြီး ရေးသားစေသော စာသားကို လက်ဖြင့် ပြန်လည်တည်းဖြတ်ပြီးနောက်တွင်ပင် 100 ရာခိုင်နှုန်း AI ဖန်တီးထားသည်ဟု သတ်မှတ်ခံခဲ့ရသည်။",
-     "2001 ခုနှစ် ရေးဟန်ဖြင့် ရေးထားသော ChatGPT စာသားကိုမူ လူရေးသားသည့် စာအဖြစ် သတ်မှတ်ခဲ့သည်။",
-     "ဤတွေ့ရှိချက်များသည် detector ရမှတ်များကိုသာ အားကိုးနေသည့် ကျောင်းများနှင့် သတင်းခန်းများအတွက် အရေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-27"
-   },
-   "share": "s/feed-2b8a3daa8fee-00011373/"
-  },
-  {
-   "id": "feed:b5d6cc4248eb",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "AI models and humans disagree on GPT-6.2 Astra's humor",
-   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "research",
-   "what": "A Mercor study found GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time, though AI judges often preferred AI captions.",
-   "body": "Mercor compared captions by GPT-6.2 Astra with those of human finalists in The New Yorker's cartoon caption contest. The model lost 74 percent of the time.\n\nAI models tended to do better on originality and wordplay, but worse on brevity and clarity.\n\nThe result changed when AI models were the judges. Claude, Gemini and Astra often preferred captions written by AI. The finding is useful for anyone who relies on models to score creative writing.",
-   "why": "It is a warning that AI judges can favor AI-written text, so creative evaluations should be checked against human ratings.",
-   "points": [
-    "GPT-6.2 Astra lost to human caption contest finalists 74 percent of the time.",
-    "AI models tended to lead on originality and wordplay but trailed on brevity and clarity.",
-    "Claude, Gemini and Astra often preferred AI-written captions when acting as judges.",
-    "The study matters to teams that use models to grade creative work."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/library/55a914a0e736b1.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "GPT-6.2 Astra ၏ ဟာသဉာဏ်အပေါ် AI model များနှင့် လူသားများ အမြင်ကွဲ",
-    "points": [
-     "GPT-6.2 Astra သည် caption ပြိုင်ပွဲ၏ နောက်ဆုံးဆန်ခါတင် လူသားပြိုင်ပွဲဝင်များကို အကြိမ်ရေ၏ 74 ရာခိုင်နှုန်းတွင် ရှုံးနိမ့်ခဲ့သည်။",
-     "AI model များသည် ဆန်းသစ်မှုနှင့် စကားလုံးကစားမှုတွင် သာလွန်လေ့ရှိသော်လည်း တိုတောင်းကျစ်လျစ်မှုနှင့် ရှင်းလင်းမှုတွင် နောက်ကျကျန်ခဲ့သည်။",
-     "Claude၊ Gemini နှင့် Astra တို့သည် ဒိုင်အဖြစ် ဆောင်ရွက်ရာတွင် AI ရေးသော caption များကို ပိုနှစ်သက်လေ့ရှိသည်။",
-     "ဤလေ့လာမှုသည် ဖန်တီးမှုလက်ရာများကို အမှတ်ပေးရန် model များ အသုံးပြုသည့် အဖွဲ့များအတွက် အရေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/feed-b5d6cc4248eb-2fc50bfd/"
-  },
-  {
-   "id": "feed:27efa4f483e1",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "TechCrunch reports that Asia is on high cyber alert after a suspected AI-assisted attack on China's payment sector and a string of data breaches.",
-   "body": "Asia is ending 2026 on high cyber alert, TechCrunch reports. A suspected AI-assisted attack hit China's payment sector.\n\nA string of data breaches has also put the personal information of millions of people across the region at risk. The story is relevant to security teams and to companies that handle payments or personal data.",
-   "why": "Suspected use of AI in an attack on payments is a reason for builders to review how they protect systems and user data.",
-   "points": [
-    "A suspected AI-assisted attack hit China's payment sector.",
-    "Data breaches put millions of people's personal information at risk across the region.",
-    "The news matters to security teams and companies that hold payment or personal data."
-   ],
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/735a7032e1cfac.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "အာရှ-ပစိဖိက ဒေသသည် 2026 ခုနှစ်ကို မြင့်မားသော ဆိုက်ဘာသတိပေးအခြေအနေဖြင့် အဆုံးသတ်",
-    "points": [
-     "AI အကူအညီဖြင့် ပြုလုပ်သည်ဟု သံသယရှိသော တိုက်ခိုက်မှုတစ်ခုက တရုတ်နိုင်ငံ၏ ငွေပေးချေမှုကဏ္ဍကို ထိခိုက်ခဲ့သည်။",
-     "ဒေတာပေါက်ကြားမှုများကြောင့် ဒေသတစ်ဝန်းရှိ လူသန်းပေါင်းများစွာ၏ ကိုယ်ရေးအချက်အလက်များ အန္တရာယ်ကျရောက်ခဲ့သည်။",
-     "ဤသတင်းသည် လုံခြုံရေးအဖွဲ့များနှင့် ငွေပေးချေမှု သို့မဟုတ် ကိုယ်ရေးအချက်အလက်များ ကိုင်တွယ်သော ကုမ္ပဏီများအတွက် အရေးပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-28",
-    "my_tries": 1
-   },
-   "share": "s/feed-27efa4f483e1-331c552d/"
-  },
-  {
-   "id": "feed:8e170930ce66",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Google adds Gemini guardrails on cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "Google says it is adding guardrails to stop Gemini from being used to weaken cryptography.",
-   "body": "Google says it is adding guardrails meant to prevent its Gemini models from weakening cryptography, TechCrunch reports.\n\nThe report notes that limiting what an AI model can do for safety reasons can be a hard decision for tech companies. The item text gives no details on how the guardrails work or when they take effect. The news is relevant to people who use Gemini for security or cryptography work.",
-   "why": "Developers who use Gemini for security or cryptography work may find that some requests are restricted.",
-   "points": [
-    "Google says it is adding guardrails to Gemini related to cryptography.",
-    "The aim is to prevent the model from weakening cryptography.",
-    "TechCrunch notes that restricting model abilities for safety can be a hard choice."
-   ],
-   "types": [
-    "llm"
-   ],
-   "seen": "2026-12-28",
-   "by": "claude",
-   "art": "art/library/56a8c4ea625fad.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Google က cryptography အတွက် Gemini တွင် ကာကွယ်ရေးစည်းမျဉ်းများ ထပ်ထည့်",
-    "points": [
-     "Google သည် cryptography (ကုဒ်ဝှက်ပညာ) နှင့် သက်ဆိုင်သော ကာကွယ်ရေးစည်းမျဉ်းများကို Gemini တွင် ထည့်သွင်းလျက်ရှိကြောင်း ပြောကြားသည်။",
-     "ရည်ရွယ်ချက်မှာ မော်ဒယ်က cryptography ကို အားနည်းစေခြင်းမှ တားဆီးရန် ဖြစ်သည်။",
-     "ဘေးကင်းရေးအတွက် မော်ဒယ်၏ စွမ်းရည်များကို ကန့်သတ်ခြင်းသည် ခက်ခဲသော ရွေးချယ်မှုဖြစ်နိုင်ကြောင်း TechCrunch က ထောက်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "art_ok": "2026-12-28",
-    "my_tries": 1
-   },
-   "share": "s/feed-8e170930ce66-6f673fb6/"
   }
  ]
 }
