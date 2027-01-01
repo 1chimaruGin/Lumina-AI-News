@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:54+09:00",
+ "updated": "2027-01-01T09:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -2559,40 +2559,33 @@
    "src": "MLQ and Sulat, on Thibault Sottiaux's posts on X",
    "area": "agents",
    "what": "OpenAI's Thibault Sottiaux confirmed that a bug from June sent local code changes to its servers even with analytics off. The feature is now disabled. Sottiaux says the data went unused and promised to delete it, but the reports we read don't confirm the deletion. One report advises changing any passwords or keys that were in unsaved project changes since June.",
-   "hot": true,
-   "seen": "2027-01-01",
-   "by": "curated",
-   "share": "s/2027-01/01/curated-openai-turns-off-the-code-uploads-in-its-codex-app-6e469904/"
-  },
-  {
-   "id": "curated:grok-5-gets-its-first-outside-scores",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "Grok 5 gets its first outside scores",
-   "url": "https://artificialanalysis.ai/models/grok-5",
-   "urls": [
-    {
-     "name": "Artificial Analysis",
-     "url": "https://artificialanalysis.ai/models/grok-5"
-    },
-    {
-     "name": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
-    },
-    {
-     "name": "Trending Topics",
-     "url": "https://www.trendingtopics.eu/grok-5-spacex-new-number-3-ai/"
-    }
+   "points": [
+    "OpenAI confirmed a June bug in its Codex app sent local code changes to its servers.",
+    "The uploads happened even when users had analytics off, and the feature is now disabled.",
+    "OpenAI's Thibault Sottiaux says the data went unused and will be deleted, but deletion is not confirmed.",
+    "One report advises changing any passwords or keys in unsaved project changes since June."
    ],
-   "org": "SpaceX (xAI)",
-   "src": "Artificial Analysis, 9to5Mac and Trending Topics",
-   "area": "frontier",
-   "what": "The testing company Artificial Analysis gives Grok 5 a score of 60 on its main index, up from 34 for Grok 4.7. That is just behind GPT-6.3 Astra at 61 and further behind Claude Opus 5.6 at 65. The beta is now open to people on the $200 a month Ultra plan and to invited testers.",
    "hot": true,
-   "pc": "cloud",
    "seen": "2027-01-01",
    "by": "curated",
-   "share": "s/2027-01/01/curated-grok-5-gets-its-first-outside-scores-248efc88/"
+   "art": "art/library/2e14703d500e38.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "OpenAI က ၎င်း၏ Codex app တွင် code upload လုပ်ခြင်းကို ပိတ်လိုက်ပြီ",
+    "points": [
+     "ဇွန်လက Codex app ရှိ bug တစ်ခုကြောင့် local code အပြောင်းအလဲများ ၎င်း၏ server များသို့ ပေးပို့ခံခဲ့ရကြောင်း OpenAI က အတည်ပြုခဲ့သည်။",
+     "အသုံးပြုသူများက analytics ကို ပိတ်ထားသည့်တိုင် upload လုပ်ခြင်းများ ဖြစ်ပွားခဲ့ပြီး ယခုအခါ ထို feature ကို ပိတ်ထားလိုက်ပြီ ဖြစ်သည်။",
+     "ထို data များကို အသုံးမပြုခဲ့ဘဲ ဖျက်ပစ်မည်ဟု OpenAI မှ Thibault Sottiaux က ပြောကြားသော်လည်း ဖျက်ပြီးကြောင်း အတည်မပြုရသေးပါ။",
+     "ဇွန်လမှစ၍ မသိမ်းဆည်းရသေးသော project အပြောင်းအလဲများတွင် ပါဝင်သည့် password သို့မဟုတ် key များကို ပြောင်းလဲရန် သတင်းတစ်ရပ်က အကြံပြုထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-openai-turns-off-the-code-uploads-in-its-codex-app-6e469904/"
   },
   {
    "id": "curated:weldpoint-4b",
@@ -2604,11 +2597,37 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "A small open VLM that reads pipe drawings and marks where every weld goes. In the maker's own test it counted the welds correctly on all 60 drawings, but all of them were computer-made, so results on real drawings are unknown.",
+   "points": [
+    "WeldPoint-4B is a small open vision-language model from QCDatabase.AI, built on Qwen3.5-4B.",
+    "It reads pipe drawings and marks where every weld goes.",
+    "In the maker's own test, it counted the welds correctly on all 60 drawings.",
+    "All the test drawings were computer-made, so results on real ones are unknown."
+   ],
+   "types": [
+    "vlm"
+   ],
    "size": "4B, built on Qwen3.5-4B",
    "pc": "yes",
    "pcnote": "About 9 GB at full size, less when shrunk.",
    "seen": "2027-01-01",
    "by": "curated",
+   "art": "art/library/ab2978832ef283.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "WeldPoint-4B",
+    "points": [
+     "WeldPoint-4B သည် Qwen3.5-4B ကို အခြေခံ၍ QCDatabase.AI က တည်ဆောက်ထားသော open vision-language model ငယ်တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် ပိုက်လိုင်းပုံဆွဲများကို ဖတ်ရှုပြီး ဂဟေဆက်ရမည့် နေရာတိုင်းကို အမှတ်အသားပြုပေးသည်။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် ၎င်းသည် ပုံဆွဲ 60 စလုံး၌ ဂဟေဆက်အရေအတွက်ကို မှန်ကန်စွာ ရေတွက်နိုင်ခဲ့သည်။",
+     "စမ်းသပ်ပုံဆွဲအားလုံးမှာ ကွန်ပျူတာဖြင့် ပြုလုပ်ထားခြင်း ဖြစ်သောကြောင့် အစစ်အမှန် ပုံဆွဲများအပေါ် ရလဒ်ကို မသိရသေးပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
    "share": "s/2027-01/01/curated-weldpoint-4b-5995ddc6/"
   },
   {
@@ -2621,8 +2640,34 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "A small add-on for robot arms that fits recorded motions to the new scene, and lets a ready-made VLA called Hi3R-VLA take over when that plan fails. In the makers' own tests it solved about 94% of 10,000 simulated RoboTwin tries. It hasn't been tested on a real robot, and it is tuned to one robot and its cameras.",
+   "points": [
+    "GewuAI's GW-HVLA-Preview is a small add-on for robot arms that fits recorded motions to new scenes.",
+    "When that plan fails, a ready-made model called Hi3R-VLA takes over.",
+    "It solved about 94% of 10,000 simulated RoboTwin tries in the makers' own tests.",
+    "It hasn't been tested on a real robot and is tuned to one robot and its cameras."
+   ],
+   "types": [
+    "vla"
+   ],
    "seen": "2027-01-01",
    "by": "curated",
+   "art": "art/library/5bc10845d7c6a2.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "GW-HVLA-Preview",
+    "points": [
+     "GewuAI ၏ GW-HVLA-Preview သည် မှတ်တမ်းတင်ထားသော လှုပ်ရှားမှုများကို မြင်ကွင်းသစ်များနှင့် ကိုက်ညီအောင် ချိန်ညှိပေးသည့် စက်ရုပ်လက်တံသုံး add-on ငယ်တစ်ခု ဖြစ်သည်။",
+     "ထိုအစီအစဉ် မအောင်မြင်သည့်အခါ Hi3R-VLA ဟုခေါ်သော အသင့်သုံး model က တာဝန်လွှဲပြောင်းယူသည်။",
+     "ဖန်တီးသူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် ၎င်းသည် RoboTwin simulation ကြိုးပမ်းမှု 10,000 ၏ 94% ခန့်ကို အောင်မြင်စွာ ဖြေရှင်းနိုင်ခဲ့သည်။",
+     "၎င်းကို စက်ရုပ်အစစ်ပေါ်တွင် မစမ်းသပ်ရသေးဘဲ စက်ရုပ်တစ်မျိုးနှင့် ၎င်း၏ ကင်မရာများအတွက်သာ ချိန်ညှိထားသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
    "share": "s/2027-01/01/curated-gw-hvla-preview-620dd4f6/"
   },
   {
@@ -2700,6 +2745,62 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/hf-riverai-org-river-1-base-f67775b1/"
+  },
+  {
+   "id": "curated:grok-5-gets-its-first-outside-scores",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Grok 5 gets its first outside scores",
+   "url": "https://artificialanalysis.ai/models/grok-5",
+   "urls": [
+    {
+     "name": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/grok-5"
+    },
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    },
+    {
+     "name": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/grok-5-spacex-new-number-3-ai/"
+    }
+   ],
+   "org": "SpaceX (xAI)",
+   "src": "Artificial Analysis, 9to5Mac and Trending Topics",
+   "area": "frontier",
+   "what": "The testing company Artificial Analysis gives Grok 5 a score of 60 on its main index, up from 34 for Grok 4.7. That is just behind GPT-6.3 Astra at 61 and further behind Claude Opus 5.6 at 65. The beta is now open to people on the $200 a month Ultra plan and to invited testers.",
+   "points": [
+    "Testing company Artificial Analysis gave Grok 5 a score of 60 on its main index.",
+    "Its predecessor Grok 4.7 scored 34 on the index.",
+    "Grok 5 sits just behind GPT-6.3 Astra at 61 and further behind Claude Opus 5.6 at 65.",
+    "The beta is open to invited testers and people on the $200 a month Ultra plan."
+   ],
+   "types": [
+    "llm"
+   ],
+   "hot": true,
+   "pc": "cloud",
+   "seen": "2027-01-01",
+   "by": "curated",
+   "art": "art/library/d9021c07e9deee.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Grok 5 ၏ ပထမဆုံး ပြင်ပအကဲဖြတ်ရမှတ်များ ထွက်ပေါ်လာ",
+    "points": [
+     "စမ်းသပ်အကဲဖြတ်ရေး ကုမ္ပဏီ Artificial Analysis က ၎င်း၏ အဓိက index တွင် Grok 5 ကို ရမှတ် 60 ပေးခဲ့သည်။",
+     "ယခင်မျိုးဆက် Grok 4.7 သည် ထို index တွင် ရမှတ် 34 ရရှိခဲ့သည်။",
+     "Grok 5 သည် ရမှတ် 61 ရ GPT-6.3 Astra ၏ နောက်တွင် ကပ်လျက်ရှိပြီး ရမှတ် 65 ရ Claude Opus 5.6 ၏ နောက်တွင်မူ ပိုမိုကွာဟလျက် ရှိသည်။",
+     "Beta ဗားရှင်းကို ဖိတ်ကြားထားသော စမ်းသပ်သူများနှင့် တစ်လလျှင် $200 ကျသင့်သည့် Ultra plan အသုံးပြုသူများ ရယူသုံးစွဲနိုင်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-01"
+   },
+   "share": "s/2027-01/01/curated-grok-5-gets-its-first-outside-scores-248efc88/"
   },
   {
    "id": "curated:chatgpt-desktop-app-sent-local-code-to-openai-in-tests",
@@ -20290,183 +20391,6 @@
     "art_ok": "2026-12-26"
    },
    "share": "s/feed-3a27f28c632a-5203fb85/"
-  },
-  {
-   "id": "paper:2612.41890",
-   "kind": "paper",
-   "date": "2026-12-25",
-   "title": "Chronicle",
-   "url": "https://huggingface.co/papers/2612.41890",
-   "org": "Xiamen University",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A framework for building and testing voice agents that pair a real-time speaking model with a slower general model working in the background.",
-   "body": "Chronicle covers data creation, post-training and evaluation for voice agents with two parts. A full-duplex front-brain talks in real time, while a generalist back-brain works asynchronously.\n\nIts benchmark, WavAgentBench, has 1,007 live sandbox instances: 749 single-turn snapshots and 258 end-to-end tasks. They span code and general domains and cover direct chat, local tool use and delegated work.\n\nTraining data comes from a simulated user that gives spoken instructions in live sandboxes. The authors also explore post-training with mixed SFT and online RL. The work is for teams building voice agents that carry out tasks.",
-   "why": "It gives voice agent builders a way to test the speaking model alone or together with the full system.",
-   "points": [
-    "Chronicle combines data creation, post-training and evaluation for two-part voice agents.",
-    "WavAgentBench includes 749 single-turn snapshots and 258 end-to-end tasks.",
-    "Tests cover direct chat, local tool use and asynchronous delegation.",
-    "It is for teams building voice agents that complete tasks."
-   ],
-   "score": 12,
-   "seen": "2026-12-30",
-   "by": "claude",
-   "art": "art/library/dff40c68fa5d55.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Chronicle",
-    "points": [
-     "Chronicle သည် အစိတ်အပိုင်းနှစ်ခုပါ voice agent များအတွက် ဒေတာဖန်တီးခြင်း၊ post-training နှင့် အကဲဖြတ်ခြင်းတို့ကို ပေါင်းစပ်ထားပါသည်။",
-     "WavAgentBench တွင် single-turn snapshot 749 ခုနှင့် အစမှအဆုံး (end-to-end) လုပ်ငန်း 258 ခု ပါဝင်ပါသည်။",
-     "စမ်းသပ်မှုများတွင် တိုက်ရိုက်စကားပြောခြင်း၊ local tool အသုံးပြုခြင်းနှင့် asynchronous နည်းဖြင့် လုပ်ငန်းလွှဲအပ်ခြင်းတို့ ပါဝင်ပါသည်။",
-     "၎င်းသည် လုပ်ငန်းများကို ပြီးမြောက်အောင် ဆောင်ရွက်ပေးသည့် voice agent များ တည်ဆောက်နေသော အဖွဲ့များအတွက် ရည်ရွယ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-30",
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/paper-2612-41890-bb9e2d10/"
-  },
-  {
-   "id": "paper:2612.42213",
-   "kind": "paper",
-   "date": "2026-12-25",
-   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-   "url": "https://huggingface.co/papers/2612.42213",
-   "org": "Tencent",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A Tencent method that builds lasting 3D Gaussian scenes from a small number of generated panoramas.",
-   "body": "TerraWeld turns sparse generated panoramas into persistent 3D Gaussian scenes. It first builds a geometric scaffold, then adds visual detail one location at a time.\n\nTerraAlign adjusts depth in patches to reduce gaps between surfaces seen from different views. TerraInit then sets the starting scene attributes. At each location, a single-step diffusion transformer called TerraFix restores rendered views, and the scene is updated several times against those fixed targets.\n\nThe experiments cover 50 scenes. The work is relevant to people building 3D scene and world generation systems.",
-   "why": "It offers a way to turn inconsistent generated views into 3D scenes that keep their structure and texture from new viewpoints.",
-   "points": [
-    "Tencent researchers present a method for building 3D Gaussian scenes from sparse generated panoramas.",
-    "It aligns depth across views first, then refines detail one location at a time.",
-    "A single-step diffusion transformer restores rendered views used as fixed targets.",
-    "Experiments cover 50 scenes; the work suits people building 3D world generation tools."
-   ],
-   "types": [
-    "3d"
-   ],
-   "score": 11,
-   "seen": "2026-12-29",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.42213v1/teaser_reworld_20261111.png",
-    "credit": "Figure from the paper by Tencent, arXiv 2612.42213",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.42213"
-   },
-   "my": {
-    "title": "TerraWeld: ပြည့်စုံမှုမရှိသော Generated View များမှ တည်တံ့သည့် 3D ကမ္ဘာများ",
-    "points": [
-     "Tencent သုတေသီများက ကျိုးတိုးကျဲတဲ generated panorama များမှ 3D Gaussian မြင်ကွင်းများ တည်ဆောက်သည့် နည်းလမ်းတစ်ခုကို တင်ပြထားပါသည်။",
-     "ယင်းနည်းလမ်းသည် view များအကြား depth ကို ဦးစွာ ချိန်ညှိပြီးနောက် အသေးစိတ်များကို တစ်နေရာချင်းစီ ပိုမိုကောင်းမွန်အောင် ပြုပြင်ပါသည်။",
-     "Single-step diffusion transformer တစ်ခုက render လုပ်ထားသော view များကို ပြန်လည်ပြုပြင်ပေးပြီး ၎င်းတို့ကို ပုံသေ target အဖြစ် အသုံးပြုပါသည်။",
-     "စမ်းသပ်မှုများတွင် မြင်ကွင်း 50 ခု ပါဝင်ပြီး ဤလုပ်ငန်းသည် 3D ကမ္ဘာ ဖန်တီးရေး tool များ တည်ဆောက်သူများအတွက် သင့်လျော်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "image_checked": "2026-12-29",
-    "my_tries": 1
-   },
-   "share": "s/paper-2612-42213-74ce6d04/"
-  },
-  {
-   "id": "paper:2612.41976",
-   "kind": "paper",
-   "date": "2026-12-25",
-   "title": "SpeedCUA",
-   "url": "https://huggingface.co/papers/2612.41976",
-   "org": "Massachusetts Institute of Technology",
-   "src": "Hugging Face Papers",
-   "area": "agents",
-   "what": "A computer-use agent system that pairs a fast 4B executor with a 27B supervisor. The two are trained together with self-play reinforcement learning.",
-   "body": "SpeedCUA is a system from the Massachusetts Institute of Technology for agents that operate computers. It pairs a fast 4B model that carries out actions with a 27B model that supervises.\n\nThe two models are trained through collaborative self-play reinforcement learning. The authors report that the pair completes computer-use tasks more quickly while keeping a high success rate.\n\nThe work is for researchers and engineers building computer-use agents.",
-   "why": "Splitting work between a small fast model and a larger supervisor is one way to make computer-use agents quicker.",
-   "points": [
-    "SpeedCUA pairs a 4B executor with a 27B supervisor.",
-    "The models learn together through collaborative self-play reinforcement learning.",
-    "The authors report faster task completion with success kept high.",
-    "It is for people building agents that operate computers."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "score": 11,
-   "seen": "2026-12-29",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.41976v1/realtime.png",
-    "credit": "Figure from the paper by Massachusetts Institute of Technology, arXiv 2612.41976",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.41976"
-   },
-   "my": {
-    "title": "SpeedCUA",
-    "points": [
-     "SpeedCUA သည် 4B executor (လုပ်ဆောင်သူ) ကို 27B supervisor (ကြီးကြပ်သူ) နှင့် တွဲဖက်ထားသည်။",
-     "မော်ဒယ်များသည် ပူးပေါင်း self-play reinforcement learning မှတစ်ဆင့် အတူတကွ သင်ယူကြသည်။",
-     "အောင်မြင်မှုနှုန်းကို မြင့်မားစွာ ထိန်းထားလျက် task များကို ပိုမြန်မြန် ပြီးမြောက်ကြောင်း စာတမ်းရေးသူများက ဖော်ပြထားသည်။",
-     "ကွန်ပျူတာကို ကိုင်တွယ်လုပ်ဆောင်သော agent များ တည်ဆောက်နေသူများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-29"
-   },
-   "share": "s/paper-2612-41976-d710b3af/"
-  },
-  {
-   "id": "curated:hacker-reportedly-used-claude-code-against-korean-banks",
-   "kind": "post",
-   "date": "2026-12-25",
-   "title": "Hacker reportedly used Claude Code against Korean banks",
-   "url": "https://aa.com.tr/en/economy/banks-face-surge-in-cyberattacks-powered-by-artificial-intelligence-report/4171462",
-   "urls": [
-    {
-     "name": "Anadolu Agency",
-     "url": "https://aa.com.tr/en/economy/banks-face-surge-in-cyberattacks-powered-by-artificial-intelligence-report/4171462"
-    }
-   ],
-   "org": "South Korean banks",
-   "src": "Particle News, on the Financial Times report",
-   "area": "agents",
-   "what": "A Financial Times report says a 26-year-old used Anthropic's Claude Code and an AI security-testing agent to break into up to nine South Korean banks. Data on about 68,000 customers was reportedly reached. The hack is described as alleged, and the coverage gave no reply from Anthropic.",
-   "points": [
-    "A 26-year-old allegedly broke into up to nine South Korean banks, the Financial Times reports.",
-    "The person reportedly used Anthropic's Claude Code and an AI security-testing agent.",
-    "Data on about 68,000 customers was reportedly reached.",
-    "The coverage gave no reply from Anthropic."
-   ],
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/54095bee7b38f9.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Hacker တစ်ဦးက ကိုရီးယားဘဏ်များကို တိုက်ခိုက်ရာတွင် Claude Code သုံးခဲ့ဟု သတင်းထွက်",
-    "points": [
-     "အသက် 26 နှစ်အရွယ်ရှိသူတစ်ဦးသည် တောင်ကိုရီးယားဘဏ် 9 ခုအထိ ဖောက်ထွင်းဝင်ရောက်ခဲ့သည်ဟု စွပ်စွဲခံထားရကြောင်း Financial Times က ဖော်ပြသည်။",
-     "ထိုသူသည် Anthropic ၏ Claude Code နှင့် AI လုံခြုံရေးစမ်းသပ် agent တစ်ခုကို အသုံးပြုခဲ့သည်ဟု သိရသည်။",
-     "ဖောက်သည် 68,000 ခန့်၏ ဒေတာများကို ဝင်ရောက်ရယူခဲ့သည်ဟု ဆိုသည်။",
-     "သတင်းဖော်ပြချက်တွင် Anthropic ၏ တုံ့ပြန်ချက် မပါရှိပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-hacker-reportedly-used-claude-code-against-korean-banks-b13304f8/"
   }
  ]
 }
