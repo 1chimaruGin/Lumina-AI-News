@@ -18,14 +18,19 @@ else
   echo "pushed $(git rev-parse --short HEAD)"
 fi
 # GitHub's own schedule has skipped many runs, so this also starts the collector when added
-# stories need art, or when no collector run has started for 2.5 hours. It never starts a second
-# run while one is running or started in the last 20 minutes.
-last=$(gh api "repos/1chimaruGin/Lumina-AI-News/actions/workflows/collect.yml/runs?per_page=1" \
-  --jq '.workflow_runs[0] | "\(.status) \(.created_at)"')
-status=${last%% *}; created=${last#* }
+# stories need Burmese and art, or when no collector run has started for 2.5 hours. A run that is
+# still going may have read news.json before this push, so wait for it first (up to 8 minutes).
+# A run that already finished never saw the added stories, so it doesn't count.
+for i in $(seq 1 24); do
+  last=$(gh api "repos/1chimaruGin/Lumina-AI-News/actions/workflows/collect.yml/runs?per_page=1" \
+    --jq '.workflow_runs[0] | "\(.status) \(.created_at)"')
+  status=${last%% *}; created=${last#* }
+  [ "$status" = "completed" ] && break
+  sleep 20
+done
 age=$(( ( $(date -u +%s) - $(date -u -d "$created" +%s) ) / 60 ))
-if [ "$status" != "completed" ] || [ "$age" -lt 20 ]; then
-  echo "collector already running or just ran ($age min ago)"
+if [ "$status" != "completed" ]; then
+  echo "collector still running after 8 minutes ($age min old); the next sync will catch up"
 elif [ "$added" -gt 0 ] || [ "$age" -ge 150 ]; then
   gh api -X POST repos/1chimaruGin/Lumina-AI-News/actions/workflows/collect.yml/dispatches -f ref=main
   echo "collector started (last run $age min ago, $added added)"
