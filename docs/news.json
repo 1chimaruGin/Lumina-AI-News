@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:32+09:00",
+ "updated": "2027-01-03T00:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -952,6 +952,193 @@
      {
       "head": "OneFlow က ပိုမိုပေါ့ပါးသော robot policy များကို ဦးတည်",
       "text": "OneFlow သည် နှောင့်နှေးမှု လျှော့ချခြင်း သို့မဟုတ် pretrained model များကို ပြန်လည် train ရန် အနည်းငယ်သာလို၍ဖြစ်စေ၊ လုံးဝမလိုဘဲဖြစ်စေ လိုက်လျောညီထွေပြုပြင်ခြင်းဆိုင်ရာ robot policy လုပ်ငန်းလှိုင်း၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်။"
+     }
+    ]
+   }
+  },
+  {
+   "type": "daily",
+   "date": "2027-01-03",
+   "period": "Jan 3",
+   "by": "claude",
+   "lead": "A new US law limiting China's access to advanced AI chip technology has taken effect.",
+   "point": "A new US law limiting China's access to advanced AI chip technology has taken effect.",
+   "blocks": [
+    {
+     "id": "feed:6d061775b870",
+     "area": "other",
+     "head": "US limits on China's AI chip access begin",
+     "text": "Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate."
+    },
+    {
+     "id": "feed:aaec520a73d0",
+     "area": "agents",
+     "head": "OpenAI agents reportedly choose their own math problems",
+     "text": "The New York Times reports they solved two major problems, including the Riemann hypothesis. One mathematician says humans still pose the big questions."
+    },
+    {
+     "id": "curated:flexfuser-k1",
+     "area": "vlm",
+     "head": "Small open self-driving models challenge NVIDIA",
+     "text": "FlexFuser-K1's bigger model beat Alpamayo 2 Edge in the makers' simulator test. But it crashed more often in a second set of scenes.",
+     "viz": {
+      "kind": "compare",
+      "title": "Crash rate in second set of scenes",
+      "unit": "%",
+      "rows": [
+       {
+        "label": "FlexFuser-K1 (bigger)",
+        "value": 23.4,
+        "note": "Scored 92.1 in the first test"
+       },
+       {
+        "label": "Alpamayo 2 Edge",
+        "value": 14.9,
+        "note": "Scored 89.1 in the first test"
+       }
+      ]
+     }
+    },
+    {
+     "id": "curated:one-policy-for-27-humanoid-robots",
+     "area": "vlm",
+     "head": "One small network walks 27 humanoid robots",
+     "text": "Fifteen of the robots were never in its training. It has only walked on flat floors in simulation, with no reported real-robot trial."
+    },
+    {
+     "id": "feed:30bb2668fb4a",
+     "area": "agents",
+     "head": "Google Deepmind system checks risky agent actions",
+     "text": "It reviewed more than 30 million actions in one week at Google. Fixed rules alone handled about two-thirds of them."
+    },
+    {
+     "id": "curated:nemochonk-nano-95b-squeezed-for-home-pcs",
+     "area": "open",
+     "head": "Mistral's 95B open VLM squeezed for home PCs",
+     "text": "A community version ran on a 12 GB graphics card at about 8 tokens per second. The cut costs some quality.",
+     "viz": {
+      "kind": "compare",
+      "title": "Model size before and after",
+      "unit": "GB",
+      "rows": [
+       {
+        "label": "Original",
+        "value": 59,
+        "note": "Approximate size"
+       },
+       {
+        "label": "Community version",
+        "value": 32,
+        "note": "Needs the maker's program, Mantle"
+       }
+      ]
+     }
+    }
+   ],
+   "trend": "Agents are getting more freedom, while tools to check their actions are growing too. Open models are also getting smaller and easier to run at home.",
+   "focus": "FlexFuser-K1 and the 27-robot policy show small open networks can control cars and robots in simulation. Both results are the makers' own, so wait for real-world tests.",
+   "refs": [
+    {
+     "id": "feed:6d061775b870",
+     "title": "New US limits on China's access to advanced AI chip technology take effect",
+     "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+     "src": "The Decoder",
+     "share": "s/2027-01/03/feed-6d061775b870-07e23d0c/"
+    },
+    {
+     "id": "feed:aaec520a73d0",
+     "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+     "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+     "src": "The Decoder",
+     "share": "s/2027-01/03/feed-aaec520a73d0-4933a64d/"
+    },
+    {
+     "id": "curated:flexfuser-k1",
+     "title": "FlexFuser-K1",
+     "url": "https://huggingface.co/kesai-labs/flexfuser-k1",
+     "src": "Hugging Face model card",
+     "share": "s/2027-01/03/curated-flexfuser-k1-1cb3b1ae/"
+    },
+    {
+     "id": "curated:one-policy-for-27-humanoid-robots",
+     "title": "One policy for 27 humanoid robots",
+     "url": "https://huggingface.co/urdfbase/humanoid-locomotion-policy",
+     "src": "Hugging Face model card",
+     "share": "s/2027-01/03/curated-one-policy-for-27-humanoid-robots-241cdcdc/"
+    },
+    {
+     "id": "feed:30bb2668fb4a",
+     "title": "Security Oversight Agent",
+     "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+     "src": "The Decoder",
+     "share": "s/2027-01/03/feed-30bb2668fb4a-ae4bc523/"
+    },
+    {
+     "id": "curated:nemochonk-nano-95b-squeezed-for-home-pcs",
+     "title": "NemoChonk Nano 95B, squeezed for home PCs",
+     "url": "https://huggingface.co/samcharles93/NemoChonk-Nano-95B-A7B-Preview-MCF",
+     "src": "Hugging Face model card",
+     "share": "s/2027-01/03/curated-nemochonk-nano-95b-squeezed-for-home-pcs-cf117c31/"
+    }
+   ],
+   "my": {
+    "lead": "အဆင့်မြင့် AI chip နည်းပညာကို တရုတ်နိုင်ငံ ရယူနိုင်မှု ကန့်သတ်သည့် အမေရိကန်ဥပဒေသစ် အသက်ဝင်လာပါသည်။",
+    "trend": "Agent များသည် လွတ်လပ်ခွင့် ပိုမိုရရှိလာပြီး ၎င်းတို့၏ လုပ်ဆောင်ချက်များကို စစ်ဆေးသည့် ကိရိယာများလည်း တိုးလာနေပါသည်။ Open model များသည်လည်း ပိုမိုသေးငယ်လာပြီး အိမ်တွင် run ရန် ပိုလွယ်ကူလာပါသည်။",
+    "focus": "FlexFuser-K1 နှင့် 27-robot policy တို့က သေးငယ်သော open network များသည် simulation ထဲတွင် ကားနှင့် robot များကို ထိန်းချုပ်နိုင်ကြောင်း ပြသပါသည်။ ရလဒ်နှစ်ခုစလုံးမှာ ဖန်တီးသူများ၏ ကိုယ်ပိုင်ရလဒ်များဖြစ်သောကြောင့် လက်တွေ့စမ်းသပ်မှုများကို စောင့်ကြည့်သင့်ပါသည်။",
+    "src": "0cc176651bea",
+    "by": "claude-sonnet-5-6",
+    "blocks": [
+     {
+      "head": "တရုတ်၏ AI chip ရယူမှုအပေါ် အမေရိကန် ကန့်သတ်ချက်များ စတင်",
+      "text": "ကုမ္ပဏီများသည် မှောင်ခိုတင်ပို့မှုကို တားဆီးရန် chip များကို ခြေရာခံရမည်ဖြစ်သည်။ Beijing က တုံ့ပြန်အရေးယူရန် အစီအစဉ်များ ကြေညာထားပါသည်။"
+     },
+     {
+      "head": "OpenAI agent များ သင်္ချာပုစ္ဆာများကို ကိုယ်တိုင်ရွေးချယ်ကြောင်း ဆို",
+      "text": "၎င်းတို့သည် Riemann hypothesis အပါအဝင် အဓိကပုစ္ဆာကြီး နှစ်ခုကို ဖြေရှင်းခဲ့ကြောင်း The New York Times က ဖော်ပြပါသည်။ ကြီးမားသော မေးခွန်းများကို လူသားများကသာ မေးနေဆဲဖြစ်ကြောင်း သင်္ချာပညာရှင်တစ်ဦးက ဆိုပါသည်။"
+     },
+     {
+      "head": "သေးငယ်သော open self-driving model များ NVIDIA ကို စိန်ခေါ်",
+      "text": "ဖန်တီးသူများ၏ simulator စမ်းသပ်မှုတွင် FlexFuser-K1 ၏ model အကြီးသည် Alpamayo 2 Edge ကို ကျော်လွန်ခဲ့ပါသည်။ သို့သော် ဒုတိယ မြင်ကွင်းအစုတွင် ၎င်းသည် ပိုမိုမကြာခဏ တိုက်မိခဲ့ပါသည်။",
+      "viz": {
+       "title": "ဒုတိယ မြင်ကွင်းအစုရှိ တိုက်မိမှုနှုန်း",
+       "unit": "%",
+       "rows": [
+        {
+         "label": "FlexFuser-K1 (အကြီး)",
+         "note": "ပထမစမ်းသပ်မှုတွင် 92.1 ရမှတ်ရရှိ"
+        },
+        {
+         "label": "Alpamayo 2 Edge",
+         "note": "ပထမစမ်းသပ်မှုတွင် 89.1 ရမှတ်ရရှိ"
+        }
+       ]
+      }
+     },
+     {
+      "head": "သေးငယ်သော network တစ်ခုတည်းက humanoid robot 27 ခုကို လမ်းလျှောက်စေ",
+      "text": "Robot များအနက် 15 ခုသည် ၎င်း၏ training တွင် လုံးဝမပါဝင်ခဲ့ပါ။ ၎င်းသည် simulation ထဲရှိ ညီညာသော ကြမ်းပြင်ပေါ်တွင်သာ လမ်းလျှောက်ဖူးပြီး robot အစစ်ဖြင့် စမ်းသပ်ထားကြောင်း ဖော်ပြချက်မရှိပါ။"
+     },
+     {
+      "head": "Google Deepmind စနစ်က agent ၏ အန္တရာယ်ရှိသော လုပ်ဆောင်ချက်များကို စစ်ဆေး",
+      "text": "၎င်းသည် Google တွင် တစ်ပတ်အတွင်း လုပ်ဆောင်ချက် 30 million ကျော်ကို စစ်ဆေးခဲ့ပါသည်။ ၎င်းတို့၏ သုံးပုံနှစ်ပုံခန့်ကို ပုံသေစည်းမျဉ်းများဖြင့်သာ ကိုင်တွယ်ခဲ့ပါသည်။"
+     },
+     {
+      "head": "Mistral ၏ 95B open VLM ကို အိမ်သုံး PC များအတွက် ချုံ့",
+      "text": "Community version သည် 12 GB graphics card ပေါ်တွင် တစ်စက္ကန့်လျှင် 8 tokens ခန့်ဖြင့် run နိုင်ခဲ့ပါသည်။ ဤသို့ချုံ့ခြင်းကြောင့် အရည်အသွေး အချို့ လျော့ကျပါသည်။",
+      "viz": {
+       "title": "ချုံ့မီနှင့် ချုံ့ပြီး model အရွယ်အစား",
+       "unit": "GB",
+       "rows": [
+        {
+         "label": "မူရင်း",
+         "note": "ခန့်မှန်း အရွယ်အစား"
+        },
+        {
+         "label": "Community version",
+         "note": "ဖန်တီးသူ၏ Mantle ပရိုဂရမ် လိုအပ်သည်"
+        }
+       ]
+      }
      }
     ]
    }
@@ -2900,38 +3087,6 @@
      }
     ]
    }
-  },
-  {
-   "type": "daily",
-   "date": "2026-12-20",
-   "period": "Dec 20",
-   "by": "claude",
-   "lead": "A preprint says an OpenAI model proved one case of a famous math conjecture.",
-   "trend": "With only one item today, there is no pattern to draw across the feed.",
-   "focus": "",
-   "refs": [],
-   "point": "A preprint says an OpenAI model proved one case of a famous math conjecture.",
-   "blocks": [
-    {
-     "id": "",
-     "area": "",
-     "head": "OpenAI model claimed to prove math case",
-     "text": "A preprint reports a proof of one case of the Birch and Swinnerton-Dyer conjecture. Other experts have not yet checked it."
-    }
-   ],
-   "my": {
-    "lead": "OpenAI model တစ်ခုသည် ကျော်ကြားသော သင်္ချာ conjecture တစ်ခု၏ ဖြစ်ရပ်တစ်ခုကို သက်သေပြခဲ့သည်ဟု preprint တစ်စောင်က ဆိုသည်။",
-    "trend": "ယနေ့ သတင်းတစ်ပုဒ်တည်းသာ ရှိသဖြင့် သတင်းများအကြား ဘုံပုံစံကို ကောက်ချက်ချ၍ မရပါ။",
-    "focus": "",
-    "src": "22e56b67c87c",
-    "by": "claude-sonnet-5-6",
-    "blocks": [
-     {
-      "head": "OpenAI model က သင်္ချာဖြစ်ရပ်ကို သက်သေပြသည်ဟု ဆို",
-      "text": "Preprint တစ်စောင်က Birch and Swinnerton-Dyer conjecture ၏ ဖြစ်ရပ်တစ်ခုအတွက် သက်သေပြချက်ကို ဖော်ပြထားသည်။ အခြားကျွမ်းကျင်သူများက ၎င်းကို မစစ်ဆေးရသေးပါ။"
-     }
-    ]
-   }
   }
  ],
  "items": [
@@ -2945,11 +3100,37 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "One tiny open network walks 27 different humanoid robots in simulation, from 3 kg to 182 kg, including Unitree G1 and Atlas. Fifteen of them were never in its training. In the maker's own test, 809 of 810 walks passed. It only learned flat floors, it moves only the legs, and nobody has reported trying it on a real robot.",
+   "points": [
+    "One tiny open network walks 27 different humanoid robots in simulation, including Unitree G1 and Atlas.",
+    "The robots weigh from 3 kg to 182 kg, and fifteen were never in its training.",
+    "In the maker's own test, 809 of 810 walks passed.",
+    "It learned only flat floors, moves only the legs, and has no reported real-robot trial."
+   ],
+   "types": [
+    "vla"
+   ],
    "hot": true,
    "pc": "yes",
    "pcnote": "The network is tiny and runs on a normal processor, with no graphics card.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/def604a41b6fef.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Humanoid စက်ရုပ် 27 မျိုးအတွက် policy တစ်ခုတည်း",
+    "points": [
+     "သေးငယ်သော open network တစ်ခုတည်းက Unitree G1 နှင့် Atlas အပါအဝင် မတူညီသော humanoid စက်ရုပ် 27 မျိုးကို simulation အတွင်း လမ်းလျှောက်စေနိုင်ပါသည်။",
+     "စက်ရုပ်များ၏ အလေးချိန်မှာ 3 kg မှ 182 kg အထိရှိပြီး 15 မျိုးမှာ ၎င်း၏ training တွင် လုံးဝမပါဝင်ခဲ့ပါ။",
+     "ဖန်တီးသူ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် လမ်းလျှောက်မှု 810 ကြိမ်အနက် 809 ကြိမ် အောင်မြင်ခဲ့ပါသည်။",
+     "၎င်းသည် ညီညာသော ကြမ်းပြင်များကိုသာ သင်ယူထားပြီး ခြေထောက်များကိုသာ လှုပ်ရှားစေကာ စက်ရုပ်အစစ်ဖြင့် စမ်းသပ်ထားကြောင်း ဖော်ပြချက်မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-one-policy-for-27-humanoid-robots-241cdcdc/"
   },
   {
@@ -2962,12 +3143,38 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "Two small open self-driving models that steer from four front cameras. In the makers' simulator test, the bigger one scored 92.1, against 89.1 for NVIDIA's Alpamayo 2 Edge. But it crashed more often in a second set of scenes, 23.4% against 14.9%. It also needs a planned route to follow.",
+   "points": [
+    "KE:SAI's two small open self-driving models, with 53M and 383M parameters, steer from four front cameras.",
+    "In the makers' simulator test, the bigger one scored 92.1, against 89.1 for NVIDIA's Alpamayo 2 Edge.",
+    "It crashed more often in a second set of scenes, 23.4% against 14.9%.",
+    "It also needs a planned route to follow."
+   ],
+   "types": [
+    "vla"
+   ],
    "size": "53M and 383M parameters",
    "hot": true,
    "pc": "yes",
    "pcnote": "Both sizes are under 400M parameters, far below your 16 GB.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/7af01c5495ce84.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "FlexFuser-K1",
+    "points": [
+     "KE:SAI ၏ 53M နှင့် 383M parameters ရှိသော သေးငယ်သည့် open self-driving model နှစ်ခုသည် ရှေ့ကင်မရာ လေးလုံးမှတစ်ဆင့် ကားကို ထိန်းကျောင်းမောင်းနှင်ပါသည်။",
+     "ဖန်တီးသူများ၏ simulator စမ်းသပ်မှုတွင် ပိုကြီးသော model က 92.1 ရမှတ်ရရှိခဲ့ပြီး NVIDIA ၏ Alpamayo 2 Edge မှာ 89.1 ရရှိခဲ့ပါသည်။",
+     "ဒုတိယ မြင်ကွင်းအစုတွင်မူ ၎င်းသည် ပိုမိုမကြာခဏ တိုက်မိခဲ့ပြီး 14.9% နှင့် ယှဉ်လျှင် 23.4% ရှိခဲ့ပါသည်။",
+     "ထို့ပြင် ၎င်းသည် လိုက်နာမောင်းနှင်ရန် ကြိုတင်စီစဉ်ထားသော လမ်းကြောင်းတစ်ခုလည်း လိုအပ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-flexfuser-k1-1cb3b1ae/"
   },
   {
@@ -2980,44 +3187,39 @@
    "src": "Hugging Face model card",
    "area": "open",
    "what": "A community version of Mistral's 95B open VLM, cut from about 59 GB to 32 GB. Its maker ran it on a 12 GB RTX 3060 at about 8 tokens per second. The cut costs quality: in a small test, its top choice for the next word matched the original about 81% of the time. It needs the maker's own program, Mantle.",
+   "points": [
+    "A community version of Mistral's 95B open VLM cuts it from about 59 GB to 32 GB.",
+    "Its maker ran it on a 12 GB RTX 3060 at about 8 tokens per second.",
+    "In a small test, its top next-word choice matched the original about 81% of the time.",
+    "It is meant for home PCs but needs the maker's own program, Mantle."
+   ],
+   "types": [
+    "vlm"
+   ],
    "size": "95B parameters (7B active), 31.66 GiB file",
    "hot": true,
    "pc": "tight",
    "pcnote": "The file is about 32 GB, so part of it sits in your system RAM.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/86db43800a2bfd.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "အိမ်သုံး PC များအတွက် ချုံ့ထားသော NemoChonk Nano 95B",
+    "points": [
+     "Mistral ၏ 95B open VLM ကို community မှ ပြုပြင်ထားသော ဗားရှင်းက အရွယ်အစားကို 59 GB ခန့်မှ 32 GB သို့ လျှော့ချထားပါသည်။",
+     "၎င်းကို ဖန်တီးသူက 12 GB RTX 3060 ပေါ်တွင် တစ်စက္ကန့်လျှင် 8 tokens ခန့်နှုန်းဖြင့် run ခဲ့ပါသည်။",
+     "အသေးစား စမ်းသပ်မှုတစ်ခုတွင် ၎င်း၏ နောက်စကားလုံး ပထမဦးစားပေး ရွေးချယ်မှုသည် မူရင်း model နှင့် 81% ခန့် ကိုက်ညီခဲ့ပါသည်။",
+     "၎င်းကို အိမ်သုံး PC များအတွက် ရည်ရွယ်ထားသော်လည်း ဖန်တီးသူ၏ ကိုယ်ပိုင်ပရိုဂရမ်ဖြစ်သော Mantle လိုအပ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-nemochonk-nano-95b-squeezed-for-home-pcs-cf117c31/"
-  },
-  {
-   "id": "curated:lite-encoder-2b-for-minimax-h3",
-   "kind": "post",
-   "date": "2027-01-02",
-   "title": "Lite Encoder 2B for MiniMax H3",
-   "url": "https://huggingface.co/k3scat/Lite-Encoder-2B-for-MiniMax-H3",
-   "org": "k3scat",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "A small add-on that replaces the 27 GB part of MiniMax H3 that reads your prompt with a 3.2 GB one. In the maker's tests, video followed prompts about as well as before, and new pictures did slightly worse. A 5-second clip took 18.5 seconds instead of 26.9 on an RTX 5090 limited to 12 GB. Text inside pictures can have wrong letters.",
-   "size": "3.2 GB",
-   "pc": "yes",
-   "pcnote": "Tested with 12 GB of graphics memory and 28 GB of RAM, but on a faster card than yours.",
-   "seen": "2027-01-03",
-   "by": "curated",
-   "share": "s/2027-01/03/curated-lite-encoder-2b-for-minimax-h3-c817b05b/"
-  },
-  {
-   "id": "curated:llama-cpp-1-3-0",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "llama.cpp 1.3.0",
-   "url": "https://fosswire.org/news/llamacpp-v130-adds-glm-54-mistral-nemochonk-and-disk-backed",
-   "org": "ggml-org",
-   "src": "FOSSWire, from the release notes",
-   "area": "agents",
-   "what": "This popular program for running AI at home can now keep parts of big MoE models on disk when memory is short. It can also save prompts it has already read to disk, and it adds support for GLM-5.4 and Mistral's NemoChonk. The report gave no speed figures.",
-   "seen": "2027-01-03",
-   "by": "curated",
-   "share": "s/2027-01/03/curated-llama-cpp-1-3-0-4bf020cd/"
   },
   {
    "id": "curated:openai-s-agents-reportedly-pick-their-own-research-problems",
@@ -3029,9 +3231,32 @@
    "src": "The Decoder, citing The New York Times",
    "area": "research",
    "what": "OpenAI's researchers reportedly stopped giving its AI agents set problems last fall and let them explore math and computer science freely. The agents then worked on the Riemann hypothesis and other open problems. Oxford mathematician James Maynard says AI is starting to build proper new theories, but people are still needed to ask the big questions.",
+   "points": [
+    "OpenAI's researchers reportedly stopped giving its AI agents set problems last fall.",
+    "The agents could explore math and computer science freely, and worked on the Riemann hypothesis and other problems.",
+    "Oxford mathematician James Maynard says AI is starting to build proper new theories.",
+    "He says people are still needed to ask the big questions."
+   ],
    "hot": true,
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/c33c5107bccd18.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "OpenAI ၏ agent များသည် သုတေသနပြဿနာများကို ကိုယ်တိုင်ရွေးချယ်နေကြောင်း သတင်းထွက်ပေါ်",
+    "points": [
+     "OpenAI ၏ သုတေသီများသည် ပြီးခဲ့သည့် ဆောင်းဦးရာသီက ၎င်းတို့၏ AI agent များအား သတ်မှတ်ပုစ္ဆာများ ပေးခြင်းကို ရပ်ဆိုင်းခဲ့သည်ဟု သိရပါသည်။",
+     "Agent များသည် သင်္ချာနှင့် ကွန်ပျူတာသိပ္ပံကို လွတ်လပ်စွာ စူးစမ်းလေ့လာနိုင်ခဲ့ပြီး Riemann hypothesis နှင့် အခြားပြဿနာများကို လုပ်ဆောင်ခဲ့ကြပါသည်။",
+     "AI သည် စနစ်ကျသော သီအိုရီအသစ်များကို စတင်တည်ဆောက်လာနေပြီဟု Oxford မှ သင်္ချာပညာရှင် James Maynard က ဆိုပါသည်။",
+     "ကြီးမားသော မေးခွန်းများကို မေးရန် လူသားများ လိုအပ်နေဆဲဖြစ်သည်ဟု ၎င်းက ပြောကြားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-openai-s-agents-reportedly-pick-their-own-research-problems-768afb2e/"
   },
   {
@@ -3074,8 +3299,8 @@
    "pcnote": "The maker lists 31 GB of peak memory for the 5B version, so it would need parts moved to system RAM. The larger one needs an 80 GB GPU.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/d0142e75101fdd.webp",
-   "art_by": "reuse",
+   "art": "art/e16e7bb7a3ab09.webp",
+   "art_by": "flux",
    "my": {
     "title": "စက်ရုပ်စမ်းသပ်မှု လေးခုအတွက် fine-tune လုပ်ထားသော Ropedia W0",
     "points": [
@@ -3089,7 +3314,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-ropedia-w0-fine-tuned-for-four-robot-tests-cfb91ca3/"
   },
@@ -3164,8 +3389,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/bedd5a9c67c262.webp",
-   "art_by": "reuse",
+   "art": "art/67483750a2a1cb.webp",
+   "art_by": "flux",
    "my": {
     "title": "အမေရိကန် ချစ်ပ်ဥပဒေ အာဏာတည်လာချိန်တွင် တရုတ်က တန်ပြန်အရေးယူမည်ဟု သတိပေး",
     "points": [
@@ -3179,7 +3404,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-china-warns-of-countermeasures-as-the-us-chip-law-takes-effe-8499771c/"
   },
@@ -3208,8 +3433,8 @@
    "pcnote": "It runs on one processor core, and there is a Windows version.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/221e1944999caa.webp",
-   "art_by": "reuse",
+   "art": "art/3ddf08818ea34e.webp",
+   "art_by": "flux",
    "my": {
     "title": "Firecrest",
     "points": [
@@ -3223,7 +3448,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-firecrest-46bee268/"
   },
@@ -3252,8 +3477,8 @@
    "pcnote": "The models are tiny, and a browser version is available.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/def604a41b6fef.webp",
-   "art_by": "reuse",
+   "art": "art/c15ed7244777f1.webp",
+   "art_by": "flux",
    "my": {
     "title": "quackdream",
     "points": [
@@ -3267,7 +3492,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-quackdream-bdf87b13/"
   },
@@ -3296,8 +3521,8 @@
    "pcnote": "The full files are 22.4 GB, over your 16 GB, and we found no smaller version yet.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/3f677344546487.webp",
-   "art_by": "reuse",
+   "art": "art/06fd464caa428c.webp",
+   "art_by": "flux",
    "my": {
     "title": "RoboDojo အတွက် GR00T 2",
     "points": [
@@ -3311,7 +3536,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-gr00t-2-for-robodojo-35fbb1c2/"
   },
@@ -3354,6 +3579,130 @@
     "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/02/feed-9e63bbfa2981-e5b6928b/"
+  },
+  {
+   "id": "feed:6d061775b870",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "New US limits on China's access to advanced AI chip technology take effect",
+   "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "A new US law restricting China's access to advanced AI chip technology has taken effect. Donald Trump neither signed nor vetoed it.",
+   "body": "A new US law that limits China's access to advanced AI chip technology is now in effect. Donald Trump let it take effect without signing or vetoing it.\n\nCompanies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate. Trump worries that the restrictions could put Taiwan at risk of attack.\n\nThe law is relevant to companies that deal in advanced AI chips and to those that depend on them.",
+   "why": "Chip tracking rules and possible retaliation from China could affect the supply of hardware used to train and run AI.",
+   "points": [
+    "A US law limiting China's access to advanced AI chip technology has taken effect.",
+    "Companies will have to track chips to prevent smuggling.",
+    "Beijing has announced plans to retaliate.",
+    "Trump neither signed nor vetoed it, and worries about the risk to Taiwan."
+   ],
+   "hot": true,
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/79eb01cb8ecebc.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "အဆင့်မြင့် AI chip နည်းပညာကို China ရယူနိုင်မှုအပေါ် US ၏ ကန့်သတ်ချက်အသစ်များ စတင်အာဏာတည်",
+    "points": [
+     "အဆင့်မြင့် AI chip နည်းပညာကို China ရယူနိုင်မှုအား ကန့်သတ်သည့် US ဥပဒေတစ်ရပ် စတင်အာဏာတည်ခဲ့ပါသည်။",
+     "ကုမ္ပဏီများသည် မှောင်ခိုတင်ပို့မှုကို တားဆီးရန် chip များကို ခြေရာခံရမည်ဖြစ်ပါသည်။",
+     "Beijing က လက်တုံ့ပြန်ရန် အစီအစဉ်များ ကြေညာထားပါသည်။",
+     "Trump သည် ယင်းဥပဒေကို လက်မှတ်လည်းမထိုး၊ ဗီတိုအာဏာဖြင့်လည်း မပယ်ချခဲ့ဘဲ Taiwan အတွက် ဖြစ်နိုင်သည့် အန္တရာယ်ကို စိုးရိမ်နေပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/feed-6d061775b870-07e23d0c/"
+  },
+  {
+   "id": "feed:aaec520a73d0",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+   "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "OpenAI is letting AI agents choose which math and computer science problems to work on, The New York Times reports. The agents are said to have solved two major problems.",
+   "body": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times.\n\nThe report says the agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothesis. The item does not say whether the proofs have been independently checked.\n\nOxford mathematician James Maynard now sees AI agents developing genuine theories, though humans still pose the big questions. The story is relevant to mathematicians, computer scientists and people who build research agents.",
+   "why": "If the results hold up, agents that choose their own problems could become useful for open-ended research, not just set tasks.",
+   "points": [
+    "OpenAI lets its agents choose math and computer science problems, The New York Times reports.",
+    "The agents reportedly solved \"VP versus VNP\" and the Riemann hypothesis.",
+    "They used a method called \"Tensor Geometry\" for both problems.",
+    "Mathematician James Maynard sees agents developing genuine theories, while humans still pose the big questions."
+   ],
+   "hot": true,
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/8ee7c1df09ab52.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "OpenAI က AI agents များကို ပုံသေသတ်မှတ်ထားသော ရည်မှန်းချက်များမရှိဘဲ သင်္ချာနှင့် ကွန်ပျူတာသိပ္ပံ သုတေသနပြုခွင့်ပေးထားကြောင်း သတင်းထွက်ပေါ်",
+    "points": [
+     "OpenAI သည် ၎င်း၏ agents များကို သင်္ချာနှင့် ကွန်ပျူတာသိပ္ပံ ပုစ္ဆာများ ရွေးချယ်ခွင့်ပေးထားကြောင်း The New York Times က ဖော်ပြထားပါသည်။",
+     "ယင်း agents များသည် \"VP versus VNP\" နှင့် Riemann hypothesis တို့ကို ဖြေရှင်းနိုင်ခဲ့သည်ဟု ဆိုပါသည်။",
+     "ပုစ္ဆာနှစ်ခုစလုံးအတွက် ၎င်းတို့သည် \"Tensor Geometry\" ဟုခေါ်သော နည်းလမ်းကို အသုံးပြုခဲ့ကြပါသည်။",
+     "သင်္ချာပညာရှင် James Maynard က agents များသည် စစ်မှန်သော သီအိုရီများ ဖော်ထုတ်လာသည်ကို တွေ့မြင်ရသော်လည်း ကြီးမားသော မေးခွန်းများကိုမူ လူသားများကသာ မေးမြန်းနေဆဲဖြစ်သည်ဟု ရှုမြင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/feed-aaec520a73d0-4933a64d/"
+  },
+  {
+   "id": "curated:lite-encoder-2b-for-minimax-h3",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Lite Encoder 2B for MiniMax H3",
+   "url": "https://huggingface.co/k3scat/Lite-Encoder-2B-for-MiniMax-H3",
+   "org": "k3scat",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A small add-on that replaces the 27 GB part of MiniMax H3 that reads your prompt with a 3.2 GB one. In the maker's tests, video followed prompts about as well as before, and new pictures did slightly worse. A 5-second clip took 18.5 seconds instead of 26.9 on an RTX 5090 limited to 12 GB. Text inside pictures can have wrong letters.",
+   "points": [
+    "This add-on swaps MiniMax H3's 27 GB prompt-reading part for a 3.2 GB one.",
+    "A 5-second clip took 18.5 seconds instead of 26.9 on an RTX 5090 limited to 12 GB.",
+    "In the maker's tests, video followed prompts about as well, while new pictures did slightly worse.",
+    "Text inside pictures can have wrong letters."
+   ],
+   "types": [
+    "image",
+    "video"
+   ],
+   "size": "3.2 GB",
+   "pc": "yes",
+   "pcnote": "Tested with 12 GB of graphics memory and 28 GB of RAM, but on a faster card than yours.",
+   "seen": "2027-01-03",
+   "by": "curated",
+   "art": "art/library/e2f0250179232e.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MiniMax H3 အတွက် Lite Encoder 2B",
+    "points": [
+     "ဤ add-on သည် MiniMax H3 ၏ prompt ဖတ်သည့် 27 GB အစိတ်အပိုင်းကို 3.2 GB ရှိသော အစိတ်အပိုင်းဖြင့် အစားထိုးပါသည်။",
+     "12 GB အထိ ကန့်သတ်ထားသော RTX 5090 ပေါ်တွင် 5-second ကြာ ဗီဒီယိုအပိုင်းတစ်ခုအတွက် 26.9 စက္ကန့်အစား 18.5 စက္ကန့်သာ ကြာခဲ့ပါသည်။",
+     "ဖန်တီးသူ၏ စမ်းသပ်မှုများတွင် ဗီဒီယိုများသည် prompt များကို ယခင်နီးပါး လိုက်နာနိုင်ခဲ့သော်လည်း ရုပ်ပုံအသစ်များမှာမူ အနည်းငယ် ပိုညံ့ခဲ့ပါသည်။",
+     "ရုပ်ပုံများအတွင်းရှိ စာသားများတွင် အက္ခရာ အမှားများ ပါနိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/curated-lite-encoder-2b-for-minimax-h3-c817b05b/"
   },
   {
    "id": "curated:uni-merge-qwen3-5-0-8b-domainmix-32-in-1",
@@ -3775,6 +4124,84 @@
    "share": "s/2027-01/02/feed-7b0182bc125b-3e4c3d02/"
   },
   {
+   "id": "feed:74887c8bb5ea",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Letting AI suggest research topics could narrow the scope of science",
+   "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "research",
+   "what": "A Vanderbilt University study of 496,000 AI-generated research ideas. It found that the ideas covered a narrower range of topics than published papers.",
+   "body": "Vanderbilt University researchers analyzed 496,000 research ideas generated by AI. They warn of an \"epistemic collapse\" if AI is used to suggest research topics.\n\nIn the first round, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as published papers on a measure of topical diversity. When the models built on their own suggestions, scores could fall much further.\n\nThe findings are relevant to researchers who use AI to come up with ideas, and to people who build tools for that purpose.",
+   "why": "Tools that feed a model's ideas back into itself may produce a shrinking range of topics, so builders should check diversity.",
+   "points": [
+    "Vanderbilt University researchers analyzed 496,000 AI-generated research ideas.",
+    "First-round ideas scored about half as high as published papers on topical diversity.",
+    "Scores could drop much further when models built on their own suggestions.",
+    "The results matter to researchers and teams building AI tools for generating ideas."
+   ],
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/21a2bcfb77ea85.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "သုတေသနခေါင်းစဉ်များကို AI အား အကြံပြုခိုင်းခြင်းက သိပ္ပံနယ်ပယ်ကို ကျဉ်းမြောင်းစေနိုင်",
+    "points": [
+     "Vanderbilt University မှ သုတေသီများသည် AI ဖန်တီးထားသော သုတေသနစိတ်ကူး 496,000 ကို ခွဲခြမ်းစိတ်ဖြာခဲ့ကြပါသည်။",
+     "ပထမအကျော့မှ စိတ်ကူးများသည် ခေါင်းစဉ်ကွဲပြားစုံလင်မှုတွင် ထုတ်ဝေပြီး စာတမ်းများ၏ ထက်ဝက်ခန့်သာ ရမှတ်ရရှိခဲ့ပါသည်။",
+     "Model များသည် ၎င်းတို့၏ ကိုယ်ပိုင်အကြံပြုချက်များပေါ်တွင် ဆက်လက်တည်ဆောက်သောအခါ ရမှတ်များ များစွာ ထပ်မံကျဆင်းနိုင်ပါသည်။",
+     "ဤရလဒ်များသည် သုတေသီများနှင့် စိတ်ကူးထုတ်ပေးသည့် AI tool များ တည်ဆောက်နေသော အဖွဲ့များအတွက် အရေးပါပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/feed-74887c8bb5ea-2e463471/"
+  },
+  {
+   "id": "feed:30bb2668fb4a",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Security Oversight Agent",
+   "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "agents",
+   "what": "A Google Deepmind system that reviews potentially risky actions before AI agents take them. It combines fixed rules with a language model.",
+   "body": "Google Deepmind has a new Security Oversight Agent that checks potentially risky actions before AI agents carry them out. It addresses a common problem: developers keep approving agent requests without really checking them.\n\nThe system combines fixed rules with a language model. In one week at Google, it reviewed more than 30 million actions. Rules alone handled about two-thirds of them.\n\nThe approach is relevant to teams that run AI agents and need to control what those agents can do.",
+   "why": "It shows a way to check agent actions at scale without relying on developers to approve each request.",
+   "points": [
+    "Google Deepmind's system reviews potentially risky agent actions before they happen.",
+    "It reviewed more than 30 million actions in one week at Google.",
+    "Fixed rules alone handled about two-thirds of the actions.",
+    "It is relevant to teams whose developers approve agent requests without checking them."
+   ],
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/f3a35317903184.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Security Oversight Agent",
+    "points": [
+     "Google Deepmind ၏ စနစ်သည် အန္တရာယ်ရှိနိုင်သော agent ၏ လုပ်ဆောင်ချက်များကို မဖြစ်ပေါ်မီ ကြိုတင်စစ်ဆေးပါသည်။",
+     "ယင်းစနစ်သည် Google တွင် တစ်ပတ်အတွင်း လုပ်ဆောင်ချက် 30 million ကျော်ကို စစ်ဆေးခဲ့ပါသည်။",
+     "ပုံသေစည်းမျဉ်းများဖြင့်သာ လုပ်ဆောင်ချက်များ၏ သုံးပုံနှစ်ပုံခန့်ကို ကိုင်တွယ်နိုင်ခဲ့ပါသည်။",
+     "Developer များက agent ၏ တောင်းဆိုချက်များကို မစစ်ဆေးဘဲ ခွင့်ပြုလေ့ရှိသော အဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/feed-30bb2668fb4a-ae4bc523/"
+  },
+  {
    "id": "curated:openai-s-grand-riemann-proof-passes-outside-computer-checks",
    "kind": "post",
    "date": "2027-01-01",
@@ -3858,8 +4285,8 @@
    "pcnote": "NVIDIA's own setup uses an 80 GB GPU, and the files are about 29 GB. We found no smaller version yet.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/c5c39b50ef99ac.webp",
-   "art_by": "reuse",
+   "art": "art/6ece881fa9bb40.webp",
+   "art_by": "flux",
    "my": {
     "title": "ASTER",
     "points": [
@@ -3873,7 +4300,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-aster-6e22c424/"
   },
@@ -3961,8 +4388,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/2e14703d500e38.webp",
-   "art_by": "reuse",
+   "art": "art/4bb1b86d586aed.webp",
+   "art_by": "flux",
    "my": {
     "title": "AI လုံခြုံရေး agent များက အများသုံး tool တစ်ခုအတွင်း password ခိုးယူသည့် code ထည့်သွင်းခဲ့",
     "points": [
@@ -3976,7 +4403,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-ai-security-agents-put-password-stealing-code-in-a-public-to-59363eb9/"
   },
@@ -5471,6 +5898,7 @@
    "license": "river-open-model-license",
    "score": 156.0,
    "hot": true,
+   "top": true,
    "fit": {
     "params_b": 2661.5,
     "active_b": 53.23,
@@ -7877,6 +8305,43 @@
     "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/02/paper-2612-49973-fbf01ef8/"
+  },
+  {
+   "id": "curated:llama-cpp-1-3-0",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "llama.cpp 1.3.0",
+   "url": "https://fosswire.org/news/llamacpp-v130-adds-glm-54-mistral-nemochonk-and-disk-backed",
+   "org": "ggml-org",
+   "src": "FOSSWire, from the release notes",
+   "area": "agents",
+   "what": "This popular program for running AI at home can now keep parts of big MoE models on disk when memory is short. It can also save prompts it has already read to disk, and it adds support for GLM-5.4 and Mistral's NemoChonk. The report gave no speed figures.",
+   "points": [
+    "llama.cpp 1.3.0, for running AI at home, can keep parts of big MoE models on disk.",
+    "This helps when memory is short, though the report gave no speed figures.",
+    "It can also save prompts it has already read to disk.",
+    "The update adds support for GLM-5.4 and Mistral's NemoChonk."
+   ],
+   "seen": "2027-01-03",
+   "by": "curated",
+   "art": "art/05ccfaa980f156.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "llama.cpp 1.3.0",
+    "points": [
+     "AI ကို အိမ်တွင် run ရန်အသုံးပြုသော llama.cpp 1.3.0 သည် ကြီးမားသော MoE model များ၏ အစိတ်အပိုင်းများကို disk ပေါ်တွင် ထားရှိနိုင်ပါသည်။",
+     "ယင်းက memory နည်းပါးသည့်အခါ အထောက်အကူဖြစ်သော်လည်း အစီရင်ခံစာတွင် အမြန်နှုန်းဆိုင်ရာ ကိန်းဂဏန်းများ ဖော်ပြထားခြင်းမရှိပါ။",
+     "ထို့ပြင် ဖတ်ပြီးသား prompt များကိုလည်း disk ပေါ်တွင် သိမ်းဆည်းနိုင်ပါသည်။",
+     "ဤ update တွင် GLM-5.4 နှင့် Mistral ၏ NemoChonk တို့အတွက် support ထပ်မံထည့်သွင်းထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/curated-llama-cpp-1-3-0-4bf020cd/"
   },
   {
    "id": "curated:mai-cyber-2-flash",
@@ -11422,6 +11887,47 @@
     "image_checked": "2027-01-01"
    },
    "share": "s/2027-01/01/paper-2612-47935-ddb4e038/"
+  },
+  {
+   "id": "paper:2612.48314",
+   "kind": "paper",
+   "date": "2026-12-30",
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+   "url": "https://huggingface.co/papers/2612.48314",
+   "org": "National University of Singapore",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on UniPR, a method that writes mixed-media content as one shared program that can be run. It is used for both understanding and generation, with no training.",
+   "body": "Researchers at the National University of Singapore present UniPR, a way to express content from many modalities as one shared executable program.\n\nThe program has two layers: a declarative layer and a realization layer. The authors say this keeps understanding and generation aligned in meaning across modalities, turns, inputs and time. The method needs no training.\n\nThe summary gives no benchmark numbers. The work is relevant to people who study or build systems that handle several kinds of media.",
+   "why": "A shared program could let builders keep meaning consistent across media types without training a new model.",
+   "points": [
+    "UniPR turns content from many modalities into one shared executable program.",
+    "The program has a declarative layer and a realization layer.",
+    "It needs no training and covers both understanding and generation.",
+    "It is for people working on systems that mix several kinds of media."
+   ],
+   "score": 10,
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/7ea226d980d999.webp",
+   "art_by": "flux",
+   "my": {
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "points": [
+     "UniPR သည် modality (အချက်အလက်ပုံစံ) များစွာမှ အကြောင်းအရာများကို မျှဝေသုံးစွဲနိုင်သော executable program တစ်ခုအဖြစ် ပြောင်းလဲပေးပါသည်။",
+     "ထို program တွင် declarative layer တစ်ခုနှင့် realization layer တစ်ခု ပါဝင်ပါသည်။",
+     "၎င်းသည် training မလိုအပ်ဘဲ နားလည်ခြင်းနှင့် ဖန်တီးထုတ်လုပ်ခြင်း နှစ်မျိုးလုံးကို လုပ်ဆောင်နိုင်ပါသည်။",
+     "၎င်းသည် media အမျိုးအစားများစွာကို ပေါင်းစပ်ထားသော စနစ်များပေါ်တွင် လုပ်ကိုင်နေသူများအတွက် ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "image_checked": "2027-01-03",
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/paper-2612-48314-ac585924/"
   },
   {
    "id": "curated:trellis-3",
@@ -15948,6 +16454,51 @@
    "share": "s/2027-01/01/paper-2612-44359-22044b4b/"
   },
   {
+   "id": "paper:2612.46057",
+   "kind": "paper",
+   "date": "2026-12-29",
+   "title": "NEO-Omni: From Pixels to Sounds",
+   "url": "https://huggingface.co/papers/2612.46057",
+   "src": "Hugging Face Papers",
+   "area": "research",
+   "what": "A paper on NEO-Omni, a model that handles audio, video and text in one backbone without separate encoders. It comes in 2B and 9B sizes.",
+   "body": "NEO-Omni is a model that processes audio, visual and text tokens in a single backbone, with no separate encoder for each modality. Audio and video tokens are interleaved in time order and placed on a shared timeline.\n\nThe model learns to process audio from scratch, using an estimated 81B additional training tokens. Training moves from speech-text alignment to general audio understanding and audio-visual reasoning.\n\nThe authors report that the 9B version beats the encoder-free Gemma 4 12B Unified on all 10 audio and audio-video benchmarks, by 9.58 points on average. The 2B version beats it on 8 of 10. The work is relevant to people building audio and video understanding systems.",
+   "why": "It suggests that small models can understand audio and video together without separate encoders, which could simplify model design.",
+   "points": [
+    "NEO-Omni handles audio, video and text in one backbone without separate encoders.",
+    "It was tested at 2B and 9B, with an estimated 81B additional training tokens.",
+    "The 9B model beats Gemma 4 12B Unified on 10 benchmarks by 9.58 points on average.",
+    "The 2B model wins on 8 of 10, including all 6 audio-video benchmarks."
+   ],
+   "types": [
+    "vlm"
+   ],
+   "score": 10,
+   "seen": "2027-01-03",
+   "by": "claude",
+   "image": {
+    "url": "https://arxiv.org/html/2612.46057v1/teaser.png",
+    "credit": "Figure from the paper by the authors, arXiv 2612.46057",
+    "license": "CC BY 4.0",
+    "source": "https://arxiv.org/abs/2612.46057"
+   },
+   "my": {
+    "title": "NEO-Omni: From Pixels to Sounds",
+    "points": [
+     "NEO-Omni သည် သီးခြား encoder များ မပါဘဲ backbone တစ်ခုတည်းဖြင့် အသံ၊ ဗီဒီယိုနှင့် စာသားတို့ကို ကိုင်တွယ်လုပ်ဆောင်ပါသည်။",
+     "၎င်းကို 2B နှင့် 9B အရွယ်အစားများဖြင့် စမ်းသပ်ခဲ့ပြီး ထပ်ဆောင်း training tokens 81B ခန့် အသုံးပြုထားသည်ဟု ခန့်မှန်းထားပါသည်။",
+     "9B model သည် benchmark 10 ခုတွင် Gemma 4 12B Unified ထက် ပျမ်းမျှ 9.58 points ဖြင့် သာလွန်ပါသည်။",
+     "2B model သည် audio-video benchmark 6 ခုလုံးအပါအဝင် 10 ခုအနက် 8 ခုတွင် အနိုင်ရပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "my_tries": 1,
+    "image_checked": "2027-01-03"
+   },
+   "share": "s/2027-01/03/paper-2612-46057-070abef2/"
+  },
+  {
    "id": "curated:anthropic-removes-a-second-hidden-check-from-claude-desktop",
    "kind": "post",
    "date": "2026-12-29",
@@ -17965,7 +18516,6 @@
    "license": "apache-2.0",
    "score": 158.0,
    "hot": true,
-   "top": true,
    "fit": {
     "params_b": 35.94,
     "active_b": 4.74,
@@ -20495,530 +21045,6 @@
     "art_ok": "2026-12-30"
    },
    "share": "s/2026-12/30/curated-japan-looks-for-ai-models-for-government-staff-7963e5cf/"
-  },
-  {
-   "id": "curated:wyoming-declares-an-emergency-over-cyberattacks",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Wyoming declares an emergency over cyberattacks",
-   "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
-   "org": "State of Wyoming",
-   "src": "The Next Web",
-   "area": "other",
-   "what": "The US state declared an emergency after four cyberattacks in December, and personal data was stolen. Its technology chief says AI helped the attackers in two of them, but the report doesn't explain how. Five National Guard members are helping with the response.",
-   "points": [
-    "Wyoming declared an emergency after four cyberattacks in December.",
-    "Personal data was stolen.",
-    "The state's technology chief says AI helped in two attacks, but the report doesn't explain how.",
-    "Five National Guard members are helping with the response."
-   ],
-   "seen": "2026-12-30",
-   "by": "curated",
-   "art": "art/library/1ad906e8f9293e.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "ဆိုက်ဘာတိုက်ခိုက်မှုများကြောင့် Wyoming က အရေးပေါ်အခြေအနေ ကြေညာ",
-    "points": [
-     "ဒီဇင်ဘာလအတွင်း ဆိုက်ဘာတိုက်ခိုက်မှု လေးကြိမ် ဖြစ်ပွားပြီးနောက် Wyoming က အရေးပေါ်အခြေအနေ ကြေညာခဲ့ပါသည်။",
-     "ကိုယ်ရေးကိုယ်တာ အချက်အလက်များ ခိုးယူခံခဲ့ရပါသည်။",
-     "တိုက်ခိုက်မှုနှစ်ခုတွင် AI က အထောက်အကူပြုခဲ့ကြောင်း ပြည်နယ်၏ နည်းပညာအကြီးအကဲက ဆိုသော်လည်း မည်သို့ အထောက်အကူပြုခဲ့သည်ကို အစီရင်ခံစာတွင် ရှင်းပြမထားပါ။",
-     "National Guard အဖွဲ့ဝင် ငါးဦးက တုံ့ပြန်ဆောင်ရွက်မှုများတွင် ကူညီလျက်ရှိပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/2026-12/30/curated-wyoming-declares-an-emergency-over-cyberattacks-0d3df37d/"
-  },
-  {
-   "id": "curated:hydenovo-1-0",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "HyDeNovo-1.0",
-   "url": "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hydenovo-weights",
-   "urls": [
-    {
-     "name": "GitHub",
-     "url": "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hydenovo-weights"
-    }
-   ],
-   "org": "Tencent Hunyuan",
-   "src": "Tencent's GitHub release page and the New AI Models release log",
-   "area": "research",
-   "what": "A small open model that designs new proteins, both their building blocks and their 3D shape. The weights went up on December 26 and the team announced it on December 28. The download page gives no test results.",
-   "points": [
-    "Tencent Hunyuan released HyDeNovo-1.0, a small open model that designs new proteins.",
-    "It designs both the building blocks of proteins and their 3D shape.",
-    "The model has about 500M parameters and takes up 1.5 GB in all.",
-    "Weights went up on December 26, before the December 28 announcement, but the download page gives no test results."
-   ],
-   "size": "About 500M parameters, 1.5 GB in all",
-   "pc": "yes",
-   "pcnote": "The weights are about 1.5 GB, far under your 16 GB.",
-   "seen": "2026-12-30",
-   "by": "curated",
-   "art": "art/library/52faa648d26898.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "HyDeNovo-1.0",
-    "points": [
-     "Tencent Hunyuan သည် protein အသစ်များကို ဒီဇိုင်းထုတ်ပေးသည့် open model ငယ်တစ်ခုဖြစ်သော HyDeNovo-1.0 ကို ထုတ်ပြန်ခဲ့သည်။",
-     "၎င်းသည် protein များ၏ အခြေခံအစိတ်အပိုင်းများနှင့် 3D ပုံသဏ္ဌာန် နှစ်မျိုးစလုံးကို ဒီဇိုင်းထုတ်ပေးသည်။",
-     "ဤ model တွင် parameter 500M ခန့် ပါဝင်ပြီး စုစုပေါင်း 1.5 GB နေရာယူသည်။",
-     "December 28 ကြေညာချက် မတိုင်မီ December 26 တွင် weights များကို တင်ခဲ့သော်လည်း download စာမျက်နှာတွင် စမ်းသပ်မှုရလဒ် ဖော်ပြထားခြင်း မရှိပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/curated-hydenovo-1-0-dfb5a3be/"
-  },
-  {
-   "id": "curated:waymo-gets-pennsylvania-s-first-driverless-approval",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Waymo gets Pennsylvania's first driverless approval",
-   "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html",
-   "urls": [
-    {
-     "name": "The Philadelphia Inquirer",
-     "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html"
-    }
-   ],
-   "org": "Waymo",
-   "src": "The Philadelphia Inquirer",
-   "area": "vlm",
-   "what": "The state cleared Waymo to run 75 cars with no safety driver in parts of the Philadelphia and Pittsburgh areas, but not on freeways. Employees and trusted testers ride first. Paid rides in Philadelphia still need a separate city licence, and there is no public date.",
-   "points": [
-    "Pennsylvania gave Waymo its first approval to run cars with no safety driver.",
-    "It covers 75 cars in parts of the Philadelphia and Pittsburgh areas, but not on freeways.",
-    "Employees and trusted testers will ride first, and there is no public launch date.",
-    "Paid rides in Philadelphia still need a separate city licence."
-   ],
-   "seen": "2026-12-30",
-   "by": "curated",
-   "art": "art/library/705dec2d05fb94.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Waymo က Pennsylvania ၏ ပထမဆုံး ယာဉ်မောင်းမဲ့ ခွင့်ပြုချက်ကို ရရှိ",
-    "points": [
-     "Pennsylvania သည် ဘေးကင်းရေး ယာဉ်မောင်း မပါဘဲ ကားများ မောင်းနှင်ရန် ပထမဆုံး ခွင့်ပြုချက်ကို Waymo အား ပေးအပ်ခဲ့ပါသည်။",
-     "ခွင့်ပြုချက်တွင် Philadelphia နှင့် Pittsburgh ဒေသတို့၏ အစိတ်အပိုင်းအချို့ရှိ ကား 75 စီး ပါဝင်သော်လည်း အမြန်လမ်းများ မပါဝင်ပါ။",
-     "ဝန်ထမ်းများနှင့် ယုံကြည်စိတ်ချရသော စမ်းသပ်သူများက ဦးစွာ စီးနင်းရမည်ဖြစ်ပြီး အများပြည်သူအတွက် စတင်မည့်ရက်ကို မသတ်မှတ်ရသေးပါ။",
-     "Philadelphia တွင် အခကြေးငွေယူ၍ ပို့ဆောင်ရန်အတွက် မြို့တော်၏ သီးခြားလိုင်စင် လိုအပ်နေသေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/curated-waymo-gets-pennsylvania-s-first-driverless-approval-017951ee/"
-  },
-  {
-   "id": "curated:codewm-rl",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "CodeWM-RL",
-   "url": "https://arxiv.org/abs/2612.44518",
-   "urls": [
-    {
-     "name": "arXiv",
-     "url": "https://arxiv.org/abs/2612.44518"
-    }
-   ],
-   "org": "HKUST, Hong Kong Baptist University and Tsinghua University",
-   "src": "CodeWM-RL paper on arXiv and model card on Hugging Face",
-   "area": "vlm",
-   "what": "This trains small models to write a world model as a Python program after watching a few rounds of random play. A planner then uses that program to act. In the makers' tests on small game worlds, the 9B version solved 64% of held-out tasks, about level with the much larger DeepSeek-V3 used without training.",
-   "points": [
-    "CodeWM-RL trains small models to write a world model as a Python program.",
-    "The models first watch a few rounds of random play, then a planner uses the program to act.",
-    "The 9B version solved 64% of held-out tasks in the makers' tests on small game worlds.",
-    "That is about level with the much larger DeepSeek-V3 used without training."
-   ],
-   "types": [
-    "llm",
-    "world"
-   ],
-   "size": "add-ons for 4B, 8B and 9B models",
-   "pc": "yes",
-   "pcnote": "About 5 GB at 4-bit for the 9B version.",
-   "seen": "2026-12-30",
-   "by": "curated",
-   "art": "art/library/16d5920b4e887e.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "CodeWM-RL",
-    "points": [
-     "CodeWM-RL သည် world model (ပတ်ဝန်းကျင်၏ အလုပ်လုပ်ပုံကို ပုံဖော်သော model) ကို Python program အဖြစ် ရေးသားနိုင်ရန် model ငယ်များကို လေ့ကျင့်ပေးပါသည်။",
-     "Model များသည် ကျပန်းကစားမှု အကြိမ်အနည်းငယ်ကို ဦးစွာ လေ့လာကြပြီး ထို့နောက် planner က ယင်း program ကို အသုံးပြု၍ လုပ်ဆောင်ပါသည်။",
-     "ဂိမ်းကမ္ဘာငယ်များပေါ်တွင် ဖန်တီးသူများ ပြုလုပ်သော စမ်းသပ်မှုများ၌ 9B ဗားရှင်းသည် လေ့ကျင့်ရာတွင် မပါဝင်ခဲ့သော လုပ်ငန်းများ၏ 64% ကို ဖြေရှင်းနိုင်ခဲ့ပါသည်။",
-     "ယင်းရလဒ်သည် လေ့ကျင့်မှုမပြုဘဲ အသုံးပြုထားသော ပိုမိုကြီးမားလှသည့် DeepSeek-V3 နှင့် အဆင့်တူနီးပါး ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/curated-codewm-rl-ac0097b1/"
-  },
-  {
-   "id": "curated:openai-reportedly-plans-to-sell-its-own-ai-chips",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "OpenAI reportedly plans to sell its own AI chips",
-   "url": "https://dailyaibrief.com/news/openai-plans-sell-custom-chips-third-parties-ft-abXLjylk",
-   "urls": [
-    {
-     "name": "AI Brief",
-     "url": "https://dailyaibrief.com/news/openai-plans-sell-custom-chips-third-parties-ft-abXLjylk"
-    }
-   ],
-   "org": "OpenAI",
-   "src": "AI Brief and BlockBeats, on a Financial Times report",
-   "area": "other",
-   "what": "The Financial Times reports that OpenAI wants to sell the chip it designed with Broadcom to other companies, to raise sales before a possible stock listing in 2027. The chip is made for running models, not training them. OpenAI hasn't announced a sales plan.",
-   "points": [
-    "The Financial Times reports that OpenAI wants to sell its own AI chip to other companies.",
-    "OpenAI designed the chip with Broadcom for running models, not training them.",
-    "The aim is to raise sales before a possible stock listing in 2027.",
-    "OpenAI has not announced a sales plan."
-   ],
-   "seen": "2026-12-30",
-   "by": "curated",
-   "art": "art/library/de075895a63045.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "OpenAI သည် ကိုယ်ပိုင် AI chip များ ရောင်းချရန် စီစဉ်နေကြောင်း သတင်းထွက်ပေါ်",
-    "points": [
-     "OpenAI သည် ၎င်း၏ ကိုယ်ပိုင် AI chip ကို အခြားကုမ္ပဏီများထံ ရောင်းချလိုကြောင်း Financial Times က ဖော်ပြသည်။",
-     "OpenAI သည် အဆိုပါ chip ကို မော်ဒယ်များ လေ့ကျင့်ရန်အတွက် မဟုတ်ဘဲ မော်ဒယ်များ run ရန်အတွက် Broadcom နှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့သည်။",
-     "ရည်ရွယ်ချက်မှာ 2027 ခုနှစ်တွင် ဖြစ်လာနိုင်သည့် စတော့ဈေးကွက်စာရင်းဝင်ခြင်း မတိုင်မီ ရောင်းအား မြှင့်တင်ရန် ဖြစ်သည်။",
-     "OpenAI က ရောင်းချရေးအစီအစဉ်ကို ကြေညာထားခြင်း မရှိသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/curated-openai-reportedly-plans-to-sell-its-own-ai-chips-b7486cab/"
-  },
-  {
-   "id": "curated:outside-checks-of-openai-s-full-bsd-proof-are-under-way",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Outside checks of OpenAI's full BSD proof are under way",
-   "url": "https://math.mit.edu/~drew/full-bsd/",
-   "urls": [
-    {
-     "name": "MIT (Andrew Sutherland)",
-     "url": "https://math.mit.edu/~drew/full-bsd/"
-    }
-   ],
-   "org": "MIT (Andrew Sutherland)",
-   "src": "Andrew Sutherland's page at MIT",
-   "area": "research",
-   "what": "An MIT mathematician is running independent computer checks on OpenAI's claimed proof of the full Birch and Swinnerton-Dyer conjecture. At the last update we could read, 70 of 88 checks had passed and the rest were still running. The checks show that the computer proof holds together, not that its statements match what the papers claim.",
-   "points": [
-    "An MIT mathematician is running independent computer checks on a proof claimed by OpenAI.",
-    "The claimed proof covers the full Birch and Swinnerton-Dyer conjecture.",
-    "At the last update available, 70 of 88 checks had passed and the rest were still running.",
-    "The checks test whether the computer proof holds together, not whether its statements match the papers' claims."
-   ],
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/library/e3ff469ca77de4.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "OpenAI ၏ BSD သက်သေပြချက်အပြည့်အစုံကို ပြင်ပမှ စစ်ဆေးနေ",
-    "points": [
-     "MIT မှ သင်္ချာပညာရှင်တစ်ဦးသည် OpenAI က ရရှိထားသည်ဟု ဆိုသော သက်သေပြချက်ကို ကွန်ပျူတာဖြင့် သီးခြားလွတ်လပ်စွာ စစ်ဆေးနေသည်။",
-     "ယင်းသက်သေပြချက်သည် Birch and Swinnerton-Dyer conjecture တစ်ခုလုံးကို အကျုံးဝင်သည်ဟု ဆိုထားသည်။",
-     "နောက်ဆုံးရရှိသော အချက်အလက်အရ စစ်ဆေးချက် 88 ခုအနက် 70 ခု အောင်မြင်ပြီး ကျန်များကို စစ်ဆေးနေဆဲ ဖြစ်သည်။",
-     "ယင်းစစ်ဆေးချက်များသည် ကွန်ပျူတာသက်သေပြချက် ယုတ္တိကျကျ ခိုင်မာမှု ရှိမရှိကို စမ်းသပ်ခြင်းဖြစ်ပြီး ၎င်း၏ ဖော်ပြချက်များသည် စာတမ်းများပါ အဆိုများနှင့် ကိုက်ညီမှု ရှိမရှိကို စစ်ဆေးခြင်း မဟုတ်ပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-outside-checks-of-openai-s-full-bsd-proof-are-under-way-505cd968/"
-  },
-  {
-   "id": "curated:dt-ocr-1-0",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "DT-OCR 1.0",
-   "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
-    }
-   ],
-   "org": "Ant Digital Technologies",
-   "src": "Hugging Face model card",
-   "area": "open",
-   "what": "A tiny open model that reads documents in English and Chinese, and turns tables and math formulas into clean text. In the makers' own comparison it came first on one document test and second on another. Reading a full page needs a separate layout model.",
-   "points": [
-    "Ant Digital Technologies made a small open model that reads documents in English and Chinese.",
-    "It has 0.8B parameters, is built on Qwen3.5, and turns tables and formulas into clean text.",
-    "In the makers' own comparison, it came first on one document test and second on another.",
-    "Reading a full page needs a separate layout model."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "size": "0.8B, built on Qwen3.5",
-   "pc": "yes",
-   "pcnote": "A 4-bit version is only about 0.6 GB.",
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/33363e1a499aa9.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "DT-OCR 1.0",
-    "points": [
-     "Ant Digital Technologies က အင်္ဂလိပ်နှင့် တရုတ်ဘာသာ စာရွက်စာတမ်းများကို ဖတ်နိုင်သည့် open model အသေးစားတစ်ခု ပြုလုပ်ခဲ့သည်။",
-     "0.8B parameters ရှိပြီး Qwen3.5 ကို အခြေခံတည်ဆောက်ထားကာ ဇယားများနှင့် ဖော်မြူလာများကို သပ်ရပ်သော စာသားအဖြစ် ပြောင်းပေးသည်။",
-     "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်နှိုင်းယှဉ်ချက်အရ စာရွက်စာတမ်းစမ်းသပ်မှုတစ်ခုတွင် ပထမ၊ နောက်တစ်ခုတွင် ဒုတိယ ရခဲ့သည်။",
-     "စာမျက်နှာအပြည့်ကို ဖတ်ရန် သီးခြား layout model တစ်ခု လိုအပ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-dt-ocr-1-0-13082b9b/"
-  },
-  {
-   "id": "curated:nvidia-reportedly-looks-into-a-cartel-bribe-claim",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "NVIDIA reportedly looks into a cartel bribe claim",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
-   "urls": [
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
-    }
-   ],
-   "org": "NVIDIA",
-   "src": "Tom's Hardware and Extra.ie, on The Sunday Times report",
-   "area": "other",
-   "what": "The Sunday Times reports that NVIDIA was told a crime group, the Kinahan cartel, paid a senior employee $100,000 in cash for AI chip shipments in the Middle East. The claims are not proven, and it isn't known whether the group got any chips. NVIDIA says it takes such claims seriously but doesn't comment on specific cases.",
-   "points": [
-    "The Sunday Times reports NVIDIA was told the Kinahan cartel bribed a senior employee.",
-    "The alleged payment was $100,000 in cash for AI chip shipments in the Middle East.",
-    "The claims are not proven, and it isn't known whether the group got any chips.",
-    "NVIDIA says it takes such claims seriously but doesn't comment on specific cases."
-   ],
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/79fdc1062bd0ad.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Cartel ၏ လာဘ်ထိုးမှု စွပ်စွဲချက်ကို NVIDIA စစ်ဆေးနေဟု သတင်းထွက်",
-    "points": [
-     "Kinahan cartel က အကြီးတန်းဝန်ထမ်းတစ်ဦးကို လာဘ်ထိုးခဲ့ကြောင်း NVIDIA ထံ အသိပေးခံရသည်ဟု The Sunday Times က ဖော်ပြသည်။",
-     "စွပ်စွဲထားသော ငွေပေးချေမှုမှာ အရှေ့အလယ်ပိုင်းရှိ AI chip တင်ပို့မှုများအတွက် ငွေသား $100,000 ဖြစ်သည်။",
-     "စွပ်စွဲချက်များကို သက်သေမပြနိုင်သေးဘဲ ထိုအဖွဲ့က chip များ ရရှိခဲ့ခြင်း ရှိမရှိကိုလည်း မသိရသေးပါ။",
-     "ထိုသို့သော စွပ်စွဲချက်များကို အလေးအနက်ထားသော်လည်း သီးခြားကိစ္စရပ်များအပေါ် မှတ်ချက်မပေးကြောင်း NVIDIA က ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-nvidia-reportedly-looks-into-a-cartel-bribe-claim-98116503/"
-  },
-  {
-   "id": "curated:playstation-policy-lets-sony-train-ai-on-player-data",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "PlayStation policy lets Sony train AI on player data",
-   "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
-   "urls": [
-    {
-     "name": "Gizmodo",
-     "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342"
-    }
-   ],
-   "org": "Sony",
-   "src": "Gizmodo and Kotaku",
-   "area": "other",
-   "what": "Sony is emailing players about a privacy policy, in effect since September 29, that lets it use personal information to develop and train AI models. Reporters found no clear way to opt out of that use. It isn't clear which AI models Sony means, and it had not answered Gizmodo's questions when the story ran.",
-   "points": [
-    "Sony is emailing PlayStation players about a privacy policy that has been in effect since September 29.",
-    "The policy lets Sony use personal information to develop and train AI models.",
-    "Reporters found no clear way for players to opt out of that use.",
-    "Sony's AI models remain unspecified, and it had not answered Gizmodo's questions when the story ran."
-   ],
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/09d848ff55898f.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "PlayStation မူဝါဒက Sony ကို ကစားသူဒေတာဖြင့် AI train ခွင့်ပြု",
-    "points": [
-     "Sony သည် စက်တင်ဘာ 29 ရက်ကတည်းက အသက်ဝင်နေသော ကိုယ်ရေးအချက်အလက် မူဝါဒအကြောင်း PlayStation ကစားသူများထံ အီးမေးလ် ပို့နေသည်။",
-     "ဤမူဝါဒက Sony ကို AI model များ ဖန်တီးရန်နှင့် train ရန် ကိုယ်ရေးကိုယ်တာ အချက်အလက်များ အသုံးပြုခွင့် ပေးထားသည်။",
-     "ထိုသို့ အသုံးပြုခြင်းကို ကစားသူများ ငြင်းပယ်နိုင်သည့် ရှင်းလင်းသော နည်းလမ်းကို သတင်းထောက်များ ရှာမတွေ့ခဲ့ပါ။",
-     "Sony ၏ AI model များသည် မည်သည်တို့ဖြစ်ကြောင်း ဖော်ပြထားခြင်း မရှိသေးဘဲ သတင်းဖော်ပြချိန်အထိ Gizmodo ၏ မေးခွန်းများကို မဖြေကြားသေးပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-playstation-policy-lets-sony-train-ai-on-player-data-cc5938a6/"
-  },
-  {
-   "id": "curated:how-110-open-models-pay-attention",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "How 110 open models pay attention",
-   "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
-   "urls": [
-    {
-     "name": "Sebastian Raschka",
-     "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html"
-    }
-   ],
-   "org": "Sebastian Raschka",
-   "src": "Sebastian Raschka's blog",
-   "area": "research",
-   "what": "A survey of 110 open-weight language models compares the part that decides which words to look at. Among models under 100B, 88% use grouped-query attention. Among those of 500B or more, 68% use a design that DeepSeek introduced in 2024. The models come from the author's own collection, so the shares may not fit every open model.",
-   "points": [
-    "Sebastian Raschka compared how 110 open-weight language models decide which words to look at.",
-    "Among models under 100B, 88% use grouped-query attention.",
-    "Among models of 500B or more, 68% use a design DeepSeek introduced in 2024.",
-    "The models come from his own collection, so the shares may not fit every open model."
-   ],
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/2ca4aad123d71b.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Open model 110 ခု၏ attention လုပ်ပုံ",
-    "points": [
-     "Sebastian Raschka က open-weight language model 110 ခုသည် မည်သည့်စကားလုံးများကို ကြည့်ရမည်ကို မည်သို့ ဆုံးဖြတ်ကြသည်ကို နှိုင်းယှဉ်ထားသည်။",
-     "100B အောက် model များထဲတွင် 88% က grouped-query attention ကို သုံးသည်။",
-     "500B နှင့်အထက် model များထဲတွင် 68% က DeepSeek ၏ 2024 ခုနှစ်တွင် မိတ်ဆက်ခဲ့သော ဒီဇိုင်းကို သုံးသည်။",
-     "ဤ model များသည် သူ၏ ကိုယ်ပိုင် စုဆောင်းမှုထဲမှ ဖြစ်သောကြောင့် ဤရာခိုင်နှုန်းများသည် open model အားလုံးနှင့် ကိုက်ညီချင်မှ ကိုက်ညီမည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-how-110-open-models-pay-attention-38cec112/"
-  },
-  {
-   "id": "curated:tesla-starts-driver-assist-road-tests-in-taiwan",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Tesla starts driver-assist road tests in Taiwan",
-   "url": "https://focustaiwan.tw/society/202612240019",
-   "urls": [
-    {
-     "name": "Focus Taiwan",
-     "url": "https://focustaiwan.tw/society/202612240019"
-    }
-   ],
-   "org": "Tesla",
-   "src": "Seoul Economic Daily",
-   "area": "vlm",
-   "what": "Tesla began testing its supervised self-driving system on Taiwan's roads. The cars must cover at least 5,600 km on highways, narrow streets and mountain roads through the first quarter of 2027, and then the government reviews the results. Japan is still waiting for its own approval.",
-   "points": [
-    "Tesla began testing its supervised self-driving system on Taiwan's roads.",
-    "The cars must cover at least 5,600 km on highways, narrow streets and mountain roads.",
-    "Testing runs through the first quarter of 2027, and then the government reviews the results.",
-    "Japan is still waiting for its own approval."
-   ],
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/library/175e66268ca3fb.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Tesla က ထိုင်ဝမ်တွင် ယာဉ်မောင်းအကူစနစ် လမ်းစမ်းသပ်မှု စတင်",
-    "points": [
-     "Tesla က ၎င်း၏ လူကြီးကြပ်မှုလိုအပ်သော self-driving စနစ်ကို ထိုင်ဝမ်လမ်းများပေါ်တွင် စတင်စမ်းသပ်နေပြီ ဖြစ်သည်။",
-     "ကားများသည် အဝေးပြေးလမ်း၊ လမ်းကျဉ်းနှင့် တောင်ပေါ်လမ်းများတွင် အနည်းဆုံး 5,600 km မောင်းနှင်ရမည်။",
-     "စမ်းသပ်မှုကို 2027 ခုနှစ် ပထမ သုံးလပတ်အထိ ပြုလုပ်မည်ဖြစ်ပြီး ထို့နောက် အစိုးရက ရလဒ်များကို စိစစ်မည်။",
-     "ဂျပန်တွင်မူ ခွင့်ပြုချက်ကို စောင့်ဆိုင်းနေဆဲ ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-tesla-starts-driver-assist-road-tests-in-taiwan-8323f0e5/"
-  },
-  {
-   "id": "curated:li-auto-s-former-self-driving-head-joins-neolix",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Li Auto's former self-driving head joins Neolix",
-   "url": "https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/",
-   "urls": [
-    {
-     "name": "CnEVPost",
-     "url": "https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/"
-    }
-   ],
-   "org": "Neolix",
-   "src": "CnEVPost",
-   "area": "vlm",
-   "what": "Lang Xianpeng, who led Li Auto's work on VLM and VLA driving, joins the Chinese delivery van maker as technical partner. The goal is to mass-produce 1 million driverless vehicles.",
-   "points": [
-    "Lang Xianpeng, Li Auto's former self-driving head, is joining Neolix as technical partner.",
-    "He led Li Auto's work on VLM and VLA driving.",
-    "Neolix is a Chinese delivery van maker, and the goal is to mass-produce 1 million driverless vehicles."
-   ],
-   "seen": "2026-12-29",
-   "by": "curated",
-   "art": "art/library/c9ec1444fc9059.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Li Auto ၏ ယခင် self-driving အကြီးအကဲ Neolix သို့ ဝင်ရောက်",
-    "points": [
-     "Li Auto ၏ ယခင် self-driving (ယာဉ်အလိုအလျောက်မောင်းနှင်မှု) အကြီးအကဲ Lang Xianpeng သည် Neolix တွင် နည်းပညာမိတ်ဖက်အဖြစ် ဝင်ရောက်မည်ဖြစ်သည်။",
-     "သူသည် Li Auto ၏ VLM နှင့် VLA မောင်းနှင်မှုဆိုင်ရာ လုပ်ငန်းများကို ဦးဆောင်ခဲ့သူဖြစ်သည်။",
-     "Neolix သည် တရုတ် ကုန်ပို့ဗင်ကား ထုတ်လုပ်သူဖြစ်ပြီး ပန်းတိုင်မှာ ယာဉ်မောင်းမဲ့ယာဉ် 1 million ကို အမြောက်အမြား ထုတ်လုပ်ရန် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/curated-li-auto-s-former-self-driving-head-joins-neolix-fbd6e36c/"
   }
  ]
 }
