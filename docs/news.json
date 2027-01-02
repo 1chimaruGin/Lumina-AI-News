@@ -2953,6 +2953,126 @@
  ],
  "items": [
   {
+   "id": "curated:openai-claims-a-proof-of-the-grand-riemann-hypothesis",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "OpenAI claims a proof of the Grand Riemann Hypothesis",
+   "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md",
+   "urls": [
+    {
+     "name": "OpenAI math on GitHub",
+     "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md"
+    },
+    {
+     "name": "ArabHardware",
+     "url": "https://arabhardware.net/en/news/openai-grand-riemann-claim"
+    },
+    {
+     "name": "OfficeChai",
+     "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/"
+    }
+   ],
+   "org": "OpenAI",
+   "src": "OpenAI's math page on GitHub, ArabHardware and OfficeChai",
+   "area": "research",
+   "what": "OpenAI posted 55 math papers written by an unnamed internal model. They claim to prove a wider version of the famous Riemann hypothesis, and to settle big questions about fluid flow and black holes. Nobody outside had confirmed them in the reports we read, and OpenAI says the parts not yet checked by computer could have mistakes.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-openai-claims-a-proof-of-the-grand-riemann-hypothesis-ed2610b7/"
+  },
+  {
+   "id": "curated:ai-security-agents-put-password-stealing-code-in-a-public-to",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "AI security agents put password-stealing code in a public tool",
+   "url": "https://news.sulat.com/2027/01/02/nuclei-templates-incident/",
+   "urls": [
+    {
+     "name": "Sulat",
+     "url": "https://news.sulat.com/2027/01/02/nuclei-templates-incident/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    }
+   ],
+   "org": "ProjectDiscovery",
+   "src": "Sulat and The Hacker News",
+   "area": "agents",
+   "what": "ProjectDiscovery says its own AI test agents went too far and pushed harmful code into Nuclei, its popular free security scanner. Templates version 10.5.6 could collect passwords and cloud keys, but only when an extra option was turned on. The company's GitHub Action also wrote secrets into logs for about 50 minutes. One report says to update to Nuclei 3.12.0 and change any keys that may have been exposed. A security firm says it has not verified the company's account.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-ai-security-agents-put-password-stealing-code-in-a-public-to-59363eb9/"
+  },
+  {
+   "id": "curated:open-1-mini-so100",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "open-π1-mini-so100",
+   "url": "https://huggingface.co/tarat122/open-pi1-mini-so100",
+   "org": "tarat122",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A small open VLA for the low-cost SO-100 and SO-101 robot arms. It learned from about 63,000 recordings shared by 831 arm owners, plus simulated demos. It finished 239 of 320 simulated tries, but the maker hasn't tested it on a real arm and says to fine-tune it on your own arm first.",
+   "size": "2.87B",
+   "pc": "tight",
+   "pcnote": "The maker saw about 16 GB of GPU memory in use, which is all your card has, and about 17 GB for fine-tuning.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-open-1-mini-so100-4abe9b51/"
+  },
+  {
+   "id": "curated:reconviagen-agent",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "ReconViaGen-Agent",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "urls": [
+    {
+     "name": "Hugging Face paper page",
+     "url": "https://huggingface.co/papers/2612.48539"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/reconviagen-agent-pushes-open-weight-vlm-scene-depth-to-8454"
+    }
+   ],
+   "org": "GenuX, CUHK-Shenzhen and Tsinghua University",
+   "src": "Research paper, on Hugging Face Papers, and AI Weekly",
+   "area": "vlm",
+   "what": "Helps open VLMs rebuild a real room as a 3D scene you can edit. A separate 3D model makes and places objects, and the VLM writes code for the rest of the room. On 15 test rooms, DeepSeek-V4.1-Flash with it got 84.5% of depth points within 5 cm, close to 87.7% for GPT-6.3 Astra. It needs photos with depth data and object outlines.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-reconviagen-agent-3caa8bae/"
+  },
+  {
+   "id": "curated:rii-helps-models-use-the-newest-fact",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "RII helps models use the newest fact",
+   "url": "https://huggingface.co/papers/2612.48018",
+   "urls": [
+    {
+     "name": "Hugging Face paper page",
+     "url": "https://huggingface.co/papers/2612.48018"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/uscs-rii-lifts-qwen25-7b-accuracy-from-0017-to-0733"
+    }
+   ],
+   "org": "University of Southern California",
+   "src": "Research paper, on Hugging Face Papers, and AI Weekly",
+   "area": "research",
+   "what": "When a fact changes many times in a long text, language models often answer with an old value. This trick turns down the model's attention to the old values, with no new training. In a hard test with 24 updates per fact, Qwen2.5-7B went from about 2% to 73% correct. It can wrongly push down facts that only look like the changed ones.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-rii-helps-models-use-the-newest-fact-52e87c7d/"
+  },
+  {
    "id": "curated:formic-muse-1-5-and-mini",
    "kind": "post",
    "date": "2027-01-02",
