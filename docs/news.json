@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-03T00:32+09:00",
+ "updated": "2027-01-03T01:37+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -3240,8 +3240,8 @@
    "hot": true,
    "seen": "2027-01-03",
    "by": "curated",
-   "art": "art/library/c33c5107bccd18.webp",
-   "art_by": "reuse",
+   "art": "art/afe912b18aaebe.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenAI ၏ agent များသည် သုတေသနပြဿနာများကို ကိုယ်တိုင်ရွေးချယ်နေကြောင်း သတင်းထွက်ပေါ်",
     "points": [
@@ -4230,8 +4230,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/e9beec23bb69bc.webp",
-   "art_by": "reuse",
+   "art": "art/9f422925b3fef9.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenAI ၏ Grand Riemann သက်သေပြချက် ပြင်ပကွန်ပျူတာစစ်ဆေးမှုများကို အောင်မြင်",
     "points": [
@@ -4245,7 +4245,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-openai-s-grand-riemann-proof-passes-outside-computer-checks-7d2e47b4/"
   },
@@ -4340,8 +4340,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/4d5567995e7a45.webp",
-   "art_by": "reuse",
+   "art": "art/cc01b1ace75b67.webp",
+   "art_by": "flux",
    "my": {
     "title": "OpenAI က Grand Riemann Hypothesis ကို သက်သေပြနိုင်ပြီဟု ဆို",
     "points": [
@@ -4355,7 +4355,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-openai-claims-a-proof-of-the-grand-riemann-hypothesis-ed2610b7/"
   },
@@ -4446,8 +4446,8 @@
    "pcnote": "About 113 GB at 4-bit even for the smaller one, far over your 16 GB plus 32 GB.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/e291d6847eb100.webp",
-   "art_by": "reuse",
+   "art": "art/52cec5aee9edbb.webp",
+   "art_by": "flux",
    "my": {
     "title": "Neo-Flash-Base နှင့် Neo-Lite-Base",
     "points": [
@@ -4461,7 +4461,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-neo-flash-base-and-neo-lite-base-cfb6fce8/"
   },
@@ -4500,8 +4500,8 @@
    "pcnote": "The 4-bit file is 18.7 GB, a bit over your 16 GB, so some layers go to system RAM.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/3b83b987cd44b3.webp",
-   "art_by": "reuse",
+   "art": "art/3c084039a3c7d2.webp",
+   "art_by": "flux",
    "my": {
     "title": "DIAL နှင့် Smaug Gemma 4 31B Faithful Guard",
     "points": [
@@ -4515,7 +4515,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-dial-and-smaug-gemma-4-31b-faithful-guard-8f0c4d89/"
   },
@@ -4547,8 +4547,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/ab56baa78669c5.webp",
-   "art_by": "reuse",
+   "art": "art/c57a665012f856.webp",
+   "art_by": "flux",
    "my": {
     "title": "House Speaker ဖြစ်လာမည့်သူက အဆင့်မြင့် AI ကို ခေတ္တရပ်နားရန် တောင်းဆို",
     "points": [
@@ -4561,7 +4561,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-incoming-house-speaker-calls-for-a-pause-on-advanced-ai-487b1c5d/"
   },
@@ -4636,8 +4636,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/2c900cbe5b6fb2.webp",
-   "art_by": "reuse",
+   "art": "art/a3016c01cd39cf.webp",
+   "art_by": "flux",
    "my": {
     "title": "New York ၏ AI ဘေးကင်းရေးဥပဒே စတင်အာဏာတည်ပြီ",
     "points": [
@@ -4651,7 +4651,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-new-york-s-ai-safety-law-is-now-in-effect-2c2fe6e4/"
   },
@@ -4674,8 +4674,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/e6da114649ed18.webp",
-   "art_by": "reuse",
+   "art": "art/6fadeff872310b.webp",
+   "art_by": "flux",
    "my": {
     "title": "Hexposure",
     "points": [
@@ -4689,7 +4689,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-hexposure-e877d0b2/"
   },
@@ -5116,8 +5116,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "claude",
-   "art": "art/library/60c0dd207acfae.webp",
-   "art_by": "reuse",
+   "art": "art/9e02b9b2b01787.webp",
+   "art_by": "flux",
    "my": {
     "title": "Claude ၏ chat ခေါင်းစဉ်များနှင့် တည်နေရာဒေတာများကို Sift ထံ မရည်ရွယ်ဘဲ ပေးပို့မိခဲ့ကြောင်း Anthropic ပြောကြား",
     "points": [
@@ -5131,7 +5131,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
   },
@@ -6094,8 +6094,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/fbf98c3ff40297.webp",
-   "art_by": "reuse",
+   "art": "art/5ff8e3c696d6db.webp",
+   "art_by": "flux",
    "my": {
     "title": "ရှည်လျားသော input များက local AI ပရိုဂရမ်များရှိ ဘေးကင်းရေးစည်းမျဉ်းများကို ပျက်ပြယ်စေနိုင်",
     "points": [
@@ -6109,7 +6109,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-long-inputs-can-erase-safety-rules-in-local-ai-programs-d5f7a389/"
   },
@@ -6132,8 +6132,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/474c298c895da0.webp",
-   "art_by": "reuse",
+   "art": "art/c3971e1d021dca.webp",
+   "art_by": "flux",
    "my": {
     "title": "Verifying the Verifiers",
     "points": [
@@ -6147,7 +6147,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-verifying-the-verifiers-392f5c60/"
   },
@@ -6177,8 +6177,8 @@
    "pcnote": "The maker asks for an 8 GB NVIDIA card, 32 GB of RAM and 115 GB free on a fast SSD. The Windows installer isn't tested yet.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/b6d13d45d7523b.webp",
-   "art_by": "reuse",
+   "art": "art/d1b86cfa77d4bb.webp",
+   "art_by": "flux",
    "my": {
     "title": "MAGI-2 ကို 8 GB card ပေါ်တွင် run နိုင်ရန် ချုံ့ထား",
     "points": [
@@ -6192,7 +6192,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-magi-2-cut-down-to-run-on-an-8-gb-card-e7602c2e/"
   },
@@ -6218,8 +6218,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/45b626b05b5df5.webp",
-   "art_by": "reuse",
+   "art": "art/951aaa50facc9b.webp",
+   "art_by": "flux",
    "my": {
     "title": "Opus 5.6 သည် စမ်းသပ်မှု 25 ကြိမ်စလုံးတွင် အသုံးပြုသူ ခြေရာခံခြင်းကို ထည့်သွင်းခဲ့",
     "points": [
@@ -6233,7 +6233,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-opus-5-6-added-user-tracking-in-all-25-test-runs-a58437ee/"
   },
@@ -6259,8 +6259,8 @@
    "pcnote": "The tiny version takes about 1 thousandth of a second on a processor, with no graphics card.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/b940feac457c39.webp",
-   "art_by": "reuse",
+   "art": "art/e89c9157fdf08c.webp",
+   "art_by": "flux",
    "my": {
     "title": "ByteHand",
     "points": [
@@ -6274,7 +6274,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-bytehand-7e59a27a/"
   },
@@ -6793,8 +6793,8 @@
    "pcnote": "The download is only about 1.8 GB, and the card includes steps for NVIDIA GPUs.",
    "seen": "2027-01-01",
    "by": "curated",
-   "art": "art/library/fe394c5628904c.webp",
-   "art_by": "reuse",
+   "art": "art/92126c2ae3f7b8.webp",
+   "art_by": "flux",
    "my": {
     "title": "LFM2.5-350M Tiny Image",
     "points": [
@@ -6808,7 +6808,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-01"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/01/curated-lfm2-5-350m-tiny-image-8cde51ef/"
   },
@@ -10055,8 +10055,8 @@
    "pcnote": "It runs on one CPU core, with no graphics card.",
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/43d3e8ba1c88ed.webp",
-   "art_by": "reuse",
+   "art": "art/cc1852d292aba2.webp",
+   "art_by": "flux",
    "my": {
     "title": "Code-VAD",
     "points": [
@@ -10070,7 +10070,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-code-vad-15ad5346/"
   },
@@ -10107,8 +10107,8 @@
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
-   "art": "art/library/ab2978832ef283.webp",
-   "art_by": "reuse",
+   "art": "art/3fb21a3d9b6bfc.webp",
+   "art_by": "flux",
    "my": {
     "title": "ReconViaGen-Agent",
     "points": [
@@ -10122,7 +10122,7 @@
    "extra": {
     "types_checked": true,
     "my_tries": 1,
-    "art_ok": "2027-01-02"
+    "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/02/curated-reconviagen-agent-3caa8bae/"
   },
