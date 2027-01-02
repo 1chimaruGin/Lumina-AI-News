@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-03T03:32+09:00",
+ "updated": "2027-01-03T06:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -967,20 +967,26 @@
     {
      "id": "feed:aaec520a73d0",
      "area": "agents",
-     "head": "OpenAI agents reportedly solve two major problems",
-     "text": "The New York Times reports the agents pick their own problems. They are said to have solved the Riemann hypothesis and \"VP versus VNP\"."
+     "head": "OpenAI agents reportedly solve major math problems",
+     "text": "The New York Times reports the agents choose their own problems. They are said to have solved the Riemann hypothesis and \"VP versus VNP\"."
     },
     {
      "id": "feed:6d061775b870",
      "area": "other",
-     "head": "US limits on China's AI chips take effect",
-     "text": "Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate."
+     "head": "New US limits on China's AI chips",
+     "text": "A law restricting China's access to advanced AI chip technology has taken effect. Companies must track chips, and Beijing plans to retaliate."
+    },
+    {
+     "id": "feed:30bb2668fb4a",
+     "area": "agents",
+     "head": "Google DeepMind checks risky agent actions",
+     "text": "The system reviews potentially risky actions before AI agents take them. It handled more than 30 million at Google in one week."
     },
     {
      "id": "curated:flexfuser-k1",
      "area": "vlm",
-     "head": "Small open driving models: higher score, more crashes",
-     "text": "The bigger FlexFuser-K1 beat NVIDIA's Alpamayo 2 Edge in the makers' simulator test, 92.1 to 89.1. It crashed more often in a second set of scenes.",
+     "head": "Small open driving model beats NVIDIA's, partly",
+     "text": "FlexFuser-K1 scored 92.1 against 89.1 for Alpamayo 2 Edge in its makers' simulator test. But it crashed more often in a second set of scenes.",
      "viz": {
       "kind": "compare",
       "title": "Crash rate in second set of scenes",
@@ -994,7 +1000,7 @@
        {
         "label": "Alpamayo 2 Edge",
         "value": 14.9,
-        "note": "Crashed less often"
+        "note": "NVIDIA's model"
        }
       ]
      }
@@ -1002,41 +1008,35 @@
     {
      "id": "curated:one-policy-for-27-humanoid-robots",
      "area": "vlm",
-     "head": "One tiny network walks 27 humanoid robots",
-     "text": "It passed 809 of 810 walks in the maker's simulation, and fifteen robots were new to it. It learned only flat floors, with no reported real-robot trial."
+     "head": "One small network walks 27 humanoid robots",
+     "text": "Fifteen of the robots were never in its training. It works in simulation on flat floors, with no reported real-robot trial."
     },
     {
-     "id": "feed:30bb2668fb4a",
-     "area": "agents",
-     "head": "Google system checks risky AI agent actions",
-     "text": "It reviewed more than 30 million actions in one week at Google. Fixed rules alone handled about two-thirds of them."
-    },
-    {
-     "id": "curated:lite-encoder-2b-for-minimax-h3",
-     "area": "media",
-     "head": "Add-on shrinks MiniMax H3's prompt reader",
-     "text": "A 3.2 GB part replaces a 27 GB one, and video follows prompts about as well. Text inside pictures can have wrong letters.",
+     "id": "curated:duorua",
+     "area": "vlm",
+     "head": "Robot says its next step out loud",
+     "text": "DuoRUA lets people correct it while it moves. It has only been tested in simulation.",
      "viz": {
       "kind": "compare",
-      "title": "Time to make a 5-second clip",
-      "unit": "seconds",
+      "title": "Finished on time after wrong first choice",
+      "unit": "%",
       "rows": [
        {
-        "label": "Before",
-        "value": 26.9,
-        "note": "RTX 5090 limited to 12 GB"
+        "label": "DuoRUA",
+        "value": 68,
+        "note": "Speaks and listens while moving"
        },
        {
-        "label": "With add-on",
-        "value": 18.5,
-        "note": "RTX 5090 limited to 12 GB"
+        "label": "Silent robot",
+        "value": 44,
+        "note": "Does not announce its steps"
        }
       ]
      }
     }
    ],
-   "trend": "Community makers keep shrinking big models to fit home PCs, often with some quality loss. Small open robot models are spreading, but their results come mostly from simulation.",
-   "focus": "Small policies now control many robot bodies, but only in simulation. OE-JEPA ran seven robot hands at about 67% success, yet beat a simpler version by less than one point.",
+   "trend": "AI agents are getting more freedom, while tools to check their actions grow too. Many new robot models are open, but most results come only from simulation.",
+   "focus": "One small model can now control many robot bodies, but real-world proof is missing. In world models, The Last Crown draws a game live in the browser, though it can drift.",
    "refs": [
     {
      "id": "feed:aaec520a73d0",
@@ -1053,6 +1053,13 @@
      "share": "s/2027-01/03/feed-6d061775b870-07e23d0c/"
     },
     {
+     "id": "feed:30bb2668fb4a",
+     "title": "Security Oversight Agent",
+     "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+     "src": "The Decoder",
+     "share": "s/2027-01/03/feed-30bb2668fb4a-ae4bc523/"
+    },
+    {
      "id": "curated:flexfuser-k1",
      "title": "FlexFuser-K1",
      "url": "https://huggingface.co/kesai-labs/flexfuser-k1",
@@ -1067,75 +1074,68 @@
      "share": "s/2027-01/03/curated-one-policy-for-27-humanoid-robots-241cdcdc/"
     },
     {
-     "id": "feed:30bb2668fb4a",
-     "title": "Security Oversight Agent",
-     "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
-     "src": "The Decoder",
-     "share": "s/2027-01/03/feed-30bb2668fb4a-ae4bc523/"
-    },
-    {
-     "id": "curated:lite-encoder-2b-for-minimax-h3",
-     "title": "Lite Encoder 2B for MiniMax H3",
-     "url": "https://huggingface.co/k3scat/Lite-Encoder-2B-for-MiniMax-H3",
-     "src": "Hugging Face model card",
-     "share": "s/2027-01/03/curated-lite-encoder-2b-for-minimax-h3-c817b05b/"
+     "id": "curated:duorua",
+     "title": "DuoRUA",
+     "url": "https://arxiv.org/pdf/2612.46803",
+     "src": "The paper on arXiv",
+     "share": "s/2027-01/03/curated-duorua-f0f02d61/"
     }
    ],
    "my": {
-    "lead": "OpenAI ၏ agent များသည် ၎င်းတို့ကိုယ်တိုင် သုတေသနခေါင်းစဉ်များ ရွေးချယ်ပြီးနောက် အဓိက သင်္ချာပုစ္ဆာ နှစ်ပုဒ်ကို ဖြေရှင်းနိုင်ခဲ့သည်ဟု သတင်းများအရ သိရသည်။",
-    "trend": "Community ဖန်တီးသူများသည် model ကြီးများကို အိမ်သုံး PC များတွင် အသုံးပြုနိုင်ရန် ဆက်လက်ချုံ့နေကြပြီး အရည်အသွေး အနည်းငယ် ကျဆင်းလေ့ရှိသည်။ Open robot model အသေးများ ပျံ့နှံ့လာနေသော်လည်း ၎င်းတို့၏ ရလဒ်အများစုမှာ simulation မှ ရရှိခြင်းဖြစ်သည်။",
-    "focus": "Policy အသေးများသည် ယခုအခါ robot ခန္ဓာကိုယ်များစွာကို ထိန်းချုပ်နိုင်သော်လည်း simulation အတွင်း၌သာ ဖြစ်သည်။ OE-JEPA သည် robot လက် ခုနစ်မျိုးကို အောင်မြင်နှုန်း 67% ခန့်ဖြင့် လုပ်ဆောင်စေခဲ့သော်လည်း ပိုမိုရိုးရှင်းသော version ကို 1 မှတ်ပင် မပြည့်ဘဲ အနိုင်ရခဲ့သည်။",
-    "src": "464099279830",
+    "lead": "OpenAI ၏ agent များသည် ၎င်းတို့ဘာသာ သုတေသနခေါင်းစဉ်များ ရွေးချယ်ပြီးနောက် အဓိက သင်္ချာပုစ္ဆာ 2 ပုဒ်ကို ဖြေရှင်းခဲ့သည်ဟု သိရသည်။",
+    "trend": "AI agent များသည် လွတ်လပ်ခွင့် ပိုရလာပြီး ၎င်းတို့၏ လုပ်ဆောင်ချက်များကို စစ်ဆေးသည့် ကိရိယာများလည်း တိုးလာသည်။ robot model အသစ်များစွာသည် open ဖြစ်သော်လည်း ရလဒ်အများစုမှာ simulation မှသာ ဖြစ်သည်။",
+    "focus": "ယခု သေးငယ်သော model တစ်ခုတည်းက robot ကိုယ်ထည်များစွာကို ထိန်းချုပ်နိုင်သော်လည်း လက်တွေ့ကမ္ဘာ သက်သေ မရှိသေးပါ။ world model များတွင် The Last Crown သည် browser ၌ ဂိမ်းကို တိုက်ရိုက်ရေးဆွဲပေးသော်လည်း လမ်းကြောင်းလွဲသွားနိုင်သည်။",
+    "src": "6e3e3e6568ed",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "OpenAI agent များ အဓိကပုစ္ဆာ နှစ်ပုဒ်ကို ဖြေရှင်းခဲ့သည်ဟု ဆို",
-      "text": "Agent များသည် ၎င်းတို့၏ ပုစ္ဆာများကို ကိုယ်တိုင်ရွေးချယ်ကြောင်း The New York Times က ဖော်ပြသည်။ ၎င်းတို့သည် Riemann hypothesis နှင့် \"VP versus VNP\" ကို ဖြေရှင်းခဲ့သည်ဟု ဆိုကြသည်။"
+      "head": "OpenAI agent များ အဓိက သင်္ချာပုစ္ဆာများ ဖြေရှင်းခဲ့ဟုဆို",
+      "text": "agent များသည် ပုစ္ဆာများကို ကိုယ်တိုင်ရွေးချယ်ကြောင်း The New York Times က ဖော်ပြသည်။ ၎င်းတို့သည် Riemann hypothesis နှင့် \"VP versus VNP\" ကို ဖြေရှင်းခဲ့သည်ဟု ဆိုသည်။"
      },
      {
-      "head": "တရုတ်၏ AI chip များအပေါ် US ကန့်သတ်ချက်များ စတင်အာနိသင်ရှိ",
-      "text": "မှောင်ခိုသယ်ယူမှုကို တားဆီးရန် ကုမ္ပဏီများသည် chip များကို ခြေရာခံရမည်ဖြစ်သည်။ Beijing က လက်တုံ့ပြန်ရန် အစီအစဉ်များ ကြေညာထားသည်။"
+      "head": "တရုတ်၏ AI chip များအပေါ် US ကန့်သတ်ချက်သစ်များ",
+      "text": "အဆင့်မြင့် AI chip နည်းပညာကို တရုတ်က ရယူနိုင်မှု ကန့်သတ်သည့် ဥပဒေ အာဏာသက်ရောက်ပြီ ဖြစ်သည်။ ကုမ္ပဏီများသည် chip များကို ခြေရာခံရမည်ဖြစ်ပြီး Beijing က တုံ့ပြန်ရန် စီစဉ်နေသည်။"
      },
      {
-      "head": "Open မောင်းနှင်ရေး model အသေးများ - ရမှတ်ပိုမြင့်သော်လည်း ယာဉ်တိုက်မှု ပိုများ",
-      "text": "ပိုကြီးသော FlexFuser-K1 သည် ဖန်တီးသူများ၏ simulator စမ်းသပ်မှုတွင် NVIDIA ၏ Alpamayo 2 Edge ကို 92.1 နှင့် 89.1 ဖြင့် အနိုင်ရခဲ့သည်။ ဒုတိယ မြင်ကွင်းအစုတွင်မူ ၎င်းသည် ပိုမိုမကြာခဏ တိုက်မိခဲ့သည်။",
+      "head": "Google DeepMind က အန္တရာယ်ရှိနိုင်သော agent လုပ်ဆောင်ချက်များကို စစ်ဆေး",
+      "text": "ဤစနစ်သည် အန္တရာယ်ရှိနိုင်သော လုပ်ဆောင်ချက်များကို AI agent များ မလုပ်ဆောင်မီ စစ်ဆေးသည်။ ၎င်းသည် Google တွင် တစ်ပတ်အတွင်း 30 million ကျော်ကို ကိုင်တွယ်ခဲ့သည်။"
+     },
+     {
+      "head": "သေးငယ်သော open ယာဉ်မောင်း model က NVIDIA ၏ model ကို တစ်စိတ်တစ်ပိုင်း အနိုင်ရ",
+      "text": "ဖန်တီးသူများ၏ simulator စမ်းသပ်မှုတွင် FlexFuser-K1 သည် 92.1 ရမှတ်ရပြီး Alpamayo 2 Edge က 89.1 ရခဲ့သည်။ သို့သော် ဒုတိယ မြင်ကွင်းအစုတွင် ၎င်းသည် ပိုမိုမကြာခဏ တိုက်မိခဲ့သည်။",
       "viz": {
-       "title": "ဒုတိယ မြင်ကွင်းအစုရှိ ယာဉ်တိုက်မှုနှုန်း",
+       "title": "ဒုတိယ မြင်ကွင်းအစုရှိ တိုက်မိမှုနှုန်း",
        "unit": "%",
        "rows": [
         {
          "label": "FlexFuser-K1 (ပိုကြီး)",
-         "note": "ပိုမိုမကြာခဏ တိုက်မိသည်"
+         "note": "ပိုမိုမကြာခဏ တိုက်မိခဲ့သည်"
         },
         {
          "label": "Alpamayo 2 Edge",
-         "note": "တိုက်မိမှု ပိုနည်းသည်"
+         "note": "NVIDIA ၏ model"
         }
        ]
       }
      },
      {
-      "head": "Network သေးငယ်တစ်ခုက humanoid robot 27 မျိုးကို လမ်းလျှောက်စေ",
-      "text": "၎င်းသည် ဖန်တီးသူ၏ simulation တွင် လမ်းလျှောက်မှု 810 ကြိမ်အနက် 809 ကြိမ် အောင်မြင်ခဲ့ပြီး robot ဆယ့်ငါးမျိုးမှာ ၎င်းအတွက် အသစ်ဖြစ်သည်။ ၎င်းသည် ညီညာသော ကြမ်းပြင်များကိုသာ သင်ယူခဲ့ပြီး robot အစစ်ဖြင့် စမ်းသပ်မှုကို ဖော်ပြထားခြင်း မရှိပါ။"
+      "head": "သေးငယ်သော network တစ်ခုက humanoid robot 27 မျိုးကို လမ်းလျှောက်စေ",
+      "text": "robot 15 မျိုးသည် ၎င်း၏ training တွင် လုံးဝ မပါဝင်ခဲ့ပါ။ ၎င်းသည် simulation ရှိ ညီညာသော ကြမ်းပြင်များပေါ်တွင် အလုပ်လုပ်ပြီး robot အစစ်ဖြင့် စမ်းသပ်မှုကို ဖော်ပြထားခြင်း မရှိပါ။"
      },
      {
-      "head": "Google စနစ်က အန္တရာယ်ရှိနိုင်သော AI agent လုပ်ဆောင်ချက်များကို စစ်ဆေး",
-      "text": "၎င်းသည် Google တွင် တစ်ပတ်အတွင်း လုပ်ဆောင်ချက် 30 million ကျော်ကို စစ်ဆေးခဲ့သည်။ ၎င်းတို့၏ သုံးပုံနှစ်ပုံခန့်ကို ပုံသေစည်းမျဉ်းများဖြင့်သာ ကိုင်တွယ်ခဲ့သည်။"
-     },
-     {
-      "head": "Add-on က MiniMax H3 ၏ prompt ဖတ်သည့်အစိတ်အပိုင်းကို ချုံ့ပေး",
-      "text": "3.2 GB အစိတ်အပိုင်းတစ်ခုက 27 GB အစိတ်အပိုင်းကို အစားထိုးပြီး video သည် prompt များကို ယခင်နီးပါးတူညီစွာ လိုက်နာသည်။ ရုပ်ပုံအတွင်းရှိ စာသားများတွင် အက္ခရာများ မှားနိုင်သည်။",
+      "head": "Robot က နောက်လုပ်မည့်အဆင့်ကို အသံထွက်ပြော",
+      "text": "DuoRUA သည် လှုပ်ရှားနေစဉ် လူများက ပြင်ပေးနိုင်စေသည်။ ၎င်းကို simulation တွင်သာ စမ်းသပ်ရသေးသည်။",
       "viz": {
-       "title": "5 စက္ကန့်စာ clip တစ်ခု ပြုလုပ်ရန် ကြာချိန်",
-       "unit": "စက္ကန့်",
+       "title": "ပထမရွေးချယ်မှု မှားပြီးနောက် အချိန်မီ ပြီးမြောက်မှု",
+       "unit": "%",
        "rows": [
         {
-         "label": "ယခင်",
-         "note": "RTX 5090 ကို 12 GB သို့ ကန့်သတ်ထား"
+         "label": "DuoRUA",
+         "note": "လှုပ်ရှားနေစဉ် ပြောပြီး နားထောင်သည်"
         },
         {
-         "label": "Add-on ဖြင့်",
-         "note": "RTX 5090 ကို 12 GB သို့ ကန့်သတ်ထား"
+         "label": "အသံမထွက်သော robot",
+         "note": "၎င်း၏ အဆင့်များကို မကြေညာပါ"
         }
        ]
       }
@@ -3100,12 +3100,38 @@
    "src": "Chroma Golem's model card on Hugging Face",
    "area": "vlm",
    "what": "A small game where a neural network draws every frame as you press keys, and it runs right in your browser. You guide one knight along one route, and you can rewind to try another move. The makers say it can drift or lose details, and it can't create new worlds.",
+   "points": [
+    "Chroma Golem made The Last Crown, a small game where a neural network draws every frame.",
+    "It is a 173 MB download and runs right in your browser.",
+    "Players guide one knight along one route and can rewind to try another move.",
+    "The makers say it can drift or lose details, and it can't create new worlds."
+   ],
+   "types": [
+    "world"
+   ],
    "size": "173 MB download",
    "hot": true,
    "pc": "yes",
    "pcnote": "It loads about 166 MB and runs in desktop Chrome on your own graphics card.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/705dec2d05fb94.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "The Last Crown",
+    "points": [
+     "Chroma Golem သည် neural network က frame တိုင်းကို ရေးဆွဲပေးသော ဂိမ်းငယ်တစ်ခုဖြစ်သည့် The Last Crown ကို ဖန်တီးခဲ့သည်။",
+     "၎င်းသည် ဒေါင်းလုဒ်ပမာဏ 173 MB ရှိပြီး browser ထဲတွင် တိုက်ရိုက် ကစားနိုင်ပါသည်။",
+     "ကစားသူများသည် သူရဲကောင်း (knight) တစ်ဦးကို လမ်းကြောင်းတစ်ခုတစ်လျှောက် ဦးဆောင်ရပြီး အခြားလှုပ်ရှားမှုတစ်ခုကို စမ်းကြည့်ရန် နောက်ပြန်ရစ်နိုင်သည်။",
+     "ဂိမ်းသည် လမ်းလွဲသွားခြင်း သို့မဟုတ် အသေးစိတ်အချက်များ ပျောက်ဆုံးခြင်း ဖြစ်နိုင်ပြီး ကမ္ဘာသစ်များကို မဖန်တီးနိုင်ကြောင်း ဖန်တီးသူများက ဆိုသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-the-last-crown-32de1579/"
   },
   {
@@ -3118,11 +3144,37 @@
    "src": "The maker's model card on Hugging Face",
    "area": "media",
    "what": "Eight offline voices, one each for eight languages including Japanese and English, made for very small computers. On a Mazda car's built-in computer, the Russian voice spoke about three times faster than real time. It is meant for short directions and messages, and the page gives no voice quality scores.",
+   "points": [
+    "CMU150 TTS from pstarkov offers eight offline voices, one each for eight languages including Japanese and English.",
+    "Each voice is about 1 MB, plus a shared 2.2 MB part.",
+    "On a Mazda car's built-in computer, the Russian voice spoke about three times faster than real time.",
+    "It is meant for short directions and messages on very small computers, with no voice quality scores given."
+   ],
+   "types": [
+    "speech"
+   ],
    "size": "About 1 MB per voice, plus a shared 2.2 MB part",
    "pc": "yes",
    "pcnote": "It needs only a few megabytes and no graphics card.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/221e1944999caa.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "CMU150 TTS",
+    "points": [
+     "pstarkov ၏ CMU150 TTS သည် ဂျပန်နှင့် အင်္ဂလိပ် အပါအဝင် ဘာသာစကား ရှစ်မျိုးအတွက် တစ်မျိုးလျှင် အသံတစ်သံစီဖြင့် offline အသံ ရှစ်သံကို ပေးထားသည်။",
+     "အသံတစ်သံလျှင် 1 MB ခန့်ရှိပြီး ဘုံသုံးအစိတ်အပိုင်း 2.2 MB ထပ်မံပါဝင်သည်။",
+     "Mazda ကားတစ်စီး၏ တပ်ဆင်ပြီးသား ကွန်ပျူတာပေါ်တွင် ရုရှားအသံသည် real time ထက် သုံးဆခန့် ပိုမြန်စွာ ပြောနိုင်ခဲ့သည်။",
+     "၎င်းသည် အလွန်သေးငယ်သော ကွန်ပျူတာများပေါ်တွင် တိုတောင်းသည့် လမ်းညွှန်ချက်များနှင့် မက်ဆေ့ဂျ်များအတွက် ရည်ရွယ်ထားပြီး အသံအရည်အသွေး ရမှတ်များကို ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-cmu150-tts-58fdae22/"
   },
   {
@@ -3135,40 +3187,36 @@
    "src": "The maker's model card on Hugging Face",
    "area": "media",
    "what": "Hong Kong Cantonese voices that can switch to English in the middle of a sentence. There are two female and two male voices, and they run inside a web browser.",
+   "points": [
+    "siusiu-tts 0.2.0 from chocochu offers Hong Kong Cantonese voices that can switch to English mid-sentence.",
+    "There are two female and two male voices, each 1.3 to 2.5 MB.",
+    "The voices run inside a web browser."
+   ],
+   "types": [
+    "speech"
+   ],
    "size": "1.3 to 2.5 MB per voice",
    "pc": "yes",
    "pcnote": "All four voices and the engine take about 9 MB.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/fe394c5628904c.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "siusiu-tts 0.2.0",
+    "points": [
+     "chocochu ၏ siusiu-tts 0.2.0 သည် ဝါကျအလယ်တွင် အင်္ဂလိပ်ဘာသာသို့ ပြောင်းပြောနိုင်သော ဟောင်ကောင် ကွမ်တုံ (Cantonese) အသံများကို ပေးထားသည်။",
+     "အမျိုးသမီးအသံ နှစ်သံနှင့် အမျိုးသားအသံ နှစ်သံ ရှိပြီး တစ်သံလျှင် 1.3 မှ 2.5 MB အထိ ရှိသည်။",
+     "ယင်းအသံများသည် web browser အတွင်း၌ အလုပ်လုပ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-siusiu-tts-0-2-0-4fcc7880/"
-  },
-  {
-   "id": "curated:duorua",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "DuoRUA",
-   "url": "https://arxiv.org/pdf/2612.46803",
-   "org": "Tsinghua University, Shanghai Jiao Tong University and co-authors",
-   "src": "The paper on arXiv",
-   "area": "vlm",
-   "what": "A robot system that says its next step out loud and keeps listening while it moves, so a person can correct it in time. When its first choice was wrong, it still finished on time in about 68% of simulated tries, against 44% for a silent robot. It has not been tested on a real robot.",
-   "seen": "2027-01-03",
-   "by": "curated",
-   "share": "s/2027-01/03/curated-duorua-f0f02d61/"
-  },
-  {
-   "id": "curated:us-aviation-agency-can-buy-into-an-ai-startup",
-   "kind": "post",
-   "date": "2026-12-31",
-   "title": "US aviation agency can buy into an AI startup",
-   "url": "https://srnnews.com/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports/",
-   "org": "FAA and Air Space Intelligence",
-   "src": "Reuters, carried by SRN News",
-   "area": "other",
-   "what": "The US aviation agency finalized a deal that lets the government invest in Air Space Intelligence, whose AI tool helps manage air traffic. The Wall Street Journal reported that the stake could reach 10%.",
-   "seen": "2027-01-03",
-   "by": "curated",
-   "share": "s/2027-01/03/curated-us-aviation-agency-can-buy-into-an-ai-startup-ebf1e5dd/"
   },
   {
    "id": "curated:oe-jepa",
@@ -4451,6 +4499,82 @@
     "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/03/feed-fcdd4948d62c-19ea6020/"
+  },
+  {
+   "id": "feed:ad55d0856461",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+   "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch report on Xbox CEO Asha Sharma, who says 2027 will be a year when gaming advances superintelligence.",
+   "body": "Xbox CEO Asha Sharma says 2027 will be a year when \"gaming advances superintelligence,\" TechCrunch reports. The outlet describes her as still bullish on AI.\n\nThe short item does not explain how gaming would do this, and it names no product or model.",
+   "why": "It shows that the head of Xbox sees a link between gaming and AI progress, though the item gives no technical plan.",
+   "points": [
+    "Xbox CEO Asha Sharma made a prediction about gaming and superintelligence for 2027.",
+    "TechCrunch says she is still bullish on AI.",
+    "The item gives no details on products, models or methods."
+   ],
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/library/de075895a63045.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2027 သည် ‘gaming က superintelligence ကို ရှေ့သို့တွန်းပို့မည့်’ နှစ်ဖြစ်လာမည်ဟု Xbox CEO ဆို",
+    "points": [
+     "Xbox CEO Asha Sharma သည် 2027 ခုနှစ်အတွက် gaming နှင့် superintelligence ဆိုင်ရာ ခန့်မှန်းချက်တစ်ခု ပြုလုပ်ခဲ့သည်။",
+     "၎င်းသည် AI အပေါ် အကောင်းမြင်ယုံကြည်နေဆဲဖြစ်ကြောင်း TechCrunch က ဆိုသည်။",
+     "ယင်းသတင်းတွင် ထုတ်ကုန်များ၊ model များ သို့မဟုတ် နည်းလမ်းများနှင့် ပတ်သက်သည့် အသေးစိတ်အချက်အလက် ဖော်ပြထားခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/feed-ad55d0856461-995258a2/"
+  },
+  {
+   "id": "feed:f961c261c802",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
+   "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+   "org": "The Decoder",
+   "src": "The Decoder",
+   "area": "other",
+   "what": "A report on mathematician Geordie Williamson's view of how fast AI is improving at math, and the strain AI-written papers put on journals.",
+   "body": "Mathematician Geordie Williamson estimates that AI's math capabilities grew between 1,000-fold and 1 million-fold in a year, The Decoder reports.\n\nHe spent more than 3,000 hours on a problem involving high-dimensional spheres. OpenAI says its AI proposed a solution in just a few hours, a pace Williamson calls \"humbling.\" He also says a simple chatbot prompt can sometimes be enough to solve a complex problem.\n\nThere is a cost: academic journal editors now have to sift through a flood of AI-generated papers.",
+   "why": "It suggests AI can help with hard math problems, while checking the growing volume of AI-written work is becoming a burden.",
+   "points": [
+    "Williamson estimates AI's math capabilities grew 1,000- to 1 million-fold in a year.",
+    "He spent over 3,000 hours on a problem about high-dimensional spheres.",
+    "OpenAI says its AI proposed a solution in just a few hours.",
+    "Journal editors now face a flood of AI-generated papers."
+   ],
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/library/ab56baa78669c5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "AI ၏ သင်္ချာစွမ်းရည်သည် တစ်နှစ်အတွင်း အဆ 1,000 မှ 1 million အထိ တိုးတက်လာသည်ဟု Geordie Williamson ခန့်မှန်း",
+    "points": [
+     "AI ၏ သင်္ချာစွမ်းရည်သည် တစ်နှစ်အတွင်း အဆ 1,000 မှ 1 million အထိ တိုးတက်လာသည်ဟု Williamson က ခန့်မှန်းသည်။",
+     "၎င်းသည် အတိုင်းအတာမြင့် (high-dimensional) စက်လုံးများဆိုင်ရာ ပုစ္ဆာတစ်ပုဒ်အတွက် နာရီ 3,000 ကျော် အချိန်ပေးခဲ့ရသည်။",
+     "၎င်း၏ AI သည် နာရီအနည်းငယ်အတွင်း အဖြေတစ်ခုကို အဆိုပြုခဲ့ကြောင်း OpenAI က ဆိုသည်။",
+     "ဂျာနယ်အယ်ဒီတာများသည် ယခုအခါ AI ဖြင့် ရေးသားထားသော စာတမ်းအမြောက်အမြားကို ရင်ဆိုင်နေရသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/feed-f961c261c802-20341970/"
   },
   {
    "id": "curated:openai-s-grand-riemann-proof-passes-outside-computer-checks",
@@ -8558,6 +8682,41 @@
    "share": "s/2027-01/02/paper-2612-49973-fbf01ef8/"
   },
   {
+   "id": "curated:us-aviation-agency-can-buy-into-an-ai-startup",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "US aviation agency can buy into an AI startup",
+   "url": "https://srnnews.com/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports/",
+   "org": "FAA and Air Space Intelligence",
+   "src": "Reuters, carried by SRN News",
+   "area": "other",
+   "what": "The US aviation agency finalized a deal that lets the government invest in Air Space Intelligence, whose AI tool helps manage air traffic. The Wall Street Journal reported that the stake could reach 10%.",
+   "points": [
+    "The FAA finalized a deal that lets the US government invest in Air Space Intelligence.",
+    "The startup's AI tool helps manage air traffic.",
+    "The Wall Street Journal reported that the stake could reach 10%."
+   ],
+   "seen": "2027-01-03",
+   "by": "curated",
+   "art": "art/library/96ff1f848b96da.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "အမေရိကန် လေကြောင်းအေဂျင်စီသည် AI startup တစ်ခုတွင် ရှယ်ယာဝယ်ယူနိုင်ပြီ",
+    "points": [
+     "FAA သည် အမေရိကန်အစိုးရအား Air Space Intelligence တွင် ရင်းနှီးမြှုပ်နှံခွင့်ပြုသည့် သဘောတူညီချက်ကို အတည်ပြုခဲ့သည်။",
+     "ယင်း startup ၏ AI tool သည် လေကြောင်းသွားလာမှုကို စီမံခန့်ခွဲရာတွင် ကူညီပေးသည်။",
+     "ရှယ်ယာပိုင်ဆိုင်မှုသည် 10% အထိ ရောက်ရှိနိုင်ကြောင်း The Wall Street Journal က ဖော်ပြခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/curated-us-aviation-agency-can-buy-into-an-ai-startup-ebf1e5dd/"
+  },
+  {
    "id": "curated:llama-cpp-1-3-0",
    "kind": "post",
    "date": "2026-12-31",
@@ -12223,6 +12382,46 @@
     "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/03/paper-2612-48314-ac585924/"
+  },
+  {
+   "id": "curated:duorua",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "DuoRUA",
+   "url": "https://arxiv.org/pdf/2612.46803",
+   "org": "Tsinghua University, Shanghai Jiao Tong University and co-authors",
+   "src": "The paper on arXiv",
+   "area": "vlm",
+   "what": "A robot system that says its next step out loud and keeps listening while it moves, so a person can correct it in time. When its first choice was wrong, it still finished on time in about 68% of simulated tries, against 44% for a silent robot. It has not been tested on a real robot.",
+   "points": [
+    "DuoRUA is a robot system from Tsinghua University, Shanghai Jiao Tong University and co-authors.",
+    "It says its next step out loud and listens while moving, so people can correct it in time.",
+    "After a wrong first choice, it finished on time in about 68% of simulated tries, versus 44% for a silent robot.",
+    "It has not been tested on a real robot."
+   ],
+   "types": [
+    "vla"
+   ],
+   "seen": "2027-01-03",
+   "by": "curated",
+   "art": "art/library/ae0370b1111156.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "DuoRUA",
+    "points": [
+     "DuoRUA သည် Tsinghua University၊ Shanghai Jiao Tong University နှင့် ပူးတွဲရေးသားသူများ၏ စက်ရုပ်စနစ်တစ်ခု ဖြစ်သည်။",
+     "၎င်းသည် နောက်လုပ်မည့်အဆင့်ကို အသံထွက်ပြောပြီး လှုပ်ရှားနေစဉ် နားထောင်သောကြောင့် လူများက အချိန်မီ ပြင်ပေးနိုင်သည်။",
+     "ပထမရွေးချယ်မှု မှားပြီးနောက် simulation စမ်းသပ်မှုများ၏ 68% ခန့်တွင် အချိန်မီ ပြီးမြောက်ခဲ့ပြီး အသံမထွက်သော စက်ရုပ်မှာမူ 44% သာ ရှိခဲ့သည်။",
+     "၎င်းကို စက်ရုပ်အစစ်ပေါ်တွင် စမ်းသပ်ရသေးခြင်း မရှိပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/curated-duorua-f0f02d61/"
   },
   {
    "id": "curated:trellis-3",
@@ -20842,306 +21041,6 @@
     "image_checked": "2026-12-29"
    },
    "share": "s/paper-2612-45387-32f49441/"
-  },
-  {
-   "id": "paper:2612.44332",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "C2A-Kernel-Bench",
-   "url": "https://huggingface.co/papers/2612.44332",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A benchmark of 115 real-world tasks that tests how well coding agents move GPU kernels from NVIDIA CUDA to Huawei Ascend chips.",
-   "body": "C2A-Kernel-Bench tests coding agents on moving kernels from NVIDIA GPUs to Huawei's Ascend 910B3 NPUs. It has 115 real-world tasks that start from upstream CUDA or Triton source code.\n\nThe authors say this work needs deep algorithm changes, not just syntax translation. Ascend chips have separate matrix and vector pipelines, explicit on-chip memory management and synchronization across pipelines.\n\nThe paper frames the job as a loop of profiling, optimizing and validating on target hardware. Migration time, correctness and speed can all be measured. It is for people who study coding agents or port kernels.",
-   "why": "It tests whether coding agents can improve low-level code using real hardware feedback, not only produce code that runs.",
-   "points": [
-    "The benchmark has 115 real-world kernel migration tasks.",
-    "Agents start from CUDA or Triton code and target Huawei's Ascend 910B3 NPUs.",
-    "The setting allows migration time, correctness and speed to be measured.",
-    "It is for coding agent researchers and engineers who port kernels."
-   ],
-   "score": 11,
-   "seen": "2026-12-30",
-   "by": "claude",
-   "art": "art/library/ec6f61cd40a278.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "C2A-Kernel-Bench",
-    "points": [
-     "ဤ benchmark တွင် လက်တွေ့ kernel ပြောင်းရွှေ့ခြင်း (migration) လုပ်ငန်း 115 ခု ပါဝင်ပါသည်။",
-     "Agent များသည် CUDA သို့မဟုတ် Triton ကုဒ်မှ စတင်ပြီး Huawei ၏ Ascend 910B3 NPUs များကို ပစ်မှတ်ထား၍ ဆောင်ရွက်ရပါသည်။",
-     "ဤစမ်းသပ်မှုပုံစံဖြင့် ပြောင်းရွှေ့ချိန်၊ မှန်ကန်မှုနှင့် အမြန်နှုန်းတို့ကို တိုင်းတာနိုင်ပါသည်။",
-     "၎င်းသည် coding agent သုတေသီများနှင့် kernel များကို ပြောင်းရွှေ့ရသော အင်ဂျင်နီယာများအတွက် ရည်ရွယ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-30",
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/paper-2612-44332-1b134ad0/"
-  },
-  {
-   "id": "paper:2612.44940",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "GIFGen-Bench and GIFGen",
-   "url": "https://huggingface.co/papers/2612.44940",
-   "org": "alibaba",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A benchmark for GIF generation from text, images or GIFs, along with an agentic workflow that improves results without changing the image model.",
-   "body": "GIFGen-Bench tests how well systems generate GIFs from text, images or existing GIFs. It scores results across 19 dimensions.\n\nThe paper also presents GIFGen, an agentic workflow that plans, cuts and repairs frames. The authors report that it improves scores while leaving the underlying image model unchanged.\n\nThe work is relevant to people who build or evaluate short animation tools on top of image models.",
-   "why": "It suggests that builders can get better animation from an existing image model by adding a workflow around it.",
-   "points": [
-    "GIFGen-Bench scores GIF generation across 19 dimensions.",
-    "Inputs can be text, images or GIFs.",
-    "The GIFGen workflow raises scores by planning, cutting and repairing frames.",
-    "It is relevant to people building animation tools on image models."
-   ],
-   "score": 11,
-   "seen": "2026-12-30",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.44940v1/agent_workflow_simple.png",
-    "credit": "Figure from the paper by alibaba, arXiv 2612.44940",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.44940"
-   },
-   "my": {
-    "title": "GIFGen-Bench နှင့် GIFGen",
-    "points": [
-     "GIFGen-Bench သည် GIF ဖန်တီးမှုကို ရှုထောင့် 19 ခုဖြင့် အမှတ်ပေး အကဲဖြတ်ပါသည်။",
-     "Input အဖြစ် စာသား၊ ရုပ်ပုံ သို့မဟုတ် GIF များကို အသုံးပြုနိုင်ပါသည်။",
-     "GIFGen workflow သည် frame များကို စီစဉ်ခြင်း၊ ဖြတ်တောက်ခြင်းနှင့် ပြုပြင်ခြင်းတို့ဖြင့် ရမှတ်များကို မြှင့်တင်ပေးပါသည်။",
-     "ရုပ်ပုံမော်ဒယ်များကို အခြေခံ၍ animation ကိရိယာများ တည်ဆောက်နေသူများနှင့် သက်ဆိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-30"
-   },
-   "share": "s/paper-2612-44940-37809f2b/"
-  },
-  {
-   "id": "paper:2612.44265",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "Gamma-Zero (γ0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-   "url": "https://huggingface.co/papers/2612.44265",
-   "org": "Gamma Robotics",
-   "src": "Hugging Face Papers",
-   "area": "vlm",
-   "what": "A world-action model that helps humanoid robots walk and handle objects at the same time. It predicts first-person video and interaction paths, then turns them into motor commands.",
-   "body": "Gamma Robotics presents Gamma-Zero, a model that coordinates whole-body movement and object handling in humanoid robots.\n\nIt works from coarse to fine. It first predicts first-person video and interaction trajectories, then generates whole-body motion, and finally translates that motion into low-level motor commands.\n\nThe summary gives no test scores or model size. The work is relevant to teams building control systems for humanoid robots.",
-   "why": "It shows one way to link video prediction to whole-body robot control in stages.",
-   "points": [
-    "Gamma Robotics presented a world-action model for humanoid robots.",
-    "It predicts first-person video and interaction trajectories before generating whole-body motion.",
-    "A final step turns the motion into low-level motor commands.",
-    "It is relevant to teams working on humanoid walking and object handling."
-   ],
-   "types": [
-    "vla",
-    "world"
-   ],
-   "score": 11,
-   "seen": "2026-12-30",
-   "by": "claude",
-   "art": "art/library/2a933072c54da9.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Gamma-Zero (γ0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-    "points": [
-     "Gamma Robotics သည် လူသားပုံစံ စက်ရုပ်များအတွက် world-action model တစ်ခုကို တင်ပြခဲ့ပါသည်။",
-     "ယင်းသည် ခန္ဓာကိုယ်တစ်ခုလုံး၏ လှုပ်ရှားမှုကို မဖန်တီးမီ ကိုယ်တိုင်မြင်ကွင်း (first-person) ဗီဒီယိုနှင့် ထိတွေ့ဆောင်ရွက်မှု လမ်းကြောင်းများကို ခန့်မှန်းပါသည်။",
-     "နောက်ဆုံးအဆင့်တွင် ထိုလှုပ်ရှားမှုကို အောက်ခြေအဆင့် မော်တာ command များအဖြစ် ပြောင်းလဲပေးပါသည်။",
-     "ယင်းသည် လူသားပုံစံ စက်ရုပ်များ လမ်းလျှောက်ခြင်းနှင့် အရာဝတ္ထုများ ကိုင်တွယ်ခြင်းဆိုင်ရာ လုပ်ငန်းများ ဆောင်ရွက်နေသည့် အဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "my_tries": 1,
-    "image_checked": "2026-12-30",
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/2026-12/30/paper-2612-44265-c04128fb/"
-  },
-  {
-   "id": "paper:2612.44391",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "Codar-DNA-Bench",
-   "url": "https://huggingface.co/papers/2612.44391",
-   "org": "SpeedAI",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A benchmark that tests DNA language models on related and repeated regions of the human genome.",
-   "body": "Codar-DNA-Bench is a controlled set of human DNA tasks for testing DNA language models. It focuses on homologous and repetitive regions of the genome.\n\nThe authors find that the models can recognize related sequences. However, they often fail to locate exact copies and to call variants, and perform well below methods built for those tasks. The results are useful to people who build or apply DNA language models.",
-   "why": "It shows that builders should not assume DNA language models can replace task-specific tools for variant calling or copy localization.",
-   "points": [
-    "The benchmark tests DNA language models on homologous and repetitive human genome regions.",
-    "Models can recognize related sequences but often fail at precise copy localization.",
-    "Their variant calling falls well below task-specific methods.",
-    "It is relevant to researchers who build or use genomic models."
-   ],
-   "score": 10,
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/library/eb92dca13bf7bd.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "Codar-DNA-Bench",
-    "points": [
-     "ဤ benchmark သည် လူ့ genome ၏ homologous (မျိုးရိုးတူ) နှင့် ထပ်ခါတလဲလဲဖြစ်သော နေရာများတွင် DNA language model များကို စမ်းသပ်ပါသည်။",
-     "Model များသည် ဆက်စပ် sequence များကို မှတ်မိနိုင်သော်လည်း မိတ္တူ၏ တည်နေရာကို တိကျစွာ ရှာဖွေရာတွင် မကြာခဏ မအောင်မြင်ပါ။",
-     "၎င်းတို့၏ variant calling (မျိုးဗီဇကွဲပြားမှု ရှာဖွေခြင်း) စွမ်းရည်သည် သီးသန့်လုပ်ငန်းအတွက် ရေးဆွဲထားသော နည်းလမ်းများထက် များစွာ နိမ့်ကျပါသည်။",
-     "Genomic model များကို တည်ဆောက်သော သို့မဟုတ် အသုံးပြုသော သုတေသီများနှင့် သက်ဆိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/paper-2612-44391-a22196df/"
-  },
-  {
-   "id": "paper:2612.44397",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "ReDAPT",
-   "url": "https://huggingface.co/papers/2612.44397",
-   "org": "MIT HAN Lab",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A method that turns fully post-trained, non-recurrent Transformers into looped models using supervised fine-tuning and on-policy distillation.",
-   "body": "ReDAPT converts Transformers that have already been through post-training into looped models. The starting models are not recurrent.\n\nThe conversion uses supervised fine-tuning and on-policy distillation. The authors report better math, code and tool-use performance across several model families.\n\nThe work is relevant to researchers and engineers who want to improve existing reasoning models.",
-   "why": "It points to a way of adding looped computation to finished models rather than training looped ones from scratch.",
-   "points": [
-    "ReDAPT turns finished, non-recurrent Transformers into looped models.",
-    "It uses supervised fine-tuning and on-policy distillation.",
-    "Math, code and tool-use performance improved across several model families.",
-    "It is relevant to teams working on existing reasoning models."
-   ],
-   "types": [
-    "llm"
-   ],
-   "score": 10,
-   "seen": "2026-12-30",
-   "by": "claude",
-   "art": "art/library/1a3b44ef94bf01.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "ReDAPT",
-    "points": [
-     "ReDAPT သည် training ပြီးစီးထားသော non-recurrent Transformer များကို looped model များအဖြစ် ပြောင်းလဲပေးပါသည်။",
-     "၎င်းသည် supervised fine-tuning နှင့် on-policy distillation ကို အသုံးပြုပါသည်။",
-     "Model မိသားစု အများအပြားတွင် သင်္ချာ၊ code နှင့် tool အသုံးပြုမှု စွမ်းဆောင်ရည်များ တိုးတက်လာခဲ့ပါသည်။",
-     "၎င်းသည် ရှိပြီးသား reasoning model များဖြင့် အလုပ်လုပ်နေသော အဖွဲ့များနှင့် သက်ဆိုင်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-30",
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/paper-2612-44397-a02193b9/"
-  },
-  {
-   "id": "paper:2612.44936",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
-   "url": "https://huggingface.co/papers/2612.44936",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A paper on a tree-search framework for coding agents built on language models. It spends extra compute on repeated search rounds to repair code more accurately.",
-   "body": "SWE-Xplorer is a framework that adds tree search to coding agents based on language models. It uses additional compute to run repeated search iterations, which improves how often the agent repairs code correctly.\n\nThe authors report that it beats earlier tree-search agents and agents that follow a single trajectory, and does so at lower cost. The summary does not give exact scores or prices.\n\nThe work is relevant to people who build or study coding agents for code repair.",
-   "why": "It suggests that repeated search can be a useful way to turn extra compute into better code repair without costing more than earlier agents.",
-   "points": [
-    "SWE-Xplorer applies tree search to coding agents built on language models.",
-    "Extra compute goes into repeated search iterations, which improves repair accuracy.",
-    "The authors report better results than prior tree-search and single-trajectory agents, at lower cost.",
-    "It is for people who build or study coding agents."
-   ],
-   "score": 10,
-   "seen": "2026-12-31",
-   "by": "claude",
-   "image": {
-    "url": "https://arxiv.org/html/2612.44936v1/overview.png",
-    "credit": "Figure from the paper by the authors, arXiv 2612.44936",
-    "license": "CC BY 4.0",
-    "source": "https://arxiv.org/abs/2612.44936"
-   },
-   "my": {
-    "title": "SWE-Xplorer: Iterative Tree Search ဖြင့် Coding Agent များကို အဆင့်မြှင့်တင်ခြင်း",
-    "points": [
-     "SWE-Xplorer သည် language model များကို အခြေခံ၍ တည်ဆောက်ထားသော coding agent များတွင် tree search ကို အသုံးပြုသည်။",
-     "ထပ်တိုး compute (တွက်ချက်မှုစွမ်းအား) ကို search အကြိမ်ကြိမ် ထပ်ခါပြုလုပ်ရာတွင် အသုံးပြုသဖြင့် ပြင်ဆင်မှု တိကျနှုန်း တိုးတက်လာသည်။",
-     "ယခင် tree-search agent များနှင့် single-trajectory agent များထက် ကုန်ကျစရိတ် သက်သာစွာဖြင့် ပိုမိုကောင်းမွန်သော ရလဒ်များ ရရှိကြောင်း စာတမ်းရေးသားသူများက ဖော်ပြထားသည်။",
-     "ယင်းသည် coding agent များကို တည်ဆောက်သူများ သို့မဟုတ် လေ့လာသူများအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-31"
-   },
-   "share": "s/2026-12/31/paper-2612-44936-bb83ad8e/"
-  },
-  {
-   "id": "paper:2612.44628",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-   "url": "https://huggingface.co/papers/2612.44628",
-   "org": "Xi'an Jiaotong University",
-   "src": "Hugging Face Papers",
-   "area": "research",
-   "what": "A post-training recipe for robot-use agents that aims to make online training faster and raise success rates on manipulation tasks.",
-   "body": "GoodRUA is a recipe for post-training robot-use agents, from Xi'an Jiaotong University.\n\nIt has three parts. It gives more of the rollout budget to informative groups, uses corrective on-policy distillation to help exploration, and applies visual augmentation that stays consistent within each group.\n\nThe authors report faster online training and higher manipulation success rates. The summary does not give exact figures. The work is aimed at people who train robot agents.",
-   "why": "Rollouts take up training budget, so spending them on informative cases could help teams improve robot agents with less training time.",
-   "points": [
-    "GoodRUA is a post-training recipe for robot-use agents from Xi'an Jiaotong University.",
-    "It directs rollout budgets to the groups that are most informative.",
-    "It adds corrective on-policy distillation and group-consistent visual augmentation.",
-    "The authors report faster online training and higher manipulation success rates."
-   ],
-   "types": [
-    "vla"
-   ],
-   "score": 10,
-   "seen": "2027-01-01",
-   "by": "claude",
-   "art": "art/library/f9b7bf2f2c5098.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-    "points": [
-     "GoodRUA သည် Xi'an Jiaotong University မှ robot-use agent များအတွက် post-training နည်းလမ်းတစ်ခု ဖြစ်သည်။",
-     "ယင်းသည် rollout budget များကို အချက်အလက် အများဆုံးပေးနိုင်သော အုပ်စုများထံ ဦးတည်ခွဲဝေပေးသည်။",
-     "ယင်းသည် corrective on-policy distillation နှင့် group-consistent visual augmentation တို့ကို ပေါင်းထည့်ထားသည်။",
-     "online training ပိုမိုမြန်ဆန်လာပြီး ကိုင်တွယ်လုပ်ဆောင်မှု (manipulation) အောင်မြင်နှုန်း ပိုမိုမြင့်မားလာသည်ဟု စာတမ်းရေးသူများက ဖော်ပြထားသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2027-01-01",
-    "art_ok": "2027-01-01"
-   },
-   "share": "s/2027-01/01/paper-2612-44628-87eb204c/"
   }
  ]
 }
