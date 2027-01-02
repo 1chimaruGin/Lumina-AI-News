@@ -2953,6 +2953,344 @@
  ],
  "items": [
   {
+   "id": "curated:realtime-venus-omni-1-5-open-weights",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Realtime-Venus-Omni-1.5 open weights",
+   "url": "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5",
+   "org": "Ant Group and Tsinghua University",
+   "src": "Hugging Face model card",
+   "area": "omni",
+   "what": "An open model that watches, listens and talks at the same time, and can use tools while it keeps talking. It now decides twice a second whether to speak or stop. In the makers' own test, its average wait before replying fell from 1.87 to 0.82 seconds, measured on a data center GPU.",
+   "size": "9.7B, built on MiniCPM-o 4.5",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "The full files are about 19.5 GB, a bit over your 16 GB. The maker's setup uses Linux and one NVIDIA GPU.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-realtime-venus-omni-1-5-open-weights-096a84e9/"
+  },
+  {
+   "id": "curated:ropedia-w0-fine-tuned-for-four-robot-tests",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Ropedia W0 fine-tuned for four robot tests",
+   "url": "https://huggingface.co/ropedia-ai/Ropedia-W0-Finetuned",
+   "urls": [
+    {
+     "name": "Fine-tuned model card",
+     "url": "https://huggingface.co/ropedia-ai/Ropedia-W0-Finetuned"
+    },
+    {
+     "name": "Ropedia W0 model card",
+     "url": "https://huggingface.co/ropedia-ai/Ropedia-W0"
+    },
+    {
+     "name": "Project page",
+     "url": "https://ropedia.github.io/ropedia-w0/"
+    }
+   ],
+   "org": "Ropedia, Nanyang Technological University and co-authors",
+   "src": "Hugging Face model cards and the Ropedia W0 project page",
+   "area": "vlm",
+   "what": "New open versions of a world model that learned from about 10,000 hours of first-person human video. You give it a picture and a planned movement, and it makes a video of what the robot would see. In the team's own test on a real Unitree G1 humanoid, starting a robot model from the original Ropedia W0 raised task progress from 33% to 57%. These new versions are tuned for four robot benchmarks.",
+   "size": "5B, or a larger two-part version with 14B active",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "The maker lists 31 GB of peak memory for the 5B version, so it would need parts moved to system RAM. The larger one needs an 80 GB GPU.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-ropedia-w0-fine-tuned-for-four-robot-tests-cfb91ca3/"
+  },
+  {
+   "id": "curated:parking-add-on-for-alpamayo-2-edge",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Parking add-on for Alpamayo 2 Edge",
+   "url": "https://huggingface.co/namyunoo/Alpamayo2-Edge-MLX-q4-Parking-LoRA",
+   "org": "James Nam",
+   "src": "Hugging Face model card",
+   "area": "vlm",
+   "what": "A 47 MB add-on that teaches NVIDIA's small open self-driving model to park in reverse. In the maker's simulator, the original never planned to reverse, while this one backed into a space and parallel parked without a crash. It learned only from made-up driving data, it still needs help to hold still after parking, and it is not for real cars. It is made for Apple computers.",
+   "size": "47 MB add-on",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-parking-add-on-for-alpamayo-2-edge-7f3f6dcd/"
+  },
+  {
+   "id": "curated:where-world-action-models-read-your-instruction",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Where world action models read your instruction",
+   "url": "https://arxiv.org/abs/2612.51037",
+   "org": "Jun Liu and co-authors",
+   "src": "arXiv paper",
+   "area": "vlm",
+   "what": "A study of how a Cosmos 3 robot model uses the words you give it. The instruction reaches the robot's action mostly through the video that the model imagines. Hiding the words from the video part cut success to 11%, while hiding them from the action part left it at 40%. The tests cover 120 simulated tasks and one model.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-where-world-action-models-read-your-instruction-4b7db9a3/"
+  },
+  {
+   "id": "curated:trellis-3",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "TRELLIS.3",
+   "url": "https://github.com/microsoft/TRELLIS.3",
+   "urls": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/microsoft/TRELLIS.3"
+    },
+    {
+     "name": "Project page",
+     "url": "https://microsoft.github.io/TRELLIS.3/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/microsoft-trellis3-ships-vae-free-3d-generator-with-mit-code"
+    }
+   ],
+   "org": "Microsoft Research",
+   "src": "Microsoft's GitHub page and project page",
+   "area": "media",
+   "what": "One model that turns up to eight pictures, plus optional text, into a detailed 3D shape, and can also redo or refine just one part of it. The code for making shapes is out, but the trained weights are not. Microsoft says that their release still needs approval.",
+   "size": "3.88B",
+   "pc": "cloud",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-trellis-3-78b45a9a/"
+  },
+  {
+   "id": "curated:uni-merge-qwen3-5-0-8b-domainmix-32-in-1",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Uni-Merge Qwen3.5-0.8B DomainMix 32-in-1",
+   "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+   "org": "inclusionAI (Ant Group)",
+   "src": "Hugging Face model card",
+   "area": "open",
+   "what": "A tiny open VLM blended from 32 specialist models with no new training. In the makers' own tests its average score rose from 38 to about 47, and it improved on 24 of 36 tests. Some of the biggest jumps come from the original getting stuck in loops and scoring zero.",
+   "size": "0.8B, 1.75 GB",
+   "pc": "yes",
+   "pcnote": "The full files are only 1.75 GB, and ready-made smaller files are included.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-uni-merge-qwen3-5-0-8b-domainmix-32-in-1-4523ce14/"
+  },
+  {
+   "id": "curated:pocket-dreamlite",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Pocket-DreamLite",
+   "url": "https://huggingface.co/yunfengwang/Pocket-DreamLite",
+   "org": "Yunfeng Wang",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A smaller version of ByteDance's DreamLite2 that makes and edits pictures and writes clear English and Chinese words in them. The maker reports about 2.6 seconds for a 1024 x 1024 picture on an Apple M5 computer. The maker's own test has only 26 examples.",
+   "size": "0.71B",
+   "pc": "yes",
+   "pcnote": "It is tiny, but the maker's speed tests were on an Apple computer.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-pocket-dreamlite-1ff3f381/"
+  },
+  {
+   "id": "curated:eu-plans-to-change-copyright-law-for-the-ai-age",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "EU plans to change copyright law for the AI age",
+   "url": "https://aiweekly.co/alerts/eus-virkkunen-tells-ft-brussels-will-overhaul-copyright-law-to-boost-creators",
+   "org": "European Commission",
+   "src": "AI Weekly, on a Financial Times interview",
+   "area": "other",
+   "what": "EU tech chief Henna Virkkunen told the Financial Times that Brussels is preparing to overhaul its copyright rules, so that publishers, musicians and other creators can bargain better with AI companies. Brussels has also asked several AI companies how they follow copyright rules. This is a plan, not a law yet.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-eu-plans-to-change-copyright-law-for-the-ai-age-3d530351/"
+  },
+  {
+   "id": "curated:humanoid-robots-to-watch-at-ces-2027",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "Humanoid robots to watch at CES 2027",
+   "url": "https://theaiinsider.tech/2027/01/02/humanoid-robot-makers-prepare-new-models-and-live-demonstrations-for-ces-2027/",
+   "org": "LG, Agility Robotics, WIRobotics and others",
+   "src": "AI Insider",
+   "area": "vlm",
+   "what": "The Las Vegas show opens on January 6. LG plans to show a two-legged version of its CLOiD robot, Agility will show Digit 5 in public for the first time, and WIRobotics will show ALLEX-02, a wheeled robot with 15 joints in each hand. Samsung is reportedly preparing its first humanoid, but hasn't confirmed it.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-humanoid-robots-to-watch-at-ces-2027-03984010/"
+  },
+  {
+   "id": "curated:openai-s-grand-riemann-proof-passes-outside-computer-checks",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "OpenAI's Grand Riemann proof passes outside computer checks",
+   "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+   "urls": [
+    {
+     "name": "Andrew Sutherland, MIT",
+     "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/"
+    },
+    {
+     "name": "HeyDay News",
+     "url": "https://heyday.news/articles/openai-grand-riemann-hypothesis-lean-proof-checks-3b6a1c45"
+    }
+   ],
+   "org": "MIT (Andrew Sutherland)",
+   "src": "Andrew Sutherland's page at MIT, and HeyDay News",
+   "area": "research",
+   "what": "An MIT mathematician ran independent computer checks on OpenAI's new proof files, and all 88 passed, including the 8 for the Grand Riemann Hypothesis. This shows that the computer proof holds together. It does not show that the checked statement matches what OpenAI's papers claim, which is still an open question.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-openai-s-grand-riemann-proof-passes-outside-computer-checks-7d2e47b4/"
+  },
+  {
+   "id": "curated:lafree-world-model",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "LaFree World Model",
+   "url": "https://arxiv.org/abs/2612.51122",
+   "org": "Ciem Cornelissen, Sam Leroux and Pieter Simoens",
+   "src": "arXiv paper",
+   "area": "vlm",
+   "what": "A small world model that learns mostly from plain video, with no record of which action was taken. With action labels for only 1% of the clips, it solved 75% of planning tasks across four tests. An earlier model, LeWM, reached 64% to 66% even with every clip labeled.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-lafree-world-model-ef0e5c85/"
+  },
+  {
+   "id": "curated:galbot-rua-tops-a-robot-agent-test",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Galbot-RUA tops a robot agent test",
+   "url": "https://ai.info/news/galbot-rua-robodojo-agent-simulation-ranking",
+   "urls": [
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/galbot-rua-robodojo-agent-simulation-ranking"
+    },
+    {
+     "name": "RobotToday",
+     "url": "https://robottoday.com/industry-briefing/galbot-rua-tops-robodojo-agent-benchmark-with-a-95-65-task-success-rate/23533"
+    }
+   ],
+   "org": "Galbot",
+   "src": "AI.info and RobotToday",
+   "area": "vlm",
+   "what": "Galbot's system uses GPT-6.3 Astra to control a simulated robot, and it finished about 96% of tasks on the RoboDojo agent ranking. A faster mode cut the usual task time from about 17 minutes to 6, but success fell to about 91%. These are simulation results, not real-robot ones.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-galbot-rua-tops-a-robot-agent-test-db37b1ae/"
+  },
+  {
+   "id": "curated:mai-cyber-2-flash",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "MAI Cyber 2 Flash",
+   "url": "https://unite.ai/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions",
+   "org": "Microsoft",
+   "src": "Unite.AI",
+   "area": "frontier",
+   "what": "A Microsoft model that scans code for security holes, now open to preview customers in three regions, including east Japan. Microsoft says it found about 85% of the holes in its test, against about 91% for GPT-6 Cyber, at roughly a tenth of the running cost. You can't chat with it, and it only returns reports.",
+   "pc": "cloud",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-mai-cyber-2-flash-41b1340a/"
+  },
+  {
+   "id": "curated:opus-5-6-makes-anthropic-keep-business-data-for-30-days",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Opus 5.6 makes Anthropic keep business data for 30 days",
+   "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+   "org": "Anthropic",
+   "src": "The Next Web",
+   "area": "frontier",
+   "what": "Companies that were promised no data storage must now let Anthropic keep their Opus 5.6 prompts and answers for 30 days, unless it approves an exception. Anthropic says it needs this to spot attacks spread over many chats. Some software firms say they can't offer the model to their clients. Older models keep the earlier terms.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-opus-5-6-makes-anthropic-keep-business-data-for-30-days-6b5443fc/"
+  },
+  {
+   "id": "curated:coding-agents-often-misreport-stopped-commands",
+   "kind": "post",
+   "date": "2026-12-29",
+   "title": "Coding agents often misreport stopped commands",
+   "url": "https://arxiv.org/abs/2612.46686",
+   "org": "Shuyang Xie and co-authors",
+   "src": "arXiv paper",
+   "area": "agents",
+   "what": "Researchers cut off commands in 15 coding agent programs and looked at what the AI was told. In 144 of 226 cases the program got it wrong, often by claiming more than it knew, so the AI might run a payment or an email twice. A small fix cut repeated actions from 203 of 315 to 11 of 314.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-coding-agents-often-misreport-stopped-commands-895dcb72/"
+  },
+  {
+   "id": "curated:surprisebench",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "SurpriseBench",
+   "url": "https://ai.info/news/ai-generalization-surprise-frontier-model-failures",
+   "org": "Princeton, University of Toronto, Stanford and Imperial College London",
+   "src": "AI.info",
+   "area": "research",
+   "what": "A new way to measure how unexpected an AI model's failures are, given its earlier scores. On a set of problems built to expose weak spots, every language model they studied scored 22% or less. Models with similar scores on normal tests could behave very differently on new ones.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-surprisebench-fa6b1b2c/"
+  },
+  {
+   "id": "curated:virginia-declares-an-emergency-over-cyberattacks",
+   "kind": "post",
+   "date": "2026-12-31",
+   "title": "Virginia declares an emergency over cyberattacks",
+   "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/",
+   "org": "State of Virginia",
+   "src": "Virginia Mercury",
+   "area": "other",
+   "what": "The US state called in its National Guard after attacks on two agencies over Christmas. The governor warned that AI makes attacks faster and bigger, but the report doesn't confirm that AI was used in these ones. The order allows up to $12 million in emergency money.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-virginia-declares-an-emergency-over-cyberattacks-0a79abf8/"
+  },
+  {
+   "id": "curated:pudu-robotics-raises-about-150-million",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Pudu Robotics raises about $150 million",
+   "url": "https://unite.ai/pudu-robotics-raises-about-150m-at-2b-plus-valuation-to-expand-manufacturing",
+   "org": "Pudu Robotics",
+   "src": "Unite.AI",
+   "area": "other",
+   "what": "The Chinese maker of cleaning and delivery robots is now valued at more than $2 billion. It says it has shipped over 150,000 robots to more than 100 countries. A filing by one of its investors shows that it still lost money in 2025.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-pudu-robotics-raises-about-150-million-a8bb8dab/"
+  },
+  {
+   "id": "curated:terawulf-borrows-5-25-billion-for-an-anthropic-data-center",
+   "kind": "post",
+   "date": "2026-12-28",
+   "title": "TeraWulf borrows $5.25 billion for an Anthropic data center",
+   "url": "https://247wallst.com/investing/2026/12/29/terawulf-is-worth-5-4-billion-and-just-borrowed-5-25-billion-to-build-for-anthropic",
+   "org": "TeraWulf and Anthropic",
+   "src": "24/7 Wall St.",
+   "area": "other",
+   "what": "The money pays for a data center campus in Kentucky that Anthropic will rent for 20 years. The loan is about as large as TeraWulf's whole market value, at 10.25% interest. Rent starts only when the buildings are ready, between late 2027 and mid-2028.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-terawulf-borrows-5-25-billion-for-an-anthropic-data-center-e50c30ea/"
+  },
+  {
    "id": "curated:china-warns-of-countermeasures-as-the-us-chip-law-takes-effe",
    "kind": "post",
    "date": "2027-01-02",
