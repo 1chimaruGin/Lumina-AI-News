@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-03T01:37+09:00",
+ "updated": "2027-01-03T03:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -961,26 +961,26 @@
    "date": "2027-01-03",
    "period": "Jan 3",
    "by": "claude",
-   "lead": "A new US law limiting China's access to advanced AI chip technology has taken effect.",
-   "point": "A new US law limiting China's access to advanced AI chip technology has taken effect.",
+   "lead": "OpenAI's agents reportedly solved two major math problems after choosing their own research topics.",
+   "point": "OpenAI's agents reportedly solved two major math problems after choosing their own research topics.",
    "blocks": [
-    {
-     "id": "feed:6d061775b870",
-     "area": "other",
-     "head": "US limits on China's AI chip access begin",
-     "text": "Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate."
-    },
     {
      "id": "feed:aaec520a73d0",
      "area": "agents",
-     "head": "OpenAI agents reportedly choose their own math problems",
-     "text": "The New York Times reports they solved two major problems, including the Riemann hypothesis. One mathematician says humans still pose the big questions."
+     "head": "OpenAI agents reportedly solve two major problems",
+     "text": "The New York Times reports the agents pick their own problems. They are said to have solved the Riemann hypothesis and \"VP versus VNP\"."
+    },
+    {
+     "id": "feed:6d061775b870",
+     "area": "other",
+     "head": "US limits on China's AI chips take effect",
+     "text": "Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate."
     },
     {
      "id": "curated:flexfuser-k1",
      "area": "vlm",
-     "head": "Small open self-driving models challenge NVIDIA",
-     "text": "FlexFuser-K1's bigger model beat Alpamayo 2 Edge in the makers' simulator test. But it crashed more often in a second set of scenes.",
+     "head": "Small open driving models: higher score, more crashes",
+     "text": "The bigger FlexFuser-K1 beat NVIDIA's Alpamayo 2 Edge in the makers' simulator test, 92.1 to 89.1. It crashed more often in a second set of scenes.",
      "viz": {
       "kind": "compare",
       "title": "Crash rate in second set of scenes",
@@ -989,12 +989,12 @@
        {
         "label": "FlexFuser-K1 (bigger)",
         "value": 23.4,
-        "note": "Scored 92.1 in the first test"
+        "note": "Crashed more often"
        },
        {
         "label": "Alpamayo 2 Edge",
         "value": 14.9,
-        "note": "Scored 89.1 in the first test"
+        "note": "Crashed less often"
        }
       ]
      }
@@ -1002,55 +1002,55 @@
     {
      "id": "curated:one-policy-for-27-humanoid-robots",
      "area": "vlm",
-     "head": "One small network walks 27 humanoid robots",
-     "text": "Fifteen of the robots were never in its training. It has only walked on flat floors in simulation, with no reported real-robot trial."
+     "head": "One tiny network walks 27 humanoid robots",
+     "text": "It passed 809 of 810 walks in the maker's simulation, and fifteen robots were new to it. It learned only flat floors, with no reported real-robot trial."
     },
     {
      "id": "feed:30bb2668fb4a",
      "area": "agents",
-     "head": "Google Deepmind system checks risky agent actions",
+     "head": "Google system checks risky AI agent actions",
      "text": "It reviewed more than 30 million actions in one week at Google. Fixed rules alone handled about two-thirds of them."
     },
     {
-     "id": "curated:nemochonk-nano-95b-squeezed-for-home-pcs",
-     "area": "open",
-     "head": "Mistral's 95B open VLM squeezed for home PCs",
-     "text": "A community version ran on a 12 GB graphics card at about 8 tokens per second. The cut costs some quality.",
+     "id": "curated:lite-encoder-2b-for-minimax-h3",
+     "area": "media",
+     "head": "Add-on shrinks MiniMax H3's prompt reader",
+     "text": "A 3.2 GB part replaces a 27 GB one, and video follows prompts about as well. Text inside pictures can have wrong letters.",
      "viz": {
       "kind": "compare",
-      "title": "Model size before and after",
-      "unit": "GB",
+      "title": "Time to make a 5-second clip",
+      "unit": "seconds",
       "rows": [
        {
-        "label": "Original",
-        "value": 59,
-        "note": "Approximate size"
+        "label": "Before",
+        "value": 26.9,
+        "note": "RTX 5090 limited to 12 GB"
        },
        {
-        "label": "Community version",
-        "value": 32,
-        "note": "Needs the maker's program, Mantle"
+        "label": "With add-on",
+        "value": 18.5,
+        "note": "RTX 5090 limited to 12 GB"
        }
       ]
      }
     }
    ],
-   "trend": "Agents are getting more freedom, while tools to check their actions are growing too. Open models are also getting smaller and easier to run at home.",
-   "focus": "FlexFuser-K1 and the 27-robot policy show small open networks can control cars and robots in simulation. Both results are the makers' own, so wait for real-world tests.",
+   "trend": "Community makers keep shrinking big models to fit home PCs, often with some quality loss. Small open robot models are spreading, but their results come mostly from simulation.",
+   "focus": "Small policies now control many robot bodies, but only in simulation. OE-JEPA ran seven robot hands at about 67% success, yet beat a simpler version by less than one point.",
    "refs": [
-    {
-     "id": "feed:6d061775b870",
-     "title": "New US limits on China's access to advanced AI chip technology take effect",
-     "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
-     "src": "The Decoder",
-     "share": "s/2027-01/03/feed-6d061775b870-07e23d0c/"
-    },
     {
      "id": "feed:aaec520a73d0",
      "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
      "src": "The Decoder",
      "share": "s/2027-01/03/feed-aaec520a73d0-4933a64d/"
+    },
+    {
+     "id": "feed:6d061775b870",
+     "title": "New US limits on China's access to advanced AI chip technology take effect",
+     "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+     "src": "The Decoder",
+     "share": "s/2027-01/03/feed-6d061775b870-07e23d0c/"
     },
     {
      "id": "curated:flexfuser-k1",
@@ -1074,68 +1074,68 @@
      "share": "s/2027-01/03/feed-30bb2668fb4a-ae4bc523/"
     },
     {
-     "id": "curated:nemochonk-nano-95b-squeezed-for-home-pcs",
-     "title": "NemoChonk Nano 95B, squeezed for home PCs",
-     "url": "https://huggingface.co/samcharles93/NemoChonk-Nano-95B-A7B-Preview-MCF",
+     "id": "curated:lite-encoder-2b-for-minimax-h3",
+     "title": "Lite Encoder 2B for MiniMax H3",
+     "url": "https://huggingface.co/k3scat/Lite-Encoder-2B-for-MiniMax-H3",
      "src": "Hugging Face model card",
-     "share": "s/2027-01/03/curated-nemochonk-nano-95b-squeezed-for-home-pcs-cf117c31/"
+     "share": "s/2027-01/03/curated-lite-encoder-2b-for-minimax-h3-c817b05b/"
     }
    ],
    "my": {
-    "lead": "အဆင့်မြင့် AI chip နည်းပညာကို တရုတ်နိုင်ငံ ရယူနိုင်မှု ကန့်သတ်သည့် အမေရိကန်ဥပဒေသစ် အသက်ဝင်လာပါသည်။",
-    "trend": "Agent များသည် လွတ်လပ်ခွင့် ပိုမိုရရှိလာပြီး ၎င်းတို့၏ လုပ်ဆောင်ချက်များကို စစ်ဆေးသည့် ကိရိယာများလည်း တိုးလာနေပါသည်။ Open model များသည်လည်း ပိုမိုသေးငယ်လာပြီး အိမ်တွင် run ရန် ပိုလွယ်ကူလာပါသည်။",
-    "focus": "FlexFuser-K1 နှင့် 27-robot policy တို့က သေးငယ်သော open network များသည် simulation ထဲတွင် ကားနှင့် robot များကို ထိန်းချုပ်နိုင်ကြောင်း ပြသပါသည်။ ရလဒ်နှစ်ခုစလုံးမှာ ဖန်တီးသူများ၏ ကိုယ်ပိုင်ရလဒ်များဖြစ်သောကြောင့် လက်တွေ့စမ်းသပ်မှုများကို စောင့်ကြည့်သင့်ပါသည်။",
-    "src": "0cc176651bea",
+    "lead": "OpenAI ၏ agent များသည် ၎င်းတို့ကိုယ်တိုင် သုတေသနခေါင်းစဉ်များ ရွေးချယ်ပြီးနောက် အဓိက သင်္ချာပုစ္ဆာ နှစ်ပုဒ်ကို ဖြေရှင်းနိုင်ခဲ့သည်ဟု သတင်းများအရ သိရသည်။",
+    "trend": "Community ဖန်တီးသူများသည် model ကြီးများကို အိမ်သုံး PC များတွင် အသုံးပြုနိုင်ရန် ဆက်လက်ချုံ့နေကြပြီး အရည်အသွေး အနည်းငယ် ကျဆင်းလေ့ရှိသည်။ Open robot model အသေးများ ပျံ့နှံ့လာနေသော်လည်း ၎င်းတို့၏ ရလဒ်အများစုမှာ simulation မှ ရရှိခြင်းဖြစ်သည်။",
+    "focus": "Policy အသေးများသည် ယခုအခါ robot ခန္ဓာကိုယ်များစွာကို ထိန်းချုပ်နိုင်သော်လည်း simulation အတွင်း၌သာ ဖြစ်သည်။ OE-JEPA သည် robot လက် ခုနစ်မျိုးကို အောင်မြင်နှုန်း 67% ခန့်ဖြင့် လုပ်ဆောင်စေခဲ့သော်လည်း ပိုမိုရိုးရှင်းသော version ကို 1 မှတ်ပင် မပြည့်ဘဲ အနိုင်ရခဲ့သည်။",
+    "src": "464099279830",
     "by": "claude-sonnet-5-6",
     "blocks": [
      {
-      "head": "တရုတ်၏ AI chip ရယူမှုအပေါ် အမေရိကန် ကန့်သတ်ချက်များ စတင်",
-      "text": "ကုမ္ပဏီများသည် မှောင်ခိုတင်ပို့မှုကို တားဆီးရန် chip များကို ခြေရာခံရမည်ဖြစ်သည်။ Beijing က တုံ့ပြန်အရေးယူရန် အစီအစဉ်များ ကြေညာထားပါသည်။"
+      "head": "OpenAI agent များ အဓိကပုစ္ဆာ နှစ်ပုဒ်ကို ဖြေရှင်းခဲ့သည်ဟု ဆို",
+      "text": "Agent များသည် ၎င်းတို့၏ ပုစ္ဆာများကို ကိုယ်တိုင်ရွေးချယ်ကြောင်း The New York Times က ဖော်ပြသည်။ ၎င်းတို့သည် Riemann hypothesis နှင့် \"VP versus VNP\" ကို ဖြေရှင်းခဲ့သည်ဟု ဆိုကြသည်။"
      },
      {
-      "head": "OpenAI agent များ သင်္ချာပုစ္ဆာများကို ကိုယ်တိုင်ရွေးချယ်ကြောင်း ဆို",
-      "text": "၎င်းတို့သည် Riemann hypothesis အပါအဝင် အဓိကပုစ္ဆာကြီး နှစ်ခုကို ဖြေရှင်းခဲ့ကြောင်း The New York Times က ဖော်ပြပါသည်။ ကြီးမားသော မေးခွန်းများကို လူသားများကသာ မေးနေဆဲဖြစ်ကြောင်း သင်္ချာပညာရှင်တစ်ဦးက ဆိုပါသည်။"
+      "head": "တရုတ်၏ AI chip များအပေါ် US ကန့်သတ်ချက်များ စတင်အာနိသင်ရှိ",
+      "text": "မှောင်ခိုသယ်ယူမှုကို တားဆီးရန် ကုမ္ပဏီများသည် chip များကို ခြေရာခံရမည်ဖြစ်သည်။ Beijing က လက်တုံ့ပြန်ရန် အစီအစဉ်များ ကြေညာထားသည်။"
      },
      {
-      "head": "သေးငယ်သော open self-driving model များ NVIDIA ကို စိန်ခေါ်",
-      "text": "ဖန်တီးသူများ၏ simulator စမ်းသပ်မှုတွင် FlexFuser-K1 ၏ model အကြီးသည် Alpamayo 2 Edge ကို ကျော်လွန်ခဲ့ပါသည်။ သို့သော် ဒုတိယ မြင်ကွင်းအစုတွင် ၎င်းသည် ပိုမိုမကြာခဏ တိုက်မိခဲ့ပါသည်။",
+      "head": "Open မောင်းနှင်ရေး model အသေးများ - ရမှတ်ပိုမြင့်သော်လည်း ယာဉ်တိုက်မှု ပိုများ",
+      "text": "ပိုကြီးသော FlexFuser-K1 သည် ဖန်တီးသူများ၏ simulator စမ်းသပ်မှုတွင် NVIDIA ၏ Alpamayo 2 Edge ကို 92.1 နှင့် 89.1 ဖြင့် အနိုင်ရခဲ့သည်။ ဒုတိယ မြင်ကွင်းအစုတွင်မူ ၎င်းသည် ပိုမိုမကြာခဏ တိုက်မိခဲ့သည်။",
       "viz": {
-       "title": "ဒုတိယ မြင်ကွင်းအစုရှိ တိုက်မိမှုနှုန်း",
+       "title": "ဒုတိယ မြင်ကွင်းအစုရှိ ယာဉ်တိုက်မှုနှုန်း",
        "unit": "%",
        "rows": [
         {
-         "label": "FlexFuser-K1 (အကြီး)",
-         "note": "ပထမစမ်းသပ်မှုတွင် 92.1 ရမှတ်ရရှိ"
+         "label": "FlexFuser-K1 (ပိုကြီး)",
+         "note": "ပိုမိုမကြာခဏ တိုက်မိသည်"
         },
         {
          "label": "Alpamayo 2 Edge",
-         "note": "ပထမစမ်းသပ်မှုတွင် 89.1 ရမှတ်ရရှိ"
+         "note": "တိုက်မိမှု ပိုနည်းသည်"
         }
        ]
       }
      },
      {
-      "head": "သေးငယ်သော network တစ်ခုတည်းက humanoid robot 27 ခုကို လမ်းလျှောက်စေ",
-      "text": "Robot များအနက် 15 ခုသည် ၎င်း၏ training တွင် လုံးဝမပါဝင်ခဲ့ပါ။ ၎င်းသည် simulation ထဲရှိ ညီညာသော ကြမ်းပြင်ပေါ်တွင်သာ လမ်းလျှောက်ဖူးပြီး robot အစစ်ဖြင့် စမ်းသပ်ထားကြောင်း ဖော်ပြချက်မရှိပါ။"
+      "head": "Network သေးငယ်တစ်ခုက humanoid robot 27 မျိုးကို လမ်းလျှောက်စေ",
+      "text": "၎င်းသည် ဖန်တီးသူ၏ simulation တွင် လမ်းလျှောက်မှု 810 ကြိမ်အနက် 809 ကြိမ် အောင်မြင်ခဲ့ပြီး robot ဆယ့်ငါးမျိုးမှာ ၎င်းအတွက် အသစ်ဖြစ်သည်။ ၎င်းသည် ညီညာသော ကြမ်းပြင်များကိုသာ သင်ယူခဲ့ပြီး robot အစစ်ဖြင့် စမ်းသပ်မှုကို ဖော်ပြထားခြင်း မရှိပါ။"
      },
      {
-      "head": "Google Deepmind စနစ်က agent ၏ အန္တရာယ်ရှိသော လုပ်ဆောင်ချက်များကို စစ်ဆေး",
-      "text": "၎င်းသည် Google တွင် တစ်ပတ်အတွင်း လုပ်ဆောင်ချက် 30 million ကျော်ကို စစ်ဆေးခဲ့ပါသည်။ ၎င်းတို့၏ သုံးပုံနှစ်ပုံခန့်ကို ပုံသေစည်းမျဉ်းများဖြင့်သာ ကိုင်တွယ်ခဲ့ပါသည်။"
+      "head": "Google စနစ်က အန္တရာယ်ရှိနိုင်သော AI agent လုပ်ဆောင်ချက်များကို စစ်ဆေး",
+      "text": "၎င်းသည် Google တွင် တစ်ပတ်အတွင်း လုပ်ဆောင်ချက် 30 million ကျော်ကို စစ်ဆေးခဲ့သည်။ ၎င်းတို့၏ သုံးပုံနှစ်ပုံခန့်ကို ပုံသေစည်းမျဉ်းများဖြင့်သာ ကိုင်တွယ်ခဲ့သည်။"
      },
      {
-      "head": "Mistral ၏ 95B open VLM ကို အိမ်သုံး PC များအတွက် ချုံ့",
-      "text": "Community version သည် 12 GB graphics card ပေါ်တွင် တစ်စက္ကန့်လျှင် 8 tokens ခန့်ဖြင့် run နိုင်ခဲ့ပါသည်။ ဤသို့ချုံ့ခြင်းကြောင့် အရည်အသွေး အချို့ လျော့ကျပါသည်။",
+      "head": "Add-on က MiniMax H3 ၏ prompt ဖတ်သည့်အစိတ်အပိုင်းကို ချုံ့ပေး",
+      "text": "3.2 GB အစိတ်အပိုင်းတစ်ခုက 27 GB အစိတ်အပိုင်းကို အစားထိုးပြီး video သည် prompt များကို ယခင်နီးပါးတူညီစွာ လိုက်နာသည်။ ရုပ်ပုံအတွင်းရှိ စာသားများတွင် အက္ခရာများ မှားနိုင်သည်။",
       "viz": {
-       "title": "ချုံ့မီနှင့် ချုံ့ပြီး model အရွယ်အစား",
-       "unit": "GB",
+       "title": "5 စက္ကန့်စာ clip တစ်ခု ပြုလုပ်ရန် ကြာချိန်",
+       "unit": "စက္ကန့်",
        "rows": [
         {
-         "label": "မူရင်း",
-         "note": "ခန့်မှန်း အရွယ်အစား"
+         "label": "ယခင်",
+         "note": "RTX 5090 ကို 12 GB သို့ ကန့်သတ်ထား"
         },
         {
-         "label": "Community version",
-         "note": "ဖန်တီးသူ၏ Mantle ပရိုဂရမ် လိုအပ်သည်"
+         "label": "Add-on ဖြင့်",
+         "note": "RTX 5090 ကို 12 GB သို့ ကန့်သတ်ထား"
         }
        ]
       }
@@ -3091,24 +3091,6 @@
  ],
  "items": [
   {
-   "id": "curated:kandinsky3d-geo",
-   "kind": "post",
-   "date": "2026-12-30",
-   "title": "Kandinsky3D-geo",
-   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo",
-   "org": "ai-forever (Sber)",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "An open model that turns one picture into a detailed 3D shape, without colors or textures. In the makers' own test on about 900 objects, it scored highest of six open models, and people picked its shapes over TRELLIS.2's 59% to 19%. It's slow: about a minute and a half per shape on a data center GPU in its low-memory mode.",
-   "size": "7.33B parameters, 14.67 GB",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The makers tuned it for 16 GB of VRAM and 32 GB of system RAM, which is what you have.",
-   "seen": "2027-01-03",
-   "by": "curated",
-   "share": "s/2027-01/03/curated-kandinsky3d-geo-b79220c6/"
-  },
-  {
    "id": "curated:oe-jepa",
    "kind": "post",
    "date": "2027-01-03",
@@ -3124,11 +3106,37 @@
    "src": "Hugging Face model card and results page",
    "area": "vlm",
    "what": "One small robot model controls seven different robot hands on six tasks in simulation. It succeeded in 4,196 of 6,300 tries, about 67%. In a matched test it was less than one point ahead of a simpler version, and it hasn't been tested on a real robot. The code needed to run it isn't in the download.",
+   "points": [
+    "GT-111's OE-JEPA is one small model that controls seven different robot hands on six simulated tasks.",
+    "It succeeded in 4,196 of 6,300 tries, or about 67%.",
+    "In a matched test, it beat a simpler version by less than one point.",
+    "It hasn't been tested on a real robot, and the 655 MB download lacks the code to run it."
+   ],
+   "types": [
+    "vla"
+   ],
    "size": "About 655 MB file",
    "pc": "yes",
    "pcnote": "The file is only about 655 MB, but you also need its policy code, DINOv3 and a simulator.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/b437dfe7635e79.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "OE-JEPA",
+    "points": [
+     "GT-111 ၏ OE-JEPA သည် simulation ပြုလုပ်ထားသော လုပ်ငန်းခြောက်ခုတွင် မတူညီသည့် စက်ရုပ်လက် ခုနစ်မျိုးကို ထိန်းချုပ်ပေးသော model ငယ်တစ်ခု ဖြစ်ပါသည်။",
+     "ယင်းသည် ကြိုးပမ်းမှု 6,300 ကြိမ်အနက် 4,196 ကြိမ် သို့မဟုတ် 67% ခန့် အောင်မြင်ခဲ့သည်။",
+     "အခြေအနေတူညီစွာ ယှဉ်ပြိုင်စမ်းသပ်ရာတွင် ယင်းသည် ပိုမိုရိုးရှင်းသော version ထက် တစ်မှတ်ပင်မပြည့်သော ကွာခြားချက်ဖြင့် သာလွန်ခဲ့သည်။",
+     "ယင်းကို စက်ရုပ်အစစ်ပေါ်တွင် မစမ်းသပ်ရသေးသည့်အပြင် 655 MB ရှိသော download တွင် ယင်းကို run ရန် code မပါဝင်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-oe-jepa-d86f004e/"
   },
   {
@@ -3141,10 +3149,36 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "Ten open skills for a 1.75 m humanoid, such as walking, climbing steps, lifting a crate and cleaning a window, with the robot model and training code. In simulation, nine of the ten stayed up in all 64 tests without a push, but some fell after a push. The robot hasn't been built yet, and it can't see: each skill follows one fixed movement.",
+   "points": [
+    "Kirigami Robotics released ten open skills for a 1.75 m humanoid, including walking, climbing steps and lifting a crate.",
+    "The release also includes the robot model and training code.",
+    "In simulation, nine of ten skills stayed up in all 64 no-push tests, but some fell after pushes.",
+    "The robot hasn't been built yet, and it can't see, so each skill follows one fixed movement."
+   ],
+   "types": [
+    "vla"
+   ],
    "pc": "yes",
    "pcnote": "The networks are tiny, and the makers say you can even train a walk without a graphics card.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/b50de2590039aa.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Monolith Skills",
+    "points": [
+     "Kirigami Robotics သည် 1.75 m အမြင့်ရှိ လူသားပုံစံစက်ရုပ်အတွက် လမ်းလျှောက်ခြင်း၊ လှေကားထစ်တက်ခြင်းနှင့် သေတ္တာမခြင်းတို့ အပါအဝင် open skill ဆယ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
+     "ယင်းထုတ်ပြန်မှုတွင် စက်ရုပ် model နှင့် training code တို့လည်း ပါဝင်သည်။",
+     "simulation တွင် တွန်းအားမပေးဘဲ စမ်းသပ်မှု 64 ကြိမ်စလုံး၌ skill ဆယ်ခုအနက် ကိုးခုသည် မလဲဘဲ ရပ်တည်နိုင်ခဲ့သော်လည်း အချို့မှာ တွန်းအားပေးပြီးနောက် လဲကျခဲ့သည်။",
+     "ယင်းစက်ရုပ်ကို မတည်ဆောက်ရသေးသည့်အပြင် ၎င်းသည် မမြင်နိုင်သောကြောင့် skill တစ်ခုစီသည် ပုံသေလှုပ်ရှားမှုတစ်ခုကိုသာ လိုက်လုပ်သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-monolith-skills-f1cc5bf6/"
   },
   {
@@ -3157,11 +3191,37 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "A 325 MB community add-on that lets the Ideogram 4.6 image model finish in 6 steps instead of 12, so it's about twice as fast. In the maker's 400-prompt test, pictures matched their prompts about as well as before. Writing inside pictures got a little worse, with accuracy down from 93.5% to 90.5%.",
+   "points": [
+    "Patil made a 325 MB community add-on for the 9.28B Ideogram 4.6 dev image model.",
+    "It cuts image generation from 12 steps to 6, making it about twice as fast.",
+    "In the maker's 400-prompt test, pictures matched their prompts about as well as before.",
+    "Accuracy of writing inside pictures fell from 93.5% to 90.5%."
+   ],
+   "types": [
+    "image"
+   ],
    "size": "325 MB add-on for a 9.28B model",
    "pc": "tight",
    "pcnote": "The maker suggests moving parts to system RAM even on a 24 GB card, so expect the same on your 16 GB.",
    "seen": "2027-01-03",
    "by": "curated",
+   "art": "art/library/2c61da22e0fcc6.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Ideogram 4.6 dev အတွက် 6-step add-on",
+    "points": [
+     "Patil သည် 9.28B ရှိသော Ideogram 4.6 dev ရုပ်ပုံ model အတွက် 325 MB ရှိသည့် community add-on တစ်ခုကို ပြုလုပ်ခဲ့သည်။",
+     "ယင်းသည် ရုပ်ပုံဖန်တီးမှုကို 12 step မှ 6 step သို့ လျှော့ချပေးသဖြင့် နှစ်ဆခန့် ပိုမြန်စေသည်။",
+     "ဖန်တီးသူ၏ prompt 400 ပါ စမ်းသပ်မှုတွင် ရုပ်ပုံများသည် ၎င်းတို့၏ prompt များနှင့် ယခင်ကနီးပါးတူညီစွာ ကိုက်ညီခဲ့သည်။",
+     "ရုပ်ပုံအတွင်း စာရေးသားမှု တိကျနှုန်းသည် 93.5% မှ 90.5% သို့ ကျဆင်းခဲ့သည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
    "share": "s/2027-01/03/curated-6-step-add-on-for-ideogram-4-6-dev-8333b145/"
   },
   {
@@ -4274,6 +4334,43 @@
     "art_ok": "2027-01-03"
    },
    "share": "s/2027-01/03/feed-30bb2668fb4a-ae4bc523/"
+  },
+  {
+   "id": "feed:fcdd4948d62c",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "A bad week for Anthropic and privacy",
+   "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+   "org": "TechCrunch",
+   "src": "TechCrunch",
+   "area": "other",
+   "what": "A TechCrunch post about Anthropic and privacy. The feed text gives no details about what happened.",
+   "body": "TechCrunch published a post titled \"A bad week for Anthropic and privacy.\"\n\nThe text supplied with the item is a single word, \"Oops,\" so the events behind the headline are not described here. Readers who want the details will need to open the original article.",
+   "why": "People who build with Anthropic's models may want to read the full article, since the headline points to a privacy concern.",
+   "points": [
+    "TechCrunch published a post about Anthropic and privacy.",
+    "The feed text does not say what happened or who was affected.",
+    "It may interest people who use Anthropic's products and care about privacy."
+   ],
+   "seen": "2027-01-03",
+   "by": "claude",
+   "art": "art/library/60c0dd207acfae.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Anthropic နှင့် privacy အတွက် မကောင်းသော သီတင်းပတ်",
+    "points": [
+     "TechCrunch သည် Anthropic နှင့် privacy ဆိုင်ရာ ဆောင်းပါးတစ်ပုဒ်ကို ဖော်ပြခဲ့သည်။",
+     "feed ပါ စာသားတွင် မည်သည့်အရာ ဖြစ်ပျက်ခဲ့သည် သို့မဟုတ် မည်သူများ ထိခိုက်ခဲ့သည်ကို ဖော်ပြထားခြင်း မရှိပါ။",
+     "Anthropic ၏ ထုတ်ကုန်များကို အသုံးပြုပြီး privacy ကို အလေးထားသူများ စိတ်ဝင်စားဖွယ် ဖြစ်နိုင်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/feed-fcdd4948d62c-19ea6020/"
   },
   {
    "id": "curated:openai-s-grand-riemann-proof-passes-outside-computer-checks",
@@ -10059,6 +10156,50 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/arxiv-2612-50536-dc577409/"
+  },
+  {
+   "id": "curated:kandinsky3d-geo",
+   "kind": "post",
+   "date": "2026-12-30",
+   "title": "Kandinsky3D-geo",
+   "url": "https://huggingface.co/ai-forever/Kandinsky3D-geo",
+   "org": "ai-forever (Sber)",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "An open model that turns one picture into a detailed 3D shape, without colors or textures. In the makers' own test on about 900 objects, it scored highest of six open models, and people picked its shapes over TRELLIS.2's 59% to 19%. It's slow: about a minute and a half per shape on a data center GPU in its low-memory mode.",
+   "points": [
+    "Sber's ai-forever team released an open model that turns one picture into a detailed, uncolored 3D shape.",
+    "The model has 7.33 billion parameters and takes up 14.67 GB.",
+    "In the makers' own test on about 900 objects, it scored highest of six open models.",
+    "Each shape takes about a minute and a half on a data center GPU in low-memory mode."
+   ],
+   "types": [
+    "3d"
+   ],
+   "size": "7.33B parameters, 14.67 GB",
+   "hot": true,
+   "pc": "yes",
+   "pcnote": "The makers tuned it for 16 GB of VRAM and 32 GB of system RAM, which is what you have.",
+   "seen": "2027-01-03",
+   "by": "curated",
+   "art": "art/library/e6da114649ed18.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Kandinsky3D-geo",
+    "points": [
+     "Sber ၏ ai-forever အဖွဲ့သည် ရုပ်ပုံတစ်ပုံကို အသေးစိတ်ကျသော အရောင်မဲ့ 3D ပုံသဏ္ဌာန်အဖြစ် ပြောင်းလဲပေးသည့် open model တစ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
+     "ယင်း model တွင် parameter 7.33 billion ပါရှိပြီး 14.67 GB နေရာယူသည်။",
+     "ဖန်တီးသူများက အရာဝတ္ထု 900 ခန့်ဖြင့် ကိုယ်တိုင်ပြုလုပ်ခဲ့သော စမ်းသပ်မှုတွင် ယင်းသည် open model ခြောက်ခုအနက် အမှတ်အများဆုံး ရရှိခဲ့သည်။",
+     "low-memory mode ဖြင့် data center GPU ပေါ်တွင် လုပ်ဆောင်ရာ၌ ပုံသဏ္ဌာန်တစ်ခုလျှင် တစ်မိနစ်ခွဲခန့် ကြာသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-03"
+   },
+   "share": "s/2027-01/03/curated-kandinsky3d-geo-b79220c6/"
   },
   {
    "id": "curated:galbot-rua-tops-a-robot-agent-test",
@@ -20921,204 +21062,6 @@
     "art_ok": "2027-01-01"
    },
    "share": "s/2027-01/01/paper-2612-44628-87eb204c/"
-  },
-  {
-   "id": "curated:terawulf-borrows-5-25-billion-for-an-anthropic-data-center",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "TeraWulf borrows $5.25 billion for an Anthropic data center",
-   "url": "https://247wallst.com/investing/2026/12/29/terawulf-is-worth-5-4-billion-and-just-borrowed-5-25-billion-to-build-for-anthropic",
-   "org": "TeraWulf and Anthropic",
-   "src": "24/7 Wall St.",
-   "area": "other",
-   "what": "The money pays for a data center campus in Kentucky that Anthropic will rent for 20 years. The loan is about as large as TeraWulf's whole market value, at 10.25% interest. Rent starts only when the buildings are ready, between late 2027 and mid-2028.",
-   "points": [
-    "TeraWulf is borrowing $5.25 billion to build a data center campus in Kentucky.",
-    "Anthropic will rent the campus for 20 years.",
-    "The loan carries 10.25% interest and is about as large as TeraWulf's whole market value.",
-    "Rent starts only when the buildings are ready, between late 2027 and mid-2028."
-   ],
-   "seen": "2027-01-02",
-   "by": "curated",
-   "art": "art/library/d1205603b92d6d.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "TeraWulf က Anthropic ၏ data center အတွက် $5.25 billion ချေးယူ",
-    "points": [
-     "TeraWulf သည် Kentucky တွင် data center ဝင်းတစ်ခု တည်ဆောက်ရန် $5.25 billion ချေးယူလျက် ရှိပါသည်။",
-     "Anthropic သည် ထိုဝင်းကို နှစ် 20 ကြာ ငှားရမ်းမည် ဖြစ်ပါသည်။",
-     "ဤချေးငွေ၏ အတိုးနှုန်းမှာ 10.25% ဖြစ်ပြီး ပမာဏမှာ TeraWulf ၏ စုစုပေါင်းဈေးကွက်တန်ဖိုးနီးပါး ရှိပါသည်။",
-     "အဆောက်အအုံများ အသင့်ဖြစ်သည့် 2027 ခုနှစ်နှောင်းပိုင်းနှင့် 2028 ခုနှစ်လယ်ကြားတွင်မှ ငှားရမ်းခ စတင်ရရှိမည် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2027-01-02"
-   },
-   "share": "s/2027-01/02/curated-terawulf-borrows-5-25-billion-for-an-anthropic-data-center-e50c30ea/"
-  },
-  {
-   "id": "curated:goodrua",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "GoodRUA",
-   "url": "https://huggingface.co/papers/2612.44628",
-   "org": "AI² Robotics, The Chinese University of Hong Kong and Xi'an Jiaotong University",
-   "src": "Research paper",
-   "area": "vlm",
-   "what": "A training recipe for VLMs that control robots by writing code. It spends practice time on tasks the robot sometimes gets right, and a teacher helps with the ones it always fails. Training ran about 2.4 times faster than an earlier method, and it reached 98.5% on the simulated LIBERO test.",
-   "points": [
-    "GoodRUA is a training recipe for vision-language models that control robots by writing code.",
-    "It focuses practice on tasks the robot sometimes gets right, while a teacher helps with constant failures.",
-    "Training ran about 2.4 times faster than an earlier method.",
-    "It reached 98.5% on the simulated LIBERO test."
-   ],
-   "types": [
-    "vlm"
-   ],
-   "seen": "2026-12-31",
-   "by": "curated",
-   "art": "art/library/ae0370b1111156.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "GoodRUA",
-    "points": [
-     "GoodRUA သည် code ရေးသားခြင်းဖြင့် စက်ရုပ်များကို ထိန်းချုပ်သော vision-language model များအတွက် လေ့ကျင့်နည်းစနစ်တစ်ခု ဖြစ်သည်။",
-     "ယင်းသည် စက်ရုပ်က တစ်ခါတစ်ရံ မှန်ကန်စွာ လုပ်ဆောင်နိုင်သည့် လုပ်ငန်းများကို အဓိကထား၍ လေ့ကျင့်ပေးပြီး အမြဲမအောင်မြင်သော လုပ်ငန်းများတွင်မူ teacher model က ကူညီပေးပါသည်။",
-     "လေ့ကျင့်မှုသည် ယခင်နည်းလမ်းတစ်ခုထက် 2.4 ဆခန့် ပိုမိုမြန်ဆန်ခဲ့သည်။",
-     "ယင်းသည် LIBERO simulation စမ်းသပ်မှုတွင် 98.5% ရရှိခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-31"
-   },
-   "share": "s/2026-12/31/curated-goodrua-776c46b4/"
-  },
-  {
-   "id": "curated:agibot-world-2026-spatial-data",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "AGIBOT WORLD 2026 spatial data",
-   "url": "https://www.tech2ipo.com/kjyw/202612/548.html",
-   "urls": [
-    {
-     "name": "Tech2ipo (Chinese)",
-     "url": "https://www.tech2ipo.com/kjyw/202612/548.html"
-    },
-    {
-     "name": "Hugging Face dataset",
-     "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026"
-    }
-   ],
-   "org": "AgiBot",
-   "src": "Tech2ipo report and Hugging Face dataset card",
-   "area": "vlm",
-   "what": "The fifth part of AgiBot's open robot dataset is about understanding space. It covers more than 40 real indoor scenes recorded by its G2 robots and 180 simulated ones, with labels for tasks like depth, object detection and 3D reconstruction.",
-   "points": [
-    "The fifth part of AgiBot's open robot dataset, AGIBOT WORLD 2026, is about understanding space.",
-    "It covers more than 40 real indoor scenes recorded by AgiBot's G2 robots, plus 180 simulated ones.",
-    "Its labels support tasks such as depth, object detection and 3D reconstruction."
-   ],
-   "seen": "2026-12-31",
-   "by": "curated",
-   "art": "art/library/3c541ac06a2e19.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "AGIBOT WORLD 2026 နေရာအနေအထားဆိုင်ရာ ဒေတာ",
-    "points": [
-     "AgiBot ၏ open robot dataset ဖြစ်သော AGIBOT WORLD 2026 ၏ ပဉ္စမပိုင်းသည် နေရာအနေအထားကို နားလည်ခြင်းနှင့် သက်ဆိုင်သည်။",
-     "၎င်းတွင် AgiBot ၏ G2 စက်ရုပ်များ မှတ်တမ်းတင်ထားသော အမှန်တကယ် အဆောက်အအုံတွင်း မြင်ကွင်း 40 ကျော်အပြင် simulation မြင်ကွင်း 180 ပါဝင်သည်။",
-     "၎င်း၏ label များသည် depth၊ အရာဝတ္ထု ရှာဖွေဖော်ထုတ်ခြင်းနှင့် 3D ပြန်လည်တည်ဆောက်ခြင်းကဲ့သို့သော လုပ်ငန်းများကို ပံ့ပိုးပေးသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-31"
-   },
-   "share": "s/2026-12/31/curated-agibot-world-2026-spatial-data-107fd4eb/"
-  },
-  {
-   "id": "curated:magi-2-5",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "MAGI-2.5",
-   "url": "https://higgsfield.ai/blog/magi-2-5-on-higgsfield",
-   "org": "Sand.ai",
-   "src": "Higgsfield's blog",
-   "area": "media",
-   "what": "A newer version of the MAGI-2 video model, offered only on Higgsfield. It makes 4 to 30 seconds of 1080p video with sound, takes up to 70 reference files, and can edit or extend a clip. A 5-second clip costs roughly $4 in credits, by Higgsfield's own estimate.",
-   "points": [
-    "Sand.ai's MAGI-2.5 is a newer version of its MAGI-2 video model, offered only on Higgsfield.",
-    "It makes 4 to 30 seconds of 1080p video with sound.",
-    "Users can add up to 70 reference files, and edit or extend a clip.",
-    "A 5-second clip costs roughly $4 in credits, by Higgsfield's own estimate."
-   ],
-   "types": [
-    "video"
-   ],
-   "pc": "cloud",
-   "seen": "2026-12-30",
-   "by": "curated",
-   "art": "art/c8d1f389d1ab95.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "MAGI-2.5",
-    "points": [
-     "Sand.ai ၏ MAGI-2.5 သည် ၎င်း၏ MAGI-2 ဗီဒီယို model ၏ ဗားရှင်းအသစ်ဖြစ်ပြီး Higgsfield တွင်သာ ရရှိနိုင်ပါသည်။",
-     "၎င်းသည် အသံပါဝင်သော 4 မှ 30 စက္ကန့်ကြာ 1080p ဗီဒီယိုကို ဖန်တီးပေးပါသည်။",
-     "အသုံးပြုသူများသည် ကိုးကားဖိုင် 70 အထိ ထည့်သွင်းနိုင်ပြီး ဗီဒီယိုအပိုင်းကို တည်းဖြတ်ခြင်း သို့မဟုတ် အရှည်တိုးခြင်း ပြုလုပ်နိုင်ပါသည်။",
-     "Higgsfield ၏ ကိုယ်ပိုင်ခန့်မှန်းချက်အရ 5 စက္ကန့်ကြာ ဗီဒီယိုတစ်ပိုင်းသည် credits ဖြင့် အကြမ်းဖျင်း $4 ကုန်ကျပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/2026-12/30/curated-magi-2-5-811401c6/"
-  },
-  {
-   "id": "curated:japan-looks-for-ai-models-for-government-staff",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Japan looks for AI models for government staff",
-   "url": "https://ai.info/news/japan-government-ai-foundation-model-procurement",
-   "org": "Japan's Digital Agency",
-   "src": "ai.info",
-   "area": "other",
-   "what": "The agency opened a call for AI models to use in its government AI system in fiscal 2027. Applications close on January 27, and the contract runs to March 2028. It has been testing Japanese-made models from NTT DATA, Fujitsu and Preferred Networks.",
-   "points": [
-    "Japan's Digital Agency opened a call for AI models for its government AI system in fiscal 2027.",
-    "Applications close on January 27, and the contract runs to March 2028.",
-    "The agency has been testing Japanese-made models from NTT DATA, Fujitsu and Preferred Networks."
-   ],
-   "seen": "2026-12-30",
-   "by": "curated",
-   "art": "art/1d44cfbfd0d0f9.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "ဂျပန်နိုင်ငံက အစိုးရဝန်ထမ်းများအတွက် AI model များ ရှာဖွေနေ",
-    "points": [
-     "ဂျပန်နိုင်ငံ၏ Digital Agency သည် 2027 ဘဏ္ဍာနှစ်တွင် ၎င်း၏ အစိုးရ AI စနစ်အတွက် AI model များ လျှောက်ထားရန် ဖိတ်ခေါ်လိုက်ပါသည်။",
-     "လျှောက်လွှာများကို ဇန်နဝါရီ 27 ရက်တွင် ပိတ်မည်ဖြစ်ပြီး စာချုပ်သက်တမ်းမှာ 2028 ခုနှစ် မတ်လအထိ ဖြစ်ပါသည်။",
-     "အဆိုပါ အေဂျင်စီသည် NTT DATA၊ Fujitsu နှင့် Preferred Networks တို့မှ ဂျပန်လုပ် model များကို စမ်းသပ်လျက်ရှိပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-30"
-   },
-   "share": "s/2026-12/30/curated-japan-looks-for-ai-models-for-government-staff-7963e5cf/"
   }
  ]
 }
