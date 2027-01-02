@@ -2953,6 +2953,105 @@
  ],
  "items": [
   {
+   "id": "curated:neo-flash-base-and-neo-lite-base",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Neo-Flash-Base and Neo-Lite-Base",
+   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+   "urls": [
+    {
+     "name": "Arcee AI blog",
+     "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+    },
+    {
+     "name": "Neo-Flash-Base model card",
+     "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+    },
+    {
+     "name": "Neo-Lite-Base model card",
+     "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+    }
+   ],
+   "org": "Arcee AI",
+   "src": "Arcee AI blog and Hugging Face model cards",
+   "area": "open",
+   "what": "Two open base models from a US lab. Neo-Flash runs its middle layers three times, so 48 layers work like 96, and Arcee says it trained in about 19 days. They only continue text for now, and chat-ready versions are planned. The test results are Arcee's own.",
+   "size": "426B total, 7B active per pass (Flash); 206B total, 4B active (Lite)",
+   "hot": true,
+   "pc": "no",
+   "pcnote": "About 113 GB at 4-bit even for the smaller one, far over your 16 GB plus 32 GB.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-neo-flash-base-and-neo-lite-base-cfb6fce8/"
+  },
+  {
+   "id": "curated:dial-and-smaug-gemma-4-31b-faithful-guard",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "DIAL and Smaug Gemma 4 31B Faithful Guard",
+   "url": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-faithful-guard",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-faithful-guard"
+    },
+    {
+     "name": "Abacus.AI blog",
+     "url": "https://blog.abacus.ai/blog/2027/01/01/introducing-dial-dynamic-inference-time-activation-levels"
+    }
+   ],
+   "org": "Abacus.AI",
+   "src": "Abacus.AI blog and Hugging Face model card",
+   "area": "open",
+   "what": "DIAL is a file of a few megabytes that changes how an open model behaves without normal fine-tuning. In the maker's own tests, a Gemma 4 31B with it obeyed hidden instructions in 1 of 949 attacks, down from 134. Only one fixed kind of attack was tested, and its summaries copy much more of the source text.",
+   "size": "31B",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "The 4-bit file is 18.7 GB, a bit over your 16 GB, so some layers go to system RAM.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-dial-and-smaug-gemma-4-31b-faithful-guard-8f0c4d89/"
+  },
+  {
+   "id": "curated:incoming-house-speaker-calls-for-a-pause-on-advanced-ai",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Incoming House Speaker calls for a pause on advanced AI",
+   "url": "https://ca.investing.com/news/technology-news/incoming-us-house-speaker-jeffries-calls-for-pause-in-ai-development--ft-5034001",
+   "urls": [
+    {
+     "name": "Investing.com",
+     "url": "https://ca.investing.com/news/technology-news/incoming-us-house-speaker-jeffries-calls-for-pause-in-ai-development--ft-5034001"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/incoming-house-speaker-jeffries-calls-for-pause-on-advanced-ai-development-in"
+    }
+   ],
+   "org": "Hakeem Jeffries",
+   "src": "Investing.com and AI Weekly reports on a Financial Times interview",
+   "area": "other",
+   "what": "Hakeem Jeffries, who is set to lead the US House, told the Financial Times that development of advanced AI models should slow down and pause. Jeffries also backs required independent safety tests. This is a call, not a law or a bill.",
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-incoming-house-speaker-calls-for-a-pause-on-advanced-ai-487b1c5d/"
+  },
+  {
+   "id": "curated:ai-took-about-80-of-record-us-startup-funding-in-2026",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "AI took about 80% of record US startup funding in 2026",
+   "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
+   "org": "PitchBook",
+   "src": "GeekWire report on PitchBook data",
+   "area": "other",
+   "what": "US startups raised $618.5 billion in 2026, nearly double the $321.8 billion of 2025, and AI companies took about 80% of it. The numbers are preliminary, and the full report is due next week.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "share": "s/2027-01/02/curated-ai-took-about-80-of-record-us-startup-funding-in-2026-d043f7ce/"
+  },
+  {
    "id": "curated:formic-muse-1-5-and-mini",
    "kind": "post",
    "date": "2027-01-02",
