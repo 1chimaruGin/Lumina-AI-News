@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:13+09:00",
+ "updated": "2027-01-02T09:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -2953,105 +2953,6 @@
  ],
  "items": [
   {
-   "id": "curated:neo-flash-base-and-neo-lite-base",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "Neo-Flash-Base and Neo-Lite-Base",
-   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
-   "urls": [
-    {
-     "name": "Arcee AI blog",
-     "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
-    },
-    {
-     "name": "Neo-Flash-Base model card",
-     "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
-    },
-    {
-     "name": "Neo-Lite-Base model card",
-     "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base"
-    }
-   ],
-   "org": "Arcee AI",
-   "src": "Arcee AI blog and Hugging Face model cards",
-   "area": "open",
-   "what": "Two open base models from a US lab. Neo-Flash runs its middle layers three times, so 48 layers work like 96, and Arcee says it trained in about 19 days. They only continue text for now, and chat-ready versions are planned. The test results are Arcee's own.",
-   "size": "426B total, 7B active per pass (Flash); 206B total, 4B active (Lite)",
-   "hot": true,
-   "pc": "no",
-   "pcnote": "About 113 GB at 4-bit even for the smaller one, far over your 16 GB plus 32 GB.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-neo-flash-base-and-neo-lite-base-cfb6fce8/"
-  },
-  {
-   "id": "curated:dial-and-smaug-gemma-4-31b-faithful-guard",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "DIAL and Smaug Gemma 4 31B Faithful Guard",
-   "url": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-faithful-guard",
-   "urls": [
-    {
-     "name": "Hugging Face model card",
-     "url": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-faithful-guard"
-    },
-    {
-     "name": "Abacus.AI blog",
-     "url": "https://blog.abacus.ai/blog/2027/01/01/introducing-dial-dynamic-inference-time-activation-levels"
-    }
-   ],
-   "org": "Abacus.AI",
-   "src": "Abacus.AI blog and Hugging Face model card",
-   "area": "open",
-   "what": "DIAL is a file of a few megabytes that changes how an open model behaves without normal fine-tuning. In the maker's own tests, a Gemma 4 31B with it obeyed hidden instructions in 1 of 949 attacks, down from 134. Only one fixed kind of attack was tested, and its summaries copy much more of the source text.",
-   "size": "31B",
-   "hot": true,
-   "pc": "tight",
-   "pcnote": "The 4-bit file is 18.7 GB, a bit over your 16 GB, so some layers go to system RAM.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-dial-and-smaug-gemma-4-31b-faithful-guard-8f0c4d89/"
-  },
-  {
-   "id": "curated:incoming-house-speaker-calls-for-a-pause-on-advanced-ai",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "Incoming House Speaker calls for a pause on advanced AI",
-   "url": "https://ca.investing.com/news/technology-news/incoming-us-house-speaker-jeffries-calls-for-pause-in-ai-development--ft-5034001",
-   "urls": [
-    {
-     "name": "Investing.com",
-     "url": "https://ca.investing.com/news/technology-news/incoming-us-house-speaker-jeffries-calls-for-pause-in-ai-development--ft-5034001"
-    },
-    {
-     "name": "AI Weekly",
-     "url": "https://aiweekly.co/alerts/incoming-house-speaker-jeffries-calls-for-pause-on-advanced-ai-development-in"
-    }
-   ],
-   "org": "Hakeem Jeffries",
-   "src": "Investing.com and AI Weekly reports on a Financial Times interview",
-   "area": "other",
-   "what": "Hakeem Jeffries, who is set to lead the US House, told the Financial Times that development of advanced AI models should slow down and pause. Jeffries also backs required independent safety tests. This is a call, not a law or a bill.",
-   "hot": true,
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-incoming-house-speaker-calls-for-a-pause-on-advanced-ai-487b1c5d/"
-  },
-  {
-   "id": "curated:ai-took-about-80-of-record-us-startup-funding-in-2026",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "AI took about 80% of record US startup funding in 2026",
-   "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
-   "org": "PitchBook",
-   "src": "GeekWire report on PitchBook data",
-   "area": "other",
-   "what": "US startups raised $618.5 billion in 2026, nearly double the $321.8 billion of 2025, and AI companies took about 80% of it. The numbers are preliminary, and the full report is due next week.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-ai-took-about-80-of-record-us-startup-funding-in-2026-d043f7ce/"
-  },
-  {
    "id": "curated:formic-muse-1-5-and-mini",
    "kind": "post",
    "date": "2027-01-02",
@@ -3103,6 +3004,164 @@
     "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/02/curated-formic-muse-1-5-and-mini-da4be490/"
+  },
+  {
+   "id": "curated:neo-flash-base-and-neo-lite-base",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Neo-Flash-Base and Neo-Lite-Base",
+   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+   "urls": [
+    {
+     "name": "Arcee AI blog",
+     "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+    },
+    {
+     "name": "Neo-Flash-Base model card",
+     "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+    },
+    {
+     "name": "Neo-Lite-Base model card",
+     "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+    }
+   ],
+   "org": "Arcee AI",
+   "src": "Arcee AI blog and Hugging Face model cards",
+   "area": "open",
+   "what": "Two open base models from a US lab. Neo-Flash runs its middle layers three times, so 48 layers work like 96, and Arcee says it trained in about 19 days. They only continue text for now, and chat-ready versions are planned. The test results are Arcee's own.",
+   "points": [
+    "Arcee AI, a US lab, released two open base models called Neo-Flash-Base and Neo-Lite-Base.",
+    "Flash has 426B total parameters with 7B active per pass; Lite has 206B with 4B active.",
+    "Neo-Flash runs its middle layers three times, so 48 layers work like 96; training took about 19 days.",
+    "Both only continue text for now, with chat-ready versions planned; the test results are Arcee's own."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "426B total, 7B active per pass (Flash); 206B total, 4B active (Lite)",
+   "hot": true,
+   "pc": "no",
+   "pcnote": "About 113 GB at 4-bit even for the smaller one, far over your 16 GB plus 32 GB.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/e291d6847eb100.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Neo-Flash-Base နှင့် Neo-Lite-Base",
+    "points": [
+     "အမေရိကန် သုတေသနဌာန Arcee AI သည် Neo-Flash-Base နှင့် Neo-Lite-Base ဟုခေါ်သော open base model နှစ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
+     "Flash တွင် စုစုပေါင်း parameter 426B ရှိပြီး တစ်ကြိမ်ဖြတ်သန်းတိုင်း 7B အလုပ်လုပ်ကာ၊ Lite တွင် 206B ရှိပြီး 4B အလုပ်လုပ်ပါသည်။",
+     "Neo-Flash သည် ၎င်း၏ အလယ်လွှာများကို သုံးကြိမ် run သဖြင့် 48 လွှာသည် 96 လွှာကဲ့သို့ အလုပ်လုပ်ပြီး၊ training ပြုလုပ်ရန် 19 ရက်ခန့် ကြာခဲ့သည်။",
+     "နှစ်ခုစလုံးသည် လက်ရှိတွင် စာသားကို ဆက်လက်ရေးသားပေးရုံသာ လုပ်နိုင်ပြီး chat အတွက် အသင့်သုံးနိုင်သော ဗားရှင်းများကို ထုတ်ရန် စီစဉ်ထားကာ၊ စမ်းသပ်မှုရလဒ်များမှာ Arcee ၏ ကိုယ်ပိုင်ရလဒ်များ ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-neo-flash-base-and-neo-lite-base-cfb6fce8/"
+  },
+  {
+   "id": "curated:dial-and-smaug-gemma-4-31b-faithful-guard",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "DIAL and Smaug Gemma 4 31B Faithful Guard",
+   "url": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-faithful-guard",
+   "urls": [
+    {
+     "name": "Hugging Face model card",
+     "url": "https://huggingface.co/abacusai/Smaug-gemma-4-31B-it-faithful-guard"
+    },
+    {
+     "name": "Abacus.AI blog",
+     "url": "https://blog.abacus.ai/blog/2027/01/01/introducing-dial-dynamic-inference-time-activation-levels"
+    }
+   ],
+   "org": "Abacus.AI",
+   "src": "Abacus.AI blog and Hugging Face model card",
+   "area": "open",
+   "what": "DIAL is a file of a few megabytes that changes how an open model behaves without normal fine-tuning. In the maker's own tests, a Gemma 4 31B with it obeyed hidden instructions in 1 of 949 attacks, down from 134. Only one fixed kind of attack was tested, and its summaries copy much more of the source text.",
+   "points": [
+    "Abacus.AI introduced DIAL, a small file that changes an open model's behavior without normal fine-tuning.",
+    "The file is only a few megabytes and was used with the 31B Gemma 4 model.",
+    "In Abacus.AI's own tests, the model obeyed hidden instructions in 1 of 949 attacks, down from 134.",
+    "Only one fixed kind of attack was tested, and the model's summaries copy much more source text."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "31B",
+   "hot": true,
+   "pc": "tight",
+   "pcnote": "The 4-bit file is 18.7 GB, a bit over your 16 GB, so some layers go to system RAM.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/3b83b987cd44b3.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "DIAL နှင့် Smaug Gemma 4 31B Faithful Guard",
+    "points": [
+     "Abacus.AI သည် ပုံမှန် fine-tuning မလုပ်ဘဲ open model ၏ အပြုအမူကို ပြောင်းလဲပေးသော ဖိုင်ငယ်တစ်ခုဖြစ်သည့် DIAL ကို မိတ်ဆက်ခဲ့သည်။",
+     "ထိုဖိုင်သည် megabyte အနည်းငယ်သာ ရှိပြီး 31B Gemma 4 model နှင့်အတူ အသုံးပြုခဲ့ပါသည်။",
+     "Abacus.AI ၏ ကိုယ်ပိုင်စမ်းသပ်မှုများတွင် model သည် ဝှက်ထားသော ညွှန်ကြားချက်များကို တိုက်ခိုက်မှု 949 ကြိမ်အနက် 1 ကြိမ်သာ လိုက်နာခဲ့ပြီး၊ ယခင် 134 ကြိမ်မှ ကျဆင်းလာခြင်း ဖြစ်ပါသည်။",
+     "ပုံသေ တိုက်ခိုက်မှုအမျိုးအစား တစ်မျိုးတည်းကိုသာ စမ်းသပ်ခဲ့ပြီး၊ model ၏ အကျဉ်းချုပ်များသည် မူရင်းစာသားကို ပိုမိုများပြားစွာ ကူးယူထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-dial-and-smaug-gemma-4-31b-faithful-guard-8f0c4d89/"
+  },
+  {
+   "id": "curated:incoming-house-speaker-calls-for-a-pause-on-advanced-ai",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Incoming House Speaker calls for a pause on advanced AI",
+   "url": "https://ca.investing.com/news/technology-news/incoming-us-house-speaker-jeffries-calls-for-pause-in-ai-development--ft-5034001",
+   "urls": [
+    {
+     "name": "Investing.com",
+     "url": "https://ca.investing.com/news/technology-news/incoming-us-house-speaker-jeffries-calls-for-pause-in-ai-development--ft-5034001"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/incoming-house-speaker-jeffries-calls-for-pause-on-advanced-ai-development-in"
+    }
+   ],
+   "org": "Hakeem Jeffries",
+   "src": "Investing.com and AI Weekly reports on a Financial Times interview",
+   "area": "other",
+   "what": "Hakeem Jeffries, who is set to lead the US House, told the Financial Times that development of advanced AI models should slow down and pause. Jeffries also backs required independent safety tests. This is a call, not a law or a bill.",
+   "points": [
+    "Hakeem Jeffries told the Financial Times that development of advanced AI models should slow down and pause.",
+    "Jeffries, who is set to lead the US House, also backs required independent safety tests.",
+    "His statement is a call for action, not a law or a bill."
+   ],
+   "hot": true,
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/ab56baa78669c5.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "House Speaker ဖြစ်လာမည့်သူက အဆင့်မြင့် AI ကို ခေတ္တရပ်နားရန် တောင်းဆို",
+    "points": [
+     "အဆင့်မြင့် AI model များ ဖွံ့ဖြိုးတိုးတက်ရေးလုပ်ငန်းကို အရှိန်လျှော့ပြီး ခေတ္တရပ်နားသင့်ကြောင်း Hakeem Jeffries က Financial Times သို့ ပြောကြားခဲ့သည်။",
+     "အမေရိကန် အောက်လွှတ်တော် (House) ကို ဦးဆောင်ရန် ရှိနေသော Jeffries သည် လွတ်လပ်သော ဘေးကင်းရေးစမ်းသပ်မှုများကို မဖြစ်မနေ ပြုလုပ်စေရန်လည်း ထောက်ခံပါသည်။",
+     "၎င်း၏ ပြောကြားချက်သည် ဆောင်ရွက်ရန် တောင်းဆိုချက်သာ ဖြစ်ပြီး ဥပဒေ သို့မဟုတ် ဥပဒေကြမ်း မဟုတ်ပါ။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-incoming-house-speaker-calls-for-a-pause-on-advanced-ai-487b1c5d/"
   },
   {
    "id": "curated:tesla-robotaxis-stop-in-the-street-on-new-year-s-eve",
@@ -3673,6 +3732,43 @@
     "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
+  },
+  {
+   "id": "curated:ai-took-about-80-of-record-us-startup-funding-in-2026",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "AI took about 80% of record US startup funding in 2026",
+   "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
+   "org": "PitchBook",
+   "src": "GeekWire report on PitchBook data",
+   "area": "other",
+   "what": "US startups raised $618.5 billion in 2026, nearly double the $321.8 billion of 2025, and AI companies took about 80% of it. The numbers are preliminary, and the full report is due next week.",
+   "points": [
+    "US startups raised a record $618.5 billion in 2026, according to PitchBook.",
+    "That is nearly double the $321.8 billion raised in 2025.",
+    "AI companies took about 80% of the 2026 money.",
+    "The numbers are preliminary, and the full report is due next week."
+   ],
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/8bdb5a08573de4.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "2026 ခုနှစ် အမေရိကန် startup များ၏ စံချိန်တင် ရန်ပုံငွေအနက် 80% ခန့်ကို AI ရရှိ",
+    "points": [
+     "PitchBook ၏ အဆိုအရ အမေရိကန် startup များသည် 2026 ခုနှစ်တွင် စံချိန်တင် ရန်ပုံငွေ $618.5 billion ရရှိခဲ့သည်။",
+     "ထိုပမာဏသည် 2025 ခုနှစ်တွင် ရရှိခဲ့သော $321.8 billion ၏ နှစ်ဆနီးပါး ဖြစ်ပါသည်။",
+     "AI ကုမ္ပဏီများသည် 2026 ခုနှစ် ရန်ပုံငွေ၏ 80% ခန့်ကို ရရှိခဲ့သည်။",
+     "ဤကိန်းဂဏန်းများသည် ပဏာမ ကိန်းဂဏန်းများသာ ဖြစ်ပြီး အစီရင်ခံစာ အပြည့်အစုံကို လာမည့်အပတ်တွင် ထုတ်ပြန်ရန် ရှိပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-ai-took-about-80-of-record-us-startup-funding-in-2026-d043f7ce/"
   },
   {
    "id": "curated:colorado-s-ai-decision-and-chatbot-laws-take-effect",
@@ -20797,187 +20893,6 @@
     "art_ok": "2026-12-28"
    },
    "share": "s/curated-dm1-flash-f16c67ca/"
-  },
-  {
-   "id": "curated:wvy-director-v4",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "WVY-Director-v4",
-   "org": "Starpower Technology",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "The never-trained video model grew from 2-second car clips to whole short films with music, made from a story or a picture. It builds simple 3D scenes from 303 objects and 72 places, so the look is blocky. There are no voices, and people taken from a picture don't move.",
-   "points": [
-    "Starpower Technology's WVY-Director-v4 makes whole short films with music from a story or a picture.",
-    "The never-trained model has about 79 million weights and grew from making 2-second car clips.",
-    "It builds simple 3D scenes from 303 objects and 72 places, so the look is blocky.",
-    "There are no voices, and people taken from a picture don't move."
-   ],
-   "types": [
-    "3d",
-    "video"
-   ],
-   "size": "About 79 million weights",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The weights are only about 176 MB. It needs Python, ffmpeg and a C++ compiler.",
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/cacb0a2797df13.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "WVY-Director-v4",
-    "points": [
-     "Starpower Technology ၏ WVY-Director-v4 သည် ဇာတ်လမ်း သို့မဟုတ် ဓာတ်ပုံတစ်ပုံမှ တေးဂီတပါသော ရုပ်ရှင်တိုတစ်ကားလုံးကို ဖန်တီးပေးသည်။",
-     "လုံးဝ train လုပ်မထားသည့် ဤ model တွင် weight 79 million ခန့် ရှိပြီး 2-second ကြာ ကားဗီဒီယိုတိုများ ဖန်တီးရာမှ တိုးချဲ့လာခြင်း ဖြစ်သည်။",
-     "၎င်းသည် အရာဝတ္ထု 303 ခုနှင့် နေရာ 72 ခုကို သုံး၍ ရိုးရှင်းသော 3D မြင်ကွင်းများ တည်ဆောက်သဖြင့် ရုပ်ထွက်မှာ အတုံးအခဲပုံစံ ဖြစ်နေသည်။",
-     "အသံပြောများ မပါဝင်ဘဲ ဓာတ်ပုံမှ ယူထားသော လူများသည် မလှုပ်ရှားပါ။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-wvy-director-v4-d4dbd7cb/"
-  },
-  {
-   "id": "curated:ai-reaches-100-on-arc-agi-3-puzzle-games",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "AI reaches 100% on ARC-AGI-3 puzzle games",
-   "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/",
-   "urls": [
-    {
-     "name": "WinBuzzer",
-     "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/"
-    }
-   ],
-   "org": "ARC Prize Foundation",
-   "src": "WinBuzzer and Techmeme, on a New York Times report",
-   "area": "research",
-   "what": "The New York Times looks at how top AI scores on these puzzle games rose from under 1% in March to 100%. Claude Opus 5.6 and GPT-6.3 Astra both got full marks when using their makers' own tools. With the test's standard software, the best score is 86.6%, from Opus 5.6. Each score is from a single run, and Epoch AI calls the test flawed.",
-   "points": [
-    "Top AI scores on the ARC-AGI-3 puzzle games rose from under 1% in March to 100%.",
-    "Claude Opus 5.6 and GPT-6.3 Astra got full marks using their makers' own tools.",
-    "With the test's standard software, the best score is 86.6%, from Opus 5.6.",
-    "Each score comes from a single run, and Epoch AI calls the test flawed."
-   ],
-   "hot": true,
-   "seen": "2026-12-28",
-   "by": "curated",
-   "art": "art/9dd3574e9fd00e.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "AI သည် ARC-AGI-3 puzzle ဂိမ်းများတွင် 100% ရရှိ",
-    "points": [
-     "ARC-AGI-3 puzzle ဂိမ်းများတွင် AI ၏ အမြင့်ဆုံးရမှတ်များသည် မတ်လက 1% အောက်မှ 100% အထိ မြင့်တက်လာသည်။",
-     "Claude Opus 5.6 နှင့် GPT-6.3 Astra တို့သည် ၎င်းတို့ကို ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင် tool များကို သုံး၍ အမှတ်ပြည့် ရခဲ့သည်။",
-     "စမ်းသပ်မှု၏ စံ software ဖြင့်ဆိုလျှင် အကောင်းဆုံးရမှတ်မှာ Opus 5.6 ရရှိသည့် 86.6% ဖြစ်သည်။",
-     "ရမှတ်တစ်ခုစီသည် တစ်ကြိမ်တည်း run ထားခြင်းမှ ရသည်ဖြစ်ပြီး Epoch AI က ဤစမ်းသပ်မှုတွင် ချို့ယွင်းချက်ရှိသည်ဟု ဆိုသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-ai-reaches-100-on-arc-agi-3-puzzle-games-e3c6bdc5/"
-  },
-  {
-   "id": "curated:adhara3-em-4b-qwen3-5",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "Adhara3-EM-4B-Qwen3.5",
-   "url": "https://huggingface.co/hoilai-ltd/Adhara3-EM-4B-Qwen3.5",
-   "urls": [
-    {
-     "name": "Hugging Face",
-     "url": "https://huggingface.co/hoilai-ltd/Adhara3-EM-4B-Qwen3.5"
-    }
-   ],
-   "org": "HoiLai",
-   "src": "Hugging Face model card",
-   "area": "open",
-   "what": "An open model with a small add-on memory, so it can save facts you tell it, correct them later and recall them without the old chat. In the makers' own tests it found the right single fact 93% of the time. With 1,000 facts stored that fell to about 52%, and ordinary search tools did much better.",
-   "points": [
-    "HoiLai's Adhara3-EM-4B-Qwen3.5 is an open model with a small add-on memory.",
-    "It can save facts you tell it, correct them later and recall them without the old chat.",
-    "In the makers' own tests, it found the right single fact 93% of the time.",
-    "With 1,000 facts stored, that fell to about 52%, and ordinary search tools did much better."
-   ],
-   "types": [
-    "llm"
-   ],
-   "size": "4B, built on Qwen3.5-4B, plus a 34 MB memory pack",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "The makers measured about 8 GB of VRAM at full quality.",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/1d10c4b9243ead.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Adhara3-EM-4B-Qwen3.5",
-    "points": [
-     "HoiLai ၏ Adhara3-EM-4B-Qwen3.5 သည် အပိုထည့်ထားသော memory ငယ်တစ်ခု ပါဝင်သည့် open model ဖြစ်သည်။",
-     "သင်ပြောပြသော အချက်အလက်များကို သိမ်းဆည်းနိုင်၊ နောက်ပိုင်းတွင် ပြင်ဆင်နိုင်ပြီး chat အဟောင်းမပါဘဲ ပြန်လည်မှတ်မိနိုင်သည်။",
-     "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် မှန်ကန်သော အချက်တစ်ခုတည်းကို 93% အကြိမ်တွင် ရှာတွေ့ခဲ့သည်။",
-     "အချက်အလက် 1,000 သိမ်းထားသည့်အခါ ထိုနှုန်းသည် 52% ခန့်သို့ ကျသွားပြီး သာမန် search tool များက များစွာ ပိုကောင်းခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-adhara3-em-4b-qwen3-5-02dff37e/"
-  },
-  {
-   "id": "curated:wvy-director-v1",
-   "kind": "post",
-   "date": "2026-12-27",
-   "title": "WVY-Director-v1",
-   "org": "Starpower Technology",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "A tiny text-to-video model that was never trained: its makers calculated every weight from hand-written shapes and light. It only makes 2-second car clips. In the makers' own test it got every detail right on 20 of 20 simple prompts, but on only 11 of 20 everyday ones.",
-   "points": [
-    "Starpower Technology's WVY-Director-v1 is a tiny text-to-video model that only makes 2-second car clips.",
-    "It was never trained; its makers calculated every weight from hand-written shapes and light.",
-    "In the makers' own test, it got every detail right on 20 of 20 simple prompts.",
-    "On everyday prompts, it got every detail right on only 11 of 20."
-   ],
-   "types": [
-    "video"
-   ],
-   "size": "About 300 million weights",
-   "hot": true,
-   "pc": "yes",
-   "pcnote": "It needs no GPU. The makers say a clip takes 5 to 25 seconds on a two-core CPU.",
-   "seen": "2026-12-27",
-   "by": "curated",
-   "art": "art/cff31dd0024cfa.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "WVY-Director-v1",
-    "points": [
-     "Starpower Technology ၏ WVY-Director-v1 သည် 2 စက္ကန့်စာ ကားဗီဒီယိုတိုများကိုသာ ဖန်တီးပေးသည့် အလွန်သေးငယ်သော text-to-video model ဖြစ်သည်။",
-     "၎င်းကို လုံးဝ train မလုပ်ထားဘဲ ထုတ်လုပ်သူများက weight တိုင်းကို လက်ဖြင့်ရေးထားသော ပုံသဏ္ဌာန်များနှင့် အလင်းရောင်မှ တွက်ချက်ထားသည်။",
-     "ထုတ်လုပ်သူများ၏ ကိုယ်ပိုင်စမ်းသပ်မှုတွင် ရိုးရှင်းသော prompt 20 ခုအနက် 20 ခုလုံး၌ အသေးစိတ်အချက်တိုင်း မှန်ကန်ခဲ့သည်။",
-     "နေ့စဉ်သုံး prompt များတွင်မူ 20 ခုအနက် 11 ခု၌သာ အသေးစိတ်အချက်တိုင်း မှန်ကန်ခဲ့သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-28"
-   },
-   "share": "s/curated-wvy-director-v1-d7dbdc84/"
   }
  ]
 }
