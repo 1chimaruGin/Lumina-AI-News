@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:10+09:00",
+ "updated": "2027-01-02T18:32+09:00",
  "generator": {
   "name": "lumina-ai-news",
   "summarizer": "claude"
@@ -2972,9 +2972,32 @@
    "src": "Reuters reports in TimesLIVE and Business Recorder",
    "area": "other",
    "what": "The US law that tightens China's access to advanced AI chips is now in force without President Trump's signature. Chip companies must track chips to stop smuggling. Beijing says it will respond, and Reuters reported earlier that it was weighing new limits on rare earth exports, possibly a full ban.",
+   "points": [
+    "A US law tightening China's access to advanced AI chips is now in force without President Trump's signature.",
+    "Chip companies must track their chips to stop smuggling.",
+    "Beijing says it will respond to the law.",
+    "Reuters reported earlier that China was weighing new rare earth export limits, possibly a full ban."
+   ],
    "hot": true,
    "seen": "2027-01-02",
    "by": "curated",
+   "art": "art/library/bedd5a9c67c262.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "အမေရိကန် ချစ်ပ်ဥပဒေ အာဏာတည်လာချိန်တွင် တရုတ်က တန်ပြန်အရေးယူမည်ဟု သတိပေး",
+    "points": [
+     "အဆင့်မြင့် AI ချစ်ပ်များကို တရုတ်က ရယူနိုင်မှုအား ပိုမိုတင်းကျပ်သည့် အမေရိကန်ဥပဒေသည် သမ္မတ Trump ၏ လက်မှတ်မပါဘဲ ယခု အာဏာတည်လာပြီ ဖြစ်ပါသည်။",
+     "ချစ်ပ်ကုမ္ပဏီများသည် မှောင်ခိုကူးမှုကို တားဆီးရန် ၎င်းတို့၏ ချစ်ပ်များကို ခြေရာခံရမည် ဖြစ်ပါသည်။",
+     "ဘေဂျင်းက အဆိုပါဥပဒေကို တုံ့ပြန်မည်ဟု ပြောကြားထားပါသည်။",
+     "တရုတ်သည် ရှားပါးမြေသတ္တု တင်ပို့မှုအပေါ် ကန့်သတ်ချက်အသစ်များ၊ ဖြစ်နိုင်ပါက လုံးဝပိတ်ပင်မှုအထိ ပြုလုပ်ရန် ချိန်ဆနေကြောင်း Reuters က ယခင်က ဖော်ပြခဲ့ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
    "share": "s/2027-01/02/curated-china-warns-of-countermeasures-as-the-us-chip-law-takes-effe-8499771c/"
   },
   {
@@ -2987,12 +3010,38 @@
    "src": "Hugging Face model card",
    "area": "media",
    "what": "A small open English voice that fits in a 3.5 MB program and needs no graphics card or internet. In the maker's test, one processor core made speech about 2,500 times faster than it takes to play. One automatic quality score put it first among the voices tested and another put it sixth. It has one voice and speaks only English.",
+   "points": [
+    "Firecrest is a small open English voice from tyrannyme, with about 2 million parameters.",
+    "It fits in a 3.5 MB program and needs no graphics card or internet.",
+    "In the maker's test, one processor core made speech about 2,500 times faster than it plays.",
+    "One automatic quality score ranked it first among tested voices, while another ranked it sixth."
+   ],
+   "types": [
+    "speech"
+   ],
    "size": "About 2 million parameters, 3.5 MB",
    "hot": true,
    "pc": "yes",
    "pcnote": "It runs on one processor core, and there is a Windows version.",
    "seen": "2027-01-02",
    "by": "curated",
+   "art": "art/library/221e1944999caa.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Firecrest",
+    "points": [
+     "Firecrest သည် tyrannyme ၏ parameter 2 million ခန့်ရှိသော အရွယ်အစားသေးငယ်သည့် open အင်္ဂလိပ်အသံ model ဖြစ်ပါသည်။",
+     "၎င်းသည် 3.5 MB ရှိသော ပရိုဂရမ်တစ်ခုအတွင်း ဝင်ဆံ့ပြီး ဂရပ်ဖစ်ကတ် သို့မဟုတ် အင်တာနက် မလိုအပ်ပါ။",
+     "ဖန်တီးသူ၏ စမ်းသပ်မှုတွင် ပရိုဆက်ဆာ core တစ်ခုတည်းက အသံဖွင့်ချိန်ထက် အဆ 2,500 ခန့် ပိုမြန်စွာ စကားသံကို ထုတ်လုပ်နိုင်ခဲ့ပါသည်။",
+     "အလိုအလျောက် အရည်အသွေးအမှတ်ပေးစနစ်တစ်ခုက ၎င်းကို စမ်းသပ်ခဲ့သော အသံများအနက် ပထမအဆင့် သတ်မှတ်ခဲ့ပြီး အခြားစနစ်တစ်ခုက ဆဋ္ဌမအဆင့် သတ်မှတ်ခဲ့ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
    "share": "s/2027-01/02/curated-firecrest-46bee268/"
   },
   {
@@ -3005,46 +3054,39 @@
    "src": "Hugging Face model card",
    "area": "vlm",
    "what": "Tiny open world models that make up a simple duck game frame by frame, built to show which game rule breaks first. The best 1.1M version kept every rule for 2,000 steps in 99.5% of test games. Situations left out of training still broke it, such as a gull at night. You can play the real game and the dreamed one side by side in a browser.",
+   "points": [
+    "quackdream is a set of tiny open world models that make up a duck game frame by frame.",
+    "The models have 0.4M, 1.1M and 3.0M parameters and were built to show which game rule breaks first.",
+    "The best 1.1M version kept every rule for 2,000 steps in 99.5% of test games.",
+    "Situations left out of training, such as a gull at night, still broke it."
+   ],
+   "types": [
+    "world"
+   ],
    "size": "0.4M, 1.1M and 3.0M parameters",
    "hot": true,
    "pc": "yes",
    "pcnote": "The models are tiny, and a browser version is available.",
    "seen": "2027-01-02",
    "by": "curated",
+   "art": "art/library/def604a41b6fef.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "quackdream",
+    "points": [
+     "quackdream သည် ဘဲဂိမ်းတစ်ခုကို frame တစ်ခုချင်း ဖန်တီးပေးသည့် အလွန်သေးငယ်သော open world model အစုအဝေး ဖြစ်ပါသည်။",
+     "Model များတွင် parameter 0.4M၊ 1.1M နှင့် 3.0M အသီးသီးရှိပြီး မည်သည့်ဂိမ်းစည်းမျဉ်းက အရင်ဆုံး ပျက်သွားသည်ကို ပြသရန် တည်ဆောက်ထားခြင်း ဖြစ်ပါသည်။",
+     "အကောင်းဆုံး 1.1M ဗားရှင်းသည် စမ်းသပ်ဂိမ်းများ၏ 99.5% တွင် အဆင့် 2,000 အထိ စည်းမျဉ်းတိုင်းကို ထိန်းထားနိုင်ခဲ့ပါသည်။",
+     "ညအချိန်ရှိ ဇင်ယော်ငှက်ကဲ့သို့ လေ့ကျင့်မှုတွင် ချန်လှပ်ထားခဲ့သော အခြေအနေများတွင်မူ ၎င်းသည် ချို့ယွင်းဆဲ ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
    "share": "s/2027-01/02/curated-quackdream-bdf87b13/"
-  },
-  {
-   "id": "curated:magi-2-ludicrous-preview",
-   "kind": "post",
-   "date": "2027-01-02",
-   "title": "MAGI-2-Ludicrous-Preview",
-   "url": "https://huggingface.co/RadixArk/MAGI-2-Ludicrous-Preview",
-   "org": "RadixArk",
-   "src": "Hugging Face model card",
-   "area": "media",
-   "what": "A small add-on that lets Sand.ai's huge video and sound model finish a clip in 6 steps instead of 16. In the maker's own test on 200 short clips at 512p, quality did not clearly drop. It is an early preview, and longer or sharper videos still need work.",
-   "size": "1.14 GB add-on for the 482B MAGI-2",
-   "pc": "no",
-   "pcnote": "The add-on is small, but it needs the full MAGI-2 files of about 900 GB, and the maker's example uses eight GPUs.",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-magi-2-ludicrous-preview-af01a82e/"
-  },
-  {
-   "id": "curated:apodex-flash-1-0",
-   "kind": "post",
-   "date": "2027-01-01",
-   "title": "Apodex Flash 1.0",
-   "url": "https://www.apodex.com/flash",
-   "org": "Apodex",
-   "src": "Apodex's product page",
-   "area": "frontier",
-   "what": "A new model for agents and coding, offered through the Apodex API. In early results on the maker's page, it beat the five other setups compared on a hard physics test, though with only 4%. It was behind DeepSeek-V4.1-Flash on the other tests. A technical report is planned for January.",
-   "size": "About 200B total, 7B active",
-   "pc": "cloud",
-   "seen": "2027-01-02",
-   "by": "curated",
-   "share": "s/2027-01/02/curated-apodex-flash-1-0-662bff76/"
   },
   {
    "id": "curated:gr00t-2-for-robodojo",
@@ -3089,6 +3131,50 @@
     "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/02/curated-gr00t-2-for-robodojo-35fbb1c2/"
+  },
+  {
+   "id": "curated:magi-2-ludicrous-preview",
+   "kind": "post",
+   "date": "2027-01-02",
+   "title": "MAGI-2-Ludicrous-Preview",
+   "url": "https://huggingface.co/RadixArk/MAGI-2-Ludicrous-Preview",
+   "org": "RadixArk",
+   "src": "Hugging Face model card",
+   "area": "media",
+   "what": "A small add-on that lets Sand.ai's huge video and sound model finish a clip in 6 steps instead of 16. In the maker's own test on 200 short clips at 512p, quality did not clearly drop. It is an early preview, and longer or sharper videos still need work.",
+   "points": [
+    "RadixArk's add-on lets Sand.ai's MAGI-2 video and sound model finish a clip in 6 steps, not 16.",
+    "The add-on is 1.14 GB and works with the 482B MAGI-2 model.",
+    "In the maker's test on 200 short 512p clips, quality did not clearly drop.",
+    "It is an early preview, and longer or sharper videos still need work."
+   ],
+   "types": [
+    "video",
+    "audio"
+   ],
+   "size": "1.14 GB add-on for the 482B MAGI-2",
+   "pc": "no",
+   "pcnote": "The add-on is small, but it needs the full MAGI-2 files of about 900 GB, and the maker's example uses eight GPUs.",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/b1e966df142d8c.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "MAGI-2-Ludicrous-Preview",
+    "points": [
+     "RadixArk ၏ add-on သည် Sand.ai ၏ MAGI-2 ဗီဒီယိုနှင့် အသံ model ကို ဗီဒီယိုအပိုင်းတစ်ခုအား အဆင့် 16 ဆင့်အစား 6 ဆင့်ဖြင့် ပြီးစီးနိုင်စေပါသည်။",
+     "ယင်း add-on ၏ အရွယ်အစားမှာ 1.14 GB ဖြစ်ပြီး 482B MAGI-2 model နှင့် တွဲဖက်အသုံးပြုနိုင်ပါသည်။",
+     "ဖန်တီးသူက 512p ဗီဒီယိုတို 200 ဖြင့် ပြုလုပ်သော စမ်းသပ်မှုတွင် အရည်အသွေး သိသိသာသာ ကျဆင်းခြင်း မရှိခဲ့ပါ။",
+     "၎င်းသည် အစောပိုင်း preview သာ ဖြစ်ပြီး ပိုရှည်သော သို့မဟုတ် ပိုကြည်လင်ပြတ်သားသော ဗီဒီယိုများအတွက် ဆက်လက်လုပ်ဆောင်ရန် လိုအပ်နေဆဲ ဖြစ်ပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-magi-2-ludicrous-preview-af01a82e/"
   },
   {
    "id": "curated:memgui-8b-rl",
@@ -4151,6 +4237,48 @@
     "art_ok": "2027-01-02"
    },
    "share": "s/2027-01/02/feed-953292800cf8-9e2807ca/"
+  },
+  {
+   "id": "curated:apodex-flash-1-0",
+   "kind": "post",
+   "date": "2027-01-01",
+   "title": "Apodex Flash 1.0",
+   "url": "https://www.apodex.com/flash",
+   "org": "Apodex",
+   "src": "Apodex's product page",
+   "area": "frontier",
+   "what": "A new model for agents and coding, offered through the Apodex API. In early results on the maker's page, it beat the five other setups compared on a hard physics test, though with only 4%. It was behind DeepSeek-V4.1-Flash on the other tests. A technical report is planned for January.",
+   "points": [
+    "Apodex Flash 1.0 is a new model for agents and coding, offered through the Apodex API.",
+    "It has about 200B parameters in total, with 7B active.",
+    "In the maker's early results, it beat five other setups on a hard physics test with only 4%.",
+    "It trailed DeepSeek-V4.1-Flash on the other tests, and a technical report is planned for January."
+   ],
+   "types": [
+    "llm"
+   ],
+   "size": "About 200B total, 7B active",
+   "pc": "cloud",
+   "seen": "2027-01-02",
+   "by": "curated",
+   "art": "art/library/9b2c7d923625ef.webp",
+   "art_by": "reuse",
+   "my": {
+    "title": "Apodex Flash 1.0",
+    "points": [
+     "Apodex Flash 1.0 သည် agent များနှင့် coding အတွက် model အသစ်ဖြစ်ပြီး Apodex API မှတစ်ဆင့် ရရှိနိုင်ပါသည်။",
+     "၎င်းတွင် စုစုပေါင်း parameter 200B ခန့်ရှိပြီး 7B က active ဖြစ်ပါသည်။",
+     "ဖန်တီးသူ၏ အစောပိုင်းရလဒ်များအရ ၎င်းသည် ခက်ခဲသော ရူပဗေဒစမ်းသပ်မှုတစ်ခုတွင် 4% သာဖြင့် အခြား setup ငါးခုကို ကျော်လွန်နိုင်ခဲ့ပါသည်။",
+     "အခြားစမ်းသပ်မှုများတွင် ၎င်းသည် DeepSeek-V4.1-Flash ၏ နောက်တွင် ကျန်ရစ်ခဲ့ပြီး နည်းပညာအစီရင်ခံစာကို ဇန်နဝါရီလတွင် ထုတ်ပြန်ရန် စီစဉ်ထားပါသည်။"
+    ],
+    "by": "claude-sonnet-5-6"
+   },
+   "extra": {
+    "types_checked": true,
+    "my_tries": 1,
+    "art_ok": "2027-01-02"
+   },
+   "share": "s/2027-01/02/curated-apodex-flash-1-0-662bff76/"
   },
   {
    "id": "curated:illinois-ai-safety-law-takes-effect",
@@ -20785,208 +20913,6 @@
     "art_ok": "2026-12-29"
    },
    "share": "s/feed-c7432ebaf234-d35ca9a1/"
-  },
-  {
-   "id": "feed:9607c7caf493",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "Senior SWE-bench",
-   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-   "org": "The Decoder",
-   "src": "The Decoder",
-   "area": "agents",
-   "what": "A benchmark that gives 18 leading AI models brief instructions for programming tasks instead of detailed hints, and checks both correctness and code quality.",
-   "body": "Senior SWE-bench tests how AI models handle programming tasks when the instructions are brief. It covers 18 leading models, The Decoder reports.\n\nThe top performer, Claude Fable 5, scores 34.6 percent when both correctness and code quality count. More precise instructions raise the share of correct solutions by an average of 24.6 percentage points.\n\nThe results are useful for developers who use coding agents and for teams comparing models.",
-   "why": "The results suggest that writing more precise instructions can clearly improve what coding agents produce.",
-   "points": [
-    "The benchmark tests 18 leading AI models on programming tasks with brief instructions.",
-    "Claude Fable 5 leads with 34.6 percent when correctness and code quality both count.",
-    "More precise instructions raise correct solutions by 24.6 percentage points on average.",
-    "It is useful for developers who write prompts for coding agents."
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/43ef5a7cfe22d9.webp",
-   "art_by": "flux",
-   "my": {
-    "title": "Senior SWE-bench",
-    "points": [
-     "ဤ benchmark သည် ထိပ်တန်း AI model 18 ခုကို အတိုချုံး ညွှန်ကြားချက်များပါသော programming လုပ်ငန်းများဖြင့် စမ်းသပ်သည်။",
-     "မှန်ကန်မှုနှင့် code အရည်အသွေး နှစ်ခုလုံးကို ထည့်တွက်သောအခါ Claude Fable 5 က 34.6 ရာခိုင်နှုန်းဖြင့် ဦးဆောင်နေသည်။",
-     "ညွှန်ကြားချက်များ ပိုမိုတိကျပါက မှန်ကန်သော အဖြေများ ပျမ်းမျှ 24.6 ရာခိုင်နှုန်းမှတ် တိုးလာသည်။",
-     "Coding agent များအတွက် prompt ရေးသော developer များအတွက် အသုံးဝင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/feed-9607c7caf493-fcba111b/"
-  },
-  {
-   "id": "feed:a5afb46d3620",
-   "kind": "post",
-   "date": "2026-12-28",
-   "title": "AI's gift to workers in 2027 could be more security holes to patch",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "org": "TechCrunch",
-   "src": "TechCrunch",
-   "area": "other",
-   "what": "A TechCrunch article on how AI is affecting jobs. It covers pressure on junior programmers, new construction work and possible demand for security workers.",
-   "body": "TechCrunch looks at what AI may mean for workers in 2027. It says AI has not yet brought a job apocalypse, but it is squeezing junior programmers.\n\nAt the same time, AI is creating construction work. It could also raise demand for people who defend against cyber threats. The summary gives no job figures. The article is relevant to engineers thinking about hiring, careers and security.",
-   "why": "It points to weaker demand for junior programmers and possible growth in security work, which affects hiring and career plans.",
-   "points": [
-    "TechCrunch reports that AI has not yet caused a job apocalypse.",
-    "Junior programmers are being squeezed, while construction work is growing.",
-    "Demand for people who defend against cyber threats could also rise."
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/library/b437dfe7635e79.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "2027 တွင် AI က ဝန်ထမ်းများအတွက် ပေးမည့်လက်ဆောင်သည် ဖာထေးရမည့် လုံခြုံရေးဟာကွက်များ ပိုများလာခြင်း ဖြစ်နိုင်",
-    "points": [
-     "AI ကြောင့် အလုပ်အကိုင်ကပ်ဘေးကြီး မဖြစ်ပေါ်သေးကြောင်း TechCrunch က ဖော်ပြသည်။",
-     "အငယ်တန်း ပရိုဂရမ်မာများ အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရချိန်တွင် ဆောက်လုပ်ရေးလုပ်ငန်းခွင်များ တိုးပွားလျက်ရှိသည်။",
-     "ဆိုက်ဘာခြိမ်းခြောက်မှုများကို ကာကွယ်ပေးသူများအတွက် လိုအပ်ချက်လည်း မြင့်တက်လာနိုင်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/feed-a5afb46d3620-6cd92c5b/"
-  },
-  {
-   "id": "arxiv:2612.44596",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "RoboNCAP",
-   "url": "http://arxiv.org/abs/2612.44596v1",
-   "org": "Hai Yang et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A simulation test protocol that checks whether robots act safely around human hands. It adapts ideas from car safety ratings to robot manipulation.",
-   "body": "RoboNCAP tests whether a robot brakes for a hand, resumes work after the hand leaves, and avoids indirect hazards such as turning on a stove under a hand.\n\nAll 594 eligible path encounters across eight unshielded vision-language-action policies involved contact. The authors attributed 590 to the robot. With a distance brake, the two policies tested had no attributable contacts in 270 encounters.\n\nThe brake did not cover every risk. With the hand 6 cm farther from the stove knob, the robot turned on the burner in 23 of 30 trials. The protocol is for teams testing robot policies.",
-   "why": "It shows that task success scores alone can hide serious safety problems in robot policies.",
-   "points": [
-    "RoboNCAP tests braking, recovery and indirect hazards in simulation.",
-    "All 594 eligible encounters with eight unshielded policies involved contact.",
-    "A distance brake gave no attributable contacts in 270 encounters.",
-    "It is for teams that test the safety of robot manipulation policies."
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/library/b50de2590039aa.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "RoboNCAP",
-    "points": [
-     "RoboNCAP သည် ဘရိတ်အုပ်ခြင်း၊ ပြန်လည်ကောင်းမွန်အောင် လုပ်ဆောင်ခြင်းနှင့် သွယ်ဝိုက်သော အန္တရာယ်များကို simulation တွင် စမ်းသပ်ပါသည်။",
-     "အကာအကွယ်မဲ့ policy ရှစ်ခုနှင့် သက်ဆိုင်သော သတ်မှတ်ချက်ပြည့်မီသည့် ကြုံတွေ့မှု 594 ခုစလုံးတွင် ထိခိုက်မိမှု ဖြစ်ပေါ်ခဲ့ပါသည်။",
-     "အကွာအဝေးအခြေပြု ဘရိတ်စနစ်တစ်ခုတွင် ကြုံတွေ့မှု 270 ခု၌ ၎င်းကြောင့်ဟု သတ်မှတ်နိုင်သော ထိခိုက်မိမှု မရှိခဲ့ပါ။",
-     "၎င်းသည် robot manipulation (ကိုင်တွယ်လုပ်ဆောင်မှု) policy များ၏ ဘေးကင်းလုံခြုံမှုကို စမ်းသပ်သော အဖွဲ့များအတွက် ဖြစ်ပါသည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29",
-    "my_tries": 1
-   },
-   "share": "s/arxiv-2612-44596-40432670/"
-  },
-  {
-   "id": "arxiv:2612.44465",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "CAPO",
-   "url": "http://arxiv.org/abs/2612.44465v1",
-   "org": "Guojin Zhong et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A reinforcement learning method that improves vision-language-action robot models using human corrections during real-world practice.",
-   "body": "CAPO, short for Corrective Adjoint Policy Optimization, trains robot policies through real-world interaction with human interventions. It has two parts.\n\nThe first learns action values from the results of human corrections and compares those corrections with rejected policy proposals. The second uses the learned values to update the model along its own flow trajectories, while keeping the original deployment sampler.\n\nAcross six real-world manipulation tasks, CAPO reached a mean autonomous success rate of 93.3%. It also had the lowest intervention rate among the methods tested. It is for robotics teams adapting pretrained policies on real hardware.",
-   "why": "It gives robotics teams a way to turn human corrections into policy updates on real robots.",
-   "points": [
-    "CAPO trains robot policies from human corrections in the real world.",
-    "Mean autonomous success was 93.3% across six manipulation tasks.",
-    "It had the lowest intervention rate among the methods tested.",
-    "It is for teams adapting pretrained robot policies on hardware."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/library/c07ddbc0ae22bc.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "CAPO",
-    "points": [
-     "CAPO သည် လက်တွေ့ကမ္ဘာတွင် လူတို့၏ ပြင်ဆင်ပေးမှုများမှတစ်ဆင့် စက်ရုပ် policy များကို လေ့ကျင့်ပေးသည်။",
-     "ကိုင်တွယ်လုပ်ဆောင်ရသည့် လုပ်ငန်း ခြောက်ခုတွင် ကိုယ်တိုင်အလိုအလျောက် လုပ်ဆောင်မှု၏ ပျမ်းမျှအောင်မြင်နှုန်းမှာ 93.3% ဖြစ်သည်။",
-     "စမ်းသပ်ခဲ့သည့် နည်းလမ်းများထဲတွင် လူဝင်ရောက်စွက်ဖက်ရမှုနှုန်း အနည်းဆုံး ဖြစ်သည်။",
-     "ကြိုတင်လေ့ကျင့်ထားသော စက်ရုပ် policy များကို hardware ပေါ်တွင် လိုက်လျောညီထွေဖြစ်အောင် ပြုပြင်နေသည့် အဖွဲ့များအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/arxiv-2612-44465-e6d0cb5d/"
-  },
-  {
-   "id": "arxiv:2612.44403",
-   "kind": "paper",
-   "date": "2026-12-28",
-   "title": "ACA",
-   "url": "http://arxiv.org/abs/2612.44403v1",
-   "org": "Sifan Zhou et al.",
-   "src": "arXiv",
-   "area": "vlm",
-   "what": "A training-free method that decides how many actions a robot runs before new feedback, and when to start the next model inference.",
-   "body": "ACA, or Adaptive Action Chunking, handles two linked choices in real-time robot control: how long to act without new feedback, and when to begin the next inference.\n\nIt first picks the longest run of actions that stays within a risk budget, using signals from a single denoising trajectory. It then uses recent latency samples to choose a start time that balances waiting for late results against holding early ones.\n\nACA needs no training and keeps the pretrained policy and its decoder. It is for engineers running flow matching vision-language-action models on robots.",
-   "why": "It aims to cut robot stalls and stale observations without retraining the policy.",
-   "points": [
-    "ACA picks how many actions to run within a risk budget.",
-    "It then times the next inference using recent latency samples.",
-    "The method needs no training and keeps the pretrained policy unchanged.",
-    "It is for engineers running vision-language-action models in real time."
-   ],
-   "types": [
-    "vla"
-   ],
-   "seen": "2026-12-29",
-   "by": "claude",
-   "art": "art/library/d0142e75101fdd.webp",
-   "art_by": "reuse",
-   "my": {
-    "title": "ACA",
-    "points": [
-     "ACA သည် သတ်မှတ်ထားသော risk budget (လက်ခံနိုင်သည့် အန္တရာယ်ပမာဏ) အတွင်း action မည်မျှ လုပ်ဆောင်မည်ကို ရွေးချယ်ပေးသည်။",
-     "ထို့နောက် လတ်တလော latency (ကြန့်ကြာချိန်) နမူနာများကို သုံး၍ နောက်ထပ် inference လုပ်မည့်အချိန်ကို သတ်မှတ်သည်။",
-     "ဤနည်းလမ်းသည် လေ့ကျင့်ပေးရန် မလိုဘဲ ကြိုတင်လေ့ကျင့်ထားသော policy ကို မပြောင်းလဲဘဲ ထားရှိသည်။",
-     "vision-language-action model များကို real time တွင် အသုံးပြုနေသော အင်ဂျင်နီယာများအတွက် ဖြစ်သည်။"
-    ],
-    "by": "claude-sonnet-5-6"
-   },
-   "extra": {
-    "types_checked": true,
-    "my_tries": 1,
-    "image_checked": "2026-12-29",
-    "art_ok": "2026-12-29"
-   },
-   "share": "s/arxiv-2612-44403-60c280e1/"
   }
  ]
 }
